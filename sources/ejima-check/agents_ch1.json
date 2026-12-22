@@ -1,0 +1,300 @@
+[
+ {
+  "n": 2000,
+  "id": "p001-003-01",
+  "page": 1,
+  "pradhan": "tasmai namaskāramārabhate ya iti / buddhaṃ bhagavantamadhikṛtyāha",
+  "reading": "tasmai namaskāramārabhate / ya iti buddhaṃ bhagavantamadhikṛtyāha",
+  "type": "punctuation",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2001,
+  "id": "p001-003-02",
+  "page": 2,
+  "pradhan": "katamacchāstramityāha abhidharmakośam",
+  "reading": "kiṃ śāstramityāha abhidharmakośam",
+  "type": "wrong word",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2002,
+  "id": "p004-006-04",
+  "page": 5,
+  "pradhan": "ya upādānaskandhāḥ skandhā api te syuḥ skandhā eva nopādānaskandhāḥ",
+  "reading": "ya upādānaskandhāḥ skandhā api te / syuḥ skandhā eva nopādānaskandhāḥ",
+  "type": "punctuation",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2003,
+  "id": "p004-006-08",
+  "page": 6,
+  "pradhan": "astyubhayasya tatra prajñānāt",
+  "reading": "ubhayasya tatra prajñānāt",
+  "type": "addition",
+  "conf": "possible",
+  "others": []
+ },
+ {
+  "n": 2004,
+  "id": "p004-006-09",
+  "page": 6,
+  "pradhan": "punarmanojñāmanojñabhedādaṣṭavidho bhavati",
+  "reading": "sa punar manojñāmanojñabhedād aṣṭavidho bhavati",
+  "type": "omission",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2005,
+  "id": "p007-009-02",
+  "page": 7,
+  "pradhan": "maṇisamūhaṃ ca dūrāt paśyataḥ",
+  "reading": "maṇisamūhaṃ vā dūrāt paśyataḥ",
+  "type": "wrong word",
+  "conf": "possible",
+  "others": []
+ },
+ {
+  "n": 2006,
+  "id": "p010-012-05",
+  "page": 10,
+  "pradhan": "tasmāt saṃskārā upādānaskandha ityucyata” iti/",
+  "reading": "tasmāt saṃskāropādānaskandha ityucyata” iti/",
+  "type": "wrong word",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2007,
+  "id": "p010-012-06",
+  "page": 10,
+  "pradhan": "parijñāparihāṇe api na syātām/",
+  "reading": "parijñāprahāṇe api na syātām/",
+  "type": "wrong word",
+  "conf": "certain",
+  "others": [
+   "Sakurabe 1969"
+  ]
+ },
+ {
+  "n": 2008,
+  "id": "p010-012-07",
+  "page": 10,
+  "pradhan": "“nāhamekadharmamapi anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmīti/ evamaprahāye”tyuktam/",
+  "reading": "“nāhamekadharmamapi anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmī”ti/ “evamaprahāye”tyuktam/",
+  "type": "quotation boundary",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2009,
+  "id": "p013-015-01",
+  "page": 13,
+  "pradhan": "asaṃskṛtaṃ tarhi na dhātuḥ syāt / cittacaittānāṃ tarhi jātivācako'yaṃ dhātuśabda ityapare /",
+  "reading": "asaṃskṛtaṃ tarhi na dhātuḥ syāt / cittacaittānāṃ tarhi / jātivācako'yaṃ dhātuśabda ityapare /",
+  "type": "punctuation",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2010,
+  "id": "p013-015-02",
+  "page": 14,
+  "pradhan": "kiṃ punaḥ kāraṇaṃ caitasikā ekatra saṃskāraskandhanikṣiptā",
+  "reading": "kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhanikṣiptā",
+  "type": "omission",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2011,
+  "id": "p013-015-04",
+  "page": 14,
+  "pradhan": "skaṃ dheṣvasaṃskṛtaṃ noktamarthāyogāt",
+  "reading": "atha kasmād asaṃskṛtaṃ dhātvāyataneṣūktaṃ na tu skandheṣu / skandheṣvasaṃskṛtaṃ noktamarthāyogāt",
+  "type": "omission",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2012,
+  "id": "p016-018-02",
+  "page": 16,
+  "pradhan": "śeṣaṃ punaritasmād yathāyogaṃ",
+  "reading": "śeṣaṃ punar itarasmād yathāyogaṃ",
+  "type": "misprint",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2013,
+  "id": "p016-018-03",
+  "page": 16,
+  "pradhan": "pūrvamuktamaprāptasyaiva jihvā",
+  "reading": "pūrvamuktam aprāptasyaiva jihvāṃ",
+  "type": "form",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2014,
+  "id": "p016-018-04",
+  "page": 16,
+  "pradhan": "tasyāḥ kāyasya",
+  "reading": "tasmāt kāyasya",
+  "type": "wrong word",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2015,
+  "id": "p016-018-05",
+  "page": 16,
+  "pradhan": "niścitamadeśasthaṃ",
+  "reading": "niśritam adeśasthaṃ",
+  "type": "wrong word",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2016,
+  "id": "p016-018-07",
+  "page": 16,
+  "pradhan": "idamihāmutreti nirūpaṇāt loke'pi ca",
+  "reading": "idam ihāmutreti nirūpaṇāt / loke 'pi ca",
+  "type": "punctuation",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2017,
+  "id": "p019-021-01",
+  "page": 19,
+  "pradhan": "sanidarśanaṃ eko'tra rūpaṃ",
+  "reading": "sanidarśana eko'tra rūpaṃ",
+  "type": "form",
+  "conf": "probable",
+  "others": [
+   "Fukuhara 1973"
+  ]
+ },
+ {
+  "n": 2018,
+  "id": "p025-027-02",
+  "page": 26,
+  "pradhan": "anyasaṃbhūtasaṃskṛto nāsti kaścidanaiḥṣyandikaḥ",
+  "reading": "anyaḥ saṃskṛto nāsti kaścid anaiḥṣyandikaḥ",
+  "type": "addition",
+  "conf": "possible",
+  "others": []
+ },
+ {
+  "n": 2019,
+  "id": "p025-027-03",
+  "page": 26,
+  "pradhan": "dvitīyādidhyānopapannaścakṣurvijñānasaṃmukhī",
+  "reading": "dvitīyādidhyānopapannaś cakṣurvijñānaṃ saṃmukhī",
+  "type": "form",
+  "conf": "possible",
+  "others": []
+ },
+ {
+  "n": 2020,
+  "id": "p025-027-05",
+  "page": 27,
+  "pradhan": "sabhāgaśceti caśabdaḥ",
+  "reading": "sabhāgāś ceti caśabdaḥ",
+  "type": "form",
+  "conf": "possible",
+  "others": []
+ },
+ {
+  "n": 2021,
+  "id": "p028-030-03",
+  "page": 28,
+  "pradhan": "sa eṣāmastīti sabhāgaḥ",
+  "reading": "sa eṣāmastīti sabhāgāḥ",
+  "type": "form",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2022,
+  "id": "p028-030-04",
+  "page": 29,
+  "pradhan": "āryamārgavirodhi-tvāt na tad darśanaprahātavyam",
+  "reading": "āryamārgavirodhitvāt / na tad darśanaprahātavyam",
+  "type": "punctuation",
+  "conf": "probable",
+  "others": [
+   "Sakurabe 1969"
+  ]
+ },
+ {
+  "n": 2023,
+  "id": "p028-030-09",
+  "page": 30,
+  "pradhan": "dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ",
+  "reading": "tasmādasau na dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ",
+  "type": "omission",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2024,
+  "id": "p028-030-12",
+  "page": 30,
+  "pradhan": "yata āvṛtaṃ na paśyet/ sapratighatvāt/",
+  "reading": "yata āvṛtaṃ na paśyet sapratighatvāt/",
+  "type": "punctuation",
+  "conf": "probable",
+  "others": [
+   "Sakurabe 1969"
+  ]
+ },
+ {
+  "n": 2025,
+  "id": "p031-033-01",
+  "page": 31,
+  "pradhan": "evamatrāpi//",
+  "reading": "evam atrāpi syāt//",
+  "type": "omission",
+  "conf": "probable",
+  "others": []
+ },
+ {
+  "n": 2026,
+  "id": "p034-036-05",
+  "page": 36,
+  "pradhan": "ityutsargaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+  "reading": "ityutsargamaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+  "type": "misdivision",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2027,
+  "id": "p037-039-01",
+  "page": 37,
+  "pradhan": "ābhidhārmikāstu ṣaḍāyatanavyavasthānamādṛtya jīvitendriyānantaraṃ manaindriyaṃ paṭhanti",
+  "reading": "ābhidhārmikās tu ṣaḍāyatanavyavasthām anādṛtya jīvitendriyānantaraṃ manaindriyaṃ paṭhanti",
+  "type": "misdivision",
+  "conf": "certain",
+  "others": []
+ },
+ {
+  "n": 2028,
+  "id": "p037-039-02",
+  "page": 37,
+  "pradhan": "ye dharmā hetuprabhavā hetusteṣāṃ tathāgato hyavadat",
+  "reading": "ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hy avadat",
+  "type": "form",
+  "conf": "probable",
+  "others": []
+ }
+]

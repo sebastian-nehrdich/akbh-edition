@@ -261,6 +261,18 @@ if EJV:
             if p.get(k):
                 for x in p[k]: x["credits"] = _ejv(p["page"], p.get("pradhan"), x["reading"], x["credits"])
                 p[k] = [x for x in p[k] if x["credits"]]
+    # agents' readings that Ejima's printed text already has (punctuation included), checked on the page images
+    _ra = f"{H}/data/akbh-emend/bench/ejver/result_agents_ch1.json"
+    if os.path.exists(_ra):
+        _res = {x["n"]: x for x in json.load(open(_ra))}
+        _q = {(x["page"], x["pradhan"], x["reading"]): _res.get(x["n"]) for x in json.load(open(f"{H}/data/akbh-emend/bench/ejver/agents_ch1.json"))}
+        for p in apps:
+            v = _q.get((p["page"], p.get("pradhan", ""), p.get("proposed", "")))
+            if v and v["verdict"] == "exact":
+                notes = v.get("notes") or []
+                p.setdefault("prior", []).append({"tag": "ejima1989", "cite": "Ejima 1989", "year": 1989, "ref": v.get("ref", ""), "stance": "emends",
+                    "quote": "; ".join(f"({n.get('n')}) {n.get('text')}" for n in notes)[:600], "evidence": [], "comment": "", "verified": True})
+                p["prior"].sort(key=lambda c: (c["year"], c["cite"])); EJST["agents' reading also in Ejima's text"] += 1
     for p in apps:   # Ejima's own reading where it differs from the agents' (only for agents' entries)
         for (pg, pr, alt) in EJ_ALT:
             if p.get("src") != "prior" and p["page"] == pg and (p.get("pradhan") or "") == (pr or ""):
