@@ -1,0 +1,303 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  113,
+  126
+ ],
+ "pages_read": [
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127
+ ],
+ "notes_seen": 30,
+ "items": [
+  {
+   "jp_page": 113,
+   "printed_page": "222",
+   "note": "1",
+   "quote": "原文は na tad-āśritaṁ vijñānaṁ paśyati śakyam avijñātum とあり、イタリックスの部分は本偈である。新訳に「眼識定非能見」とあり、チベット訳に rnam par śes pas mthoṅ ṅo śes ṅes par bya ba nus pa ni ma yin no とあるところを見ると、原文の最後の avijñātum は代りに何か avaśyaṁ kartum というような語でもあるべきところかと思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 30,
+   "pradhan_line": 9,
+   "cited_ref": "(none)",
+   "old": "paśyatīti śakyamavijñātum",
+   "new": "paśyatīti śakyam avaśyaṃ kartum",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note marker is in the translation on PDF p.112; note text printed on p.113. Book only suggests 'some word like avaśyaṃ kartum' in place of avijñātum (Tib ṅes par bya ba nus pa, Xuanzang 定).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "226",
+   "note": "1",
+   "quote": "次に、新訳のみが「耳根亦爾」の句を置く。当然あってよい句である。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 7,
+   "cited_ref": "(none)",
+   "old": "syānna tu sarvaḥ / manastvarūpitvāt",
+   "new": "syānna tu sarvaḥ / [śrotrasyāpy evam] / manastvarūpitvāt",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.114 after 〔その境の〕すべてを〔取るのでは〕ない. Book gives only Xuanzang's 耳根亦爾; the Sanskrit wording in 'new' is our reconstruction. Phrase not added in the translation itself.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "226",
+   "note": "2",
+   "quote": "この句も新訳のみが有する。あった方が解り易い。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 13,
+   "cited_ref": "(none)",
+   "old": "kathaṃ tarhi śabdābhiniṣpattirbhavati",
+   "new": "kathaṃ tarhi [dvayoḥ saṃnipāte] śabdābhiniṣpattirbhavati",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.114 at 〔二つの物が合する時〕 (Xuanzang 二物相合). Supplied in brackets in the translation; Sanskrit wording in 'new' is our reconstruction.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "226",
+   "note": "3",
+   "quote": "新訳「由極微無間生故」、旧訳「由無間故」。原文にもチベット訳にも欠けているが、これは脱漏と見るべきである。必要な句だからである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 14,
+   "cited_ref": "(none)",
+   "old": "śabdābhiniṣpattirbhavati / ata eva",
+   "new": "śabdābhiniṣpattirbhavati / nirantaratvāt / ata eva",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation supplies 〔間隙を隔てることがないからである。〕 before ata eva (であるからして). Book gives only the Chinese; Sanskrit wording in 'new' is our reconstruction (cf. Paramārtha 由無間故).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "226",
+   "note": "4",
+   "quote": "新訳に従って補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 33,
+   "pradhan_line": 1,
+   "cited_ref": "(none)",
+   "old": "yadā vātāyanaraja” iti",
+   "new": "yadā vātāyanarajasāṃ [saṃtatyotpattiḥ]” iti",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Translation supplies 〔続いて生起する〕 in the fourth case (aspṛṣṭahetukam aspṛṣṭam, motes in the window) following Xuanzang. Only a verb is supplied in brackets; Sanskrit wording in 'new' is our reconstruction. May be a translation supplement rather than a textual claim.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 116,
+   "printed_page": "228-229",
+   "note": "3",
+   "quote": "原文は「bhūrja（樺、あるいは樺の樹皮、が本来の語義）の中に布置されている」とあり、チベット訳はそれを「耳の'brug の中に布置されている」と訳している。…両漢訳では bhūrja は耳の内部の何かを指すのでなくて耳根の極微の布置されている形状を喩えた言葉となっている。この方がむしろ解し易いが、そう解するためには原文が karaṇābhyantarāvasthitā bhūrjavat とでもなければならない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 33,
+   "pradhan_line": 17,
+   "cited_ref": "(none)",
+   "old": "śrotrendriyaparamāṇavo bhūrjābhyantarāvasthitāḥ",
+   "new": "śrotrendriyaparamāṇavaḥ karṇābhyantarāvasthitā bhūrjavat",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note text runs p.116-117. Book prints 'karaṇābhyantarāvasthitā' (probably misprint for karṇā-). It does not adopt this; translates bhūrja provisionally as 耳の穴. Recorded as a doubt about the transmitted reading.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 116,
+   "printed_page": "228",
+   "note": "text",
+   "quote": "(三)鼻根の極微は、鼻孔の内部にシャラーカのように〔布置されている〕。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 33,
+   "pradhan_line": 18,
+   "cited_ref": "(none)",
+   "old": "ghaṭābhyantareṇa śalākāvat",
+   "new": "ghoṇābhyantareṇa śalākāvat",
+   "already": false,
+   "evidence": [
+    "other: translation only (cf. Xuanzang 居鼻頞内)"
+   ],
+   "stance": "suggests",
+   "comment": "No note on this word (note 4 only discusses śalākā). The translation renders Pradhan's ghaṭābhyantareṇa ('inside a pot'; Y. ghaṭābhyantare per Pradhan fn 8) as 鼻孔の内部 'inside the nostril', implying a reading like ghoṇā-/ghrāṇābhyantareṇa. Exact Sanskrit form is our reconstruction; may be interpretation only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "236",
+   "note": "1",
+   "quote": "原文が rūpāṇi trīṇyapi とあるのは悪い。rūpāṇyapi とする（マニュスクリプトにはそうあったと校訂者は脚註する）か、或いは trīṇyapi とするかでなくてはならぬ。後者ならばここに訳したように理解されて両漢訳に合致し、前者なら「色も亦その地に属する」というように理解されてチベット訳に合致する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 35,
+   "pradhan_line": 5,
+   "cited_ref": "(none)",
+   "old": "paśyato rūpāṇi trīṇyapi tadbhūmikāni",
+   "new": "paśyato trīṇyapi tadbhūmikāni",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Marker on PDF p.118. Translation follows trīṇyapi (三 (眼と色と識) は共にその地に属する), matching both Chinese. Alternative given: rūpāṇyapi (MS per Pradhan's footnote 3, matches Tib).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 124,
+   "printed_page": "244",
+   "note": "3",
+   "quote": "原文の sādhāraṇa を Yaś p. 93, l. 14 によって saṃdhāraṇa と訂正して読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 38,
+   "pradhan_line": 17,
+   "cited_ref": "Yaś p. 93, l. 14",
+   "old": "nikāyasabhāgasaṃbandhasādhāraṇayoḥ",
+   "new": "nikāyasabhāgasaṃbandhasaṃdhāraṇayoḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on PDF p.122 (命根 ... 続けて保持することにおいて).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 124,
+   "printed_page": "244",
+   "note": "6",
+   "quote": "この句は両漢訳とチベット訳のデルゲ版にのみ見える。称友疏には'ityuktaṃ sūtre'の句があって、校訂者はこれを倶舎論の本文と見做している。原文にこの句が無いのは脱漏と見るべきであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 39,
+   "pradhan_line": 3,
+   "cited_ref": "(none)",
+   "old": "saumanasyādaya iti vaibhāṣikāḥ",
+   "new": "saumanasyādaya ity uktaṃ sūtre iti vaibhāṣikāḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.122 at 〔経中に説かれているからである〕 after the three quotations. Pradhan's footnote 2 (after samādhīyate) records 'Y. adds ityuktaṃ sūtre'. Exact position of the insertion is our inference from the translation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 124,
+   "printed_page": "244",
+   "note": "7",
+   "quote": "新訳「不共事於眼等根不可立為別増上用」。旧訳「是故眼耳二根於不共因中不応更立増上」。原文もチベット訳も否定文になっていない。…おそらく否定詞を有する両漢訳の文の方が正しいであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 39,
+   "pradhan_line": 5,
+   "cited_ref": "(none)",
+   "old": "pṛthagādhipatyaṃ yujyeta",
+   "new": "pṛthagādhipatyaṃ na yujyeta",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "other: Sthiramati's commentary (Sthi 262-1-6)"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.122. Translation keeps the positive sense (理に合するかも知れぬが); book thinks the negated Chinese is probably correct.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 124,
+   "printed_page": "244",
+   "note": "8",
+   "quote": "原文 cakṣuṣaścakṣūrūpo- を諸訳によって cakṣuṣo rūpo- と訂正して読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 39,
+   "pradhan_line": 9,
+   "cited_ref": "(none)",
+   "old": "cakṣuṣaścakṣūrūpopalabdhāv",
+   "new": "cakṣuṣo rūpopalabdhāv",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on PDF p.123.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 124,
+   "printed_page": "244",
+   "note": "9",
+   "quote": "原文の viṣkabhyate は Yaś (p. 97, l. 13) では viṣkambhyate とある。しかしまさしくはこの動詞は vi-√skambh でなくて vi-√stambh であるかも知れない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 39,
+   "pradhan_line": 21,
+   "cited_ref": "Yaś p. 97, l. 13",
+   "old": "kleśāśca viṣkabhyante",
+   "new": "kleśāśca viṣkambhyante",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.123. Book reports Yaś viṣkambhyate (= Pradhan fn 8) and adds that the root may rather be vi-√stambh (i.e. viṣṭabhyante).",
+   "audit": "kept"
+  }
+ ]
+}

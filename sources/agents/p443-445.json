@@ -1,0 +1,129 @@
+{
+  "chunk": "p443-445",
+  "proposals": [
+    {
+      "page": 443,
+      "pradhan": "kāmavairāgyaprahāṇyā tyajyate",
+      "proposed": "kāmavairāgyaparihāṇyā tyajyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.8b line 6 (left half) checked: the MS clearly writes kāmavairāgyaprahāṇyā, so Pradhan follows the MS.",
+        "tib": "D4090: 'dod pa la 'dod chags dang bral ba las yongs su nyams pa las 'dor ro = (kāma)vairāgya-parihāṇyā, the same yongs su nyams pa as in the preceding brahmalokavairāgyaparihāṇyā sentence.",
+        "xuanzang": "退離欲染捨: 退 = parihāṇi.",
+        "paramartha": "由退墮離欲欲界棄捨此故: 退墮 = parihāṇi.",
+        "yasomitra": "y35410 kāmadhātuvairāgyaparihāṇyā tyajyate; y35411 yadā kāmadhātuvairāgyāt parihīyate tadā śuddhakaṃ tyajyate.",
+        "pradhan_fn": "p.443 fn4: Y. kāmadhātuvairāgyaparihāṇyā.",
+        "other": "This is one of the six ways of getting and losing the hānabhāgīya first dhyāna. It mirrors the sentence before it (brahmalokavairāgyaparihāṇyā labhyate). The sense needs 'falling away from detachment'. *prahāṇi is not the word for that, and 'abandoning detachment' is not a technical notion here."
+      },
+      "ms_ref": [{"side": "8.8b", "line": 6}],
+      "witnesses": {"MS": "kāmavairāgyaprahāṇyā", "Tib": "'dod chags dang bral ba las yongs su nyams pa las", "T1558": "退離欲染捨", "T1559": "由退墮離欲欲界棄捨", "Yaś": "kāmadhātuvairāgyaparihāṇyā tyajyate (y35410)"},
+      "rationale": "The argument pairs gaining and losing: losing Brahmaloka-detachment brings the hānabhāgīya dhyāna back, and losing kāma-detachment loses it. Yaśomitra, the Tibetan and both Chinese translations all read 'falling away' (parihāṇi). The MS's pra- for pari- is a scribal slip that Pradhan kept."
+    },
+    {
+      "page": 443,
+      "pradhan": "indriyasaṃcārato'pi śaikṣaśaikṣam",
+      "proposed": "indriyasaṃcārato'pi śaikṣāśaikṣam",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.8b line 7 (end) and line 8 (start) checked: śaikṣāśai|kṣam, with the long ā.",
+        "tib": "dbang po 'pho ba las kyang slob pa dang mi slob pa 'thob bo = śaikṣa and aśaikṣa.",
+        "xuanzang": "於練根時得學無學",
+        "paramartha": "若由修練根道，或得有學、或得無學",
+        "yasomitra": "y35417 indriyasaṃcārato 'pi śaikṣāśaikṣam iti; y35418-19 explain both (śaikṣa for the dṛṣṭiprāpta, aśaikṣa for the akopya).",
+        "pradhan_fn": "none",
+        "other": "śaikṣaśaikṣam is not a meaningful compound. The dvandva is śaikṣa + aśaikṣa."
+      },
+      "ms_ref": [{"side": "8.8b", "line": 7}, {"side": "8.8b", "line": 8}],
+      "witnesses": {"MS": "śaikṣāśaikṣam", "Tib": "slob pa dang mi slob pa", "T1558": "學無學", "T1559": "有學…無學", "Yaś": "śaikṣāśaikṣam (y35417)"},
+      "rationale": "The faculty-transfer gives both the śaikṣa and the aśaikṣa path, so the compound must be śaikṣāśaikṣam. The MS, Yaśomitra and all the translations agree. This may only be a slip of our OCR of Pradhan, but as it stands the base text is wrong."
+    },
+    {
+      "page": 444,
+      "pradhan": "yathā cānāsravādanantaramuktaṃ, veditavyam / tathā śuddhāt 'kliṣṭaṃ cāpi svabhūmikam //15//",
+      "proposed": "yathā cānāsravādanantaramuktaṃ veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam //15// (kārikā 15cd = veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam)",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.9b line 3 checked: …anantaram uktaṃ veditavyaṃ | tathā śuddhāt kliṣṭaṃ cāpi svabhūmikaṃ | svabhūmikaṃ kliṣṭam adhikaṃ… The text is the same as Pradhan's. The MS punctuates after veditavyaṃ, but its daṇḍas also mark pāda breaks, so that does not decide the question.",
+        "tib": "D4090 verse: dag pa las de bzhin / rig par bya la / rang gi sa pa'i nyon mongs kyang // The verse contains rig par bya (= veditavyam) as well as de bzhin (= tathā).",
+        "xuanzang": "Verse (as in T1563): 淨次生亦然，兼生自地染. The verse does not render veditavyam, which is normal for 'should be known'.",
+        "paramartha": "Verse: 從淨生亦爾，長染污自地. Does not render veditavyam.",
+        "yasomitra": "y35471 quotes tathā śuddhāt kliṣṭaṃ vāpi svabhūmikaṃ. That is a partial citation and does not show where the pāda begins.",
+        "pradhan_fn": "none",
+        "other": "Metre: 15ab (tṛtīyād yāvad ūrdhvādho / 'nāsravānantaraṃ śubham) is a regular śloka half. As Pradhan divides it, 15cd 'tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam' has only 12 syllables. With veditavyaṃ it becomes two correct pathyā pādas: veditavyaṃ tathā śuddhāt (5-7 ⏑––) / kliṣṭaṃ cāpi svabhūmikam (5-7 ⏑–⏑). Pradhan's bhāṣya 'yathā…uktaṃ, veditavyam' also lacks the correlative tathā, which only the kārikā supplies."
+      },
+      "ms_ref": [{"side": "8.9b", "line": 3}],
+      "witnesses": {"MS": "anantaram uktaṃ veditavyaṃ | tathā śuddhāt kliṣṭaṃ cāpi svabhūmikaṃ", "Tib": "dag pa las de bzhin / rig par bya la / rang gi sa pa'i nyon mongs kyang", "T1559": "從淨生亦爾，長染污自地", "Yaś": "tathā śuddhāt kliṣṭaṃ vāpi svabhūmikaṃ (y35471)"},
+      "rationale": "Pradhan's kārikā 15cd falls four syllables short, and his bhāṣya has 'yathā … veditavyam' with no correlative. Taking veditavyaṃ into the kārikā gives a perfect śloka half: veditavyaṃ tathā śuddhāt / kliṣṭaṃ cāpi svabhūmikam. The bhāṣya then reads 'yathā cānāsravād anantaram uktam', and the Tibetan verse has rig par bya in it. The words stay the same. Only the kārikā/bhāṣya boundary and the daṇḍa after veditavyam change."
+    },
+    {
+      "page": 444,
+      "pradhan": "evaṃ cādharaśuddhakam",
+      "proposed": "ekaṃ cādharaśuddhakam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.9b line 4 (end) and line 5 (start) checked: the MS writes evaṃ cā|dharaśuddhakaṃ. The akṣara after e is va with anusvāra, not ka.",
+        "tib": "All three Tibetan witnesses: 'og ma'i sa pa'i dag pa gcig (D4091) / 'og ma'i dag cig kyang (D4090) / 'og ma'i dag gcig kyang (D4095). gcig = ekam.",
+        "xuanzang": "Verse 并下一地淨. Prose: 并生次下一地淨定 … 故有從染生次下淨 ('one, the next lower stage').",
+        "paramartha": "Verse: 一下地淨.",
+        "yasomitra": "y35472: kliṣṭāt svaṃ śuddhakaṃ kliṣṭam ity evaṃ. This is probably 'thus' after the citation, not a citation of pāda b, so it is ambiguous. Pāda b itself is not commented.",
+        "pradhan_fn": "p.444 fn4 'G. evaṃ'. In the base text, footnote marker 4 sits at saṃcarati, but fn5 (Ms. saṃcaranti) belongs there, so marker 4 seems to belong earlier, plausibly at this word. A note 'G. evaṃ' makes most sense if Pradhan printed something else here, for example ekaṃ. Check the printed page. If Pradhan has ekaṃ, this is only a slip in our transcription.",
+        "other": "Doctrine: after a defiled attainment there arise the pure and defiled of its own stage, and the pure attainment of one stage only, the next lower one. Kārikā 16 otherwise lists exact counts. evaṃ ('likewise') adds nothing and leaves the range of lower stages unstated. Ka and va are easily confused."
+      },
+      "ms_ref": [{"side": "8.9b", "line": 4}, {"side": "8.9b", "line": 5}],
+      "witnesses": {"MS": "evaṃ cādharaśuddhakaṃ", "Tib": "'og ma'i (sa pa'i) dag pa gcig", "T1558": "并下一地淨", "T1559": "一下地淨", "Yaś": "not commented (y35472 '…kliṣṭam ity evaṃ' ambiguous)"},
+      "rationale": "The Tibetan and both Chinese translations independently read 'one lower (stage's) pure attainment'. This states the real restriction, that only the immediately lower stage is meant. The MS evaṃ is an easy ka/va confusion and leaves the rule incomplete. Read ekaṃ cādharaśuddhakam."
+    },
+    {
+      "page": 444,
+      "pradhan": "pūrvāvidhāt / pūrvaṃ hi sa evaṃkāmo",
+      "proposed": "pūrvāvedhāt / pūrvaṃ hi sa evaṃkāmo",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.9b line 7 (right part) checked: pūrvāvedhāt. The e-mātrā is written as a stroke before ve, which the OCR read as 'vai'. There is no i-mātrā.",
+        "tib": "sngon 'phangs pa'i phyir / sngon 'phangs pa las = pūrva-āvedha/ākṣepa ('earlier projection').",
+        "xuanzang": "先願力故 (as in T1563) / 先願勢力",
+        "paramartha": "由前引心力: 引 = āvedha/ākṣepa.",
+        "yasomitra": "Not commented here. Elsewhere the Vyākhyā has the bhāṣya term: y16474 pūrvāvedhāt pūrvākṣepāt; y27072 pūrvāvedhād iti. pūrvākṣepāt.",
+        "pradhan_fn": "none",
+        "other": "pūrvāvedha ('former impetus') is the established Kośa term, as in the parallels quoted. *pūrvāvidh- is not a word that fits here."
+      },
+      "ms_ref": [{"side": "8.9b", "line": 7}],
+      "witnesses": {"MS": "pūrvāvedhāt", "Tib": "sngon 'phangs pa'i phyir", "T1558": "先願力", "T1559": "由前引心力", "Yaś": "pūrvāvedhāt pūrvākṣepāt (y16474, elsewhere)"},
+      "rationale": "The answer to 'how does he pass to the lower pure attainment without deciding?' is 'because of the earlier impetus' (pūrvāvedha). The Tibetan 'phangs pa and Paramārtha's 引 render exactly this term, and the MS reads pūrvāvedhāt. Pradhan's pūrvāvidhāt is a misreading or misprint."
+    },
+    {
+      "page": 445,
+      "pradhan": "hānisthitibhāgīye",
+      "proposed": "hānasthitibhāgīye",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.10a line 7 (right half) checked: dve utpadyete hāṇasthiti… The MS has hāṇa (= hāna), not hāni.",
+        "tib": "nyams pa dang gnas pa'i cha dang mthun pa dag go. Does not distinguish hāna from hāni.",
+        "xuanzang": "謂順退住. No help on the form.",
+        "paramartha": "謂退墮分及安住分. No help on the form.",
+        "yasomitra": "y35492 hānasthitibhāgīye iti (pratīka).",
+        "pradhan_fn": "p.445 footnotes record Ms. hāṇa- for hāna- at several places nearby. None is recorded here.",
+        "other": "The term throughout is hānabhāgīya (kārikā hānabhāga-, bhāṣya hānabhāgīyaṃ hānabhāk). The dvandva should be built on the same member, hāna-."
+      },
+      "ms_ref": [{"side": "8.10a", "line": 7}],
+      "witnesses": {"MS": "hāṇasthiti(bhāgīye)", "Tib": "nyams pa dang gnas pa'i cha dang mthun pa", "T1558": "順退住", "Yaś": "hānasthitibhāgīye (y35492)"},
+      "rationale": "Yaśomitra's pratīka and the MS both read hānasthitibhāgīye, which matches the term hānabhāgīya used everywhere else. hāni- is either a misprint in Pradhan or a slip in our transcription."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 443, "base": "atadvān labhata itye-vānuvartate", "probably": "atadvān labhata ity evānuvartate"},
+    {"page": 444, "base": "cārupyān samāpadyante", "probably": "cārūpyān samāpadyante"},
+    {"page": 444, "base": "tasyādharāśrayālambana-tvāditi", "probably": "tasyādharāśrayālambanatvād iti"},
+    {"page": 444, "base": "tathā śuddhāt 'kliṣṭaṃ", "probably": "tathā śuddhāt kliṣṭaṃ (stray mark)"},
+    {"page": 445, "base": "na ca sarva-smācchuddhakādanāśravaṃ", "probably": "na ca sarvasmācchuddhakādanāsravaṃ"},
+    {"page": 445, "base": "hāna bhāgādyanantaram", "probably": "hānabhāgādyanantaram"},
+    {"page": 445, "base": "kathaṃ vyutkrāntaka samāpattirutpadyate", "probably": "kathaṃ vyutkrāntakasamāpattirutpadyate"}
+  ],
+  "notes": "MS sides 8.8b, 8.9a, 8.9b and 8.10a are legible. The OCR loops on 8.9a l.10 and 8.10a l.2, but the images read well. Checked and not proposed: (1) 'upariṣṭād brahmaloka utpadyamāno labhate'. The MS has 'na labhate' (Pradhan fn6), which is wrong, and Y. has upapadyamāno, which is merely different. (2) 'kleśotpīḍito hy adharam api samāpattiṃ śuddhakaṃ bahu manyate'. The MS (8.9b l.5) has exactly this, including samāpattiṃ, despite the awkward gender mismatch with adharam/śuddhakaṃ. The Tibetan ''og ma'i snyoms par 'jug pa'i dag pa pa' might point to adharam api samāpattiśuddhakaṃ, but the evidence is too weak to propose. (3) 'śubhagrahaṇena śuddham anāsravaṃ ca gṛhyate kuśalatvāt'. The MS (8.9a l.10) seems to read 'śuddham anāsravaṃ ca kuśalatvāt' without gṛhyate. Tibetan bzung ste supports gṛhyate. Pradhan's text is acceptable. (4) Paramārtha says bhavāgra lacks the 決擇分, against the Sanskrit, Tibetan and Xuanzang (viśeṣabhāgīya). This is a translation divergence, not a reason to emend. (5) For the evaṃ/ekaṃ proposal, check Pradhan's printed page. fn4 'G. evaṃ' suggests Pradhan may already print ekaṃ, and the footnote markers on p.444 are misnumbered in our transcription."
+}

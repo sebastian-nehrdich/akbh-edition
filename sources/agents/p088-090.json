@@ -1,0 +1,149 @@
+{
+  "chunk": "p088-090",
+  "proposals": [
+    {
+      "page": 88,
+      "pradhan": "'nutpannasyāsravasya na hetuḥ",
+      "proposed": "'nutpannasyānāsravasya na hetuḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 2.43b line 3 (right half): ...syādutpanno 'nāśravo nutpannasyānāśravasya na hetuḥ, with -syānāśravasya clearly written.",
+        "tib": "zag pa med pa skyes pa zag pa med pa ma skyes pa'i rgyu ma yin pa yod dam: an arisen pure dharma that is not the cause of an unarisen pure dharma.",
+        "xuanzang": "已生諸無漏法非未生位無漏法因 (non-outflow dharmas on both sides).",
+        "paramartha": "無流已生，可得非未生無流因不 (non-outflow on both sides).",
+        "yasomitra": "y10635: duḥkhe dharmajñānam anāsravam utpannam anutpattidharmāṇām anāsravāṇāṃ duḥkhe dharmajñānakṣāntīnāṃ na hetuḥ.",
+        "pradhan_fn": "fn. 4 'MS. ...śravasya' records only the ś spelling.",
+        "other": "The section is about sabhāgahetu among pure (anāsrava) dharmas. Its example, dharmajñāna and dharmajñānakṣānti, is pure on both sides. A pure dharma could never be the sabhāgahetu of an impure (sāsrava) one, so the question as printed makes no sense."
+      },
+      "ms_ref": [{"side": "2.43b", "line": 3}],
+      "witnesses": {"MS": "nutpannasyānāśravasya", "Tib": "zag pa med pa ma skyes pa'i", "T1558": "未生位無漏法", "T1559": "未生無流", "Yaś": "anutpattidharmāṇām anāsravāṇāṃ"},
+      "rationale": "Pradhan's 'nutpannasyāsravasya has lost an -anā-. Every witness has 'of the unarisen pure (dharma)': the MS, both Chinese versions, the Tibetan and Yaśomitra's gloss. The doctrine also rules out a pure dharma as the homogeneous cause of an impure one, so the question would be pointless as printed. (This could be a slip of our transcription, but the base reading is wrong either way.)"
+    },
+    {
+      "page": 88,
+      "pradhan": "ekenāpi hi vinā sarveṇa na saṃprayujyanta",
+      "proposed": "ekenāpi hi vinā sarve na saṃprayujyanta",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 2.44a line 6 (start): ekenāpi hi vinā sarveṇa na saṃprayujyanta. The MS has sarveṇa, as Pradhan prints.",
+        "tib": "gcig med na yang thams cad mtshungs par mi ldan pas: 'even if one is missing, all are not conjoined'. thams cad is the subject (sarve).",
+        "xuanzang": "其中闕一皆不相應: 皆 = all (as subject).",
+        "paramartha": "於中若離一則一切不相應: 一切 is the subject.",
+        "yasomitra": "y10711-12: ata evāha. ekenāpi hi vinā na sarve saṃprayujyanta iti (a pratīka).",
+        "pradhan_fn": "fn. 19: Y. sarve.",
+        "other": "saṃprayujyanta needs a plural subject, the cittacaittas, all of which are 'not conjoined'. With sarveṇa ('without one, with/by all'?) the construction has no subject. The MS reading sarveṇa na is easily explained as sarve na with the na doubled and then retroflexed."
+      },
+      "ms_ref": [{"side": "2.44a", "line": 6}],
+      "witnesses": {"MS": "vinā sarveṇa na saṃprayujyanta", "Tib": "gcig med na yang thams cad mtshungs par mi ldan", "T1558": "闕一皆不相應", "T1559": "離一則一切不相應", "Yaś": "ekenāpi hi vinā na sarve saṃprayujyanta"},
+      "rationale": "Yaśomitra's pratīka and all three translations have the nominative 'all', the subject of saṃprayujyante: if even one of the five samatās is missing, none of them are conjoined. The MS sarveṇa na is best taken as a corruption of sarve na (dittography of na). Pradhan kept the MS word order without the ending. Yaśomitra's order, vinā na sarve, is equally possible."
+    },
+    {
+      "page": 90,
+      "pradhan": "pratyayastajjātyādayaśca",
+      "proposed": "prāptayastajjātyādayaśca",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 2.45a line 10 (start): ...ekaphalaḥ prāptayastajjātyādayaśca / dviskandhaka..., with prāptayas clearly written.",
+        "tib": "thob pa rnams dang de dag gi skye ba la sogs pa'o: 'the prāptis and their birth etc.'",
+        "xuanzang": "謂有記得及彼生等 (得 = prāpti).",
+        "paramartha": "謂至得生等 (至得 = prāpti).",
+        "yasomitra": "y10846-10853: iha prāptayo vṛkṣaprapāṭikāvac cittādibhyaḥ pṛthag avasthitāḥ ... yatra skandhe prāptayaḥ tatraiva ca tajjātyādaya ity ekaskandhakaḥ.",
+        "pradhan_fn": "none",
+        "other": "Parallel in the next sentences: rūpadhātau ... prāptir asaṃjñisamāpattiś ca; ārūpyadhātau ... prāptir nirodhasamāpattiś ca. A one-skandha vipākahetu has to be a viprayukta in the saṃskāraskandha, such as prāpti. 'pratyaya' makes no sense here."
+      },
+      "ms_ref": [{"side": "2.45a", "line": 10}],
+      "witnesses": {"MS": "prāptayastajjātyādayaśca", "Tib": "thob pa rnams dang de dag gi skye ba la sogs pa", "T1558": "有記得及彼生等", "T1559": "至得生等", "Yaś": "prāptayaḥ ... tajjātyādayaḥ"},
+      "rationale": "The example of a one-skandha retributive cause in kāmadhātu is the prāptis with their characteristics. The MS, Yaśomitra, the Tibetan and both Chinese versions agree, and the parallels for rūpa- and ārūpyadhātu have prāpti. Pradhan's pratyayas is a misreading or misprint (it may also be a slip of our transcription)."
+    },
+    {
+      "page": 90,
+      "pradhan": "vipāko vipacyate jīvitendriyam",
+      "proposed": "vipāko vipacyate/ yasya jīvitendriyam",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 2.45b lines 4-5: ...dharmāyatanaṃ / vipāko vipa[cyate] (end of row 3), then row 4 L: ...[pa]cyate / yasya jīvitendriyaṃ yasya manaāyatanaṃ tasya dve. yasya is clearly written before jīvitendriyaṃ.",
+        "tib": "gang gi srog gi dbang po yin pa'o: 'that of which [the retribution] is the life faculty' = yasya jīvitendriyam.",
+        "xuanzang": "謂感法處，即命根等 (paraphrase, no help on the relative).",
+        "paramartha": "謂壽命為果報 (paraphrase).",
+        "yasomitra": "y10884-85: asti karmeti vistaraḥ. yasya jīvitendriyaṃ vipākaḥ. Saṅghabhadra's version cited by Yaś., y10960-61: asti karma yasya dharmāyatanam eva vipāko vipacyate. yasya jīvitendriyam.",
+        "pradhan_fn": "none",
+        "other": "Parallel construction in the following sentences: yasya manaāyatanaṃ tasya dve ...; yasya kāyāyatanaṃ tasya trīṇi ...; yasya cakṣurāyatanaṃ tasya catvāri."
+      },
+      "ms_ref": [{"side": "2.45b", "line": 4}, {"side": "2.45b", "line": 5}],
+      "witnesses": {"MS": "vipacyate / yasya jīvitendriyaṃ", "Tib": "gang gi srog gi dbang po yin pa'o", "Yaś": "yasya jīvitendriyaṃ vipākaḥ"},
+      "rationale": "The MS, the Tibetan and Yaśomitra's pratīka all have yasya: 'there is karma whose only retribution is the dharmāyatana, namely the karma whose [retribution] is the life faculty.' The same relative construction runs through the whole list. Pradhan's bare jīvitendriyam (as an apposition) drops a word that all the witnesses have and that the series of yasya ... tasya sentences presupposes."
+    },
+    {
+      "page": 90,
+      "pradhan": "evaṃ yasya spraṣṭavyāyatanaṃ yasya kāyāyatanaṃ tasya trīṇi",
+      "proposed": "evaṃ yasya spraṣṭavyāyatanam/ yasya kāyāyatanaṃ tasya trīṇi",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 2.45b line 6: evaṃ yasya spraṣṭavyāyatanaṃ yasya kāyāyatanaṃ / tasya trīṇi kāyaspraṣṭavya... The MS has no daṇḍa between the two clauses, so it gives no help on punctuation.",
+        "tib": "gang gi reg bya'i skye mched yin pa yang de dang 'dra'o/ gang gi lus kyi skye mched yin pa de'i ni gsum ste: two separate sentences ('the same holds for touch. For body, three').",
+        "xuanzang": "若感觸處應知亦爾。若感身處，定感三處: two separate sentences.",
+        "paramartha": "covers only the body clause.",
+        "yasomitra": "y10892-95: evaṃ yasya spraṣṭavyāyatanam iti. tasya spraṣṭavyasya ... dve āyatane tasya vipacyete. yasya kāyāyatanaṃ tasya tṛīṇi. He takes them as separate statements: touch gives two, body three.",
+        "pradhan_fn": "none",
+        "other": "evam refers back to the manas case (two āyatanas). Run together, the touch clause seems to belong with tasya trīṇi."
+      },
+      "ms_ref": [{"side": "2.45b", "line": 6}],
+      "witnesses": {"MS": "evaṃ yasya spraṣṭavyāyatanaṃ yasya kāyāyatanaṃ / tasya trīṇi", "Tib": "gang gi reg bya'i skye mched yin pa yang de dang 'dra'o/", "T1558": "若感觸處應知亦爾。", "Yaś": "evaṃ yasya spraṣṭavyāyatanam iti ... dve āyatane"},
+      "rationale": "'evaṃ yasya spraṣṭavyāyatanam' is a complete sentence: like manas, the tangible has two āyatanas as retribution (spraṣṭavya and dharma). 'yasya kāyāyatanaṃ tasya trīṇi ...' starts a new case. Without a stop the reader takes the touch clause with tasya trīṇi, which Yaśomitra, the Tibetan and Xuanzang explicitly rule out."
+    },
+    {
+      "page": 90,
+      "pradhan": "nanu viparyayāt",
+      "proposed": "na tu viparyayāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 2.46a line 2 (start): ...bahukṣaṇi|ko na tu viparyayāt / na ca karmaṇā..., with na tu clearly written.",
+        "tib": "skad cig ma du ma pa ni yin gyi bzlog pa ni ma yin no: '...but not the reverse'.",
+        "xuanzang": "無多念業一念異熟: the reverse is denied.",
+        "paramartha": "not separately rendered here.",
+        "yasomitra": "y10992-93: na tu viparyayād iti. bahukṣaṇikasya karmaṇa ekakṣaṇikaḥ.",
+        "pradhan_fn": "none",
+        "other": "Same pattern as the sentence just before: ekādhvikasya ... traidhvikaḥ ... na tu dvaidhvikasyāpy ekādhvikaḥ."
+      },
+      "ms_ref": [{"side": "2.46a", "line": 2}],
+      "witnesses": {"MS": "na tu viparyayāt", "Tib": "bzlog pa ni ma yin no", "T1558": "無多念業一念異熟", "Yaś": "na tu viparyayād iti"},
+      "rationale": "The sense is 'a one-moment act can have a many-moment retribution, but not the reverse'. That needs the adversative negation na tu, which the MS, Yaśomitra's pratīka and the Tibetan all have. Pradhan's nanu ('surely?') turns the denial into a rhetorical question and spoils the parallel with the preceding na tu dvaidhvikasya."
+    },
+    {
+      "page": 90,
+      "pradhan": "ekamekakṣaṇikasya bahukṣaṇiko",
+      "proposed": "evamekakṣaṇikasya bahukṣaṇiko",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image, 2.46a line 1 (right half): ...phalamiti / ekamekakṣaṇikasya bahukṣaṇi-. The MS reads ekam, as Pradhan prints.",
+        "tib": "de bzhin du skad cig ma gcig pa'i skad cig ma du ma pa ni yin: de bzhin du = evam.",
+        "xuanzang": "有一念業多念異熟...此中所以如上應知 (refers back to the preceding case).",
+        "paramartha": "如此一剎那業，多剎那果報: 如此 = evam.",
+        "yasomitra": "not commented on the first word. y10993-94 takes the clause as continuing the previous one (mā bhūd atinyūnaṃ hetoḥ phalam iti vartate).",
+        "pradhan_fn": "none",
+        "other": "ekam stands without construction. The sentence is modelled on the preceding one (ekādhvikasya ... traidhvikaḥ), so 'evam' is what one expects. In Nepalese scripts v and k are easily confused."
+      },
+      "ms_ref": [{"side": "2.46a", "line": 1}],
+      "witnesses": {"MS": "ekamekakṣaṇikasya", "Tib": "de bzhin du skad cig ma gcig pa'i", "T1558": "此中所以如上應知", "T1559": "如此一剎那業"},
+      "rationale": "Nothing in the sentence construes the neuter ekam. The Tibetan de bzhin du and Paramārtha's 如此 both point to evam ('in the same way, a one-moment act has a many-moment retribution, not the reverse'), carrying over the rule just stated for the three times. The MS has ekam, so this is a conjecture supported by the translations."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 88, "base": "catustrīdvekeṣāṃ", "probably": "catustridvyekeṣāṃ (MS 2.43a l.10 catustridveke-; Y. catustridvyekeṣāṃ)"},
+    {"page": 88, "base": "dharmajñānasya' yasmānna", "probably": "dharmajñānasya/ yasmānna (stray mark)"},
+    {"page": 88, "base": "tadyathottaraphalaparihīṇasyāvara phalasaṃmukhībhāve 'duḥkhe", "probably": "tadyathottaraphalaparihīṇasyāvaraphalasaṃmukhībhāve duḥkhe"},
+    {"page": 88, "base": "bhinnakālasantānajānāma pyanyonya", "probably": "bhinnakālasantānajānāmapyanyonya"},
+    {"page": 88, "base": "sahasārthikā nyonyabalamārgaprayāṇavat", "probably": "sahasārthikānyonyabalamārgaprayāṇavat"},
+    {"page": 88, "base": "samānānnapānā diparibhoga", "probably": "samānānnapānādiparibhoga"},
+    {"page": 89, "base": "pūti-bī-javat", "probably": "pūtibījavat"},
+    {"page": 89, "base": "katame /1", "probably": "katame / (footnote digit)"}
+  ],
+  "notes": "The MS (2.43a-2.46a) is legible throughout this stretch. Places considered and rejected: (1) p.88 'tadyathā śāliryavādīnāṃ': the MS (2.43b l.3) also has śālir yavādīnām, which is defensible ('as rice [is no cause] of barley etc.'), although the Tibetan reads a dvandva. (2) p.88 'kāmāvacaracaturdhyānaphalam': Y. has kāmāvacaraṃ, but the MS (2.43a l.11) has the compound with no anusvāra. (3) p.88 Y. adds snānaśayana in 'samānānnapānādi'. The Tibetan and Xuanzang have only food, so I left it alone. (4) p.89 'aprahīṇahetumetat': Y. has aprahīṇaṃ hetum. The MS (2.44b l.6-7) seems to have no anusvāra, and the meaning is the same either way. (5) p.89 Prakaraṇa quotation 'yāvanna satkāyadṛṣṭeḥ teṣāṃ ca dharmāṇāṃ jātiṃ ... sthāpayitvā': the MS agrees. Xuanzang (除未來有身見及彼相應法生老住無常) and the Tibetan ('jig tshogs la lta ba dang chos de dag gi ... ma gtogs pa) suggest an excluded satkāyadṛṣṭi in the accusative, so the passage may be abridged or corrupt. The witnesses do not settle it. (6) p.90 MS 'mā bhūd iti nyūnahetoḥ' (fn. 2): Pradhan's atinyūnaṃ hetoḥ is supported by Y. y10994. Alignment caveat: the T1558 lines for s3219/s3220 are shifted by one sentence."
+}

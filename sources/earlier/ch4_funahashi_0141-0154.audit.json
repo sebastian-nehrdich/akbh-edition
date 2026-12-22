@@ -1,0 +1,129 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  141,
+  154
+ ],
+ "pages_read": [
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 145,
+   "printed_page": "129",
+   "note": "text",
+   "quote": "先ず別解脱律儀は差別を立てないでいえば、このように名づけられる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 207,
+   "pradhan_line": 13,
+   "cited_ref": "梵文二〇七頁六行 (section start)",
+   "old": "evaṃ tāvadaviśeṣeṇa",
+   "new": "evaṃ tāvad aviśeṣeṇa",
+   "already": true,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "No note. The translation 差別を立てないで presupposes aviśeṣeṇa (also the Vyākhyā lemma translated on p.146), against Pradhan's print evaṃ tāvadviśeṣeṇa (एवं तावद्विशेषेण). Our transcription already reads tāvadaviśeṣeṇa.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 147,
+   "printed_page": "131",
+   "note": "3",
+   "quote": "(3)「も (api)」は梵文『倶舎論』に欠けているが、チベット訳『倶舎論』にはある。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 207,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "karmapatha ityucyate",
+   "new": "karmapatha ity apy ucyate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Note attached to the Vyākhyā lemma 業道であるとも説かれるとは (karmapatha ity apy ucyate). Funahashi observes that the Sanskrit AKBh lacks api while the Tibetan AKBh has it; his own AKBh translation (p.145 業道であると説かれる) does not add it. Pradhan fn. 4: Y. adds api.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "135",
+   "note": "1",
+   "quote": "註(1)(2) 括弧の中は梵文になくて、『称友疏』から補ったもの。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 208,
+   "pradhan_line": 18,
+   "cited_ref": "梵文二〇八頁一三行 (section start)",
+   "old": "anāgamyānantaryamārgeṣvanāsravaḥ",
+   "new": "anāgamyānantaryamārgeṣv anāsravaḥ saṃvaraḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 第二〔句〕は、未至〔地〕の無間道における無漏〔律儀〕である: 〔律儀〕 supplied in brackets from the Vyākhyā, noted as absent in the Sanskrit. Pradhan fn. 4: Y. adds saṃvaraḥ. Supplied only in brackets, not emended.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "135",
+   "note": "2",
+   "quote": "註(1)(2) 括弧の中は梵文になくて、『称友疏』から補ったもの。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 208,
+   "pradhan_line": 18,
+   "cited_ref": "梵文二〇八頁一三行 (section start)",
+   "old": "anāgamyānantaryamārgeṣu sāsravaḥ",
+   "new": "anāgamyānantaryamārgeṣu sāsravaḥ saṃvaraḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 第三〔句〕は、未至〔地〕の無間道における有漏〔律儀〕である: 〔律儀〕 supplied in brackets from the Vyākhyā. Pradhan fn. 5: Y. adds saṃvaraḥ. Supplied only in brackets.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 154,
+   "printed_page": "138",
+   "note": "1",
+   "quote": "(1)「念と正知とを自性とする」は梵文『倶舎論』には欠けているが、チベット訳『倶舎論』〔北京版には一部欠損あり、デルゲ版は完全〕にはある。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 209,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "indriyasaṃvaro'pi / idaṃ",
+   "new": "indriyasaṃvaro'pi smṛtisaṃprajñānasvabhāvaḥ / idaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on p.154 in the Vyākhyā lemma 根律儀も亦念と正知を自性とする; note text printed on p.155. Funahashi states the AKBh Sanskrit lacks the repetition after indriyasaṃvaro 'pi, which Tib (Derge complete, Peking partly defective) has. His AKBh translation keeps it bracketed: 根律儀も亦〔同様である〕. Exact Sanskrit form of the supplement is our reconstruction after manaḥsaṃvaro'pi smṛtisaṃprajñānasvabhāva.",
+   "audit": "kept"
+  }
+ ]
+}

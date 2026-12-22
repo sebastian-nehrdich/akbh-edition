@@ -1,0 +1,41 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  36,
+  42
+ ],
+ "pages_read": [
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "notes_seen": 6,
+ "items": [
+  {
+   "jp_page": 41,
+   "printed_page": "19",
+   "note": "1",
+   "quote": "註(1) yatha は西蔵訳と AKVy に従って yada に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 328,
+   "pradhan_line": 20,
+   "cited_ref": "AKBh, 328, 20 (section heading of 世親釈 (2) 特に苦について)",
+   "old": "yathā vedanaikadeśo",
+   "new": "yadā vedanaikadeśo",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note anchored in the translation 苦を自性とするのは受の一部分[だけ]であるのに(1) (PDF p.37). The book prints 'yatha' / 'yada' without macrons; Pradhan has yathā. Audit: re-read from image; place verified at Pradhan 328 line 20 (yathā vedanaikadeśo duḥkhasvabhāvaḥ, our text carries a dagger after svabhāvaḥ). Range note: printed pp. 20-21 are missing from the scan (PDF 41 = p. 19, PDF 42 = p. 22); notes (2)-(9) of section (2) are not in this range. Notes (1)-(5) on PDF 37 (法宣, AKBh 5,16, SĀ 417/308 sources, ekaśeṣa explanation of ārya-satye) contain no reading of the AKBh text; note (3) concerns the Chinese/Tibetan translations' delimitation of the quotation, not Pradhan.",
+   "audit": "kept"
+  }
+ ]
+}

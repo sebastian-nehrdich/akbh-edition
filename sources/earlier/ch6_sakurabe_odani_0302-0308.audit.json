@@ -1,0 +1,17 @@
+{"tag": "ch6_sakurabe_odani", "pages": [302, 308], "pages_read": [302, 303, 304, 305, 306, 307, 308], "notes_seen": 12,
+ "items": [
+  {"jp_page": 303, "printed_page": "283", "note": "1",
+   "quote": "catuḥṣaṣṭāny aṣṭau śatāni は catuḥṣaṣṭyāny aṣṭau śatāni か。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 364, "pradhan_line": 5, "cited_ref": "none in the note; marker (1) after 八百六十四 in the 世親釈 translation on PDF p. 299 (printed 279)",
+   "old": "catuḥṣaṣṭānyaṣṭau śatāni", "new": "catuḥṣaṣṭyānyaṣṭau śatāni", "already": false,
+   "evidence": ["conjecture"], "stance": "suggests",
+   "comment": "Note printed on PDF p. 303 at the end of section (4) 不還; marker verified on PDF p. 299 in the 世親釈 (五十四のものが十六で八百六十四(1)). Notes 2-8 on the same page: n.2 is a bare reference (AKBh, 360, 6); n.3 and n.4 only report AKBh/AKVy differences (bhūmi-bhedāc vs bhūmi-bhedāś; dvānavatāni vs dvānavatīni) and the AKBh reading quoted agrees with ours; n.5-n.7 correct the Vyākhyā; n.8 is a reference to AKVy. Not recorded.",
+   "audit": "corrected"},
+  {"jp_page": 305, "printed_page": "285", "note": "1",
+   "quote": "bhavanti は Shastri 本に従い bhavati に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 364, "pradhan_line": 10, "cited_ref": "世親釈 (AKBh, 364, 9; Pek, 30, a, 6; 玄奘, 126, b, 17; 真諦, 277, c, 26); marker after 阿羅漢向）である on PDF p. 303",
+   "old": "arhattvapratipannako bhavanti", "new": "arhattvapratipannako bhavati", "already": false,
+   "evidence": ["Shastri"], "stance": "emends",
+   "comment": "Note printed on PDF p. 305. Note 2 cites 法宣 only; notes 3 (tasmāt-tataḥ -> tasmāt tataḥ) and 4 (sarvām -> sarvān, marker in the 称友疏 on PDF p. 304) correct the Vyākhyā (Wogihara); our AKBh already reads sarvān at 364.15. Pages 306-308 carry no notes (markers (1) on p. 307 and (2) on p. 308 belong to the 称友疏 section, notes printed later).",
+   "audit": "kept"}
+ ]}

@@ -1,0 +1,73 @@
+{
+  "chunk": "p316-318",
+  "proposals": [
+    {
+      "page": 317,
+      "pradhan": "adhobhūmikāḥ kathamityāha",
+      "proposed": "athordhvabhūmikāḥ kathamityāha",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.29a line 4 (row 4 L, end of the half-line), looked at: after 'saṃtiṣṭhate /' the MS clearly writes athordhvabhūmikāḥ (thā-o + rdhva with repha, then bhūmikāḥ); line 5 continues 'katham ityāha'. OCR also gives a tho rdhvaṃ bhū mi kāḥ.",
+        "tib": "D4090 252a-29 'yang sa gong ma pa rnams ji lta bur zhe na' (D4091 'yang gong ma pa rnams', D4095 'yang sa gong ma rnams'): yang = atha, sa gong ma pa = ūrdhvabhūmika. No witness has 'lower'.",
+        "xuanzang": "欲界既爾，上地云何？ ('upper stages')",
+        "paramartha": "若爾，上地惑云何判？ ('upper stages')",
+        "yasomitra": "not commented as pratīka; y26302 'tatrāpy ūrdhvabhūmiṣu' glosses the answer in terms of the upper stages.",
+        "pradhan_fn": "none",
+        "other": "The preceding verses treated the kāmadhātu anuśayas (kāmajāḥ); the answer kārikā is 'svaiḥ svair yathābhūmy ūrdhvabhūmikāḥ' and the bhāṣya 'svaiḥ svair indriyair ūrdhvabhūmikā anuśayāḥ'. The question must ask about the upper-stage ones; 'adhobhūmikāḥ' contradicts the answer. Saṅghabhadra 上地云何 identical."
+      },
+      "ms_ref": [{"side": "5.29a", "line": 4}],
+      "witnesses": {"MS": "athordhvabhūmikāḥ", "Tib": "yang sa gong ma pa rnams ji lta bur", "T1558": "上地云何", "T1559": "上地惑云何判", "Yaś": "tatrāpy ūrdhvabhūmiṣu (gloss on the answer)"},
+      "rationale": "The question introduces kārikā 56cd on the upper-stage (ūrdhvabhūmika) anuśayas, after the kāmadhātu ones have been dealt with; 'adhobhūmikāḥ' makes question and answer disagree. The MS reads athordhvabhūmikāḥ, and the Tibetan (yang sa gong ma pa) and both Chinese versions (上地) confirm both atha and ūrdhva."
+    },
+    {
+      "page": 318,
+      "pradhan": "styānamiddhayorekaāhāraḥ sūtre'nāhāraśca",
+      "proposed": "styānamiddhayor eka āhāraḥ sūtra ukta eko 'nāhāraś ca",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "The place falls on 5.29b, a side of the damaged negative; I looked at the image (parts 1-3): the text is largely illegible and I cannot read this phrase.",
+        "tib": "D4090 253a-14/16 'mdo las rmugs pa dang gnyid dag gi zas kyang gcig / zas ma yin pa yang gcig tu gsungs te' (D4091 same): two 'gcig' (one nutriment, one non-nutriment) and a verb gsungs (uktaḥ).",
+        "xuanzang": "由此經中作如是說。惛眠雖二，食非食同。 (nutriment and non-nutriment both the same)",
+        "paramartha": "經中說：睡弱一食一非食。 ('one nutriment, one non-nutriment')",
+        "yasomitra": "not commented here (y26354 'anāhāra iti pratipakṣaḥ' only glosses the term).",
+        "pradhan_fn": "none",
+        "other": "The parallel sentence for auddhatya-kaukṛtya a few lines on (Pradhan p. 319; MS 5.30a line 3, image checked) reads 'auddhatyakaukṛtyayor apy eka āhāra uktaḥ eko 'nāhāraḥ'. The argument (ekavipakṣāhārakṛtyataḥ) needs the anāhāra/vipakṣa to be one as well, which Pradhan's text does not say."
+      },
+      "ms_ref": [{"side": "5.30a", "line": 3}],
+      "witnesses": {"MS": "illegible here (5.29b); parallel on 5.30a l.3: eka āhāra uktaḥ eko 'nāhāraḥ", "Tib": "zas kyang gcig / zas ma yin pa yang gcig tu gsungs", "T1558": "食非食同", "T1559": "一食一非食"},
+      "rationale": "The kārikā justifies the pairing by a single vipakṣa (= anāhāra), a single āhāra and a single function, so the sentence must say that the anāhāra is also one; Pradhan's 'sūtre 'nāhāraś ca' lacks 'ekaḥ' and leaves the sentence without its point. Tibetan and Paramārtha have 'one non-nutriment' and a verb of saying, and the MS's own parallel for auddhatya-kaukṛtya has 'eka āhāra uktaḥ eko 'nāhāraḥ'. Wording of the restoration (sūtra uktaḥ) follows that parallel; the core addition is 'eko'."
+    },
+    {
+      "page": 318,
+      "pradhan": "atastayā sarve'nuśayāḥ saṃprayujyante",
+      "proposed": "atastayā sarva upakleśāḥ saṃprayujyante",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "On 5.29b (damaged negative); looked at the image, illegible. Pradhan fn 1 reports the MS has 'yasmāt sarvaṃ' at the preceding words.",
+        "tib": "D4091 209a-8 'thams cad btang snyoms dang mtshungs par ldan te' ('all are associated with upekṣā'): no word for anuśaya (phra rgyas), which the Tibetan otherwise renders consistently.",
+        "xuanzang": "此上所說諸隨煩惱，一切皆與捨受相應 ('all the upakleśas just discussed')",
+        "paramartha": "一切小分惑與捨受相應 ('all minor defilements', = upakleśa in Paramārtha's terminology)",
+        "yasomitra": "y26324-26326 'yathā avidyāyāḥ na kvacit kleśe upakleśe vā saṃprayogapratiṣedho 'sti, evam upekṣāyā api': he speaks of upakleśas too, not only anuśayas.",
+        "pradhan_fn": "fn 1: Ms. yasmāt sarvaṃ",
+        "other": "This is the upakleśa section (kārikās 57-58: kaukṛtya, īrṣyā ... mada); the association of all anuśayas with upekṣā was already stated at kārikā 56 (sarve 'py upekṣayā ... sarve 'py ete 'nuśayā upekṣendriyeṇa saṃprayuktāḥ). Saying it again of anuśayas here would be idle."
+      },
+      "ms_ref": [],
+      "witnesses": {"MS": "illegible", "Tib": "thams cad btang snyoms dang mtshungs par ldan", "T1558": "諸隨煩惱，一切皆與捨受相應", "T1559": "一切小分惑與捨受相應", "Yaś": "kleśe upakleśe vā saṃprayogapratiṣedho"},
+      "rationale": "In the context of kārikā 58 ('sarvagopekṣā') the subject must be the upakleśas, as both Chinese translations say explicitly; the anuśayas' association with upekṣā was settled at 56a. The exact Sanskrit wording is uncertain (the Tibetan has only 'all', so perhaps simply 'sarve'), and the MS cannot be read, hence only possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 316, "base": "āhlīkyānapatrāpyastyānauddhatyāni", "probably": "āhrīkyānapatrāpyastyānauddhatyāni"},
+    {"page": 316, "base": "rāgapratighāvidyā' upakleśāśca", "probably": "rāgapratighāvidyā upakleśāśca"},
+    {"page": 316, "base": "sauma-nasyena", "probably": "saumanasyena"},
+    {"page": 318, "base": "sarvagopekṣā]", "probably": "sarvagopekṣā"},
+    {"page": 318, "base": "paripūrṇo'kuśala rāśiryaduta", "probably": "paripūrṇo'kuśalarāśiryaduta"},
+    {"page": 318, "base": "ekavipakṣāhārakṛtyataḥ +", "probably": "ekavipakṣāhārakṛtyataḥ"},
+    {"page": 318, "base": "ālokasaṃjñe-ti", "probably": "ālokasaṃjñeti"},
+    {"page": 318, "base": "styānamiddhayorekaāhāraḥ", "probably": "styānamiddhayoreka āhāraḥ"}
+  ],
+  "notes": "Sides 5.29b and the end of 5.28b are on the damaged negative; 5.29b (most of p. 317 end to p. 318) is essentially illegible on the image and its OCR is noise, so Pradhan's footnotes are the only MS evidence there. Not proposed but worth noting: (1) p. 318 'kevalo'yaṃ paripūrṇo'kuśala rāśiḥ': Pradhan fn 4 gives Ms. paripūrṇākuśala-, and Yaśomitra's pratīka (y26337) has paripūrṇākuśalarāśiḥ; Pradhan's text is grammatical, so this is recorded only as a variant. (2) 'tandrā aratir': fn 5 says Ms. looks like tandrī, and Yaś's kṣudravastuka list (y26179) and y6792 have tandrī; both are valid words, so not proposed. (3) p. 317/318 'svapiti / madaḥ / sukhābhyām': the daṇḍa splits the kārikā pāda 'madaḥ sukhābhyāṃ' (Yaś y26319 quotes it as one); probably a printing/transcription matter. Translation alignment around s10950-s10952 is off by one segment (Tibetan 'btang snyoms kun du 'gro' assigned to s10950)."
+}

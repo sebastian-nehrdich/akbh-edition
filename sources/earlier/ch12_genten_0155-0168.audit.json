@@ -1,0 +1,172 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 159,
+   "printed_page": "一五七",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。Mvy 1882, 1883 には śāta, viśāta となっている。いずれにしても古典サンスクリットの普通の語彙の中には見えないものである。エジャートンの説明 (Dic., s.v.) は十分なものではない。註釈では sama-sthāna, viṣama-sthāna と解している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "sātaṃ visātaṃ",
+   "new": "sātaṃ viṣātaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture",
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "The note questions the form visāta of the AKBh (\"正しくは viṣāta か\"); Mvy has śāta, viśāta. Applies to all occurrences on Pradhan p. 6 (lines 9, 11, 13); recorded as three items.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 159,
+   "printed_page": "一五七",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "dīrghādi visātāntam",
+   "new": "dīrghādi viṣātāntam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Same note as the item at line 11; occurrence in the bhāṣya on 1.10a (dīrghādi visātāntam).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 159,
+   "printed_page": "一五七",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。…註釈では sama-sthāna, viṣama-sthāna と解している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "visātaṃ viṣamasthānam",
+   "new": "viṣātaṃ viṣamasthānam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Same note; occurrence in the gloss tatra sātaṃ samasthānam / visātaṃ viṣamasthānam.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "一五八",
+   "note": "7",
+   "quote": "原文 (pipāsā pānābhilāṣakṛt を脱漏している) も両漢訳もチベット訳も、冷たさ・饑じさ・渇きについて全く同様の表現をとっているので、「因の意味で……」の句は一見そのすべてにかかわるように思われるが、",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 7,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "jighatsā bhojanābhilāṣakṛt / kāraṇe",
+   "new": "jighatsā bhojanābhilāṣakṛt / pipāsā pānābhilāṣakṛt / kāraṇe",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "The book states that Pradhan's text omits 'pipāsā pānābhilāṣakṛt'; its translation (p. 155: 渇きとは飲料を欲せしめるもの) supplies it, as do both Chinese versions and the Tibetan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "一五五",
+   "note": "text",
+   "quote": "も亦の語によって、乱れない〔すなわち、先の心と同じ性質の〕心をもつ者や無心でない者の上にも亦、と〔いう意味であることが〕知られる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 8,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "apiśabdenāvikṣiptasucittasyāpīti",
+   "new": "apiśabdenāvikṣiptasacittakasyāpīti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "No note; inferred from the translation: 無心でない者 renders sacittaka (cf. Pradhan fn. 2: Y. सचित्तकस्यापीति), not su-cittaka. Pradhan prints avikṣiptasucittakasyāpīti; our transcription drops -ka- (avikṣiptasucittasyāpīti). Audit: image p.157 checked, no note marker at this sentence; reading inferred from translation only, hence target uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "一六三",
+   "note": "text (cf. note 2 on p.168)",
+   "quote": "それはともかく、影が樹木に依って生じ光が宝珠に依って〔生ずる〕というのは毘婆沙師的〔な考え方〕でない。〔毘婆沙師によれば〕影などはかたちの極微〔の集まり〕であって、〔その〕一つ一つがそれ自身の四〔大〕種を依りどころとしている、(p. 10) と認められているからである。(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 9,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "idaṃ tāvadvaibhāṣikīyaṃ",
+   "new": "idaṃ tāvadavaibhāṣikīyaṃ",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "other: Saṃghabhadra (Nyāyānusāra, T29.338a: 此非本論毘婆沙説)"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads a negation ('is not Vaibhāṣika'), i.e. avaibhāṣikīyam, against Pradhan's vaibhāṣikīyam; the reasoning clause (each shadow atom rests on its own four elements, cchāyādivarṇaparamāṇūnāṃ ... abhyupagamāt) only makes sense with the negation. Note 2 (p.168) quotes Saṃghabhadra reporting the 経主's statement as 此非本論毘婆沙説. Adopted silently in the translation."
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "一五五",
+   "note": "1 (cont. pp.159-160)",
+   "quote": "「方・円」に当る箇処に、原文では vṛtta, parimaṇḍala の二語がある。vṛtta も parimaṇḍala もその語義は共に〈円い〉であるが、この場合二語が同じ形を表わすものであっては意味をなさない。…八種の「かたち」の枚挙としては、やはり漢訳のすべてが一致して掲げる長・短・方・円・凸…・凹…・正・不正の八がより妥当なものと思われるので、ここではそれに従う。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "vṛttaṃ parimaṇḍalaṃ",
+   "new": "vṛttaṃ parimaṇḍalaṃ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "other: Mvy 1880-1881, 1886 (caturaśra = 方)"
+   ],
+   "stance": "doubts",
+   "comment": "The note finds two words both meaning 'round' senseless and translates with the Chinese 方・円; p.160 floats caturaśra (Mvy 1886) as what Chinese 方 might render, but proposes no Sanskrit emendation. new = old (no replacement reading given). Also applies to the list at Pradhan 6.11 only."
+  }
+ ]
+}

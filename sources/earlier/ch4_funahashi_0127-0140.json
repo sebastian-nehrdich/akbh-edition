@@ -1,0 +1,21 @@
+{"tag": "ch4_funahashi", "pages": [127, 140], "pages_read": [127,128,129,130,131,132,133,134,135,136,137,138,139,140], "notes_seen": 18,
+ "items": [
+  {"jp_page": 134, "printed_page": "118", "note": "7",
+   "quote": "梵文は āmnāyamānā であるが、シャーストリ本のように、『称友疏』の引用によって、これを a-mlāyamānā と訂正する。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 204, "pradhan_line": 19, "cited_ref": "",
+   "old": "āmnāyamānā hi buddhānāṃ", "new": "amlāyamānā hi buddhānāṃ", "already": false,
+   "evidence": ["Yaśomitra", "Shastri", "Pradhan's own note"], "stance": "emends",
+   "comment": "Pradhan fn. 4 already gives Y. amlāyamānā. Note marker is in the bhāṣya translation before p.127; note itself printed on p.118."},
+  {"jp_page": 134, "printed_page": "118", "note": "8",
+   "quote": "梵文は -eka-tānā であるが、シャーストリ本のように -eka-santānā と訂正する。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 204, "pradhan_line": 20, "cited_ref": "",
+   "old": "kuśalaikatānā hi buddhānāṃ", "new": "kuśalaikasaṃtānā hi buddhānāṃ", "already": false,
+   "evidence": ["Shastri", "Yaśomitra", "Pradhan's own note"], "stance": "emends",
+   "comment": "Book prints -eka-santānā; Pradhan fn. 5 says MS looks like ...saṃtānā (sa possibly cancelled), Y. ...tānā. Yaśomitra's gloss (Funahashi p.114: 善の一相続 saṃtāna = prabandha) supports saṃtāna."},
+  {"jp_page": 134, "printed_page": "118", "note": "10",
+   "quote": "プラダン本の脚註のように、括弧の中は称友疏の所引から補ったもの。",
+   "target": "AKBh", "kind": "insert", "pradhan_page": 205, "pradhan_line": 9, "cited_ref": "",
+   "old": "vijñaptiriti/ evaṃ 3 vaktavyam", "new": "vijñaptiriti/ anyathaivaṃ vaktavyam", "already": false,
+   "evidence": ["Yaśomitra", "Pradhan's own note"], "stance": "emends",
+   "comment": "Translation (PDF p.123, printed 107): 〔これとは異なって〕次のように説かれるべきである, bracket marked (10), i.e. 'anyathā' supplied from Yaśomitra's lemma (Funahashi's Vy translation p.116: これとは異なって次のように説かれるべきである云云とは). Exact Sanskrit not printed by the book; 'anyathā' inferred from the Japanese. Pradhan fn. 3 as OCR'd reads 'Y. adds tu' (possibly OCR error); our transcription keeps the footnote digit 3."}
+ ]}

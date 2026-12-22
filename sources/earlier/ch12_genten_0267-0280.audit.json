@@ -1,0 +1,67 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  267,
+  280
+ ],
+ "pages_read": [
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 274,
+   "printed_page": "二七〇",
+   "note": "2",
+   "quote": "両漢訳のみが「一来果」としている。結局同じことであるが、あとの文章との続き具合からいえば漢訳のようになっている方がいい。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 49,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "atha vītarāgaḥ prāpnoti tasya navabhiḥ / yathā srotaāpattiphalasya",
+   "new": "atha vītarāgaḥ prāpnoti tasya navabhiḥ / yathā sakṛdāgāmiphalasya",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Note marker (2) at 全離欲は預流果を〔得る場合と〕同様に九根 (PDF 272). Both Chinese translations compare the vītarāga's anāgāmiphala to the sakṛdāgāmiphala; the book says the meaning is the same but the Chinese wording fits the context better. Translation keeps 預流果, so only a mild preference.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 275,
+   "printed_page": "二七三",
+   "note": "1",
+   "quote": "旧訳の「若凡夫人生第四定第二定処及無色界与楽根不相応」とあるのは誤まりである。第二静慮地に生まれた者が第三静慮地の染汚の楽根を具有することは以下にいうごとくである。なお原文は caturdhyāna- としているがもとより caturthadhyāna- の誤まり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 50,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "sukhendriyeṇa caturthadhyānārūpyopapannaḥ",
+   "new": "sukhendriyeṇa caturthadhyānārūpyopapannaḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book says the Sanskrit reads caturdhyāna-, a misprint for caturthadhyāna-. Our transcription (and the Devanagari OCR of Pradhan's line 14) already reads caturthadhyāna; the book's base text (or the 1967 print it used) evidently had caturdhyāna-. Note marker (1) at 楽根は第四静慮〔地〕 on PDF 273. Audit: quote checked on image (若凡夫人生第四定第二定処...).",
+   "audit": "kept"
+  }
+ ]
+}

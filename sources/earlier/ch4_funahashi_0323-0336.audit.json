@@ -1,0 +1,211 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  323,
+  336
+ ],
+ "pages_read": [
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336
+ ],
+ "notes_seen": 8,
+ "items": [
+  {
+   "jp_page": 323,
+   "printed_page": "309",
+   "note": "1",
+   "quote": "註(1) 梵文は tat であるが、チベット訳に re shig とあるのに拠って、これを tāvat と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 238,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "akuśaleṣu tatkarmapatheṣu",
+   "new": "akuśaleṣu tāvat karmapatheṣu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note text printed on p. 324 (printed 310); marker in translation 「まず不善の諸業道について」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 323,
+   "printed_page": "309",
+   "note": "2",
+   "quote": "(2) プラダン本は praśādaṁ であるが、シャーストリ本には praśastaṁ とあり、チベット訳には tshabs po che とある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 238,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "yadeva praśādaṃ tatkarmapatha",
+   "new": "yadeva praśastaṃ tatkarmapatha",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Note text on p. 324 (printed 310); marker (2) after 「語悪行も亦極勝なるもののみが業道であると説かれている」 on p. 323. The image shows the book quoting Pradhan as praśādaṁ (not prasādam, as the OCR and the first reader had). The note only reports Shastri praśastaṁ and Tib tshabs po che; the translation 極勝なるもの follows them rather than Pradhan. Quote corrected from the image.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 325,
+   "printed_page": "311",
+   "note": "1",
+   "quote": "註(1) プラダン本の svayeva を、シャーストリ本及び平川索引によって、svayam eva と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 238,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "svayameva niṣṭhāpanāt",
+   "new": "svayameva niṣṭhāpanāt",
+   "already": true,
+   "evidence": [
+    "Shastri",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) on p. 325 (printed 311) at 「其〔邪婬〕は自分でのみ完遂せしめる」; note text printed on p. 327 (printed 313). The book says Pradhan prints svayeva; our e-text already reads svayameva (and the Devanagari OCR of Pradhan's line 18 also shows svayameva niṣpādanāt, so the misprint may be partial in some copies).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 327,
+   "printed_page": "313",
+   "note": "text",
+   "quote": "もし猛利なる纒或は淳厚味ある浄信によって加行を発せば、〔諸の近分は〕無表でもあるだろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 239,
+   "pradhan_line": 6,
+   "cited_ref": "梵文二三九頁三行",
+   "old": "paryavasthānena pramādena vā ghanarasena",
+   "new": "paryavasthānena prasādena vā ghanarasena",
+   "already": false,
+   "evidence": [
+    "other: translation without note"
+   ],
+   "stance": "emends",
+   "comment": "The translation renders 浄信 (prasāda) where Pradhan/our text has pramādena; no note. Xuanzang 淳厚信 supports prasāda.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 331,
+   "printed_page": "317",
+   "note": "1",
+   "quote": "註(1) 梵文 kṛtvā (為して)を、チベット訳に拠って、hṛtvā (奪って)と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 240,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "parakīyaṃ kṛtvā",
+   "new": "parakīyaṃ hṛtvā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note text printed on p. 335 (printed 321); marker at 「他人に属する〔畜類〕を奪って」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 332,
+   "printed_page": "318",
+   "note": "2",
+   "quote": "(2) 玄奘訳には「或為乖離彼親友故起語四過令生猜阻設有勢力無救護心」とあり、真諦訳に「或説妄語両舌悪口軟語破彼親友随多少能為救護者」とあるに拠った。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 240,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "kuryādyānyasya paritrāṇāya kalperan",
+   "new": "kuryād yāny asya paritrāṇāya kalperan",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note text on p. 335. The translation 「其〔怨敵〕の救護となるであろうところの其〔怨敵〕の友を離反せしめるであろう」 follows the Chinese versions; the note states no Sanskrit reading. Recorded because the Sanskrit (yānyasya) is construed via the Chinese; the exact form the book assumes is not given. Possibly only interpretation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 336,
+   "printed_page": "322",
+   "note": "text",
+   "quote": "その中で貪より生じた殺生は、例えば、其〔のひと〕の身体の各部分のために、財物のために、及び戯楽のために、自分と親友とを救済するために、諸の生類の生命を奪う如きである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 240,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "krītārthaṃ ca prāṇinaṃ",
+   "new": "krīḍārthaṃ ca prāṇinaṃ",
+   "already": false,
+   "evidence": [
+    "other: translation without note"
+   ],
+   "stance": "emends",
+   "comment": "Translation 戯楽のために implies krīḍārtham against Pradhan's krītārtham; no note.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 332,
+   "printed_page": "318",
+   "note": "text",
+   "quote": "また其〔怨敵〕の所有物に対して貪欲(abhidhyā)を起し、また其〔怨敵〕自身に対して瞋恚(vyāpāda)を〔起す〕であろう。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 240,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "abhidhyāṃ ca tatsva kuryāt",
+   "new": "abhidhyāṃ ca tatsve kuryāt",
+   "already": false,
+   "evidence": [
+    "other: translation without note",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation 所有物に対して (locative, parallel to tatraiva ca vyāpādaṃ = 其〔怨敵〕自身に対して) matches the reading tatsve that Pradhan's footnote 6 reports for Yaśomitra; Pradhan prints tatsvaṃ (our e-text: tatsva). Possibly only free translation of tatsvam.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 331,
+   "printed_page": "317",
+   "note": "text",
+   "quote": "毘婆沙師が「此〔論〕においては加行という語でもって〔実は〕後起が説かれたのである」と〔解釈する、その〕義は矛盾している。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 240,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "vaibhāṣikī yo 'rthavirodho",
+   "new": "vaibhāṣikīyo 'rtho virodho",
+   "already": false,
+   "evidence": [
+    "other: translation without note",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation (and the Vyākhyā rendering on p. 333: 毘婆沙師たちによって…註釈せられている…この意味は矛盾している) construes 'the Vaibhāṣika interpretation (vaibhāṣikīyo 'rthaḥ) is contradictory (virodhaḥ)', i.e. vaibhāṣikīyo as one word, against Pradhan's division vaibhāṣikī yo 'rthavirodho. Exact Sanskrit assumed by the book is not stated.",
+   "audit": "added"
+  }
+ ]
+}

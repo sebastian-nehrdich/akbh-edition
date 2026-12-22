@@ -1,0 +1,201 @@
+{
+ "chunk": "c06_p342-344",
+ "proposals": [
+  {
+   "page": 342,
+   "pradhan": "anye saṃsargalambanāḥ",
+   "proposed": "anye saṃsargālambanāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.12b line 10 (image looked at): MS reads saṃsargālambanāḥ (nominative with visarga), so Pradhan follows the MS in the case ending (though the MS has the long ā that the base lacks).",
+    "tib": "gzhan ni 'brel dang dmigs pa las (ablative 'las'), in all three Tibetan witnesses.",
+    "xuanzang": "相雜念住以慧所餘俱有為體: a paraphrase, no help for the case.",
+    "paramartha": "偈曰：餘相應境故 ('because of association and object'), i.e. causal/ablative.",
+    "yasomitra": "y27885 pratīka 'anye saṃsargālaṃbanād iti'; y27888-27891 glosses saṃsargeṇa smṛtyupasthānam ... tadālaṃbanād.",
+    "pradhan_fn": "fn 1: Y. G. ०लम्बनात्",
+    "other": "The kārikā says the other dharmas are smṛtyupasthāna 'by association and by being object', which needs an ablative of reason. A nominative 'the others are association-and-object' does not construe with the bhāṣya, which explains the two kinds separately."
+   },
+   "rationale": "Yaśomitra's pratīka, the Tibetan ablative 'las' and Paramārtha's 故 all have the ablative. The nominative of the MS (followed by Pradhan) makes the others 'association and object' in themselves, not smṛtyupasthāna by virtue of them. Read saṃsargālambanāt (with ā)."
+  },
+  {
+   "page": 342,
+   "pradhan": "yataścokta “madhyātmaṃ kāye kāyānupaśyī",
+   "proposed": "yataścoktam \"adhyātmaṃ kāye kāyānupaśyī",
+   "type": "quotation boundary",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.13a line 1 (OCR, consistent with image): yataścoktamadhyātma kāye... (continuous sandhi, no division).",
+    "tib": "'di ltar nang gi lus la lus kyi rjes su lta zhing gnas so zhes kyang gsungs te: nang gi = adhyātmam; 'madhyātmaṃ' is no word.",
+    "xuanzang": "not aligned here",
+    "paramartha": "no help",
+    "yasomitra": "y27909-27910: 'yataś coktaṃ bhagavatā. adhyātmaṃ pratyātmaṃ kāye kāyānupaśyī...' quotes the sūtra beginning with adhyātmam.",
+    "pradhan_fn": "none",
+    "other": "Standard sūtra formula adhyātmaṃ kāye kāyānupaśyī viharati (cf. y27982)."
+   },
+   "rationale": "The m belongs to uktam; the quotation begins with adhyātmaṃ. Pradhan's division produces a non-word 'madhyātmaṃ' and a truncated 'ukta'."
+  },
+  {
+   "page": 343,
+   "pradhan": "evaṃ ca trīṇyasaṃbhinnālambanāni",
+   "proposed": "eṣāṃ ca trīṇyasaṃbhinnālambanāni",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "6.13b line 4 (image looked at): after 'ni //' the MS has e + an akṣara that looks like vāṃ (could be a ṣāṃ in this script) + ca trīṇy-; OCR 'evāṃ'. 'evāṃ' is not a word, so the MS is ambiguous between evaṃ and eṣāṃ.",
+    "tib": "de dag las gsum ni ma 'dres pa la dmigs pa yin no: 'of these, three...' (de dag las = eṣāṃ/teṣāṃ), in both D4090 and D4091.",
+    "xuanzang": "四中三種唯不雜緣: 'among the four, three...'.",
+    "paramartha": "此四念處中，前三境界無相雜: 'among these four'.",
+    "yasomitra": "not commented (pratīka begins at caturtham ubhayatheti, y28010).",
+    "pradhan_fn": "none",
+    "other": "The sentence partitions the four smṛtyupasthānas just listed; a partitive genitive is expected, 'evaṃ ca' ('and so') has no antecedent from which it follows."
+   },
+   "rationale": "All three translations render a partitive 'of these (four), three'. The MS form 'evāṃ' is best explained as eṣāṃ misread or miswritten; Pradhan's evaṃ gives a weak connective that the argument does not need."
+  },
+  {
+   "page": 344,
+   "pradhan": "pūrvapratilabdhānāṃsaṃmukhībhāvo'bahumānatvāt",
+   "proposed": "pūrvapratilabdhānām asaṃmukhībhāvo 'bahumānatvāt",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "6.14a line 12 (image looked at): clearly pūrvapratilabdhānāmasaṃmukhībhāvo.",
+    "tib": "sngon thob pa rnams mngon sum du mi byed de / dga' ba chen po med pa'i phyir ro (does not make present).",
+    "xuanzang": "諸先所得後不現前，於彼不生欽重心故 (not made present).",
+    "paramartha": "於前所得無復現前，由不恭敬故.",
+    "yasomitra": "y28068-28069: 'pūrvapratilabdhānām iti. aviśiṣṭānām asaṃmukhībhāvaḥ.'",
+    "pradhan_fn": "fn 4: Y. abahumānāt (concerns only the last word)",
+    "other": "Lack of esteem (abahumāna) can only explain not making the earlier roots present."
+   },
+   "rationale": "Pradhan's text says the earlier acquired roots are made present because they are not esteemed, which is self-contradictory. MS, Yaśomitra and all translations have the negative asaṃmukhībhāva."
+  },
+  {
+   "page": 344,
+   "pradhan": "adhimātrasya kṣamaṇādaparihāṇitaḥ",
+   "proposed": "adhimātrasatyakṣamaṇādaparihāṇitaḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.14a line 12 end / line 13 (image looked at): adhimātrasatya- at the end of line 12, then kṣamaṇād aparihāṇitaḥ; OCR 'adhimātrasatya | kramaṇādyarihāṇitaḥ'.",
+    "tib": "yongs su mi nyams pa'i sgo nas bden pa la cher bzod pa'i phyir ro: 'because it accepts the truths to a high degree' (bden pa = satya).",
+    "xuanzang": "於四諦理能忍可中此最勝故 (truths named).",
+    "paramartha": "最極能忍四聖諦理故 (truths named).",
+    "yasomitra": "y28073 pratīka 'adhimātrasatyakṣamaṇād iti', glossed y28074-28076 (mṛdu satyaṃ kṣamate in ūṣmagata, madhya in mūrdhan, now adhimātra).",
+    "pradhan_fn": "none",
+    "other": "The nirvacana of kṣānti is 'acceptance of the truths'; 'adhimātrasya' alone has no noun to qualify."
+   },
+   "rationale": "The MS, Yaśomitra's pratīka and every translation have satya; Pradhan's 'adhimātrasya' leaves the object of kṣamaṇa unexpressed and the genitive dangling."
+  },
+  {
+   "page": 344,
+   "pradhan": "madhyā'dhimātrā ca / dvidhā tadvat",
+   "proposed": "madhyā'dhimātrā ca / tatra dvidhā tadvat",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "6.14a line 14 (image looked at): ...madhyādhimātrā ca / tatra dvidhā tadvat; tatra is legible before dvidhā.",
+    "tib": "de la rnam pa gnyis de bzhin (D4090 and D4091): de la = tatra.",
+    "xuanzang": "not aligned here",
+    "paramartha": "此中偈曰：二忍，同彼 (此中 'among these' stands before 偈曰, i.e. in the bhāṣya).",
+    "yasomitra": "y28081 pratīka 'dvidhā tadvad iti' (without tatra; pratīkas often start at the kārikā words).",
+    "pradhan_fn": "none",
+    "other": "tatra (bhāṣya) introduces the kārikā quarter: 'of these (three kinds), two are like that'. It cannot belong to the kārikā metrically (tebhyaḥ kṣāntir dvidhā tadvat is already 8 syllables)."
+   },
+   "rationale": "MS, Tibetan and Paramārtha agree on a 'tatra' introducing dvidhā tadvat; it supplies the reference set (the three grades just named) for 'two'. Pradhan omits it. Proposed stretch: '... madhyā'dhimātrā ca / tatra dvidhā tadvat'. Small but witnessed omission."
+  },
+  {
+   "page": 344,
+   "pradhan": "vardhanam //18// smṛtyupasthānenaiva nānyena",
+   "proposed": "vardhanam //18// dharmasmṛtyupasthānenaiva nānyena",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.14b line 2 (image looked at): ...vardhanam // dharmasmṛtyupasthānenaiva nānyena /.",
+    "tib": "chos dran pa nye bar gzhag pa kho nas 'phel bar byed kyi gzhan gyis ni ma yin no (all witnesses have chos).",
+    "xuanzang": "not aligned here",
+    "paramartha": "是三品忍，同用法念處為增長，不由餘念處.",
+    "yasomitra": "y28089-28090: 'dharmasmṛtyupasthānenaiva vacanaṃ. nānyena kāyasmṛtyupasthānādinā.'",
+    "pradhan_fn": "none",
+    "other": "After the verse-end mark the bhāṣya is a new sentence; it must name which smṛtyupasthāna, since 'nānyena' contrasts it with the other three."
+   },
+   "rationale": "Bare 'smṛtyupasthānenaiva nānyena' after the kārikā makes no contrast (all four are smṛtyupasthānas). MS, Yaśomitra and all translations read dharmasmṛtyupasthānena."
+  },
+  {
+   "page": 344,
+   "pradhan": "traidhātukaduḥkhāyālambanatvasiddhiniyamāvacanāt",
+   "proposed": "traidhātukaduḥkhādyālambanatvasiddhir niyamāvacanāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.14b line 3 (image looked at): traidhātukaduḥkhā?ālambanatvasiddhi- niyamāvacanāt; the akṣara after duḥkhā is ya or dya (unclear, OCR 'yā'); a repha over ni cannot be confirmed.",
+    "tib": "khams gsum pa'i sdug bsngal la sogs pa la dmigs pa nyid du grub po ('established ... suffering etc.': la sogs pa = ādi; grub = siddhiḥ as predicate).",
+    "xuanzang": "煖等善根皆能具緣三界苦等義已成立，無簡別故 (苦等 = duḥkhādi; 成立 predicate; 無簡別故 = niyamāvacanāt).",
+    "paramartha": "緣三界苦等為境，此義自成，由不說決定義故.",
+    "yasomitra": "y28097 pratīka 'niyamāvacanād iti' (separate word); y28099 'traidhātukaduḥkhādyālaṃbanatvam eṣām uṣmagatādīnāṃ sidhyati'; y28103 'traidhātukaduḥkhādyālaṃbanānīti siddham'.",
+    "pradhan_fn": "fn 6 (Y. pratipannādīnām....) seems to belong to the next sentence.",
+    "other": "'duḥkhāya' is not a possible compound member here; siddhi must be the nominative predicate, with niyamāvacanāt as the reason."
+   },
+   "rationale": "Pradhan's compound has a non-word (duḥkhāya-) and swallows the predicate siddhiḥ into the reason. Yaśomitra (duḥkhādy-, niyamāvacanād as separate pratīka) and all translations ('suffering etc.', 'is established, because no restriction is stated') support duḥkhādy- and siddhir niyamāvacanāt."
+  },
+  {
+   "page": 344,
+   "pradhan": "rūpārūpyapratipakṣādyekaikasatyālambanāpahlāsena",
+   "proposed": "rūpārūpyapratipakṣādyekaikasatyākārālambanāpahrāsena",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "6.14b line 4 (image looked at): -dyekaikasatyākārālambanā- clearly with ākāra; the following akṣaras (OCR 'yachāsena') are the apahrāsena.",
+    "tib": "bden pa'i rnam pa dmigs pa re re nas phri nas (rnam pa = ākāra).",
+    "xuanzang": "一一聖諦行相所緣漸減漸略 (行相 = ākāra, 所緣 = ālambana).",
+    "paramartha": "對治一一諦相境界 (相 = ākāra).",
+    "yasomitra": "y28107 'ekaikasatyākārālaṃbanāpahrāsenaikaikasya satyākārasya ekaikasya satyālaṃbanasya cāpahrāsena'; y28136 same pratīka with -ākāra-.",
+    "pradhan_fn": "none",
+    "other": "The whole following exegesis (ākāra-hrāsa vs ālambana-hrāsa) presupposes ākāra in the compound. 'apahlāsa' is a non-word for apahrāsa."
+   },
+   "rationale": "MS, Yaśomitra and all three translations have ākāra: the meditator reduces both the aspects and the objects. Pradhan (or the transcription) also has apahlāsena for apahrāsena."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 342,
+   "base": "kāme kāyānupaśyanā-smṛtyupasthāna\"miti",
+   "probably": "kāye kāyānupaśyanā smṛtyupasthānam iti (MS 6.13a l.1 kāye; Tib lus la; Xuanzang 於身). If Pradhan really printed kāme, this is a certain emendation."
+  },
+  {
+   "page": 342,
+   "base": "saṃsargalambanāḥ",
+   "probably": "saṃsargālambanāḥ"
+  },
+  {
+   "page": 343,
+   "base": "nādhikanyūnèāni",
+   "probably": "nādhikanyūnāni"
+  },
+  {
+   "page": 343,
+   "base": "ānatyaduḥkhataḥ",
+   "probably": "anityaduḥkhataḥ"
+  },
+  {
+   "page": 344,
+   "base": "prathamatovinyasanam",
+   "probably": "prathamato vinyasanam"
+  },
+  {
+   "page": 344,
+   "base": "tripakārā",
+   "probably": "triprakārā"
+  },
+  {
+   "page": 344,
+   "base": "kāvāvacarameva dukhaṃ",
+   "probably": "kāmāvacarameva duḥkhaṃ"
+  },
+  {
+   "page": 344,
+   "base": "apahlāsena",
+   "probably": "apahrāsena (included in the proposal above)"
+  }
+ ],
+ "notes": "MS sides 6.12b-6.14b are legible; the key places were checked on the images. Not proposed: tadālambanā (p.342; Y prefers tadālambanāt but cites Pradhan's reading as 'apare paṭhanti', and MS and Tib support tadālambanā); dārupāṭana- vs Y dārupāṭa- (fn 3, not better); agradharmasaṃśleṣāt vs Y -śleṣāt; kāyālambanānusmṛtis (Tib/Xuanzang suggest kāyālambanā smṛtis, but the MS seems to have -ānusmṛti); a possible 'tac ca' before tatkleśāprahāṇāt (p.342, implied by Tib 'de yang', but the image of 6.13b l.2 shows no ca). Translation alignment is roughly right for this stretch; Xuanzang's segments around s11713, s11723 and s11781 are shifted by a sentence."
+}

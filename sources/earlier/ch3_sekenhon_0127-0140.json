@@ -1,0 +1,124 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  127,
+  140
+ ],
+ "pages_read": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "notes_seen": 28,
+ "items": [
+  {
+   "jp_page": 130,
+   "printed_page": "114",
+   "note": "text",
+   "quote": "爾らば法善現 (Dharma-subhūti) によりて、六牙を具し、善妙なる四足を具する、白象としての相貌をとりて、住處を知る仙人の如くに、母胎の處に入りたる者となれり。と説かれたる、これを如何にして通ずるか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 124,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "dharmasūtravibhāṣyaṃ",
+   "new": "dharmasubhūtibhāṣitaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: Yaśomitra lemma / Poussin"
+   ],
+   "stance": "suggests",
+   "comment": "Reading adopted in the translation only (no note): the verse is ascribed to the poet Dharmasubhūti ('説かれたる' = bhāṣitam), against Pradhan's garbled dharmasūtravibhāṣyaṃ. The book gives only the name; the full compound form is our reconstruction."
+  },
+  {
+   "jp_page": 131,
+   "printed_page": "115",
+   "note": "text",
+   "quote": "任意の言に專心する諸の任意の言の作者の或る意樂は、增益せられて (adhyāropita) も亦あるべし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 124,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "samāropitā' gacchanti",
+   "new": "adhyāropitā gacchanti",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit form given in parentheses in the translation (Tib-based / Yaśomitra lemma)"
+   ],
+   "stance": "suggests",
+   "comment": "Translation (made from the Tibetan, sidelined as quoted by Yaśomitra) gives adhyāropita where Pradhan has samāropitā. No note; may be only a back-translation of Tib sgro btags."
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "121",
+   "note": "text",
+   "quote": "神通所成なる (abhijñā-maya) 極淨の天眼を有する諸〔の有情〕によりても、此〔の中有〕は見らるるも、極めて澄淨なるが故に、生得 (upapatti-pratilambhika) の眼によりては見られず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 125,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "jātyarthamacchatvāt",
+   "new": "atyacchatvāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: implied by the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 極めて澄淨なるが故に implies atyacchatvāt for Pradhan's corrupt jātyartham acchatvāt. Implied only, no note."
+  },
+  {
+   "jp_page": 138,
+   "printed_page": "122",
+   "note": "text",
+   "quote": "その故は、炎赤の鐡團を析破せるに、その中より生ぜる蟲が認知せられたり、と傳説す (kila) ればなり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 125,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "upalabdhaḥ śrūyate",
+   "new": "upalabdhaḥ kila",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: Sanskrit form given in parentheses in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "The translation gives (kila) for 傳説す where Pradhan reads śrūyate. Possibly only a back-translation of Tib skad; no note."
+  },
+  {
+   "jp_page": 138,
+   "printed_page": "122",
+   "note": "text",
+   "quote": "彼〔の中有〕がもし或る趣に生ずべくんば、〔その趣〕より、一切種において (sarvaśas)、轉ぜられず (anivartyaḥ)。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 125,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "tasyāḥ sarvathā anivartyaḥ",
+   "new": "tasyāḥ sarvaśo 'nivartyaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit form given in parentheses in the translation (Yaśomitra lemma?)"
+   ],
+   "stance": "suggests",
+   "comment": "The book prints sarvaśas where Pradhan has sarvathā (bhāṣya leading into kārikā 14 anivartyaḥ). No note."
+  }
+ ]
+}

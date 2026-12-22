@@ -1,0 +1,116 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  183,
+  196
+ ],
+ "pages_read": [
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197
+ ],
+ "notes_seen": 11,
+ "items": [
+  {
+   "jp_page": 185,
+   "printed_page": "三六七",
+   "note": "1",
+   "quote": "原文にある evamatīte という句は他のどの本にも見えず、意味も理解し難いので、誤って挿入されたものと考えて削除する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 85,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "anāgatā naiva sabhāgahetuḥ / evamatīte / [kuta etat",
+   "new": "anāgatā naiva sabhāgahetuḥ / [kuta etat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker is in the translation before PDF p.183 (p.182); the note text is printed on p.185. The book deletes 'evamatīte' as an erroneous insertion: absent in all other versions and hard to construe. Image reads 'evamatīte' (OCR: evamatte).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 186,
+   "printed_page": "三六八",
+   "note": "6",
+   "quote": "原文は tadyathā śāliryavādīnām「例えば稲は麦などの〔同類因で無い〕如くである」の意味に読まれるが、前後の関係と三訳とから tadyathā śāliyavādīnām と訂正して、訳文の如く解されなければならない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "tadyathā śāliryavādīnāṃ",
+   "new": "tadyathā śāliyavādīnāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note (6) begins at the foot of p.185 (marker on p.185 text) and its text is printed on p.186. Compound śāli-yava- 'rice, barley etc.' instead of śāliḥ yavādīnām. Book prints -ādīnām; our text has -ādīnāṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 196,
+   "printed_page": "三八九",
+   "note": "1",
+   "quote": "旧訳は「次に」以下を欠く。新訳は「取果与果其義云何、能為彼種故名取果、正与彼力故名与果」とある。新訳の文のようでなければ完全でないように見える。旧訳が全くこれを欠いているところから見て、或いはこの文節はあとから挿入されたのかも知れない。そうだとして考えると、挿入の場所がやや適当でないように思われる。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 97,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "yojyāḥ/ kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati/ tasya bījabhāvopagamāt",
+   "new": "yojyāḥ/",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note (1) on p.196 runs over to p.197 (book p.389-390). The book only doubts the sentence: Paramārtha lacks 'kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati / tasya bījabhāvopagamāt' entirely, so it may be a later interpolation (though then badly placed); alternatively, following Xuanzang (取果与果其義云何…正与彼力故名与果), the passage looks incomplete without a definition of 'giving' the fruit. Recorded as a doubted deletion; no Sanskrit wording proposed. Audit: recast from a placeholder 'insert' to a doubted deletion with a real IAST 'new'.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 193,
+   "printed_page": "三八三",
+   "note": "1",
+   "quote": "チベット訳は「ということは、〔無為が〕因でないと説かれているのである」と解される。原文の原写本には、paryāyeṇā hetur とあり、校訂者はそれを称友疏によって paryāyeṇa hetur と修正した。もしそれを paryāyeṇāhetur と読むならばチベット訳と一致する。意味はどちらでも通じ得るが、あとの文章との続き具合からいって、やはりチベット訳の方が少し不自然である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 91,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "uktaṃ tu paryāyeṇa hetur",
+   "new": "uktaṃ tu paryāyeṇāhetur",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Tib",
+    "Pradhan's own note"
+   ],
+   "stance": "doubts",
+   "comment": "Note marker (1) is in the translation on p.190 (book p.376); the note is printed on p.193. Pradhan fn. 8: MS paryāyeṇā; the book says Pradhan corrected it after Yaśomitra to paryāyeṇa hetur. Reading paryāyeṇāhetur ('indirectly said to be NOT a cause') would agree with the Tibetan, but the book concludes the Tibetan reading fits the following text slightly less well, so it effectively keeps Pradhan. Recorded as a discussed alternative only; not an adopted emendation. Image shows 'paryāyenā hetur' (dot under n not visible in the print).",
+   "audit": "added"
+  }
+ ]
+}

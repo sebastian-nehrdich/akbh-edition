@@ -1,0 +1,210 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  323,
+  336
+ ],
+ "pages_read": [
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 326,
+   "printed_page": "318",
+   "note": "text",
+   "quote": "其の同じ煩惱が現前す (upatiṣṭhati) べし。前に引けるが故なり (pūrvavedhāt)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 151,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "pūrvavikṣāt",
+   "new": "pūrvavedhāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: reading adopted in translation"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints पूर्वविधात् (pūrvavidhāt; our transcription has pūrvavikṣāt). The book reads pūrvavedhāt ('because of the earlier projection'), glossed by Yaśomitra as pūrvam āviddhatvāt (前に引發せるが故).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 323,
+   "printed_page": "315",
+   "note": "text + note 2 (p325)",
+   "quote": "惑の得の糠を有する業も餘の生に對して生の功能あるも ... 註(2) 玄奘譯は從來「惑得」と讀まれて來たが、この西藏譯に據れば「惑の得」と讀まなくてはならぬ。眞諦譯はどちらにも讀むことができ、稱友等は引用してゐない。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 151,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kleśaprāptatuṣāvanaddhaṃ",
+   "new": "kleśaprāptituṣāvanaddhaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: reading adopted in translation"
+   ],
+   "stance": "emends",
+   "comment": "Translation 惑の得の糠 (husk of the possession of defilement) with note 2 insisting on 'kleśa-prāpti' (genitive) per Tib, against the traditional reading of Xuanzang's 惑得. No Sanskrit given in the book; implies kleśaprāpti- against Pradhan's kleśaprāpta-.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 324,
+   "printed_page": "316",
+   "note": "text",
+   "quote": "譬へば、穀と藥草とが果の熟するを邊際として後に有するが如く、諸業も亦異熟より更に異熟を起さざるが故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 151,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "santyoṣadhayaḥ phalapākāntā",
+   "new": "yathā śālyoṣadhayaḥ phalapākāntā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: reading adopted in translation, no note"
+   ],
+   "stance": "suggests",
+   "comment": "The translation has 譬へば (yathā) and 穀と藥草 (grain and herbs), i.e. śāly-oṣadhayaḥ, where Pradhan prints santy oṣadhayaḥ (no comparison particle, no 'grain'). Pradhan's santy looks like a misreading of śāly; the book gives no Sanskrit, so the exact wording is a reconstruction.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 326,
+   "printed_page": "318",
+   "note": "text",
+   "quote": "其の同じ煩惱が現前す (upatiṣṭhati) べし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 151,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "kleśa upatiṣṭhate",
+   "new": "kleśa upatiṣṭhati",
+   "already": false,
+   "evidence": [
+    "other: form quoted in translation"
+   ],
+   "stance": "suggests",
+   "comment": "Book quotes active upatiṣṭhati where Pradhan has middle upatiṣṭhate; possibly only a citation form. Pradhan's print reads उपनिष्ठते (OCR); the form in the book is probably taken from Yaśomitra/LVP.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 327,
+   "printed_page": "319",
+   "note": "text",
+   "quote": "欲・色二界につきては數へられてをらざるが故に、一切の四有みなあり、と許されて (anujñāta) あり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 152,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "santītyanujñāpitaṃ bhavati",
+   "new": "santītyanujñātaṃ bhavati",
+   "already": false,
+   "evidence": [
+    "other: form quoted in translation"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan anujñāpitaṃ; book's parenthesis gives anujñāta. Their note 14 (p330) corrects the Vyākhyā lemma jñātaiḥ to anujñātaiḥ (Vyākhyā, not AKBh); the bhāṣya gloss may only be a citation form. Correction: note 14 (p330, image) reads 「許されてあり (anujñātaṃ)」 vs 梵本テキスト 「知られてあり (jñātaṃ)」, not anujñātaiḥ/jñātaiḥ; it corrects the Vyākhyā lemma (Wogihara) by Poussin and Tib, which supports anujñātaṃ in the bhāṣya against Pradhan's anujñāpitaṃ.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 329,
+   "printed_page": "321",
+   "note": "6",
+   "quote": "世間品第十三頌丙丁。梵文テキストでは「復た」と「死」とを結びつけて「再死 (punar-maraṇa)」としてゐるが、いまは佛譯脚註の梵文によつて、これを離す。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 124,
+   "pradhan_line": 18,
+   "cited_ref": "世間品第十三頌丙丁",
+   "old": "sa punarmaraṇātpūrva",
+   "new": "sa punar maraṇāt pūrva",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit in La Vallée Poussin's footnote"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: note 6 concerns the Vyākhyā edition's text ('梵文テキスト' = Wogihara) of kārikā 3.13cd quoted by Yaśomitra; Pradhan's unspaced 'sa punarmaraṇātpūrva' already allows the book's division, so there is no difference from Pradhan. The note is about the kārikā 3.13cd as quoted in Yaśomitra's Vyākhyā (the '梵文テキスト' = Vyākhyā edition). Pradhan writes the pāda without spaces, so the AKBh text is only ambiguous; the book separates punar from maraṇāt.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 331,
+   "printed_page": "323",
+   "note": "text",
+   "quote": "或は細なる諸の者の有するものなれば細なり。卽ち、嬰兒 (bālaka) と細汗蟲 (sveda-jantuka) 等の有するものなり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 152,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "bālakasaṃsvedajantukādīnām",
+   "new": "bālakasvedajantukādīnām",
+   "already": false,
+   "evidence": [
+    "other: form quoted in translation",
+    "MS"
+   ],
+   "stance": "suggests",
+   "comment": "Book gives sveda-jantuka, not saṃsveda-; Pradhan's MS has bālakaṃ (fn. 7), i.e. MS bālakaṃsvedajantuka may be read bālaka + svedajantuka. Possibly only a citation form.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 333,
+   "printed_page": "325",
+   "note": "text",
+   "quote": "卽ち經中に「有壞 (sa-vyābādha) なる身を起して (abhinirvartya)、有壞なる世間に生ずべし、」と說けるが故なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 153,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "avyābādhamātmabhāvamabhinirvartya",
+   "new": "savyābādhamātmabhāvamabhinirvartya",
+   "already": false,
+   "evidence": [
+    "other: reading adopted in translation, no note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan avyābādham ātmabhāvam; the book translates sa-vyābādha (有壞) for the body as well as the world (cf. Xuanzang 起有損害自體, 生有損害世間).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 333,
+   "printed_page": "325",
+   "note": "text",
+   "quote": "第一句は二界の貪を離れたる不還につきてなり。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 153,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "dvidhātuvītarāgasyordhvasrotaso'nāgāminaḥ",
+   "new": "dvidhātuvītarāgasyānāgāminaḥ",
+   "already": false,
+   "evidence": [
+    "other: omission in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Translation has no equivalent of ūrdhvasrotasaḥ; may be a simple translation omission rather than a different text. No note.",
+   "audit": "kept"
+  }
+ ]
+}

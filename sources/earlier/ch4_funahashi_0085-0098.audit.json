@@ -1,0 +1,89 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 31,
+ "items": [
+  {
+   "jp_page": 85,
+   "printed_page": "69",
+   "note": "44",
+   "quote": "梵文 bhidyād は bhindyād の誤。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 199,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "śikṣāṃ bhindyāt",
+   "new": "śikṣāṃ bhindyāt",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: the note marker (44) stands on PDF p. 81 (printed 65) inside the 称友疏 section, on the Vyākhyā lemma 「誰も失念して学〔処〕を破る者はないであろう」 (image checked). Pradhan already prints bhindyāt and records Y. bhidyāt (fn. 2), so the correction concerns Wogihara's Vyākhyā, not our text.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "73",
+   "note": "4",
+   "quote": "梵文 saparivartamānasya を saṁparivartamānasya と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 199,
+   "pradhan_line": 19,
+   "cited_ref": "梵文一九九頁一三行 (section start)",
+   "old": "bhūmau saparivartamānasya",
+   "new": "bhūmau saṃparivartamānasya",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (4) on PDF p. 87 (printed 71) after the bhāṣya wheel simile (image checked), so the note concerns the AKBh. Pradhan's Devanagari print appears to read सुपरिवर्तमानस्य (su-); our e-text and Funahashi's citation have saparivartamānasya.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 97,
+   "printed_page": "81",
+   "note": "3",
+   "quote": "梵文は原写本に ttāni とあるのを、citta-cai を直前に加えて「citta-caittāni 諸の（心・心所）」と訂正して読んでいるが、恐らく誤りであって、upā を加えて upāttāni（有執受〔の四大種〕に）と訂正すべきである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 200,
+   "pradhan_line": 7,
+   "cited_ref": "梵文二〇〇頁一行 (section start)",
+   "old": "bhūtānyupādāya cittacaittāni copādāyā",
+   "new": "bhūtānyupādāya upāttāni copādāyā",
+   "already": false,
+   "evidence": [
+    "MS",
+    "parallel",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Image checked: '恐らく誤りであって…upāttāni と訂正すべきである'. MS reads ...ttāni; Pradhan supplied citta-cai (his fn. 3). Funahashi restores upāttāni in line with kārikā 5c niṣyandopāttabhūtajā and his translation 有執受〔の四大種〕に依って. Sandhi of the result (bhūtānyupādāyopāttāni) left unnormalised. Stance 'suggests' because of 恐らく…すべきである; the translation adopts it.",
+   "audit": "kept"
+  }
+ ],
+ "audit_notes": "Other notes in range checked and excluded: p.89 n.6 (荻原本 kiṃcit-kāma-, Vyākhyā); p.98 n.10 (梵文 -anāsrava-ja-saṃvara- → -anāsrava-saṃvara-: marker on p.95 in the 称友疏 lemma 静慮と無漏との律儀の無表, Pradhan's bhāṣya has dhyānānāsravasaṃvarau without -ja-, so Vyākhyā), n.11, n.12, n.15 (荻原本, Vyākhyā), n.16 (荻原本脚註, Vyākhyā), n.17 (avakāśadānāt with negation from Tib: Vyākhyā lemma 相互に容れる場所を与えない, p.96); p.91 nn.1-2, p.97 nn.1,2,4-7, p.88 n.1, p.89 nn.2,3,5, p.85 nn.41-43 and §4 n.1: translations/interpretation only."
+}

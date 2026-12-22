@@ -1,0 +1,517 @@
+{
+ "chunk": "p214-216",
+ "proposals": [
+  {
+   "page": 214,
+   "pradhan": "prativiratimevopavāsaṃ manyante",
+   "proposed": "prativiratimevātropavāsaṃ manyante",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.20a line 2 end 'prativirati' / line 3 start: clearly 'mevātropavāsaṃ manyante' (evātro-).",
+    "tib": "D4090 182a-22: dus ma yin pa'i zas spong ba kho na 'dir bsnyen gnas yin la: 'dir = atra.",
+    "xuanzang": "有餘師說 ... 離非時食名為齋體: no word for atra.",
+    "paramartha": "唯離非時食，於此八中說名優波婆娑: 於此八中 renders atra ('here, among these eight').",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "atra restricts the claim to the eight-membered upavāsa under discussion."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20a",
+     "line": 2
+    },
+    {
+     "side": "4.20a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "prativiratim evātropavāsaṃ",
+    "Tib": "kho na 'dir bsnyen gnas",
+    "T1558": "離非時食名為齋體",
+    "T1559": "於此八中說名優波婆娑"
+   },
+   "rationale": "The MS reads evātra, and both the Tibetan ('dir) and Paramārtha (於此八中) render the adverb. Pradhan dropped atra without a note."
+  },
+  {
+   "page": 214,
+   "pradhan": "kiṃ khalvayamupavāsakasyaivopavāsa",
+   "proposed": "kiṃ khalvayamupāsakasyaivopavāsa",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20a line 11: 'khalvayamupāsakasyaivopavāsa', no va after u.",
+    "tib": "D4090 182b-10: ci bsnyen gnas 'di dge bsnyen kho na la yod dam (dge bsnyen = upāsaka); D4091 same.",
+    "xuanzang": "為唯近事得受近住 (近事 = upāsaka).",
+    "paramartha": "為唯優婆塞有優波婆娑護.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Kārikā answer 'anyasyāpy upavāso 'sti śaraṇaṃ tv agatasya na' and Saṅghabhadra (為唯近事得受近住) confirm: the question is whether only lay followers (upāsaka) can take the upavāsa."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "upāsakasyaivopavāsa",
+    "Tib": "dge bsnyen kho na la",
+    "T1558": "唯近事",
+    "T1559": "唯優婆塞",
+    "Yaś": "not commented"
+   },
+   "rationale": "'Is this upavāsa only for the upavāsaka?' is a tautology. All witnesses, the MS included, ask whether it is only for the upāsaka or for others too."
+  },
+  {
+   "page": 214,
+   "pradhan": "anupavāsako'pi yastamahorātraṃ",
+   "proposed": "anupāsako'pi yastamahorātraṃ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.20a line 11: 'anupavāsako 'pi' (va written), so the MS agrees with Pradhan.",
+    "tib": "D4090 182b-14: dge bsnyen ma yin pa la yang (= anupāsaka); D4091 166a-26 same.",
+    "xuanzang": "諸有未受近事律儀 (one who has not taken the upāsaka restraint).",
+    "paramartha": "若人非優婆塞.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "This sentence explains the kārikā 'anyasyāpy upavāso 'sti': 'anya' is a non-upāsaka. A 'non-upavāsaka' who takes the upavāsa is pointless. Same va/upāsaka confusion as in the preceding question and in the Mahānāma quotation."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "anupavāsako 'pi",
+    "Tib": "dge bsnyen ma yin pa",
+    "T1558": "未受近事律儀",
+    "T1559": "非優婆塞"
+   },
+   "rationale": "The argument requires a person who is not an upāsaka; all three translations say so. The MS's anupavāsaka belongs to the scribe's recurrent confusion of upāsaka and upavāsaka in this passage."
+  },
+  {
+   "page": 215,
+   "pradhan": "vācaṃ ca bhāṣate upavāsakaṃ ca māṃ dhāraya",
+   "proposed": "vācaṃ ca bhāṣate upāsakaṃ ca māṃ dhāraya",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 2: 'upavāsakaṃ ca māṃ dhāraya' (MS agrees with Pradhan; scribal error).",
+    "tib": "D4090 182b-18ff.: bdag la dge bsnyen du gzung du gsol.",
+    "xuanzang": "自稱我是鄔波索迦，願尊憶持.",
+    "paramartha": "願大德憶持，我今是優婆塞.",
+    "yasomitra": "y19773: yataś ca mahānāman gṛhī vistareṇa yāvad upāsakaṃ māṃ dhārayeti.",
+    "pradhan_fn": "none",
+    "other": "Later in the text Vasubandhu quotes the same formula as 'upāsakaṃ māṃ dhāraya' (p. 215, yadevābhyupagacchatyupāsakaṃ māṃ dhāraya...). The Mahānāma formula is the standard upāsaka declaration."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "upavāsakaṃ ca māṃ dhāraya",
+    "Tib": "dge bsnyen du gzung du gsol",
+    "T1558": "我是鄔波索迦",
+    "T1559": "我今是優婆塞",
+    "Yaś": "upāsakaṃ māṃ dhārayeti"
+   },
+   "rationale": "The Mahānāmasūtra defines the upāsaka, not the upavāsaka. Yaśomitra, all translations and the bhāṣya's own requotation read upāsakaṃ."
+  },
+  {
+   "page": 215,
+   "pradhan": "iyatā upavāsako bhavatī”ti",
+   "proposed": "iyatā upāsako bhavatī”ti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 2: 'iyatā upavāsako bhavatīti' (MS agrees with Pradhan; scribal error).",
+    "tib": "'di tsam gyis dge bsnyen du 'gyur ro.",
+    "xuanzang": "齊是名曰鄔波索迦.",
+    "paramartha": "唯由此量，此人成優婆塞.",
+    "yasomitra": "y19774: iyatopāsako bhavatīti; y19735: tad uktam iyatopāsako bhavatīti.",
+    "pradhan_fn": "none",
+    "other": "The following debate (bahirdeśakas vs Kāśmīras) is about whether one becomes an upāsaka by refuge alone."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "iyatā upavāsako",
+    "Tib": "'di tsam gyis dge bsnyen du 'gyur",
+    "T1558": "名曰鄔波索迦",
+    "T1559": "成優婆塞",
+    "Yaś": "iyatopāsako bhavatīti"
+   },
+   "rationale": "Same error as in the preceding clause. Yaśomitra quotes the sūtra's conclusion twice as iyatopāsako bhavati, and every translation has upāsaka."
+  },
+  {
+   "page": 215,
+   "pradhan": "tat kiṃ śaraṇagamanādevopavāsako bhavati?",
+   "proposed": "tat kiṃ śaraṇagamanādevopāsako bhavati?",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 2 end 'tatkiṃ śaraṇaṃ' / line 3 start: 'gamanādevopāsako bhavati', no va.",
+    "tib": "ci skyabs su 'gro ba kho nas dge bsnyen du 'gyur ram.",
+    "xuanzang": "為但受三歸即成近事？",
+    "paramartha": "為由受三歸即成優婆塞.",
+    "yasomitra": "y19733: yadi na vinā saṃvareṇopāsako bhavati (the Kāśmīra answer).",
+    "pradhan_fn": "none",
+    "other": "The answer 'na vinā saṃvareṇa' and p. 216 'vinā saṃvareṇopāsakaḥ' concern the upāsaka."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 2
+    },
+    {
+     "side": "4.20b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "śaraṇagamanād evopāsako",
+    "Tib": "dge bsnyen du 'gyur ram",
+    "T1558": "即成近事",
+    "T1559": "即成優婆塞"
+   },
+   "rationale": "The MS has upāsaka here, against Pradhan, and all translations agree. The question is whether refuge alone makes one an upāsaka."
+  },
+  {
+   "page": 215,
+   "pradhan": "dhārayetyādyagreṇa yāvajjīvaṃ",
+   "proposed": "dhārayādyāgreṇa yāvajjīvaṃ",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 4 end 'dhā' / line 5 start: 'rayodyāgreṇa yāvajjīvaṃ' (Pradhan fn 4: MS dhārayodyāgreṇa). The akṣara is dyā, i.e. adyāgreṇa, not ity ādy agreṇa.",
+    "tib": "D4090 183a-1: bdag la dge bsnyen du gzung du gsol/ deng slan chad nam ji srid 'tsho'i bar du ... ('from today on, as long as life lasts').",
+    "xuanzang": "我從今時乃至命終捨生言故: 從今時 = adyāgreṇa.",
+    "paramartha": "no help (renders only the request).",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p.215 fn 4: MS. धारयोद्याग्रेण",
+    "other": "adyāgreṇa yāvajjīvam is the fixed canonical formula. Pradhan's 'ity-ādy agreṇa' leaves agreṇa without sense."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 4
+    },
+    {
+     "side": "4.20b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "dhārayodyāgreṇa",
+    "Tib": "deng slan chad nam ji srid 'tsho'i bar du",
+    "T1558": "我從今時乃至命終"
+   },
+   "rationale": "Pradhan's emendation of the MS dhārayodyāgreṇa to dhārayetyādyagreṇa makes a misdivision. The formula is 'upāsakaṃ māṃ dhāraya adyāgreṇa yāvajjīvaṃ prāṇāpetam', with 'from today on' confirmed by the Tibetan and by Xuanzang. The MS o is a slip for ā (or for the sandhi of dhāraya + adya)."
+  },
+  {
+   "page": 215,
+   "pradhan": "laghusaṃvarasyāpi vyutpādanārthaṃ",
+   "proposed": "labdhasaṃvarasyāpi vyutpādanārthaṃ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 5: 'labdhasaṃvarasyāpi vyutpādanārthaṃ' (labdha).",
+    "tib": "D4090 183a-5: sdom pa thob kyang bslab pa'i gzhi rnams shes par bya ba'i phyir; D4091 166b-11 same (thob = labdha).",
+    "xuanzang": "彼雖已得近事律儀，為令了知所應學處.",
+    "paramartha": "已得戒人，為令識....",
+    "yasomitra": "y19757: labdhasaṃvaro 'pi punaḥ śikṣāpadāni grāhyate; y19748.",
+    "pradhan_fn": "none",
+    "other": "The next sentence has 'bhikṣur labdhasaṃvaro 'pi'. 'laghusaṃvara' does not fit: the point is that one who has already obtained the restraint is still taught the precepts."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "labdhasaṃvarasyāpi",
+    "Tib": "sdom pa thob kyang",
+    "T1558": "雖已得近事律儀",
+    "T1559": "已得戒人",
+    "Yaś": "labdhasaṃvaro 'pi"
+   },
+   "rationale": "Every witness reads 'although he has obtained the restraint'. 'laghu-' is a misreading of the MS's labdha-."
+  },
+  {
+   "page": 215,
+   "pradhan": "yathaivaṃ bhikṣurlabdhasaṃvaro'pi",
+   "proposed": "yathaiva bhikṣurlabdhasaṃvaro'pi",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.20b line 6: 'yathaiva bhikṣur', no anusvāra.",
+    "tib": "ji ltar dge slong ... (no 'evam').",
+    "xuanzang": "如得苾芻具足戒已.",
+    "paramartha": "no help.",
+    "yasomitra": "y19743: yathaiva hi bhikṣur labdhasaṃvaro 'pi.",
+    "pradhan_fn": "none",
+    "other": "This is a correlative 'yathaiva ... tathopāsako 'pi'. The 'evaṃ' is otiose and has no referent."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "yathaiva",
+    "Tib": "ji ltar",
+    "Yaś": "yathaiva hi bhikṣur"
+   },
+   "rationale": "The MS and Yaśomitra's pratīka read yathaiva, correlated with the following tathā. Pradhan's yathaivaṃ is unsupported."
+  },
+  {
+   "page": 215,
+   "pradhan": "tathopavāsako'pi",
+   "proposed": "tathopāsako'pi",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.20b line 6 end: 'tathopāsako' / line 7 'pi'.",
+    "tib": "D4090 183a-6: dge bsnyen yang de dang 'dra bas sdom pa med pa'i dge bsnyen ni med do.",
+    "xuanzang": "此亦應爾，是故近事必具律儀.",
+    "paramartha": "優婆塞亦爾，離五護無別優婆塞.",
+    "yasomitra": "y19754: tathopāsako 'pi buddhaśaraṇaṃ gacchāmi.",
+    "pradhan_fn": "none",
+    "other": "The clause continues 'na tu vinā saṃvareṇopāsako 'sti'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.20b",
+     "line": 6
+    },
+    {
+     "side": "4.20b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "tathopāsako",
+    "Tib": "dge bsnyen yang",
+    "T1558": "近事",
+    "T1559": "優婆塞亦爾",
+    "Yaś": "tathopāsako 'pi"
+   },
+   "rationale": "The comparison is between the bhikṣu/śrāmaṇera and the upāsaka. The MS, Yaśomitra and all translations read upāsaka."
+  },
+  {
+   "page": 215,
+   "pradhan": "yasmāt prāṇātipātamityāheti",
+   "proposed": "yasmāt prāṇāpetamityāheti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.21a line 4: 'yasmāt prāṇāpetam ity āheti'.",
+    "tib": "D4090 183a-17: srog gcod pa spong ngo zhes ... (renders the sūtra word as interpreted by the opponent).",
+    "xuanzang": "此經不說我從今者乃至命終捨生言故: 捨生 = prāṇāpeta.",
+    "paramartha": "謂彼說離命: 離命 = prāṇāpeta.",
+    "yasomitra": "y19770: na hy evaṃ mahānāmasūtrapāṭho yāvajjīvaprāṇāpetam ity uktaḥ.",
+    "pradhan_fn": "none",
+    "other": "The Vaibhāṣika's proof text is 'adyāgreṇa yāvajjīvaṃ prāṇāpetam', glossed 'prāṇātipātādy-apetam' by madhyapadalopa. Vasubandhu replies 'prāṇāpetaṃ tu na kvacit paṭhyate'. The disputed word must therefore be prāṇāpetam."
+   },
+   "ms_ref": [
+    {
+     "side": "4.21a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "prāṇāpetam ity āheti",
+    "Tib": "srog gcod pa spong ngo zhes",
+    "T1558": "捨生言",
+    "T1559": "說離命",
+    "Yaś": "prāṇāpetam ity uktaḥ"
+   },
+   "rationale": "Vasubandhu objects that the sūtra does not contain 'prāṇāpetam' and that the word is unclear. 'prāṇātipātam' (the opponent's gloss) is not what the opponent quotes. The MS, Yaśomitra and the Chinese all have prāṇāpeta."
+  },
+  {
+   "page": 216,
+   "pradhan": "saṃvareṇopāsakaḥ prajñaptito, na tu bhikṣuśrāmaṇerāviti te tvetannecchanti",
+   "proposed": "saṃvareṇopāsakaḥ prajñapito, na tu bhikṣuśrāmaṇerāviti/ te tvetannecchanti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.21b line 3: 'vināpi hi saṃvareṇopāsakaḥ prajñapito na tu bhikṣuśrāmaṇerāv iti te tv etan' (prajñapito; OCR also prajñapito).",
+    "tib": "D4090 183b-8: dge bsnyen ni sdom pa med par yang btags kyi ... / kha che ba rnams ni 'di mi 'dod do (separate sentence).",
+    "xuanzang": "由佛教力施設 ... / 迦濕彌羅國毘婆沙師，不許... (separate sentence).",
+    "paramartha": "如世尊安立優婆塞 ... 罽賓國師不許此義.",
+    "yasomitra": "y19801-2: vināpi saṃvareṇopāsakaḥ prajñapita iti. mahānāmasūtre.",
+    "pradhan_fn": "none",
+    "other": "prajñapita 'has been designated (by the Teacher, in the Mahānāmasūtra)' answers the preceding śāstṛprajñaptivaśāt. 'prajñaptitas' is unidiomatic here. The iti closes Vasubandhu's own view; 'te tv etan necchanti kāśmīrāḥ' is a new sentence."
+   },
+   "ms_ref": [
+    {
+     "side": "4.21b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "prajñapito",
+    "Tib": "btags",
+    "T1558": "施設",
+    "T1559": "世尊安立",
+    "Yaś": "prajñapita iti"
+   },
+   "rationale": "The MS and Yaśomitra's pratīka read the participle prajñapitaḥ ('the upāsaka has been designated even without restraint'), which Yaśomitra locates in the Mahānāmasūtra. A daṇḍa is needed after iti, where all translations start a new sentence."
+  },
+  {
+   "page": 216,
+   "pradhan": "sasaṃtānacittavaśāt",
+   "proposed": "samādānacittavaśāt",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.21b line 5: after 'mṛdumadhyādhimātratvaṃ sa-' the word is covered by an ink blot/stain; only '...vaśāt' is clearly legible. The first member cannot be verified (OCR garbage 'sahasrakālamantrituṃ').",
+    "tib": "D4091 166b-28: yang dag par len pa'i sems kyi dbang las; D4090 183b-12: yang dag par len pa'i sems kyi dbang gis (yang dag par len pa = samādāna).",
+    "xuanzang": "皆隨受心有下中上品 (受心 = samādānacitta).",
+    "paramartha": "由求受故意有差別.",
+    "yasomitra": "y19805: yadi samutthāpakam asya cittaṃ mṛdu syāt (the mind that originates the restraint at the time of taking it).",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra T1563: 隨受心力. 'sasaṃtāna-citta' ('the mind with its series') makes no sense, and the arhat/pṛthagjana corollary depends on the mind at the moment of taking the vows."
+   },
+   "ms_ref": [
+    {
+     "side": "4.21b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "illegible (stain), ...vaśāt",
+    "Tib": "yang dag par len pa'i sems kyi dbang",
+    "T1558": "隨受心",
+    "T1559": "由求受故意",
+    "Yaś": "samutthāpakam asya cittaṃ"
+   },
+   "rationale": "Tibetan, Xuanzang, Paramārtha and Saṅghabhadra all say the grade of the restraint follows the mind with which it is taken (samādāna). Pradhan's sasaṃtāna- looks like a misreading of samādāna- (sa-mā-dā-na vs sa-saṃ-tā-na)."
+  },
+  {
+   "page": 216,
+   "pradhan": "abhedatvāt",
+   "proposed": "abhedyatvāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.22a line 2: after 'saṃghībhavanti /' the akṣara after 'abhe' seems to have a ya-component (dya), i.e. abhedyatvāt. OCR gives abhedatvāt. Not fully certain.",
+    "tib": "D4090 184a-8: gang zag brgyad po mi phyed pa'i phyir (mi phyed pa = abhedya, 'cannot be split'); D4091: dbye bar mi nus pa'i phyir (explicitly 'cannot be split').",
+    "xuanzang": "不可破故.",
+    "paramartha": "不可破故.",
+    "yasomitra": "y19830-1: saṃghībhavanty abhedyatvād iti. sadevakenāpi lokena mārgaṃ praty abhedyatvāt.",
+    "pradhan_fn": "p.216 fn 4: Y. अभेद्यत्वात्",
+    "other": "It also belongs with saṃghībhavanti (no daṇḍa), as in Yaśomitra's pratīka."
+   },
+   "ms_ref": [
+    {
+     "side": "4.22a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "abhed(y)atvāt (probably abhedyatvāt)",
+    "Tib": "mi phyed pa'i phyir / dbye bar mi nus pa'i phyir",
+    "T1558": "不可破故",
+    "T1559": "不可破故",
+    "Yaś": "abhedyatvāt"
+   },
+   "rationale": "The eight persons become a saṃgha because they cannot be divided (with respect to the path), not because of 'non-division'. Yaśomitra (cited by Pradhan himself), both Tibetan versions and both Chinese versions have the gerundive."
+  },
+  {
+   "page": 216,
+   "pradhan": "pratyakṣabhāvinaḥ saṃvaratvasyodbhāvanārtham",
+   "proposed": "pratyakṣabhāvinaḥ saṃgharatnasyodbhāvanārtham",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.22a line 4: 'pratyakṣabhāvinaḥ saṃgharatnasyo(dbhāvanārtham)', clearly saṃgharatna.",
+    "tib": "D4090 184a-16: de dag gi ni mngon sum du 'gyur ba'i dge 'dun dkon mchog brjod pa'i phyir ro (dge 'dun dkon mchog = saṃgharatna).",
+    "xuanzang": "彼經但為顯示當來現見僧寶.",
+    "paramartha": "此言為顯現在僧寶最勝功德.",
+    "yasomitra": "y19842-4: tatpratyakṣabhāvina iti. yat saṃgharatnaṃ tayos bhallikayor ... pratyakṣībhaviṣyati. tasyodbhāvanārtha...",
+    "pradhan_fn": "none",
+    "other": "The sūtra quoted concerns the future saṃgha, so 'saṃvaratva' is out of place."
+   },
+   "ms_ref": [
+    {
+     "side": "4.22a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃgharatnasyo-",
+    "Tib": "dge 'dun dkon mchog",
+    "T1558": "僧寶",
+    "T1559": "僧寶",
+    "Yaś": "yat saṃgharatnaṃ ... tasyodbhāvanārtha"
+   },
+   "rationale": "The passage explains the sūtra on going for refuge to the future saṃgha: it praises the jewel of the saṃgha that was about to appear. The MS, Yaśomitra and all translations read saṃgharatna. 'saṃvaratva' is a misreading."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 214,
+   "base": "aṣṭāṅgyānyupādīyante",
+   "probably": "aṣṭāṅgānyupādīyante (MS 4.19b l.6 aṣṭāṅgā-; if Pradhan really printed -āṅgyāny- it is a misprint)"
+  },
+  {
+   "page": 214,
+   "base": "smṛtināśo madaśca taiḥ//26//",
+   "probably": "//29// (kārikās 30, 31, 32 follow; Devanāgarī २९ misread as २६)"
+  },
+  {
+   "page": 214,
+   "base": "nṛtyagotavāditraṃ",
+   "probably": "nṛtyagītavāditraṃ"
+  },
+  {
+   "page": 214,
+   "base": "mārgāṅgaṃ ca'/",
+   "probably": "mārgāṅgaṃ ca/ (stray mark)"
+  },
+  {
+   "page": 215,
+   "base": "pūripūrṇakārī",
+   "probably": "paripūrṇakārī (MS 4.21a l.3, Yaś y19765, Pradhan p.216 paripūrṇakārī; if printed, a misprint)"
+  },
+  {
+   "page": 215,
+   "base": "darśayanti ⟦s7728⟧ sma+“jīvitaheto 12 rapyabhavyā",
+   "probably": "darśayanti sma “jīvitahetorapyabhavyā (footnote digit and stray +)"
+  },
+  {
+   "page": 215,
+   "base": "“avetyaprasādānvayaṃ",
+   "probably": "avetyaprasādānvayaṃ (no opening quote: the quotation begins at jīvitahetor)"
+  },
+  {
+   "page": 216,
+   "base": "rūpakāyasya pūrva paścāccāviśeṣāt",
+   "probably": "pūrvaṃ"
+  },
+  {
+   "page": 216,
+   "base": "[ya-di tarhi",
+   "probably": "yadi tarhi"
+  },
+  {
+   "page": 216,
+   "base": "gacchati' asau",
+   "probably": "gacchati asau (stray mark)"
+  }
+ ],
+ "notes": "All sides (4.19a–4.22b) are legible apart from a stain on 4.21b l.4–6. The MS confuses upāsaka/upavāsaka in this passage: it has the correct upāsaka in the question 'upāsakasyaivopavāsa', in 'śaraṇagamanād evopāsako' and in 'tathopāsako', but upavāsaka in the Mahānāma quotation (4.20b l.2) and in 'anupavāsako' (4.20a l.11). Pradhan printed upavāsaka at all six places. Not proposed, but worth checking: (1) p.216 'kuto visarjanam āveṇikadharmāṇām': the MS (4.21a l.11) does read āveṇikadharmāṇāṃ, yet no translation renders it (Tib: lan lta smos kyang ci dgos te / dge bsnyen gyi sdom pa shes pa su zhig...). Xuanzang's 必具五支 may point to something like avikala-; the place may be corrupt. (2) p.215 'ukto yathā mahānāmasūtre pāṭhaḥ': the MS has ukto, but Tib (mdo'i tshig ji lta bu yin zhe na), Xuanzang (經如何說) and Paramārtha (經言云何) all ask a question ('kathaṃ (tarhi)?'). Yaśomitra's pratīka begins at 'yathā'. (3) p.214 'natu ... kalpanta iti / pūrvakāḥ': Paramārtha takes 'iti pūrvakāḥ' as 'the old masters say', but Yaśomitra (y19713) construes pūrvakāḥ with samyagdṛṣṭyādayaḥ, so Pradhan is right. (4) p.214 'aṣṭamāṅgena': the MS (4.20a l.4) seems to read aṣṭamenāṅgena, which matches the Tibetan yan lag brgyad pa 'dis. It is merely different, so not proposed. (5) Pradhan's kārikā numbering //26// is presumably 29 (see transcription_suspects)."
+}

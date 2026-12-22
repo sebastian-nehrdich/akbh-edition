@@ -1,0 +1,222 @@
+{
+  "chunk": "p091-093",
+  "proposals": [
+    {
+      "page": 91,
+      "pradhan": "saṃskṛtaṃ savisaṃyogaphalam",
+      "proposed": "saṃskṛtaṃ savisaṃyogaṃ phalam",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.46a line 8 (row 5 R) checked: '...hetavaḥ saṃskṛtaṃ savisaṃyogaphalaṃ || phalaṃ dharmāḥ katame', i.e. the MS writes the compound (no anusvāra on -ga), like Pradhan.",
+        "tib": "no help (kārikā text not in the aligned segments)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y11048 kārikā pratīka 'saṃskṛtasavisaṃyogaṃ phalam iti'; y11050 'ākāśāpratisaṃkhyānirodhavarjyāḥ sarvadharmāḥ phalam'",
+        "pradhan_fn": "fn 1: Y. G. सविसंयोगं",
+        "other": "This is kārikā II.55c–d. Meter: 'saṃskṛtaṃ savisaṃyogaṃ' = 8 syllables and 'phalaṃ nāsaṃskṛtasya te' = 8 syllables; 'savisaṃyogaphalam' spoils the pāda. Sense: 'the fruit is the conditioned together with disjunction', savisaṃyogam qualifying saṃskṛtam."
+      },
+      "ms_ref": [{"side": "2.46a", "line": 8}],
+      "witnesses": {"MS": "saṃskṛtaṃ savisaṃyogaphalaṃ", "Yaś": "saṃskṛtasavisaṃyogaṃ phalam (y11048)"},
+      "rationale": "The kārikā pāda must read 'saṃskṛtaṃ savisaṃyogaṃ' (8 syllables), with 'phalaṃ' opening the next pāda 'phalaṃ nāsaṃskṛtasya te'. Yaśomitra's pratīka keeps savisaṃyogaṃ as a separate word. The MS compound is a scribal univerbation that breaks the meter."
+    },
+    {
+      "page": 91,
+      "pradhan": "kathaṃ vā mārgasya phalam",
+      "proposed": "kathaṃ vā / mārgasya phalam",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.46b line 1 checked: 'kasyedānīṃ tatphalaṃ | kathaṃ vā mārgasya phalaṃ | tadbalena prāpteḥ |'. The MS has no daṇḍa after vā, so its punctuation agrees with Pradhan. MS daṇḍas are not decisive.",
+        "tib": "'da ni de gang gi'am ji ltar na 'bras bu yin zhe na / lam gyi 'bras bu yin te / de'i stobs kyis 'thob pa'i phyir ro': the question is 'whose fruit, or how?' and 'lam gyi 'bras bu' is the answer",
+        "xuanzang": "若爾，誰果？果義如何？謂是道果，道力得故。: 道果 is the answer",
+        "paramartha": "若爾，是何法果？云何為果？是道果，由道力至得故。: 是道果 is the answer",
+        "yasomitra": "y11112–11118: 'kasyedānīṃ tat phalam iti mārgasya. ... kathaṃ vā tat phalam iti ... tadbalena prāpter' and 'kasya tat phalam iti. mārgasya tat phalaṃ. kathaṃ vā tat phalam iti. tadbalena prāpter iti'",
+        "pradhan_fn": "",
+        "other": "Two questions (kasya? kathaṃ vā?) get two answers (mārgasya phalam; tadbalena prāpteḥ)."
+      },
+      "ms_ref": [{"side": "2.46b", "line": 1}],
+      "witnesses": {"MS": "kasyedānīṃ tatphalaṃ | kathaṃ vā mārgasya phalaṃ | tadbalena prāpteḥ", "Tib": "de gang gi'am ji ltar na 'bras bu yin zhe na / lam gyi 'bras bu yin te", "T1558": "若爾，誰果？果義如何？謂是道果", "T1559": "是何法果？云何為果？是道果", "Yaś": "kasyedānīṃ tat phalam iti mārgasya (y11112)"},
+      "rationale": "Pradhan's daṇḍa makes 'kathaṃ vā mārgasya phalam' a single question ('or how is it the fruit of the path?'), which leaves 'kasya' without an answer. Every translation and Yaśomitra take 'mārgasya phalam' as the answer to 'kasya' and 'tadbalena prāpteḥ' as the answer to 'kathaṃ vā'. The break belongs after 'kathaṃ vā'."
+    },
+    {
+      "page": 91,
+      "pradhan": "uktaṃ tu paryāyeṇa heturiti sautrāntikāḥ",
+      "proposed": "uktaṃ tu paryāyeṇāhetur iti sautrāntikāḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 2.46b line 8 (end: 'uktaṃ tu paryāye') and line 9 (start: 'ṇāhetur iti sautrāntikāḥ') checked: the MS clearly has long ṇā, i.e. paryāyeṇāhetur.",
+        "tib": "'rgyu ma yin no zhes rnam grangs kyis gsungs so': 'it is said indirectly that it is NOT a cause' = paryāyeṇāhetuḥ",
+        "xuanzang": "無為非因，無經說因是無為故，有經說因唯有為故: 'there is a sūtra saying that causes are only conditioned', i.e. it was said indirectly that the unconditioned is not a cause",
+        "paramartha": "由別義亦說為因: 'indirectly it is also said to be a cause'. This supports Pradhan, but conflicts with the argument that follows.",
+        "yasomitra": "y11156–7 'uktaṃ tu paryāyeṇa hetur iti. paryāyeṇoktaṃ na svaśabdenety arthaḥ'. The sandhi is ambiguous (paryāyeṇa hetur / paryāyeṇāhetur). y11159 'te 'py anityā evety avadhāraṇād arthān na nityo hetur ity uktaṃ bhavati' shows that what was said indirectly is that nothing permanent is a cause.",
+        "pradhan_fn": "fn 8: MS. पर्यायेणा",
+        "other": "The proof text that follows ('ye hetavo ye pratyayā rūpasyotpādāya te 'py anityāḥ') shows indirectly that the unconditioned is not a cause. This is the Sautrāntika thesis ('naiva hi kvacid asaṃskṛtaṃ bhagavatā hetur ity uktam')."
+      },
+      "ms_ref": [{"side": "2.46b", "line": 8}, {"side": "2.46b", "line": 9}],
+      "witnesses": {"MS": "paryāyeṇāhetur iti", "Tib": "rgyu ma yin no zhes rnam grangs kyis gsungs so", "T1558": "有經說因唯有為故", "T1559": "由別義亦說為因", "Yaś": "paryāyeṇoktaṃ na svaśabdena (y11157); arthān na nityo hetur ity uktaṃ bhavati (y11159)"},
+      "rationale": "The Sautrāntikas deny that the unconditioned is a cause. The sentence says that the Buddha never called it a cause, but indirectly called it a non-cause, as the quoted sūtra on impermanent causes proves. Pradhan's 'paryāyeṇa hetur' contradicts the thesis and its proof. The MS reads paryāyeṇā (Pradhan fn 8), i.e. paryāyeṇāhetur, and the Tibetan and Xuanzang agree."
+    },
+    {
+      "page": 91,
+      "pradhan": "evaṃ yāvaddhi vijñānamiti",
+      "proposed": "evaṃ yāvad vijñānam iti",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.46b line 10 checked: 'evaṃ yāvadvijñānam iti' (dvi, no hi).",
+        "tib": "'rnam par shes pa'i bar du yang de dang 'dra'o': no particle",
+        "xuanzang": "廣說乃至識亦如是: no particle",
+        "paramartha": "乃至識亦爾",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'evaṃ yāvad vijñānam' is the stock abbreviation formula (cf. p. 92 'vistareṇa yāvad vijñānam'). A 'hi' has no function here."
+      },
+      "ms_ref": [{"side": "2.46b", "line": 10}],
+      "witnesses": {"MS": "evaṃ yāvadvijñānam iti", "Tib": "rnam par shes pa'i bar du yang de dang 'dra'o", "T1558": "乃至識亦如是", "T1559": "乃至識亦爾"},
+      "rationale": "Pradhan's 'yāvaddhi' looks like a misreading of 'yāvadvi(jñānam)' as 'yāvaddhi'. The MS has dvi, and no translation renders a particle. If our transcription introduced the 'hi', this is a transcription slip instead."
+    },
+    {
+      "page": 92,
+      "pradhan": "pratisaṃkhyānirodha” ityucyate",
+      "proposed": "katamo yaḥ pratisaṃkhyānirodha ity ucyate",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.47a line 5 checked: '...yo visaṃyoga ity uktam idānīṃ saṃyogaḥ katamaḥ yaḥ pratisaṃkhyānirodha ity ucyate'. 'katamaḥ yaḥ' is clearly written. The MS drops vi- of visaṃyogaḥ (Pradhan fn 9).",
+        "tib": "'da ni bral ba gang zhe na / ... gang so sor brtags pas 'gog pa'o zhes bshad pas': 'gang zhe na' = katamaḥ; 'gang' = yaḥ",
+        "xuanzang": "今問何法名為離繫？答是擇滅。: question + answer",
+        "paramartha": "今問：何法為離滅？答：是擇滅。",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 91 fn 9: MS. drops वि (Pradhan reports the MS here but not its 'katamaḥ yaḥ')",
+        "other": "Exact parallel to the preceding clause 'pratisaṃkhyānirodhaḥ katamo yo visaṃyoga ity uktam'. Only the full question-and-answer form makes the two definitions 'itaretarāśraya' (circular)."
+      },
+      "ms_ref": [{"side": "2.47a", "line": 5}],
+      "witnesses": {"MS": "idānīṃ saṃyogaḥ katamaḥ yaḥ pratisaṃkhyānirodha ity ucyate", "Tib": "da ni bral ba gang zhe na / gang so sor brtags pas 'gog pa'o", "T1558": "今問何法名為離繫？答是擇滅", "T1559": "今問：何法為離滅？答：是擇滅"},
+      "rationale": "The objection sets two catechism entries side by side: 'pratisaṃkhyānirodhaḥ katamo yo visaṃyogaḥ' and 'visaṃyogaḥ katamo yaḥ pratisaṃkhyānirodhaḥ'. Pradhan lost 'katamo yaḥ' in the second, though the MS has it ('katamaḥ yaḥ') and all three translations render the question and the relative. Read 'idānīṃ visaṃyogaḥ katamo yaḥ pratisaṃkhyānirodha ity ucyate'."
+    },
+    {
+      "page": 92,
+      "pradhan": "tadyathā hyandhakāre",
+      "proposed": "tathā hy andhakāre",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.47a line 8 checked: '...ākāśam / tathā hy andhakāre pratighātam avindanta ākāśam ity āhuḥ'. The MS has tathā, not tadyathā.",
+        "tib": "''di ltar mun pa'i nang dag na': 'di ltar is the regular rendering of tathā hi (tadyathā would be dper na)",
+        "xuanzang": "謂於闇中無所觸對: 謂 is explanatory, not an example marker",
+        "paramartha": "何故如此？於闇中彼人不得礙: an explanation, not an example",
+        "yasomitra": "y11196 'avindanta ity alabhamānāḥ' (does not cover the particle)",
+        "pradhan_fn": "none",
+        "other": "'tadyathā hi' is an odd collocation. The sentence gives the reason why space is called mere absence of the tangible (people call 'space' what they meet no resistance in), which is the job of tathā hi."
+      },
+      "ms_ref": [{"side": "2.47a", "line": 8}],
+      "witnesses": {"MS": "tathā hy andhakāre", "Tib": "'di ltar mun pa'i nang dag na", "T1558": "謂於闇中", "T1559": "於闇中"},
+      "rationale": "The MS reads 'tathā hy', and the Tibetan ''di ltar' presupposes tathā hi. Pradhan's 'tadyathā hy' combines an example marker with the causal hi, and does not fit an explanatory sentence."
+    },
+    {
+      "page": 92,
+      "pradhan": "utpannānuśayajanmanirodhaḥ pratisaṃkhyābalenānyasyānutpādaḥ",
+      "proposed": "utpannānuśayajanmanirodhe pratisaṃkhyābalenānyasyānutpādaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.47a line 8 checked: 'utpannānuśayajanma(ā?)nirodhaḥ pratisaṃkhyābalenānyasyānutpādaḥ'. Nominative, like Pradhan.",
+        "tib": "'phra rgyas dang skye ba skyes pa 'gags nas so sor brtags pa'i stobs kyis gzhan mi skye ba': 'gags nas = 'having ceased / when ... has ceased', a subordinate clause, not a second subject",
+        "xuanzang": "已起隨眠生種滅位，由簡擇力餘不更生，說名擇滅: 滅位 = 'in the state of cessation', locative",
+        "paramartha": "現在隨眠惑及生離滅，後餘集苦不更生，說名擇滅: sequential, ambiguous",
+        "yasomitra": "y11197 'utpannānuśayajanmanirodhe utpannānām anuśayānāṃ janmanaś ca nirodhe pratisaṃkhyābalena ... anyasyānuśayasya janmanaś ca anutpādaḥ'",
+        "pradhan_fn": "fn 2: Y. निरोधे",
+        "other": "With the nominative, the definition has two juxtaposed subjects without ca, and only the second defines pratisaṃkhyānirodha in the Sautrāntika sense of 'non-arising'."
+      },
+      "ms_ref": [{"side": "2.47a", "line": 8}],
+      "witnesses": {"MS": "utpannānuśayajanmanirodhaḥ", "Tib": "phra rgyas dang skye ba skyes pa 'gags nas", "T1558": "已起隨眠生種滅位", "T1559": "現在隨眠惑及生離滅", "Yaś": "utpannānuśayajanmanirodhe (y11197)"},
+      "rationale": "The Sautrāntika definition makes the non-arising of further anuśaya and birth the pratisaṃkhyānirodha, once those already arisen have ceased. Yaśomitra's pratīka has the locative, and the Tibetan and Xuanzang construe it as a temporal clause. The MS, however, has the nominative, so the reading stays uncertain."
+    },
+    {
+      "page": 92,
+      "pradhan": "anuśayānāmutpattau prajñāyāḥ",
+      "proposed": "anuśayānām anutpattau prajñāyāḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.47b lines 3–4 checked: line 3 ends 'punar āhuḥ / anu-', line 4 begins 'śayānām anutpattau prajñāyāḥ sāmarthyam ato 'sau pratisaṃkhyānirodhaḥ'.",
+        "tib": "'phra rgyas rnams mi skye bar bya ba la shes rab kyi nus pa yod do': 'power for the non-arising'",
+        "xuanzang": "由慧功能隨眠不生，名為擇滅",
+        "paramartha": "於隨眠惑不更生中，般若有功能",
+        "yasomitra": "not commented verbatim; y11214 'ato 'sau pratisaṃkhyānirodha iti'",
+        "pradhan_fn": "none",
+        "other": "Contrast with the next sentence: 'duḥkhasyānutpādaḥ ... na tasmin prajñāyāḥ sāmarthyam'. Prajñā has power over the NON-arising of the anuśayas, which is why that is called pratisaṃkhyānirodha."
+      },
+      "ms_ref": [{"side": "2.47b", "line": 3}, {"side": "2.47b", "line": 4}],
+      "witnesses": {"MS": "anuśayānām anutpattau", "Tib": "phra rgyas rnams mi skye bar bya ba la", "T1558": "隨眠不生", "T1559": "於隨眠惑不更生中"},
+      "rationale": "A nirodha cannot be defined by wisdom's power over the arising of the anuśayas. The argument contrasts wisdom's power over the non-arising of the anuśayas with its lack of power over the non-arising of suffering. The MS and all three translations have 'anutpattau'. Pradhan dropped an 'an-'."
+    },
+    {
+      "page": 92,
+      "pradhan": "atrāpyeṣa nayaḥ",
+      "proposed": "tatrāpy eṣa eva nayaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.48a line 6 checked: '...prahāṇāyety ucyeta / t(atr)āpy eṣa eva nayaḥ // athavā...'. 'eva' is clearly written. The akṣara(s) before -āpy are cramped: probably 'tatrā', possibly 'tā'.",
+        "tib": "'der yang tshul ni 'di kho na yin no': der = tatra, kho na = eva",
+        "xuanzang": "准前理釋，義亦無違 (free)",
+        "paramartha": "解釋道理悉應如此 (free)",
+        "yasomitra": "y11251 'eṣa eva naya iti'; y11253 'tatrāpy eṣa eva naya iti'",
+        "pradhan_fn": "none",
+        "other": "Correlative after 'athāpi ... ucyeta' ('if it should be said ..., then there too ...') takes tatra."
+      },
+      "ms_ref": [{"side": "2.48a", "line": 6}],
+      "witnesses": {"MS": "t(atr)āpy eṣa eva nayaḥ", "Tib": "der yang tshul ni 'di kho na yin no", "Yaś": "tatrāpy eṣa eva naya iti (y11253)"},
+      "rationale": "Yaśomitra quotes the clause twice with 'eva', once with 'tatrāpi'. The MS has 'eva', and the Tibetan renders both 'der' and 'kho na'. Pradhan omits 'eva'. 'tatra' (correlative to the conditional 'athāpi ... ucyeta') is better than 'atra'."
+    },
+    {
+      "page": 93,
+      "pradhan": "yadyapyasaṃskṛtamabhāvamātraṃ",
+      "proposed": "yady asaṃskṛtam abhāvamātraṃ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.48b line 6 checked: '...upacchandanārtham || yadyasaṃskṛtam abhāvamātraṃ syān nirodha'. No 'api'.",
+        "tib": "'gal te 'dus ma byas med pa tsam zhig yin na': plain conditional",
+        "xuanzang": "若無為法唯非有者: plain conditional",
+        "paramartha": "若無為唯無所有: plain conditional",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Same objection formula a few lines below: 'yady asaṃskṛtam abhāvamātraṃ syād ākāśa...'"
+      },
+      "ms_ref": [{"side": "2.48b", "line": 6}],
+      "witnesses": {"MS": "yadyasaṃskṛtam abhāvamātraṃ", "Tib": "gal te 'dus ma byas med pa tsam zhig yin na", "T1558": "若無為法唯非有者", "T1559": "若無為唯無所有"},
+      "rationale": "The objection is a plain conditional: 'if the unconditioned were mere absence, cessation would not be a noble truth'. 'yady api' ('even if') gives the wrong sense. The MS, all translations and the parallel objection that follows have 'yadi'."
+    },
+    {
+      "page": 93,
+      "pradhan": "yat svalpasya duḥkhasyāśeṣaprahāṇaṃ",
+      "proposed": "yat khalv asya duḥkhasyāśeṣaprahāṇaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.49a line 9 checked: 'evaṃ hy āha | yat khalv asya duḥkhasyāśeṣaprahāṇaṃ pratiniḥsa(rgo)...'.",
+        "tib": "'sdug bsngal 'di ma lus par spangs pa': ''di' = asya ('this suffering'); nothing for 'small'",
+        "xuanzang": "所有眾苦皆無餘斷: no 'small'",
+        "paramartha": "是眾苦無餘滅: 是 = asya",
+        "yasomitra": "y11329 'yat khalv asyeti vistaraḥ'",
+        "pradhan_fn": "none",
+        "other": "The sūtra contrasts 'asya duḥkhasya' (present suffering) with 'anyasya ca duḥkhasya' (other, future suffering). 'svalpa' has no place in it."
+      },
+      "ms_ref": [{"side": "2.49a", "line": 9}],
+      "witnesses": {"MS": "yat khalv asya duḥkhasya", "Tib": "sdug bsngal 'di", "T1558": "所有眾苦", "T1559": "是眾苦", "Yaś": "yat khalv asyeti (y11329)"},
+      "rationale": "Yaśomitra's pratīka and the MS read 'yat khalv asya'. The Tibetan ''di' confirms the demonstrative, which pairs with the following 'anyasya ca duḥkhasya'. Pradhan's 'svalpasya' ('of the small') is a misreading of khalv asya."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 93, "base": "prāptivicchedāydyo", "probably": "prāptivicchedād yo"},
+    {"page": 92, "base": "svarasa nirodhād", "probably": "svarasanirodhād (Pradhan fn 4: Y. svarasaṃ)"},
+    {"page": 93, "base": "viruddhāśraya lābhāt", "probably": "viruddhāśrayalābhāt"},
+    {"page": 91, "base": "te-pyanityā", "probably": "te'pyanityā"},
+    {"page": 91, "base": "kāraṇahe-turneṣyate", "probably": "kāraṇaheturneṣyate (line-break hyphen)"}
+  ],
+  "notes": "MS sides 2.46a–2.49a are clear and were checked on the images for every proposal. MS punctuation does not separate 'kathaṃ vā' from 'mārgasya phalam' (p. 91), so that proposal rests on the translations and Yaśomitra. Considered and not proposed: (1) Yaśomitra (y11123, Pradhan p. 91 fn 4) quotes 'tatrāsāmarthyāt' after 'na visaṃyogaḥ'. The MS (2.46b l.2) and the Tibetan lack it, and Xuanzang's 非於擇滅故 is ambiguous, so it may be a gloss. (2) 'phalaṃ dharmāḥ katame' (p. 91): all three translations render 'phaladharmāḥ' (果法, 'bras bu'i chos), but the MS clearly has 'phalaṃ dharmāḥ'. Not changed. (3) 'āgamaś cāpy abhāvamātraṃ dyotayati' (p. 93): Yaś y11327 lemma 'abhāvamātratvam' and Tib 'med pa tsam nyid' point to '-mātratvaṃ'. The MS has '-mātraṃ', and the sense is the same. (4) The MS appears to omit 'nirodho' in the sūtra list (2.49a l.9). Tib and Xuanzang have it, so Pradhan stands. (5) 'tadutpannāyāṃ' (p. 92): Tib suggests a correlative 'te' (ta utpannāyāṃ), but the MS at 2.47b l.11 is unclear. Not proposed. (6) In the alignment, Tib s3347/s3348 attaches the Sautrāntika attribution to the first sentence. The sense is unaffected."
+}

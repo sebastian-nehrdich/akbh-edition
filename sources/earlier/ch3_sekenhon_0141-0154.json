@@ -1,0 +1,245 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  141,
+  154
+ ],
+ "pages_read": [
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154
+ ],
+ "notes_seen": 26,
+ "items": [
+  {
+   "jp_page": 141,
+   "printed_page": "一二五",
+   "note": "1",
+   "quote": "玄奘譯にだけは次に「諸字界中義非一故。而音短者如設建途及羯建途略。故無過。」といふ一文が入つてゐて、その大部分を稱友と安慧とがその疏の中に引用してゐるのに、眞諦譯と西藏譯には缺けてゐる。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 125,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "gandharva ityucyate / dhātūnāmanekārthatvāt / hrasvatvaṃ śakandhukarkandhuvat / alpeśākhyastu",
+   "new": "gandharva ityucyate / alpeśākhyastu",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The book's bhāṣya translation (PDF p.138) omits this sentence, following Tib and Paramārtha; it is found only in Xuanzang (and largely quoted by Yaśomitra and Sthiramati). The note records the absence without explicitly deleting it from the Sanskrit; the note marker sits on p.138 (outside range), the note text starts on p.141."
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "一二六",
+   "note": "text",
+   "quote": "香を齅ぎて香・味に貪著せる彼等が命終するとき、蟲の身體となるべき業を覺し (vibodhya)、彼の渇愛 (tṛṣṇā) によりて蟲の中へ生ずべし",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 126,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "karma prabodhya tayā",
+   "new": "karma vibodhya tayā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Sanskrit form in the translation agrees with Yaśomitra's lemma (Pradhan fn.2: Y. vibodhya)."
+  },
+  {
+   "jp_page": 143,
+   "printed_page": "一二七",
+   "note": "text",
+   "quote": "一〔業〕の引なるが故に (eka-karmākṣepāt)、異なれる衆〔同分〕の中有によりては、〔それと〕異なれる〔衆〕同分中に生るること能はざるが故に",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 126,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "śakyamutpattumekakāmākṣepāditi",
+   "new": "śakyamutpattumekakarmākṣepāditi",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Sanskrit form in parentheses; Pradhan fn.6 Y. ekakarmā...; Yaśomitra's gloss on 一業の引なるが故に (p.148)."
+  },
+  {
+   "jp_page": 144,
+   "printed_page": "一二八",
+   "note": "text",
+   "quote": "「そのとき健達縛に、二心の中にて、隨貪と相應せるか、瞋恚と相應せるかの、何れかの心が現前す (sammukhī-bhavati)」",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 126,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "saṃmukhībhūtaṃ bhavatyanunaya",
+   "new": "saṃmukhībhavatyanunaya",
+   "already": false,
+   "evidence": [
+    "other: Poussin's edition / Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "The Sanskrit verb quoted in the translation of the Prajñapti citation is sammukhībhavati, Pradhan has saṃmukhībhūtaṃ bhavati. No note."
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "一二九",
+   "note": "text",
+   "quote": "全く別なる諸大種なり。譬へば葉蟲の如し。不淨に依止して生ずるを密意して説けるが故に (abhisaṃdhi-vacanāt)、經とも亦相違せず",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 127,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "aśucisaṃniśrayotpattyabhisaṃbandhi vacanāttu",
+   "new": "aśucisaṃniśrayotpattyabhisaṃdhivacanāttu",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.6: Y. ...bhisandhi. Yaśomitra (book p.150) glosses 密意 = 意趣 (abhiprāya)."
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "一二九",
+   "note": "text",
+   "quote": "業力による精と血 (śukla-śoṇita) との諸大種 (mahā-bhūtāni) そのものが",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 127,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kimasya śukraśoṇitamahābhūtāny",
+   "new": "kimasya śuklaśoṇitamahābhūtāny",
+   "already": false,
+   "evidence": [
+    "other: Poussin's edition / Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Orthographic variant śukla/śukra only (printed as śu˙la-śo˙ita, ink damaged)."
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "一二九",
+   "note": "text",
+   "quote": "濕生の生 (yoni) に生るるは、業に隨つて淨または不淨なる、生るる處に、香を欲するが故に、往く。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 127,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "upapattisthānaṃ gatvābhilāṣāt gacchatya",
+   "new": "upapattisthānaṃ gandhābhilāṣāt gacchatya",
+   "already": false,
+   "evidence": [
+    "conjecture",
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Implicit in the translation 香を欲するが故に (cf. note 6 on p.152 discussing 香/處 in Xuanzang and Tib). Pradhan's gatvābhilāṣāt is evidently an error for gandhābhilāṣāt; the book gives no Sanskrit here."
+  },
+  {
+   "jp_page": 152,
+   "printed_page": "一三六",
+   "note": "6",
+   "quote": "以下に相當する玄奘譯は「隨業所應香有淨穢」であつて、「香に淨穢がある」ことになつてゐるが、西藏譯では「生處」即ち「處」に淨穢があることになつてゐる。眞諦譯は玄奘譯と一致する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 127,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "amedhyaṃ medhyaṃ vā yathākramam",
+   "new": "amedhyaṃ medhyaṃ vā yathākarma",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 業に隨つて淨または不淨なる (Xuanzang 隨業所應) implies yathākarma for Pradhan's yathākramam; implicit, no Sanskrit quoted. Note marker 6 on p.145."
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "一三五",
+   "note": "2",
+   "quote": "以下に相當する玄奘譯は「所遣不淨泄至胎時」…この玄奘譯は稱友疏に引用する梵文倶舍論、眞諦譯とも一致するのに、いまこの西藏譯だけが異なつてゐる。即ち梵文は tasmiṁś cāśucau garbha-sthāna-saṁprāpte（而してかの不淨が胎の處に至れるとき）であるから",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 126,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "garbhasthānasaṃ prāpte",
+   "new": "garbhasthānasaṃprāpte",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Only the spacing differs (Pradhan's print also has the space). Reading otherwise agrees with Pradhan; the note is about Tib vs Xuanzang interpretation. Marker 2 on p.144."
+  },
+  {
+   "jp_page": 153,
+   "printed_page": "一三七",
+   "note": "10",
+   "quote": "梵文テキストとプーサン氏校訂本と及び西藏譯と、いづれも「これが説かるべし (vaktavyam etat)」とあり、そして西藏譯本論の北京版もこれに同じい。いまは漢譯及びデルゲ版によつて「これは可なる所説ではない (a-vaktavyam etat)」と改めた。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 126,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "ekakāmākṣepāditi vaktavyametat",
+   "new": "ekakāmākṣepādityavaktavyametat",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "other: Derge Tib against Peking"
+   ],
+   "stance": "emends",
+   "comment": "Marker in the Vyākhyā section (p.148), but the bhāṣya translation (p.143) has the same reading これは可なる所説に非ず, and the note cites the Tibetan of the bhāṣya (本論). new keeps Pradhan's ekakāmā (see separate item for ekakarmā)."
+  },
+  {
+   "jp_page": 153,
+   "printed_page": "一三七",
+   "note": "17",
+   "quote": "梵文テキストには「見らるるならん (dṛśyeta)」とあるけれども、プーサン氏校訂本並びに西藏譯 (snaṅ-ṅo) に據つて「見らる (dṛśyate)」と訂正した。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 127,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "tatra cāyaṃ yogo dṛśyate",
+   "new": "tatra cāyaṃ yogo dṛśyate",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "other: Poussin's edition"
+   ],
+   "stance": "emends",
+   "comment": "Correction of the bhāṣya lemma in Wogihara's Vyākhyā (dṛśyeta); Pradhan already reads dṛśyate (his fn.7: Y. dṛśyeta)."
+  }
+ ]
+}

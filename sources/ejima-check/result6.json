@@ -1,0 +1,36 @@
+[
+ {
+  "n": 1000,
+  "id": "h006-0023",
+  "verdict": "fix_ref",
+  "ejima_text": "atha vā yāny etāni cakṣurādīny uktāni",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [
+   {
+    "n": "1",
+    "text": "(1)“atha vā” left out in Ms, supplemented acc. to YM(24.26), T(yaṅ na), Z(163a11:復次), X(2b16:或復)."
+   }
+  ],
+  "ref": "p. 8, n. 1",
+  "ms": "differs",
+  "comment": "Footnote exists, ref was e-text only."
+ },
+ {
+  "n": 1001,
+  "id": "",
+  "verdict": "exact",
+  "ejima_text": "avijñaptis tarhi na rūpaṃ prāpnoti/",
+  "pdf_page": 38,
+  "printed_page": "14",
+  "notes": [
+   {
+    "n": "10",
+    "text": "“rūpaṃ” missed in Ms. YM(35.3):na rūpaṃ prāpnoti."
+   }
+  ],
+  "ref": "p. 14, n. 10",
+  "ms": "differs",
+  "comment": "checked by hand on the page image"
+ }
+]

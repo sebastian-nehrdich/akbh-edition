@@ -1,0 +1,46 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  127,
+  140
+ ],
+ "pages_read": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "notes_seen": 12,
+ "items": [
+  {
+   "jp_page": 140,
+   "printed_page": "一三六",
+   "note": "1",
+   "quote": "(1)……(1) 原文ではこの部分は、次のパラグラフの最初の文章の次に置かれている。両漢訳でもそうなっているようである。しかし、チベット訳の文章の順序の方が理解しやすいので、それに従った。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 1,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "abhyuddhṛtavān iti // ya evamātmaparahitapratipattisaṃpadā yuktastasmai nama skṛtyeti śirasā praṇipatya / yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti /",
+   "new": "abhyuddhṛtavān iti // yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti / ya evamātmaparahitapratipattisaṃpadā yuktastasmai namaskṛtyeti śirasā praṇipatya /",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "The marked passage 'yathārtham aviparītaṃ śāstīti ... na tv ṛddhivarapradānaprabhāveṇeti' (translated 真実に、不顛倒に、教えるからまことの師である ... 神通〔の力〕や恵みを垂れる力によってではない) is placed in the translation before 'ya evam ... tasmai namaskṛtyeti śirasā praṇipatya', following the Tibetan order against Pradhan and (apparently) both Chinese translations. The translation adopts the order; the note only says it is easier to understand. Cf. Pradhan's own fn. 2 on p. 1, which also suggests a rearrangement around tasmai namaskṛtya. Our transcription has 'nama skṛtyeti' (page-break split); new joins it. Audit: verified on page image (PDF 140); note markers (1)……(1) bracket 真実に…ではない, placed after 引き出された and before section 3 (敬礼してとは頭を足に接して).",
+   "audit": "kept"
+  }
+ ]
+}

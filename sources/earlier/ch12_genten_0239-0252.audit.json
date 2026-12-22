@@ -1,0 +1,221 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  239,
+  252
+ ],
+ "pages_read": [
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 240,
+   "printed_page": "236",
+   "note": "1",
+   "quote": "原文が rūpāṇi trīṇyapi とあるのは悪い。rūpāṇyapi とする（マニュスクリプトにはそうあったと校訂者は脚註する）か、或いは trīṇyapi とするかでなくてはならぬ。後者ならばここに訳したように理解されて両漢訳に合致し、前者なら「色も亦その地に属する」というように理解されてチベット訳に合致する。どちらにしても眼・色・識が初静慮地に属すると説くことでは同じ意味に帰着する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 35,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "paśyato rūpāṇi trīṇyapi tadbhūmikāni",
+   "new": "paśyato trīṇyapi tadbhūmikāni",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "MS",
+    "Tib",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book rejects 'rūpāṇi trīṇyapi'; either rūpāṇyapi (MS per Pradhan fn 3; agrees with Tib) or trīṇyapi (agrees with both Chinese). The translation follows trīṇyapi; alternative new reading: 'paśyato rūpāṇyapi tadbhūmikāni'. Image prints trīṇyapi (the earlier note that the book prints 'triṇyapi' was an OCR artefact).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 241,
+   "printed_page": "239",
+   "note": "text",
+   "quote": "「力がある (indati) から根 (indriya) である」と解釈される〕。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 38,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tasya indantīti indriyāṇi",
+   "new": "tasya indatīti indriyāṇi",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Form quoted in parentheses in the translation (p. 239 printed): 「力がある (indati) から根 (indriya) である」, singular indati against Pradhan's indantīti; Pradhan fn 1 'Y. one reading is indati'. No note argues for it (note 1 only discusses the Chinese gloss 光顕 and indanti/√indh), so it may be only a citation of the verb form.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 248,
+   "printed_page": "244",
+   "note": "3",
+   "quote": "原文の sādhāraṇa を Yaś p. 93, l. 14 によって saṃdhāraṇa と訂正して読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 38,
+   "pradhan_line": 17,
+   "cited_ref": "Yaś p. 93, l. 14",
+   "old": "nikāyasabhāgasaṃbandhasādhāraṇayoḥ",
+   "new": "nikāyasabhāgasaṃbandhasaṃdhāraṇayoḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translated 〔衆同分を〕続けて保持すること.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 244,
+   "printed_page": "240",
+   "note": "4",
+   "quote": "この句は両漢訳のみに見える。しかし出典は既に知られているように根本説一切有部毘奈耶雑事巻一一に見られ、シャマタデーヴァは「入胎経」の名の下にそれを引いている（Śam 118-5-3）。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 38,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "punarbhavasaṃbandhe yathoktaṃ",
+   "new": "punarbhavasaṃbandhe yathoktaṃ sūtre",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note 4 is attached to the bracketed 〔経中に〕 the translation supplies before the gandharva quotation: the words 'in a sūtra' are only in both Chinese versions (not Skt, not Tib); the note then observes that the source is actually the Mūlasarvāstivāda Vinaya Kṣudrakavastu. The translation supplies the phrase only in brackets; no Sanskrit addition is really proposed. Recorded for completeness.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 248,
+   "printed_page": "244",
+   "note": "6",
+   "quote": "この句は両漢訳とチベット訳のデリゲ版にのみ見える。称友疏には 'ityuktaṃ sūtre' の句があって、校訂者はこれを倶舎論の本文と見做している。原文にこの句が無いのは脱漏と見るべきであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 39,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "saumanasyādaya iti vaibhāṣikāḥ",
+   "new": "saumanasyādaya ityuktaṃ sūtre iti vaibhāṣikāḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "Yaśomitra",
+    "Wogihara"
+   ],
+   "stance": "emends",
+   "comment": "Translation supplies 〔経中に説かれているからである〕 after the three quotations ('楽を得た人の心は静まる' / '信は苦をその因とする' / '喜などは六つの捨離に依る') and before 'と毘婆沙師らは'. Pradhan's fn 2 (Y. adds ityuktaṃ sūtre) is attached after 'samādhīyate', so the exact insertion point may differ; the book's position is after the last quotation. The translation also divides 'duḥkhopaniṣac chraddhā' and 'ṣaṇ naiṣkramyāśritāḥ saumanasyādayaḥ' as separate quotations.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 243,
+   "printed_page": "241",
+   "note": "text",
+   "quote": "「楽を得た人の心は静まる」とも「信は苦をその因とする」とも「喜などは六つの捨離に依る」とも〔経中に説かれているからである〕",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 39,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "duḥkhopaniṣacchraddhāṣaṇṇaiṣkramyāśritāḥ saumanasyādaya",
+   "new": "duḥkhopaniṣac chraddhā/ ṣaṇ naiṣkramyāśritāḥ saumanasyādaya",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "other: sūtra sources identified in note 6 (MĀ 163 for the third)"
+   ],
+   "stance": "suggests",
+   "comment": "Translation treats Pradhan's run-together string as two separate sūtra quotations ('duḥkhopaniṣac chraddhā' and 'ṣaṇ naiṣkramyāśritāḥ saumanasyādayaḥ'); note 6 identifies three distinct quotations. Pure division/punctuation, no change of letters.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 247,
+   "printed_page": "245",
+   "note": "7",
+   "quote": "新訳「不共事於眼等根不可立為別増上用」。旧訳「是故眼耳二根於不共因中不応更立増立」。原文もチベット訳も否定文になっていない。それをそのまま意味の通じるよう理解しようとすれば、ここに訳出したようになるが、おそらく否定詞を有する両漢訳の文の方が正しいであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 39,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "pṛthagādhipatyaṃ yujyeta",
+   "new": "pṛthagādhipatyaṃ na yujyeta",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "other: Sthiramati's Tattvārtha (Tib, Sthi 262-1-6) also negative"
+   ],
+   "stance": "suggests",
+   "comment": "Book suggests the negated sense of both Chinese versions is correct against Sanskrit and Tib, but proposes no Sanskrit wording; 'na' insertion is our reconstruction of the implied reading. Translation itself follows the unnegated text.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 247,
+   "printed_page": "245",
+   "note": "8",
+   "quote": "原文 cakṣuṣaścakṣūrūpo- を諸訳によって cakṣuṣo rūpo- と訂正して読む。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 39,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "cakṣuṣaścakṣūrūpopalabdhāvadhikamaiśvaryam",
+   "new": "cakṣuṣo rūpopalabdhāvadhikamaiśvaryam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "'諸訳によって' = according to the translations (Tib and Chinese).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 247,
+   "printed_page": "245",
+   "note": "9",
+   "quote": "原文の viṣkabhyate は Yaś (p. 97, l. 13) では viṣkambhyate とある。しかしまさしくはこの動詞は vi-√skambh でなくて vi-√stambh であるかも知れない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 39,
+   "pradhan_line": 21,
+   "cited_ref": "Yaś (p. 97, l. 13)",
+   "old": "kleśāśca viṣkabhyante",
+   "new": "kleśāśca viṣkambhyante",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Book contrasts Pradhan's viṣkabhyante (quoted as viṣkabhyate) with Yaś viṣkambhyante (Pradhan fn 8 has the same), and adds that the verb may properly be vi-√stambh (i.e. viṣṭambhyante); a doubt rather than a firm emendation.",
+   "audit": "kept"
+  }
+ ]
+}

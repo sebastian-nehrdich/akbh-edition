@@ -1,0 +1,241 @@
+{
+  "chunk": "c18_p378-380",
+  "proposals": [
+    {
+      "page": 378,
+      "pradhan": "ata upabhogaparihāṇivacanādakopyadharmaṇaḥ sūtravirodhaḥ",
+      "proposed": "ata upabhogaparihāṇivacanād akopyadharmaṇaḥ sūtrāvirodhaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.38b line 8 checked: clearly सूत्राविरोधः (sūtrāvirodhaḥ), long ā before vi.",
+        "tib": "mdo dang mi 'gal lo (all three Tib versions) = 'there is no contradiction with the sūtra'.",
+        "xuanzang": "約受用退，說不動法退現法樂，無相違過 = no fault of contradiction.",
+        "paramartha": "此不違經 = this does not contradict the sūtra.",
+        "yasomitra": "y31086 pratīka prints 'sūtravirodha iti' (sandhi/avagraha lost), but the gloss y31090 'tasya sūtrasyāvirodhaḥ' shows he read avirodhaḥ.",
+        "pradhan_fn": "none",
+        "other": "The argument concludes that the sūtra speaking of an akopyadharman falling from dṛṣṭadharmasukhavihāras is reconciled by upabhogaparihāṇi; 'contradiction' inverts the sense."
+      },
+      "rationale": "Pradhan's sūtravirodhaḥ says the opposite of what the argument concludes. MS, Tibetan, both Chinese versions and Yaśomitra's gloss all have 'no contradiction with the sūtra' (sūtra-avirodhaḥ)."
+    },
+    {
+      "page": 378,
+      "pradhan": "ata etadcodyamityaparihāṇivādī",
+      "proposed": "ata etad acodyam ity aparihāṇivādī",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.38b line 9 checked: अत एतदचोद्यमित्यपरिहाणिवादी, with the a- of acodyam present (OCR also etadacodyam).",
+        "tib": "de'i phyir 'di ni klan kar mi rung ngo = this cannot be objected (a-codya).",
+        "xuanzang": "不應為難 = should not be raised as an objection.",
+        "paramartha": "是故此義不可難.",
+        "yasomitra": "y31105 'ata etad acodyaṃ'; y31117 'ata etad acodyam iti'.",
+        "pradhan_fn": "none",
+        "other": "'etadcodyam' is not valid sandhi (would be etac codyam) and gives the opposite sense."
+      },
+      "rationale": "The aparihāṇivādin concludes that the objection is not to be raised; all witnesses read acodyam. The base form etadcodyam is a non-word; it may be a slip of our transcription rather than of Pradhan, but the text must read etad acodyam."
+    },
+    {
+      "page": 378,
+      "pradhan": "\"dhandhā bhikṣava āryaśrāvakasya smṛtisaṃpramoṣā",
+      "proposed": "dhandhā bhikṣavaḥ śrutavata āryaśrāvakasya smṛtisaṃpramoṣāḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.38b line 10 checked: after bhikṣava one reads श्रुतवत (OCR 'śrutavatsvāryaśrāvakasya'), i.e. śrutavata āryaśrāvakasya.",
+        "tib": "'phags pa nyan thos thos pa dang ldan pa = the learned (śrutavat) noble disciple.",
+        "xuanzang": "如是多聞諸聖弟子 = learned (多聞) noble disciples.",
+        "paramartha": "聖弟子 only, no 'learned'.",
+        "yasomitra": "Here only 'dhandhā iti mandāḥ' (y31119). But the same sūtra is quoted at y24215: 'dhandhāḥ khalu bhikṣavaḥ śrutavata āryaśrāvakasya smṛtisaṃpramoṣā utpadyaṃte'.",
+        "pradhan_fn": "none",
+        "other": "Standard formula śrutavān āryaśrāvakaḥ."
+      },
+      "rationale": "MS, Tibetan, Xuanzang and Yaśomitra's own citation of the same sūtra elsewhere all have śrutavataḥ; Pradhan has dropped it from the quotation."
+    },
+    {
+      "page": 378,
+      "pradhan": "kṣipramevāntaṃ parikṣayaṃ sapadi saṃga-cchatīti",
+      "proposed": "kṣipram evāntaṃ parikṣayaṃ paryādānaṃ gacchatīti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.38b line 10 (end) and 6.39a line 1 (start) checked: line ends …परिक्षयं प(र्)यादानं ग, next side begins च्छतीति. OCR 'paryādānam' / 'kṛṣṇīti'. Nothing like sapadi.",
+        "tib": "nub pa dang yongs su zad pa dang yongs su gtugs par 'gyur ro: three terms, the third (yongs su gtugs pa) = paryādāna.",
+        "xuanzang": "速復還能令所退起盡沒滅離: a sequence of terms; no 'sapadi'.",
+        "paramartha": "速得滅盡: too free to decide.",
+        "yasomitra": "y24216 (same sūtra quoted elsewhere): 'atha ca punaḥ kṣipram evāstaṃ parikṣayaṃ paryādānaṃ gacchaṃtīti'. Cf. y8953 'parikṣayaṃ paryādānaṃ gacchaṃti'.",
+        "pradhan_fn": "fn 1: Ms. पपदि (Pradhan apparently misread paryādā- as papadi and conjectured sapadi).",
+        "other": "astaṃ/antaṃ parikṣayaṃ paryādānaṃ gacchati is a fixed sūtra formula."
+      },
+      "rationale": "Pradhan's sapadi saṃgacchati is a conjecture from a misread MS (his fn: papadi). The MS has paryādānaṃ gacchatīti, which is the fixed formula confirmed by the Tibetan three-term series and by Yaśomitra's citation of the same sūtra."
+    },
+    {
+      "page": 378,
+      "pradhan": "kṣipramevāntaṃ parikṣayaṃ",
+      "proposed": "kṣipram evāstaṃ parikṣayaṃ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.38b line 10 checked; OCR reads 'evāntaṃ'; न्तं and स्तं are hard to tell apart on this image; I cannot confirm either.",
+        "tib": "nub pa ('setting, going down') is the usual rendering of asta(ṃ gam-), not of anta.",
+        "xuanzang": "沒 in 起盡沒滅離 may render astaṃ; not decisive.",
+        "paramartha": "no help.",
+        "yasomitra": "y24216, same sūtra: 'kṣipram evāstaṃ parikṣayaṃ paryādānaṃ gacchaṃtīti'.",
+        "pradhan_fn": "none",
+        "other": "astaṃ gacchati is the idiom; antaṃ gacchati is possible but less apt in the formula."
+      },
+      "rationale": "The Tibetan nub pa and Yaśomitra's citation of the same sūtra point to astaṃ. The MS image does not settle it, so this is only possible."
+    },
+    {
+      "page": 378,
+      "pradhan": "tasya mṛdvindriyagotraṃ bhavatīti nālpena vyāvartayituṃ śakyate",
+      "proposed": "tasya mṛdvindriyagotram abhyastaṃ bhavatīti nālpena vyāvartayituṃ śakyate",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.39a lines 4–5 checked: …तस्य मृद्विन्द्रि | यगोत्रं भवतीति नाल्पेन…: the MS has no extra word, so it agrees with Pradhan.",
+        "tib": "des dbang po rtul po'i rigs de shin tu goms par byas pa yin pas 'bad pa chung ngus bzlog par mi nus te = 'he has thoroughly habituated that weak-faculty lineage, so it cannot be turned with little effort' (shin tu goms par byas pa = (aty)abhyasta).",
+        "xuanzang": "彼鈍根性由久串習，非少功力可能令轉 = long habituated.",
+        "paramartha": "此人於長時已數習軟根性 = has long repeatedly practised.",
+        "yasomitra": "y31128 'katham abhyastam ity āha. śaikṣāśaikṣamārgābhyāṃ dṛḍhīkṛtatvād iti': the pratīka that follows is glossed as answering 'how is it abhyasta?', which implies abhyastam stood in the preceding sentence.",
+        "pradhan_fn": "fn 4 (the kārikā word atisevanāt missing in MS and supplied from LVP) shows the MS is defective just here.",
+        "other": "Without a participle the sentence does not explain atisevanāt: being mṛdvindriya by itself is no reason why the gotra is hard to turn."
+      },
+      "rationale": "All three translations and Yaśomitra's 'katham abhyastam' presuppose a word meaning 'thoroughly habituated' glossing the kārikā's atisevanāt. The MS lacks it, but the MS has also lost the kārikā word itself here. abhyastam (or atyabhyastam) is the likeliest supplement."
+    },
+    {
+      "page": 378,
+      "pradhan": "dṛṣṭacāptatāyāmekaikaḥ",
+      "proposed": "dṛṣṭyāptatāyām ekaikaḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.39a line 6 checked: …दृढीकृतत्वात् । दृष्ट्याप्ततायामेकैकः: dṛṣṭyāpta-, no -ca-.",
+        "tib": "mthong bas thob la re re'o (kārikā) = dṛṣṭiprāpta/dṛṣṭyāpta; no 'ca'.",
+        "xuanzang": "no help on form.",
+        "paramartha": "於見至一一.",
+        "yasomitra": "Y uses the form dṛṣṭyāpta- (y31258 'śraddhādhimuktadṛṣṭyāptau'); y31130 paraphrases 'dṛṣṭiprāptatāyāṃ ca'.",
+        "pradhan_fn": "none",
+        "other": "dṛṣṭacāpta- is not a word; metre (8 syllables) is satisfied by dṛṣṭyāptatāyām ekaikaḥ."
+      },
+      "rationale": "dṛṣṭacāptatāyām is a non-word (ṭyā misread as ṭacā). The MS clearly has dṛṣṭyāptatāyām, the short form of dṛṣṭiprāpta that Yaśomitra also uses. This may be a slip of our transcription rather than of Pradhan."
+    },
+    {
+      "page": 379,
+      "pradhan": "dṛṣṭiprāptāyāṃ pratividhyamānāyāmeka evānantaryamārgo",
+      "proposed": "dṛṣṭiprāptatāyāṃ pratividhyamānāyām eka evānantaryamārgo",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.39a line 6 (end) checked: दृष्टि(प्र)ाप्ततायां प्रतिविध्यमाना | (line 7) याम्: -ptatāyāṃ, with -tā-.",
+        "tib": "mthong bas thob pa rtogs par byed na: no help on the abstract suffix.",
+        "xuanzang": "no help.",
+        "paramartha": "若人欲通達見至性 = the nature/state (性) of dṛṣṭiprāpta, i.e. -tā.",
+        "yasomitra": "y31130 'akopyaprativedhe dṛṣṭiprāptatāyāṃ ca'.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses the kārikā's dṛṣṭyāptatāyām; what is 'being penetrated' is the state (-tā, fem.), cf. akopyagotre pratividhyamāne just before. dṛṣṭiprāptā as a feminine noun makes no sense."
+      },
+      "rationale": "The feminine participle pratividhyamānāyām needs the abstract dṛṣṭiprāptatā, which the MS has and Yaśomitra quotes. Pradhan's dṛṣṭiprāptāyāṃ has lost the -ta- syllable (haplography)."
+    },
+    {
+      "page": 379,
+      "pradhan": "anāgamyasyānantaraṃ 1 catvāri dhyānāni",
+      "proposed": "anāgamyaṃ dhyānāntaraṃ catvāri dhyānāni",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.39a line 10 checked: अनागम्यं ध्यानान्तरं चत्वारि ध्यानानि: a clear ध्या before नान्तरं (OCR 'anāgamyantyānāntaraṃ').",
+        "tib": "mi lcogs pa med pa dang / bsam gtan khyad par can dang / bsam gtan bzhi dang / gzugs med pa gsum = anāgamya, dhyānāntara (bsam gtan khyad par can), four dhyānas, three ārūpyas.",
+        "xuanzang": "未至、中間、四定、三無色.",
+        "paramartha": "未至地、中間定、四色定及三無色定.",
+        "yasomitra": "y31146–47 'aśaikṣo nava niśrityeti. tatphalasya navabhūmisaṃgṛhītatvasaṃbhavāt': nine bhūmis.",
+        "pradhan_fn": "fn 1: Ms. ॰नान्तरं (Pradhan saw -nāntaraṃ but took it as anantaram).",
+        "other": "Nine = anāgamya + dhyānāntara + 4 + 3; 'anāgamyasyānantaraṃ' ('immediately after anāgamya') leaves only eight bhūmis."
+      },
+      "rationale": "The list must give nine bhūmis; Pradhan's reading loses dhyānāntara and yields eight. MS, Tibetan and both Chinese versions have anāgamya and dhyānāntara as separate items."
+    },
+    {
+      "page": 379,
+      "pradhan": "śaikṣastu ṣaṭ ⟦s12836⟧ ārūpyavarjyaḥ",
+      "proposed": "śaikṣas tu ṣaḍ ārūpyavarjyāḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.39b line 2 (start) checked: …प्यवर्ज्याः । किं कारणम्: long ā with visarga, i.e. -varjyāḥ (OCR 'vyabaddhāḥ').",
+        "tib": "gzugs med pa rnams ma gtogs so: no help on agreement.",
+        "xuanzang": "有學唯六，謂除後三 = 'six, i.e. excluding the last three': refers to the bhūmis.",
+        "paramartha": "依六地…離三無色: the exclusion qualifies the six bhūmis.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "The gloss explains ṣaṭ (sc. bhūmīḥ, fem. acc. pl.), so it should agree: ārūpyavarjyāḥ."
+      },
+      "rationale": "ārūpyavarjya- glosses the six bhūmis, not the śaikṣa. The MS has the plural -āḥ, and both Chinese versions apply the exclusion to the bhūmis."
+    },
+    {
+      "page": 380,
+      "pradhan": "āditaśca tadgotraḥ 1 / akopyabheda eva / ⟦s12849⟧ dvau buddhau pratyekabuddho buddhaśca /",
+      "proposed": "āditaś ca tadgotraḥ / akopyabheda eva dvau buddhau, pratyekabuddho buddhaś ca /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.39b line 6 looked at, hard to read; OCR '…tatagotaḥ / mukhaupyabheda evā dvā buddhau // pra-': daṇḍa before akopyabheda and after buddhau, none between eva and dvau.",
+        "tib": "sangs rgyas gnyis ni mi g.yo ba'i bye brag kho na yin te / rang sangs rgyas dang sangs rgyas so = 'the two Buddhas are only a subdivision of the akopya: the pratyekabuddha and the Buddha'.",
+        "xuanzang": "獨覺、大覺名二覺者: no help on the boundary.",
+        "paramartha": "於本不壞性中有差別，謂二佛: the two Buddhas are a distinction within the (original) akopya.",
+        "yasomitra": "y31157–60: 'akopyadharmā ca dvividha iti. sūtre paṭhitatvāt. akopyabheda eva dvau buddhāv iti.': the pratīka runs 'akopyabheda eva dvau buddhau' as one unit, and y31161–64 explains how the akopyadharman divides into śrāvaka, pratyekabuddha and Buddha.",
+        "pradhan_fn": "fn 1 concerns tadgotraḥ only.",
+        "other": "'akopyabheda eva' on its own has no subject; it is the predicate of 'dvau buddhau'."
+      },
+      "rationale": "Pradhan's daṇḍa isolates 'akopyabheda eva' and makes 'dvau buddhau' a new heading. The Tibetan, Paramārtha, Yaśomitra's pratīka and the MS punctuation all construe 'the two Buddhas are only subdivisions of the akopya(dharman)'."
+    },
+    {
+      "page": 380,
+      "pradhan": "tatrendriyatastrayaḥ / ⟦s12873⟧ śraddhānusāriṇaḥ / gotrataḥ pañca /",
+      "proposed": "tatrendriyatas trayaḥ śraddhānusāriṇaḥ, gotrataḥ pañca /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.40a lines 3–4 checked: तत्रेन्द्रियतस्त्रयः श्रद्धानु | सारिणः गोत्रतः पञ्च: no daṇḍa after śraddhānusāriṇaḥ (the OCR shows one after trayaḥ, which I cannot clearly see).",
+        "tib": "de la dad pas rjes 'brang ba dbang po'i sgo nas ni gsum mo / rigs kyi sgo nas ni lnga'o = 'the śraddhānusārins are three by faculty, five by lineage'.",
+        "xuanzang": "應知此中一隨信行根故成三…性故成五.",
+        "paramartha": "此中若由根差別，由信隨行人成三人，若由性更成五人.",
+        "yasomitra": "y31185–88 'tatrendriyata iti vistaraḥ. yathaite śraddhānusāriṇo gaṇyante… indriyatas trayaḥ'; for the parallel dharmānusārin count y31237 'tatrendriyatas trayo dharmānusāriṇaḥ' as one clause.",
+        "pradhan_fn": "none",
+        "other": "śraddhānusāriṇaḥ is the subject of the whole count (trayaḥ… pañca… pañcadaśa…); as a separate sentence it means nothing."
+      },
+      "rationale": "Pradhan's daṇḍas leave śraddhānusāriṇaḥ standing alone. All the translations and Yaśomitra's parallel for the dharmānusārin take it as the subject: 'there the śraddhānusārins are three by faculty, five by lineage…'."
+    },
+    {
+      "page": 380,
+      "pradhan": "indriyagotramārgavairāgyāśrayataḥ paṇḍitāḥ",
+      "proposed": "indriyagotramārgavairāgyāśrayataḥ piṇḍitāḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.40a line 7 checked: …श्रयतः पिण्डिताः शतसहस्रं: piṇḍitāḥ.",
+        "tib": "…rten gyi sgo nas bsdoms na = 'when added up' (bsdoms pa = piṇḍita).",
+        "xuanzang": "相乘，合成 = multiplied and combined.",
+        "paramartha": "合數成 = combined in number.",
+        "yasomitra": "y31227 pratīka 'indriyagotramārgavairāgyāśrayataḥ piṇḍitā iti'; also y31246, y31254.",
+        "pradhan_fn": "none",
+        "other": "paṇḍita 'learned' makes no sense in a count."
+      },
+      "rationale": "The sum is 'combined' (piṇḍita), as the MS, all translations and Yaśomitra's pratīka show. paṇḍitāḥ is a misprint, or possibly a slip of our transcription."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 378, "base": "akopyadharmavyavasthānaṃ tu yathā' tathoktam", "probably": "akopyadharmavyavasthānaṃ tu yathā tathoktam"},
+    {"page": 378, "base": "[atha yo'rhatphalātparihīyate", "probably": "atha yo'rhatphalāt parihīyate"},
+    {"page": 378, "base": "\"dhandhā", "probably": "dhandhā (stray quote mark, or opening quotation without a close)"},
+    {"page": 378, "base": "saṃga-cchatīti", "probably": "saṃgacchatīti (line-break hyphen)"},
+    {"page": 378, "base": "parihīyate 'tatphalasthena", "probably": "parihīyate tatphalasthena"},
+    {"page": 378, "base": "atisevanāt //60//>", "probably": "atisevanāt //60//"},
+    {"page": 378, "base": "śaikṣāśaikṣa mārgābhyāṃ", "probably": "śaikṣāśaikṣamārgābhyāṃ"},
+    {"page": 379, "base": "katamāṃ bhūmi niśritya", "probably": "katamāṃ bhūmiṃ niśritya"},
+    {"page": 379, "base": "niśritya bhūmīḥ \"", "probably": "niśritya bhūmīḥ"},
+    {"page": 380, "base": "ete ⟦s12854⟧ punaḥprayogākṣa", "probably": "ete punaḥ / prayogākṣa…"},
+    {"page": 380, "base": "nirodhasamāpattisākṣātkaraṇā-t", "probably": "nirodhasamāpattisākṣātkaraṇāt"},
+    {"page": 380, "base": "aṣṭa kṣāntisaptajñānasthāḥ", "probably": "aṣṭakṣāntisaptajñānasthāḥ"}
+  ],
+  "notes": "Sides 6.38b–6.40a are legible enough for spot checks. All MS readings cited above were checked on the images. 6.39b line 6 is badly scratched. At p. 379 'ta ete ṣaḍ evārhanto nava bhavanti' the Tibetan (thams cad) and Paramārtha (一切) suggest sarva eva, but the MS (6.39b l.3) clearly has ṣaḍ eva and Pradhan's text makes sense ('these six become nine'), so I did not propose a change. Y omits bhūmi in ārūpyabhūmisaṃgṛhītam (Pradhan fn 4, p. 379); the MS has it, so no change. 'sapadi saṃgacchatīti' vs MS 'gacchatīti': the MS has singular gacchatīti, while Yaśomitra's citation has plural gacchantīti; I kept the MS singular. The translation alignment is roughly right throughout; Xuanzang's verse lines for 6.59–60 are lumped under s12808/s12816."
+}

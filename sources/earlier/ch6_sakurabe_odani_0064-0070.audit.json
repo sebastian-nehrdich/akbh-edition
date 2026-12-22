@@ -1,0 +1,44 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  64,
+  70
+ ],
+ "pages_read": [
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 8,
+ "items": [
+  {
+   "jp_page": 66,
+   "printed_page": "46",
+   "note": "1",
+   "quote": "註(1) 〔諸〕行の変壊〔性〕・無常性、西蔵訳と両漢訳にない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 332,
+   "pradhan_line": 1,
+   "cited_ref": "世親釈 note (1), marker on printed p. 41 (PDF 61), section AKBh 331ff.; note printed on p. 46 (PDF 66)",
+   "old": "saṃskāravipariṇāmānityatāṃ saṃdhāyabhāṣitavacanāt",
+   "new": "saṃdhāyabhāṣitavacanāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The book only observes that 'saṃskāravipariṇāmānityatāṃ' (translated 〔諸〕行の変壊〔性〕・無常性を念頭に置いて説いた) has no counterpart in the Tibetan or either Chinese translation. It does not explicitly delete it, and it translates the phrase. Recorded as a doubt. 'new' shows what the versions imply. Audit: notes (2)-(8) on pp. 66-67 checked: (2) kāma-sukha interpretation, (3) sūtra sources, (4) Fabao, (5)-(8) are corrections to Yaśomitra's Vyākhyā (shkham>sukham, na inserted, vaktavyam>vyaktam, transposition of katham ca nāmaitad yokṣyate within AKVy), not recorded. Notes for the new 世親釈 section (AKBh 332,13, markers (1)-(9) on pp. 67-68) and 称友疏 marker (10) on p. 69 are printed after p. 70.",
+   "audit": "kept"
+  }
+ ]
+}

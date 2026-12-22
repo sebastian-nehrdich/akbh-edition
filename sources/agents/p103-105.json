@@ -1,0 +1,129 @@
+{
+  "chunk": "p103-105",
+  "proposals": [
+    {
+      "page": 103,
+      "pradhan": "vipākaheturyasya vākkarmaṇaścakṣurādayo vipākaḥ",
+      "proposed": "vipākaheturyasya kāyavākkarmaṇaścakṣurādayo vipākaḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 2.57b line 9 ends 'vipākahetur ya', line 10 begins 'sya vākkarmaṇaś cakṣurādayo vipākaḥ'. The MS also lacks kāya-; Pradhan follows it.",
+        "tib": "D4090 103a-13: lus dang ngag gi las gang gi rnam par smin pa mig la sogs pa = 'of which bodily and vocal action'. D4091 also has lus dang ngag gi.",
+        "xuanzang": "異熟因者，謂身語業能招異熟眼根等果 (body and speech action)",
+        "paramartha": "果報因者，若身口二業，感眼等根為果報 (body and mouth)",
+        "yasomitra": "y12357 pratīka 'yasya kāyavākkarmaṇa iti' followed by the gloss vijñaptyavijñaptisvabhāvasya ... (between sabhāgasyeti y12355 and ekadhaiva tad y12359, so it is exactly this place)",
+        "pradhan_fn": "none",
+        "other": "Two lines on, the parallel sentence reads 'yasya kāyavākkarmaṇo bhūtāni vipākāḥ'. Only bodily and vocal action (the upādāyarūpa under discussion) can be meant. Speech alone is too narrow."
+      },
+      "ms_ref": [{"side": "2.57b", "line": 9}, {"side": "2.57b", "line": 10}],
+      "witnesses": {"MS": "yasya vākkarmaṇaś (kāya- omitted)", "Tib": "lus dang ngag gi las gang gi", "T1558": "身語業", "T1559": "身口二業", "Yaś": "yasya kāyavākkarmaṇa iti (y12357)"},
+      "rationale": "The MS dropped kāya- (an easy loss before vāk-), and Pradhan kept the omission. All three translations and Yaśomitra's pratīka at this very place read kāyavākkarmaṇaḥ, as does the parallel phrase in s3808. Vipākahetu for derived matter is bodily and vocal karma as a pair."
+    },
+    {
+      "page": 103,
+      "pradhan": "kimarthamityāha",
+      "proposed": "kathamityāha",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 2.58a line 1 clearly reads 'daśa cittāni / katham ity āha / kuśalākuśalaṃ kāme'.",
+        "tib": "D4091 129b-6: ji lta zhe na / smras pa = 'how? he says'. This renders katham, not kimartham.",
+        "xuanzang": "頌曰 only. No help.",
+        "paramartha": "云何十二？ ('which/how are the twelve?')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none. The base has a stray pencil '[' before the word.",
+        "other": "The kārikā answers the question of how the twelve cittas are made up. It does not answer 'for what purpose'. 'katham ity āha' is the stock formula of the Bhāṣya."
+      },
+      "ms_ref": [{"side": "2.58a", "line": 1}],
+      "witnesses": {"MS": "katham ity āha", "Tib": "ji lta zhe na", "T1559": "云何十二"},
+      "rationale": "kimartham ('why?') does not fit: the following verse enumerates the twelve cittas, which answers 'how?'. The MS reads katham ity āha, and the Tibetan and Paramārtha confirm an interrogative of manner."
+    },
+    {
+      "page": 103,
+      "pradhan": "ityetāni sānusravāṇi daśa cittāni",
+      "proposed": "ityetāni sāsravāṇi daśa cittāni",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 2.58a line 2 reads 'ity etāni sāsravāṇi daśa cittāni bhavanti'.",
+        "tib": "zag pa dang bcas pa'i sems = sāsrava",
+        "xuanzang": "有漏心",
+        "paramartha": "有流",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'sānusrava' is not a word. It is contrasted with 'anāsravaṃ dvidhā' immediately after."
+      },
+      "ms_ref": [{"side": "2.58a", "line": 2}],
+      "witnesses": {"MS": "sāsravāṇi", "Tib": "zag pa dang bcas pa'i", "T1558": "有漏", "T1559": "有流"},
+      "rationale": "sānusravāṇi is a non-word. The ten cittas of the three dhātus are sāsrava, as opposed to the two anāsrava ones named next. The MS and all translations have sāsrava."
+    },
+    {
+      "page": 103,
+      "pradhan": "kliṣṭasamāpattyutpīḍitasyādhārakuśalabhūmisaṃśrayaṇāt",
+      "proposed": "kliṣṭasamāpattyutpīḍitasyādharakuśalabhūmisaṃśrayaṇāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 2.58a line 10 reads '...utpīḍitasyādharakuśalabhūmisaṃśrayaṇāt' with short dha (no ā).",
+        "tib": "D4090 103b-23: nyon mongs pa can gyi snyoms par 'jug pas gzir ba sa 'og ma'i dge ba la brten pa'i phyir = 'because he resorts to the good of the lower stage'",
+        "xuanzang": "從彼染心生於下善，為依下善防彼退故 (下善 = the lower good)",
+        "paramartha": "還依下地善心 (the good mind of the lower stage)",
+        "yasomitra": "y12410: kliṣṭayā samāpattyā utpīḍitasya yogino 'dharāyāḥ kuśalāyā bhūmeḥ saṃśrayaṇāt; y12411: varam adharāpi kuśalā bhūmir nordhvā kliṣṭeti",
+        "pradhan_fn": "none",
+        "other": "'ādhāra' ('support') gives no sense in the compound. The point is a descent from a defiled rūpa-stage to the good kāma-stage, which is lower."
+      },
+      "ms_ref": [{"side": "2.58a", "line": 10}],
+      "witnesses": {"MS": "-syādharakuśala-", "Tib": "sa 'og ma'i dge ba", "T1558": "下善", "T1559": "下地善心", "Yaś": "adharāyāḥ kuśalāyā bhūmeḥ saṃśrayaṇāt"},
+      "rationale": "The yogin oppressed by a defiled attainment takes refuge in the lower (adhara) good stage, hence a kāma-good citta can follow a rūpa-nivṛta one. The MS, Tibetan, both Chinese versions and Yaśomitra's gloss all have 'lower'. Pradhan's ādhāra is a slip."
+    },
+    {
+      "page": 104,
+      "pradhan": "rūpāvacarānivṛtāvyākṛtādanantaraṃ ṣaṭ",
+      "proposed": "rūpāvacarānnivṛtāvyākṛtādanantaraṃ ṣaṭ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 2.59a line 2, start. A string hole damages 'rū[pāvaca]rā-'. The akṣara before 'nivṛtāvyākṛtād anantaraṃ' is a ra/nna-type conjunct, not 'da'. The MS does not read '-carād anivṛtā-'. OCR gives '...vānnivṛtā...'.",
+        "tib": "D4090 104a-25: de las drug gzugs na spyod pa'i bsgribs la lung du ma bstan pa'i mjug thogs su ni drug ste = after the rūpāvacara NIVṚTA-avyākṛta (bsgribs). D4091 130a-24 has ma bsgribs, which contradicts its own lemma bsgribs pa brgyad las and is an error in that witness.",
+        "xuanzang": "有覆從八無間而生…即此無間能生六心，謂自界三，欲善不善有覆無記 (the six follow the 有覆, i.e. nivṛta)",
+        "paramartha": "從色界有覆無記心，六心次第生，自地三心、欲界三心，除無覆無記",
+        "yasomitra": "y12444-12446: 'kāmāvacarāṇi ceti. trīṇīty adhikṛtaṃ. pratisaṃdhikāle kliṣṭadvayaṃ kliṣṭasamādhyutpīḍitasya ca kuśalaṃ'. The kāma-good arises from a defiled samādhi, which only makes sense after nivṛta.",
+        "pradhan_fn": "none",
+        "other": "The gloss explains the kārikā 'aṣṭābhyo nivṛtaṃ, tasmāt ṣaṭ', where tasmāt = the rūpāvacara nivṛtāvyākṛta. The rūpāvacara anivṛta is treated separately next ('tribhyo 'nivṛtaṃ punaḥ … tasmāt ṣaṭ', p. 105) with a different six. Compare also 'ārūpyāvacarān nivṛtāt' on p. 105."
+      },
+      "ms_ref": [{"side": "2.59a", "line": 2}],
+      "witnesses": {"MS": "[rūpāvaca]rā(n)nivṛtāvyākṛtād anantaraṃ (hole at the start)", "Tib": "gzugs na spyod pa'i bsgribs la lung du ma bstan pa'i mjug thogs su (D4090)", "T1558": "有覆…即此無間能生六心", "T1559": "從色界有覆無記心，六心次第生"},
+      "rationale": "As printed, -carānivṛta- can only be read as rūpāvacara + anivṛta, which is the wrong citta. The sentence glosses 'tasmāt ṣaṭ' after 'aṣṭābhyo nivṛtaṃ' and lists the six that follow the nivṛtāvyākṛta: the own three plus the kāma cittas except anivṛta. The anivṛta citta has a different six on p. 105. The correct sandhi is rūpāvacarān nivṛtāvyākṛtād (cf. ārūpyāvacarān nivṛtāt). The MS, Tib D4090 and both Chinese versions support it."
+    },
+    {
+      "page": 105,
+      "pradhan": "tasmātpunaraśaikṣāccittātsamantaraṃ",
+      "proposed": "tasmātpunaraśaikṣāccittātsamanantaraṃ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked: 2.59b line 1 reads '...aśaikṣāc cittāt samanantaraṃ catvāri cittāny utpadyante'. Two na-akṣaras are visible. The OCR drops one.",
+        "tib": "D4091 130b-29: mi slob pa'i sems de'i mjug thogs su = samanantaram (mjug thogs su renders anantara/samanantara throughout)",
+        "xuanzang": "即此無間能生四心 (無間)",
+        "paramartha": "從無學心，四心次第生 (次第)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "samanantaram is the term used throughout the passage (samanantarapratyaya). 'samantaram' is not used anywhere else in the section."
+      },
+      "ms_ref": [{"side": "2.59b", "line": 1}],
+      "witnesses": {"MS": "samanantaraṃ", "Tib": "mjug thogs su", "T1558": "無間", "T1559": "次第"},
+      "rationale": "samantaraṃ has lost a syllable: the technical term of the whole section is samanantaram, and the MS has it here. This may be a slip in Pradhan's print or in our transcription."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 103, "base": "evametāni dvādaśa cittāni bhavanti 1 tatra", "probably": "evametāni dvādaśa cittāni bhavanti/ tatra (the '1' is a misread daṇḍa, not a footnote: the p.103 footnotes are numbered 1-6 and fn 1 belongs to anucchedahetutvāt)"},
+    {"page": 103, "base": "rūpāvacarābhyāṃ dvābhyām 1", "probably": "rūpāvacarābhyāṃ dvābhyām/"},
+    {"page": 103, "base": "[kimarthamityāha", "probably": "stray pencil '[' before the word (see the proposal for the reading itself)"},
+    {"page": 104, "base": "daśabhyo'ku-śalaṃ", "probably": "daśabhyo'kuśalaṃ"},
+    {"page": 105, "base": "adharadhātu kāni", "probably": "adharadhātukāni (Yaś y12449 adharadhātukāni ca kliṣṭāni)"},
+    {"page": 105, "base": "śubhātpunaḥ //66//", "probably": "śubhātpunaḥ //69// (the verse number follows 67, 68 and precedes 70)"},
+    {"page": 105, "base": "a-ta evānantaroktāt", "probably": "ata evānantaroktāt"}
+  ],
+  "notes": "All relevant MS sides (2.57b-2.59b) are legible. A string hole on 2.59a line 2 damages the start of the line ('rū[pāvaca]rān nivṛta-'). (1) Pradhan fn 4 on p.103 (Y. adds pṛthakkalāpatvāt): Yaśomitra has the pratīka 'pṛthakkalāpatvād iti sahabhūhetvādyayogāt' (y12362) after 'ekadhaiva tad' (y12359), so his bhāṣya probably had pṛthakkalāpatvāt after 'vipākahetur eva' (s3808). The MS (2.57b l.10), the Tibetan and both Chinese versions lack it, so I have not proposed it. An editor may want to record it as a Yaśomitra reading. (2) On p.104, 'rūpe dhātau yatkuśalaṃ' is written 'rūpadhātau' in the MS (2.58b l.9). The meaning is the same, so I have not proposed it. (3) In s3868, Tibetan D4091 has ma bsgribs where D4090 and the sense require bsgribs. The alignment of the Chinese in s3851-s3878 is shifted by one sentence in places (e.g. Xuanzang under s3845, s3871, s3876), but each rendering can be matched to its place by content. (4) p.103 fn 1 (MS -tvād evaṃ), fn 2 (MS ādhārā-), fn 3 and fn 6 record MS orthography or slips only and need no emendation. Yaś fn 5 (vakṣyate for vakṣyati) is Yaśomitra's own paraphrase ('paścād vakṣyata iti kārikānte', y12373) and not evidence for the bhāṣya."
+}

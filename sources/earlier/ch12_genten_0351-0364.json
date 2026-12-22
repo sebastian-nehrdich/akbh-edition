@@ -1,0 +1,12 @@
+{"tag": "ch12_genten", "pages": [351, 364], "pages_read": [351,352,353,354,355,356,357,358,359,360,361,362,363,364], "notes_seen": 5,
+ "items": [
+  {"jp_page": 353, "printed_page": "三五一", "note": "1",
+   "quote": "新訳は「同分亦如是、幷無色異熟」である。原文ではその「幷無色」に当る字が無いが、これは当然あるべきである。V. V. Gokhale 本の本偈ではここが tathā sabhāgatā vipāko' pi traidhātukī となっていて、その方がよい。チベット訳も旧訳もそれに合する。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 82, "pradhan_line": 8, "cited_ref": "二・四七d、四八ab",
+   "old": "sa-bhāgatā, sā tu punarvipāko'pi", "new": "sabhāgatā vipāko'pi traidhātukī",
+   "already": false,
+   "evidence": ["other: Gokhale's kārikā text", "Tib", "Paramārtha", "Xuanzang"],
+   "stance": "emends",
+   "comment": "Kārikā 2.48a: Pradhan's kārikā lacks the word for 'traidhātukī' (Xuanzang 幷無色); the book prefers Gokhale's kārikā 'tathā sabhāgatā vipāko'pi traidhātukī', supported by Tib and Paramārtha. Pradhan's own footnote 3 records G.'s reading 'sabhāgatā vipāko'pi traidhātukyāptayo dvidhā'. In Pradhan 'sā tu punar' and 'kāmarūpārūpyāvacarī' then belong to the bhāṣya; the minimal kārikā change is to read traidhātukī after vipāko'pi."
+  }
+ ]}

@@ -1,0 +1,544 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  169,
+  177
+ ],
+ "pages_read": [
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177
+ ],
+ "notes_seen": 28,
+ "items": [
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 277,1　tāni karmāṇy-　tāni ca karmāṇy-　5(1)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 277,
+   "pradhan_line": 1,
+   "cited_ref": "277,1",
+   "old": "tāni karmāṇyanuśayavaśād",
+   "new": "tāni ca karmāṇyanuśayavaśād",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 5(1) note (outside this range). Pradhan fn.1: Y. adds ca."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 277,4　mūlaṃ ca　mūlaṃ　5(3)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 277,
+   "pradhan_line": 4,
+   "cited_ref": "277,4",
+   "old": "/ mūlaṃ ca dṛḍhīkaroti",
+   "new": "/ mūlaṃ dṛḍhīkaroti",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 5(3) note (outside this range). Book line 277,4 = Pradhan printed line 6 in our numbering. Pradhan fn.2: Y. omits ca."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 277,5　niḥṣyandaṃ　niṣyandaṃ　5(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 5,
+   "cited_ref": "277,5",
+   "old": "niḥṣyandaṃ nirvarttayati",
+   "new": "niṣyandaṃ nirvarttayati",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 5(4) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 277,6　vyutkrāmati　vyutkrāmayati　5(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 6,
+   "cited_ref": "277,6",
+   "old": "kuśalapakṣādvyutkrāmati",
+   "new": "kuśalapakṣādvyutkrāmayati",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 5(5) note (outside this range). Pradhan fn.3: Y. vyutkramayati."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 277,10　°ānuśāyita°　°ānuśāyitva°　5(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 10,
+   "cited_ref": "277,10",
+   "old": "ālambanānuśāyitajñāpanārtham",
+   "new": "ālambanānuśāyitvajñāpanārtham",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 5 n. 8"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 5(8) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 278,2　uttariniḥsaraṇaṃ　uttare niḥsaraṇaṃ　14(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 2,
+   "cited_ref": "278,2",
+   "old": "kāmarāgaparyavasthānasyottariniḥsaraṇaṃ",
+   "new": "kāmarāgaparyavasthānasyottare niḥsaraṇaṃ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 14(2) note (outside this range). Pradhan fn.2: Y. uttara, uttare; D. uttare."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 278,3　samyaktvasamavahataṃ　samyak susamavahataṃ　14(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 3,
+   "cited_ref": "278,3",
+   "old": "sthāmaśaḥ samyaktvasamavahataṃ",
+   "new": "sthāmaśaḥ samyak susamavahataṃ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 14(3) note (outside this range). Pradhan fn.4: Y. susamavahataṃ, D. samyaksusaṃvahataṃ."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 278,8　saṃyuktā　saṃprayuktā　14(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 8,
+   "cited_ref": "278,8",
+   "old": "tasmātsaṃyuktā evānuśayāḥ",
+   "new": "tasmātsaṃprayuktā evānuśayāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 14 n. 7"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 14(7) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 278,12　nityaṃ saṃnihitatvāt　nityasaṃnihitatvāt　15(9)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 278,
+   "pradhan_line": 12,
+   "cited_ref": "278,12",
+   "old": "teṣāṃ nityaṃ saṃnihitatvāt",
+   "new": "teṣāṃ nityasaṃnihitatvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 15 n. 9"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 15(9) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 278,14　atha　to be omitted　15(10)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 278,
+   "pradhan_line": 14,
+   "cited_ref": "278,14",
+   "old": "viprayuktāḥ atha /",
+   "new": "viprayuktāḥ /",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 15(10) note (outside this range). Pradhan fn.10: Y. omits atha."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 279,3　haitau　hetau　15(17)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 279,
+   "pradhan_line": 3,
+   "cited_ref": "279,3",
+   "old": "/ hetau vā tadupacāra",
+   "new": "/ hetau vā tadupacāra",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 15(17) note (outside this range). Our transcription already reads hetau."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 279,17　yathā dṛṣṭisvabhāvāḥ　pañcādṛṣṭisvabhāvāḥ　17(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 279,
+   "pradhan_line": 17,
+   "cited_ref": "279,17",
+   "old": "/ yathā dṛṣṭisvabhāvāḥ rāgaḥ",
+   "new": "/ pañcādṛṣṭisvabhāvāḥ rāgaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 17 n. 1"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 17(1) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 280,4　samudayadarśanapraheyāḥ　samudayadarśanaheyāḥ　25(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 280,
+   "pradhan_line": 4,
+   "cited_ref": "280,4",
+   "old": "sapta samudayadarśanapraheyāḥ",
+   "new": "sapta samudayadarśanaheyāḥ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 25(1) note (outside this range). Pradhan fn.1: Y. °darśanaheyāḥ."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 282,11　satyakāraṇe　yady akāraṇe　45(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 282,
+   "pradhan_line": 11,
+   "cited_ref": "282,11",
+   "old": "satyakāraṇe kāraṇadṛṣṭiḥ",
+   "new": "yady akāraṇe kāraṇadṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 45 n. 1"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 45(1) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 282,13　tad yasmāt　tasmāt　45(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 282,
+   "pradhan_line": 13,
+   "cited_ref": "282,13",
+   "old": "tadyasmāt sa īśvarādiṣu",
+   "new": "tasmāt sa īśvarādiṣu",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 45 n. 2"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 45(2) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 282,22　sarveṣāṃ　atiprasaṅgaḥ sarveṣāṃ　45(4)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 282,
+   "pradhan_line": 22,
+   "cited_ref": "282,22",
+   "old": "/ sarveṣāṃ sāsravālambanānāṃ",
+   "new": "/ atiprasaṅgaḥ sarveṣāṃ sāsravālambanānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 45 n. 4"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 45(4) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 283,11-12　dvimukhī atha　dvimukhī | atha　50(2)",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 283,
+   "pradhan_line": 11,
+   "cited_ref": "283,11-12",
+   "old": "ātmadṛṣṭirevāsau dvimukhī / athāham",
+   "new": "ātmadṛṣṭirevāsau dvimukhī / athāham",
+   "already": true,
+   "evidence": [
+    "other: correction table, see book p. 50 n. 2"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 50(2) note (outside this range). Our transcription already has a daṇḍa after dvimukhī."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 284,9　viparyāsāv īkṣyete　viparyāsāv iṣyete　56(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 284,
+   "pradhan_line": 9,
+   "cited_ref": "284,9",
+   "old": "tadviparyāsāvīkṣyete",
+   "new": "tadviparyāsāviṣyete",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 56 n. 1"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 56(1) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 284,16　viparyāse ca　viparyāsena　56(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 284,
+   "pradhan_line": 16,
+   "cited_ref": "284,16",
+   "old": "viparyāse ca saṃjñānāṃ",
+   "new": "viparyāsena saṃjñānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 56 n. 3"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 56(3) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 285,1　abhimānaḥ　atimānaḥ　62(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 1,
+   "cited_ref": "285,1",
+   "old": "samādviśiṣṭo'smītyabhimānaḥ",
+   "new": "samādviśiṣṭo'smītyatimānaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 62 n. 1"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 62(1) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 285,11　sadṛśo　tādṛśo　62(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 11,
+   "cited_ref": "285,11",
+   "old": "asti sadṛśo yo'bhiprete",
+   "new": "asti tādṛśo yo'bhiprete",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 62 n. 4"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 62(4) note (outside this range). Book gives line 11; in our printed-line numbering it is line 12."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 285,13　śreyān asmīty ekeṣu māno　śreyān asmīty eṣa māno　62(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 13,
+   "cited_ref": "285,13",
+   "old": "śreyānasmītyekeṣu māno'pi",
+   "new": "śreyānasmītyeṣa māno'pi",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 62 n. 6"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 62(6) note (outside this range). Pradhan fn.4: Ms. °tyekeṣa (supports eṣa). Line 14 in our printed-line numbering."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 286,12　badhādi°　vadhādi°　66(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 286,
+   "pradhan_line": 12,
+   "cited_ref": "286,12",
+   "old": "badhādiparyavasthānaṃ mithyādṛṣṭi",
+   "new": "vadhādiparyavasthānaṃ mithyādṛṣṭi",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 66(2) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 287,16　antagrāhadṛṣṭiś　antagrāhadṛṣṭeś　74(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 287,
+   "pradhan_line": 16,
+   "cited_ref": "287,16",
+   "old": "tvenāgrahaṇādantagrāhadṛṣṭiśca",
+   "new": "tvenāgrahaṇādantagrāhadṛṣṭeśca",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 74 n. 2"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 74(2) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 288,1　sarvatrahetunā　sarvatragahetunā　76(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 1,
+   "cited_ref": "288,1",
+   "old": "na sarvatrahetunā heturiti",
+   "new": "na sarvatragahetunā heturiti",
+   "already": false,
+   "evidence": [
+    "other: correction table, see book p. 76 n. 1"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 76(1) note (outside this range). "
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 288,2　tṛtīyācaturthau　tṛtīyacaturthyau　76(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 2,
+   "cited_ref": "288,2",
+   "old": "tṛtīyācaturthau yojye",
+   "new": "tṛtīyacaturthyau yojye",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "MS",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 76(2) note (outside this range). Pradhan fn.2: Ms. Y. tṛtīya. Pradhan's print may read caturthyau (Devanagari OCR); our transcription has caturthau."
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "15",
+   "note": "table",
+   "quote": "随眠品本論訂正案: 288,13　adṛṣṭabhūmikānāṃ　aṣṭabhūmikānāṃ　82(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 13,
+   "cited_ref": "288,13",
+   "old": "rūpārūpyāvacarāṇāmapyadṛṣṭabhūmikānāṃ",
+   "new": "rūpārūpyāvacarāṇāmapyaṣṭabhūmikānāṃ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "other: D."
+   ],
+   "stance": "emends",
+   "comment": "Correction table (随眠品原文訂正表) entry; the book's argument is in its p. 82(1) note (outside this range). Pradhan fn.5: D. mapyaṣṭabhūmikānāṃ (?)."
+  }
+ ]
+}

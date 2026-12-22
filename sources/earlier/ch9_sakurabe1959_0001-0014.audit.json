@@ -1,0 +1,13 @@
+{"tag": "ch9_sakurabe1959", "pages": [1, 14], "pages_read": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], "notes_seen": 14,
+ "items": [
+  {"jp_page": 14, "printed_page": "三四", "note": "text",
+   "quote": "例えば、論二九・一五左にいう婆羅門婆柁梨（眞譯譯波遮利）を英譯者は Bādarāyaṇa とし、佛譯者は Bādari としている。西藏譯本論は rgya śug gi bu と意譯し、明瞭義・相隨順兩疏にはこの語は見出せない。しかし、緊要を見ると、de bṣin gśegs pas ba da ri, sems ni thugs kyis ma khyed mdzad nas...... とあつて、婆柁梨は Bādari であることが知られる。",
+   "target": "uncertain", "kind": "replace",
+   "pradhan_page": 466, "pradhan_line": 5, "cited_ref": "論二九・一五左 (冠導本)",
+   "old": "daridrabrāhmaṇamadhikṛtyoktaṃ", "new": "bādaribrāhmaṇamadhikṛtyoktaṃ", "already": false,
+   "evidence": ["Xuanzang", "Paramārtha", "Tib", "other: Śamathadeva's Upāyikā (ba da ri)"],
+   "stance": "suggests",
+   "audit": "added",
+   "comment": "Sakurabe (1959, before Pradhan) only identifies the brahmin addressed in the Kṣudrakāgama verse as Bādari (Xuanzang 婆柁梨, Paramārtha 波遮利, Tib. rgya śug gi bu = 'son of the jujube', Upāyikā ba da ri), against Stcherbatsky's Bādarāyaṇa. Pradhan prints daridrabrāhmaṇam (l.5) and the vocative svādare (l.6, perhaps for bādare); Sakurabe's identification implies a proper name here, but he does not discuss Pradhan's Sanskrit. He also notes that the Chinese render the verse 'by the mind (依心) defiled/purified' while Tib. has ji ltar sems = yathā cittaṃ, which is what Pradhan reads (l.7), so no change there."
+  }
+ ]}

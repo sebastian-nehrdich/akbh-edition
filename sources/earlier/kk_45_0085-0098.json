@@ -1,0 +1,318 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 64,
+ "items": [
+  {
+   "jp_page": 86,
+   "printed_page": "162",
+   "note": "Skt 1",
+   "quote": "dvimatiḥ¹ saha tābhiś ca yāvidyā āveṇikī² ca yā // — 1. A vimatiḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 286,
+   "pradhan_line": 19,
+   "cited_ref": "A vimatiḥ",
+   "old": "vimatiḥ saha",
+   "new": "dvimatiḥ saha",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.12c. The book prints dvimatiḥ (Gokhale; Pradhan fn. 5 'G. dvimatiḥ') and records Pradhan's vimatiḥ as variant A."
+  },
+  {
+   "jp_page": 86,
+   "printed_page": "162",
+   "note": "Skt 2",
+   "quote": "dvimatiḥ¹ saha tābhiś ca yāvidyā āveṇikī² ca yā // — 2. A, Di °vidyā 'veṇikī",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 286,
+   "pradhan_line": 19,
+   "cited_ref": "A, Di °vidyā 'veṇikī",
+   "old": "yā'vidyā'veṇikī",
+   "new": "yāvidyā āveṇikī",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text (B/C); Pradhan's commentary itself reads āveṇikī"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.12d. Pradhan's avagraha implies aveṇikī; the book reads āveṇikī (as in Pradhan's own bhāṣya line 20: avidyā āveṇikī)."
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "165",
+   "note": "Skt 1",
+   "quote": "tadgocarāṇāṃ viṣayo mārgo hy anyonyahetukaḥ¹ // — 1. A, Dt anyo 'nyahetukaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 10,
+   "cited_ref": "A, Dt anyo 'nyahetukaḥ",
+   "old": "hyanyo'nyahetukaḥ",
+   "new": "hy anyonyahetukaḥ",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text (B/C)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.15d. Orthographic: anyonya- vs Pradhan's anyo'nya-; no difference in sense."
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "169",
+   "note": "text",
+   "quote": "ūrdhvam avyākṛtāḥ¹ sarve kāme satkāyadarśanam / antagrāhaḥ sahābhyāṃ ca mohaḥ śeṣās tv ihāśubhāḥ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 291,
+   "pradhan_line": 1,
+   "cited_ref": "(no note; book's kārikā text)",
+   "old": "śeṣāstvahāśubhāḥ",
+   "new": "śeṣās tv ihāśubhāḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.19d. Pradhan prints शेषास्त्वहाशुभाः (tv ahāśubhāḥ, a misprint for tv ihāśubhāḥ; also misnumbered ॥१६॥ for 19). The book silently prints ihāśubhāḥ without recording A as a variant."
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "172",
+   "note": "Skt 1 / text",
+   "quote": "sthāpyaṃ ca maraṇotpattiviśiṣṭātmānyatādivat¹ // — 1. Dt maraṇotpattir viśiṣṭo°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 292,
+   "pradhan_line": 12,
+   "cited_ref": "(book's kārikā text; variant note concerns Dt only)",
+   "old": "maraṇotpatti viśiṣṭātmā'nyatādivat",
+   "new": "maraṇotpattiviśiṣṭātmānyatādivat",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.22d. Pradhan separates maraṇotpatti from viśiṣṭātmā...; the book prints one dvandva compound (maraṇa-utpatti-viśiṣṭa-ātma-anyatā-ādi-vat), matching the four examples. Not flagged as an A variant, so only implicit. Our transcription also has paripṛcchaya for Pradhan's परिपृच्छ्य in 22b (transcription slip, not a book item)."
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "175",
+   "note": "Skt 1",
+   "quote": "sarvakālāsti uktitvād¹ dvayāt sadviṣayāt phalāt / — 1. A, Dı sarvakālāstitoktatvāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 6,
+   "cited_ref": "A, Dı sarvakālāstitoktatvāt",
+   "old": "sarvakālāstitā",
+   "new": "sarvakālāsti",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text (source not named; presumably Gokhale B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.25a. Pradhan's kārikā is split by commentary: sarvakālāstitā (l.6) ... uktatvāt (l.8). The book reads sarvakālāsti uktitvād; see the companion item for uktatvāt."
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "175",
+   "note": "Skt 1",
+   "quote": "sarvakālāsti uktitvād¹ dvayāt sadviṣayāt phalāt / — 1. A, Dı sarvakālāstitoktatvāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 8,
+   "cited_ref": "A, Dı sarvakālāstitoktatvāt",
+   "old": "uktatvāt uktaṃ hi",
+   "new": "uktitvāt uktaṃ hi",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text (source not named; presumably Gokhale B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.25a, second half of the same note: uktatvāt -> uktitvāt."
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "175",
+   "note": "text",
+   "quote": "tadastivādāt sarvāstivādā iṣṭāś caturvidhāḥ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 296,
+   "pradhan_line": 3,
+   "cited_ref": "(no note; book's kārikā text)",
+   "old": "tadastivādāt sarvāstivādā",
+   "new": "tadastivādāt sarvāstivādā",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.25c. Pradhan prints तदस्तित्वादात् (misprint); the book reads tadastivādāt without listing A. Our transcription already reads tadastivādāt."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "177",
+   "note": "Skt 1",
+   "quote": "kiṃ vighnakṛt kathaṃ nānyad adhvāyogas tathā mataḥ¹/ — 1. A, C kiṃ vighnaṃ tat kathaṃ nānyat adhvāyogaḥ tathā sataḥ; Dı ko vighnaḥ tat kathaṃ nānyat adhvāyogas tathā sataḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 297,
+   "pradhan_line": 18,
+   "cited_ref": "A, C kiṃ vighnaṃ tat kathaṃ ...",
+   "old": "kiṃ vighnaṃ, yena",
+   "new": "kiṃ vighnakṛt, yena",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.27a (Pradhan's kārikā is scattered through pp. 297-301). Pradhan fn. 8 on p.297: 'G. kiṃ vighnakṛt kathaṃ'."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "177",
+   "note": "Skt 1",
+   "quote": "kiṃ vighnakṛt kathaṃ nānyad adhvāyogas tathā mataḥ¹/ — 1. A, C kiṃ vighnaṃ tat kathaṃ nānyat ...",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 297,
+   "pradhan_line": 20,
+   "cited_ref": "A, C kiṃ vighnaṃ tat kathaṃ",
+   "old": "pratyutpannaṃ cocyate, tatkathaṃ",
+   "new": "pratyutpannaṃ cocyate, kathaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G."
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.27a: the book's text has no tat (kiṃ vighnakṛt kathaṃ). In Pradhan the kārikā word tat kathaṃ is embedded in the prose at the end of p.297; recorded as deletion of tat."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "177",
+   "note": "Skt 1",
+   "quote": "kiṃ vighnakṛt kathaṃ nānyad adhvāyogas tathā mataḥ¹/ — ... tathā sataḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 298,
+   "pradhan_line": 13,
+   "cited_ref": "A, C ... adhvāyogaḥ tathā sataḥ",
+   "old": "tasya tathā sataḥ",
+   "new": "tasya tathā mataḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.27b. Pradhan fn. 2 on p.298: 'G. mataḥ'."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "177",
+   "note": "Skt 2",
+   "quote": "ajātanaṣṭatā kena gambhīrā jātu² dharmatā // — 2. A, Dı khalu",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 12,
+   "cited_ref": "A, Dı khalu",
+   "old": "gambhīrā khalu dharmatā",
+   "new": "gambhīrā jātu dharmatā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.27d. Pradhan fn. 6 on p.301: 'G. jātu'."
+  },
+  {
+   "jp_page": 94,
+   "printed_page": "178",
+   "note": "Skt 1",
+   "quote": "prāk prahīṇe prakāraiś¹ ca śeṣais tadviṣayair malaiḥ // — 1. A, D₁ prakāre",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 21,
+   "cited_ref": "A, D₁ prakāre",
+   "old": "prakāre ca śeṣaistadviṣayairmalaiḥ",
+   "new": "prakāraiś ca śeṣaistadviṣayairmalaiḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.28c. Pradhan fn. 8 on p.301: 'G. prakāraiś ca'."
+  },
+  {
+   "jp_page": 96,
+   "printed_page": "182",
+   "note": "Skt 1",
+   "quote": "mohāt kāṅkṣā¹ tato mithyādṛṣṭiḥ satkāyadṛk tataḥ // — 1. A mohākāṅkṣā; Dı mohakāṅkṣā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 13,
+   "cited_ref": "A mohākāṅkṣā",
+   "old": "mohākāṅkṣā mūḍhasya",
+   "new": "mohāt kāṅkṣā mūḍhasya",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text (B)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.32c. Pradhan's footnote 11 on p.304 gives मोहात्कांक्षां."
+  },
+  {
+   "jp_page": 97,
+   "printed_page": "185",
+   "note": "Skt 1",
+   "quote": "kāme saparyavasthānāḥ kleśāḥ kāmāsravā¹ vinā / — 1. A, Dı kāmāsravo",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 6,
+   "cited_ref": "A, Dı kāmāsravo",
+   "old": "kleśāḥ kāmāsravo",
+   "new": "kleśāḥ kāmāsravā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā text (B), also recorded in Pradhan's footnote as G.",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.35b. Pradhan fn. 2 on p.306: 'G. kāmāsravā'. Our transcription has the footnote numeral after kāmāsravo ('kāmāsravo 2 vinā')."
+  }
+ ]
+}

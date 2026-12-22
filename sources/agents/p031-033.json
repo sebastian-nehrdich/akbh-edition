@@ -1,0 +1,149 @@
+{
+  "chunk": "p031-033",
+  "proposals": [
+    {
+      "page": 31,
+      "pradhan": "evamatrāpi//",
+      "proposed": "evam atrāpi syāt//",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.23b line 10 (right half): clearly एवमत्रापि स्यात् । followed by अपरे पुनर्ब्रुवते (OCR 'e va ma trā pi syā t' agrees).",
+        "tib": "de bzhin du 'di la yang rung bar 'gyur ro: has a finite verb ('would be fitting/possible here too'), i.e. a verb in the Sanskrit.",
+        "xuanzang": "了用不同，見亦應爾: 應爾 = 'should be so', modal verb rendered.",
+        "paramartha": "眼能見色亦爾 (verb-less 'likewise'), no clear help.",
+        "yasomitra": "y4273 'tadvad ihāpi bhavet' (gloss with optative verb).",
+        "pradhan_fn": "none",
+        "other": "The parallel objection is answered with a potential: 'if in the case of consciousness no difference of agent and action is admitted, it could be so here too'."
+      },
+      "ms_ref": [{"side": "1.23b", "line": 10}],
+      "witnesses": {"MS": "evamatrāpi syāt", "Tib": "de bzhin du 'di la yang rung bar 'gyur ro", "T1558": "見亦應爾", "T1559": "眼能見色亦爾", "Yaś": "tadvad ihāpi bhavet"},
+      "rationale": "Pradhan drops the verb that the manuscript clearly writes. The Tibetan, Xuanzang (應) and Yaśomitra's gloss (bhavet) all reflect a modal verb. The elliptical text works, but the MS reading has the support of every witness and gives the intended potential ('it could be so here too')."
+    },
+    {
+      "page": 32,
+      "pradhan": "kathamidānīṃ niruttaraprāptyā prāptaviṣayaṃ trayamucyate",
+      "proposed": "kathamidānīṃ nirantaraprāptyā prāptaviṣayaṃ trayamucyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 1.25a line 5 (left): नि रु त्त र प्राप्त्या, i.e. MS reads niruttara (the same ru-tta ligature as in 'spṛśeyur uttarakṣaṇa' on 1.25a line 10). Pradhan followed the MS here.",
+        "tib": "'dab chags par phrad pas = 'by contiguous (nirantara) contact'.",
+        "xuanzang": "由無間生名取至境: 無間 = nirantara.",
+        "paramartha": "云何今說三根塵 (abridged), and in the answer 由無間至 = nirantara.",
+        "yasomitra": "No pratīka on this word, but the answer is quoted y4409 'tad evaiṣāṃ nirantaratvaṃ yan madhye nāsti kiṃcit'.",
+        "pradhan_fn": "fn 21 K. ...nnirantara (so Pradhan printed the MS's niruttara against K.).",
+        "other": "The question refers back to the definition just given, 'keyaṃ prāptir nāma / nirantarotpattiḥ', and to the claim that atoms do not touch. 'niruttara' ('without superior/answer') makes no sense."
+      },
+      "ms_ref": [{"side": "1.25a", "line": 5}],
+      "witnesses": {"MS": "niruttaraprāptyā", "Tib": "'dab chags par phrad pas", "T1558": "由無間生", "T1559": "由無間至", "Yaś": "(answer) nirantaratvaṃ"},
+      "rationale": "The whole argument rests on prāpti = nirantarotpatti ('arising without interval'). Every witness, and K., has nirantara. The MS's niruttara is a scribal corruption that Pradhan kept."
+    },
+    {
+      "page": 32,
+      "pradhan": "tadevaiṣāṃ niruttaratvaṃ yanmadhye nāsti kiṃcit",
+      "proposed": "tadevaiṣāṃ nirantaratvaṃ yanmadhye nāsti kiṃcit",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 1.25a line 6 (left): नि रु त्त र त्वं यन्मध्ये नास्ति किंचित्, i.e. niruttaratvaṃ, the same corruption as in the line before.",
+        "tib": "de dag gi dbus na cung zad kyang med pa gang yin pa de kho na 'dab chags pa nyid yin no: 'dab chags pa nyid = nirantaratva.",
+        "xuanzang": "即由無間名取至境，謂於中間都無片物: 無間.",
+        "paramartha": "是彼無間義，說名為至，謂於中間無有別物: 無間.",
+        "yasomitra": "y4409 'tad evaiṣāṃ nirantaratvaṃ yan madhye nāsti kiṃcid'; repeated y4436.",
+        "pradhan_fn": "fn 22 Y. K. nirantaratvaṃ.",
+        "other": "'yan madhye nāsti kiṃcit' defines the absence of an interval, i.e. nirantaratva."
+      },
+      "ms_ref": [{"side": "1.25a", "line": 6}],
+      "witnesses": {"MS": "niruttaratvaṃ", "Tib": "'dab chags pa nyid", "T1558": "無間", "T1559": "無間", "Yaś": "tad evaiṣāṃ nirantaratvaṃ yan madhye nāsti kiṃcid"},
+      "rationale": "The clause 'that nothing is in between' defines 'having no interval' (nirantaratva). Yaśomitra quotes this sentence with nirantaratvaṃ twice, and Tibetan and both Chinese translations agree. The MS's niruttaratvaṃ is a scribal corruption."
+    },
+    {
+      "page": 33,
+      "pradhan": "tāvanto hi viṣayaparamāṇavaḥ",
+      "proposed": "tāvanto viṣayaparamāṇavaḥ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.25b line 7 (right half): यावन्तो हीन्द्रियपरमाणवस्तावन्तो विषयपरमाण[वः], with no हि after तावन्तो.",
+        "tib": "dbang po'i rdul phra rab rnams ji snyed pa de snyed kyi yul gyi rdul phra rab rnams: no particle for a second hi.",
+        "xuanzang": "如根微量，境微亦然: no help on the particle.",
+        "paramartha": "如根量隣虛，塵隣虛亦爾: no help.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "In a yāvat...tāvat correlative the explanatory hi belongs once, in the first member (yāvanto hi); a second hi in the main clause is redundant."
+      },
+      "ms_ref": [{"side": "1.25b", "line": 7}],
+      "witnesses": {"MS": "yāvanto hīndriyaparamāṇavas tāvanto viṣayaparamāṇavaḥ", "Tib": "ji snyed pa de snyed kyi", "T1558": "如根微量，境微亦然", "T1559": "如根量隣虛，塵隣虛亦爾"},
+      "rationale": "The second hi has no support in the MS and is syntactically superfluous, since hi is already in the yāvat clause. It may be a misprint, or a slip of our transcription, so check it against the printed page."
+    },
+    {
+      "page": 33,
+      "pradhan": "maśakameghādiśabdaśravaṇe ghoṣam",
+      "proposed": "maśakameghādiśabdaśravaṇe yojyam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.25b line 10 (right half, enlarged): समकमेघादिशब्दश्रवणे योषं। मनस्त्वमूर्त्तित्वादेवेति. The akṣaras read yo-ṣaṃ (य, not the looped घ of मेघा in the same line), a corruption of योज्यं (ज्य/ष confusion). OCR 'ṣo ṣam'.",
+        "tib": "de bzhin du rna bas sbrang bu dang 'brug la sogs pa'i sgra thos pa la yang sbyar bar bya'o: sbyar bar bya = yojyam ('is to be applied').",
+        "xuanzang": "如是耳根，聽蚊雷等所發種種小大音聲，隨其所應小大等量: paraphrase, 'likewise for the ear'.",
+        "paramartha": "即於聞時，耳亦如此: 'the ear likewise'.",
+        "yasomitra": "y4474 'evaṃ śrotreṇeti vistaraḥ' followed by an application of the three cases to sounds, which presupposes 'is to be applied'.",
+        "pradhan_fn": "fn 7 MS. samaka (for maśaka), so Pradhan collated this line.",
+        "other": "'ghoṣam' ('sound', accusative) has no construction in the sentence. A gerundive like yojyam is needed to close 'evaṃ śrotreṇa ...'."
+      },
+      "ms_ref": [{"side": "1.25b", "line": 10}],
+      "witnesses": {"MS": "yoṣaṃ", "Tib": "sbyar bar bya'o", "T1558": "如是耳根", "T1559": "耳亦如此", "Yaś": "evaṃ śrotreṇeti vistaraḥ"},
+      "rationale": "The sentence needs a verb: 'likewise with the ear, [the rule] is to be applied when hearing the sound of a mosquito, a cloud, etc.' The Tibetan sbyar bar bya'o renders yojyam exactly. The MS's yoṣaṃ is a corruption of yojyaṃ, and Pradhan's ghoṣam looks like a misreading of it. If Pradhan actually printed yojyam, this is only a slip of our transcription."
+    },
+    {
+      "page": 33,
+      "pradhan": "acchacarmavicchāditāstu na vikīryante",
+      "proposed": "acchacarmāvacchāditāstu na vikīryante",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 1.25b line 11 (end): ...अवस्थिताः। अच्छचर्माव, continued on 1.26a line 2 च्छादितास्तु न विकीर्यन्ते. So the MS has acchacarmāvacchāditāḥ.",
+        "tib": "kha dog dang bcas bkab pas gyes par mi 'gyur ro: 'being covered, they do not scatter' (bkab pa = covered).",
+        "xuanzang": "如香荾花清澈映覆令無分散: 清澈...覆 = covered by a clear [membrane].",
+        "paramartha": "青色所覆，是故不散: 所覆 = covered.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra 清澈膜覆. ava-chad 'to cover over' is the usual verb. 'vicchādita' is hardly attested."
+      },
+      "ms_ref": [{"side": "1.25b", "line": 11}, {"side": "1.26a", "line": 2}],
+      "witnesses": {"MS": "acchacarmāvacchāditās", "Tib": "bkab pas", "T1558": "清澈映覆", "T1559": "所覆"},
+      "rationale": "The MS has the normal compound accha-carma-avacchādita 'covered by a transparent skin', which all translations render as 'covered'. Pradhan's -vicchādita- is an unusual form without MS support, perhaps a misprint (or a transcription slip, ा/ि)."
+    },
+    {
+      "page": 33,
+      "pradhan": "ghrāṇendriyaparamāṇavo ghaṭābhyantareṇa śalākāvat",
+      "proposed": "ghrāṇendriyaparamāṇavo ghāṭābhyantareṇa śalākāvat",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 1.26a line 3: घ्राणेन्द्रियपरमाणवो घटाभ्यन्तरेण शलाकावत्; the MS agrees with Pradhan (ghaṭā-, short first vowel as far as visible).",
+        "tib": "sna'i dbang po'i rdul phra rab rnams ni mtshul pa'i nang na gnas te: 'inside the nose/snout' (mtshul pa), locative.",
+        "xuanzang": "鼻根極微居鼻頞內: 'inside the nasal bridge'.",
+        "paramartha": "鼻根隣虛於鼻頞中住.",
+        "yasomitra": "y4482 'ghāṭābhyantare ghāṭā nāsāpuṭī': Yaś reads ghāṭā and explains it as the nostril.",
+        "pradhan_fn": "fn 8 Y. ghaṭābhyantare.",
+        "other": "ghaṭa 'pot' gives no sense for the location of the olfactory atoms. All translations name a part of the nose, as Yaś's ghāṭā (= nāsāpuṭī) does."
+      },
+      "ms_ref": [{"side": "1.26a", "line": 3}],
+      "witnesses": {"MS": "ghaṭābhyantareṇa", "Tib": "mtshul pa'i nang na", "T1558": "居鼻頞內", "T1559": "於鼻頞中", "Yaś": "ghāṭābhyantare ghāṭā nāsāpuṭī"},
+      "rationale": "The translations and Yaśomitra's gloss show that the word names part of the nose (ghāṭā, 'nostril' for Yaś), not a pot (ghaṭa). The MS's short vowel is weak evidence in this hand. Whether to also take Yaś's locative -abhyantare is left open, since -abhyantareṇa 'inside' is acceptable."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 32, "base": "evaṃ cakṣuṣo'pyaprāptaḥ. syānna tu sarvaḥ", "probably": "evaṃ cakṣuṣo'pyaprāptaḥ syānna tu sarvaḥ"},
+    {"page": 33, "base": "manastvamūrttitvadeveti", "probably": "manastvamūrttitvādeveti"},
+    {"page": 33, "base": "kena pratibādhyeta/,", "probably": "kena pratibādhyeta/ (stray comma)"},
+    {"page": 31, "base": "nābhidhāvediti //", "probably": "nābhidhāved\" iti // (closing quotation mark lost)"},
+    {"page": 32, "base": "sahabhūgandhādyagrahaṇāt /10", "probably": "footnote numeral 10 merged into text"},
+    {"page": 32, "base": "yanmadhye nāsti kiṃcit /23", "probably": "footnote numeral 23 merged into text"},
+    {"page": 33, "base": "tāvanto hi viṣayaparamāṇavaḥ", "probably": "possibly tāvanto viṣayaparamāṇavaḥ (see proposal; check printed page)"},
+    {"page": 33, "base": "śabdaśravaṇe ghoṣam", "probably": "possibly yojyam in print (see proposal)"}
+  ],
+  "notes": "The dossier lists MS sides only up to 1.24b (ending at nirantarotpattiḥ, p. 32). The rest of p. 32 and p. 33 lie on 1.25a, 1.25b and 1.26a, which I read on the images in the same folios folder. Their line numbers are crop.py's numbering. On 1.25b, crop line 1 is a short marginal or interlinear line, so the main text starts at line 2. The MS (1.23b l.10) omits 'tadetadacodyam' after 'vaktavyam', but Tib, both Chinese translations and Yaś (y4266) have it, so Pradhan's text is right. Considered and rejected: 'dūraṃ tiraskṛtaṃ ca' (p. 32). Yaś glosses atidūra and Paramārtha has 最遠, but the MS (1.24b l.7, checked) and the Tibetan have dūraṃ. 'pratibādhyeta' (MS too) vs Yaś pratibadhyeta is a variant, not a correction. The daṇḍa before 'yataḥ sapratighā iṣyante' is in the MS as well. Xuanzang and the Tibetan read the question as one sentence, but the daṇḍa does no real harm. On p. 33, fn 1 notes Yaś's variant saṃghāte. The Tibetan 'bsags pa la reg pa' could reflect a locative, but the evidence is too thin for a proposal. Pradhan's kārikā numbering (//43// after trayam anyathā) differs from Yaś's (I.42cd) but is consistent within Pradhan, so it is not recorded."
+}

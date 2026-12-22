@@ -1,0 +1,168 @@
+{
+  "chunk": "p190-192",
+  "proposals": [
+    {
+      "page": 190,
+      "pradhan": "taimirikāṇāṃ ca vikīrṇakeśopalabdhiḥ",
+      "proposed": "taimirikāṇāṃ ca vikīrṇakeśasamudāyopalabdhiḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.68b line 2 (start of the line): after vikīrṇakeśa- the MS clearly has sa-mu- followed by two or three akṣaras before -labdhiḥ (read as samud(ā)y(op)alabdhiḥ; the OCR gives 'samudopalabdhiḥ'). The word samudāya is there; the exact spelling of the junction is slightly cramped.",
+        "tib": "D4090 rendering of this sentence is not in the dossier (alignment starts at s6822). The Tibetan Vyākhyā (D4421, under s6823) paraphrases: 'phan tshun ma 'dres pa'i skra'i tshogs dmigs pa' = the collection of unmixed hairs is perceived.",
+        "xuanzang": "not in the aligned excerpt",
+        "paramartha": "not in the aligned excerpt",
+        "yasomitra": "y17945: taimirikāṇāṃ ca puruṣāṇāṃ vikīrṇānām asaṃyuktānāṃ keśānāṃ samūha upalabhyate anārabdhe 'py avayavini. y17946: na tv ekaikaḥ keśaḥ.",
+        "pradhan_fn": "none",
+        "other": "The argument: atoms are imperceptible singly but perceptible as an aggregate, just as for the timira-sufferer a single hair is imperceptible (next sentence: teṣāṃ paramāṇuvad ekaḥ keśo 'tīndriyaḥ) while the mass of scattered hairs is seen. The point lies in the aggregate (samudāya)."
+      },
+      "ms_ref": [{"side": "3.68b", "line": 2}],
+      "witnesses": {"MS": "vikīrṇakeśasamud(ā)y(op)alabdhiḥ", "Tib": "(Vyākhyā Tib) skra'i tshogs dmigs pa", "Yaś": "keśānāṃ samūha upalabhyate"},
+      "rationale": "The MS has samudāya after keśa-, and Yaśomitra glosses with keśānāṃ samūha upalabhyate ... na tv ekaikaḥ keśaḥ. The example only works if what is perceived is the aggregate of hairs, opposed to the single imperceptible hair in the following sentence; Pradhan's text drops the decisive word."
+    },
+    {
+      "page": 190,
+      "pradhan": "cakṣuḥsparśanagrāhyāṇi ca prajñāyante",
+      "proposed": "cakṣuḥsparśanagrāhyāṇi ca pratijñāyante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.68b line 5: '...grāhyāṇi ca prajñāyante /', i.e. the MS agrees with Pradhan (no -ti- visible between pra and jñā).",
+        "tib": "D4090 165a-5: 'mig dang reg pa'i gzung ba dag yin par yang dam bca'o' — dam bca' = pratijñā, 'they are also asserted (by you) to be graspable by eye and touch'.",
+        "xuanzang": "又彼宗中自許地等眼身所取 — 'in their own system it is admitted (自許) that earth etc. are grasped by eye and body'.",
+        "paramartha": "諸物是眼耳所證 (no verb of asserting; no help on the lexeme).",
+        "yasomitra": "y17960: cakṣuḥsparśanagrāhyāṇi ca tāni pṛthivyādīni pratijñāyanta iti (a pratīka with iti).",
+        "pradhan_fn": "p.190 fn 2: Y. प्रतिज्ञायन्ते.",
+        "other": "The sentence reports a Vaiśeṣika tenet (earth etc. are perceptible by sight and touch) to show that one cannot separate them from rūpa/sparśa; 'are asserted' is needed, 'are known/appear' (prajñāyante) states it as a fact, which Vasubandhu is precisely disputing."
+      },
+      "ms_ref": [{"side": "3.68b", "line": 5}],
+      "witnesses": {"MS": "prajñāyante", "Tib": "dam bca'o", "T1558": "自許", "T1559": "所證", "Yaś": "pratijñāyanta iti"},
+      "rationale": "Yaśomitra's pratīka, the Tibetan dam bca' and Xuanzang's 自許 all show pratijñāyante, 'they are claimed (by the Vaiśeṣikas)'. The MS prajñāyante is an easy haplography of -ti-. The argument needs the opponent's own assertion, not a statement of fact."
+    },
+    {
+      "page": 190,
+      "pradhan": "tiṣṭhatu tāvadevāpratiṣedhaḥ",
+      "proposed": "tiṣṭhatu tāvad eṣāṃ pratiṣedhaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.68b line 9 (start): 'tāvadeṣāṃ pratiṣedhaḥ //' — the akṣara after tāvad is ṣa with e-mātrā followed by ṣāṃ with anusvāra (OCR misread ṣ as v: 'devāṃprativedhaḥ', its usual ṣ/v confusion), then a separate pra-ti-ṣe-dhaḥ.",
+        "tib": "D4090 165a-10: 'de dag dgag pa ni re zhig bzhag go' = their refutation (de dag = eṣāṃ) is set aside for now.",
+        "xuanzang": "故對彼宗廣諍應止 — 'so the extended dispute with that school should stop'.",
+        "paramartha": "今且止破彼執 — 'for now we stop refuting their view'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Pradhan's tāvad eva apratiṣedhaḥ would mean 'let there be non-refutation', which is not what the sentence says; a genitive pronoun referring to the Vaiśeṣikas (bālapralāpa) is required."
+      },
+      "ms_ref": [{"side": "3.68b", "line": 9}],
+      "witnesses": {"MS": "tāvad eṣāṃ pratiṣedhaḥ", "Tib": "de dag dgag pa ni re zhig bzhag go", "T1558": "對彼宗廣諍應止", "T1559": "今且止破彼執"},
+      "rationale": "The MS reads tāvad eṣāṃ pratiṣedhaḥ, and all three translations render 'the refutation of them is set aside for now'. Pradhan's -evāpratiṣedhaḥ is a misreading of ṣāṃ as vā that produces a meaningless 'non-refutation'."
+    },
+    {
+      "page": 190,
+      "pradhan": "sā ca prasrabdhiyogenāśrayamṛdūkaraṇādapkalpāḥ",
+      "proposed": "sā ca prasrabdhiyogenāśrayamṛdūkaraṇād apkalpā",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.69a line 3: '...āśrayamṛdūkaraṇād apkalpā' followed by a sign that may be visarga + daṇḍa or a daṇḍa only (unclear; OCR reads apkalpāḥ //). So the MS probably has the plural like Pradhan.",
+        "tib": "D4090 165a-27: 'de yang shin tu sbyangs pa dang ldan pas lus mnyen par byed pa dag yin pa'i phyir chu'i bskal pa yin no' — subject de (= sā, prīti); no plural marker on chu'i bskal pa.",
+        "xuanzang": "喜受為內災，與輕安俱潤，身如水故 — singular subject 喜.",
+        "paramartha": "此喜與輕安觸相應，能令依止軟滑，與外水同 — singular subject.",
+        "yasomitra": "y17992: iti prasrabdhiyogenāśrayamṛdukaraṇāt apkalpā (feminine singular).",
+        "pradhan_fn": "p.190 fn 7: Y. मृदु (concerns mṛdū-, not this ending).",
+        "other": "The predicate must agree with sā (prīti, fem. sg.); the plural apkalpāḥ is an attraction to the preceding te ... agnikalpāḥ (vitarkavicārāḥ, masc. pl.)."
+      },
+      "ms_ref": [{"side": "3.69a", "line": 3}],
+      "witnesses": {"MS": "apkalpā(ḥ) (end sign unclear)", "Tib": "de yang ... chu'i bskal pa yin no", "T1558": "喜受 ... 如水", "T1559": "此喜 ... 與外水同", "Yaś": "apkalpā"},
+      "rationale": "sā ca ... must take the feminine singular apkalpā, as Yaśomitra's gloss has it. The plural in Pradhan (and probably the MS) is a mechanical carry-over from te ca ... agnikalpāḥ in the previous sentence."
+    },
+    {
+      "page": 190,
+      "pradhan": "tasyāṃ tejojalavāyubhirvirodho na pṛthivyeti",
+      "proposed": "tasyās tejojalavāyubhir virodho na pṛthivyeti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.69a line 7: '...bhājanākhyā tasyās tejojalavāyubhir virodho na pṛthivye-' (continued 'ti' on line 8). The MS has tasyās (with s-conjunct before te), not tasyāṃ.",
+        "tib": "D4090 165b-3: 'snod ces bya ba ni sa kho na yin la de ni me dang chu dang rlung dag dang mi mthun gyi sa dang ni ma yin no' — 'it (the earth) is in opposition to fire, water and wind, not to earth'; earth is the subject of the opposition, not its locus.",
+        "xuanzang": "但可火等與地相違，不可說言地還違地 — 'fire etc. can be opposed to earth'.",
+        "paramartha": "此地與火水風相違，不與地相違 — 'this earth is opposed to fire, water, wind'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "virodha takes the genitive of one party and the instrumental of the other (X-sya Y-bhir virodhaḥ ... na Z-ā); the locative tasyāṃ gives no proper construction."
+      },
+      "ms_ref": [{"side": "3.69a", "line": 7}],
+      "witnesses": {"MS": "tasyās tejojalavāyubhir", "Tib": "de ni me dang chu dang rlung dag dang mi mthun", "T1558": "火等與地相違", "T1559": "此地與火水風相違"},
+      "rationale": "The MS reads tasyāḥ (tasyās tejo-), and the genitive is what virodha requires: 'its (the earth's) opposition is with fire, water and wind, not with earth'. All three translations make earth the party to the opposition."
+    },
+    {
+      "page": 191,
+      "pradhan": "tatrāpyayaṃ sattva upapadyeta cyaveta vā",
+      "proposed": "tatrāpi yaḥ sattva upapadyeta cyaveta vā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.69b line 2: 'rakāvat / tatrāpy a yaḥ sattva upapadyate cyavate vā / sa sārdhaṃ vimāneneti' — the akṣara before sattva is clearly ya with visarga (yaḥ). The verbs look like present indicatives (upapadyate cyavate), as the OCR reads.",
+        "tib": "D4090 165b-17/18: 'de na sems can gang dang gang skye ba'am 'chi 'pho yang rung ste / de ni gzhal med khang dang bcas te ...' — relative gang ... correlative de.",
+        "xuanzang": "有情於彼生時死時，所住天宮隨起隨滅 (no explicit relative, compatible).",
+        "paramartha": "於中若有眾生，生及死墮，宮殿與彼俱生俱滅 — 'if there is a being who is born or dies', conditional-relative.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.191 fn 1: MS. ...प्ययः (Pradhan himself records the MS yaḥ).",
+        "other": "The following clause begins sa sārdhaṃ vimānena: sa is the correlative of a relative yaḥ; with ayaṃ the sa is unmotivated."
+      },
+      "ms_ref": [{"side": "3.69b", "line": 2}],
+      "witnesses": {"MS": "tatrāpy (a)yaḥ sattva upapadyate cyavate vā", "Tib": "sems can gang dang gang ... de ni", "T1559": "若有眾生"},
+      "rationale": "The MS (as Pradhan's own footnote reports) has yaḥ, and the Tibetan gang ... de confirms a relative-correlative structure yaḥ sattva ... sa sārdhaṃ vimānena. Pradhan's ayaṃ breaks the construction. (The MS also has indicative upapadyate cyavate; that is not proposed here, the optative being acceptable.)"
+    },
+    {
+      "page": 191,
+      "pradhan": "tathā bhājanānāmapāmiti tā etā bhavanti",
+      "proposed": "tathā bhājanānām apīti / tā etā bhavanti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.69b line 7 (right half): '...sthitiviśeṣas tathā bhājanānām apīti /' — clearly a-pī-ti followed by a daṇḍa; line 8 then begins 'tā etā bhavanti'.",
+        "tib": "D4090 165b-33: 'snod rnams kyang de bzhin no' = bhājanānām api [tathā]; followed by a new sentence 'de dag ni mes 'jig pa lnga bcu rtsa drug ...'.",
+        "xuanzang": "由是所居亦漸久住 — 亦 = api.",
+        "paramartha": "如自身住差別，所居處亦爾 — 亦 = api.",
+        "yasomitra": "y18026: tathā bhājanānām api. y18027-28: kiṃ. sthitiviśeṣa iti.",
+        "pradhan_fn": "none",
+        "other": "apām 'of the waters' makes no sense here: the comparison is between the duration of the beings' bodies and that of their receptacles."
+      },
+      "ms_ref": [{"side": "3.69b", "line": 7}, {"side": "3.69b", "line": 8}],
+      "witnesses": {"MS": "bhājanānām apīti /", "Tib": "snod rnams kyang de bzhin no", "T1558": "所居亦", "T1559": "所居處亦爾", "Yaś": "tathā bhājanānām api"},
+      "rationale": "The MS, Yaśomitra and all translations read api: 'so also [is there a difference in duration] of the receptacles'. Pradhan's apām is a misreading of pī; the iti closes the explanation, and tā etā bhavanti starts a new sentence."
+    },
+    {
+      "page": 191,
+      "pradhan": "saptāpsaṃvarttakyaḥ",
+      "proposed": "saptāpsaṃvartanyaḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 3.69b line 8 (end: 'saptā-') and line 9 (start: '-psaṃvarttanyaḥ / ekā vāyusaṃvarttanī'). The conjunct is nya (same shape as in vāyusaṃvarttanī's -nī next to it and in tejaḥsaṃvarttanyaḥ on line 8), not kya.",
+        "tib": "D4090 165b-34: 'chus 'jig pa bdun' (same word 'jig pa as for the fire and wind saṃvartanī).",
+        "xuanzang": "一七水災 (same word 災 for all three).",
+        "paramartha": "not covered (only 五十六火災一風災 is given).",
+        "yasomitra": "y18031: ... ṣaṭpaṃcāśat tejaḥsaṃvartanyo bhavanti saptāpsaṃvartanyaḥ ekā vāyusaṃvartanīti.",
+        "pradhan_fn": "none",
+        "other": "Throughout the section the term is saṃvartanī (pl. saṃvartanyaḥ); a feminine *saṃvartakī is not used anywhere else."
+      },
+      "ms_ref": [{"side": "3.69b", "line": 8}, {"side": "3.69b", "line": 9}],
+      "witnesses": {"MS": "saptāpsaṃvarttanyaḥ", "Tib": "chus 'jig pa bdun", "T1558": "一七水災", "Yaś": "saptāpsaṃvartanyaḥ"},
+      "rationale": "The MS and Yaśomitra read saṃvartanyaḥ, the term used in the whole passage and in the immediately preceding and following words. saṃvarttakyaḥ is a misreading of nya as kya."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 190, "base": "śuddhāvāsaprabhāvādityapare/ nahi [p. 191] praveṣṭuṃ nāpyanyatra gantumiti", "probably": "śuddhāvāsaprabhāvād ity apare / na hi taiḥ śakyam ārūpyān praveṣṭuṃ nāpy anyatra gantum iti — the words 'taiḥ śakyam ārūpyān' (segment s6853, whose anchor is missing in the base) are lost at the page break. The MS has them (image 3.69a line 10: 'na hi taiḥ śakyam ārūpyān praveṣṭuṃ nāpy anyatra gantum iti'), and Yaś y18008 has 'na taiḥ śuddhāvāsakāyikaiḥ śakyam ārūpyān praveṣṭuṃ'. If Pradhan really omitted them, this is a certain omission to be restored."},
+    {"page": 190, "base": "dhyānatrayaṃ dvitīyādi śīrṣa tāsāṃ yathākramam", "probably": "śīrṣaṃ tāsāṃ (kārikā; nominative singular needed)"},
+    {"page": 191, "base": "sapta saṃvartantyastejasā bhavanti", "probably": "sapta saṃvartanyas tejasā bhavanti (MS image 3.69b line 3 shows saṃvarttanyas; if Pradhan printed -antyas it is a misprint)"},
+    {"page": 191, "base": "vicchinnasthānāntaraṃ tā-rakāvat", "probably": "tārakāvat"},
+    {"page": 191, "base": "devānāṃ 6 māyuḥpramāṇami“ti", "probably": "devānām āyuḥpramāṇam iti"},
+    {"page": 192, "base": "cetanā manaskarma ti veditavyam", "probably": "cetanā manaskarmeti veditavyam"},
+    {"page": 192, "base": "svabhāvataścedvākkarmai kaṃ prāpnoti", "probably": "vākkarmaikaṃ"},
+    {"page": 192, "base": "samutthānataścenmanaskarmai kaṃ prāpnoti", "probably": "manaskarmaikaṃ"}
+  ],
+  "notes": "MS sides 3.68a-3.69b and 4.1b-4.2a are legible. Considered and not proposed: (1) p.190 kṛtsnakāyakrauryāpagamāt: Pradhan follows the MS (krauryā, image 3.69a line 3 seems to support kraurya); Yaś y17995 has kāyasthairyasyāpagamāt and Xuanzang 遍身麁重 points to something like dauṣṭhulya, Tib lus kyi mkhrang po 'bodily stiffness' fits sthairya better than kraurya — a real problem but the witnesses do not converge, so left to the editor (Yaś's sthairya is the best candidate). (2) rūpādibhedeṣveva (Y. omits bheda; Xuanzang 色等差別 has it, Tib does not) — not clearly better either way. (3) cihnam apaśyataḥ parijñānābhāvāt vs Y. aparijñānāt — same sense. (4) evaṃ ca prajñaptibhāṣyaṃ vs Y. evaṃ ca kṛtvā (Tib D4091 de ltar byas na supports kṛtvā, MS lacks it) — not necessary. (5) The MS reads upapadyate cyavate (indicative) on p.191 where Pradhan has optatives; not proposed. The D4090 Tibetan for the sentence before s6822 (taimirika) is not in the dossier."
+}

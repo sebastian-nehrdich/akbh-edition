@@ -1,0 +1,281 @@
+{
+  "chunk": "p193-195",
+  "proposals": [
+    {
+      "page": 193,
+      "pradhan": "pramāṇamastīti / na ca sarvasyākasmiko vināśaḥ",
+      "proposed": "pramāṇamastīti na ca sarvasyākasmiko vināśaḥ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "4.2b line 1 (OCR, not decisive for punctuation): 'pramāṇamastīti / na ca sarvasyākasmiko vināśaḥ'; MS daṇḍas are not editorial evidence here",
+        "tib": "mthong ba las brling ba'i tshad ma yang med pas thams cad kyi 'jig pa ni rgyu med pa las byung ba ma yin no zhe na: 'since there is no pramāṇa weightier than perception, not all destruction is causeless': iti = causal link, one opponent's sentence ending at vināśaḥ",
+        "xuanzang": "定無餘量過現量者，故非法滅皆不待因: 故 links the two clauses",
+        "paramartha": "no help (alignment off)",
+        "yasomitra": "y18098 pratīka 'na ca dṛṣṭād gariṣṭhaṃ pramāṇam iti' (cuts the pratīka there, no help for the boundary)",
+        "pradhan_fn": "none",
+        "other": "The opponent's objection (dṛṣṭo vai ... ) ends with its conclusion; the rejoinder starts with kathaṃ tāvad bhavān."
+      },
+      "ms_ref": [{"side": "4.2b", "line": 1}],
+      "witnesses": {"MS": "pramāṇamastīti / na ca sarvasyākasmiko vināśaḥ", "Tib": "tshad ma yang med pas ... ma yin no zhe na", "T1558": "故非法滅皆不待因"},
+      "rationale": "iti here marks the reason ('there being no stronger means of knowledge than perception, hence...'), and na ca sarvasyākasmiko vināśaḥ is the opponent's conclusion, not a new statement. The daṇḍa cuts the inference in two; Tib (med pas ... zhe na) and Xuanzang (故) read one sentence."
+    },
+    {
+      "page": 193,
+      "pradhan": "na kasyaciddhetoḥ syāt",
+      "proposed": "na kasyacid ahetoḥ syāt",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.2b lines 5–6: line 5 ends 'na kasyaci' + a ligature read as ddhi/dvi, line 6 begins 'hetoḥ syāt'; no separate a- akṣara; the MS thus supports Pradhan's letters (cf. his fn. 4 'MS ...diddhetoḥ')",
+        "tib": "verse: rgyu med pa las 'ga' mi 'byung = 'nothing would [perish] from no cause': rgyu med pa las = ahetoḥ",
+        "xuanzang": "no verse rendering at this place",
+        "paramartha": "偈曰：無不從因生 (renders a negated causeless origin)",
+        "yasomitra": "y18142–y18144: 'na kasyacid ahetor iti. na kasyacid akasmād ity arthaḥ'",
+        "pradhan_fn": "fn 4: MS ...diddhetoḥ",
+        "other": "Kārikā pāda: 'na kasyaciddhetoḥ syāt' has 7 syllables; 'na kasyacid ahetoḥ syāt' gives the required 8. Prose gloss: 'na kasyacid ahetukaḥ syād utpādavat' (see next item)."
+      },
+      "ms_ref": [{"side": "4.2b", "line": 5}, {"side": "4.2b", "line": 6}],
+      "witnesses": {"MS": "na kasyaci(ddhi) | hetoḥ syāt", "Tib": "rgyu med pa las 'ga' mi 'byung", "T1559": "無不從因生", "Yaś": "na kasyacid ahetor iti ... akasmād"},
+      "rationale": "The kārikā says that if destruction had a cause, nothing's destruction would be causeless. Yaśomitra's pratīka and gloss (ahetor = akasmāt), the Tibetan rgyu med pa las and the meter (8 syllables) all require ahetoḥ; Pradhan's dhetoḥ (with the MS) has lost the a- and is unmetrical."
+    },
+    {
+      "page": 193,
+      "pradhan": "hetusāmānyānna",
+      "proposed": "hetumān syān na",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.2b line 6: clearly 'yadi vināśo hetumān syān na kasyacid ahetukaḥ syād utpādavat' (हेतुमान्स्यान्न)",
+        "tib": "gal te 'jig pa rgyu dang ldan pa zhig tu gyur na = 'if destruction were possessed of a cause' (hetumān syāt)",
+        "xuanzang": "not aligned here",
+        "paramartha": "若滅必由因 = if destruction were from a cause",
+        "yasomitra": "not quoted; y18145–y18148 'utpādavad iti viparītopamānaṃ ... yathotpāda ... sahetuka eva'",
+        "pradhan_fn": "none",
+        "other": "hetusāmānyāt gives no sense in the conditional; the protasis needs a verb (yadi ... syāt)."
+      },
+      "ms_ref": [{"side": "4.2b", "line": 6}],
+      "witnesses": {"MS": "hetumān syān na", "Tib": "rgyu dang ldan pa zhig tu gyur na", "T1559": "若滅必由因"},
+      "rationale": "The MS plainly reads hetumān syān na; Pradhan's hetusāmānyān na is a misreading of these akṣaras that leaves the yadi-clause without a verb. Tib and Paramārtha translate 'if destruction had a cause'."
+    },
+    {
+      "page": 193,
+      "pradhan": "kasyaciddhetukaḥ syādutpādavat",
+      "proposed": "kasyacid ahetukaḥ syādutpādavat",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.2b line 6: 'kasyacidahetukaḥ syād utpādavat' (कस्यचिदहेतुकः), the a- is clearly written",
+        "tib": "skye ba bzhin du 'ga' yang rgyu med par mi 'gyur ba zhig na = 'like origination, nothing would be causeless'",
+        "xuanzang": "not aligned here",
+        "paramartha": "則無滅，無因所生故 (paraphrase)",
+        "yasomitra": "y18144 'na kasyacid akasmād ity arthaḥ'",
+        "pradhan_fn": "none",
+        "other": "Argument: if destruction were caused, then like origination no destruction would be causeless; but the destruction of flashes etc. is seen to be causeless."
+      },
+      "ms_ref": [{"side": "4.2b", "line": 6}],
+      "witnesses": {"MS": "kasyacidahetukaḥ", "Tib": "'ga' yang rgyu med par mi 'gyur", "Yaś": "na kasyacid akasmāt"},
+      "rationale": "Pradhan's 'na kasyacid dhetukaḥ' says the opposite of the argument ('nothing would be caused'). The MS has ahetukaḥ, which Tib and Yaśomitra confirm."
+    },
+    {
+      "page": 194,
+      "pradhan": "ghāsādyagnisaṃbandhā guṇāḥ",
+      "proposed": "yato 'gnisaṃbandhād guṇāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.3a line 4: after 'kathaṃ kṛtvā' the MS has य/घ + ता + ग्नि (yātāgni- or ghātāgni-), then 'saṃbandhā(d) guṇāḥ'; no 'ghāsādy-'. Pradhan's fn 1 reports MS घाता",
+        "tib": "me dang 'brel ba gang las tshos byed las skyes pa 'byung ba de nyid dam de dang 'dra ba las = 'from which contact with fire the fire-born qualities arise, from that very one or a similar one'",
+        "xuanzang": "謂由火合能令薪等有熟變生 ... 或即或似 (from fire-contact; 'the same or similar')",
+        "paramartha": "由從火相應熟德生，從此不異 (from fire-contact the qualities arise, from this not different)",
+        "yasomitra": "y18218 'tat[a] eva tādṛśād veti'",
+        "pradhan_fn": "fn 1: MS घाता",
+        "other": "The correlative 'tata eva tādṛśād vā' needs a relative yataḥ; cf. the next sentence 'yata eva tādṛśād vā teṣāṃ bhāvas tata eva ...'."
+      },
+      "ms_ref": [{"side": "4.3a", "line": 4}],
+      "witnesses": {"MS": "yātā/ghātāgnisaṃbandhā(d) guṇāḥ", "Tib": "me dang 'brel ba gang las", "T1558": "由火合", "T1559": "由從火相應"},
+      "rationale": "Pradhan's ghāsādy- ('grass etc.') is a conjecture from MS ghātā- and leaves 'tata eva tādṛśād vā' without its relative. The MS akṣaras (yātā/ghātā + gni) are best read as yato 'gni-, which Tib (gang las) and the parallel 'yata eva ... tata eva' in the next sentence require."
+    },
+    {
+      "page": 194,
+      "pradhan": "tādṛśācca teṣāṃ punarbhāva iti",
+      "proposed": "tādṛśācca teṣāṃ punar abhāva iti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.3a line 7: 'teṣāṃ punarabhāva iti / jvālā-' (पुनरभाव)",
+        "tib": "de nyid dam de dang 'dra ba las yang med par 'gyur ba ni rigs pa ma yin no = 'that they again become non-existent from that same or a similar one is not right'",
+        "xuanzang": "或似此非有 (non-existent)",
+        "paramartha": "復從此因彼更成滅 (destruction)",
+        "yasomitra": "y18224 'na ca yuktam iti sarvaṃ' (not specific)",
+        "pradhan_fn": "none",
+        "other": "Opposition bhāva / abhāva: the same cause cannot be both the cause of their being and of their ceasing."
+      },
+      "ms_ref": [{"side": "4.3a", "line": 7}],
+      "witnesses": {"MS": "punarabhāva iti", "Tib": "yang med par 'gyur ba", "T1558": "非有", "T1559": "更成滅"},
+      "rationale": "The argument contrasts the origin (bhāva) and the destruction of the pāka qualities from the same cause; 'punarbhāva' (rebirth/re-existence) inverts it. The MS has punar abhāva, as all translations do."
+    },
+    {
+      "page": 194,
+      "pradhan": "spraṣṭavyasāhacaryāt bhavati / sa tu sāhacaryāt bhavati na tu sākṣāt grahaṇam",
+      "proposed": "spraṣṭavyasāhacaryāt bhavati na tu sākṣāt grahaṇam",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.3b lines 9–10: line 9 ends 'spraṣṭavyasāhacaryād bhavati / na tu sā-', line 10 begins '-hacaryād bhavati / na tu sākṣād grahaṇaṃ': a dittography across the line break ('na tu sā|hacaryād bhavati' repeated, then 'na tu sākṣād')",
+        "tib": "de la ni reg bya dang lhan cig spyod pa'i phyir dran pa tsam yin gyi mngon sum du 'dzin pa ni ma yin = smṛtimātraṃ ... sāhacaryād bhavati na tu sākṣād grahaṇam; no repeated clause",
+        "xuanzang": "故因取觸能憶念形，非於觸中親取形色: no repetition",
+        "paramartha": "於相貌中唯有憶念起，與觸相應故，無有證取: no repetition",
+        "yasomitra": "y18286–y18288: 'smṛtimātraṃ tatra saṃsthāne. sparśasāhacaryāt ... na tu sākṣādgrahaṇaṃ dīrghādisaṃsthānasya'",
+        "pradhan_fn": "fn 9: MS looks like न तु (where Pradhan prints sa tu)",
+        "other": "Pradhan altered the MS's repeated 'na tu' to 'sa tu' to make sense of a scribal dittography."
+      },
+      "ms_ref": [{"side": "4.3b", "line": 9}, {"side": "4.3b", "line": 10}],
+      "witnesses": {"MS": "…sāhacaryād bhavati / na tu sā|hacaryād bhavati / na tu sākṣād grahaṇaṃ", "Tib": "lhan cig spyod pa'i phyir dran pa tsam yin gyi mngon sum du 'dzin pa ni ma yin", "T1558": "非於觸中親取形色", "Yaś": "sparśasāhacaryāt ... na tu sākṣādgrahaṇaṃ"},
+      "rationale": "The MS repeats 'na tu sāhacaryād bhavati' at a line break, an eye-skip dittography; Pradhan kept it, changing na to sa (his fn. 9). No translation and not Yaśomitra has the repeated clause; the sentence is 'only recollection arises there by co-occurrence with the tangible, not direct apprehension'."
+    },
+    {
+      "page": 195,
+      "pradhan": "citrāstaraṇe vā'nekavarṇasaṃsthāne darśanādbahūnāmekadeśyaṃ",
+      "proposed": "citrāstaraṇe vā'nekavarṇasaṃsthānadarśanādbahūnāmekadeśyaṃ",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 4.4a line 2: 'citrāstaraṇe vānekavarṇasaṃsthānadarśanād bahūnām' – I see no e-mātrā on -sthāna before darśanād (OCR also 'saṃsthāna darśanād')",
+        "tib": "ri mos bkram pa la dbyibs du ma snang ba'i phyir = 'on a variegated carpet, because many shapes are seen' (anekasaṃsthāna-darśanāt)",
+        "xuanzang": "或錦等中見多形故 = because many shapes are seen in brocade etc.",
+        "paramartha": "由見眾多相貌故",
+        "yasomitra": "y18327–y18328: 'citrāntareṇa vānekavarṇasaṃsthāne ... ato 'nekasaṃsthānadarśanād bahūnāṃ saṃsthānānām ekadeśaṃ prāpnuyāt'",
+        "pradhan_fn": "fn 4: Y. citrāntareṇa; fn 5: Y. ekadeśya",
+        "other": "With Pradhan's division darśanāt has no object; all witnesses construe 'seeing of many shapes'."
+      },
+      "ms_ref": [{"side": "4.4a", "line": 2}],
+      "witnesses": {"MS": "vānekavarṇasaṃsthānadarśanād", "Tib": "dbyibs du ma snang ba'i phyir", "T1558": "見多形故", "T1559": "由見眾多相貌故", "Yaś": "anekasaṃsthānadarśanād"},
+      "rationale": "The reason is 'because many (colour-)shapes are seen' on a variegated carpet; Pradhan's locative -saṃsthāne leaves darśanāt objectless. The MS writes the compound, and Tib, both Chinese and Yaśomitra's gloss construe it that way. Uncertain because Yaśomitra's pratīka itself has a locative -saṃsthāne."
+    },
+    {
+      "page": 195,
+      "pradhan": "tathā ca pipīlikādīnāmabhede",
+      "proposed": "yathā ca pipīlikādīnāmabhede",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.4a line 10: 'prajñapyate / yathā ca pipīlikādīnām abhede paṅkticakrādīnāṃ bhedaḥ prajñāyate tathā saṃsthānasyāpi'",
+        "tib": "not in the dossier (segment s7010 not aligned)",
+        "xuanzang": "not aligned",
+        "paramartha": "not aligned",
+        "yasomitra": "y18367–y18371: 'yathā ca pipīlikādīnām iti vistaraḥ ... tathā varṇābhede 'pi saṃsthānabhedaḥ syāt'",
+        "pradhan_fn": "none",
+        "other": "Correlative yathā ... tathā saṃsthānasyāpi; with tathā ... tathā the comparison is lost."
+      },
+      "ms_ref": [{"side": "4.4a", "line": 10}],
+      "witnesses": {"MS": "yathā ca pipīlikādīnām", "Yaś": "yathā ca pipīlikādīnām iti vistaraḥ"},
+      "rationale": "The sentence is a comparison: just as the row or circle of ants differs though the ants do not, so the shape differs though the colour does not. The MS and Yaśomitra's pratīka have yathā, correlated with the following tathā."
+    },
+    {
+      "page": 195,
+      "pradhan": "yattarhi tamapi dūrādvā",
+      "proposed": "yattarhi tamasi dūrādvā",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.4a line 10 (end): 'yat tarhi tamasi dūrād vā varṇam' (OCR 'bhagasi')",
+        "tib": "mun khung dang thag ring po nas = in darkness and from afar",
+        "xuanzang": "闇中或於遠處",
+        "paramartha": "於闇中遠不見色",
+        "yasomitra": "y18372–y18373: 'tarhi tamasīti vistaraḥ. yat tarhi tamasi varṇam apaśyaṃtaḥ'",
+        "pradhan_fn": "none",
+        "other": "tamapi is not a word here; may be a slip of our transcription (स/प) rather than Pradhan's print."
+      },
+      "ms_ref": [{"side": "4.4a", "line": 10}],
+      "witnesses": {"MS": "tamasi", "Tib": "mun khung", "T1558": "闇中", "T1559": "於闇中", "Yaś": "tamasi"},
+      "rationale": "All witnesses read 'in darkness' (tamasi); tamapi is a non-word. If Pradhan printed तमसि, this belongs among transcription slips."
+    },
+    {
+      "page": 195,
+      "pradhan": "“cetanā karma cetayitvā ce”tyuktaṃ saṃkalpacetanā",
+      "proposed": "“cetanā karma cetayitvā ce”tyuktaṃ / saṃkalpacetanā",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 4.4b line 7: 'cetayitvā cetyuktaṃ saṃkalpacetanā', no daṇḍa (MS punctuation sparse)",
+        "tib": "'o na gang sems pa dang bsam pa'i las so zhes gsungs so zhe na / ... kun du rtog pa ni sngar 'byung = the objection closes with zhe na before the answer",
+        "xuanzang": "若爾，何故契經中說有二種業 ... 此二何異？ 謂前加行起思惟思 ...: question and answer separated",
+        "paramartha": "此二有何異？ 分別故意先起 ...",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "yat tarhi ... uktam is the objection; saṃkalpacetanā pūrvaṃ bhavati begins the Sautrāntika answer."
+      },
+      "ms_ref": [{"side": "4.4b", "line": 7}],
+      "witnesses": {"MS": "cetyuktaṃ saṃkalpacetanā", "Tib": "gsungs so zhe na/", "T1558": "此二何異？謂前加行起思惟思"},
+      "rationale": "Without a daṇḍa after uktaṃ the objection ('what then of the sūtra saying ...?') runs into its answer. Tib (zhe na) and both Chinese versions mark the boundary."
+    },
+    {
+      "page": 195,
+      "pradhan": "paścāt kriyā cetanotpadyate",
+      "proposed": "paścāt kriyācetanotpadyate",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.4b line 8: 'tathā cetayitvā paścāt kriyācetanotpadyate' written continuously (scriptio continua, no separation evidence either way)",
+        "tib": "gang gis lus 'jug par byed par bya ba'i sems pa skye bar 'gyur = 'the volition of action (bya ba'i sems pa) by which the body is set in motion arises'",
+        "xuanzang": "起作事思 = the volition of doing the act",
+        "paramartha": "後引事故意起",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Pairs with saṃkalpacetanā: the two volitions are the deliberating volition and the action-volition."
+      },
+      "ms_ref": [{"side": "4.4b", "line": 8}],
+      "witnesses": {"MS": "kriyācetanotpadyate", "Tib": "bya ba'i sems pa skye bar 'gyur", "T1558": "作事思", "T1559": "引事故意"},
+      "rationale": "kriyācetanā is a compound parallel to saṃkalpacetanā, as Tib (bya ba'i sems pa) and Xuanzang (作事思) show; printed apart, 'kriyā' stands as an isolated nominative with no construction."
+    },
+    {
+      "page": 195,
+      "pradhan": "cittānuparivartinī",
+      "proposed": "kiṃ syāt / cittānuparivartinī",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.4b line 10: 'avijñaptiḥ syāt kiṃ syāt cittānuparivartinī syāt samāhitāvijñaptivat' (किंस्यात् clearly written)",
+        "tib": "... 'byung bar 'gyur na yang cir 'gyur / ... sems kyi rjes su 'brang ba yin par 'gyur ro = 'if ..., what would follow? It would follow the mind'",
+        "xuanzang": "此應名為隨心轉業 (no question)",
+        "paramartha": "故意差別生何？ ... 所有此應隨從故意起: has 何 = kiṃ syāt",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Typical Kośa dialectic: yadi ... syāt, kiṃ syāt? ... syāt."
+      },
+      "ms_ref": [{"side": "4.4b", "line": 10}],
+      "witnesses": {"MS": "kiṃ syāt", "Tib": "cir 'gyur", "T1559": "何"},
+      "rationale": "The MS has 'kiṃ syāt' between the protasis and the consequence, and Tibetan (cir 'gyur) and Paramārtha (何) translate it. Pradhan omitted it."
+    },
+    {
+      "page": 195,
+      "pradhan": "syātsamāhitavijñaptivat",
+      "proposed": "syāt samāhitāvijñaptivat",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.4b line 10: 'syāt samāhitāvijñaptivat' (OCR 'māhitāvijñaptivat')",
+        "tib": "mnyam par gzhag pa'i rnam par rig byed ma yin pa bzhin du = like the non-informative (avijñapti) of the concentrated",
+        "xuanzang": "如定無表",
+        "paramartha": "譬如定無教",
+        "yasomitra": "y18419–y18420: 'samāhitāvijñaptivad iti. yathā samāhitāvijñaptiś cittānuparivartinī'",
+        "pradhan_fn": "none",
+        "other": "Only the dhyāna/anāsrava avijñapti follows the mind; there is no 'concentrated vijñapti'."
+      },
+      "ms_ref": [{"side": "4.4b", "line": 10}],
+      "witnesses": {"MS": "samāhitāvijñaptivat", "Tib": "mnyam par gzhag pa'i rnam par rig byed ma yin pa bzhin", "T1558": "如定無表", "T1559": "譬如定無教", "Yaś": "samāhitāvijñaptivad"},
+      "rationale": "The comparison is with the avijñapti of concentration, which is cittānuparivartin; samāhita-vijñapti makes no doctrinal sense. MS, Yaśomitra and all translations read samāhitāvijñapti (possibly only a lost macron in our transcription)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 193, "base": "sarva hi saṃskṛtamātmalābhādūrdhvaṃ", "probably": "sarvaṃ hi saṃskṛtamātmalābhādūrdhvaṃ"},
+    {"page": 193, "base": "na yuktaṃ tasyaiva / nyathātvam", "probably": "na yuktaṃ tasyaivānyathātvam"},
+    {"page": 193, "base": "kāraṇa parikalpaḥ", "probably": "kāraṇaparikalpaḥ"},
+    {"page": 194, "base": "dīrgha rūpamiti", "probably": "dīrghaṃ rūpamiti"},
+    {"page": 194, "base": "anyenā- nyasya", "probably": "anyenānyasya"},
+    {"page": 195, "base": "natu punardravyataḥ / [", "probably": "natu punardravyataḥ / (stray [)"},
+    {"page": 195, "base": "karmetyucyate / [", "probably": "karmetyucyate / (stray [)"}
+  ],
+  "notes": "MS sides 4.2a–4.4b are well legible; all MS readings cited were checked on the images. Not proposed: 'parikalpeyuḥ' (p.194; Yaś parikalpayeyuḥ, MS image unclear between -kalpeyuḥ and -kalpyeyuḥ: possibly to be normalised to parikalpayeyuḥ), MS 'yujyeta' for yujyate and 'bhavatīty ayuktam' (p.195), MS 'tādṛśācca' kept by Pradhan where Tib suggests vā, 'nanu coktaṃ yathā kṛtvā varṇe' (MS agrees; Yaś saṃniviṣṭavarṇe, s7010 has no translation in the dossier), 'itthaṃ caitadevam' (MS ihaṃ/itthaṃ; Yaś 'veviditaṃ', Tib 'gdon mi za bar de ltar shes par bya' may point to a fuller avaśyaṃ ... veditavyam, unresolved). The 'tamapi' and 'samāhitavijñapti' items may be transcription slips rather than Pradhan's own errors."
+}

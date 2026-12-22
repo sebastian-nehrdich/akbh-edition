@@ -1,0 +1,11 @@
+{"tag": "ch12_genten", "pages": [99, 112], "pages_read": [99,100,101,102,103,104,105,106,107,108,109,110,111,112], "notes_seen": 5,
+ "items": [
+  {"jp_page": 107, "printed_page": "一〇五", "note": "text",
+   "quote": "「心と心所とは決定して共（cittacaittāḥ sahāvaśyam, 倶舎論四、二b）」なることは初期論書以来の建前であるが",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 54, "pradhan_line": null, "cited_ref": "倶舎論四、二b (k. 2.23a)",
+   "old": "tatra tāvat cittaṃ caittāḥ sahāvaśyaṃ", "new": "tatra tāvat cittacaittāḥ sahāvaśyaṃ", "already": false,
+   "evidence": ["other: quotation in doctrinal study, no source given"], "stance": "suggests",
+   "comment": "Not an explicit emendation: the study chapter quotes kārikā 2.23a as the compound cittacaittāḥ where Pradhan prints cittaṃ caittāḥ. Possibly quoted from memory or from another edition; recorded as uncertain for completeness only. Low weight.",
+   "audit": "added"}
+ ],
+ "remarks": "Doctrinal study chapter (第二章第二節「法の理論」とその諸問題). Footnotes on pp.103 (*), 109 (*, **, ***), 111 (*) concern Vibhaṅga, Abhidharmahṛdaya, Yaśomitra p.134 and Xuanzang vs Paramārtha Chinese wording, and the Vibhāṣā: none touches the AKBh Sanskrit. Only Sanskrit quotation of the AKBh is k.2.23a on p.107, differing in form from Pradhan."}

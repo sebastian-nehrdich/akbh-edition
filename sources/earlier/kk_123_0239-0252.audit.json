@@ -1,0 +1,191 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  239,
+  252
+ ],
+ "pages_read": [
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252
+ ],
+ "notes_seen": 25,
+ "items": [
+  {
+   "jp_page": 241,
+   "printed_page": "470",
+   "note": "1",
+   "quote": "dviguṇadviguṇo¹ hitvā 'nabhrakebhyas triyojanam // ... 1 D, E dviguṇadviguṇā, q. v., G p 344",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 172,
+   "pradhan_line": 13,
+   "cited_ref": "〔D〕p.172 (kārikā III.77)",
+   "old": "dviguṇadviguṇā hitvā",
+   "new": "dviguṇadviguṇo hitvā",
+   "already": false,
+   "evidence": [
+    "other: kārikā MSS/editions collated",
+    "other: Gokhale (G; Pradhan's own note 6 records G. dviguṇo)"
+   ],
+   "stance": "emends",
+   "comment": "Book's kārikā reads masc. dviguṇadviguṇo (agreeing with āśrayaḥ); its note records D (Pradhan) and E as dviguṇadviguṇā, citing G p. 344. Pradhan's own footnote 6 reports G. dviguṇo.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 243,
+   "printed_page": "474",
+   "note": "text",
+   "quote": "kāme 'dharāṇāṃ tenāyuḥ pañca varṣaśatāni tu // (no note on D)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 173,
+   "pradhan_line": 14,
+   "cited_ref": "〔D〕p.173 (kārikā III.79)",
+   "old": "tenāyuḥ pañcavarṣaśatāni tu",
+   "new": "tenāyuḥ pañca varṣaśatāni tu",
+   "already": false,
+   "evidence": [
+    "other: unnoted difference in the book's kārikā text"
+   ],
+   "stance": "emends",
+   "audit": "added",
+   "comment": "Silent difference: Pradhan prints पञ्चवर्षशतानि as one word (and numbers the verse 76 for 79); book divides pañca varṣaśatāni. Spacing only, parallel to the noted pañca śatāny of III.87. Low weight."
+  },
+  {
+   "jp_page": 245,
+   "printed_page": "478",
+   "note": "text",
+   "quote": "ārūpye viṃśatiḥ kalpasahasrāṇy adhikādhikam / (no note on D)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 174,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕p.174 (kārikā III.81)",
+   "old": "kalpasahasrāṇya 'dhikādhikam",
+   "new": "kalpasahasrāṇyadhikādhikam",
+   "already": false,
+   "evidence": [
+    "misprint",
+    "other: unnoted difference in the book's kārikā text"
+   ],
+   "stance": "emends",
+   "audit": "added",
+   "comment": "Pradhan prints कल्पसहस्राण्य 'धिकाधिकम् with a stray avagraha; book reads kalpasahasrāṇy adhikādhikam without comment."
+  },
+  {
+   "jp_page": 248,
+   "printed_page": "484",
+   "note": "2",
+   "quote": "arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ² pare // ... 2 D dviṃśatiguṇa°; B, C °vṛddhāyuṣaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 175,
+   "pradhan_line": 17,
+   "cited_ref": "〔D〕p.175 (kārikā III.84)",
+   "old": "arbudā dviṃśatiguṇaprativṛddhyāyuṣaḥ",
+   "new": "arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ",
+   "already": false,
+   "evidence": [
+    "misprint",
+    "other: all other editions collated",
+    "other: Pradhan's own note 2 records G. arbudā viṃśati"
+   ],
+   "stance": "emends",
+   "comment": "Only Pradhan (D) has dviṃśati°, evidently a misprint for viṃśati° (the bhāṣya explains with viṃśati). B, C read °vṛddhāyuṣaḥ, but the book keeps °vṛddhyāyuṣaḥ as Pradhan.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "488",
+   "note": "1",
+   "quote": "lohāpśaśāvigochidrarajolikṣātadudbhavāḥ¹ / ... 1 B lohāpchaśāvi°; C °gocchidrarajolikṣā tadudbhavāḥ; D, E °gocchidrarajolikṣās tadudbhavāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "pradhan_line": 16,
+   "cited_ref": "〔D〕p.176 (kārikā III.86)",
+   "old": "rajolikṣāstadudbhavāḥ",
+   "new": "rajolikṣātadudbhavāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā MSS/editions collated",
+    "other: Gokhale (Pradhan's own note 12: G. likṣātad°)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads likṣā-tadudbhavāḥ as one compound against D, E likṣās tadudbhavāḥ (C likṣā tadudbhavāḥ). Split from the gochidra item. Pradhan's bhāṣya repetition 'likṣāstadudbhavā yūketyarthaḥ' (p.176 l.20ff) not addressed.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "488",
+   "note": "1",
+   "quote": "lohāpśaśāvigochidrarajolikṣātadudbhavāḥ¹ / ... 1 B lohāpchaśāvi°; C °gocchidrarajolikṣā tadudbhavāḥ; D, E °gocchidrarajolikṣās tadudbhavāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "pradhan_line": 16,
+   "cited_ref": "〔D〕p.176 (kārikā III.86)",
+   "old": "śaśāvigocchidrarajo",
+   "new": "śaśāvigochidrarajo",
+   "already": false,
+   "evidence": [
+    "other: kārikā MSS/editions collated"
+   ],
+   "stance": "emends",
+   "comment": "Orthographic only: book prints gochidra (single ch) against D, E gocchidra (note 1 cites C, D, E with °gocchidra°). Low weight; may be a spelling convention of the book's base (B/Gokhale).",
+   "audit": "added"
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "490",
+   "note": "1",
+   "quote": "dhanuḥ pañca śatāny¹ eṣāṃ krośo'raṇyaṃ² ca tan matam // 1 C, D, E pañcaśatāny 2 D raṇyaṃ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 177,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.176—177 (kārikā III.87)",
+   "old": "pañcaśatānyeṣāṃ",
+   "new": "pañca śatānyeṣāṃ",
+   "already": false,
+   "evidence": [
+    "other: editions collated (A, B)"
+   ],
+   "stance": "emends",
+   "comment": "Book divides pañca śatāny (500 [bows]) against C, D, E pañcaśatāny; the bhāṣya glosses dhanuṣāṃ pañca śatāni. Orthographic/word division only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "490",
+   "note": "2",
+   "quote": "dhanuḥ pañca śatāny¹ eṣāṃ krośo'raṇyaṃ² ca tan matam // ... 2 D raṇyaṃ",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 177,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.176—177 (kārikā III.87)",
+   "old": "krośo raṇyaṃ ca tanmatam",
+   "new": "krośo'raṇyaṃ ca tanmatam",
+   "already": false,
+   "evidence": [
+    "other: all other editions collated"
+   ],
+   "stance": "emends",
+   "comment": "Only Pradhan (D) reads raṇyaṃ; book reads krośo 'raṇyaṃ (avagraha, araṇya). Pradhan's bhāṣya 'grāmādi raṇyamiṣṭam' (same line 5) has the same problem but is not addressed by this kārikā study.",
+   "audit": "kept"
+  }
+ ]
+}

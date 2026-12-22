@@ -1,0 +1,164 @@
+{
+  "chunk": "p301-303",
+  "proposals": [
+    {
+      "page": 301,
+      "pradhan": "kleśena tadālambane kleśānuśayabhāvādvastuni saṃyukto bhavati",
+      "proposed": "kleśena tadālambanakleśānuśayabhāvād vastuni saṃyukto bhavati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.19b line 5 (row 4 R) end: 'tadālambane kleśā-', continued on line 6 'nuśayabhāvād vastuni'. The MS agrees with Pradhan (-e).",
+        "tib": "de la dmigs pa'i nyon mongs pa'i phra rgyas yod pas dngos po dang ldan pa yin no: 'because there is the anuśaya of the kleśa that has it as object', i.e. one compound tadālambana-kleśa-anuśaya.",
+        "xuanzang": "緣彼煩惱隨眠有故，說有去來所繫縛事: 'because the anuśaya of the kleśa that takes it as object exists', the same compound.",
+        "paramartha": "緣彼為境惑隨眠生故: the same construal.",
+        "yasomitra": "y25356: 'tad atītānāgataṃ vastv ālaṃbanam asyeti tadālaṃbanaḥ kleśas tasyānuśayaḥ. tasya bhāvād ... vastuni ... saṃyukta iti', which analyses tadālambana-kleśa-anuśaya as one compound.",
+        "pradhan_fn": "fn 5: Y. tadālambanakleśā°",
+        "other": "This is parallel to the preceding member 'tajjataddhetvanuśayabhāvāt kleśena', which is also one compound in the ablative. A locative 'tadālambane' has nothing to agree with (vastu is the object, not the thing that has it as object)."
+      },
+      "ms_ref": [{"side": "5.19b", "line": 5}, {"side": "5.19b", "line": 6}],
+      "witnesses": {"MS": "tadālambane kleśānuśayabhāvād vastuni", "Tib": "de la dmigs pa'i nyon mongs pa'i phra rgyas yod pas", "T1558": "緣彼煩惱隨眠有故", "T1559": "緣彼為境惑隨眠生故", "Yaś": "tadālaṃbanaḥ kleśas tasyānuśayaḥ. tasya bhāvāt"},
+      "rationale": "The two halves of the answer are built the same way: 'tajjataddhetvanuśayabhāvāt kleśena' and '[tadālambanakleśānuśayabhāvād] vastuni'. Yaśomitra, the Tibetan and both Chinese versions read one compound, 'because the anuśaya of the kleśa that has that [thing] as object exists'. Pradhan's isolated locative 'tadālambane' has no word to agree with. It is probably an MS slip (-e for -a before kleśa-) that Pradhan kept."
+    },
+    {
+      "page": 301,
+      "pradhan": "yatra netuṃ śakyate",
+      "proposed": "yatra netuṃ na śakyate",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.19b line 7 (row 5 R): 'vaibhāṣikāḥ / yatra netuṃ śakyate tatrā-'. No negation visible, so the MS agrees with Pradhan.",
+        "tib": "gang zhig drang bar mi nus pa de la ni ...: 'where it cannot be led/explained'; also the other Tibetan version 'bshad par mi nus pa gang yin pa der ni'. Both have a negation.",
+        "xuanzang": "所有於中不能通釋: 'whatever in it cannot be explained', negated.",
+        "paramartha": "非必定由自思量之所能解: negated ('cannot be understood by one's own reasoning').",
+        "yasomitra": "not commented (only 'dharmateti. dharmāṇāṃ svabhāvaḥ', y25358–9)",
+        "pradhan_fn": "none",
+        "other": "The Vaibhāṣikas' fall-back position: where [the past and future] cannot be explained (netum, 'be brought to understanding'), one should accept it, since dharmatā is deep. A positive 'where it can be explained' makes no sense before 'gambhīrā khalu dharmatā'."
+      },
+      "ms_ref": [{"side": "5.19b", "line": 7}],
+      "witnesses": {"MS": "yatra netuṃ śakyate", "Tib": "drang bar mi nus pa", "T1558": "不能通釋", "T1559": "非...所能解"},
+      "rationale": "The argument needs a negation: the appeal to the depth of dharmatā only makes sense where the doctrine cannot be explained. The Tibetan and both Chinese translations have it. The MS, Pradhan's only Sanskrit source here, lacks 'na', probably by haplography (netuṃ na)."
+    },
+    {
+      "page": 301,
+      "pradhan": "tatrātmakātmanaiva veditavyamgambhīrā",
+      "proposed": "tatrātmakāmenaivaṃ veditavyaṃ gambhīrā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.19b line 7 (row 5 R): 'tatrātmakām(?)naivaṃ veditavyaṃ gambhīrā'. The akṣara after 'kā' looks like m(e)/mm, not 'tma' (the OCR's 'kātma' is doubtful). The MS has 'naivaṃ' with anusvāra.",
+        "tib": "der ni bdag nyid kyi 'dod pas 'di skad du 'grub par bya ste (D4091 version) = ātmakāmena evaṃ; the other version has 'de la ni 'di ltar' = tatraivam.",
+        "xuanzang": "諸自愛者應如是知: 'those who love themselves should understand thus' = ātmakāmena evaṃ veditavyam.",
+        "paramartha": "no exact equivalent ('是故不應非撥')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'ātmakātman' is not a word. ātmakāma 'one who cares for his own [welfare]' is an idiom of Vaibhāṣika exhortation, and 'evaṃ veditavyam' is the regular formula."
+      },
+      "ms_ref": [{"side": "5.19b", "line": 7}],
+      "witnesses": {"MS": "tatrātmakām(e)naivaṃ veditavyaṃ", "Tib": "bdag nyid kyi 'dod pas 'di skad du", "T1558": "諸自愛者應如是知"},
+      "rationale": "Pradhan's 'ātmakātmanaiva' is a non-word. The Tibetan (bdag nyid kyi 'dod pas) and Xuanzang (諸自愛者) translate ātmakāmena, and both have 'thus' (evam: 'di skad du / 如是). The MS image seems to show 'ātmakām-' and clearly shows 'naivaṃ'. Read 'ātmakāmenaivaṃ veditavyaṃ'."
+    },
+    {
+      "page": 301,
+      "pradhan": "nāvaśyaṃ tarhyasādhyā bhavatīti",
+      "proposed": "nāvaśyaṃ tarkasādhyā bhavatīti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.19b line 8 (row 6 L): 'nāvaśyaṃ ta-r?-sādhyā bhavatīti'. The conjunct after 'ta' carries a repha and looks more like 'rka' than 'rhya' (the OCR's 'tarha' is unreliable). It is not fully certain.",
+        "tib": "de gdon mi za bar rtogs pas sgrub pa ma yin no: 'it is not necessarily established by reasoning (rtog pa = tarka)'.",
+        "xuanzang": "法性甚深非尋思境: 'not a domain of reasoning (尋思 = tarka)'.",
+        "paramartha": "非必定由自思量之所能解: 'not necessarily understood through one's own reasoning' (nāvaśyaṃ ... tarka-).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'tarhi' makes no sense in this concluding clause, and 'asādhyā' would assert the opposite of the point (dharmatā is not necessarily provable by reasoning, but not unprovable)."
+      },
+      "ms_ref": [{"side": "5.19b", "line": 8}],
+      "witnesses": {"MS": "tar(ka?)sādhyā", "Tib": "gdon mi za bar rtogs pas sgrub pa ma yin", "T1558": "非尋思境", "T1559": "非必定由自思量之所能解"},
+      "rationale": "All three translations render 'not necessarily to be established by reasoning' (rtog pas sgrub pa, 尋思, 自思量), which is 'nāvaśyaṃ tarkasādhyā'. Pradhan's 'tarhy asādhyā' gives an unwanted particle and an inverted sense. The two readings differ only in rka/rhya, which are easily confused in this script, and the MS image seems to show rka."
+    },
+    {
+      "page": 303,
+      "pradhan": "evaṃ rūpārūpyāvacarāṇi / nirodhamārgadarśanaprahātavyāstasyaiva",
+      "proposed": "evaṃ rūpārūpyāvacarā nirodhamārgadarśanaprahātavyās tasyaiva",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.21a line 1 end: 'evaṃ rūpārūpyāvacarāṇi ni-' running on to line 2 'rodhamārgadarśanaprahātavyās tasyaiva'. No daṇḍa after -āṇi. The MS has the neuter -āṇi.",
+        "tib": "de bzhin du 'gog pa dang lam mthong bas spang bar bya ba gzugs dang gzugs med pa na spyod pa rnams kyang ... sems dgu dang bcu gcig gi dmigs pa yin no: one sentence, with gzugs dang gzugs med pa na spyod pa qualifying the dharmas to be abandoned by seeing nirodha and mārga.",
+        "xuanzang": "色無色界見滅道斷，隨應為九十一識緣: one sentence.",
+        "paramartha": "如此色無色界見滅道所滅法...為九識及十一識境: one sentence.",
+        "yasomitra": "y25517: 'rūpāvacarā nirodhamārgadarśanaprahātavyā navānāṃ cittānām ālaṃbanaṃ bhavaṃti. ārūpyāvacarā ekādaśānām': masculine, agreeing with dharmāḥ.",
+        "pradhan_fn": "fn 2: Y. prahātavyā",
+        "other": "The subject is the dharmāḥ (masculine), as in the preceding sentences ('kāmāvacarā hi nirodhadarśanaheyā dharmāḥ'). A neuter 'rūpārūpyāvacarāṇi' standing alone as a sentence has no noun to agree with."
+      },
+      "ms_ref": [{"side": "5.21a", "line": 1}, {"side": "5.21a", "line": 2}],
+      "witnesses": {"MS": "evaṃ rūpārūpyāvacarāṇi nirodhamārgadarśanaprahātavyās tasyaiva (no daṇḍa)", "Tib": "de bzhin du 'gog pa dang lam mthong bas spang bar bya ba gzugs dang gzugs med pa na spyod pa rnams kyang", "T1558": "色無色界見滅道斷", "T1559": "如此色無色界見滅道所滅法", "Yaś": "rūpāvacarā nirodhamārgadarśanaprahātavyā"},
+      "rationale": "Pradhan's daṇḍa splits one sentence: 'Likewise the rūpa- and ārūpya-dhātu dharmas to be abandoned by seeing nirodha and mārga are the object of that same additional mind... hence of nine and eleven minds.' The MS has no daṇḍa there, and all translations and Yaśomitra treat it as one clause. The adjective should be masculine, -ā, to agree with -prahātavyāḥ/dharmāḥ. The MS's -āṇi is a slip, and that part of the change is less certain than the punctuation."
+    },
+    {
+      "page": 303,
+      "pradhan": "nirodhamārgadarśanabhāvanāheyānāmanāsravasyeti",
+      "proposed": "nirodhamārgadarśanabhāvanāheyānām anāsravasya ceti",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 5.21a line 6 (row 4 R) start: 'manāsravasya ceti / punarasyaivārthasya'. The akṣara before 'ti' looks like 'ce' (OCR 'syeveti').",
+        "tib": "... bsgom pas spang bar bya ba dang zag pa med pa'o (D4091), with 'dang' coordinating; 'dang /_zag pa med pa'i dmigs pa yin no' (D4090).",
+        "xuanzang": "無漏第十: not decisive.",
+        "paramartha": "及無流心: coordinated with 及.",
+        "yasomitra": "not quoted at this point",
+        "pradhan_fn": "none",
+        "other": "Every parallel enumeration in this stretch ends 'anāsravasya ceti' (p. 302 three times)."
+      },
+      "ms_ref": [{"side": "5.21a", "line": 6}],
+      "witnesses": {"MS": "anāsravasya ceti", "Tib": "dang zag pa med pa", "T1559": "及無流心"},
+      "rationale": "The MS appears to read 'anāsravasya ceti', matching the fixed formula of every other list in this passage and the coordinating dang/及 of the translations. Pradhan's 'anāsravasyeti' lacks the 'ca' and juxtaposes the pure mind with the three defiled types without coordination. This is a minor point, and our transcription may have dropped the word, so the confidence is only possible."
+    },
+    {
+      "page": 303,
+      "pradhan": "tadetatsamāsato dvādaśadharmasya vijñānasyālambanaṃ bhavati",
+      "proposed": "tadetatsamāsato dvādaśavidhasya vijñānasyālambanaṃ bhavati",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.21b line 2 beginning: '-tatsamāsato dvādaśadharmmasya vijñānasyālambanaṃ bhavati'. The MS agrees with Pradhan.",
+        "tib": "mdor bsdu na rnam par shes pa rnam pa bcu gnyis kyi dmigs pa yin te: rnam pa bcu gnyis = dvādaśavidha.",
+        "xuanzang": "應觀此識總有十二: 'this consciousness is in sum twelvefold'.",
+        "paramartha": "是十二心境界: 'object of twelve [kinds of] mind'.",
+        "yasomitra": "y25615: 'tasyaiva dvādaśavidhasyeti' (pratīka of the next sentence, referring back to this twelvefold vijñāna)",
+        "pradhan_fn": "fn 4: D. dvādaśavidhasya",
+        "other": "The text itself goes on: 'idaṃ dvādaśavidhaṃ sukhendriyālambanaṃ vijñānam' and 'sukhendriyālambanālambanaṃ dvādaśavidhaṃ vijñānam'. Everywhere else in the passage the kinds of mind are counted with -vidha/-prakāra, never -dharma."
+      },
+      "ms_ref": [{"side": "5.21b", "line": 2}],
+      "witnesses": {"MS": "dvādaśadharmmasya", "Tib": "rnam pa bcu gnyis", "T1558": "總有十二", "T1559": "十二心", "Yaś": "tasyaiva dvādaśavidhasya"},
+      "rationale": "'dvādaśadharmasya vijñānasya' ('consciousness of twelve dharmas') does not fit the scheme: the 16 dharmas are objects, and the consciousnesses are counted by types. The Tibetan rnam pa bcu gnyis, the next sentence of the text ('idaṃ dvādaśavidhaṃ ... vijñānam') and Yaśomitra's 'tasyaiva dvādaśavidhasya' all require dvādaśavidhasya. The MS error probably arose under the influence of the preceding 'dvādaśa' + 'dharma' context."
+    },
+    {
+      "page": 303,
+      "pradhan": "kāmāvacarāścatvāro nikāyā rūpāvacarāśca, saṃskṛtālambanā ārūpyāvacarau ca dvau nikāyau",
+      "proposed": "kāmāvacarāś catvāro nikāyā rūpāvacarāś ca saṃskṛtālambanā ārūpyāvacarau ca dvau nikāyau",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.21b line 4 (row 4 L): 'rūpāvacarāś ca saṃskṛtālambanā // ārūpyāva-'. No break after 'ca'. The MS has a double daṇḍa after saṃskṛtālambanā.",
+        "tib": "gzugs na spyod pa 'dus byas la dmigs pa rnams dang /_gzugs med pa na spyod pa ris gnyis: 'the rūpāvacara ones that take the conditioned as object'.",
+        "xuanzang": "色界有為緣，無色界二部: 色界 qualified by 有為緣.",
+        "paramartha": "色界部惑緣有為境，無色界二部: the same.",
+        "yasomitra": "y25600: pratīka 'rūpāvacarāḥ saṃskṛtālaṃbanā iti', explained as the rūpāvacara anuśayas, including those of the nirodha group that take the conditioned as object.",
+        "pradhan_fn": "none",
+        "other": "Doctrinally the restriction 'saṃskṛtālambana' applies to the five rūpāvacara groups (excluding the anuśayas with nirodha as object); the two ārūpya groups need no such restriction."
+      },
+      "ms_ref": [{"side": "5.21b", "line": 4}],
+      "witnesses": {"MS": "rūpāvacarāś ca saṃskṛtālambanā //", "Tib": "gzugs na spyod pa 'dus byas la dmigs pa rnams", "T1558": "色界有為緣", "T1559": "色界部惑緣有為境", "Yaś": "rūpāvacarāḥ saṃskṛtālaṃbanā iti"},
+      "rationale": "Pradhan's comma detaches 'saṃskṛtālambanā' from 'rūpāvacarāś ca' and attaches it to the ārūpya groups. The MS punctuates after saṃskṛtālambanā. Yaśomitra's pratīka and all three translations join 'rūpāvacarāḥ saṃskṛtālambanāḥ'. If the comma is a pencil mark in our scan rather than Pradhan's, this entry can be dropped."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 302, "base": "svakatrayaikarūpāptāmalavijñānagocarāḥ //26//", "probably": "svakatrayaikarūpāptāmalavijñānagocarāḥ //29// (the verse falls between //28// and //30//; Devanāgarī ९ read as ६, as in footnote '६. D. उत्पन्ने' on p. 301, which must be ९)"},
+    {"page": 302, "base": "pratipādyemahīti", "probably": "Pradhan's printed text probably differs (e.g. pratipādayemahīti), since his fn 2 records 'Ms. pratipādyemahīti' as a variant; check the print."},
+    {"page": 303, "base": "tasyai-va", "probably": "tasyaiva (hyphen from the scan; fn 1 'Ms. drops va')"},
+    {"page": 301, "base": "veditavyamgambhīrā", "probably": "veditavyam gambhīrā (missing space)"}
+  ],
+  "notes": "All relevant sides (5.19a/b, 5.20a/b, 5.21a/b) are legible. Considered and not recorded: 'atha sarvameva cāsti' (Y. sarva eva, omits ca; MS has ca); 'yathā tu tadasti tathoktam' (Y. yathātra; MS has yathā tu; neither is clearly better); 'sarve svādhikagocarāḥ' vs Y. sarvasvādhika° (Yaś himself also analyses sarva separately); 'prahīṇe' vs Tib 'spangs kyang' (prahīṇe 'pi) in s10532. The Vaibhāṣika statement 'yatra netuṃ na śakyate ... gambhīrā khalu dharmatā nāvaśyaṃ tarkasādhyā bhavatīti' has three corruptions in Pradhan; the //27// placed after dharmatā inside this statement is also odd (the closing 'iti' only comes after bhavati), but I could not verify the kārikā numbering from the witnesses. Translation alignment is offset by about one sentence around s10546–s10547 and s10580–s10587 (the Tibetan D4091 lines belong to the Vyākhyā tradition and sometimes paraphrase)."
+}

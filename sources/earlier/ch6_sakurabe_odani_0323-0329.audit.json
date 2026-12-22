@@ -1,0 +1,40 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  323,
+  329
+ ],
+ "pages_read": [
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "jp_page": 328,
+   "printed_page": "308",
+   "note": "2",
+   "quote": "vā pratipakṣatvāt は平川索引と西蔵訳により vāpratipakṣatvāt に訂正。法宣は「自地の有漏道は自地の煩悩が随増してあり。煩悩が有漏道を縁じてその中に安住して増上する」と言う。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 366,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh, 366, 7 (section heading); Pradhan 366 line 11",
+   "old": "svabhūmikasya vā pratipakṣatvāt",
+   "new": "svabhūmikasya vāpratipakṣatvāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Book reads vā apratipakṣatvāt ('or because [the mundane path of its own stage] is not an antidote'), answering the following kasmān na pratipakṣaḥ. Pradhan's print actually reads svabhūmikasya vā pratipannatvāt (and pratipannaḥ / pratipanno in lines 11-12); our transcription already has pratipakṣa-, only the negation is missing. Second reader: other notes in this range (p.325 nn.3-4, 6-8; p.326 n.9; p.328 n.4 lakottareṇāpi -> lokottareṇāpi) belong to the 称友疏 (AKVy) sections and correct Yaśomitra's text, so they are not recorded.",
+   "audit": "kept"
+  }
+ ]
+}

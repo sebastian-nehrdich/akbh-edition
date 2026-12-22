@@ -1,0 +1,17 @@
+{"tag": "ch3_sekenhon", "pages": [43, 56], "pages_read": [43,44,45,46,47,48,49,50,51,52,53,54,55,56], "notes_seen": 38,
+ "items": [
+  {"jp_page": 49, "printed_page": "三三", "note": "text",
+   "quote": "迦濕彌羅の諸師 (Kāśmīrakāḥ) はまた、「長老舎利子 (Śāriputra) は…」と契經を誦す。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 114, "pradhan_line": 20, "cited_ref": "",
+   "old": "kāśmīrāśca sūtraṃ paṭhanti", "new": "kāśmīrakāśca sūtraṃ paṭhanti", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation (made from the Tibetan; the book predates Pradhan and takes its Sanskrit from Yaśomitra's lemma 'Kāśmīrakāḥ'). Pradhan's own fn 8 records 'Y. kāśmīrakāḥ'. No note discusses it."},
+  {"jp_page": 49, "printed_page": "三三", "note": "text",
+   "quote": "實に諸の趣が有する結生心 (saṃdhi-citta) には五の品類あり。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 115, "pradhan_line": 1, "cited_ref": "",
+   "old": "pratisaṃdhicittāni hi gatīnāṃ", "new": "saṃdhicittāni hi gatīnāṃ", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation; matches Yaśomitra's lemma (Pradhan fn 1: 'Y. sandhicittāni'). No note discusses it; may be mere citation of the Vyākhyā form."}
+ ],
+ "remarks": "All notes in this range with Sanskrit corrections ('梵文テキスト…プーサン氏校訂本…訂正': p.45 nn.6,8,9,12,14,16,18,19; p.46 n.20; p.55 nn.6,10,11; p.56 nn.12,14) belong to the 稱友の疏 sections and correct Wogihara's Vyākhyā (the book, 1955, predates Pradhan); excluded per brief. Bhāṣya notes (p.44 nn.1-5, p.46 n.1, p.54 n.1, p.55 nn.2-5) concern Xuanzang/Paramārtha/Tibetan only."
+}

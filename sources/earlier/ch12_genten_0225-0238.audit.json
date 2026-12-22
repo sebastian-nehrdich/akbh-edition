@@ -1,0 +1,171 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  225,
+  238
+ ],
+ "pages_read": [
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 226,
+   "printed_page": "222",
+   "note": "1",
+   "quote": "原文は na tad-āśritaṁ vijñānaṁ paśyatīti śakyam avijñātum とあり、イタリックスの部分は本偈である。新訳に「眼識定非能見」とあり、チベット訳に rnam par śes pas mthoṅ ṅo śes ñes par bya bar nus pa ni ma yin no とあるところを見ると、原文の最後の avijñātum は代りに何か avaśyaṁ kartum というような語でもあるべきところかと思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 30,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "paśyatīti śakyamavijñātum",
+   "new": "paśyatīti śakyam avaśyaṃ kartum",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "k. 1.42 context. Based on Tib nes par bya ba and Xuanzang 定, the book thinks avijñātum should be a word like avaśyaṃ kartum ('cannot be established that'). Tentative (「あるべきところかと思われる」).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 229,
+   "printed_page": "227",
+   "note": "1",
+   "quote": "次に、新訳のみが「耳根亦爾」の句を置く。当然あってよい句である。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "manastvarūpitvāt prāptumevāśaktam",
+   "new": "manastvarūpitvāt prāptumevāśaktam / [śrotram apy evam]",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Note mark after 意は色に属しないから…全く不可能である. Only Xuanzang has 耳根亦爾 here; the book calls it a phrase that could well be there, but does not add it to its translation. The Sanskrit in 'new' is only a placeholder for 耳根亦爾; no wording is proposed.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 229,
+   "printed_page": "227",
+   "note": "2",
+   "quote": "この句も新訳のみが有する。あった方が解り易い。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "kathaṃ tarhi śabdābhiniṣpattirbhavati",
+   "new": "kathaṃ tarhi [abhighāte] śabdābhiniṣpattirbhavati",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Translation supplies 〔二つの物が合する時〕 (Xuanzang 相擊) in brackets: 'how then does sound arise [when two things strike together]'. The book says the phrase is only in Xuanzang and would make the text clearer. The Sanskrit word in 'new' is a placeholder; no wording is proposed.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 229,
+   "printed_page": "227",
+   "note": "3",
+   "quote": "新訳「由極無間生故」、旧訳「由無間故」。原文にもチベット訳にも欠けているが、これは脱漏と見るべきである。必要な句だからである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 32,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "śabdābhiniṣpattirbhavati / ata eva",
+   "new": "śabdābhiniṣpattirbhavati / nirantarotpādāt / ata eva",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "The translation supplies the answer 〔間隙を隔てることがないからである。〕 before であるからして (= ata eva). The Sanskrit and Tib lack it, but the book holds that it is an omission. The Sanskrit wording in 'new' (nirantarotpādāt) is our reconstruction from Xuanzang 由極無間生故; the book gives no Sanskrit.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 229,
+   "printed_page": "227",
+   "note": "4",
+   "quote": "新訳に従って補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 33,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "yadā vātāyanaraja",
+   "new": "yadā vātāyanarajaḥ [saṃtānena utpadyate]",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Mark (4) on PDF p.230 after 空中に浮遊する細塵が〔続いて生起する〕時である. The bracketed 〔続いて生起する〕 is supplied in the translation from Xuanzang. It may be only a translation aid, so the target is uncertain. The Sanskrit in 'new' is a placeholder. The passage is a Vibhāṣā quotation (note 5: T27, 684a11-17).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 231,
+   "printed_page": "229",
+   "note": "3",
+   "quote": "原文は「bhūrja（樺、あるいは樺の樹皮、が本来の語義）の中に布置されている」とあり、…新訳には「居耳穴内、旋環而住、如巻樺皮」とあり、旧訳には「於耳中住如浮休閣皮」とある。巻樺皮＝浮休閣皮＝bhūrja と考えられるから、両漢訳では bhūrja は耳の内部の何かを指すのでなくて耳根の極微の布置されている形状を喩えた言葉となっている。この方がむしろ解し易いが、そう解するためには原文が karaṇābhyantarāvasthitā bhūrjavat とでもなければならない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 33,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "bhūrjābhyantarāvasthitāḥ",
+   "new": "karaṇābhyantarāvasthitā bhūrjavat",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note 3 (mark on 耳 in 耳の穴, PDF p.232) runs on to PDF p.234 (printed 230). The book keeps bhūrja (translated provisionally as 耳の穴). It observes that both Chinese translations make bhūrja a simile, which would require a wording such as the printed 'karaṇābhyantarāvasthitā bhūrjavat' (karaṇa- is probably a misprint for karṇa-, i.e. karṇābhyantarāvasthitā bhūrjavat). Only questions the text; no emendation. Pradhan's print has भूर्ज्याभ्यन्तरा-, our transcription bhūrjābhyantarāvasthitāḥ. 'new' now copies the book's printed form (first pass had silently normalised to karṇa-).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 232,
+   "printed_page": "228",
+   "note": "text",
+   "quote": "㈢鼻根の極微は、鼻孔の内部にシャラーカ(4)のように〔布置されている〕。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 33,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "ghaṭābhyantareṇa śalākāvat",
+   "new": "ghrāṇābhyantare śalākāvat",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "No note on the wording: the translation renders Pradhan's ghaṭābhyantareṇa ('inside a pot') as 鼻孔の内部に ('inside the nostril'), which implies a reading like ghrāṇa(bila)-abhyantare (cf. Tib sna'i khuṅ bu'i naṅ; Pradhan's own note 8: Y. ghaṭābhyantare). The book gives no Sanskrit, so 'new' is our placeholder; it may be only an interpretation of ghaṭā (back/hollow of the nose). Note 4 on the same phrase only discusses śalākā (Xuanzang 雙爪甲) and proposes nothing.",
+   "audit": "added"
+  }
+ ],
+ "audit_remarks": "Second reader: all 14 pages re-read (images for 225-232, 234, 237, 238). Notes: p225 (1)(2), p226 (1)(2)(3), p229 (1)-(5), p231 (1)(2)(3, continued p234), p234 (4). No notes on 227, 228, 230, 233, 235-238. Non-items: p225 n1 (Chinese renderings of ardhanimīlita), n2 (Yaśomitra), p226 n2 (divasakara gloss), n3 (idam interpretation), p229 n5 (Vibhāṣā citation), p231 n1 (ajājī plant names), n2 (Tib takes the following sentence as part of the apare view; interpretation only), p234 n4 (śalākā meaning)."
+}

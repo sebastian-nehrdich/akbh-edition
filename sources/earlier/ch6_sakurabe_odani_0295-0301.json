@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [295, 301], "pages_read": [295, 296, 297, 298, 299, 300, 301, 302], "notes_seen": 10,
+ "items": [
+  {"jp_page": 298, "printed_page": "278", "note": "3",
+   "quote": "śaikṣās は śikṣās に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 363, "pradhan_line": 20, "cited_ref": "AKBh 363 (text marker (3) on printed p. 275)",
+   "old": "anāsravāstisraḥ śaikṣāstatphalaṃ ca", "new": "anāsravāstisraḥ śikṣāstatphalaṃ ca", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Translation: 無漏なる〔戒・定・慧の〕三学とその果. The three trainings (śikṣā), not the trainees (śaikṣa)."},
+  {"jp_page": 298, "printed_page": "278", "note": "4",
+   "quote": "nirodhasamāpattiś ca naiva śaikṣā nāśikṣā phalam は平川索引（Ⅲ）により nirodhasamāpattiśca naiva śikṣā na śikṣā-phalam に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 363, "pradhan_line": 21, "cited_ref": "AKBh 363 (text marker (4) on printed p. 275)",
+   "old": "nirodhasamāpattiśca naivaśaikṣānāśikṣā phalam", "new": "nirodhasamāpattiśca naiva śikṣā na śikṣāphalam", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Translation: 滅尽定は学でもなく学の果でもない. Pradhan prints naivaśaikṣānāśaikṣā phalam; our transcription has naivaśaikṣānāśikṣā phalam."}
+ ]}

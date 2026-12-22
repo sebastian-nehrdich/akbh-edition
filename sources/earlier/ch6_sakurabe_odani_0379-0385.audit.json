@@ -1,0 +1,17 @@
+{"tag": "ch6_sakurabe_odani", "pages": [379, 385], "pages_read": [379, 380, 381, 382, 383, 384, 385], "notes_seen": 7,
+ "items": [
+  {"jp_page": 383, "printed_page": "三六三", "note": "2",
+   "quote": "(2) -lokattarābhyaṃ は平川索引により -lokottarābhyaṃ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 374, "pradhan_line": 16, "cited_ref": "AKBh, 374, 9 (section heading of the bhāṣya passage)",
+   "old": "laukikalokattarābhyāṃ dṛḍhīkṛtatvāt", "new": "laukikalokottarābhyāṃ dṛḍhīkṛtatvāt", "already": false,
+   "evidence": ["Hirakawa index", "misprint"], "stance": "emends",
+   "comment": "Note marker (2) at the top of PDF p.379 (printed 359), end of the bhāṣya translation of 58b (śaikṣastu laukikalokottarābhyāṃ dṛḍhīkṛtatvāt na parihīyate svagotrāt). Pradhan 374 line 16. Notes (1) (Fabao, interpretation) and (3)-(7) (in the Yaśomitra section AKVy 585,13: tad ātmīyam, parihīyamāṇaḥ absent in Tib, mi 'dor te, Wogihara note, Tib has 'obtained') concern the Vyākhyā and are not recorded.",
+   "audit": "kept"},
+  {"jp_page": 384, "printed_page": "三六四", "note": "text",
+   "quote": "しかし、〔凡そ煩悩は、見所断に限らず、すべて所縁を非如実に縁ずるものであろうに〕、いかなる煩悩がそうでないのか。〔いかなる煩悩もそうであるが、その中に〕差別がある。",
+   "target": "AKBh", "kind": "punctuation", "pradhan_page": 375, "pradhan_line": 2, "cited_ref": "",
+   "old": "katamaśca kleśo naivamasti viśeṣaḥ", "new": "katamaśca kleśo naivam / asti viśeṣaḥ", "already": false,
+   "evidence": ["other: sentence division adopted in the translation"], "stance": "suggests",
+   "comment": "No note; the translation divides Pradhan's single sentence into a question (katamaś ca kleśo naivam) and an answer (asti viśeṣaḥ). Pradhan prints naivamasti joined.",
+   "audit": "added"}
+ ]}

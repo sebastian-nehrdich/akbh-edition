@@ -1,0 +1,17 @@
+{"tag": "ch6_sakurabe_odani", "pages": [50, 56], "pages_read": [49, 50, 51, 52, 53, 54, 55, 56], "notes_seen": 15,
+ "items": [
+  {"jp_page": 52, "printed_page": "32", "note": "2",
+   "quote": "(2) duḥkhā は AKVy に従って sukhā に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 330, "pradhan_line": 11,
+   "cited_ref": "AKBh, 330, 9 (世親釈 section; note to 楽受は苦と見らるべきである)",
+   "old": "duḥkhā 5 vedanā duḥkhato", "new": "sukhā vedanā duḥkhato", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "Sūtra quotation 'sukhā vedanā duḥkhato draṣṭavyā'. Pradhan's own fn 6 records Y. sukhā. The '5' in old is Pradhan's footnote marker in our transcription."},
+  {"jp_page": 55, "printed_page": "35", "note": "2",
+   "quote": "(2) naivālpakāle を平川索引（Ⅲ）に従って vairāgyakāle に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 330, "pradhan_line": 23,
+   "cited_ref": "AKBh, 330, 19 (世親釈 section; translation 聖者らの離染の際には)",
+   "old": "bhavatyāryāṇāṃ naivālpakāle", "new": "bhavatyāryāṇāṃ vairāgyakāle", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Hirakawa Index vol. III. Translated 聖者らの離染の際には却って望ましからぬものとなる."}
+ ]}

@@ -1,0 +1,208 @@
+{
+  "chunk": "p127-129",
+  "proposals": [
+    {
+      "page": 127,
+      "pradhan": "aśucisaṃniśrayotpattyabhisaṃbandhi vacanāttu",
+      "proposed": "aśucisaṃniśrayotpattyabhisaṃdhivacanāttu",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.16a line 9 (right half): after ...tpattya the akṣaras read bhi-sa-ndhi-va-ca-nā-t, i.e. abhisandhivacanāt; there is no extra 'ba' akṣara (the OCR's 'saṃbandhi' is not what is written).",
+        "tib": "mi gtsang ba la brten nas skye ba la dgongs te gsungs pa'i phyir: 'because it was said with the intention (dgongs = abhisaṃdhi) of origination dependent on the impure'.",
+        "xuanzang": "依葉糞別有虫生，不淨聚中生羯剌藍，故說父母不淨生羯剌藍: paraphrase, no word for 'connection'; no direct help.",
+        "paramartha": "由說柯羅邏依止不淨生，是故與柯羅邏經不相違: paraphrase; no direct help.",
+        "yasomitra": "y14510 pratīka aśucisaṃniśrayotpattyabhisaṃdhivacanāt te kalalasya sūtrāvirodha iti; y14512 tatrābhisaṃdhir abhiprāyaḥ (glosses abhisaṃdhi).",
+        "pradhan_fn": "p.127 fn 6: Y. ...bhisandhi.",
+        "other": "abhisaṃdhivacana 'statement made with an intention' is the standard hermeneutic term; 'abhisaṃbandhi vacanāt' gives no satisfactory construction."
+      },
+      "ms_ref": [{"side": "3.16a", "line": 9}],
+      "witnesses": {"MS": "abhisandhivacanāt", "Tib": "... la dgongs te gsungs pa'i phyir", "Yaś": "aśucisaṃniśrayotpattyabhisaṃdhivacanāt te kalalasya (y14510); abhisaṃdhir abhiprāyaḥ (y14512)"},
+      "rationale": "The sūtra phrase mātāpitraśucikalalasaṃbhūta is reconciled with the 'other elements' view by saying it was spoken with the intention (abhisaṃdhi) of origination in dependence on the impure. MS, Yaśomitra's pratīka and gloss, and Tibetan dgongs all give abhisaṃdhi; Pradhan's abhisaṃbandhi is an error and the compound should not be split."
+    },
+    {
+      "page": 127,
+      "pradhan": "upapattisthānaṃ gatvābhilāṣāt",
+      "proposed": "upapattisthānaṃ gandhābhilāṣāt",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 3.16a line 11 (c. 0.30-0.37 of the line): sthānaṃ ga + a ligature + ā, then bhilāṣāt. The ligature is unclear; it looks more like tvā than like the ndha of gandha in line 10, so the MS probably agrees with Pradhan (gatvābhilāṣāt).",
+        "tib": "D4090: skye ba'i gnas gtsang ma'am mi gtsang bar dri 'dod pas 'gro'o; D4091: dri la chags pas ... 'gro'o: 'goes out of desire for smell'. Nothing for 'having gone'.",
+        "xuanzang": "若濕生者染香故生，謂遠嗅知生處香氣便生愛染往彼受生 (under s4690): desire for smell.",
+        "paramartha": "由愛樂香故至生處: 'because of delight in smell goes to the place of birth'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 8 on the kārikā: 'It seems to be gandhā...'",
+        "other": "Kārikā gandhasthānābhikāmo 'nyaḥ divides gandha (saṃsvedaja) and sthāna (upapāduka); the next sentence has sthānābhilāṣāt for the upapāduka, so the parallel gandhābhilāṣāt is expected here. 'upapattisthānaṃ gatvā ... gacchati' is redundant."
+      },
+      "ms_ref": [{"side": "3.16a", "line": 11}],
+      "witnesses": {"MS": "gatvābhilāṣāt (probably; ligature unclear)", "Tib": "dri 'dod pas 'gro'o", "T1558": "染香故生", "T1559": "由愛樂香故至生處"},
+      "rationale": "All three translations make the moisture-born being go to its birthplace out of desire for smell, matching the kārikā (gandha-) and the parallel sthānābhilāṣāt of the next sentence. gatvā is redundant beside gacchati and is a likely graphic corruption of gandhā (ndhā/tvā). Since the MS seems to read gatvā, this is a conjecture."
+    },
+    {
+      "page": 127,
+      "pradhan": "medhyaṃ vā yathākramam",
+      "proposed": "medhyaṃ vā yathākarma",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.16a line 11 (c. 0.55-0.65): ya-thā-kra-maṃ, no repha. The MS has yathākramaṃ, as Pradhan does.",
+        "tib": "D4090: las ji lta ba bzhin du; D4091: rang gi las ji lta ba bzhin du: 'according to (his own) karma'.",
+        "xuanzang": "隨業所應香有淨穢 'according to karma the smell is pure or impure'.",
+        "paramartha": "此香或淨或不淨，隨宿業故 'according to former karma'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "There is no earlier pair for amedhyaṃ medhyaṃ vā to correspond to 'respectively', so yathākramam has nothing to refer to. Kra/karma confusion is common."
+      },
+      "ms_ref": [{"side": "3.16a", "line": 11}],
+      "witnesses": {"MS": "yathākramaṃ", "Tib": "las ji lta ba bzhin du", "T1558": "隨業所應", "T1559": "隨宿業故"},
+      "rationale": "Whether the birthplace is foul or clean depends on the being's karma, as all three translations say independently. yathākramam ('respectively') has no correlate in the sentence. The MS agrees with Pradhan, so this is an emendation against the Sanskrit witness on the strength of Tib + both Chinese versions."
+    },
+    {
+      "page": 127,
+      "pradhan": "gacchatyāsanā divottiṣṭhan",
+      "proposed": "gacchatyāsanād ivottiṣṭhan",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.16b line 5: gacchatyāsanādivottiṣṭhan written continuously (the MS does not divide words).",
+        "tib": "stan las ldang ba bzhin du gyen du 'gro'o: 'goes upward like one rising from a seat' (bzhin du = iva).",
+        "xuanzang": "首正上升如從坐起 (如 = iva).",
+        "paramartha": "一向上昇，如從坐起.",
+        "yasomitra": "y14526 āsanād ivottiṣṭhann iti.",
+        "pradhan_fn": "none",
+        "other": "āsanā divā 'by seat, by day' makes no sense."
+      },
+      "ms_ref": [{"side": "3.16b", "line": 5}],
+      "witnesses": {"MS": "āsanādivottiṣṭhan (undivided)", "Tib": "stan las ldang ba bzhin du", "T1558": "如從坐起", "T1559": "如從坐起", "Yaś": "āsanād ivottiṣṭhann (y14526)"},
+      "rationale": "The divine intermediate being rises 'as if getting up from a seat': ablative āsanāt + iva. All translations and Yaśomitra's pratīka confirm it. The base divides āsanā divo-, which is wrong. If the space comes from our transcription and not from Pradhan, this is only a transcription slip."
+    },
+    {
+      "page": 127,
+      "pradhan": "ṛṣīṇāmabhivaktāraḥ",
+      "proposed": "ṛṣīṇāmativaktāraḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.16b line 7 (c. 0.62-0.75): after ṛṣīṇām the akṣara looks like ti, not bhi: it lacks the closed loop of bhi as written in gāthābhidhānāt on line 8. So the MS probably has ativaktāraḥ. The OCR says bhi.",
+        "tib": "drang srong rnams la skur 'debs pa 'those who slander the sages' (skur 'debs = apavāda/adhikṣepa).",
+        "xuanzang": "由毀謗諸仙 'because they slandered the sages'.",
+        "paramartha": "誹謗諸仙人.",
+        "yasomitra": "y14531 ṛṣīṇām ativaktāra iti; y14533 adhikṣeptāro 'pavaditāra ity arthaḥ.",
+        "pradhan_fn": "p.127 fn 11: Y. ...mativaktāraḥ.",
+        "other": "ativaktṛ 'one who speaks insultingly' fits the slander sense; abhivaktṛ means only 'addresser, speaker'."
+      },
+      "ms_ref": [{"side": "3.16b", "line": 7}],
+      "witnesses": {"MS": "ativaktāraḥ (probable reading of the image)", "Tib": "drang srong rnams la skur 'debs pa", "T1558": "毀謗諸仙", "T1559": "誹謗諸仙人", "Yaś": "ṛṣīṇām ativaktāra (y14531), glossed adhikṣeptāro 'pavaditāraḥ"},
+      "rationale": "The verse is about those who fall head-first into hell for slandering ascetic sages. Yaśomitra's pratīka and gloss, the Tibetan and both Chinese versions require 'revilers' (ativaktāraḥ), and the MS seems to agree. abhivaktāraḥ loses the pejorative sense."
+    },
+    {
+      "page": 128,
+      "pradhan": "tiṣṭhati niṣkrāmati sā saṃprajānan",
+      "proposed": "tiṣṭhati niṣkrāmati vā'saṃprajānan",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.16b line 10 (c. 0.55-0.65): tiṣṭhati niṣkrāmati vāsaṃprajānan, i.e. vā + asaṃprajānan with the avagraha not written.",
+        "tib": "gnas pa dang 'byung ba ni shes bzhin du ma yin no 'but stays and comes out without awareness'.",
+        "xuanzang": "kārikā 一於入正知 'the first is aware at entry [only]'.",
+        "paramartha": "住時出時則失正念故無覺 'when staying and leaving he loses mindfulness, so he is unaware'.",
+        "yasomitra": "y14587-14589: prathamā cakravartinaḥ, yeyaṃ saṃprajānan viśaty ekaḥ: the first type is aware only at entry.",
+        "pradhan_fn": "none",
+        "other": "The next type (tiṣṭhaty apy aparaḥ) adds awareness while staying, which presupposes that the first type stays and leaves unaware. Cf. s4745 sa hi praviśaty eva saṃprajānan na tiṣṭhati nāpi niṣkrāmati."
+      },
+      "ms_ref": [{"side": "3.16b", "line": 10}],
+      "witnesses": {"MS": "vāsaṃprajānan", "Tib": "shes bzhin du ma yin no", "T1559": "住時出時則失正念故無覺"},
+      "rationale": "The first entry into the womb is aware only at entry; it stays and leaves unaware. 'sā saṃprajānan' (or 'vā saṃprajānan') says the opposite and contradicts the gradation of the four types and s4745. The MS has vā'saṃprajānan, confirmed by Tibetan and Paramārtha. If the base's 'sā' is our OCR of Pradhan's 'vā', the error is still Pradhan's: the missing a- of asaṃprajānan."
+    },
+    {
+      "page": 128,
+      "pradhan": "kuḍacamūlaṃ veti",
+      "proposed": "kuḍyamūlaṃ veti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.17a line 10 (c. 0.30-0.36): ku-ḍya-mū-laṃ, with a clear ya-phala under ḍa.",
+        "tib": "rtsig pa'i drung du 'gro'o 'goes to the foot of a wall' (rtsig pa = kuḍya).",
+        "xuanzang": "投樹牆下 'throws himself under a tree or a wall' (牆 = kuḍya).",
+        "paramartha": "住樹根下壁根下 (壁 = wall).",
+        "yasomitra": "y14583 vṛkṣamūlaṃ copasarpāmi kuḍyamūlaṃ ceti.",
+        "pradhan_fn": "fn 5: Y. ceti (on veti).",
+        "other": "kuḍaca is not a word."
+      },
+      "ms_ref": [{"side": "3.17a", "line": 10}],
+      "witnesses": {"MS": "kuḍyamūlaṃ", "Tib": "rtsig pa'i drung", "T1558": "牆下", "T1559": "壁根下", "Yaś": "kuḍyamūlaṃ ceti (y14583)"},
+      "rationale": "kuḍaca- is a non-word; MS, Yaśomitra and all translations have kuḍya 'wall'. It could be a slip of our transcription (ड्य read as डच); the editor should check the print."
+    },
+    {
+      "page": 129,
+      "pradhan": "saṃcarantīti prāptaṃ skandhamātraṃ tu nātra saṃcaratīti/",
+      "proposed": "saṃcarantīti/ skandhamātraṃ tu",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.18a line 3: evaṃ tarhi skandhā eva lokāntaraṃ saṃcarantīti / skandhamātraṃ tu kleśakarmābhisaṃskṛtam / antarābhavasaṃtatyā kukṣim eti pradīpavat //. The MS has no prāptaṃ and no nātra saṃcaratīti. 'skandhamātraṃ tu' is the kārikā pāda repeated in front of the rest of the verse.",
+        "tib": "D4090: de lta na 'o na phung po bdag nyid 'jig rten gzhan du 'pho'o zhes bya bar gyur to zhe na/ de dag ni mi 'pho ba'i phung po tsam ni ... D4091: ... 'pho bar 'gyur ro zhe na/ phung po de dag mi 'pho ste. Tib has 'gyur (≈ prāptam) and a denial 'they (the skandhas) do not transmigrate', not 'the mere skandha does not transmigrate'.",
+        "xuanzang": "若爾，應許諸蘊即能從此世間轉至餘世: objection only, then the verse; no 'not transmigrate here'.",
+        "paramartha": "若爾，諸陰從此世到餘世，此義應至諸陰不度餘世: 應至 ≈ prāptam; then a denial that the skandhas cross over.",
+        "yasomitra": "not commented (y14603-14606 comment only on kleśakarmābhisaṃskṛtam).",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'skandhamātraṃ tu nātra saṃcarati' makes the verse ('the mere skandhas... enter the womb through the series of the intermediate existence, like a lamp') deny what it then affirms. The denial in the bhāṣya is of momentary skandhas (kṣaṇikā hi skandhās teṣāṃ saṃcarituṃ nāsti śaktiḥ), not of skandhamātra."
+      },
+      "ms_ref": [{"side": "3.18a", "line": 3}],
+      "witnesses": {"MS": "saṃcarantīti / skandhamātraṃ tu kleśakarmābhisaṃskṛtam", "Tib": "'pho'o zhes bya bar gyur to zhe na/ de dag ni mi 'pho", "T1558": "若爾，應許諸蘊即能從此世間轉至餘世", "T1559": "此義應至諸陰不度餘世"},
+      "rationale": "The MS gives the objection and then repeats the kārikā pāda skandhamātraṃ tu before kleśakarmābhisaṃskṛtam etc. That is coherent and is what Xuanzang presupposes. Pradhan's extra words are absent from the MS and wrongly make skandhamātra the thing that does not transmigrate. If anything is to be supplied from Tib/Paramārtha it is 'prāptam/ na te saṃcaranti', not Pradhan's wording. Proposed text follows the MS; the editor may consider prāptam on the strength of Tib gyur to / Param. 應至."
+    },
+    {
+      "page": 129,
+      "pradhan": "karmabhiśca kleśamātramantarābhavasaṃjñikayā",
+      "proposed": "karmabhiśca skandhamātramantarābhavasaṃjñikayā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.18a line 5: karmabhiśca skandhamātram antarābhavasaṃjñikayā. The ska-ndha ligatures are clear, and there is no e-mātrā or kle-.",
+        "tib": "nyon mongs pa dang las kyis yongs su bsgos pa'i phung po tsam (= skandhamātra) srid pa bar ma zhes bya ba'i rgyun gyis.",
+        "xuanzang": "數習煩惱業所為故，令中有蘊相續入胎: the skandhas of the intermediate being enter.",
+        "paramartha": "唯有諸陰，由中有相續往入母胎 (唯有諸陰 = skandhamātram).",
+        "yasomitra": "y14606 kleśakarmaparibhāvitam ity arthaḥ (glossing the kārikā adjective that qualifies skandhamātram).",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses kārikā 18 skandhamātraṃ tu kleśakarmābhisaṃskṛtam ... kukṣim eti: skandhamātram is the subject. 'kleśamātram ... paribhāvitaṃ kleśaiḥ' would be absurd."
+      },
+      "ms_ref": [{"side": "3.18a", "line": 5}],
+      "witnesses": {"MS": "skandhamātram", "Tib": "phung po tsam", "T1559": "唯有諸陰"},
+      "rationale": "What enters the womb, 'imbued with defilements and acts', is the mere set of skandhas (kārikā skandhamātraṃ tu), not 'mere defilement'. The MS, Tibetan and Paramārtha all have skandhamātram. Pradhan's kleśamātram is probably an anticipation of the preceding kleśais."
+    },
+    {
+      "page": 129,
+      "pradhan": "saṃtatyā deśāntaramiti nāstyeṣa doṣaḥ",
+      "proposed": "saṃtatyā deśāntaram etīti nāstyeṣa doṣaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.18a line 6: saṃtatyā deśāntaram iti nāsty eṣa doṣaḥ. The MS agrees with Pradhan, and the verb is missing there too.",
+        "tib": "D4091: mar me skad cig ma'i rgyun gyis yul gzhan du 'gro zhes bya ba bzhin pas 'di la nyes pa med do: 'goes to another place' + zhes (= iti). D4090: rgyun gyis yul gzhan du 'gro ba lta bu yin pas.",
+        "xuanzang": "譬如燈焰雖剎那滅，而能相續轉至餘方 (verb 轉至).",
+        "paramartha": "由相續得至餘處 (verb 至).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The kārikā has kukṣim eti pradīpavat, so the bhāṣya's comparison should end in the same verb: pradīpaḥ ... deśāntaram eti. Haplography of eti before iti is easy."
+      },
+      "ms_ref": [{"side": "3.18a", "line": 6}],
+      "witnesses": {"MS": "deśāntaram iti", "Tib": "yul gzhan du 'gro zhes", "T1558": "轉至餘方", "T1559": "得至餘處"},
+      "rationale": "'pradīpaḥ kṣaṇiko 'pi saṃtatyā deśāntaram' has no verb. All translations have one, the kārikā supplies eti, and Tib zhes shows the following iti. So read deśāntaram etīti (eti lost by haplography before iti, in the MS too)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 127, "base": "bījāṅkuranirodhotpādatyāyena'", "probably": "bījāṅkuranirodhotpādanyāyena (MS and Yaś. y14487 nyāyena)"},
+    {"page": 127, "base": "\"tadyathāparṇakrimeḥ/", "probably": "tadyathā parṇakrimeḥ/ (stray quotation mark; not a quotation)"},
+    {"page": 127, "base": "[yaduktaṃ", "probably": "yaduktaṃ"},
+    {"page": 127, "base": "[kiṃ tarhi?/", "probably": "kiṃ tarhi/"},
+    {"page": 128, "base": "yāvanniṣkrāmati' kathaṃ", "probably": "yāvanniṣkrāmati/ kathaṃ"},
+    {"page": 128, "base": "paryaṅka veti", "probably": "paryaṅkaṃ veti"},
+    {"page": 128, "base": "tiṣṭhāmi 'ata eva", "probably": "tiṣṭhāmy ata eva"},
+    {"page": 129, "base": "viśadatvād' yathākramam", "probably": "viśadatvād yathākramam"},
+    {"page": 129, "base": "viśadakarmaṇāmudāra puṇyakriyāṇāṃ", "probably": "viśadakarmaṇām udārapuṇyakriyāṇāṃ (one compound)"},
+    {"page": 129, "base": "viśada puṇyakarmajñānānāṃ", "probably": "viśadapuṇyakarmajñānānāṃ (one compound)"}
+  ],
+  "notes": "Sides 3.15b-3.18a are well legible. 3.17b: in the main line 10 the scribe skipped from the first skandhān to the second (ya imān nikṣipaty anyāṃś ca skandhān | nikṣipati anyāṃś ca skandhān pratisaṃdadhāty anyatra dharmasaṃketāt). The omitted words (pratisaṃdadhātīti parikalpyate ... ya imāṃś ca skandhān) are supplied in small script in the lower margin (OCR 'line 11' and 3.18a 'line 1' are marginalia). Pradhan's text there is not affected. On p.128 Yaś. reads nirdeśaḥ kriyate for MS/Pradhan nirdeśāḥ kriyante (s4726), and copasarpāmi for vā sarpāmi. Neither is clearly better, so they are not recorded; Paramārtha's 匐行 even supports plain sarpāmi. Yaś. dṛśyeta for dṛśyate (s4690) and etāny eva for tāny eva (s4680) are also not recorded. Translation alignment is off by about a sentence around s4686-s4690 and s4740-s4748 (Tib/Chinese often sit one segment early), but each place used above was checked against its content."
+}

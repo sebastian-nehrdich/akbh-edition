@@ -1,0 +1,635 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 115,
+ "items": [
+  {
+   "jp_page": 89,
+   "printed_page": "141",
+   "note": "1",
+   "quote": "ucyate はチベット訳 (rdzas su) により dravyato に訂正。秋本校訂本九六頁注(1)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "kiṃ punaridamatītānāgatamucyate 1, 'styatha na",
+   "new": "kiṃ punaridamatītānāgataṃ dravyato'styatha na",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Our e-text has a stray footnote numeral '1' after ucyate (Pradhan fn 1: Ms. nāgataṃ uccate).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "3",
+   "quote": "'“tītaṃ は “'tītaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 295,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "bhagavatā''tītaṃ",
+   "new": "bhagavatā “'tītaṃ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Opening quotation mark of the sūtra quote belongs before the avagraha: bhagavatā “'tītaṃ ced bhikṣavo rūpaṃ ...; Pradhan prints a double avagraha/quote sequence.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "6",
+   "quote": "vā はチベット訳に“yang na”のないことにより ca に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "asati vā'tītānāgate",
+   "new": "asati cā'tītānāgate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Location inferred from note order (after the dvayaṃ pratītya sūtra, note 5); the other vā on this page (tatra tena vā, l.4) precedes note 3.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "7",
+   "quote": "kecid は kiṃcid に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 296,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "ye tu kecidasti yat pratyutpannam",
+   "new": "ye tu kiṃcidasti yat pratyutpannam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "8",
+   "quote": "adhvasu, pravartamānasya は adhvasu pravartamānasya に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 296,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "dharmasyādhvasu pravarttamānasya",
+   "new": "dharmasyādhvasu pravarttamānasya",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Comma after adhvasu removed; our transcription has no comma here.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "9",
+   "quote": "avasthāntarato na dravyāntarataḥ はチベット訳、両漢訳により除く。秋本・本庄九七頁注(10)参照。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 297,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "pūrvāparamapekṣyānyo'nya ucyate avasthāntarato na dravyāntarataḥ /",
+   "new": "pūrvāparamapekṣyānyo'nya ucyate /",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Phrase occurs twice (Vasumitra p.296 l.20 and Buddhadeva p.297 l.2); note order (between note 8 on p.296 l.9 and note 10 on p.297 l.2) and the Chinese (Xuanzang has 由位有別 only for Vasumitra) point to the Buddhadeva passage on p.297.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "10",
+   "quote": "vocyate duhitā veti は cocyate duhitā ceti に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 297,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "mātā vocyate duhitā veti",
+   "new": "mātā cocyate duhitā ceti",
+   "already": false,
+   "evidence": [
+    "other: cf. Pradhan's fn (D. cocyate; D. Y. ceti)"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "11",
+   "quote": "sarvakṣaṇa- は平川索引により sarvalakṣaṇa- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 297,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "sarvasya sarvvakṣaṇayogāt",
+   "new": "sarvasya sarvalakṣaṇayogāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "13",
+   "quote": "karitraṃ は平川索引により kāritraṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 298,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "yadā kāritraṃ na karoti dharmastadā",
+   "new": "yadā kāritraṃ na karoti dharmastadā",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints karitraṃ (p.298 l.2); our transcription already reads kāritraṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "14",
+   "quote": "iti yo は iti vā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 298,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "sidhyatyajāta iti yo vinaṣṭaḥ",
+   "new": "sidhyatyajāta iti vā vinaṣṭaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "17",
+   "quote": "paribrājakān は平川索引により parivrājakān に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "laguḍaśikhīyakānparivrājakān",
+   "new": "laguḍaśikhīyakānparivrājakān",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads parivrājakān.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "142",
+   "note": "19",
+   "quote": "本論、称友疏ともチベット訳では「これは必ずこのようであると知るべきである (de ni gdon mi za bar de lta bu yin par shes par bya ste)」となっている。Wogihara 本、四七四頁脚注 (1) 参照。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 299,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "itthaṃ caitadevaṃ yat paramārtha",
+   "new": "itthaṃ caitadevaṃ veditavyaṃ yat paramārtha",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation (PDF p.78) renders itthaṃ caitad evaṃ as 「このことは次の通りである〔と知るべき〕である」, supplying veditavyam from the Tibetan (shes par bya ste); the note also reports gdon mi za bar (avaśyam), not supplied here. Sanskrit form of the supplement is our reconstruction. Parallel to note 36 (p.300 l.16).",
+   "audit": "added"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "21",
+   "quote": "utyadyamānaṃ は平川索引により utpadyamānaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "paramārthaśūnyatāyāmuktaṃ bhagavatā “cakṣurutpadyamānaṃ",
+   "new": "paramārthaśūnyatāyāmuktaṃ bhagavatā “cakṣurutpadyamānaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print has utyadyamānaṃ (per the note); our transcription already reads utpadyamānaṃ. Note follows note 20 (the Paramārthaśūnyatā sūtra). [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "22",
+   "quote": "pratigacchati は AKVy 475,2 および秋本・本庄九七頁注(27)の示す Tattvasaṃgrahapañjikā p. 631 により、prativigacchati に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "bhūtvā ca pratigacchatī",
+   "new": "bhūtvā ca prativigacchatī",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "[audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "23",
+   "quote": "bhūtvā na bhavati は平川索引により abhūtvā bhavati に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "noktaṃ syād bhūtvā na bhavatīti",
+   "new": "noktaṃ syād abhūtvā bhavatīti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "[audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "24",
+   "quote": "dharmaś は dharmāṃś に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "yanmanaḥ pratītya dharmaścotpadyate",
+   "new": "yanmanaḥ pratītya dharmāṃścotpadyate",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "[audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "25",
+   "quote": "mano-janakaḥ は mano janakaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 299,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "yathā mano janakaḥ",
+   "new": "yathā mano janakaḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints a hyphen (mano-janakaḥ); our transcription has a space already. [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "26",
+   "quote": "yadā tad ālambanaṃ は yathā tad ālambanaṃ に訂正。秋本・本庄九八頁注(35)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "yadā tadālambanaṃ tathāsti",
+   "new": "yathā tadālambanaṃ tathāsti",
+   "already": false,
+   "evidence": [
+    "other: Akimoto-Honjō"
+   ],
+   "stance": "emends",
+   "comment": "[audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "29",
+   "quote": "チベット訳 AKVy により āyatanam のあとに ālambanaṃ を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 300,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "trayodaśamapyāyatanaṃ syāt",
+   "new": "trayodaśamapyāyatanam ālambanaṃ syāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 6: Y. adds ālambanaṃ. Note 28 (preceding) keeps Pradhan's trayodaśam apy āyatanaṃ against Hirakawa's trayodaśamam. [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "32",
+   "quote": "yāvatā は yo vā に訂正。秋本・本庄九一頁注(41)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "yāvatā tasya viśeṣastasyā",
+   "new": "yo vā tasya viśeṣastasyā",
+   "already": false,
+   "evidence": [
+    "other: Akimoto-Honjō"
+   ],
+   "stance": "emends",
+   "comment": "[audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "33",
+   "quote": "yattat loke はチベット訳と両漢訳および AKVy に従い yal loke に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "yattat loke nāsti",
+   "new": "yal loke nāsti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has a stray footnote numeral '9' after nāsti. [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "36",
+   "quote": "〔 〕内はチベット訳により gdon mi za bar と shes par bya ste を補って訳した。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 300,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "itthaṃ caitadevam, yadanyatra",
+   "new": "itthaṃ caitadavaśyamevaṃ veditavyam, yadanyatra",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Only the translation supplies 必ず...知るべき from the Tibetan; the Sanskrit avaśyam ... veditavyam is our reconstruction. Note 19 reports the same Tib plus for the parallel itthaṃ caitad evaṃ at p.299 l.12 (and Wogihara 474 n.1) without saying the translation supplies it. [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "143",
+   "note": "37",
+   "quote": "etat は etu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "“etat bhikṣurmama",
+   "new": "“etu bhikṣurmama",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari appears to read etattu; our transcription has etat. [audit: printed page is 143, not 142]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "38",
+   "quote": "kalpam は kalyam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "mayā kalpamavoditaḥ",
+   "new": "mayā kalyamavoditaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "39",
+   "quote": "kalpaṃ は kalyaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "avoditaḥ kalpaṃ viśeṣāya",
+   "new": "avoditaḥ kalyaṃ viśeṣāya",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "40",
+   "quote": "sacca sato jñāsyati asaccāsataḥ は sac ca satto jñāsyaty asac cāsattaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "sacca sato jñāsyati asaccāsataḥ",
+   "new": "sac ca satto jñāsyaty asac cāsattaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "45",
+   "quote": "tadālambane kleśā- は AKVy により tadālambanakleśā- に訂正。秋本・本庄九九頁注(60)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "kleśena tadālambane kleśānuśayabhāvād",
+   "new": "kleśena tadālambanakleśānuśayabhāvād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "46",
+   "quote": "yatra ... tatrātmakātmanaivaṃ は yan na ... tatrātmakāmenaivaṃ に訂正。秋本・本庄九九頁注(61)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "yatra netuṃ śakyate tatrātmakātmanaiva veditavyam",
+   "new": "yan na netuṃ śakyate tatrātmakāmenaivaṃ veditavyam",
+   "already": false,
+   "evidence": [
+    "other: Akimoto-Honjō"
+   ],
+   "stance": "emends",
+   "comment": "The book cites Pradhan as yatra ... tatrātmakātmanaivaṃ; our transcription reads ātmakātmanaiva veditavyam (no anusvāra).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "144",
+   "note": "47",
+   "quote": "tarhyasādhyā は平川索引により tarkasādhyā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "nāvaśyaṃ tarhyasādhyā bhavatīti",
+   "new": "nāvaśyaṃ tarkasādhyā bhavatīti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 94,
+   "printed_page": "150",
+   "note": "1 (section 3)",
+   "quote": "prahīṇa を prahīṇaṃ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 19,
+   "cited_ref": "AKBh 301,17",
+   "old": "syāttu prahīṇaṃ na ca tatra",
+   "new": "syāttu prahīṇaṃ na ca tatra",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note marker at 〔事物か〕断ぜられていても (p.93); our transcription already reads prahīṇaṃ.",
+   "audit": "kept"
+  }
+ ]
+}

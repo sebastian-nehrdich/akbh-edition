@@ -1,0 +1,129 @@
+{
+  "chunk": "p169-171",
+  "proposals": [
+    {
+      "page": 169,
+      "pradhan": "teṣāṃ tu vāyunirmokṣāt dāhavigamaḥ śukrābhāvāt",
+      "proposed": "teṣāṃ tu vāyunirmokṣāt paridāhavigamaḥ śukrābhāvāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.51a line 10 (start of line, after -kṣāt from line 9): clearly परिदाहविगमः (paridāhavigamaḥ).",
+        "tib": "rlung btang bas yongs su gdung ba dang bral lo (D4090; D4091 the same): yongs su gdung ba = paridāha.",
+        "xuanzang": "然風氣泄熱惱便除: 熱惱 renders (pari)dāha; does not decide the prefix.",
+        "paramartha": "心熱即息: no help on the prefix.",
+        "yasomitra": "y17243 (on sarveṣāṃ ... samāpattyā): ṣaṇṇām api kāmabhujāṃ dvaṃdvasamāpattyā paridāhavigamaḥ: Yaśomitra's term for the same idea is paridāhavigama.",
+        "pradhan_fn": "none",
+        "other": "The same expression recurs in the next sentence (āliṅganamātreṇa dāhavigamāt), where the MS again has paridāha-."
+      },
+      "ms_ref": [{"side": "3.51a", "line": 10}],
+      "witnesses": {"MS": "paridāhavigamaḥ", "Tib": "yongs su gdung ba dang bral", "T1558": "熱惱便除", "T1559": "心熱即息", "Yaś": "paridāhavigamaḥ (y17243)"},
+      "rationale": "The MS reads paridāha- here, and Tibetan (yongs su gdung ba) and Yaśomitra's own gloss on the passage have the same word. Pradhan's dāha- drops the prefix without a footnote. The sense hardly changes, but every witness that can be checked has paridāha."
+    },
+    {
+      "page": 169,
+      "pradhan": "yāmānāmāliṅganamātreṇa dāhavigamāt",
+      "proposed": "yāmānāmāliṅganamātreṇa paridāhavigamāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.51a line 10 (middle of line): ...आलिंगनमात्रेण परिदाहविगमात् (paridāhavigamāt), clearly legible.",
+        "tib": "'khyud pa tsam gyis yongs su gdung ba dang bral ba'i phyir ro (D4090 and D4091): yongs su gdung ba = paridāha.",
+        "xuanzang": "夜摩天眾纔抱成婬: does not render the clause.",
+        "paramartha": "夜摩天以相抱為婬，心熱即息: no help on the prefix.",
+        "yasomitra": "not commented here; cf. y17243 paridāhavigamaḥ for the same notion.",
+        "pradhan_fn": "none",
+        "other": "Parallel with the preceding sentence (paridāhavigamaḥ in MS)."
+      },
+      "ms_ref": [{"side": "3.51a", "line": 10}],
+      "witnesses": {"MS": "paridāhavigamāt", "Tib": "yongs su gdung ba dang bral ba'i phyir", "Yaś": "paridāhavigamaḥ (y17243, general)"},
+      "rationale": "As in the preceding sentence, the MS and the Tibetan both have paridāha-. Pradhan prints dāha- in both places without a note, so this is probably an editorial slip."
+    },
+    {
+      "page": 169,
+      "pradhan": "[svarvartināṃ] sarveṣāṃ dvaṃdvasamāpattyā",
+      "proposed": "sarveṣāṃ dvaṃdvasamāpattyā",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.51b line 2: main line reads ...paranirmitavaśavartināṃ / sarveṣāṃ dvaṃdvasamāpattyā kālaparimāṇaṃ...; above the line there is an interlinear note between two circle marks (॰ सर्वेषां ॰ ॰, read 'sarveṣāṃ' by the OCR). There is no second word like 'svarvartināṃ' in the text line.",
+        "tib": "bye brag tu smra ba rnams na re thams cad kyang gnyis kyis gnyis sprod pas yin no: thams cad = sarveṣāṃ; nothing corresponds to an extra word.",
+        "xuanzang": "毘婆沙師作如是釋：六天皆以形交成婬: 六天皆 = sarveṣāṃ; no extra word.",
+        "paramartha": "一切欲天同以二身交為婬: no extra word.",
+        "yasomitra": "y17242 pratīka: sarveṣāṃ samāpattyeti; gloss y17243 ṣaṇṇām api kāmabhujāṃ dvaṃdvasamāpattyā: no 'svarvartināṃ'.",
+        "pradhan_fn": "p.169 fn 3 'MS. not clear' probably belongs here.",
+        "other": "'svarvartināṃ' is not a meaningful word in this context. It is probably Pradhan's attempt to read the interlinear correction or note, which he bracketed."
+      },
+      "ms_ref": [{"side": "3.51b", "line": 2}],
+      "witnesses": {"MS": "vartināṃ / sarveṣāṃ dvaṃdvasamāpattyā (interlinear note above)", "Tib": "thams cad kyang gnyis kyis gnyis sprod pas", "T1558": "六天皆以形交成婬", "T1559": "一切欲天同以二身交為婬", "Yaś": "sarveṣāṃ samāpattyeti"},
+      "rationale": "The bracketed word is not in the MS text line, and no translation or Yaśomitra has it. It comes from the interlinear note above sarveṣāṃ. It should be removed from the text and, at most, reported in the apparatus as a marginal note."
+    },
+    {
+      "page": 170,
+      "pradhan": "ata eva jyeṣṭhabhūtvādakaniṣṭhā ucyante",
+      "proposed": "ata eva jyeṣṭhabhūtatvād akaniṣṭhā ucyante",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.52b line 2: the place is damaged and scratched, but it seems to read ...jyeṣṭhabhūtvād akaniṣṭhā... like Pradhan (OCR dyeṣubhūtvādakaliṣṇā). So the MS probably shares the error (haplography of -ta-).",
+        "tib": "de nyid kyi phyir de dag ni thu bor gyur pa'i phyir 'og min zhes bya'o: thu bor gyur pa'i phyir = jyeṣṭhabhūta-tvāt (abstract + ablative).",
+        "xuanzang": "此處最高名色究竟: paraphrase, no help on the form.",
+        "paramartha": "此處勝於餘處，無處勝於此處，故名阿迦尼師吒: paraphrase; supports a causal abstract.",
+        "yasomitra": "Not commented here; cf. y13126 (on the list of gods) ... akaniṣṭhāḥ jyeṣṭhatvāt, also with an abstract noun in -tva in the ablative.",
+        "pradhan_fn": "none",
+        "other": "'bhūtvāt' is not a possible form (bhūtvā is an absolutive and takes no case ending). The usual pattern is X-bhūtatvāt."
+      },
+      "ms_ref": [{"side": "3.52b", "line": 2}],
+      "witnesses": {"MS": "jyeṣṭhabhūtvād (apparently)", "Tib": "thu bor gyur pa'i phyir", "T1559": "此處勝於餘處", "Yaś": "jyeṣṭhatvāt (y13126, parallel)"},
+      "rationale": "jyeṣṭhabhūtvāt is a non-word. The Tibetan 'gyur pa'i phyir' renders -bhūtatvāt, and Yaśomitra's parallel explanation uses the abstract jyeṣṭhatvāt. The MS probably lost one 'ta' by haplography (-bhūtatvāt > -bhūtvāt)."
+    },
+    {
+      "page": 170,
+      "pradhan": "aghaṃ kila cittasthaṃ rūpaṃ",
+      "proposed": "aghaṃ kila citasthaṃ rūpaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.52b line 2 (right end): अघं किल चित्तस्थं रूपं त(न्-) with a doubled t, so the MS has citta- like Pradhan.",
+        "tib": "thogs pa ni bsags par gnas pa'i gzugs te: bsags pa = cita 'accumulated', not citta 'mind'.",
+        "xuanzang": "彼謂礙名目積集色: 積集 = cita.",
+        "paramartha": "色聚集住名阿伽: 聚集住 = citastha.",
+        "yasomitra": "On the same definition in ch. 1: y2957 'aghaṃ kila citasthaṃ rūpam iti.' y2958 'citasthaṃ saṃghātasthaṃ.'",
+        "pradhan_fn": "none",
+        "other": "Rūpa 'located in the mind' makes no sense as a definition of agha (obstructing matter). The definition is about accumulated (saṃghāta) matter."
+      },
+      "ms_ref": [{"side": "3.52b", "line": 2}],
+      "witnesses": {"MS": "cittasthaṃ", "Tib": "bsags par gnas pa'i gzugs", "T1558": "積集色", "T1559": "色聚集住", "Yaś": "citasthaṃ saṃghātasthaṃ (y2957-8, ch. 1 parallel)"},
+      "rationale": "Agha is defined as rūpa that stands in an accumulation (cita-stha), as Yaśomitra's gloss 'citasthaṃ saṃghātasthaṃ' on the identical sentence shows. Tibetan bsags par gnas pa and both Chinese versions (積集, 聚集) agree. The MS's citta- is a scribal doubling that produces the wrong lexeme 'mind', and Pradhan followed it."
+    },
+    {
+      "page": 171,
+      "pradhan": "jambūdvīpakā manuṣyāḥ pramāṇā- rdhacaturhastakāḥ kecittu caturhastakāḥ",
+      "proposed": "jambūdvīpakā manuṣyāḥ prāyeṇārdhacaturhastakāḥ kecittu caturhastakāḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.53a line 11 (end): जम्बूद्वीपका मनुष्याः प्रमाणा; continued on 3.53b line 1: र्द्धचतुर्हस्तकाः। केचित्तु चतुर्हस्तकाः. So the MS has pramāṇārdha-, as Pradhan prints.",
+        "tib": "D4090: 'dzam bu'i gling pa'i mi rnams ni phal cher khru phyed dang bzhi pa'o / kha cig ni khru bzhi pa dag yin no; D4091: phal cher khru bzhi pa ste / la la ni khru phyed dang bzhi. phal cher = prāyeṇa 'mostly'.",
+        "xuanzang": "not covered in the aligned text (only the kārikā).",
+        "paramartha": "剡浮洲人從多身長三肘半，或有人長四肘: 從多 = prāyeṇa.",
+        "yasomitra": "y17326-7: sārdhatrihastapramāṇaśarīrāḥ. kecit tu caturhastapramāṇaśarīrāḥ: does not show whether he read prāyeṇa.",
+        "pradhan_fn": "none",
+        "other": "kecit tu 'but some' needs a contrasting 'mostly' or 'as a rule' in the first clause. 'pramāṇa' there repeats the kārikā's pramāṇena and is syntactically awkward (pramāṇā as a separate word is not possible; pramāṇārdhacaturhastaka as a compound is redundant)."
+      },
+      "ms_ref": [{"side": "3.53a", "line": 11}, {"side": "3.53b", "line": 1}],
+      "witnesses": {"MS": "pramāṇārddhacaturhastakāḥ", "Tib": "phal cher khru phyed dang bzhi pa", "T1559": "從多身長三肘半", "Yaś": "sārdhatrihastapramāṇaśarīrāḥ. kecit tu ..."},
+      "rationale": "The two translators who render the sentence both have 'mostly' (phal cher, 從多) against 'some' (kha cig / la la, 或有人). That is the natural sense of the contrast with kecit tu. The MS's pramāṇā- looks like a corruption of prāyeṇā- under the influence of pramāṇena in the kārikā just before. Since the MS agrees with Pradhan, the emendation stays conjectural."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 169, "base": "nirmāṇara-tīnāṃ", "probably": "nirmāṇaratīnāṃ"},
+    {"page": 169, "base": "jāyate' sa tayoḥ", "probably": "jāyate sa tayoḥ"},
+    {"page": 170, "base": "yathot pannaparibhogitvāt", "probably": "yathotpannaparibhogitvāt"},
+    {"page": 171, "base": "nikāyantarīyāḥ", "probably": "nikāyāntarīyāḥ (OCR of MS 3.52b l9 and Yaś y17300 have nikāyāntarīyāḥ; may also be a Pradhan misprint)"},
+    {"page": 171, "base": "ata eva tenāsvena kāyenāgacchanti,", "probably": "ata eva te na svena kāyenāgacchanti / (stray comma)"},
+    {"page": 171, "base": "[kiṃ khalu yathā", "probably": "kiṃ khalu yathā"},
+    {"page": 171, "base": "yāvāṃstrisā- hasra", "probably": "yāvāṃstrisāhasra"}
+  ],
+  "notes": "Sides 3.50b-3.53b are all from usable photographs. The left halves of 3.52b lines 3-7 are very dark and mostly illegible, so I could not check āgataṃ tūrdhvopapannaṃ paśyen na tūrdhvadhātukaṃ nordhvabhūmikam (p.171) on the image. Yaśomitra's pratīka there is 'samānabhūmikaṃ nordhvabhūmikam' (y17293), but the Tibetan (khams gong ma pa yang ma yin la sa gong ma pa yang ma yin) supports Pradhan, so I made no proposal. Other places I considered and rejected: aghaniṣṭhā ... tanmātraniṣṭheti (Tib 'dir mthar thug and Paramārtha 此處究竟 might suggest tad atra niṣṭheti, but the MS seems to have tanmātra-); prativātam in the Mahīśāsaka quotation (Tib rlung med na and Xuanzang 若無風時 = 'without wind', but the MS and Paramārtha have prativātam); the MS's yathecchāparanirmita- (Pradhan fn 2; Pradhan follows Yaś, and Yaś discusses both readings). The Tibetan alignment repeatedly mixes in D4091/D4095 (other commentaries), so use the D4090 lines."
+}

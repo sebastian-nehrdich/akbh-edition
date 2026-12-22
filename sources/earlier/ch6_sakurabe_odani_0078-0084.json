@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [78, 84], "pages_read": [78, 79, 80, 81, 82, 83, 84, 85], "notes_seen": 9,
+ "items": [
+  {"jp_page": 84, "printed_page": "六四", "note": "1",
+   "quote": "bhinnena を平川索引によって bhinne na と訂正。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 334, "pradhan_line": 1, "cited_ref": "",
+   "old": "yatra bhinnena tadbuddhir", "new": "yatra bhinne na tadbuddhir", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Kārikā VI.4a; note marker in the kārikā translation on PDF p. 81 (破砕されたとき(1)それの覚知が無い)."},
+  {"jp_page": 84, "printed_page": "六四", "note": "2",
+   "quote": "artha を平川索引によって ambu と訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 334, "pradhan_line": 2, "cited_ref": "",
+   "old": "ghaṭārthavatsaṃvṛtisat", "new": "ghaṭāmbuvatsaṃvṛtisat", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Kārikā VI.4c ghaṭārthavat -> ghaṭāmbuvat; marker at 例えば水(2)のごとく in the kārikā translation on PDF p. 81. The bhāṣya has tadyathāmbu."},
+  {"jp_page": 84, "printed_page": "六四", "note": "5",
+   "quote": "rasārhān api を平川索引によって rasādīn api に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 334, "pradhan_line": 8, "cited_ref": "",
+   "old": "rasārhānapi ca", "new": "rasādīnapi ca", "already": false,
+   "evidence": ["Hirakawa index", "misprint"], "stance": "emends",
+   "comment": "Marker at 味等(5)の諸法 on PDF p. 82. Pradhan's Devanagari print looks like rasārdīn; our transcription has rasārhānapi."}
+ ]}

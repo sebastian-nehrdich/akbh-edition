@@ -1,0 +1,184 @@
+{
+  "chunk": "p292-294",
+  "proposals": [
+    {
+      "page": 292,
+      "pradhan": "vibhajya vyākarttavyaṃ saṃkleśā janiṣyante na niḥkleśā iti",
+      "proposed": "vibhajya vyākarttavyaṃ sakleśā janiṣyante na niḥkleśā iti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.12b line 3 (right end): vyākarttavyaṃ saṃkleśā janiṣyante, with a clear anusvāra; the MS agrees with Pradhan.",
+        "tib": "nyon mongs pa dang bcas pa rnams ni skye bar 'gyur gyi nyon mongs pa med pa rnams ni ma yin: 'those with defilements', i.e. sakleśa (bahuvrīhi), opposed to nyon mongs pa med pa = niḥkleśa.",
+        "xuanzang": "有煩惱者當生非餘: 'those who have defilements' (sakleśa).",
+        "paramartha": "若有惑則更生，無惑則不生: 'if one has defilement / has none' (sa- vs niḥ-).",
+        "yasomitra": "y24709 sakleśā janiṣyaṃte na niḥkleśā ity utpattyudāharaṇaṃ; y24739 sakleśā janiṣyaṃte.",
+        "pradhan_fn": "p.292 fn 3: Y. सक्लेशाः. One reading is संक्लेशाः.",
+        "other": "The subject is sattvāḥ ('will all beings be born?'); the answer needs a bahuvrīhi adjective, and niḥkleśāḥ in the same sentence requires its counterpart sa-kleśāḥ. saṃkleśāḥ is the noun 'defilements', which cannot be the subject of janiṣyante here."
+      },
+      "ms_ref": [{"side": "5.12b", "line": 3}],
+      "witnesses": {"MS": "saṃkleśā", "Tib": "nyon mongs pa dang bcas pa rnams", "T1558": "有煩惱者", "T1559": "若有惑", "Yaś": "sakleśā janiṣyaṃte na niḥkleśāḥ"},
+      "rationale": "The contrast with niḥkleśāḥ and the beings as subject require the bahuvrīhi sakleśāḥ 'those with defilements'. Yaśomitra quotes sakleśāḥ twice, and Tibetan and both Chinese versions translate 'those having defilements'. The MS saṃkleśāḥ is an easy scribal assimilation to the common word saṃkleśa."
+    },
+    {
+      "page": 293,
+      "pradhan": "tadyathā vijñānaṃ kāryaṃ kāraṇaṃ ceti ekāntena tu pṛcchato",
+      "proposed": "tadyathā vijñānaṃ kāryaṃ kāraṇaṃ ceti / ekāntena tu pṛcchato",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.12b line 11: kāryaṃ kāraṇaṃ (c)eti followed by a daṇḍa, then ekāntena tu pṛcchato; the MS marks the break that Pradhan omits.",
+        "tib": "dper na rnam par shes pa ni rgyu yang yin la 'bras bu yang yin pa bzhin no/ / gcig tu 'dri ba la ...: sentence end (double shad) after the example, then the new sentence.",
+        "xuanzang": "如識果因。 然彼問者一向為問，非一向記故，應成分別記: the example closes one sentence, 然 opens the reply.",
+        "paramartha": "譬如識亦因亦果。 若人一向問...: separate sentences.",
+        "yasomitra": "y24747-24748 close Bhadanta Rāma's argument with the vijñāna example; y24753 ekāṃtena tu pṛcchata ity ācāryo vaibhāṣikapakṣaṃ samarthayati: here a different speaker, the Ācārya, begins.",
+        "pradhan_fn": "p.293 fn 1: Y. adds kiṃ (before vijñānaṃ), not relevant to the boundary.",
+        "other": "Pradhan runs the end of Bhadanta Rāma's objection (…kāraṇaṃ ceti) into Vasubandhu's reply (ekāntena tu pṛcchataḥ…) without a stop. The adversative tu marks the change of speaker."
+      },
+      "ms_ref": [{"side": "5.12b", "line": 11}],
+      "witnesses": {"MS": "kāraṇaṃ (c)eti / ekāntena tu", "Tib": "... bzhin no/ / gcig tu 'dri ba la", "T1558": "如識果因。 然彼問者", "T1559": "譬如識亦因亦果。 若人一向問", "Yaś": "ekāṃtena tu pṛcchata ity ācāryo vaibhāṣikapakṣaṃ samarthayati"},
+      "rationale": "Without a daṇḍa the objection of the apara (Bhadanta Rāma) and the Ācārya's rebuttal are fused into one sentence. Yaśomitra explicitly assigns ekāntena tu pṛcchataḥ to the Ācārya, and the MS, Tibetan and both Chinese versions all break here."
+    },
+    {
+      "page": 293,
+      "pradhan": "sa vyaktavyo'tītā api bahavo",
+      "proposed": "sa vaktavyo'tītā api bahavo",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.13a line 4 (right): sa vaktavyo 'tītā api, clearly वक्तव्यो.",
+        "tib": "brjod par bya'o = vaktavyaḥ.",
+        "xuanzang": "應復分別 (no lexical help beyond 'should say').",
+        "paramartha": "應問彼 (no lexical help).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The same formula sa vaktavyaḥ occurs in the sentences before and after (sa vaktavyo bahavo dharmāḥ…, sa vaktavyo rūpam api trividham…). vyaktavya is a non-word."
+      },
+      "ms_ref": [{"side": "5.13a", "line": 4}],
+      "witnesses": {"MS": "vaktavyo", "Tib": "brjod par bya'o"},
+      "rationale": "vyaktavyaḥ is not a word. The MS and the parallel formulas around it read vaktavyaḥ. This may be a slip of our transcription rather than of Pradhan's print, so the editor should check the printed page."
+    },
+    {
+      "page": 293,
+      "pradhan": "saṃcetanīyaṃ karma kṛtvā kiṃ prativedayata ityayaṃ",
+      "proposed": "saṃcetanīyaṃ karma kṛtvā kiṃ pratisaṃvedayata ityayaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.13b line 9 (start of the line, after kṛ- at the end of line 8): tvā kiṃ pratisaṃvedayata ityayaṃ; the syllable saṃ is clearly written.",
+        "tib": "ci zhig so sor yang dag par myong bar 'gyur = kiṃ pratisaṃvedayate ('what does he experience').",
+        "xuanzang": "為受何果 'what fruit does he experience'.",
+        "paramartha": "受何果報 'what retribution does he experience'.",
+        "yasomitra": "y24795 saṃcetanīyaṃ karma kṛtvā kiṃ pratisaṃvedayate; y24798-24799 sukham … pratisaṃvedayate.",
+        "pradhan_fn": "none",
+        "other": "The canonical formula is saṃcetanīyaṃ karma kṛtvā … pratisaṃvedayate. prati-vedayati means 'announces, reports', a wrong lexeme here."
+      },
+      "ms_ref": [{"side": "5.13b", "line": 9}],
+      "witnesses": {"MS": "pratisaṃvedayata", "Tib": "so sor yang dag par myong bar 'gyur", "T1558": "受何果", "T1559": "受何果報", "Yaś": "kiṃ pratisaṃvedayate"},
+      "rationale": "The question is what one experiences after intentional action, i.e. pratisaṃvedayate. That is the reading of the MS and of Yaśomitra, and the sense of all translations. Pradhan's prativedayate 'announces' has lost the syllable saṃ."
+    },
+    {
+      "page": 293,
+      "pradhan": "saṃjñāsu puruṣasyātmā utāho'nyā saṃjñā anya ātmeti",
+      "proposed": "saṃjñā nu puruṣasyātmā utāho'nyā saṃjñā anya ātmeti",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.13b line 9 (right half): saṃjñā nu puruṣasyātmā utāho 'nyā; after saṃjñā a na with u-sign below (नु), not su.",
+        "tib": "'du shes skyes bu bdag nyid yin nam / 'on te 'du shes kyang gzhan zhig la bdag kyang gzhan zhig yin: 'Is perception the person's self, or is perception one thing and the self another?' Nominative 'du shes, no locative.",
+        "xuanzang": "士夫想與我為一為異耶: identity of perception and self, no locative.",
+        "paramartha": "想為即是我、為想異我: 'is perception the self, or is perception different from the self'.",
+        "yasomitra": "not commented (yas.py finds no pratīka)",
+        "pradhan_fn": "none",
+        "other": "Parallel in the Poṭṭhapāda-sutta (DN 9): saññā nu kho bhante purisassa attā udāhu aññā saññā añño attā. The interrogative nu matches utāho in the second member. A locative saṃjñāsu 'among perceptions' makes no sense in an either/or with anyā saṃjñā anya ātmā."
+      },
+      "ms_ref": [{"side": "5.13b", "line": 9}],
+      "witnesses": {"MS": "saṃjñā nu puruṣasyātmā", "Tib": "'du shes skyes bu bdag nyid yin nam", "T1558": "士夫想與我為一", "T1559": "想為即是我", "Yaś": "not commented"},
+      "rationale": "The disjunctive question 'X nu …, utāho …' requires saṃjñā (nom.) + nu. That is what the MS writes and what the Tibetan and both Chinese translations presuppose. Pradhan's saṃjñāsu misreads nu as su and gives a locative with no place in the construction."
+    },
+    {
+      "page": 294,
+      "pradhan": "antavānantataḥ",
+      "proposed": "antavān anantavān",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.14a line 4: antavānantataḥ (अन्तवानन्ततः), i.e. Pradhan follows the MS; the same scribe abbreviates the preceding item to śāśvaś cāśāśvaś ca (Pradhan fn 1).",
+        "tib": "mtha' yod pa zhig gam / mtha' yod pa ma yin pa zhig gam: 'finite or not finite', two parallel predicates (antavān / anantavān).",
+        "xuanzang": "世為有邊、無邊: 'with end, without end'.",
+        "paramartha": "世間有邊、無邊 (in its list of the fourteen).",
+        "yasomitra": "y36939 antavān loko 'naṃtavān (same tetralemma, ch. 9 commentary); y36951 antavāṃś cānantavāṃś ceti.",
+        "pradhan_fn": "p.294 fn 1: Ms. śāśvaścāśāśvaśca (the scribe shortens these items).",
+        "other": "The fourth item of the same list is printed naivāntavān nānantavān, which presupposes anantavān. anantataḥ ('endlessly, from the end') is not a predicate of loka."
+      },
+      "ms_ref": [{"side": "5.14a", "line": 4}],
+      "witnesses": {"MS": "antavānantataḥ", "Tib": "mtha' yod pa zhig gam / mtha' yod pa ma yin pa zhig gam", "T1558": "有邊、無邊", "Yaś": "antavān loko 'naṃtavān (y36939)"},
+      "rationale": "The tetralemma pairs antavān with anantavān, as the fourth member naivāntavān nānantavān and Yaśomitra's citation of the same list show. The MS's antavānantataḥ is a scribal corruption or shortening, like its śāśvaś cāśāśvaś ca, which Pradhan corrected just before but left here."
+    },
+    {
+      "page": 294,
+      "pradhan": "antavāṃścānantaśca",
+      "proposed": "antavāṃścānantavāṃśca",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.14a line 4: antavāṃś cānantaś ca, as Pradhan.",
+        "tib": "mtha' yod kyang yod la mtha' med kyang med pa zhig gam: no help on the exact form.",
+        "xuanzang": "亦有邊亦無邊: no help on the form.",
+        "paramartha": "亦有邊無邊: no help on the form.",
+        "yasomitra": "y36951 antavāṃś cānantavāṃś ceti (citing the same tetralemma in ch. 9).",
+        "pradhan_fn": "none",
+        "other": "Parallel members: śāśvataś cāśāśvataś ca; naivāntavān nānantavān. The MS shortens the parallel śāśvataś cāśāśvataś ca to śāśvaś cāśāśvaś ca, so its anantaś ca is probably also a shortening."
+      },
+      "ms_ref": [{"side": "5.14a", "line": 4}],
+      "witnesses": {"MS": "antavāṃś cānantaś ca", "Yaś": "antavāṃś cānantavāṃś ca (y36951)"},
+      "rationale": "anantaḥ is a real word, so the text is not impossible. But the list otherwise uses antavān / anantavān throughout, and Yaśomitra quotes this member as antavāṃś cānantavāṃś ca. The MS demonstrably shortens these formulae."
+    },
+    {
+      "page": 294,
+      "pradhan": "sa tena tasmin saṃprayuktaḥ",
+      "proposed": "sa tena tasmin saṃyuktaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.14a line 7: śete / sa tena tasmin saṃyuktaḥ /; no pra.",
+        "tib": "des de dang ldan pa yin no ('is bound/joined with it by that'); no help between the two words by itself.",
+        "xuanzang": "名繫此事 'is called bound (繫) to this object': saṃyoga, not saṃprayoga (相應).",
+        "paramartha": "於此境界相應 (uses 相應, but Paramārtha also renders saṃyukta in the kārikā by 相應: 於此類相應 for saṃyutaḥ).",
+        "yasomitra": "y24808 sa tena tasmiṃ saṃyukta iti; y24809 pudgalas tenānuśayena baddha iti.",
+        "pradhan_fn": "p.294 fn 3: Y. saṃyuktaḥ (fn 2: D. saṃprayuktāḥ).",
+        "other": "The section (kārikās V.23-24: tasmin vastuni saṃyutaḥ, sarvatra saṃyutaḥ) is about bondage (saṃyoga) of the person to an object. saṃprayukta is the technical term for association of mind and mental factors, which the person cannot have with an anuśaya."
+      },
+      "ms_ref": [{"side": "5.14a", "line": 7}],
+      "witnesses": {"MS": "saṃyuktaḥ", "Tib": "des de dang ldan pa", "T1558": "繫此事", "T1559": "相應", "Yaś": "sa tena tasmiṃ saṃyukta iti"},
+      "rationale": "The subject is the person (pudgala), and the topic of the following kārikās is being bound (saṃyuta) to objects. The MS and Yaśomitra's pratīka both read saṃyuktaḥ, and Xuanzang renders 繫. Pradhan's saṃprayuktaḥ introduces the wrong technical term."
+    },
+    {
+      "page": 294,
+      "pradhan": "pratyutpanne na kasminniti",
+      "proposed": "pratyutpannena kasminniti",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.14a lines 7-8: …atīte|na kasmin yāvat pratyutpannena kasminn iti / (scriptio continua; pratyutpannena parallel to atītena).",
+        "tib": "'das pas ni gang dang ldan pa … da ltar byung bas ni gang dang ldan: instrumental in both members ('das pas … da ltar byung bas).",
+        "xuanzang": "應說過去現在未來何等隨眠能繫何事: no help on the case.",
+        "paramartha": "由過去惑於何境相應，乃至由現世惑於何境相應: 由 'by' in both members, i.e. instrumental.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "idaṃ tu vaktavyam atītena kasmin yāvat pratyutpannena kasmin: 'by a past [anuśaya] in which [object] … by a present one in which'. The yāvat elides the anāgatena member. Read as pratyutpanne na kasmin the clause has a locative and a stray negation that break the parallel with atītena."
+      },
+      "ms_ref": [{"side": "5.14a", "line": 8}],
+      "witnesses": {"MS": "pratyutpannena kasminn iti", "Tib": "da ltar byung bas ni gang dang ldan", "T1559": "由現世惑於何境相應"},
+      "rationale": "The parallel with atītena and the instrumental in Tibetan and Paramārtha require pratyutpannena 'by a present (anuśaya)'. Pradhan's (or our transcription's) division into pratyutpanne na produces a nonsensical negation. In Devanāgarī this is only a matter of word spacing, so the editor should check whether the space is Pradhan's."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 292, "base": "vibhajya paripṛcchaya ca", "probably": "vibhajya paripṛcchya ca (kārikā; metre needs 8 syllables; MS 5.12a l.11 paripṛcchya ca)"},
+    {"page": 292, "base": "maraṇotpatti viśiṣṭātmā'nyatādivat", "probably": "maraṇotpattiviśiṣṭātmānyatādivat (one compound, as Yaś y24704)"},
+    {"page": 293, "base": "ke-valamadhyeṣayataḥ", "probably": "kevalam adhyeṣayataḥ (line-break hyphen)"},
+    {"page": 293, "base": "pratye-mi", "probably": "pratyemi (line-break hyphen)"},
+    {"page": 294, "base": "rāgapratighamā-nairmanobhūmikaiḥ", "probably": "rāgapratighamānair manobhūmikaiḥ (line-break hyphen)"}
+  ],
+  "notes": "All MS sides here (5.12a-5.14b) are legible, and every MS reading cited was checked on the image. The 'sa vyaktavyo' and 'pratyutpanne na' items may be slips of our transcription rather than Pradhan's print. Check the printed page before entering them as Pradhan's errors. Not proposed: (a) the Ābhidharmikas' statement on p.293 opens with “ but Pradhan never closes the quotation (it should end after vibhajya vaktavyam iti). (b) p.292 ityetadvibhajyavyākaraṇīyaṃ syāt: Yaś has iti tasya vibhajyavyākaraṇaṃ syāt (fn 6), and Tib 'dri ba de la ni could reflect tasya. But the MS (5.12b l.10) agrees with Pradhan and the sentence is construable, so it was left. (c) paripraśnyete (p.293, fn 3: Y. paripṛcchyete): the MS image (5.13b l.1) is ambiguous between praśnyete/praśnete, and the denominative passive is acceptable after praśnayasi. Tibetan D4090 237a-19 has lung ma bstan pa yin for kathametadvyākaraṇaṃ bhavati, but Xuanzang and Paramārtha confirm Pradhan, so this is a Tibetan problem. Alignment is mostly good. Xuanzang s10264 is misaligned (a verse from elsewhere)."
+}

@@ -1,0 +1,45 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  316,
+  322
+ ],
+ "pages_read": [
+  311,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325
+ ],
+ "notes_seen": 26,
+ "items": [
+  {
+   "jp_page": 318,
+   "printed_page": "298",
+   "note": "1",
+   "quote": "註(1) paramārtha- は平川索引により parārtha- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 365,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 365, 9 (section heading); note printed on p. 299",
+   "old": "sa paramārthakaraṇārthatvāt",
+   "new": "sa parārthakaraṇārthatvāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) stands in the AKBh (世親釈) translation at 利他をなすにふさわしい (arhat); the note text is printed at the end of the following 称友疏 section on PDF p. 319. Pradhan's own fn. 4 already reports Y. parārthaṃ. Audit: verified on images of pp.318-319; note marker (1) is the only note in this 世親釈 section (AKBh 365,9).",
+   "audit": "kept"
+  }
+ ],
+ "remarks": "Audit: re-read all pages 316-322 from images (plus 311, 323-325 for context). Notes (1)-(22) on pp.316-317 belong to the section starting p.311; only marker (1) (Xuanzang cross-ref) is in the 世親釈 part, (2)-(22) are in the 称友疏 part and correct Wogihara's Vyākhyā (e.g. (3) delete aṣṭāviṃśatim adhikān prakṣipya, (4) anāmya->anāgamya, (21) add gotrendriyabhedāt), so not recorded. p.319 notes (2)-(4) (法宣 ref, Wogihara -ādi deleted, hi-śabda) are Vyākhyā. p.320 世親釈 (AKBh 365,16) markers (1),(2) are sūtra refs (SĀ 817, SĀ 976, printed p.325); p.322-323 markers (3)-(8) are Vyākhyā corrections. Single AKBh item (paramārtha->parārtha, 365,17) kept."
+}

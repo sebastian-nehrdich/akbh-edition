@@ -1,0 +1,281 @@
+{
+  "chunk": "p211-213",
+  "proposals": [
+    {
+      "page": 211,
+      "pradhan": "prāgevāvyākṛte",
+      "proposed": "prāg evāvyākṛtam",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.17b line 2 (row 2, left half): 'nāvijñaptyā prāgevāvyākṛte / anya...', so the MS has the locative, as Pradhan prints",
+        "tib": "lung du ma bstan pa lta smos kyang ci dgos te: 'how much less the indeterminate'. Does not show the case",
+        "xuanzang": "況無記思所發表業: 'how much less a vijñapti produced by an indeterminate intention'. Does not show the case",
+        "paramartha": "何況作無記: 'how much less doing something indeterminate'. Supports avyākṛtam as the object of kurvan",
+        "yasomitra": "y19576-19577 pratīka 'prāg evāvyākṛtam iti', glossed 'mṛdvyā cetanayā prāg evāvyākṛtaṃ kurvan'. Also y19579 'prāg evāvyākṛtaṃ kurvan'",
+        "pradhan_fn": "p.211 fn 2: Y. प्रागेवान्याकृतम् (= prāg evāvyākṛtam)",
+        "other": "This continues 'kuśalam akuśalaṃ vā kurvan', so the parallel object of kurvan is accusative avyākṛtam"
+      },
+      "ms_ref": [{"side": "4.17b", "line": 2}],
+      "witnesses": {"MS": "prāgevāvyākṛte", "Tib": "lung du ma bstan pa lta smos kyang ci dgos", "T1558": "況無記思所發表業", "T1559": "何況作無記", "Yaś": "prāg evāvyākṛtam iti ... prāg evāvyākṛtaṃ kurvan"},
+      "rationale": "Pradhan prints the MS's locative and gives Yaśomitra's accusative only in a footnote. The accusative, the object of kurvan parallel to kuśalam akuśalaṃ vā, is what Yaśomitra quotes and glosses twice, and it fits the a fortiori clause better. The locative still makes sense, so this stays possible."
+    },
+    {
+      "page": 211,
+      "pradhan": "na tāvadvijñaptaṃ vā punarvihīnam",
+      "proposed": "na tāvad vijñaptaṃ vijñaptaṃ vā punar vihīnam",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.17b line 3 (row 3): '...janmāntaraparivṛttau na tāvadvijñaptaṃ vā punarvihīnam // uktaṃ...'. The MS has the same short text as Pradhan, apparently a haplography",
+        "tib": "da dung du rnam par rig byed ma byung ba'am/ rnam par rig byed rnam par nyams na: 'has not yet produced a vijñapti, or the vijñapti is lost'. The second rnam par rig byed is the subject of nyams",
+        "xuanzang": "表業未生或生已捨: two alternatives, 'not yet arisen' or 'arisen and given up'",
+        "paramartha": "若未作身口業、或已捨身口業: two parallel clauses, each with its own object",
+        "yasomitra": "y19588-19590: 'yadā na tāvad vijñaptaṃ bhavati ... vijñaptaṃ vā punar vihīnam': he quotes 'vijñaptaṃ vā punar vihīnam' as a separate member",
+        "pradhan_fn": "none",
+        "other": "The 'vā punar' alternative needs its own subject. 'na tāvad vijñaptam' means 'has not yet performed a vijñapti', and 'vijñaptaṃ vā punar vihīnam' means 'or what was performed is lost'"
+      },
+      "ms_ref": [{"side": "4.17b", "line": 3}],
+      "witnesses": {"MS": "na tāvadvijñaptaṃ vā punarvihīnam", "Tib": "da dung du rnam par rig byed ma byung ba'am/ rnam par rig byed rnam par nyams na", "T1558": "表業未生或生已捨", "T1559": "若未作身口業、或已捨身口業", "Yaś": "yadā na tāvad vijñaptaṃ bhavati ... vijñaptaṃ vā punar vihīnam"},
+      "rationale": "The two cases of the fourth koṭi ('has not yet made a vijñapti' or 'the vijñapti made is lost') need a second vijñaptaṃ. Without it, 'vā punar vihīnam' has no subject. Yaśomitra quotes 'vijñaptaṃ vā punar vihīnam' as a member of its own, and the Tibetan repeats rnam par rig byed. The MS and Pradhan lost one of the two identical words (haplography)."
+    },
+    {
+      "page": 211,
+      "pradhan": "tathaiva dhyānabhūmyā'nāsravayā labhyamānayā'nāsravaḥ",
+      "proposed": "tayaiva dhyānabhūmyā 'nāsravayā labhyamānayā 'nāsravaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.17b line 7 (row 5 right): 'anāsravas tayāryayā ta?aiva dhyānabhūmyā...'. The akṣara after ta is a ligature with ai that does not look like the tha of this hand. It looks more like ya or na (the OCR reads 'tannaiva'). Not clearly tathaiva",
+        "tib": "zag pa med pa'i bsam gtan gyi sa 'thob pa de nyid kyis zag pa med pa'i sdom pa yang 'thob bo: 'by that very (de nyid kyis = tayaiva) anāsrava dhyāna-ground being obtained'",
+        "xuanzang": "彼聲為顯前靜慮心: explains the kārikā's tayā ('彼') as referring back to the dhyāna mind, which is what tayaiva in the bhāṣya resumes",
+        "paramartha": "若得此定地無流所依: 此 = 'this'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses the kārikā's 'tayā āryayā': 'tayaiva dhyānabhūmyā anāsravayā' picks up tayā and specifies it, just as 'dhyānabhūmyaiva' glosses the preceding pāda"
+      },
+      "ms_ref": [{"side": "4.17b", "line": 7}],
+      "witnesses": {"MS": "ta?aiva (not clearly tha)", "Tib": "de nyid kyis", "T1558": "彼聲為顯前靜慮心", "T1559": "此定地"},
+      "rationale": "The bhāṣya here explains the kārikā's 'tayā āryayā'. The pronoun is expected, 'by that very anāsrava dhyāna-ground', and the Tibetan de nyid kyis renders exactly tayaiva. 'tathaiva' ('in the same way') loses the anaphora. The MS akṣara is uncertain."
+    },
+    {
+      "page": 211,
+      "pradhan": "anāgamyasyānantaraṃ ceti",
+      "proposed": "anāgamyadhyānāntaraṃ ceti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.17b line 9 (row 6 right, start): '[a]nāgamyadhyānāntaraṃ ceti paścāt pravedayiṣyāmaḥ'. The akṣara after -gamya is dhyā, with the same shape as dhyā in 'dhyānabhūmyā' on the row above, not syā (the OCR misread it as 'syā'). Row 6 left (line 8) ends 'catvāri dhyānāni'",
+        "tib": "bsam gtan gyi sa drug po bsam gtan bzhi dang / mi lcogs pa med pa dang / bsam gtan khyad par can: 'four dhyānas, anāgamya and dhyānāntara (bsam gtan khyad par can)'",
+        "xuanzang": "六靜慮地有無漏心，謂未至、中間及四根本定: 未至 = anāgamya, 中間 = dhyānāntara",
+        "paramartha": "謂四定、非至、中間",
+        "yasomitra": "not commented here. Elsewhere the six grounds are 'anāgamyadhyānāntaradhyānabhūmika' (y903) and 'anāgamyaṃ dhyānāṃtaraṃ catvāri dhyānāni' (y29895)",
+        "pradhan_fn": "none",
+        "other": "The six anāsrava grounds are always the four dhyānas, anāgamya and dhyānāntarikā. 'anāgamyasyānantaram' ('immediately after anāgamya') names no ground and leaves five"
+      },
+      "ms_ref": [{"side": "4.17b", "line": 9}],
+      "witnesses": {"MS": "anāgamyadhyānāntaraṃ ceti", "Tib": "mi lcogs pa med pa dang / bsam gtan khyad par can", "T1558": "未至、中間", "T1559": "非至、中間", "Yaś": "anāgamyadhyānāntara- (y903)"},
+      "rationale": "The list must name six grounds: four dhyānas, anāgamya and dhyānāntara (the intermediate dhyāna). All three translations have both, and the MS reads -dhyānāntaraṃ. Pradhan's 'anāgamyasyānantaraṃ' misreads dhyā as syā and gives a meaningless 'immediately after anāgamya'."
+    },
+    {
+      "page": 212,
+      "pradhan": "śaraṇagamanaṃ traivācikena",
+      "proposed": "śaraṇagamanatraivācikena",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.18a line 2 (row 2): 'śaraṇagamanaṃtraivācikena' with an anusvāra over na. Pradhan follows the MS",
+        "tib": "skyabs su 'gro ba lan gsum bzlas pas: 'by the threefold repetition of going for refuge'. One instrumental phrase",
+        "xuanzang": "十由三說歸佛法僧",
+        "paramartha": "十由三說三歸得大戒",
+        "yasomitra": "y19655 pratīka 'śaraṇagamanatraivācikena buddhaśaraṇaṃ gacchāma iti trirvacanenopasaṃpat': a compound",
+        "pradhan_fn": "none",
+        "other": "Every other item in the list has the pattern instrumental + genitive. A free accusative śaraṇagamanaṃ has no construction"
+      },
+      "ms_ref": [{"side": "4.18a", "line": 2}],
+      "witnesses": {"MS": "śaraṇagamanaṃtraivācikena", "Tib": "skyabs su 'gro ba lan gsum bzlas pas", "T1558": "三說歸佛法僧", "T1559": "三說三歸", "Yaś": "śaraṇagamanatraivācikena"},
+      "rationale": "The tenth mode of ordination is 'by the triple utterance of the refuge formula', a single instrumental. Yaśomitra quotes it as the compound śaraṇagamanatraivācikena. The MS anusvāra, which Pradhan kept, leaves an accusative with no construction."
+    },
+    {
+      "page": 212,
+      "pradhan": "ṣaṣṭibhadravargapogopasaṃpāditānāmiti",
+      "proposed": "ṣaṣṭibhadravargapūgopasaṃpāditānām iti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.18a line 2 (row 2, right): '...ṣaṣṭibhadravarg?ūgopasaṃpāditānām iti te-'. The vowel sign under the akṣara before go is a u-sign (ū), not o. The akṣara itself is blurred",
+        "tib": "sde bzang drug cu'i tshogs kyis bsnyen par rdzogs par byas pa rnams: tshogs = pūga ('group')",
+        "xuanzang": "謂六十賢部共集受具戒: 共集 = pūga",
+        "paramartha": "如六十賢部共集受戒",
+        "yasomitra": "y19651 pratīka 'ṣaṣṭibhadravargapūgopasaṃpāditānām iti', y19654 'teṣāṃ pūgena samūhenopasaṃpāditānām'",
+        "pradhan_fn": "none",
+        "other": "'pogo' is not a word"
+      },
+      "ms_ref": [{"side": "4.18a", "line": 2}],
+      "witnesses": {"MS": "...bhadravarga?ūgopasaṃpāditānām", "Tib": "tshogs kyis", "T1558": "共集", "T1559": "共集", "Yaś": "ṣaṣṭibhadravargapūgopasaṃpāditānām; pūgena samūhena"},
+      "rationale": "'pogo-' is a non-word. Yaśomitra's pratīka and gloss (pūgena samūhena) and the translations' 'group, assembly' guarantee pūga. This may be a slip in our transcription rather than in Pradhan."
+    },
+    {
+      "page": 212,
+      "pradhan": "durbalendriyāṇāmahorātrake'pi saṃvarasamādānena",
+      "proposed": "durbalendriyāṇām ahorātramātrake 'pi saṃvarasamādāne",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.18b line 2 (row 2): 'durbalendriyāṇām ahorātramātrake 'pi saṃvarasamādāne saṃniyojanārtham iti'. mātra and the locative -samādāne are clear (the OCR agrees: 'ahorātramātrakevi saṃvarasamādāne')",
+        "tib": "dbang po gdul dka' ba rnams nyin zhag pa'i sdom pa yang dag par blangs pa la yang dag par sbyor ba'i ched: 'in order to engage them IN (la) taking the vow for a day and night'. The locative matches samādāne. mātra is not rendered",
+        "xuanzang": "旦應授與一晝夜戒 (cf. Saṅghabhadra 且應授與一晝夜戒，非無過此): 且 'for the time being, at least' suggests '-mātrake 'pi'",
+        "paramartha": "正受優波婆娑護止於一日一夜中: 止 'only' = mātra",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "saṃ-ni-yuj ('to engage, set someone to') takes the locative of the task. The point of the alternative is that the Buddha set the weak-faculty people to the vow for 'at least a mere day and night'"
+      },
+      "ms_ref": [{"side": "4.18b", "line": 2}],
+      "witnesses": {"MS": "ahorātramātrake 'pi saṃvarasamādāne saṃniyojanārtham", "Tib": "nyin zhag pa'i sdom pa yang dag par blangs pa la yang dag par sbyor ba'i ched", "T1558": "旦應授與一晝夜戒", "T1559": "止於一日一夜中"},
+      "rationale": "The MS clearly reads 'ahorātramātrake 'pi saṃvarasamādāne'. The locative is the normal construction with saṃniyojana and is confirmed by Tibetan 'la'. 'mātrake 'pi' ('even for a mere day-and-night') gives the point of the second alternative and is echoed by Paramārtha's 止 and Xuanzang's 旦/且. Pradhan dropped mātra and normalised to the instrumental."
+    },
+    {
+      "page": 212,
+      "pradhan": "ahorātrādūrdhvamadeśanāṃ necchanti vaibhāṣikāḥ",
+      "proposed": "ahorātrād ūrdhvam adeśanān necchanti vaibhāṣikāḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.18b line 4 (row 3 right): '...ahorātrād ūrdhvam adeśanā(ṃ/n)necchanti vaibhāṣikāḥ'. The MS writes the nasal before n with anusvāra or as a cluster (not clear on the image). Either way it is a spelling of adeśanān (= adeśanāt) before necchanti, so it does not support an accusative",
+        "tib": "phyin chad po 'di su la yang ma bstan pas bye brag tu smra ba rnams ni mi 'dod do: 'because (pas) it was not taught to anyone, the Vaibhāṣikas do not accept it'. Causal",
+        "xuanzang": "曾無契經說過晝夜有別受得近住律儀，是故我宗不許斯義: causal 是故",
+        "paramartha": "此事後不曾見如來為一人說故，毘婆沙師...不敢說: causal 故",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'tad etat ... necchanti' needs 'tad etat' (the arising of the vow beyond a day and night) as the object. The non-teaching is the reason. An accusative adeśanām would make 'the non-teaching' the thing rejected, which inverts the sense"
+      },
+      "ms_ref": [{"side": "4.18b", "line": 4}],
+      "witnesses": {"MS": "adeśanā(ṃ)necchanti", "Tib": "su la yang ma bstan pas", "T1558": "曾無契經說...是故", "T1559": "不曾見如來為一人說故"},
+      "rationale": "All three translations make the Buddha's not teaching it beyond a day and night the reason for the Vaibhāṣika refusal, so the ablative adeśanāt is required. In sandhi before necchanti this is adeśanān, which the MS spells with a nasal that Pradhan took as accusative -ṃ."
+    },
+    {
+      "page": 213,
+      "pradhan": "tathāpyatyantavipanne nāśayena",
+      "proposed": "tathāpy atyantavipannenāśayena",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.18b line 9 (row 6): 'tathāpyatyantavipannenāśayena tāṃ kriyāṃ' written continuously",
+        "tib": "gtan du log par zhugs pa'i bsam pas bya ba de byed pa na: 'doing that act with a completely corrupted intention' (bsam pas = āśayena)",
+        "xuanzang": "由起畢竟壞善意樂得不律儀，非起暫時壞善意樂",
+        "paramartha": "由一向違善，故意作此惡事故得不護，不由暫時違善故意得",
+        "yasomitra": "y19680 'na kālāntaravipannam eti ... āśayena' (on the contrasting phrase)",
+        "pradhan_fn": "none",
+        "other": "Parallel 'na kālāntaravipannena' (instrumental, with āśayena understood) requires atyantavipannena āśayena"
+      },
+      "ms_ref": [{"side": "4.18b", "line": 9}],
+      "witnesses": {"MS": "atyantavipannenāśayena", "Tib": "gtan du log par zhugs pa'i bsam pas", "T1558": "畢竟壞善意樂", "T1559": "一向違善故意"},
+      "rationale": "The phrase is 'atyantavipannena āśayena' ('with a completely corrupted intention'), contrasted with 'na kālāntaravipannena'. Pradhan's division 'atyantavipanne nāśayena' produces a stray locative and a nonsensical 'nāśayena'."
+    },
+    {
+      "page": 213,
+      "pradhan": "nīcaiḥ sthitenoktānuvāditā",
+      "proposed": "nīcaiḥ sthitenoktānuvādinā",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.19a line 4 (row 4, right after the string hole): '...nīcaiḥ sthitenoktānuvādinā / upavāsaḥ samagrāṅgo...'. The final akṣara is clearly nā",
+        "tib": "dma' bar 'dug smras bzlas pa yis: 'by one sitting low, repeating what is said'. The instrumental yis covers both",
+        "xuanzang": "下座從師受，隨教說具支",
+        "paramartha": "下坐隨後說",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "grāhyaḥ takes instrumental agents parallel with sthitena and nirbhūṣeṇa. The bhāṣya paraphrase 'dātuś ca vacanam anubruvīta' describes the taker as the one who repeats"
+      },
+      "ms_ref": [{"side": "4.19a", "line": 4}],
+      "witnesses": {"MS": "sthitenoktānuvādinā", "Tib": "dma' bar 'dug smras bzlas pa yis", "T1558": "隨教說", "T1559": "隨後說"},
+      "rationale": "The kārikā lists instrumental qualifications of the person who takes the upavāsa (nīcaiḥ sthitena, uktānuvādinā, nirbhūṣeṇa). The MS reads uktānuvādinā, and the Tibetan has the instrumental. Pradhan's abstract noun '-vāditā' has no construction."
+    },
+    {
+      "page": 213,
+      "pradhan": "nityamaṣṭabhyāmupaceṣyāmīti",
+      "proposed": "nityam aṣṭamyām upavatsyāmīti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.19a line 5 (row 5 right): '...samādāno nityam aṣṭamyām upavatsyāmīti sa bhuktvāpi'. I read aṣṭamyām (mya clear) and upa-va-tsyā-mīti. The OCR misread va as ca ('upacesyāmīti'), a common confusion in this hand",
+        "tib": "not covered in the dossier alignment",
+        "xuanzang": "謂我恒於月八日等，必當受此近住律儀: 'on the eighth of the month I will always take the upavāsa vow'",
+        "paramartha": "謂我恒於第八日等時必應受優波婆娑護",
+        "yasomitra": "y19694-19697 discusses 'sa bhuktvāpi gṛhṇīyāt' only",
+        "pradhan_fn": "none",
+        "other": "aṣṭamī is the eighth lunar day of the uposatha. upa-vas, future upavatsyāmi, is the verb of upavāsa. upa-ci ('to accumulate') makes no sense here"
+      },
+      "ms_ref": [{"side": "4.19a", "line": 5}],
+      "witnesses": {"MS": "nityam aṣṭamyām upavatsyāmīti", "T1558": "我恒於月八日等，必當受此近住律儀", "T1559": "我恒於第八日等時必應受優波婆娑護"},
+      "rationale": "The resolution is 'I will always keep the fast (upavatsyāmi) on the eighth day (aṣṭamyām)', as both Chinese translations render it. The MS reads so. Pradhan's 'aṣṭabhyām upaceṣyāmi' gives a wrong case and a wrong verb. 'aṣṭabhyām' may partly be a slip in our transcription (bh/m)."
+    },
+    {
+      "page": 213,
+      "pradhan": "na svayamevāparāpekṣayā satsvapi pratyayeṣvanatikramārtham",
+      "proposed": "na svayam eva / parāpekṣayā satsv api pratyayeṣv anatikramārtham",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.19a lines 5-6: '...na sva- | yam evāparāpekṣayā satsv api pratyayeṣv anatikramārthaṃ'. The MS has long ā (evāpar-), which agrees with Pradhan's division",
+        "tib": "gzhan la ltos pas ni rkyen yod kyang mi 'da' bar bya ba'i phyir (aligned under s7661): 'so that, out of regard for another (gzhan la ltos pas = parāpekṣayā), one does not transgress even when there are occasions'",
+        "xuanzang": "此必從師，無容自受。以後若遇諸犯戒緣，由愧戒師，能不違犯: 'out of shame before the preceptor' goes with not transgressing",
+        "paramartha": "不得自受，由此觀他故，若有犯因緣，為不犯故: 由此觀他 = parāpekṣayā, the reason for non-transgression",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "With 'aparāpekṣayā' the purpose clause has nothing to motivate the non-transgression. With 'parāpekṣayā' it explains why the vow must be taken from another"
+      },
+      "ms_ref": [{"side": "4.19a", "line": 5}, {"side": "4.19a", "line": 6}],
+      "witnesses": {"MS": "svayamevāparāpekṣayā", "Tib": "gzhan la ltos pas ni rkyen yod kyang mi 'da' bar bya ba'i phyir", "T1558": "由愧戒師，能不違犯", "T1559": "由此觀他故...為不犯故"},
+      "rationale": "All three translations read 'out of regard for another (parāpekṣayā), so as not to transgress even when occasions arise', which explains why the vow is taken from someone else. The MS (and Pradhan) have evāparāpekṣayā, which can be construed ('not by oneself, without regard for another'). But that leaves the purpose phrase unmotivated. The long ā may be a scribal sandhi slip."
+    },
+    {
+      "page": 213,
+      "pradhan": "kṛtvā'nyatra sthāsyāt",
+      "proposed": "kṛtvā, anyatra glānyāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.19a line 6 (end of row 6): '...kapotakam añjaliṃ kṛtvānyatra glānyāt /'. glā is clearly legible",
+        "tib": "nad pa ni ma gtogs so: 'except a sick person'",
+        "xuanzang": "唯除有病",
+        "paramartha": "除病時",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The exception for illness to the squatting/kneeling posture is standard. 'sthāsyāt' is not a word"
+      },
+      "ms_ref": [{"side": "4.19a", "line": 6}],
+      "witnesses": {"MS": "kṛtvānyatra glānyāt", "Tib": "nad pa ni ma gtogs so", "T1558": "唯除有病", "T1559": "除病時"},
+      "rationale": "'anyatra sthāsyāt' is meaningless. The MS reads 'anyatra glānyāt' ('except in illness'), which all three translations render (nad pa ni ma gtogs, 唯除有病, 除病時)."
+    },
+    {
+      "page": 213,
+      "pradhan": "ārātriparikṣācca grahītavyo",
+      "proposed": "ā rātriparikṣayāc ca grahītavyo",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.19a line 8 ends 'ārātriparikṣayā' (the OCR's '-kṣavā' is kṣa + yā). 4.19b line 2 (first row of the side) begins 'd grahītavyo yāvat punaḥ sūryodayāt', so the MS seems to read 'ā rātriparikṣayād grahītavyo', without ca",
+        "tib": "nam nangs kyi bar du mnod par bya ba ni nyi ma shar gyi bar du'o: 'until dawn'",
+        "xuanzang": "受此律儀必須晝夜，謂至明旦日初出時",
+        "paramartha": "若受，必須盡一日夜至明旦",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.213 fn 8 'MS. ... kālaṃ' probably refers to nearby text and is not clear",
+        "other": "The bhāṣya glosses the kārikā's 'ā niśākṣayāt' ('until the end of the night'). The gloss needs -kṣayāt. '-parikṣāt' is not a word"
+      },
+      "ms_ref": [{"side": "4.19a", "line": 8}, {"side": "4.19b", "line": 2}],
+      "witnesses": {"MS": "ārātriparikṣayād grahītavyo", "Tib": "nam nangs kyi bar du", "T1558": "至明旦日初出時", "T1559": "至明旦"},
+      "rationale": "The phrase glosses the kārikā's ā niśākṣayāt, so it must be ā rātriparikṣayāt ('until the complete end of the night'), as the MS has. Pradhan's 'parikṣāt' lost the syllable ya. The ca, which fits the series '... ca ... ca', may be Pradhan's addition (the MS seems to have -kṣayād grahītavyo). This may be a transcription slip."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 211, "base": "samanvāgato 'nāvijñaptyeti", "probably": "samanvāgato nāvijñaptyeti (stray pencil mark ')"},
+    {"page": 211, "base": "bhavati' nāvijñaptyā' prāgevāvyākṛte", "probably": "bhavati nāvijñaptyā prāgevāvyākṛte (stray marks)"},
+    {"page": 211, "base": "'asaṃvarastha ityuktam", "probably": "asaṃvarastha ityuktam"},
+    {"page": 211, "base": "samanvāgato' na vijñaptyā \"yenāryapudgalena", "probably": "samanvāgato na vijñaptyā yenāryapudgalena"},
+    {"page": 212, "base": "dvīpepu", "probably": "dvīpeṣu"},
+    {"page": 212, "base": "saṃvarasyānutpatti paśyatā", "probably": "saṃvarasyānutpattiṃ paśyatā (MS 4.18b l.1-2 'anutpattiṃ paśyatā'; fn 5 'MS. nutpattiṃ' probably refers to s7617 'anutpattiḥ')"},
+    {"page": 213, "base": "na tvetadṛṣṭamiti", "probably": "na tvetaddṛṣṭamiti"}
+  ],
+  "notes": "All the MS sides for this stretch (4.17a-4.19b) are legible. Pradhan follows the MS closely, and most of his errors are misreadings of it (anāgamyasyānantaraṃ for -dhyānāntaraṃ, sthāsyāt for glānyāt, -vāditā for -vādinā, upaceṣyāmi for upavatsyāmi, dropped mātra). Two places where the MS itself is faulty (the second vijñaptaṃ on 4.17b l.3, and the anusvāra in śaraṇagamanaṃ) are corrected from Yaśomitra and the translations. The Tibetan alignment is off by one segment around s7648-s7661 (the Tib of s7649 appears under s7661, and s7648 has no Tibetan). Considered and not proposed: 'sa eva tu pāpakriyābhisaṃdhir asaṃvaraḥ / sānubandho yataḥ' (the Tibetan and Xuanzang take sānubandha with asaṃvara, but the MS daṇḍa and Yaśomitra's 'yato 'nubandhāt' allow Pradhan's division). 'kaccid' vs MS 'kaścid' at s7631/7633 (kaccid with the optative is idiomatic). The order 'ahorātraparyanto jīvitaparyantaś ca' (all translations put jīvita first, but the MS and the following 'ahorātrāṇāṃ paunaruktyena' support Pradhan). 'evaṃ caiva' at s7633 (Tib/Chinese 'if so'). It is weak but follows the MS."
+}

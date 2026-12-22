@@ -1,0 +1,90 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  169,
+  182
+ ],
+ "pages_read": [
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 178,
+   "printed_page": "一六六",
+   "note": "1",
+   "quote": "註(1) 梵文は upaceṣyāmi〔積むであろう〕となっているが、諸訳を参照して、upavatsyāmi と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 213,
+   "pradhan_line": 13,
+   "cited_ref": "梵文二一三頁一〇行 (section start)",
+   "old": "nityamaṣṭabhyāmupaceṣyāmīti",
+   "new": "nityamaṣṭabhyāmupavatsyāmīti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on 近住〔律儀〕に住するであろう (PDF p.176, printed 164) in the bhāṣya on k.4.28; evidence given as 諸訳. Our transcription has aṣṭabhyām where Pradhan prints aṣṭamyām. Verified on image p.178: 梵文は upaceṣyāmi〔積むであろう〕… upavatsyāmi と訂正して読んだ. Pradhan 213 line 13-14 (upace-/ṣyāmīti across the line break).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 176,
+   "printed_page": "一六四",
+   "note": "2",
+   "quote": "(2) 前項註(1)参照。なお梵文 -vipannam eti を -vipanneneti na と訂正して読んだ。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 213,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "kālāntaravipannena",
+   "new": "kālāntaravipannena",
+   "already": true,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the section on k.4.27 (asaṃvara taken for a time), whose text pages (printed 160-163) are missing from the PDF, so the note marker cannot be seen. The only 'vipanna' forms in the Pradhan passage are 213.4-5 'atyantavipanne nāśayena ... na kālāntaravipannena'; neither reads '-vipannam eti'. The form '-vipanneneti' looks like a Vyākhyā lemma (X-eneti), so the note may correct Wogihara's Vyākhyā, not the AKBh. Located tentatively at 213.5; our text already has -vipannena. Needs checking against the missing pages.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 181,
+   "printed_page": "一六九",
+   "note": "1",
+   "quote": "註(1) 梵文には tūryaṁ (楽器) とあるが、チベット訳には phyi ma (粉末 cūrṇa) とあり、漢訳は二本とも「散」と訳して、チベット訳を支持している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 214,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "pañcāṅgaṃ tūryaṃ",
+   "new": "pañcāṅgaṃ cūrṇaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Marker on 五支よりなる楽器 (PDF p.180, printed 168), note printed on p.181 (169). Book prints Tib as 'phyi ma' (sic, for phye ma). Translation keeps 楽器; note only reports that Tib and both Chinese versions (散) point to cūrṇa.",
+   "audit": "corrected"
+  }
+ ]
+}

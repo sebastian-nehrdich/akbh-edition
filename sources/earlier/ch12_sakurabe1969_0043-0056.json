@@ -1,0 +1,11 @@
+{"tag": "ch12_sakurabe1969", "pages": [43, 56], "pages_read": [43,44,45,46,47,48,49,50,51,52,53,54,55,56], "notes_seen": 11,
+ "items": [
+  {"jp_page": 54, "printed_page": "一〇五", "note": "text",
+   "quote": "「心と心所とは決定して共（cittacaittāḥ sahāvaśyam, 倶舎論四、二b）」なることは初期論書以来の建前であるが",
+   "target": "uncertain", "kind": "word-division",
+   "pradhan_page": 54, "pradhan_line": null, "cited_ref": "倶舎論四、二b",
+   "old": "tāvat cittaṃ caittāḥ sahāvaśyaṃ", "new": "tāvat cittacaittāḥ sahāvaśyaṃ", "already": false,
+   "evidence": ["other: quotation in the doctrinal survey, no source given"],
+   "stance": "suggests",
+   "comment": "Kārikā 2.23a quoted as a compound cittacaittāḥ against Pradhan's cittaṃ caittāḥ. Sakurabe gives no note or argument; probably a loose quotation (cf. Pradhan's own prose sūkṣmo hi cittacaittānāṃ). Recorded only because the quoted form differs from Pradhan."}
+ ]}

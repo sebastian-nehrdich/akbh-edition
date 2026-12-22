@@ -1,0 +1,432 @@
+{
+ "tag": "ch9_sakurabe1959",
+ "pages": [
+  71,
+  84
+ ],
+ "pages_read": [
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86
+ ],
+ "notes_seen": 29,
+ "items": [
+  {
+   "jp_page": 72,
+   "printed_page": "九二",
+   "note": "2",
+   "quote": "② sukhaidhita 眞諦譯「樂自在人」",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "sūktāni sukhaidhitānām",
+   "new": "sūktāni sukhaidhitānām",
+   "already": true,
+   "evidence": [
+    "other: book quotes the form sukhaidhita",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note ② (anchor on p.91 = PDF 71, note text printed on p.92) quotes sukhaidhita; Pradhan's print has sukhaiṣitānām (473.6); our transcription already reads sukhaidhitānām.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 72,
+   "printed_page": "九二",
+   "note": "text",
+   "quote": "凡そ天授が行くと言われる場合、行くという行爲 gamana は行く者なる天授に觀待する如く",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "gatirbhāvo gantāraṃ",
+   "new": "gamanaṃ bhāvo gantāraṃ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Sanskrit gloss gamana in the translation where Pradhan has gatir (473.15). Probably a gloss (the book predates Pradhan and works from Tib/Y.), not a claimed reading.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "九四",
+   "note": "text",
+   "quote": "その〔の相續の體なる燈〕が〔一の場所において滅し〕他の場所において生ずる時、「〔燈は〕これこれの場所に行く」と言われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "deśāntareṣūtpadyamānastaṃ deśaṃ",
+   "new": "deśāntareṣūtpadyamānastaṃ taṃ deśaṃ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「これこれの場所」 implies distributive taṃ taṃ deśaṃ; Pradhan fn 2 Ms. °mānas tan taṃ deśaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "九四",
+   "note": "text",
+   "quote": "異なる境において生ずる時「〔識は〕これこれの境を識る」と言われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "dyamānaṃ taṃ",
+   "new": "dyamānaṃ taṃ taṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「これこれの境」 = taṃ taṃ viṣayaṃ, Pradhan fn 3 Y. taṃ taṃ. Our transcription has footnote digit '3' after taṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "九四",
+   "note": "text",
+   "quote": "恰も「色有り、生ず、住す、」という場合に、有者は有と、〔生者は生と、住者は住と〕境を別にするのではない様に; 註② ここの「有 bhāva」「有者 bhavitṛ」は…bhavati という動詞に對する bhāva, bhavitṛ であつて、「生ずる janati」に對する「生 jāti」「生者 janitṛ」、「住する tiṣṭhati」に對する「住 sthiti」「住者 sthātṛ」の關係に等しい。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "yathā cābhijāyate tiṣṭhati rūpam",
+   "new": "yathā ca bhavati jāyate tiṣṭhati rūpam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation 「色有り、生ず、住す」 and note ② (bhāva/bhavitṛ from bhavati, jāti from 'janati', sthiti from tiṣṭhati) presuppose bhavati jāyate tiṣṭhati; Pradhan 474.6 cābhijāyate, fn 4: Y. seems to be yathā vā bhavati jāyate tiṣṭhati rūpam. The book does not say ca or vā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 75,
+   "printed_page": "九五",
+   "note": "text",
+   "quote": "〔相續よりすれば〕より多い、〔功能よりすれば〕より明かな、又、〔かの生ぜらるべき心に對しては〕より近い心のみが生ずるのである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "bahutaramāsannataraṃ vā",
+   "new": "bahutaraṃ paṭutaram āsannataraṃ vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation adds 'より明かな' = paṭutaram; Pradhan fn 11: Y. seems to add paṭutaram.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 75,
+   "printed_page": "九五",
+   "note": "text",
+   "quote": "(2)凡そ或るものが生ずる時は、そのものがそれより生ずべき所のかのものより生ずるのであつたから、諸心の次第も亦決定する。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "yato nūtpattavyaṃ",
+   "new": "yato hy utpattavyaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "doubts",
+   "comment": "REMOVED: Pradhan's yato nūtpattavyaṃ = yato nu utpattavyaṃ (nu particle, no negation; Ms. notpattavyaṃ would be the negated form). The translation 'そのものがそれより生ずべき所' agrees with Pradhan, so no different reading is implied.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "九六",
+   "note": "1",
+   "quote": "① mjug thogs kyi rgyu 陳那の心髓燈所引の文中では de ma thag paḥi rgyu (等無間の因) となつている。anantara-hetu ならば、「直前の因」という意味でそのまま理解できると思う。samanantara-hetu ならば、samanantara-pratyaya (等無間緣) と同じ意味に用いられたのであろうか。それならば、それでも理解できる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "nirantarakāraṇajñāne",
+   "new": "anantarahetujñāne",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "doubts",
+   "comment": "Book discusses whether the original was anantara-hetu or samanantara-hetu (from Tib); Pradhan reads nirantarakāraṇa-. Not a firm emendation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 78,
+   "printed_page": "九八",
+   "note": "text",
+   "quote": "或いは又〔意がある場所に移れば、我はその場所において〕壊滅する、〔したがつて、我の常住性が無くなる、〕という過失に堕する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "saṃcāraprasaṅgo virāgasya vā",
+   "new": "saṃcāraprasaṅgo vināśasya vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 壊滅 = vināśa; Pradhan fn 3: Y. vināśasya (Pradhan virāgasya).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 78,
+   "printed_page": "九八",
+   "note": "text",
+   "quote": "3 若し〔人あつて〕「覺の差別に觀待するが故に〔識の生ずるについて差別がある〕」というならば、「如何にして覺の差別ありや」と、彼は更に難ぜられる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "sa eva paricodyate",
+   "new": "sa evopari codyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "'更に難ぜられる' matches Y. evoparicodyate (Pradhan fn 6) rather than paricodyate; weak evidence.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 79,
+   "printed_page": "九九",
+   "note": "text",
+   "quote": "4 若し〔人あつて〕、「我がある時にそれら〔心と行と〕はあり得るのだ」と〔考える〕ならば、〔それは單なる〕言葉のみであつて",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "tayoḥ saṃyoga iti cet",
+   "new": "tayoḥ saṃbhava iti cet",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "'あり得る' = saṃbhava; Pradhan fn 13: Y. saṃbhava; Pradhan reads saṃyoga.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 80,
+   "printed_page": "一〇〇",
+   "note": "text",
+   "quote": "〔これら二つは〕對碍性と別異性とを〔もたねばならぬ譯であるが、これらには、その二つの性質は認められない、〕という過失があるからである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "pratighātiyutadoṣāt",
+   "new": "pratighātitvayutatvadoṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Abstract nouns 對碍性 (pratighātitva) and 別異性 (yutatva) match Y. °yutattva (Pradhan 475.11 fn 14); our transcription follows Pradhan pratighātiyuta-. Quote corrected from the image (對碍性, not 對礙性/對得性).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 81,
+   "printed_page": "一〇一",
+   "note": "3",
+   "quote": "③ yo'sya nyāyo so'stu bhāvanāyāḥ 西藏譯では ḥdiḥi tshul gaṅ yin pa de bsgos pa yin na… となつているから nyāya が naya であつたのであろう。もつとも nyāya と naya とはここに用いられている様な場合では、殆ど同様な意味をもつている。兩漢譯は共に「道理」と譯す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "yo'sya nyāyaḥ so'stu",
+   "new": "yo'sya nayaḥ so'stu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Book infers from Tib tshul that the Tibetans' Sanskrit read naya (「であつたのであろう」), but says the meaning is nearly the same; it does not change its translation (道理). Pradhan 475.17 nyāyaḥ.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 83,
+   "printed_page": "一〇三",
+   "note": "2",
+   "quote": "② 明瞭義に引く本文では「我執の因」になつている。 (text: 乃至「これは憶念の因たる所のそのものにこそ屬する」)",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "ya evāsya hetustasyaivāyam",
+   "new": "ya eva smṛter hetustasyaivāyam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Book translates 'cause of memory' (following Tib/the earlier passage p.473 'yo hy eva hetuḥ smṛteḥ') and notes that the Vyākhyā lemma has 'cause of ahaṃkāra'; Pradhan's asya (= ahaṃkāra) agrees with the Vyākhyā. 'new' reconstructs the book's translated reading.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 84,
+   "printed_page": "一〇四",
+   "note": "text",
+   "quote": "（立者）先に我執によつて薫習された自らの相續を境とする無明を具する心である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "sāvadyaṃ cittam",
+   "new": "sāvidyaṃ cittam",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "suggests",
+   "comment": "Translation '無明を具する' = sāvidyam; Pradhan prints sāvadyaṃ but fn 1: Ms. looks like savidyaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 84,
+   "printed_page": "一〇四",
+   "note": "text",
+   "quote": "（立者）作者といい、受用者という語の義は如何。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "karteti ka eṣa vāhyārthaḥ",
+   "new": "kartā bhokteti ka eṣa vākyārthaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「作者といい、受用者という語の義は如何」 implies kartā bhokteti ... vākyārthaḥ for Pradhan 476.16-17 karteti ka eṣa vāhyārthaḥ (fn 2: letter after e unclear; fn 3: Ms. looks like vāhyārthaḥ). Exact Sanskrit not given by the book.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 84,
+   "printed_page": "一〇四",
+   "note": "text",
+   "quote": "例えば天授が浴すること、食すること、行くことにおいて〔自在ある〕如きである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "snānāsanagamanādau",
+   "new": "snānāśanagamanādau",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 食する = aśana (eating) against Pradhan āsana (sitting).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "九六",
+   "note": "text",
+   "quote": "〔これらの心は有爲法にして〕住異を相とする故に、又、かの〔有爲の相たる〕變異性は、他の修習の果〔たる他の心〕の生ずることに對して隨順するが故に",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 474,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "saṃskṛtalakṣaṇatvāt 13 tasya",
+   "new": "lakṣaṇatvāt 13 tasya",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Here (unlike 474.9, rendered 「住が變異することは、有爲の相であるから」) the book renders 「住異を相とする故に」 and supplies 有爲法 in brackets, i.e. it follows Y. sthityanyathātvalakṣaṇatvāt (Pradhan fn 13) against Pradhan sthityanyathātvasya saṃskṛtalakṣaṇatvāt. Full new: sthityanyathātvalakṣaṇatvāt tasya. old/new keep our footnote digit 13 to be unique on the page.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 82,
+   "printed_page": "一〇二",
+   "note": "text",
+   "quote": "2（敵者）われといわれるのは又何であるか。（立者）この我執の境なるものである。（敵者）この我執の境とは何であるか。（立者）境は蘊である。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 476,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "yadviṣayo'yamahaṃkāraḥ / skandhaviṣayaḥ",
+   "new": "yadviṣayo'yamahaṃkāraḥ / kiṃviṣayaḥ / skandhaviṣayaḥ",
+   "already": false,
+   "evidence": [
+    "other: translation (probably Tib)"
+   ],
+   "stance": "suggests",
+   "comment": "The book splits Pradhan's single question ko'sāv ahaṃ nāma yadviṣayo'yam ahaṃkāraḥ into question + answer and has an additional question 「この我執の境とは何であるか」 before skandhaviṣayaḥ. The Sanskrit wording of the extra question is not given; 'kiṃviṣayaḥ' is a placeholder.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 82,
+   "printed_page": "一〇二",
+   "note": "text",
+   "quote": "我を利益する身において、また、我を假説する。たとえば、「わがこの臣こそわれである、」という場合の如きである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "ya evāyaṃ sa evāhaṃ sa evāyaṃ me bhṛtya iti",
+   "new": "ya evāyaṃ me bhṛtyaḥ sa evāham iti",
+   "already": false,
+   "evidence": [
+    "other: translation (probably Tib)"
+   ],
+   "stance": "doubts",
+   "comment": "Translation renders a single statement 'this servant of mine is I', not Pradhan's repetitive ya evāyaṃ sa evāhaṃ sa evāyaṃ me bhṛtya (Devanagari print ya evārthaṃ...). The book gives no Sanskrit; 'new' is a reconstruction of the sense.",
+   "audit": "added"
+  }
+ ]
+}

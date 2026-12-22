@@ -1,0 +1,15 @@
+{"tag": "ch12_genten", "pages": [379, 392], "pages_read": [379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394], "notes_seen": 3,
+ "items": [
+  {"jp_page": 385, "printed_page": "三八三", "note": "1",
+   "quote": "チベット訳は「ということは、〔無為が〕因でないと説かれているのである」と解される。原文の原写本には、paryāyeṇā hetur とあり、校訂者はそれを称友疏によって paryāyeṇa hetur と修正した。もしそれを paryāyeṇāhetur と読むならチベット訳と一致する。意味はどちらでも通じ得るが、あとの文章との続き具合からいって、やはりチベット訳の方が少し不自然である。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 91, "pradhan_line": 14, "cited_ref": "",
+   "old": "uktaṃ tu paryāyeṇa hetur", "new": "uktaṃ tu paryāyeṇāhetur", "already": false,
+   "evidence": ["MS", "Tib"], "stance": "doubts",
+   "comment": "Note marker (1) is in the translation on PDF p. 380 (printed 376); the note itself is printed on PDF p. 385. MS reads paryāyeṇā hetur (Pradhan fn. 8), which Pradhan corrected to paryāyeṇa hetur following Yaśomitra. The book says that reading paryāyeṇāhetur (= MS divided differently) would agree with the Tibetan ('it is said to be a non-cause'), but it concludes that the Tibetan reading fits the following argument slightly less well. So it keeps Pradhan's text and only discusses the alternative. Benchmark use: an alternative that was considered, not an adopted emendation."},
+  {"jp_page": 391, "printed_page": "三八九", "note": "1",
+   "quote": "旧訳は「次に」以下を欠く。新訳は「取果与果其義云何、能為彼種故名取果、正与彼力故名与果」とある。新訳の文のようでなければ完全でないように見える。旧訳が全くこれを欠いているところから見て、或いはこの文節はあとから挿入されたのかも知れない。そうだとして考えると、挿入の場所がやや適当でないように思われる。",
+   "target": "uncertain", "kind": "insert", "pradhan_page": 97, "pradhan_line": 6, "cited_ref": "",
+   "old": "kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati/ tasya bījabhāvopagamāt", "new": null, "already": false,
+   "evidence": ["Xuanzang", "Paramārtha"], "stance": "doubts",
+   "comment": "The note continues on PDF p. 394 (printed 390), read only to complete it. The book says the sentence 'kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati / tasya bījabhāvopagamāt' looks incomplete without the matching explanation of giving a fruit (dāna) that Xuanzang has. Paramārtha omits the whole sentence, so it may be a later insertion in a slightly odd place. The book proposes no Sanskrit wording, so new is null. Pradhan fn. 2 says Yaśomitra reads ...gamanāt and notes that some manuscripts lack this passage."}
+ ]}

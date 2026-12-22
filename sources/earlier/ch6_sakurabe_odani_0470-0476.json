@@ -1,0 +1,236 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  470,
+  476
+ ],
+ "pages_read": [
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  473,
+  474,
+  475,
+  476
+ ],
+ "notes_seen": 31,
+ "items": [
+  {
+   "jp_page": 470,
+   "printed_page": "450",
+   "note": "1",
+   "quote": "śaiksayāśaiksesu は śaiksāśaiksesu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 386,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "śaikṣāyāśaikṣeṣu ca",
+   "new": "śaikṣāśaikṣeṣu ca",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note to the 世親釈 section on AKBh 386-387 (marker on an earlier page). Pradhan's print reads शैक्षाशैक्ष्येषु; our transcription has śaikṣāyāśaikṣeṣu."
+  },
+  {
+   "jp_page": 470,
+   "printed_page": "450",
+   "note": "2",
+   "quote": "api śabdāc は api-śabdāc に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 386,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "apiśabdācchīladharmāvetyaprasādau",
+   "new": "apiśabdācchīladharmāvetyaprasādau",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "The book's base text separated api śabdāc; it joins it as a compound. Our transcription already reads apiśabdāc as one word."
+  },
+  {
+   "jp_page": 470,
+   "printed_page": "450",
+   "note": "3",
+   "quote": "upasthāpaka は AKVy により upasthāyaka に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 387,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "vaidyabhaiṣajyopasthāpakabhūtatvāt",
+   "new": "vaidyabhaiṣajyopasthāyakabhūtatvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 470,
+   "printed_page": "450",
+   "note": "4",
+   "quote": "ity ucyate は西蔵訳により ity ante に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 387,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "śīlaprasāda ityucyate caturtha",
+   "new": "śīlaprasāda ityante caturtha",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 後に第四〔の戒証浄〕が説かれる."
+  },
+  {
+   "jp_page": 475,
+   "printed_page": "455",
+   "note": "2",
+   "quote": "samyak は平川索引により samyag に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 387,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "kasmācchaikṣasya samyak vimuktiḥ",
+   "new": "kasmācchaikṣasya samyagvimuktiḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note printed on PDF p.475 (printed 455), notes to the 世親釈 section AKBh 387,14ff."
+  },
+  {
+   "jp_page": 475,
+   "printed_page": "455",
+   "note": "3",
+   "quote": "sāngaḥ は sāngam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 388,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "sāṅgaḥ; saivā",
+   "new": "sāṅgam; saivā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 76c (book: 支はそれである)."
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "456",
+   "note": "4",
+   "quote": "saivāsamskrta 西蔵訳、両漢訳により saivasamskrta に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 388,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "saivāsaṃskṛtā vimuktiraśaikṣāṅgayuktā",
+   "new": "saiva saṃskṛtā vimuktiraśaikṣāṅgayuktā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation: その有為なる解脱が無学の支と説かれた."
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "456",
+   "note": "5",
+   "quote": "cf. 75cd. -angayukta は西蔵訳、両漢訳により -angam ukta に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 388,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "vimuktiraśaikṣāṅgayuktā",
+   "new": "vimuktiraśaikṣāṅgamuktā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's printed Devanagari already reads अशैक्षाङ्गमुक्ता; our transcription has aṅgayuktā."
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "456",
+   "note": "7",
+   "quote": "bhiksavo は bhikso に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 388,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "iha bhikṣavo rāgāc",
+   "new": "iha bhikṣo rāgāc",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Sūtra quotation addressed to Vyāghrabodhyāyanas (vocative)."
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "456",
+   "note": "9",
+   "quote": "vimuktiḥ は samyagvimuktiḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 388,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "uktā vimuktiḥ / samyag",
+   "new": "uktā samyagvimuktiḥ / samyag",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 〔以上で〕正解脱を説きおわった."
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "456",
+   "note": "10",
+   "quote": "samyagdrstiḥ | vyatiriktam は samyagdrstivyatiriktam に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 388,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "samyagdṛṣṭiḥ / vyatiriktaṃ",
+   "new": "samyagdṛṣṭivyatiriktaṃ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 正見と異なる正智とは何か. Pradhan's print here reads सम्यग्दृष्टेव्यतिरिक्तं; our transcription splits it."
+  }
+ ],
+ "remarks": "Skipped as AKVy (称友疏) notes: p470 n5-7 (n6 Wogihara bracketed passage, n7 abhisamayato->abhisamayan in AKVy), p471 n8-15 (n10 'AKBh yathā tu, AKVy yathā ca' and n13 'AKBh citta-prasāda-kṛtas ca, AKVy -kṛtaḥ' are mere comparisons), p476 n11-16 (aṣṭābhir, dhātvarthaikatvāt, vīrya-vimukti-, cittam supplied in AKVy). Pages 472-474 contain text only, no notes."
+}

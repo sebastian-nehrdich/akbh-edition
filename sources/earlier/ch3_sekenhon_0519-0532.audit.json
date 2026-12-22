@@ -1,0 +1,46 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  519,
+  532
+ ],
+ "pages_read": [
+  519,
+  520,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  530,
+  531,
+  532
+ ],
+ "notes_seen": 33,
+ "items": [
+  {
+   "jp_page": 519,
+   "printed_page": "五一七",
+   "note": "5",
+   "quote": "「縁の房」を玄奘は「多縷」と譯し、眞諦は「縷和合」と譯してゐる。…西藏譯においては、次に「を見る」が挿入されてゐるが、これは稱友の引用する梵文にも、その西藏譯にもない。稱友によれば、その次の「合しても（saṃghāte, saṃhate）」が「認めても（gṛhyamāṇe）」の意味であるから、「を見る」があると重複することになり、従つてこれはない方がよいと思はれる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 189,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "daśāmātrasaṃyoge",
+   "new": "daśāmātrasaṃghāte",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Kept as uncertain. Notes 2-33 on pp.519-522 annotate the book's translation of Yaśomitra's Vyākhyā; note 5 concerns the bhāṣya lemma daśāmātra-saṃyoge as quoted by Yaśomitra (saṃghāte, saṃhate) and argues the Tibetan bhāṣya's extra 'を見る' (bracketed 〔を見る〕 in the bhāṣya translation, PDF p.503) should be dropped; Pradhan already lacks it. The only possible AKBh difference is Yaśomitra's saṃghāte for Pradhan's saṃyoge (Pradhan fn 4: Y. ...saṃghāte); the book does not explicitly adopt it for the bhāṣya. Audit: all other notes on pp.519-522 (10, 12, 13, 15, 18, 19, 21, 22, 23, 24, 29, 31, 33) correct Wogihara's Vyākhyā text (梵文テキスト) after La Vallée Poussin's Vyākhyā edition and Tib.; they are confirmed as Vyākhyā by the errata table (Wogihara pp.340-343, e.g. 340.9 gaṇḍa->kāṇḍa = 五一八頁註10, 343.26 catuḥṣaṣṭir = 五二〇頁註31) and are excluded per brief. Pp.523-532 are the 梵文正誤訂正表, an errata list for Wogihara's Vyākhyā edition pp.~291-343: all excluded.",
+   "audit": "kept"
+  }
+ ]
+}

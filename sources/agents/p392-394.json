@@ -1,0 +1,188 @@
+{
+  "chunk": "p392-394",
+  "proposals": [
+    {
+      "page": 393,
+      "pradhan": "dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ",
+      "proposed": "dharmānvayajñānamārgasaṃvṛtijñānebhyaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.2a line 12 (left): 'dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ', i.e. the MS has the same visarga-like mark after mārga; Pradhan follows it.",
+        "tib": "chos shes pa dang rjes su shes pa dang lam shes pa dang / kun rdzob shes pa rnams las so: one list of four, all in the ablative (las); no separate nominative 'path'.",
+        "xuanzang": "kārikā 法類道世俗，有成他心智: the four (dharma, anvaya, mārga, saṃvṛti) as one series.",
+        "paramartha": "謂法、類、道、世俗智: one list.",
+        "yasomitra": "y32143 caturbhya eva dharmajñānādibhyaḥ; y32226/y32249 the same four as a dvandva: dharmānvayamārgasaṃvṛtijñāna-.",
+        "pradhan_fn": "none",
+        "other": "Same list later in the bhāṣya (p. 394): dharmānvayamārgasaṃvṛtijñānānām, one compound. A nominative mārgaḥ cannot be construed in a sentence glossing caturbhyaḥ."
+      },
+      "ms_ref": [{"side": "7.2a", "line": 12}],
+      "witnesses": {"MS": "dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ", "Tib": "chos shes pa dang rjes su shes pa dang lam shes pa dang kun rdzob shes pa rnams las", "T1559": "謂法、類、道、世俗智", "Yaś": "dharmānvayamārgasaṃvṛtijñāna- (y32226, y32249)"},
+      "rationale": "The sentence glosses caturbhyaḥ jñānebhyaḥ and has to name the four knowledges in one ablative dvandva. Pradhan's 'mārgaḥ' (from the MS) breaks the compound and leaves a nominative that cannot be construed. All translations and Yaśomitra have one list of four."
+    },
+    {
+      "page": 393,
+      "pradhan": "kenottaradhyānabhūmikamindriyātikrāntaṃ",
+      "proposed": "kenottaradhyānabhūmikam / indriyātikrāntaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.2b lines 1-2: line 1 is a short row under the string hole ('…nottaradhyānabhūmike…'), line 2 starts '…[k]aṃ cindriyātikrāntaṃ na jānāti śraddhādhimukta…'; the end of bhūmikam is unclear, and there is no daṇḍa before indriya-. A missing daṇḍa in the MS does not decide the construal.",
+        "tib": "sa 'das pa mi shes pa ni bsam gtan 'og ma'i sa pas bsam gtan gong ma'i sa pa mi shes pa'o / dbang po 'das pa mi shes pa ni dad pas mos pa …: the sentence on the stages ends after 'upper dhyāna stage'; 'indriya-surpassed' opens the next explanation.",
+        "xuanzang": "地謂下地智不知上地心。根謂信解時解脫根智不知見至不時解脫心。: two separate items.",
+        "paramartha": "若過地心…不能知上地定心。若過根，軟根不能知上…: separate.",
+        "yasomitra": "y32149-32151 glosses the indriya item separately (śraddhādhimuktasamayavimuktamārgeṇeti …).",
+        "pradhan_fn": "fn 3: Ms. looks like °bhūmikaṃ indriyātikrāntaṃ.",
+        "other": "Same pattern as the next two items, which Pradhan himself punctuates as 'pudgalotkrāntaṃ na jānāti / [explanation]' and 'naṣṭājātaṃ na jānāti / [explanation]'."
+      },
+      "ms_ref": [{"side": "7.2b", "line": 1}, {"side": "7.2b", "line": 2}],
+      "witnesses": {"MS": "…bhūmike / [k]aṃ cindriyātikrāntaṃ na jānāti (no daṇḍa)", "Tib": "… gong ma'i sa pa mi shes pa'o / dbang po 'das pa mi shes pa ni …", "T1558": "地謂下地智不知上地心。根謂…", "T1559": "若過地心…。若過根…"},
+      "rationale": "Without a daṇḍa after -bhūmikam, Pradhan's text joins the explanation of bhūmyatikrānta to the next item and reads 'does not know the upper-stage [mind] that has surpassed the faculties'. The structure (headword + na jānāti, then the explanation), the Tibetan, both Chinese versions and Yaśomitra all keep the stage item and the faculty item apart. So the daṇḍa belongs after -bhūmikam, and 'indriyātikrāntaṃ na jānāti' heads the explanation that follows."
+    },
+    {
+      "page": 393,
+      "pradhan": "śraddhādhimuktasamayamuktamārgeṇa",
+      "proposed": "śraddhādhimuktasamayavimuktamārgeṇa",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.2b line 2: '…dhimuktasamayamuktamārgeṇa' (no vi); the counterpart in the same line reads '…samayavimuktamārge'. Pradhan follows the MS.",
+        "tib": "dad pas mos pa dang dus kyis rnam par grol ba'i lam: rnam par grol ba = vimukta.",
+        "xuanzang": "信解時解脫根智: 時解脫.",
+        "paramartha": "信樂得人及時解脫人道: 時解脫.",
+        "yasomitra": "y32149 pratīka: śraddhādhimuktasamayavimuktamārgeṇeti; y32151 samayavimuktamārgeṇāsamayavimuktamārgaṃ.",
+        "pradhan_fn": "none",
+        "other": "The technical term is samayavimukta (the opposite of asamayavimukta, which follows here). 'samayamukta' is a haplography of -vi-."
+      },
+      "ms_ref": [{"side": "7.2b", "line": 2}],
+      "witnesses": {"MS": "śraddhādhimuktasamayamuktamārgeṇa", "Tib": "dus kyis rnam par grol ba'i lam", "T1558": "時解脫", "T1559": "時解脫", "Yaś": "śraddhādhimuktasamayavimuktamārgeṇeti (y32149)"},
+      "rationale": "The standard term, and the counterpart of the asamayavimukta that follows in the same sentence, is samayavimukta. Yaśomitra's pratīka quotes the bhāṣya with -vimukta-, and Tibetan rnam par grol ba confirms it. The MS reading is a haplography."
+    },
+    {
+      "page": 393,
+      "pradhan": "kāmadhāturdhvadhātupratikṣālambanatvāttayoḥ",
+      "proposed": "kāmadhātūrdhvadhātupratipakṣālambanatvāt tayoḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.2b line 5 (right): 'kāmadhātūrdhvadhātupratipakṣālamba[na]' (pratipakṣa clearly written).",
+        "tib": "'dod pa'i khams dang khams gong ma'i gnyen po la dmigs pa'i phyir: gnyen po = pratipakṣa.",
+        "xuanzang": "以欲上界全分對治為所緣故: 對治.",
+        "paramartha": "以欲界上界對治為境界故: 對治.",
+        "yasomitra": "y32155: kāmadhātūrdhvadhātupratipakṣālaṃbanatvāt tayor iti.",
+        "pradhan_fn": "none",
+        "other": "'pratikṣā' is not a word here. -dhāturdhva- for -dhātūrdhva- may be only an OCR slip of our transcription."
+      },
+      "ms_ref": [{"side": "7.2b", "line": 5}],
+      "witnesses": {"MS": "kāmadhātūrdhvadhātupratipakṣālambana-", "Tib": "khams gong ma'i gnyen po la dmigs pa'i phyir", "T1558": "全分對治為所緣", "T1559": "對治為境界", "Yaś": "kāmadhātūrdhvadhātupratipakṣālaṃbanatvāt tayor (y32155)"},
+      "rationale": "'pratikṣā' is a non-word that has lost the akṣara pa. The MS, Yaśomitra's pratīka and all translations have pratipakṣa: the two knowledges take as object the counteragents of Kāma and the upper realms."
+    },
+    {
+      "page": 393,
+      "pradhan": "yāvacca sa tatra",
+      "proposed": "yāvac ca sa tatra prayogam ārabhate tāvad ayaṃ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.2b line 10: '…sādhyatvāt / yāvac ca sa tatra prayogam ārabhate tāvad ayaṃ ṣoḍaśaṃ cittam anuprāpto bhavatīty antarā na jā[nāti]' (the OCR's 'nārabhate … bodhiśabdaḥ iti tu' is noise; on the image the words are 'prayogam ārabhate tāvad ayaṃ ṣoḍaśaṃ').",
+        "tib": "de ji srid kyis sbyor ba rtsom pa de srid kyis des sems bcu drug rjes su 'thob par 'gyur bas bar du ni mi shes so: ji srid … sbyor ba rtsom pa = yāvat … prayogam ārabhate, de srid kyis = tāvat.",
+        "xuanzang": "若為更知類分心故，別修加行至加行滿，彼已度至第十六心: the preparation takes so long that the sixteenth moment has been reached.",
+        "paramartha": "not rendered in this detail.",
+        "yasomitra": "y32166-32168: ato yāvat sa tatra prayogam ārabhate. tāvad ayaṃ ṣoḍaśaṃ cittam anuprāpto bhavatīti. aṃtarā na jānāti.",
+        "pradhan_fn": "none",
+        "other": "Without the words 'yāvac ca sa tatra' has no verb and no correlative of yāvat. The gap falls exactly at Pradhan's page break 393/394, so it may be a line lost in our transcription rather than in Pradhan's print; check the print."
+      },
+      "ms_ref": [{"side": "7.2b", "line": 10}],
+      "witnesses": {"MS": "yāvac ca sa tatra prayogam ārabhate tāvad ayaṃ ṣoḍaśaṃ cittam", "Tib": "ji srid kyis sbyor ba rtsom pa de srid kyis", "T1558": "別修加行至加行滿，彼已度至第十六心", "Yaś": "yāvat sa tatra prayogam ārabhate. tāvad ayaṃ ṣoḍaśaṃ cittam (y32166-7)"},
+      "rationale": "'yāvac ca sa tatra' needs a verb and a correlative tāvat. The MS, Yaśomitra's pratīka and the Tibetan all have 'prayogam ārabhate tāvad ayaṃ': while he undertakes the preparation, the other has reached the sixteenth moment. MS and Yaśomitra also read ṣoḍaśaṃ cittam (Pradhan ṣoḍaśacittam), which is the more natural ordinal construction."
+    },
+    {
+      "page": 394,
+      "pradhan": "āloko'bhisamayamidamucyate",
+      "proposed": "āloko 'bhisamaya idam ucyate",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 7.3a line 5 (left): '…prajñā āloko 'bhisamayam idam ucyate kṣayajñānam'. The MS has the -m, which Pradhan follows.",
+        "tib": "… snang ba dang mngon par rtogs pa gang yin pa 'di ni zad pa shes pa zhes bya'o: one list of nominatives.",
+        "xuanzang": "智、見、明、覺、解、慧、光、觀，是名盡智: list.",
+        "paramartha": "知見明覺慧解先正對觀，是名盡智",
+        "yasomitra": "y32194 quotes the series jñānaṃ darśanaṃ vidyā buddhir bodhir; abhisamaya not quoted.",
+        "pradhan_fn": "none",
+        "other": "abhisamaya is masculine; in a list of nominatives (… prajñā ālokaḥ abhisamayaḥ) followed by idam, the sandhi is abhisamaya idam. The MS -m is a hiatus-filling consonant or a slip."
+      },
+      "ms_ref": [{"side": "7.3a", "line": 5}],
+      "witnesses": {"MS": "ālokobhisamayam idam ucyate", "Tib": "snang ba dang mngon par rtogs pa gang yin pa 'di ni", "T1558": "光、觀，是名盡智"},
+      "rationale": "The words are a series of nominatives in apposition to yat; 'abhisamayam' reads as an accusative (or a neuter that the word does not have). The correct form is abhisamayaḥ → abhisamaya idam. This is only possible because the -m may be a manuscript hiatus-bridge that an editor could keep as an orthographic feature."
+    },
+    {
+      "page": 394,
+      "pradhan": "atastadviśeṣeṇa tayorviśeṣaḥ/ śāstre jñāpita' iti kāśmīrāḥ/",
+      "proposed": "atas tadviśeṣeṇa tayor viśeṣaḥ śāstre jñāpita iti kāśmīrāḥ /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.3a line 9: '…atas tadviśeṣeṇa tayor viśeṣaḥ | śāstre jñāpita iti kāśmīrāḥ'. The MS has a stroke after viśeṣaḥ, but MS daṇḍas are pauses, not syntax.",
+        "tib": "de'i phyir de'i bye brag gis de gnyis kyi bye brag bstan to zhes zer ro: one sentence, with bstan (jñāpita) as the predicate of bye brag (viśeṣaḥ).",
+        "xuanzang": "由此後得二智別故，表前觀中二智差別: one sentence, 表 = jñāpita.",
+        "paramartha": "由後智有差別故，立盡無生智有差別，罽賓國阿毘達磨師說如此: one sentence.",
+        "yasomitra": "y32178: … evaṃrūpeṇa tayor anāsravayoḥ kṣayānutpādajñānayor viśeṣaḥ śāstre jñāpito darśitaḥ: viśeṣaḥ is the subject of jñāpitaḥ.",
+        "pradhan_fn": "none",
+        "other": "With the daṇḍa, 'śāstre jñāpita iti' has no subject, and the masculine jñāpitaḥ can only agree with viśeṣaḥ."
+      },
+      "ms_ref": [{"side": "7.3a", "line": 9}],
+      "witnesses": {"MS": "tayor viśeṣaḥ | śāstre jñāpita iti kāśmīrāḥ", "Tib": "de gnyis kyi bye brag bstan to zhes zer ro", "T1558": "表前觀中二智差別", "Yaś": "tayor … viśeṣaḥ śāstre jñāpito (y32178)"},
+      "rationale": "viśeṣaḥ is the subject of jñāpitaḥ: the difference between the two knowledges is shown in the śāstra by the difference of the subsequent (pṛṣṭhalabdha) knowledges. Pradhan's daṇḍa leaves 'śāstre jñāpita iti' without a subject. Yaśomitra's paraphrase and all translations read one sentence."
+    },
+    {
+      "page": 394,
+      "pradhan": "yāvat jñānaṃ' darśanamapi",
+      "proposed": "yat tāvaj jñānaṃ darśanam api",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.3a line 10 (right): '…ata evoktaṃ yāvat jñānaṃ darśanam api tad iti'. The MS has yāvat, which Pradhan prints.",
+        "tib": "de nyid kyi phyir re zhig shes pa gang yin pa de ni mthong ba yang yin no: re zhig = tāvat, gang yin pa … de = yat … tat.",
+        "xuanzang": "由此本論亦作是言。且諸智亦是見: 且 = tāvat.",
+        "paramartha": "若法是智，即此法是見: 若 … 即此 = yat … tat.",
+        "yasomitra": "y32208-9: uktaṃ śāstre yat tāvaj jñānaṃ. darśanam api tat. y32210 continues the quotation: syāt tu darśanaṃ na jñānam aṣṭāv ābhisamayāntikāḥ kṣāntayaḥ.",
+        "pradhan_fn": "fn 3: Y. yat tāvaj°.",
+        "other": "yāvat … tat does not construe; the quotation needs the relative yat answered by tat, with tāvat 'to begin with' (the śāstra goes on 'but there is darśana that is not jñāna')."
+      },
+      "ms_ref": [{"side": "7.3a", "line": 10}],
+      "witnesses": {"MS": "yāvat jñānaṃ darśanam api tad iti", "Tib": "re zhig shes pa gang yin pa de ni mthong ba yang yin no", "T1558": "且諸智亦是見", "T1559": "若法是智，即此法是見", "Yaś": "yat tāvaj jñānaṃ. darśanam api tat (y32208-9)"},
+      "rationale": "The quoted śāstra sentence is a relative clause, yat … tat: whatever is knowledge is also seeing. Yaśomitra quotes it as 'yat tāvaj jñānaṃ darśanam api tat', and the Tibetan (re zhig … gang … de) and Xuanzang (且) render exactly that. The MS 'yāvat' is a metathesis of yat tāv(at)."
+    },
+    {
+      "page": 394,
+      "pradhan": "saṃvṛtijñānaṃ duḥkhajñānaṃ samudāyajñānaṃ nirodhajñānaṃ mārgajñānaṃ paracittajñānaṃ",
+      "proposed": "saṃvṛtijñānaṃ paracittajñānaṃ duḥkhajñānaṃ samudayajñānaṃ nirodhajñānaṃ mārgajñānaṃ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 7.3a line 11: '…dharmajñānam anvayajñānaṃ saṃvṛtijñānaṃ duḥkhajñānaṃ samudayajñānaṃ nirodhajñānaṃ mārgajñānaṃ kṣayajñānam anutpādajñānaṃ ca'. The MS omits paracittajñānam altogether, and has samudaya-, not samudāya-.",
+        "tib": "Both versions: chos shes pa, rjes su shes pa, kun rdzob shes pa, pha rol gyi (gzhan gyi) sems shes pa, sdug bsngal …: paracitta right after saṃvṛti.",
+        "xuanzang": "does not list the ten here.",
+        "paramartha": "謂法智、類智、世俗智、他心智、苦智、集智、滅智、道智、盡智、無生智: paracitta after saṃvṛti.",
+        "yasomitra": "y32095 (list of the ten at VII.2): dharmānvayasaṃvṛtiparacittaduḥkhasamudayanirodhamārgakṣayānutpādajñānair.",
+        "pradhan_fn": "fn 4: Ms. drops paracittajñānam.",
+        "other": "Pradhan supplies the missing word after mārgajñānam, probably following the order of the bhāga analysis that comes next. The translations and Yaśomitra's list place it after saṃvṛtijñāna."
+      },
+      "ms_ref": [{"side": "7.3a", "line": 11}],
+      "witnesses": {"MS": "saṃvṛtijñānaṃ duḥkhajñānaṃ … mārgajñānaṃ kṣayajñānam (no paracitta)", "Tib": "kun rdzob shes pa dang / pha rol gyi sems shes pa dang / sdug bsngal shes pa", "T1559": "世俗智、他心智、苦智", "Yaś": "dharmānvayasaṃvṛtiparacittaduḥkha… (y32095)"},
+      "rationale": "The MS omits paracittajñāna, so its place is the editor's conjecture. Both Tibetan versions, Paramārtha and Yaśomitra's list of the ten put it after saṃvṛtijñāna, not after mārgajñāna where Pradhan inserts it. The proposal also corrects samudāya- (non-word, MS samudaya-), which may only be a slip of our transcription."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 392, "base": "dharmakhyam", "probably": "dharmākhyam (MS 7.2a l.3 dharmākhyaṃ; kārikā)"},
+    {"page": 392, "base": "kāmāvacaraṃ dukhaṃ", "probably": "kāmāvacaraṃ duḥkhaṃ"},
+    {"page": 393, "base": "niyamaḥbhūmyakṣapudgalotkrāntaṃ", "probably": "niyamaḥ / bhūmyakṣapudgalotkrāntaṃ"},
+    {"page": 393, "base": "adharadhyānabhūmi-kenottaradhyānabhūmikam", "probably": "adharadhyānabhūmikenottaradhyānabhūmikam (line-break hyphen)"},
+    {"page": 393, "base": "ta dharmānvayadhīpakṣyamanyo'nyaṃ", "probably": "na dharmānvayadhīpakṣyam anyo'nyaṃ (MS 7.2b l.3 na; Tib min)"},
+    {"page": 393, "base": "duḥkhe dharmajñānakṣānti dharmajñānaṃ ca", "probably": "duḥkhe dharmajñānakṣāntiṃ dharmajñānaṃ ca (MS 7.2b l.9 kṣāntiṃ; Yaś y32160)"},
+    {"page": 394, "base": "katha manāsraveṇa", "probably": "katham anāsraveṇa"},
+    {"page": 394, "base": "samudāyajñānaṃ", "probably": "samudayajñānaṃ"},
+    {"page": 394, "base": "jñānameka-sya", "probably": "jñānamekasya"}
+  ],
+  "notes": "MS sides 7.1b, 7.2a, 7.2b, 7.3a and 7.3b are clear; 7.2b line 1 and 7.2a line 2 are short rows at the string hole (7.2a line 2 OCR is a loop). (1) p.394 'evaṃ samudayanirodhajñāne [caturṇāṃ bhāgaḥ]': the MS (7.3b l.3) has the words. The Tibetan ('de dang 'dra'o) lacks them, and Yaśomitra (y32238-40) supplies the explanation himself, so Pradhan's brackets (fn 7) are well supported; no change proposed. (2) p.393 'ekālambano'sti' vs Y. 'bhavati' (fn 2): the MS has 'sti', a different reading but not a better one; not proposed. (3) p.394 'yāvat mārgo bhāvito': Yaś (y32178) has 'yāvan mārgo me bhāvito', and the MS (7.3a l.6) is unclear after yāvat; not proposed. (4) The omission at the p.393/394 break should be checked against the printed Pradhan, since it may be a line dropped in our transcription. (5) The order of the seven in 'saptānāṃ ca bhāgaḥ' differs from Yaśomitra's (paracitta before kṣaya), but the MS agrees with Pradhan; not proposed."
+}

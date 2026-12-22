@@ -1,0 +1,110 @@
+{
+  "chunk": "p034-036",
+  "proposals": [
+    {
+      "page": 34,
+      "pradhan": "ato'sādhāraṇatvāddhi vijñānaṃ tairnirucyate",
+      "proposed": "ato'sādhāraṇatvācca vijñānaṃ tairnirucyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.27a line 3 (end of line, right half): 'ato 'sādhāraṇatvāddhi' is clearly written; line 4 begins '(vi)jñānaṃ tair nirucyate' (the MS drops vi, Pradhan fn. 4). So the MS supports Pradhan's hi.",
+        "tib": "D4090/4095 'de'i phyir thun mong ma yin phyir' ('therefore [being the basis], and because they are not shared'); the bhāṣya that follows sums up with 'rten du gyur pa'i phyir dang thun mong ma yin pa'i phyir' = āśrayabhāvād asādhāraṇatvāc ca: two reasons joined",
+        "xuanzang": "頌: 彼及不共因，故隨根說識: 彼 (the basis) 及 (and) 不共因: two coordinated reasons, i.e. ca",
+        "paramartha": "由彼不共因，故約根說識: ambiguous; his prose before it gives 由眼等是彼依故 as a separate first reason",
+        "yasomitra": "y4553-4555: pratīka 'ato 'sādhāraṇatvāc ceti. ata āśrayabhāvāt. asādhāraṇatvāc ca.': he read ca and explains that ataḥ = āśrayabhāvāt is the first reason",
+        "pradhan_fn": "p. 34 fn.: 'G. ...sādhāraṇatvācca' (another witness has ca)",
+        "other": "Bhāṣya s1270 sums up the kārikā: 'tasmād āśrayabhāvād asādhāraṇatvācca vijñānaṃ tenaiva nirdiśyate': two reasons coordinated by ca. Hi gives the wrong sense: it makes non-sharedness the only reason and leaves ataḥ with nothing to coordinate."
+      },
+      "ms_ref": [{"side": "1.27a", "line": 3}, {"side": "1.27a", "line": 4}],
+      "witnesses": {"MS": "ato 'sādhāraṇatvāddhi (v)ijñānaṃ tair nirucyate", "Tib": "de'i phyir thun mong ma yin phyir", "T1558": "彼及不共因", "T1559": "由彼不共因", "Yaś": "ato 'sādhāraṇatvāc ceti. ata āśrayabhāvāt. asādhāraṇatvāc ca (y4553-55)"},
+      "rationale": "The kārikā gives two reasons: ataḥ (because they are the basis, from 44ab) and asādhāraṇatvāt. The bhāṣya's own summary (āśrayabhāvād asādhāraṇatvācca), Yaśomitra's pratīka and gloss, Xuanzang's 彼及 and the Tibetan all show the conjunction ca. The MS's hi is an early error (ddhi/cca) that turns the two reasons into one."
+    },
+    {
+      "page": 34,
+      "pradhan": "vijñānaṃ tenaiva nirdiśyate na rūpādibhiḥ",
+      "proposed": "vijñānaṃ taireva nirdiśyate na rūpādibhiḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.27a line 5 (right half): 'vijñānaṃ tenaiva nirdiśyate na rūpādibhiḥ': the MS has the singular, so Pradhan follows it",
+        "tib": "D4090 'de dag kho nas rnam par shes pa bstan gyi gzugs la sogs pas ni ma yin' (and D4095 the same): de dag kho nas = plural 'by those alone'",
+        "xuanzang": "no word-for-word match (由所依勝及不共因故識得名)",
+        "paramartha": "是故約根說識，不約色等: plural sense ('the faculties'), not decisive",
+        "yasomitra": "y4561-4562: pratīka 'tair eva nirdiśyata iti', glossed 'cakṣurādibhiś cakṣurvijñānaṃ yāvan manovijñānaṃ'",
+        "pradhan_fn": "p. 34 fn. 5: 'Y. tair eva' (Pradhan notes Yaśomitra's reading but keeps the MS)",
+        "other": "The contrast is plural (na rūpādibhiḥ), and so is the kārikā it explains, 'vijñānaṃ tair nirucyate' (tair = cakṣurādibhiḥ). The singular tena would refer only to the eye just mentioned (evaṃ yāvat kāyaḥ), but the sentence draws the general conclusion for all six."
+      },
+      "ms_ref": [{"side": "1.27a", "line": 5}],
+      "witnesses": {"MS": "tenaiva nirdiśyate", "Tib": "de dag kho nas ... bstan", "T1559": "約根說識", "Yaś": "tair eva nirdiśyata iti (y4561)"},
+      "rationale": "The concluding sentence repeats kārikā 45cd 'vijñānaṃ tair nirucyate' and contrasts it with the plural rūpādibhiḥ, so it needs the plural tair eva (= cakṣurādibhir eva). Yaśomitra quotes tair eva and the Tibetan has plural de dag kho nas. The MS tenaiva is probably a slip influenced by the preceding singular cakṣuḥ/kāyaḥ."
+    },
+    {
+      "page": 35,
+      "pradhan": "paśyato rūpāṇi trīṇyapi tadbhūmikāni",
+      "proposed": "paśyato rūpāṇyapi tadbhūmikāni",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 1.27a line 8 (left half): 'prathamadhyānabhūmīni paśyato rūpāṇy api tadbhūmikāni': no trīṇi",
+        "tib": "D4090 'bsam gtan dang po'i sa pa dag la lta na ni gzugs rnams kyang de'i sa pa yin no' = rūpāṇy api tadbhūmikāni; D4091 'gzugs kyang de'i sa pa'i 'o': both support the MS",
+        "xuanzang": "見初定色，身屬欲界、三屬初定: counts three, which could be the source of Pradhan's trīṇi, but it also names the body, a free rendering",
+        "paramartha": "若見初定色，則三種屬初定: also counts three",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 35 fn. 3: 'MS. rūpāṇyapi': trīṇi is Pradhan's addition",
+        "other": "The preceding clause already said vijñānacakṣuṣī tadbhūmike. When first-dhyāna forms are seen, the only change is that the forms too belong to that level, which is what rūpāṇy api says. Pradhan's added trīṇi makes rūpāṇi the object of paśyataḥ (it already has prathamadhyānabhūmīni) and is redundant."
+      },
+      "ms_ref": [{"side": "1.27a", "line": 8}],
+      "witnesses": {"MS": "paśyato rūpāṇy api tadbhūmikāni", "Tib": "gzugs rnams kyang de'i sa pa yin no", "T1558": "三屬初定", "T1559": "則三種屬初定"},
+      "rationale": "Pradhan added trīṇi against the MS, apparently after the Chinese 三. The MS reading rūpāṇy api ('the forms too are of that level') is grammatical, completes the preceding vijñānacakṣuṣī tadbhūmike, and is exactly what the Tibetan translates. The Chinese count of three gives the same sense and does not show that trīṇi was in the Sanskrit."
+    },
+    {
+      "page": 35,
+      "pradhan": "evaṃ tṛtīya dhyānacakṣuṣā yojyam",
+      "proposed": "evaṃ tṛtīyādidhyānacakṣuṣā yojyam",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.27b line 8 (left half): 'evaṃ tṛtīyadhyānacakṣuṣā yojyam': no ādi. The MS supports Pradhan",
+        "tib": "D4090 'bsam gtan gsum pa la sogs pa'i mig gis lta ba'i yang de bzhin du sbyar ro' = tṛtīyādi-",
+        "xuanzang": "如是若以三四靜慮地眼…如理應思: third and fourth",
+        "paramartha": "由三定等眼亦應如理推合: 三定等 = tṛtīyādi",
+        "yasomitra": "y4586-4587: pratīka 'evaṃ tṛtīyādidhyānacakṣuṣā yojyam iti', glossed 'tasyaiva prathamadhyānopapannasya tṛtīyacaturthadhyānacakṣuṣā paśyato yojyam'",
+        "pradhan_fn": "p. 35 fn. 7: 'Y. tṛtīyādi'",
+        "other": "The parallel sentence for the being born in the desire realm (s1279) covers both higher eyes: 'tṛtīyacaturthadhyānabhūmikena cakṣuṣā'. For the being born in the first dhyāna, the eyes of the third and fourth dhyāna both remain to be treated after the second."
+      },
+      "ms_ref": [{"side": "1.27b", "line": 8}],
+      "witnesses": {"MS": "evaṃ tṛtīyadhyānacakṣuṣā yojyam", "Tib": "bsam gtan gsum pa la sogs pa'i mig gis", "T1558": "三四靜慮地眼", "T1559": "三定等眼", "Yaś": "evaṃ tṛtīyādidhyānacakṣuṣā yojyam iti (y4586)"},
+      "rationale": "The fourth-dhyāna eye is just as available to a being born in the first dhyāna as the third-dhyāna eye, and the earlier parallel names both. All four other witnesses (Yaśomitra's pratīka, Tibetan la sogs pa, Xuanzang 三四, Paramārtha 三定等) read tṛtīyādi-. The MS has lost the ādi by haplography."
+    },
+    {
+      "page": 36,
+      "pradhan": "ityutsargaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+      "proposed": "ityutsargamaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 1.28a line 6 (right half, row 4R): there is an extra akṣara between 'tsarga' and 'viśeṣeṇa'. The OCR reads it as 'sa'; on the image it looks like ma, so 'ity utsargam aviśeṣeṇa kṛtvā'. Pradhan's text drops it",
+        "tib": "D4090 'de ltar bye brag tu ma phye bar spyir bstan nas/ yang bye brag tu dbye ba'i phyir dmigs kyis bsal ba rtsom ste' and D4091 'bye brag tu dbye ba ma byas par spyir bstan nas': 'having stated the general rule without distinction' = utsargam aviśeṣeṇa kṛtvā",
+        "xuanzang": "no direct rendering (paraphrases the rule itself)",
+        "paramartha": "如此已通立無差別，後為簡別，更立別言: 通立 = utsarga, 無差別 = aviśeṣeṇa",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence contrasts a general rule stated aviśeṣeṇa ('without distinction') with an exception made viśeṣaṇārtham ('in order to make a distinction'). utsargaviśeṣeṇa, 'by a distinction of the general rule', contradicts that contrast, and utsarga is the object that kṛtvā needs."
+      },
+      "ms_ref": [{"side": "1.28a", "line": 6}],
+      "witnesses": {"MS": "ity utsarga[m] aviśeṣeṇa kṛtvā (one akṣara between rga and vi)", "Tib": "bye brag tu ma phye bar spyir bstan nas", "T1559": "已通立無差別"},
+      "rationale": "Having stated the general rule (utsargam) without distinction (aviśeṣeṇa), the author begins an exception (apavāda) in order to distinguish (viśeṣaṇārtham). Pradhan's utsargaviśeṣeṇa loses the negation and makes the sentence self-contradictory. Both Tibetan versions and Paramārtha have the negation, and the MS has the akṣara that Pradhan's text lacks."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 34, "base": "samanantarābhyatītaścetasiko dharmadhāturiti", "probably": "samanantarābhyatītaścaitasiko dharmadhāturiti (MS 1.26b l.10 reads caitasiko per OCR and image; Pradhan's fn. 2 shows he normalised the MS's cetasiko to caitasiko at the first occurrence, so the base's cetasiko is probably a slip. If Pradhan really printed it, it should be corrected to caitasiko)"},
+    {"page": 34, "base": "yāvanmanovijñānam 4", "probably": "footnote numeral 4 in the running text"},
+    {"page": 35, "base": "tadbhūmike /2 prathamadhyānabhūmīni", "probably": "tadbhūmike / prathamadhyānabhūmīni (2 = footnote mark)"},
+    {"page": 35, "base": "evaṃ tṛtīya dhyānacakṣuṣā", "probably": "evaṃ tṛtīyadhyānacakṣuṣā (stray space; see also proposal tṛtīyādi-)"},
+    {"page": 35, "base": "tadbhū mikādharabhūmikāni", "probably": "tadbhūmikādharabhūmikāni"},
+    {"page": 35, "base": "cakṣu stadbhūmikamadharabhūmikaṃ", "probably": "cakṣustadbhūmikamadharabhūmikaṃ"},
+    {"page": 36, "base": "cakṣu ruktaṃ", "probably": "cakṣuruktaṃ"}
+  ],
+  "notes": "MS sides 1.26a–1.28b are clear. I checked the image for every proposal. Possible punctuation points I did not record: a daṇḍa is missing in 'sarvaṃ svabhūmikamadharāṇi paśyataḥ' (p. 35, s1280); it should be 'svabhūmikam / adharāṇi'. Likewise 'mahāṃśca śrama iti samāpta' (p. 36) should be 'śrama iti / samāpta' (the MS has // there). Both look like loss in the base transcription, not real problems of construal. Readings I considered and did not propose: MS vikāla for trikāla (fn. 1, a slip); MS/Yaś ūrdhvarūpaṃ against Pradhan ūrdhvaṃ rūpaṃ in kārikā 46b (both scan and construe); Y. upapattisamāpatti- against the MS/Pradhan order (the Tibetan follows Pradhan); Tib. 'de nyid kyi phyir' (= ata eva?) at p. 36 s1312, where the MS has 'pañcabhūmike 'pi hi'; Tib. 'rang gi yul' suggesting kāyasvaviṣaya- at s1304 (MS kāyaviṣaya-). The alignment of the Tibetan D4091/D4095 sub-versions is sometimes off by a clause, but the places used above were checked against D4090."
+}

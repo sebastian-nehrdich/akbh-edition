@@ -1,0 +1,144 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  239,
+  245
+ ],
+ "pages_read": [
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 240,
+   "printed_page": "二三〇",
+   "note": "2",
+   "quote": "tad-gāmi は AKVy に従って tad-gāmika に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 356,
+   "pradhan_line": 23,
+   "cited_ref": "AKBh, 356, 22 (section heading)",
+   "old": "tadgāmikarmānupacayād",
+   "new": "tadgāmikakarmānupacayād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 9: Ms. tatgāmi; Y. tadgāmikakarma. [audit: note marker verified on PDF p.237 in the AKBh 356,22 section.]",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 241,
+   "printed_page": "二三一",
+   "note": "4",
+   "quote": "kuśala は西蔵訳と AKVy とに従って kuśalamūla に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 356,
+   "pradhan_line": 24,
+   "cited_ref": "AKBh, 356, 22 (section heading)",
+   "old": "balavatkuśalādhivāsanāt",
+   "new": "balavatkuśalamūlādhivāsanāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 10: Y. kuśalamūla°. Note: our transcription reads °vāsanātprayogāśaya°, while the Devanagari OCR of Pradhan shows °वासनाच्च योगाशय°. [audit: note marker verified on PDF p.237 in the AKBh 356,22 section.] Book cites Pradhan as kuśala; Pradhan fn.10 Y. kuśalamūla°.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 241,
+   "printed_page": "二三一",
+   "note": "5",
+   "quote": "nipāte は西蔵訳により niyate に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 356,
+   "pradhan_line": 24,
+   "cited_ref": "AKBh, 356, 22 (section heading)",
+   "old": "apāyanipāte tu",
+   "new": "apāyaniyate tu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 悪処[に堕すること]に定まった業があれば. [audit: note marker verified on PDF p.237 in the AKBh 356,22 section.]",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 241,
+   "printed_page": "二三一",
+   "note": "6",
+   "quote": "kṛtvā budho は平川索引により kṛtvābudho に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 357,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 356, 22 (section heading)",
+   "old": "kṛtvā 'budho'lpamapi",
+   "new": "kṛtvābudho'lpamapi",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on the first pāda (愚かな者は…, p.237). Our transcription already reads kṛtvā 'budho (= kṛtvā abudho). [audit: note marker verified on PDF p.237 in the AKBh 356,22 section.]",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 241,
+   "printed_page": "二三一",
+   "note": "7",
+   "quote": "majjanyadho は majjatyayo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 357,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 356, 22 (section heading)",
+   "old": "majjanyadho'lpamapi",
+   "new": "majjatyayo'lpamapi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Verse pāda c: 'iron (ayas), though small, sinks in water'. Our Devanagari OCR of Pradhan shows majjantyadho; book cites majjanyadho as Pradhan's reading, as does our IAST. [audit: note marker verified on PDF p.237 in the AKBh 356,22 section.] No source named in the note; Pradhan print मज्जन्त्यधो.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 243,
+   "printed_page": "二三三",
+   "note": "2",
+   "quote": "kleśa-prāptir upadhir vā は西蔵訳 nyon mongs pa 'am phung po yin no であるが、安慧疏 (Tho, 379, 6, 5f) にも「煩悩の得」とある。この場合 phung po は skandha ではなく upadhi の訳語。AKBh, 94, 1 (平川索引 (I), p. 106) に upādhi の形で出るのは訂正されるべきである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 94,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 94, 1 (平川索引 (I), p. 106)",
+   "old": "sarvopādhipratiniḥsargas",
+   "new": "sarvopadhipratiniḥsargas",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "other: usage (upadhi, Tib phung po)"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the AKVy section but explicitly corrects AKBh 94,1 upādhi -> upadhi (sutra quotation sarvopadhipratiniḥsarga). [audit: note sits in the AKVy (555,20) section but names AKBh 94,1 explicitly, so kept.]",
+   "audit": "kept"
+  }
+ ],
+ "audit_notes": "Not recorded (verified as not AKBh): p240 n1 SĀ 947 source; p240 n3 interpretation (saṃtateḥ construed here); p241 n8 SĀ; n9 anāgatasya not in Tib, n10 Honjō ref, n11 kṣamaṇam/kṣaṇam: markers on p238-239 inside the AKVy 554,5 section, so they concern Yaśomitra; p243 n1 SĀ refs; n3 AKVy lemma anyo 'pi vā vs Bhāṣya anyo 'pi ca (AKVy reading, AKBh unchanged); n4 ceti->veti and n5 等 supplied: both in AKVy 555,20 text; p244 (AKBh 357,8) note 1 marker; its note text falls after p245 (next chunk). p245 AKVy section dvi-tra-janmā concerns Yaśomitra."
+}

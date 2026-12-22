@@ -1,0 +1,11 @@
+{"tag": "ch5_nasu2007", "pages": [15, 21], "pages_read": [15, 16, 17, 18, 19, 20, 21], "notes_seen": 77,
+ "items": [
+  {"jp_page": 20, "printed_page": "68", "note": "text",
+   "quote": "yad apy uktaṃ \"saṃskṛtalakṣaṇayogān na śāśvatatvaprasaṅga\" iti. tad idaṃ kevalaṃ vāṅmātram utpādavināśayor ayogāt. / 訳:「[諸法は] 有為の諸相と結びつくから、[諸法には] 恒常性の過失はない、と言われても、それは言葉のみに過ぎない。」",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 298, "pradhan_line": 18,
+   "cited_ref": "AKBh(Skt.) {4}, Ś.:p.811",
+   "old": "saṃskṛtalakṣaṇayogānna śāśvatatvaprasaṅga", "new": "saṃskṛtalakṣaṇayogān na śāśvatatvaprasaṅga", "already": true,
+   "evidence": ["Shastri", "Yaśomitra"],
+   "stance": "emends",
+   "comment": "Pradhan's print reads संस्कृतलक्षणयोगाच्च (yogāc ca); the book's Sanskrit text (Śāstrī ed.) and its translation (恒常性の過失はない) adopt yogān na, confirmed by the SA (Yaśomitra) lemma 'saṃskṛtalakṣaṇayogān na śāśvatatvaprasaṅga iti' quoted on p. 69. No note; reading adopted silently. Our transcription already reads yogānna."}
+ ]}

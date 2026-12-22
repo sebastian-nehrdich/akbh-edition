@@ -1,0 +1,18 @@
+{"tag": "ch3_sekenhon", "pages": [267, 280], "pages_read": [267,268,269,270,271,272,273,274,275,276,277,278,279,280], "notes_seen": 23,
+ "items": [
+  {"jp_page": 274, "printed_page": "二六六", "note": "text (note 2)",
+   "quote": "或はまた、それは受せられ (vedyate)、或は受せられ得る(vedayituṃ śakyam) が故に、順受 (vedanīya) なり。それは何ぞ、とならば、受 2) (vedanā)なり。此〔の觸〕に順樂受あるによりて、順樂受觸なり。そこに樂受のある所のものなり。 [note 2, p. 276f.: 玄奘譯以外が一致して「順受」とは「受（vedanā）」であると解して…]",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 144, "pradhan_line": 19, "cited_ref": "",
+   "old": "kiṃ tat / veditam", "new": "kiṃ tat / vedanā", "already": false,
+   "evidence": ["Tib", "Paramārtha", "other: translation gives (vedanā) in parentheses; note 2 says all versions except Xuanzang identify vedanīya as vedanā"],
+   "stance": "suggests",
+   "comment": "No explicit correction note; the translation renders Pradhan's 'veditam' as 受 (vedanā) with the Sanskrit in parentheses. The following 'yatra sukhaṃ veditam asti' is likewise translated 樂受 without a Sanskrit form. Possibly only an interpretive gloss of veditam."},
+  {"jp_page": 280, "printed_page": "二七二", "note": "text",
+   "quote": "例へば、種は前にして芽は後なり、また乳は前にして酪は後なり、衝擊は前にして聲は後なり、意は前にして意識は後なり、と言はるる、かくの如き等なり。因と果とは前と後との體 (bhāva) として成就せざるには非ざれども、俱時の體としても亦成就す。",
+   "target": "uncertain", "kind": "delete", "pradhan_page": 145, "pradhan_line": 13, "cited_ref": "",
+   "old": "manovijñānamityevamādi / anyathā paraṃparāpekṣatvāt kāryakāraṇayoḥ sarvaṃ vā yugapadutpadyate na vā kadācit paścādviśeṣābhāvāt / nahi na siddhaḥ",
+   "new": "manovijñānamityevamādi / nahi na siddhaḥ", "already": false,
+   "evidence": ["other: silent omission in the translation (probably following Tib)"],
+   "stance": "doubts",
+   "comment": "The translation silently skips the sentence 'anyathā paraṃparāpekṣatvāt ... paścādviśeṣābhāvāt'; no note marker. May reflect its absence in the Tibetan (the book translates from the Tibetan) or an oversight; not a stated emendation."}
+ ]}

@@ -1,0 +1,103 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  393,
+  399
+ ],
+ "pages_read": [
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 397,
+   "printed_page": "377",
+   "note": "3",
+   "quote": "「初めと終わりとの果云々」という一文は西蔵訳にも両漢訳にもない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 375,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "prahīṇam\"tyuktam / ādyantayośca phalayorāryayaiva prajñayā'dhigamaḥ / \"śaikṣasya",
+   "new": "prahīṇam\"tyuktam / \"śaikṣasya",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The book only notes that the sentence ādyantayoś ca phalayor āryayaiva prajñayādhigamaḥ is missing in the Tibetan and both Chinese translations; it does not delete it from the Sanskrit. Recorded as a doubt. Audit: note 2 (only Paramārtha adds 復次偈曰。說無放逸事 after this) concerns the Chinese text only and is not recorded. Notes 11-20 (pp. 393-397 markers) all sit in the Yaśomitra (AKVy 588,14) section: 11 apramāda-karaṇīyam, 12 śāsti/asti, 13 yatra/atra, 14 anenaikākinā 'vyapakṛṣṭena (Shastri), 16 abhibhaviṣyāṇo, 17 dhyāna, 18 caitasika->ādhicaitasika, 19 sāmayikī-vimukti-, 20 kathaṃcid/kiṃcid concern the Vyākhyā and are excluded; note 15 only contrasts AKVy akopyā ceto-vimuktiḥ with AKBh akopya-ceto-vimuktiḥ (our text already akopyacetovimuktiḥ), no emendation. P. 399 starts the AKBh 375,25 section; its notes 1-6 are printed after p. 399.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 397,
+   "printed_page": "377",
+   "note": "4",
+   "quote": "apramāda-karaṇīye apramāda-karaṇīyam は AKVy, 588, n. 2, MSS により apramāde 'pramādaṃ karaṇīyam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 375,
+   "pradhan_line": 13,
+   "cited_ref": "AKVy, 588, n. 2",
+   "old": "cāpramādakaraṇīye'pramādakaraṇīyaṃ vadāmī",
+   "new": "cāpramāde'pramādaṃ karaṇīyaṃ vadāmī",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Sūtra quotation (śaikṣasya cāpramāde 'pramādaṃ karaṇīyaṃ vadāmi). Evidence: Wogihara's AKVy p.588 n.2 and the manuscripts. The same correction is made for the Vyākhyā in note 11 (not recorded).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "378",
+   "note": "10",
+   "quote": "ato gamyate sarvasyaivārhato vimuktirakopyādṛṣṭadharmasukhavihāretyastu. kaścit lābhasatkāravyākṣepadoṣāt parihīyate vaśitvabhraṃśādyo mṛdvindriyaḥ は次のように読む。ato gamyate sarvasya eva arhato vimuktir akopyā. dṛṣṭadharmasukhavihārebhyas tu kaścit lābhasatkāravyākṣepadoṣāt parihīyate vaśitvabhraṃśād yo mṛdvindriyaḥ.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 375,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "dṛṣṭadhrmasukhavihāretyastu /",
+   "new": "dṛṣṭadharmasukhavihārebhyastu",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints dṛṣṭadharmasukhavihāretyastu ४ (lines 21-22); the book reads dṛṣṭadharmasukhavihārebhyas tu and moves the sentence boundary: the danda belongs after akopyā (already so in our text), not after °astu. Our transcription has the typo 'dṛṣṭadhrma' for Pradhan's dṛṣṭadharma. The rest of the note (vaśitvabhraṃśād yo) matches our text already (Pradhan's print line 23 shows a garbled vaśitvanna' śāstyo, cf. note 12 on the Vyākhyā: śāsti vs asti). No source is named.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "378",
+   "note": "10",
+   "quote": "ato gamyate sarvasyaivārhato vimuktirakopyādṛṣṭadharmasukhavihāretyastu. kaścit lābhasatkāravyākṣepadoṣāt parihīyate vaśitvabhraṃśādyo mṛdvindriyaḥ は次のように読む。ato gamyate sarvasya eva arhato vimuktir akopyā. dṛṣṭadharmasukhavihārebhyas tu kaścit lābhasatkāravyākṣepadoṣāt parihīyate vaśitvabhraṃśād yo mṛdvindriyaḥ.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 375,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "vaśitvabhraṃśādyo mṛdvindriyaḥ",
+   "new": "vaśitvabhraṃśād yo mṛdvindriyaḥ",
+   "already": true,
+   "evidence": [
+    "misprint",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (lines 22-23) as seen in the Devanagari OCR reads vaśi-tvanna' śāstyo (garbled); our transcription already reads vaśitvabhraṃśādyo, as the book does. Audit: line corrected to 22 (vaśi- begins at the end of printed line 22); Pradhan's printed vaśitvanna' śāstyo is a misprint the book silently corrects.",
+   "audit": "corrected"
+  }
+ ]
+}

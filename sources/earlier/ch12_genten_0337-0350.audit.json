@@ -1,0 +1,46 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  337,
+  350
+ ],
+ "pages_read": [
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350
+ ],
+ "notes_seen": 6,
+ "items": [
+  {
+   "jp_page": 350,
+   "printed_page": "三四六",
+   "note": "3",
+   "quote": "（3） チベット訳は「そのゆえは未生なる〔法〕が生ずるからである」としているから、原文 yasmān na jātaṁ janyate が yasmād ajātaṁ janyate となっていたに違いない。もちろん前者がよいが、後者でも意味が通らないわけではない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 78,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "yasmānna jātaṃ janyate",
+   "new": "yasmād ajātaṃ janyate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Reports the reading presupposed by the Tibetan (yasmād ajātaṃ), but explicitly prefers Pradhan's yasmān na jātaṃ ('of course the former is better'); not an adopted emendation. Note is attached to the translation on PDF p. 344 (Pradhan 78.12-13). Verified on image p.350. Other notes in range (p.338 nn.3-4 for the previous section, p.347 n.1, p.350 n.2) imply no Sanskrit change. Side observation: our e-text p.78 line 13 has 'kṣityādayaḥ' where Pradhan prints sthityādayaḥ (transcription error, the book translates 住など).",
+   "audit": "kept"
+  }
+ ]
+}

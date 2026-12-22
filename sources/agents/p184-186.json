@@ -1,0 +1,110 @@
+{
+  "chunk": "p184-186",
+  "proposals": [
+    {
+      "page": 184,
+      "pradhan": "tasyāḥ sasyasaṃpadastadūnāyuṣāmabhājanatvāt",
+      "proposed": "tasyāḥ saṃpadastadūnāyuṣāmabhājanatvāt",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.62b line 11 (right half): after tasyāḥ only three akṣaras precede tadūnā-: sa + a conjunct (mpa) + das, i.e. saṃpadas; no 'sasya'. OCR 'samyagdurga' is noise.",
+        "tib": "de bas thung ba'i tshe ni phun sum tshogs pa de'i snod ma yin pa'i phyir ro: 'not a vessel of that prosperity (saṃpad)'; nothing for 'crops'.",
+        "xuanzang": "有情富樂壽量損減…非大人器: 富樂 = saṃpad, no crops.",
+        "paramartha": "是人非此吉祥富樂器故: 吉祥富樂 = saṃpad, no crops.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "tasyāḥ refers back to the cakravartin's fortune implied by the topic (Saṅghabhadra 有情富樂…非其器故 likewise), not to harvests."
+      },
+      "ms_ref": [{"side": "3.62b", "line": 11}],
+      "witnesses": {"MS": "tasyāḥ saṃpadas tadūnā-", "Tib": "phun sum tshogs pa de'i snod ma yin pa", "T1558": "富樂…非大人器", "T1559": "非此吉祥富樂器"},
+      "rationale": "No witness has 'sasya': the MS reads tasyāḥ saṃpadas, and all three translations render only 'that prosperity/fortune'. The added sasya- narrows the sense to crop abundance, which is not the point (people below 80,000 years are not vessels for the cakravartin's fortune). If 'sasya' is not in Pradhan's print, this belongs among transcription slips."
+    },
+    {
+      "page": 184,
+      "pradhan": "śubhakarmārakṛtaṃ divyaṃ sarvasauvarṇaṃ",
+      "proposed": "śubham akarmārakṛtaṃ divyaṃ sarvasauvarṇaṃ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.63a line 6 (right half): clearly शुभमकर्म्मारकृतं, i.e. śubham akarmmārakṛtaṃ (OCR 'śubhamakarmārakṛtaṃ' is correct here).",
+        "tib": "mdzes pa / mkhan bzos ma byas pa / lha rdzas: 'beautiful', 'not made by a craftsman', 'divine' = śubham, akarmārakṛtaṃ, divyaṃ as separate epithets.",
+        "xuanzang": "眾相圓淨如巧匠成: 'as if made by a skilled smith', reading karmārakṛta (with 如).",
+        "paramartha": "如善巧工匠所作: likewise 'as if made by a good skilled craftsman'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra (T1563) 眾相圓淨非匠所成 'not made by a smith' supports a-karmāra-kṛta. A divine wheel that appears by itself is naturally 'not smith-made'; the list then runs śubham, akarmārakṛtaṃ, divyaṃ, sarvasauvarṇaṃ, parallel to the series of accusative neuter epithets."
+      },
+      "ms_ref": [{"side": "3.63a", "line": 6}],
+      "witnesses": {"MS": "śubham akarmmārakṛtaṃ", "Tib": "mdzes pa / mkhan bzos ma byas pa", "T1558": "如巧匠成", "T1559": "如善巧工匠所作"},
+      "rationale": "The MS writes śubham akarmārakṛtaṃ, and the Tibetan translates exactly that pair (mdzes pa, mkhan bzos ma byas pa), as does Saṅghabhadra's 非匠所成. Pradhan's compound śubhakarmārakṛtaṃ ('made by a good smith') contradicts the divine origin of the wheel. The two Kośa Chinese versions add 如, which suggests a different interpretation, so not certain."
+    },
+    {
+      "page": 184,
+      "pradhan": "tasyāhaṃ pṛṣṭa evaṃ vyākuryā nāsti kaścidetarhi",
+      "proposed": "tasyāhaṃ pṛṣṭa evaṃ vyākuryāṃ nāsti kaścidetarhi",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.63b line 4 (left half): व्याकुर्यां नास्ति, vyākuryāṃ with a clear anusvāra (OCR 'vyākuryānnāsti').",
+        "tib": "de la bdag gis 'di skad ces … lan gdab par bgyi'o: 'I would answer thus', first person.",
+        "xuanzang": "我得彼問當如是答: first person.",
+        "paramartha": "我若被問，應如此答: first person.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Subject is ahaṃ (Śāriputra); 'vyākuryā' (= vyākuryāḥ before n-) is the 2nd person of the Buddha's question 'kiṃ vyākuryāḥ' just before, carried over wrongly."
+      },
+      "ms_ref": [{"side": "3.63b", "line": 4}],
+      "witnesses": {"MS": "vyākuryāṃ nāsti", "Tib": "bdag gis … lan gdab par bgyi'o", "T1558": "我…當如是答", "T1559": "我…應如此答"},
+      "rationale": "With ahaṃ as subject the optative must be 1st singular vyākuryām; Pradhan's vyākuryā can only be 2nd singular (vyākuryāḥ). The MS has vyākuryāṃ and all translations have the first person."
+    },
+    {
+      "page": 185,
+      "pradhan": "saṃmukhaṃ me bhagavato'ntikācchrutaṃ",
+      "proposed": "saṃmukhaṃ me bhadanta bhagavato'ntikācchrutaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.63b line 5 (left half): tat kasya hetoḥ sammukhaṃ me bhadanta bhagava- / to 'ntikāc chrutaṃ (line 6). 'bhadanta' is clearly written.",
+        "tib": "btsun pa de ci'i slad du zhe na: btsun pa = bhadanta (placed with tat kasya hetoḥ, which in Tibetan word order is the same stretch).",
+        "xuanzang": "所以然者，我從世尊親聞親持: no vocative.",
+        "paramartha": "世尊！ 我從世尊吉祥口證聞: has a vocative (世尊) at this place.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.185 fn 1 only on mudgṛhītaṃ.",
+        "other": "Śāriputra addresses the Buddha with bhadanta earlier in the same reply (sa cen māṃ bhadanta …)."
+      },
+      "ms_ref": [{"side": "3.63b", "line": 5}],
+      "witnesses": {"MS": "sammukhaṃ me bhadanta bhagavato", "Tib": "btsun pa", "T1559": "世尊！"},
+      "rationale": "The MS has the vocative bhadanta, and both the Tibetan (btsun pa) and Paramārtha (世尊！) render a vocative at this point of Śāriputra's answer. Pradhan dropped a word that the MS and two translations attest; it fits the style of the reply."
+    },
+    {
+      "page": 185,
+      "pradhan": "cakravartino'pi cāsya lokadhātau na syādutpādaḥ",
+      "proposed": "cakravartino'pi cānyalokadhātau na syādutpādaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.64a line 8 (right half) running into line 9: चक्रवर्त्तिनोपि चान्यलो-|-कधातौ, cānyalokadhātau (OCR 'cānyalā kadhātau').",
+        "tib": "'khor los sgyur ba rnams kyang 'jig rten gyi khams gzhan du yang 'byung bar mi 'gyur te: 'in another world-system'.",
+        "xuanzang": "則轉輪王餘世界中亦應非有: 餘世界 'other world'.",
+        "paramartha": "轉輪王不應出餘世界: 餘世界.",
+        "yasomitra": "y17721–17726 cakravartino 'pi ceti vistaraḥ … nānena vacanena lokadhātvantarotpādapratiṣedhaḥ … cakravartino 'pi hi tathoktāḥ: the point is arising in another world-system.",
+        "pradhan_fn": "none",
+        "other": "Argument: if the sūtra's 'no two at once' applied to all world-systems, then cakravartins, of whom the same is said, could not arise in another world-system either; 'in this world-system' gives no argument."
+      },
+      "ms_ref": [{"side": "3.64a", "line": 8}, {"side": "3.64a", "line": 9}],
+      "witnesses": {"MS": "cānyalokadhātau", "Tib": "'jig rten gyi khams gzhan du", "T1558": "餘世界中", "T1559": "餘世界", "Yaś": "lokadhātvantarotpādapratiṣedhaḥ"},
+      "rationale": "The reductio requires 'in another world-system': the MS has cānya-, all three translations have 'other world', and Yaśomitra's gloss speaks of lokadhātvantara. Pradhan's cāsya (s/n confusion) inverts the argument."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 185, "base": "bhagavatā [at top of p. 185, repeating the last word of p. 184]", "probably": "a single bhagavatā (the MS 3.63b line 4 has it once)"},
+    {"page": 185, "base": "tadut- pattau", "probably": "tadutpattau"},
+    {"page": 185, "base": "pratyudyānasvayaṃyāna kalahāstrajitaḥ", "probably": "pratyudyānasvayaṃyānakalahāstrajitaḥ (one compound)"},
+    {"page": 186, "base": "prā- durbhāvo", "probably": "prādurbhāvo"},
+    {"page": 186, "base": "tatsaṃbandha saṃvartanīyaṃ", "probably": "tatsaṃbandhasaṃvartanīyaṃ (one compound; MS 3.65a line 3 writes it continuously)"},
+    {"page": 186, "base": "prāgāsannūpivat sattvāḥ", "probably": "prāg āsan rūpivat sattvāḥ (Tib. gzugs can; 'nūpivat' is a non-word, likely an OCR slip for 'n rū-')"},
+    {"page": 186, "base": "stray pencil marks ' after mayaṃ, yāti, kalahāyate, gacchati, āvahanti, namanti, bhaviṣyāma", "probably": "no apostrophes"}
+  ],
+  "notes": "All MS sides for this stretch (3.62b–3.65a) are from the good plates and legible. Checked and not proposed: p.184 'suvarṇarūpyatāmrāyaścakrāṇi teṣāṃ santi' – the MS (3.62b l.12) reads yeṣāṃ santi, a regular bahuvrīhi vigraha, and Tib D4090 has gang dag la (relative), but teṣāṃ is also acceptable; an editor may prefer yeṣāṃ. p.186 'yasya śastramayaṃ' for the iron wheel: the MS (3.64b l.9) also has śastramayaṃ, so Pradhan follows the MS though translations just say 'iron' (lcags, 鐵); left as is. p.186 MS adds hi in 'śastreṇāpi hi jayatāṃ' (3.64b l.10), not needed. p.185 MS samanuśāstā for samanuśāstu, worse. Alignment: Tibetan for s6687–s6688 runs on into s6689; D4091 lines are a commentary's quotations."
+}

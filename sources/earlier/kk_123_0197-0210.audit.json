@@ -1,0 +1,112 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  197,
+  210
+ ],
+ "pages_read": [
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 202,
+   "printed_page": "392",
+   "note": "1",
+   "quote": "tridhānye traya ārūpyeṣv¹ āhārasthitikaṃ jagat // 1 C, D, E ārūpye",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 152,
+   "pradhan_line": 2,
+   "cited_ref": "[D] pp. 151—152",
+   "old": "traya ārūpye",
+   "new": "traya ārūpyeṣu",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "other: book's adopted kārikā text against C, D, E"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.38c. The book reads ārūpyeṣv (before āhāra°, 3.38d) and lists D (Pradhan), C and E as ārūpye. Pradhan's own fn. 2 gives Y. ārūpyeṣv āhāra°. In Pradhan the kārikā is split: 'traya ārūpye' is followed by bhāṣya; in sandhi with the following pāda the form is ārūpyeṣv.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "398",
+   "note": "1",
+   "quote": "dvayam anyabhavākṣepanirvṛttyartham¹ yathākramam // 1 D, E °nivṛtty°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 154,
+   "pradhan_line": 11,
+   "cited_ref": "[D] pp. 154—155",
+   "old": "dvayamanyabhavākṣepanivṛttyarthaṃ",
+   "new": "dvayamanyabhavākṣepanirvṛttyarthaṃ",
+   "already": false,
+   "evidence": [
+    "other: book's adopted kārikā text against D, E"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.41d. The book reads °nirvṛtty° and records D (Pradhan) and E (Shastri) as °nivṛtty°. Our transcription has nivṛtty, but the Devanagari OCR of Pradhan's printed line 11 shows निर्वृत्त्यर्थं; so possibly Pradhan's print already has nirvṛtty and only our e-text (and the book's collation) has nivṛtty. Check the print. The bhāṣya (nirvṛttaye) supports nirvṛtti. Audit: Pradhan's printed p.154 line 11 (Devanagari OCR) reads निर्वृत्त्यर्थं, so the book's siglum D for °nivṛtty° seems mistaken; the error is in our e-text.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "404",
+   "note": "text",
+   "quote": "samyaṅmithyātvaniyatā¹ āryānantaryakāriṇaḥ // 1 C samyaṅ mithyātva°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 157,
+   "pradhan_line": 13,
+   "cited_ref": "[D] pp. 156—157",
+   "old": "āryānānantaryakāriṇaḥ",
+   "new": "āryānantaryakāriṇaḥ",
+   "already": false,
+   "evidence": [
+    "metre",
+    "other: book's kārikā text, no apparatus entry for D"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.44d. Pradhan prints (and our e-text has) āryānānantaryakāriṇaḥ, which is 9 syllables (hypermetric). The book prints āryānantaryakāriṇaḥ (8 syllables) without recording D as a variant; its apparatus has only C samyaṅ mithyātva°. Silent difference from Pradhan's kārikā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 209,
+   "printed_page": "406",
+   "note": "text",
+   "quote": "lakṣaṣoḍaśakodvedham asaṃkhyaṃ vāyumaṇḍalam //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 157,
+   "pradhan_line": 24,
+   "cited_ref": "[D] pp. 157-158",
+   "old": "lakṣaṣoḍaśakoddhedham",
+   "new": "lakṣaṣoḍaśakodvedham",
+   "already": false,
+   "evidence": [
+    "misprint",
+    "parallel",
+    "other: book's kārikā text, no apparatus entry"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.45b. Pradhan prints °koddhedham (Devanagari OCR कोद्धेधम्, our e-text the same); the book reads °kodvedham without an apparatus note. The bhāṣya p.158 (ṣoḍaśakamudvedhaḥ) and kārikā 3.46a (ekādaśodvedhaṃ) support udvedha.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reader: all 14 pages re-read on images (Skt kārikā + apparatus top halves) and OCR in full. Every kārikā 3.33-3.46 compared with Pradhan pp.147-158; only the 4 recorded differences found. 註 on pp.200 (Paramārtha wording), 204 (concordance with next verse), 207 (Tib verse boundary of adhonṛsuragājānām) concern translations, not the Sanskrit. Apparatus entries without D (pp.198, 203, 210) record other witnesses only."
+}

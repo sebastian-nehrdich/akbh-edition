@@ -1,0 +1,153 @@
+{
+  "chunk": "c19_p381-383",
+  "proposals": [
+    {
+      "page": 381,
+      "pradhan": "phalendriyato dṛṣṭiprāptasya kāyasākṣiṇo'nāgāminaḥ",
+      "proposed": "phalendriyato dṛṣṭiprāptasyākāyasākṣiṇo'nāgāminaḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 6.40b l.4 end / l.5 start: '...phalendriyato dṛṣṭiprāpta' | 'syākāyasākṣiṇo 'nāgāminaḥ' (line 5 begins with a clear syā + kā; OCR 'lpā kā ya'). The MS has a-kāyasākṣiṇo.",
+        "tib": "s12896: phyir mi 'ong ba mthong bas thob pa lus kyis mngon sum du byed pa ma yin pa ni 'bras bu dang dbang po las so = akāyasākṣin.",
+        "xuanzang": "s12896: 謂見至、不還未得滅盡定 (has not obtained nirodhasamāpatti = not a kāyasākṣin).",
+        "paramartha": "s12896: 謂見至阿那含未得身證.",
+        "yasomitra": "not commented directly; y31338-45 explain the scheme (paripūrṇa by samāpatti = kāyasākṣin).",
+        "pradhan_fn": "none",
+        "other": "The list is systematic: phalata eva śraddhādhimukta akāyasākṣin; phalendriyataḥ (no samāpatti) must be dṛṣṭiprāpta akāyasākṣin; phalendriyasamāpattitaḥ dṛṣṭiprāpta kāyasākṣin (s12898). Pradhan's text makes s12896 and s12898 describe the same person."
+      },
+      "rationale": "Completeness by fruit and faculty only excludes completeness by attainment, so the person must lack nirodhasamāpatti, i.e. be akāyasākṣin. As printed, the sentence contradicts s12898 (phalendriyasamāpattito dṛṣṭiprāptasya kāyasākṣiṇaḥ). The MS, Tibetan, Xuanzang and Paramārtha all have the negation."
+    },
+    {
+      "page": 381,
+      "pradhan": "samāpattita eva samāpattīndriyaśca paripūrṇatvaṃ nāsti",
+      "proposed": "samāpattita eva samāpattīndriyataśca paripūrṇatvaṃ nāsti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.40b l.7: '...ta eva samāpattīndriyataśca / paripūrṇatvaṃ nāsti vinā phale(na)'; the syllables 'yata' after 'indri' are visible (OCR 'sthiyataśca').",
+        "tib": "s12899: snyoms par 'jug pa kho na dang / snyoms par 'jug pa dang dbang po las = ablatival '-tas' for both members.",
+        "xuanzang": "s12899: 但由定故及根定故 (由 ... 故 parallel for both).",
+        "paramartha": "s12899: 但由三摩跋提，及但由根三摩跋提.",
+        "yasomitra": "y31350: pratīka 'samāpattīndriyataś ca vinā phaleneti'.",
+        "pradhan_fn": "none",
+        "other": "Parallel with samāpattitaḥ, phalendriyataḥ etc. throughout the passage; nominative 'samāpattīndriyaś' makes no sense here."
+      },
+      "rationale": "The two coordinated members are both modes of completeness expressed with -tas ('by attainment alone and by attainment plus faculty'). The MS and Yaśomitra's pratīka read samāpattīndriyataś ca; the base form lacks the ablatival suffix. (Could be a transcription slip rather than a Pradhan misprint.)"
+    },
+    {
+      "page": 381,
+      "pradhan": "nāsya punaḥ phalena paripūrṇaparipūrṇatvaṃ vyavasthāpyate",
+      "proposed": "nāsya punaḥ phalena paripūrṇāparipūrṇatvaṃ vyavasthāpyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.40b l.9 right half: 'phalena paripūrṇāparipūrṇa' with a clear ā-stroke after the first -rṇa (OCR 'paripūrṇāparipūrṇa').",
+        "tib": "s12902: 'di'i 'bras bu rdzogs pa ni yongs su rdzogs pa nyid du rnam par ma bzhag go (loose; does not decide).",
+        "xuanzang": "s12900: 無學位中無非果滿，故無由果亦立滿名 (paraphrase, does not decide).",
+        "paramartha": "s12902: 是故於果不論圓滿不圓滿 = 'complete or incomplete' — paripūrṇāparipūrṇatva.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "'paripūrṇa-paripūrṇatva' is a meaningless reduplication; the dvandva 'complete-or-incomplete' fits the argument: since an aśaikṣa cannot lack the fruit, no distinction of complete/incomplete by fruit is drawn for him."
+      },
+      "rationale": "The point is that for the aśaikṣa the alternative 'complete vs. incomplete with respect to fruit' is not set up, because without the full fruit there is no aśaikṣa at all. The MS clearly reads paripūrṇāparipūrṇatvaṃ and Paramārtha translates 圓滿不圓滿."
+    },
+    {
+      "page": 381,
+      "pradhan": "samāpattita eva samayavimuktasyobhayabhāgavimuktasya",
+      "proposed": "samāpattita eva samayavimuktasyobhayatobhāgavimuktasya",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.40b l.10 end / l.11 start: '...samaya' | 'vimuktasyobhayatobhāgavimuktasya' — 'yato' clearly written.",
+        "tib": "s12904: gnyi ga'i cha las rnam par grol ba (= ubhayatobhāgavimukta, the same term as elsewhere).",
+        "xuanzang": "s12904: 時解脫得滅盡定 (no help on the form).",
+        "paramartha": "s12903: 依時解脫 (no help on the form).",
+        "yasomitra": "y31364: 'ubhayatobhāgavimuktasyeti vacanāt' — quotes this sentence with ubhayatobhāga-.",
+        "pradhan_fn": "none",
+        "other": "The term is always ubhayatobhāgavimukta (s12884-85, s12905 in the next sentence)."
+      },
+      "rationale": "'ubhayabhāgavimukta' is not the technical term; the MS, Yaśomitra's citation of this very sentence and the following sentence all have ubhayatobhāga-. Possibly a transcription slip rather than Pradhan's."
+    },
+    {
+      "page": 382,
+      "pradhan": "tajjātīyādadhimātra-7 taratvāduttarottaraprāpaṇāt",
+      "proposed": "tajjātīyādhimātrataratvāduttarottaraprāpaṇāt",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.41a l.3: 'katham mārgatvaṃ tajjātīyā[ddh]imātrataratvā-': after 'yā' I see a single dh-conjunct (read as -ddhi-, i.e. gemination), not two akṣaras 'da-dhi'. So the MS seems to have tajjātīyādhimātra- (with orthographic ddh), not tajjātīyād adhimātra-. OCR 'tajjātīyādāvamātra' is noisy.",
+        "tib": "s12918: de dang 'dra ba dang / ches che ba yin pa'i phyir te = one reason with two attributes (similar + stronger) under one 'phyir'.",
+        "xuanzang": "s12918: 與道類同，轉上品故 — one 故 for both attributes.",
+        "paramartha": "s12918: 由是前道種類故、由最上品故 (two 由...故, but each is an attribute, not 'stronger than').",
+        "yasomitra": "y31423: pratīka 'tajjātīyādhimātrataratvād iti', gloss y31424-25: prahāṇamārgajātīyau ... adhimātratarau ca — both attributes of one compound.",
+        "pradhan_fn": "fn 7: Y. tajjātīyādhimātra.",
+        "other": "Bare ablative 'tajjātīyāt' as a reason is irregular (one expects -tvāt); the dvandva inside one -tva compound is the natural construction."
+      },
+      "rationale": "Vimukti- and viśeṣamārga are 'paths' because they are of the same kind as the abandoning path and stronger: one compound tajjātīya-adhimātratara-tvāt. Yaśomitra quotes and glosses it so, the Tibetan and Xuanzang render one reason with two attributes, and the MS appears to read -ddhi- (= -dhi-), not -dadhi-."
+    },
+    {
+      "page": 382,
+      "pradhan": "mārgo duḥkhā pratidaṅgāparigrahācchamathavipaśyanānyūnatvācca",
+      "proposed": "mārgo duḥkhā pratipadaṅgāparigrahācchamathavipaśyanānyūnatvācca",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.41a l.9: '...mārgo duḥkhā pratipadaṃgāparigrahāc...' (OCR 'pratibaddhaṃpāparigrahāc'); the pa-da is there.",
+        "tib": "s12928: lam dka' ba yin (pratipad duḥkhā).",
+        "xuanzang": "s12927: 名苦通行.",
+        "paramartha": "s12928: 此道說名苦行.",
+        "yasomitra": "y31451/y31457: aṃgāparigrahād ... te 'nāgamyādayo duḥkhā pratipad iti.",
+        "pradhan_fn": "none",
+        "other": "Parallel s12926: 'mārgaḥ sukhā pratipad aṅgaparigraha...'."
+      },
+      "rationale": "'pratidaṅgā-' is a non-word; a syllable pa has dropped out of pratipad. The parallel sentence for sukhā pratipad, the MS and Yaśomitra all give pratipad aṅgāparigrahāt. May be a transcription slip."
+    },
+    {
+      "page": 383,
+      "pradhan": "bodheranulomatvādbodhipakṣyāḥ saptatriṃśadutpadyante",
+      "proposed": "bodheranulomatvādbodhipakṣyāḥ saptatriṃśaducyante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.41b l.7 end and l.8 start: '...bodhipakṣyāḥ saptatriṃśad u[cyaṃ]' | 'te / nāmato dravyato...'. After -śad I see du + a conjunct with anusvāra (cyaṃ), then 'te' opening line 8: saptatriṃśad ucyaṃte. Not utpadyante (which would need more akṣaras). OCR 'saptatriṃgadravyaṃ | te'.",
+        "tib": "s12953: byang chub dang mthun pa'i phyir ro / ... byang chub kyi phyogs dang mthun pa sum cu rtsa bdun zhes bya'o = 'are called'.",
+        "xuanzang": "s12951: 是故皆名菩提分法 ('are all named').",
+        "paramartha": "s12953: 故三十七得覺助名 ('obtain the name').",
+        "yasomitra": "y31527: smṛtyupasthānādayaḥ saptatriṃśad ucyaṃte pravācane.",
+        "pradhan_fn": "none",
+        "other": "The passage explains a name (bodhipakṣya), not an arising; 'utpadyante' probably echoes 'tisro bodhaya utpadyante' a few lines above."
+      },
+      "rationale": "The sentence explains why the 37 dharmas are called bodhipakṣya; all three translations and Yaśomitra's gloss have 'are called', and the MS reads ucyaṃte. 'utpadyante' gives no sense here."
+    },
+    {
+      "page": 383,
+      "pradhan": "śraddhāvīryasmṛtisamādhiprajñādravyāṇi ca / smṛtyupasthānāni",
+      "proposed": "śraddhāvīryasmṛtisamādhiprajñādravyāṇi pañca / smṛtyupasthānāni",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.41b l.10 end: '...prajñādravyāṇi' followed by two akṣaras before the line end (OCR 'ca ca'); the first is not clearly 'ca' and fits 'paṃ', so the MS most likely reads paṃca. Side 6.42a l.1 is a marginal fragment ('khaṃ syāt'), not text.",
+        "tib": "s12964: ... dad pa dang brtson 'grus dang dran pa dang ting nge 'dzin dang shes rab kyi rdzas lnga yin te = 'five substances'.",
+        "xuanzang": "no exact correspondence (s12971 summary 信等五根力).",
+        "paramartha": "s12964: 信、精進、念、定、慧五物，是根即是力 ('five things').",
+        "yasomitra": "y31556: svanāmagrahaṇena yānīndriyabalasvabhāvāni śraddhāvīryasmṛtisamādhiprajñā dravyāṇi paṃca.",
+        "pradhan_fn": "none",
+        "other": "A dangling 'ca' has nothing to coordinate; the count of five matches the later 'tāny etāni pañca dravyāṇi' for the remainder (5 + 5 = 10)."
+      },
+      "rationale": "The faculties and powers are by name simply the five substances faith, vigour, mindfulness, concentration and wisdom; the following count (the remaining five, total ten) presupposes 'pañca'. Tibetan, Paramārtha and Yaśomitra all have 'five', and the MS seems to have paṃca where Pradhan prints ca."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 381, "base": "śraddhā^dhimuktasyākāyasākṣiṇo", "probably": "śraddhādhimuktasyākāyasākṣiṇo (stray mark; fn 1 Ms. śraddha)"},
+    {"page": 381, "base": "pra-hāyeha", "probably": "prahāyeha (line-break hyphen)"},
+    {"page": 382, "base": "etena tadgamanāt /5", "probably": "etena tadgamanāt / (footnote number 5)"},
+    {"page": 382, "base": "kathaṃ mārgatvam / 6", "probably": "kathaṃ mārgatvam / (footnote number 6)"},
+    {"page": 382, "base": "tajjātīyādadhimātra-7 taratvād", "probably": "footnote number 7 and line-break hyphen inside the word"},
+    {"page": 382, "base": "śamathavipaśyanā samatābhyāmayatnavāhitvāt", "probably": "śamathavipaśyanāsamatābhyāmayatnavāhitvāt (one compound, cf. Yaś y31443)"},
+    {"page": 382, "base": "kṣiprābhi-jñā", "probably": "kṣiprābhijñā"},
+    {"page": 383, "base": "vaibhāṣikāṇā mekādaśa", "probably": "vaibhāṣikāṇām ekādaśa"},
+    {"page": 383, "base": "samyak smṛtiśca", "probably": "samyaksmṛtiśca"}
+  ],
+  "notes": "MS sides 6.40a-6.42a are legible; images checked for every proposal. The passage 'bahava ime mārgabhedā uktā ... katividha eṣa samāsato mārga iti?' (p. 381) is printed by Pradhan in square brackets as if supplied, but the MS has it (6.40b l.11-12: 'bahava ime mārgabhedā uktā laukikalokottara...' and '...katividha eṣa samāsato mārga iti', visible in the image), and Tibetan/Paramārtha translate it; the brackets should go (not entered as a proposal since the wording is not changed). Smaller points not proposed: fn 1 p. 382 (Y. nirmuktaḥ without tat, MS prathama for prathamata) and fn 4 (Y. tena for etena) are indifferent variants; Yaś y31502 reads 'yathābhūtaṃ kṛtāpunaḥkartavyatāvabodhāc' (adverb) where Pradhan/MS compound 'yathābhūtakṛtā-' (fn 1 p. 383), no change in sense. The Tibetan in s12935 adds a clause for kṣiprābhijñā (yid rnon po'i ...) not in MS or Yaś; not proposed. Alignment for s12900-02 and s12927 is shifted by a sentence in Xuanzang/Paramārtha."
+}

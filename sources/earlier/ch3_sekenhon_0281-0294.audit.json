@@ -1,0 +1,129 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  281,
+  294
+ ],
+ "pages_read": [
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 282,
+   "printed_page": "274",
+   "note": "text",
+   "quote": "然し諸の大不善地〔法 akuśala-mahā-bhūmikāḥ〕は誦に隨應して（prasaṅgena）引かれたるものにして、先には誦せられざりき。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 146,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "pāṭhaprasaṅge nāsaṅjitāḥ",
+   "new": "pāṭhaprasaṅgenāsaṅjitāḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: translation gives (prasaṅgena)"
+   ],
+   "stance": "emends",
+   "comment": "The translation quotes (prasaṅgena) and renders 'drawn in (āsaṅjitāḥ) through the recitation', i.e. pāṭhaprasaṅgena āsaṅjitāḥ, not Pradhan's word division pāṭhaprasaṅge na āsaṅjitāḥ. Their Yaśomitra translation (p. 282 of the book) glosses it as 'added later' (後から增補せられた). No separate note; adopted in the translation. Image checked: (prasaṅgena) printed in the translation. Pradhan's own footnote: Y. ...nāsaṃhitāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 283,
+   "printed_page": "275",
+   "note": "text",
+   "quote": "それはまた如何ぞ識にてあるも而も三の和合には非ざることあらん。或は和合にして觸に非ざるあらん。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 146,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "saṃnipāto na ca sparśa iti",
+   "new": "saṃnipāto vā na ca sparśa iti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "The translation splits the sentence into two alternatives ('or a union that is not contact'), which suggests a reading like 'saṃnipāto vā na ca sparśaḥ'. Their Yaśomitra translation (book p. 283) quotes the lemma the same way: 「或は和合にして觸に非ざるあり」. No note, and no Sanskrit form is printed, so the exact reading is inferred. It may only be an interpretation of Pradhan's text.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 281,
+   "printed_page": "273",
+   "note": "3",
+   "quote": "例へば、所緣を異にする二觸の中において、⁽³⁾前なる觸を因として後なる觸において受が生ず、⁽³⁾といふことなり。 [note (3)……(3)]: (1)……(1)において言うたことが、ここにも適用される。 [note (1)]: 稱友疏に引かれてる梵文を基準にして譯した爲に、西藏譯の語調を用ひなかつたが、意味は同じである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 145,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "sparśayoḥ pūrvasparśahetukottarasya",
+   "new": "sparśayoḥ pūrvasparśahetukottaratra",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Notes (1)/(3) say the passage is translated on the basis of the Sanskrit quoted in Yaśomitra's Vyākhyā; the translation 「後なる觸において受が生ず」 renders Y.'s uttaratra (locative, as in the parallel pūrvasparśahetukā hy uttaratra sparśe vedanā just before), not Pradhan's uttarasya. Pradhan's own fn 13: 'Y. uttaratra'. Reading adopted in the translation, not argued in a note.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 281,
+   "printed_page": "273",
+   "note": "text",
+   "quote": "その故は、前なる觸を因として後なる觸において受が生ずる故に、一切の觸はみな受を有す。また一切の識がみな觸なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 145,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "sparśāḥ sarvavedanakāḥ",
+   "new": "sparśāḥ savedanakāḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「受を有す」 (and their Yaśomitra translation p.285 「諸觸は受を有するものである」) presupposes savedanakāḥ, matching savedanaka elsewhere in the passage (savedanakaṃ, avedanakam). Pradhan prints sarvavedanakāḥ; his fn 11 gives 'Y. saṃvedanakāḥ'. Implied by the translation only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 282,
+   "printed_page": "274",
+   "note": "text",
+   "quote": "爾らば經中に「所有ゆる受と、所有ゆる思と、所有ゆる想と、所有ゆる識との、これらの諸法は、相ひ雜はれるもの（saṃsṛṣṭāḥ）にして、相ひ離れたるものには非ず、」と説かれたるを如何にして通ずるか。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 146,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "yā ca vedanā yā ca saṃjñā yā ca ceta-nā",
+   "new": "yā ca vedanā yā ca cetanā yā ca saṃjñā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "The translation has the order vedanā, cetanā (思), saṃjñā (想), vijñāna, as does their Yaśomitra translation (p.290 「所有ゆる受と、所有ゆる思と、及び所有ゆる想と」) and the following sūtra yad vedayate tac cetayate ... saṃprajānīte. Pradhan's fn 3: 'Y. yā ca cetanā yā ca saṃjñā'. Our transcription keeps Pradhan's line-break hyphen in ceta-nā. Adopted in translation without a note.",
+   "audit": "added"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+  "chunk": "p395-397",
+  "proposals": [
+    {
+      "page": 395,
+      "pradhan": "na hi tena caittā na jñāyate",
+      "proposed": "na hi tena caittā na jñāyante",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.3b line 11 (row 8, first half) checked: 'na hi tena caittā na jñāyante', with plural -nte clearly written.",
+        "tib": "des ni (pha rol gyi) sems las byung ba (rnams) kyang mi shes pa ma yin: caittas are the plural subject.",
+        "xuanzang": "no help (not rendered).",
+        "paramartha": "由此智他心法非所知故: no help on number.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Grammar: the plural subject caittāḥ needs a plural verb."
+      },
+      "ms_ref": [{"side": "7.3b", "line": 11}],
+      "witnesses": {"MS": "caittā na jñāyante", "Tib": "sems las byung ba rnams kyang mi shes pa ma yin"},
+      "rationale": "The plural subject caittāḥ cannot take the singular jñāyate. The MS has jñāyante, so Pradhan's (or the press's) singular is a slip."
+    },
+    {
+      "page": 396,
+      "pradhan": "pravartanta ityekaikaṃ caturākāraṃ bhavanti",
+      "proposed": "pravartanta ityekaikaṃ caturākāraṃ bhavati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.4a line 9 (start of row 6) checked: 'raṃ bhavati / tathā paramanojñānaṃ', singular bhavati (OCR agrees).",
+        "tib": "re re zhing rnam pa bzhi bzhi yin no: no help on number.",
+        "xuanzang": "一一各有…四種行相: no help on number.",
+        "paramartha": "一一有四行相: no help on number.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "ekaikaṃ … caturākāraṃ is singular, so the verb should be singular too. The plural jñānāni is the subject of pravartante, not of the iti clause."
+      },
+      "ms_ref": [{"side": "7.4a", "line": 9}],
+      "witnesses": {"MS": "ekaikaṃ caturākāraṃ bhavati"},
+      "rationale": "In the iti clause the subject is the singular distributive ekaikaṃ (with the singular predicate caturākāraṃ). The MS's bhavati is grammatically required, and Pradhan's bhavanti is a carry-over from the plural jñānāni."
+    },
+    {
+      "page": 396,
+      "pradhan": "yadā cittaṃ gṛhṇā-ti na tadā cittānāṃ",
+      "proposed": "yadā cittaṃ gṛhṇāti na tadā caittān",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.4b line 1 (start) checked: 'ti / na tadā cittānāṃ yadā vedanāṃ'. The MS has the same corrupt cittānāṃ, which Pradhan follows.",
+        "tib": "de'i tshe sems las byung ba (rnams) mi 'dzin: 'does not grasp the caittas'.",
+        "xuanzang": "謂緣心時不緣心所 (in s13305): 'does not take the mental factors'.",
+        "paramartha": "是時若緣心為境，不能緣心法為境: 心法 = caitasika.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Parallel member: yadā vedanāṃ na tadā saṃjñām (accusative object of the same gṛhṇāti). The point (ekaikadravyagocara) is that the knowledge does not grasp mind and its factors together. 'na tadā cittānāṃ' (gen. pl. of citta) gives neither the right case nor the right sense."
+      },
+      "ms_ref": [{"side": "7.4b", "line": 1}],
+      "witnesses": {"MS": "na tadā cittānāṃ", "Tib": "sems las byung ba rnams mi 'dzin", "T1558": "不緣心所", "T1559": "不能緣心法為境"},
+      "rationale": "All three translations say that when mind is grasped the caittas are not grasped. The object of gṛhṇāti must be accusative, as in the parallel saṃjñām. Read caittān: the MS's cittānāṃ is an old corruption (citta/caitta confusion plus a genitive ending), and Pradhan prints it."
+    },
+    {
+      "page": 396,
+      "pradhan": "tatra /sarāgasaṃprayuktaṃ cittaṃ dvābhyāṃ sarāgaṃ",
+      "proposed": "tatra rāgasaṃprayuktaṃ cittaṃ dvābhyāṃ sarāgaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.4b line 2 (row 2, right part) checked: after 'saṃyogasarāgatā ca' the MS appears to read 'tatra sarāgasaṃprayuktaṃ cittaṃ dvābhyāṃ'. There seems to be an extra sa- before rāga (OCR 'tatsarāgasaprayukta'), but the akṣara is not fully certain.",
+        "tib": "de la 'dod chags dang mtshungs par ldan pa'i sems ni gnyis kyis 'dod chags dang bcas pa yin no: 'the mind associated with rāga'.",
+        "xuanzang": "貪相應心具由二義.",
+        "paramartha": "若心與欲相雜，由二義有欲.",
+        "yasomitra": "y32593: 'tatra rāgasaṃprayuktaṃ cittaṃ dvābhyāṃ sarāgaṃ. tato 'nyat sāsravaṃ saṃyogasarāgam iti vacanāt' (verbatim citation of this sentence).",
+        "pradhan_fn": "none",
+        "other": "'sarāga-saṃprayukta' ('associated with the sarāga [mind]') is meaningless. It is the mind associated with rāga that is sarāga in both ways (saṃsṛṣṭa and saṃyoga)."
+      },
+      "ms_ref": [{"side": "7.4b", "line": 2}],
+      "witnesses": {"MS": "tatra sarāgasaṃprayuktaṃ (apparently)", "Tib": "'dod chags dang mtshungs par ldan pa'i sems", "T1558": "貪相應心", "T1559": "心與欲相雜", "Yaś": "tatra rāgasaṃprayuktaṃ cittaṃ dvābhyāṃ sarāgaṃ"},
+      "rationale": "The definition requires 'the mind associated with rāga', as Yaśomitra's verbatim citation and all translations show. The sa- is a dittography from the surrounding sarāga- compounds (the MS seems to have it already). Pradhan's stray '/' is probably a transcription artefact."
+    },
+    {
+      "page": 396,
+      "pradhan": "atra tu sūtre rāgasaṃprayuktaṃ sarāgaṃ",
+      "proposed": "atra tu sūtre rāgasaṃprayuktaṃ cittaṃ sarāgaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.4b line 4 (row 3 R) checked: 'rāgasaṃprayuktaṃ cittaṃ sarāgaṃ rāgapratipakṣo vigatarāgam ityeke'. cittaṃ is clearly written (OCR also 'saprayuktacittasarāga').",
+        "tib": "mdo 'dir ni 'dod chags dang mtshungs par ldan pa'i sems ni 'dod chags dang bcas pa yin: sems is present.",
+        "xuanzang": "經言有貪心者，唯說第一貪相應心: 心 is present.",
+        "paramartha": "此經中所說有欲，是相應有欲: no help.",
+        "yasomitra": "y32410, Yaś's paraphrase of this sentence for dveṣa: 'atra tu sūtre dveṣasaṃprayuktaṃ cittaṃ sadveṣaṃ dveṣapratipakṣo vigatadveṣam iti'. cittaṃ is present.",
+        "pradhan_fn": "none",
+        "other": "The sūtra term is sarāgaṃ cittam, and the immediately preceding definition reads rāgasaṃprayuktaṃ cittaṃ."
+      },
+      "ms_ref": [{"side": "7.4b", "line": 4}],
+      "witnesses": {"MS": "rāgasaṃprayuktaṃ cittaṃ sarāgaṃ", "Tib": "'dod chags dang mtshungs par ldan pa'i sems", "T1558": "貪相應心", "Yaś": "dveṣasaṃprayuktaṃ cittaṃ sadveṣaṃ (parallel)"},
+      "rationale": "The MS, the Tibetan, Xuanzang and Yaśomitra's parallel all have cittaṃ. Pradhan has dropped a word that the MS clearly writes."
+    },
+    {
+      "page": 396,
+      "pradhan": "tasmādrāgasaṃprayuktatayā'pi sarāgaṃ cittamatreṣṭavyamityapare",
+      "proposed": "tasmādrāgasaṃyuktatayā'pi sarāgaṃ cittamatreṣṭavyamityapare",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.4b line 7 (row 5 L, end) checked: 'tasmād rāgasaṃyuktatayāpi sarāgaṃ'. Between saṃ and kta there is only one akṣara (yu), unlike '-saṃprayuktam' two rows above, so the MS reads saṃyukta- (the OCR's 'saṃprayuktayāvi' is wrong).",
+        "tib": "'dod chags dang ldan pas kyang 'dod chags dang bcas pa'i sems su 'dod par bya: ldan pa (= saṃyukta), as distinct from mtshungs par ldan pa (= saṃprayukta) used just before.",
+        "xuanzang": "是故應許餘師所說，為貪所繫名有貪心: 貪所繫 = rāgasaṃyukta.",
+        "paramartha": "是故與欲相應心，此中說名有欲: ambiguous (相應 is used loosely).",
+        "yasomitra": "y32415–16: 'tasmād rāgasaṃyuktatayāpi sarāgaṃ cittam atreṣṭavyaṃ. apiśabdād rāgasaṃprayuktatayāpīty apare'. Again y32595: 'rāgasaṃyuktatayāpi sarāgaṃ cittam atreṣṭavyam iti vacanāt'. Yaś's gloss of api ('also by being associated') makes sense only if the text has saṃyukta.",
+        "pradhan_fn": "none",
+        "other": "Argument: the eke restricted sarāga to rāgasaṃprayukta. The apare answer that sarāga must also cover rāgasaṃyukta (saṃyoga-sarāgatā). Saying 'also by saṃprayukta' would repeat the opponents' position."
+      },
+      "ms_ref": [{"side": "7.4b", "line": 7}],
+      "witnesses": {"MS": "rāgasaṃyuktatayāpi", "Tib": "'dod chags dang ldan pas kyang", "T1558": "為貪所繫", "Yaś": "rāgasaṃyuktatayāpi sarāgaṃ cittam atreṣṭavyaṃ"},
+      "rationale": "The apare's point is that the mind bound by rāga (saṃyukta) is also sarāga, against those who allow only the associated (saṃprayukta) mind. The MS, Yaśomitra (cited twice), the Tibetan ldan pa and Xuanzang's 貪所繫 all have saṃyukta. Pradhan's saṃprayukta destroys the argument."
+    },
+    {
+      "page": 396,
+      "pradhan": "\"saṃkṣiptaṃ cittaṃ yathābhūtaṃ prajānāti/ tajjñānaṃ catvāri jñānāni\" dha-rmajñānamanvayajñānaṃ saṃvṛtijñānaṃ mārgajñānami\"ti",
+      "proposed": "\"saṃkṣiptaṃ cittaṃ yathābhūtaṃ prajānāti/ tajjñānaṃ catvāri jñānāni dharmajñānamanvayajñānaṃ saṃvṛtijñānaṃ mārgajñānami\"ti",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "The MS has no quotation marks. Images 7.4b line 10 and 7.5a line 1 give the text continuously, '…catvāri jñānāni / dharmajñānam anvayajñānaṃ saṃvṛtijñānaṃ mārgajñānam iti'.",
+        "tib": "…de shes pa'i shes pa ni bzhi ste/ chos shes pa dang/ rjes su shes pa dang/ kun rdzob shes pa dang/ lam shes pa'o zhes 'byung ba dang yang 'gal bar 'gyur ro: the list falls inside the quotation closed by zhes.",
+        "xuanzang": "如實知聚心，具足有四智，謂法智、類智、世俗智、道智: one quoted statement.",
+        "paramartha": "若如實知略心，此智成四智，謂法智、類智、世俗智、道智: one quoted statement.",
+        "yasomitra": "y32431–38: Yaś argues that the śāstra's list should then have said 'dve jñāne dharmajñānaṃ saṃvṛtijñānaṃ ca'. That is, he treats the enumeration as part of the śāstra's wording.",
+        "pradhan_fn": "none",
+        "other": "Pradhan opens one quotation and closes it twice. The closing mark after jñānāni leaves the list outside the citation, although the iti marks it as part of the cited śāstra."
+      },
+      "ms_ref": [{"side": "7.4b", "line": 10}, {"side": "7.5a", "line": 1}],
+      "witnesses": {"MS": "catvāri jñānāni / dharmajñānam … mārgajñānam iti", "Tib": "… lam shes pa'o zhes 'byung ba", "T1558": "具足有四智，謂法智、類智、世俗智、道智", "T1559": "此智成四智，謂法智、類智、世俗智、道智"},
+      "rationale": "The enumeration of the four knowledges belongs to the cited Abhidharma passage. Yaśomitra's argument depends on it, and both Chinese versions and the Tibetan quote it as one statement. The closing mark after jñānāni should go, so that the quotation runs to …mārgajñānam iti."
+    },
+    {
+      "page": 397,
+      "pradhan": "kliṣṭasāmānye'pi taddoṣa - saṃdarśanāt",
+      "proposed": "kliṣṭasāmānye'pi taddoṣaviśeṣasaṃdarśanāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.5b line 10 (row 7, first half) checked: 'kliṣṭasāmānye'pi taddoṣasaṃdarśanāt / ityapyetat'. The MS lacks viśeṣa (Pradhan follows the MS and marks the gap).",
+        "tib": "de'i nyes pa'i khyad par yang dag par bstan pa'i phyir: 'because the specific fault of each is shown' (khyad par = viśeṣa).",
+        "xuanzang": "而為顯其過失差別: 差別 = viśeṣa.",
+        "paramartha": "由顯彼過失差別故: 差別 = viśeṣa.",
+        "yasomitra": "y32528: 'kliṣṭasāmānye 'pi … teṣāṃ doṣaviśeṣasaṃdarśanād [printed doṣāviśeṣa-]'. y32529: '…ity evamādidoṣe viśeṣasaṃdarśanād ukta evārthaviśeṣo bhavati'.",
+        "pradhan_fn": "fn. 6 'Y. adds विशेष'",
+        "other": "The next sentence is the exact counterpart: 'evaṃ kuśalasyāpi guṇaviśeṣasaṃdarśanād ukta evārthaviśeṣo bhavati'. The argument is that the terms do have distinct meanings (arthaviśeṣa) because they show different faults."
+      },
+      "ms_ref": [{"side": "7.5b", "line": 10}],
+      "witnesses": {"MS": "taddoṣasaṃdarśanāt", "Tib": "de'i nyes pa'i khyad par yang dag par bstan pa'i phyir", "T1558": "顯其過失差別", "T1559": "顯彼過失差別", "Yaś": "doṣaviśeṣasaṃdarśanād"},
+      "rationale": "The reply claims an arthaviśeṣa for the terms, which only follows if they show a specific fault each (doṣaviśeṣa). The parallel guṇaviśeṣasaṃdarśanāt, Yaśomitra and all three translations require viśeṣa. The MS has lost it by haplography (-doṣa-viśeṣa-saṃ-)."
+    },
+    {
+      "page": 397,
+      "pradhan": "layābhiśaṅka vā akālastasminsamaye",
+      "proposed": "layābhiśaṅki vā akālastasminsamaye",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.6a line 2 (row 2, first half) checked: 'bhavati layābhiśaṅki vā akālas tasmin samaye'. The final akṣara has the i-mātrā (OCR 'layābhiśāli vā').",
+        "tib": "sems zhum pa dang zhum par dogs pa de'i tshe: 'apprehensive of becoming slack'. This supports an adjective agreeing with cittam, but cannot decide laya- vs līna-.",
+        "xuanzang": "恐沈: same sense.",
+        "paramartha": "或疑欲下劣: same sense.",
+        "yasomitra": "y32541: 'līnābhiśaṃki līnam etad bhaviṣyatīty abhiśaṃkato līnābhiśaṃki'. Yaś has the -in adjective, with līna- instead of laya-.",
+        "pradhan_fn": "fn. 8 'Y. लीनाभिशङ्कि'",
+        "other": "The parallel clause in the same quotation reads auddhatyābhiśaṅki vā. 'layābhiśaṅka' is not a possible nominative agreeing with cittam."
+      },
+      "ms_ref": [{"side": "7.6a", "line": 2}],
+      "witnesses": {"MS": "layābhiśaṅki vā", "Tib": "zhum par dogs pa", "T1558": "恐沈", "T1559": "疑欲下劣", "Yaś": "līnābhiśaṃki"},
+      "rationale": "The predicate of cittam must be the -in adjective -abhiśaṅki, as in the parallel auddhatyābhiśaṅki. The MS reads it, and so does Yaśomitra. Whether the first member was laya- (MS) or līna- (Yaś) cannot be decided from the translations, so the MS's laya- is kept."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 395, "base": "kāmadhātostu nānvayam //6//", "probably": "kāmadhātostu nānvayam //9//"},
+    {"page": 395, "base": "kṛtakṛtya-taḥ", "probably": "kṛtakṛtyataḥ"},
+    {"page": 396, "base": "saṃyogasarāga tayā sarāgam", "probably": "saṃyogasarāgatayā sarāgam"},
+    {"page": 396, "base": "vikṣiptaṃ kliṣṭaṃ 'vikṣepasaṃprayogāt", "probably": "vikṣiptaṃ kliṣṭaṃ vikṣepasaṃprayogāt"},
+    {"page": 397, "base": "evamavyuyupaśāntaṃ", "probably": "evamavyupaśāntaṃ"},
+    {"page": 397, "base": "bhāvitatvāt a vimuktaṃ", "probably": "bhāvitatvāt / avimuktaṃ"},
+    {"page": 397, "base": "kliṣṭacittaṃ 1 dvābhyām", "probably": "kliṣṭacittaṃ dvābhyām (footnote digit)"}
+  ],
+  "notes": "MS sides 7.3a–7.6a are legible (not the damaged plate). Places considered and not proposed: (1) p.396 'saṃyogasarāgatā' / 'saṃyogasarāgatayā' (MS saṃyoga-, Yaś saṃyukta- in y32379/y32384 but saṃyoga- in y32387): an equivalent variant, left alone. (2) p.396 '[sāsravaṃ] cittamakliṣṭaṃ': Pradhan brackets sāsravaṃ. The MS has it (7.4b l.6, OCR 'sāsravā'), but Yaś (y32403–4) and the Tibetan lack it. It is likely a gloss, but Pradhan has already marked it. (3) p.397 'kiṃ punarbodhyaṅgānāṃ': Yaś (y32563) and Tib ('ci 'di la') have atra. The MS (image 7.6a l.4 end, 'kiṃ punar bo-') lacks it, and the sense is unaffected, so this is noted only. (4) p.396–7 'mūlamūlyaparivārānuparivartakabalālpabahutvāc ca': the MS also seems to read -vartaka- (7.5a l.2), so it is not emended, though -anuparivarta-bala- would be smoother. (5) p.397 'kliṣṭacittaṃ dvābhyām' vs Y. 'kliṣṭaṃ hi': Yaś's own framing, not a better text. The p.396 'tatra sarāgasaṃprayuktaṃ' reading of the MS is not fully certain on the image."
+}

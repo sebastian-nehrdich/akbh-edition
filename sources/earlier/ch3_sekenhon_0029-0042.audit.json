@@ -1,0 +1,11 @@
+{"tag": "ch3_sekenhon", "pages": [29, 42], "pages_read": [29,30,31,32,33,34,35,36,37,38,39,40,41,42], "notes_seen": 16,
+ "remarks": "Audit: first pass had no items. Notes 2-5 (p29, end of 第三項) and 1-12 (pp34-35, 第四項) re-checked on the images: they concern the Vyākhyā (梵文テキスト = Wogihara's edition of Yaśomitra, 1955 book predates Pradhan; notes 2, 8, 11, 12), the Tibetan (3, 4, 7), Xuanzang/Paramārtha/Saṃghabhadra (1-6) or interpretation (9, 10); none proposes an AKBh reading. Added one adopted reading in the 第五項 translation (p38): nirmāpaka-citta for Pradhan's nirmāyakacitto'pi (note 5 itself is printed after p42).",
+ "items": [
+  {"jp_page": 38, "printed_page": "22", "note": "text",
+   "quote": "或は變化の自在力によりて、能變化の心(nirmāpaka-citta)に對しても貪あり。5)",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 113, "pradhan_line": 18, "cited_ref": "",
+   "old": "nirmāyakacitto'pi rāgaḥ", "new": "nirmāpakacitte'pi rāgaḥ", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "Reading adopted in the translation, with the Sanskrit form in parentheses; Pradhan's own footnote 4 records Y. nirmāpaka. The locative -citte is inferred from the translation 「に對しても」 (cf. preceding nirmāṇacitte kathaṃ kāmarāgaḥ); the book only prints the stem nirmāpaka-citta. Note 5 attached here is printed after p42 (outside this range) and should be checked by the next chunk. Pradhan line 18-19 (word broken across the line).",
+   "audit": "added"}
+ ]}

@@ -1,0 +1,387 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  71,
+  84
+ ],
+ "pages_read": [
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84
+ ],
+ "notes_seen": 38,
+ "items": [
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "5",
+   "quote": "〔　〕内、漢訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 292,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "kiṃ sarve janiṣyanta",
+   "new": "kiṃ sarve sattvā janiṣyanta",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「あらゆる〔有情〕は〔死後、再び〕生れるか」: the bracket (有情) is supplied from the Chinese (一切有情). No Sanskrit given by the book; 'sattvā' is our reconstruction of what the supplement implies."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "6",
+   "quote": "saṃkleśā は平川索引により sakleśā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 292,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "vyākarttavyaṃ saṃkleśā",
+   "new": "vyākarttavyaṃ sakleśā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's own footnote 3: Y. sakleśāḥ."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "7",
+   "quote": "〔　〕内、玄奘訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 292,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "vibhajyavyākaraṇīyaṃ 6 syāt",
+   "new": "vibhajyavyākaraṇīyaṃ syāt [+ clause from Xuanzang: ekāṃśena jñāpite 'py ekadeśo 'spaṣṭa iti, no Sanskrit given]",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Translation adds 〔総括して知らしめてもまだ部分的には明瞭ではないからである。〕 after Vasubandhu's reply that the question 'will the dying be reborn' is to be answered vibhajya; supplied from Xuanzang. The bracketed Sanskrit in 'new' is only a gloss of the Japanese; the book gives no Sanskrit."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "10",
+   "quote": "tuṣṇīṃ は平川索引により tūṣṇīṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "yāvattūṣṇīṃ vā tiṣṭhati",
+   "new": "yāvattūṣṇīṃ vā tiṣṭhati",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed tuṣṇīṃ according to the book; our transcription already reads tūṣṇīṃ."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "11",
+   "quote": "paripṛcchayaiva は AKVy に従って paripṛcchyaiva ca に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "paripṛcchayaiva 4 vyākaraṇāt",
+   "new": "paripṛcchyaiva ca vyākaraṇāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote 4: Y. paripṛcchyaiva ca."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "12",
+   "quote": "bhikṣavaḥ は bhikṣava に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "katamaśca bhikṣavaḥ ekāṃśavyākaraṇīyaḥ",
+   "new": "katamaśca bhikṣava ekāṃśavyākaraṇīyaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Sandhi before vowel; marker (12) at 「①では比丘たちよ、総括して回答すべき問いとは何か」."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "13",
+   "quote": "sa ced は saced に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 293,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "sa cedevaṃ vadedaudārikaṃ",
+   "new": "sacedevaṃ vadedaudārikaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "14",
+   "quote": "ahaṃ āyuṣmann はチベット訳に従い aham āyuṣmann に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 25,
+   "cited_ref": "",
+   "old": "khalvahamāyuṣmannātmānaṃ",
+   "new": "khalvahamāyuṣmannātmānaṃ",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads aham āyuṣmann (sandhi-joined)."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "15",
+   "quote": "ayam i は ayam hi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 26,
+   "cited_ref": "",
+   "old": "ayaṃ hi paripṛcchya",
+   "new": "ayaṃ hi paripṛcchya",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan as 'ayam i'; our transcription already reads ayaṃ hi."
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "104",
+   "note": "16",
+   "quote": "antavāṃ antataḥ は平川索引により antavān anantaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "antavānantataḥ",
+   "new": "antavānanantaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "The Devanagari print OCR shows अन्तवाननन्तः; our IAST transcription reads antavānantataḥ."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "1",
+   "quote": "saṃprayuktaḥ は AKVy に従い saṃyuktaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "sa tena tasmin saṃprayuktaḥ",
+   "new": "sa tena tasmin saṃyuktaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "2",
+   "quote": "atīte na は atītena に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 294,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "vaktavyamatītena kasmin",
+   "new": "vaktavyamatītena kasmin",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan breaks atīte-na across lines 4-5; our transcription already joins it."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "3",
+   "quote": "ḍavidyāḥ は ºvidyāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "dṛṣṭivicikitsā'vidyāḥ",
+   "new": "dṛṣṭivicikitsā'vidyāḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book reports a misprinted ḍa for the avagraha in Pradhan; our transcription already has the avagraha."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "4",
+   "quote": "saṃyutas は AKVy に従い saṃyuktas に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "saṃyutastraiyadhvike",
+   "new": "saṃyuktastraiyadhvike",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari OCR of Pradhan shows संयुक्त with footnote 3 'Y. saṃyuktaḥ', so Pradhan's main text probably reads saṃyutas as our transcription does."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "5",
+   "quote": "pañca vijñānakāyikā は pañcavijñānakāyikā に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 294,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "ye pañca vijñānakāyikā",
+   "new": "ye pañcavijñānakāyikā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "6",
+   "quote": "utpattidharmābhir は平川索引により utpattidharmibhir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "utpattidharmabhireva",
+   "new": "utpattidharmibhireva",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan as utpattidharmābhir; our transcription has utpattidharmabhir."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "7",
+   "quote": "eva はチベット訳に従い evaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "dharmabhireva / taireva",
+   "new": "dharmabhirevaṃ / taireva",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "utpattidharmabhir eva -> evaṃ ('thus far the ones liable to arise'); translation 「…と〔繋がれるの〕は以上のようである」."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "8",
+   "quote": "utpattidharmābhir は AKVy に従い utpattidharmibhir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "anutpattidharmabhiḥ",
+   "new": "anutpattidharmibhiḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 不生の性質ある五識身〔相応〕の〔煩悩〕, i.e. anutpattidharmabhiḥ."
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "110",
+   "note": "9",
+   "quote": "文中のダンダは除く。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 294,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "vastuni saṃyuktaḥ / traiyadhvike'pi",
+   "new": "vastuni saṃyuktaḥ traiyadhvike'pi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「三世の事物すべてに対して〔人は〕繋がれる」."
+  }
+ ]
+}

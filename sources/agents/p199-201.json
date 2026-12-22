@@ -1,0 +1,205 @@
+{
+  "chunk": "p199-201",
+  "proposals": [
+    {
+      "page": 199,
+      "pradhan": "vidhipūrvaṃ kṛtvā'bhyupagamaḥ pratiṣiddhātkarmaṇaḥ kāyavācau saṃvṛṇoti",
+      "proposed": "vidhipūrvaṃ kṛtvābhyupagamaṃ pratiṣiddhātkarmaṇaḥ kāyavācau saṃvṛṇoti",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.8a line 10 (crop 0.40-0.70): kṛtvābhyupagama followed by a visarga-like sign, i.e. the MS seems to share Pradhan's -maḥ; not fully certain.",
+        "tib": "cho ga sngon du btang ba'i khas blangs te las bkag nas lus dang ngag dag sdom par byed: 'having made the commitment preceded by the rite, he restrains body and speech from the prohibited action'; the commitment is the object of the making, not a nominative subject.",
+        "xuanzang": "謂由思願力先立要期，能定遮防身語惡業: 'having first set up a vow', again object of the action.",
+        "paramartha": "由故意先作受方便，於如所遮業護持身口: 'first making the act of taking [the precepts]'.",
+        "yasomitra": "y18765-6 vidhipūrvam iti. śīlagrahaṇavidhipūrvaṃ (glosses only vidhipūrvam).",
+        "pradhan_fn": "none",
+        "other": "kṛtvā needs an object. A nominative abhyupagamaḥ cannot be construed: the subject of saṃvṛṇoti is the person. An alternative fix with the same one-letter change is kṛtābhyupagamaḥ (bahuvrīhi, 'one who has made the commitment')."
+      },
+      "ms_ref": [{"side": "4.8a", "line": 10}],
+      "witnesses": {"MS": "kṛtvābhyupagamaḥ (apparently)", "Tib": "cho ga sngon du btang ba'i khas blangs te", "T1558": "先立要期", "T1559": "先作受方便", "Yaś": "vidhipūrvam iti"},
+      "rationale": "The gerund kṛtvā has no object and abhyupagamaḥ (nom.) has no verb or role in the clause. All translations render 'having made the commitment (preceded by the rite)'. Read abhyupagamaṃ (or kṛtābhyupagamaḥ). The MS seems to share the error, so this is a conjecture."
+    },
+    {
+      "page": 199,
+      "pradhan": "syādakriyāṃ pratijñāṃ saṃsmṛtya",
+      "proposed": "syādakriyāpratijñāṃ saṃsmṛtya",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.8a line 11 (crop 0.40-0.75): syādakriyāpratijñāṃ, written continuously with no anusvāra after kriyā (the OCR also has akriyā pratijñā).",
+        "tib": "mi bya bar dam bcas pa yang dag par dran zhing: 'recollecting the vow of not-doing', a determinative relation.",
+        "xuanzang": "先立誓限定不作惡，後數憶念 (paraphrase, no help on the form).",
+        "paramartha": "憶持，先不作惡誓: 'the vow of not doing evil'.",
+        "yasomitra": "y18778 ayam akriyāpratijñām anusmṛtya dauḥśīlyaṃ na kuryād iti (compound).",
+        "pradhan_fn": "none",
+        "other": "akriyā is a noun ('non-doing'). It cannot qualify pratijñā as an adjective, so akriyāṃ pratijñāṃ is ungrammatical."
+      },
+      "ms_ref": [{"side": "4.8a", "line": 11}],
+      "witnesses": {"MS": "akriyāpratijñāṃ", "Tib": "mi bya bar dam bcas pa", "T1559": "不作惡誓", "Yaś": "akriyāpratijñām anusmṛtya"},
+      "rationale": "Pradhan's akriyāṃ splits a compound 'vow of non-doing' into two accusatives that do not agree in sense. The MS and Yaśomitra's paraphrase both have the compound akriyāpratijñām, and the Tibetan renders a genitive relation."
+    },
+    {
+      "page": 199,
+      "pradhan": "jātastadutpādayati tadbhūmikānyupādāya",
+      "proposed": "jātastadutpādayati tadbhūmikāni mahābhūtānyupādāya",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.9a line 3 (crop 0.00-0.40): ...yati tadbhūmikāni mahābhūtānyupādāya tadveditavyam, mahābhūtāni clearly written.",
+        "tib": "D4090: de'i sa pa'i 'byung ba chen po dag rgyur byas pa; D4091: sa de pa'i 'byung ba chen po rnams rgyur byas pa. Both have 'byung ba chen po (= mahābhūta).",
+        "xuanzang": "即是此地大種所造",
+        "paramartha": "即依此地四大生",
+        "yasomitra": "y18916 tadbhūmikāni mahābhūtāny upādāyotpadyate (in his restatement of this rule).",
+        "pradhan_fn": "p.199 fn 7: MS. tat bhūmi... (Pradhan records the MS here but not the extra word).",
+        "other": "The parallel statements just before use the full expression (kāmāvacarāṇyeva mahābhūtānyupādāya)."
+      },
+      "ms_ref": [{"side": "4.9a", "line": 3}],
+      "witnesses": {"MS": "tadbhūmikāni mahābhūtānyupādāya", "Tib": "de'i sa pa'i 'byung ba chen po dag", "T1558": "此地大種", "T1559": "此地四大", "Yaś": "tadbhūmikāni mahābhūtāny upādāya"},
+      "rationale": "The MS, both Tibetan versions, both Chinese versions and Yaśomitra's restatement have the noun mahābhūtāni here. Pradhan's text leaves tadbhūmikāni without its noun. Restore it."
+    },
+    {
+      "page": 200,
+      "pradhan": "naiḥṣyandikānyeva bhūtānyupādāya cittacaittāni copādāyāvijñaptirbhavati",
+      "proposed": "naiḥṣyandikānyeva bhūtānyupādāyopāttāni copādāyāvijñaptirbhavati",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.9a line 5 (end, crop 0.75-1.00) and line 6: ...naiḥṣyandikānyeva bhūtānyupādāya [one ligature, ttā or jñā] / ni copādāyāvijñaptirbhavati. The MS has only a two-syllable ...āni word here, no cittacai-. The ligature most likely represents (upā)ttāni, with upā- lost by haplography after upādāya.",
+        "tib": "D4090: rgyu mthun pa dang zin pa'i 'byung ba dag kho na rgyur byas nas skye; D4091: rgyu mthun pa las byung ba dang zin pa'i 'byung ba chen po rnams nyid rgyur byas nas. zin pa = upātta. No mention of citta-caitta.",
+        "xuanzang": "not covered by the aligned segment (verse 等流有受別異大生 in the following part has 有受 = upātta).",
+        "paramartha": "等流果心心法所取四大: 'four great elements that are naiḥṣyandika and appropriated by mind and mental factors', a gloss of upātta (cf. Yaś y18825 cittacaittādhiṣṭhāna).",
+        "yasomitra": "y18837-8 niṣyandopāttabhūtajeti. naiṣyandikopāttamahābhūtajā.",
+        "pradhan_fn": "p.200 fn 3: MS. tāni. cittacai seems to be dropped. So Pradhan's cittacaittāni is his own supplement to the MS reading tāni.",
+        "other": "The kārikā being explained is niṣyandopāttabhūtajā. The avijñapti is upādāyarūpa and derives from mahābhūtas, not from citta-caittas; 'taking citta-caittas as upādāna' is doctrinally impossible."
+      },
+      "ms_ref": [{"side": "4.9a", "line": 5}, {"side": "4.9a", "line": 6}],
+      "witnesses": {"MS": "bhūtānyupādāya ttāni(?) copādāya", "Tib": "rgyu mthun pa dang zin pa'i 'byung ba", "T1559": "等流果心心法所取四大", "Yaś": "naiṣyandikopāttamahābhūtajā"},
+      "rationale": "Pradhan supplied cittacaittāni from the MS fragment -tāni (his fn 3), apparently guided by Paramārtha's gloss 心心法所取. The bhāṣya is glossing kārikā niṣyandopāttabhūtajā, and the Tibetan and Yaśomitra have upātta. The fragment -ttāni fits (upā)ttāni, while cittacaittāni gives a doctrinally impossible statement."
+    },
+    {
+      "page": 200,
+      "pradhan": "dhyānānāsravasaṃvarau vijñaptiḥ samādhijā",
+      "proposed": "dhyānānāsravasaṃvarāvijñaptiḥ samādhijā",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.9a line 7 (crop 0.45-1.00): ...bhūtajā // dhyānānāsravasaṃvarāvijña- (ptiḥ on line 8), i.e. saṃvarāvijñaptiḥ in one word, not saṃvarau vijñaptiḥ.",
+        "tib": "ting nge 'dzin las skyes pa ni bsam gtan dang zag pa med pa'i sdom pa'i rnam par rig byed ma yin pa yin te: 'the samādhija is the avijñapti of the dhyāna and anāsrava saṃvara'.",
+        "xuanzang": "定生無表差別有二，謂諸靜慮無漏律儀 (無表 = avijñapti).",
+        "paramartha": "定無教、無流無教，皆從定心生 (無教 = avijñapti).",
+        "yasomitra": "y18845 dhyānānāsravajasaṃvarāvijñaptiḥ samādhijety ucyate.",
+        "pradhan_fn": "p.200 fn 4 (MS samādhijo) concerns the preceding kārikā word, not this place.",
+        "other": "The whole passage (kārikās 5-6) concerns the avijñapti. The next sentence (sā ... mahābhūtānyupādāyotpadyate, abhinna, seven avijñaptis of the prātimokṣa contrasted) only fits avijñapti. A samādhija vijñapti does not exist, since vijñapti occurs only in the savicāra levels (kārikā 7)."
+      },
+      "ms_ref": [{"side": "4.9a", "line": 7}, {"side": "4.9a", "line": 8}],
+      "witnesses": {"MS": "dhyānānāsravasaṃvarāvijñaptiḥ", "Tib": "bsam gtan dang zag pa med pa'i sdom pa'i rnam par rig byed ma yin pa", "T1558": "靜慮無漏律儀 ... 無表", "T1559": "定無教、無流無教", "Yaś": "dhyānānāsravajasaṃvarāvijñaptiḥ samādhijety ucyate"},
+      "rationale": "Pradhan divided saṃvarāvijñaptiḥ (= saṃvara-avijñaptiḥ) as a dual saṃvarau plus vijñaptiḥ. This turns the samādhija avijñapti into a vijñapti, which contradicts the doctrine and the whole context. The MS, Tibetan, both Chinese versions and Yaśomitra all have avijñapti."
+    },
+    {
+      "page": 200,
+      "pradhan": "samādhijau pacayikānupāttābhinnabhūtajā",
+      "proposed": "samādhijaupacayikānupāttābhinnabhūtajā",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.9a line 7 (crop 0.00-0.55): samādhijopacayikānupāttābhinnabhūtajā, written continuously (o for au, as Pradhan's fn 4 notes).",
+        "tib": "ting 'dzin skyes 'byung ma zin dang / rgyas byung tha dad min las skye: rgyas (pa las) byung = aupacayika.",
+        "xuanzang": "定生依長養，無受無異大 (長養 = aupacayika).",
+        "paramartha": "定生增長果，無取異大生 (增長 = aupacayika).",
+        "yasomitra": "not quoted as a pratīka (y18842 samādhijeti vistaraḥ).",
+        "pradhan_fn": "p.200 fn 4: MS. samādhijo; fn 5: MS ...saṃbhūtānyo (same phenomenon in the bhāṣya).",
+        "other": "samādhijā aupacayika- becomes samādhijaupacayika- by sandhi. The separated form produces the non-word pacayikā and invites reading samādhijau as a dual. The same split recurs in the bhāṣya, samādhisaṃbhūtānyau pacayikānyanupāttāni, which should likewise read samādhisaṃbhūtānyaupacayikānyanupāttāni."
+      },
+      "ms_ref": [{"side": "4.9a", "line": 7}],
+      "witnesses": {"MS": "samādhijopacayikānupāttābhinnabhūtajā", "Tib": "rgyas byung", "T1558": "長養", "T1559": "增長"},
+      "rationale": "The kārikā has samādhijā + aupacayika- in sandhi. Pradhan's word space yields the non-word pacayikā and a spurious dual samādhijau, which is probably the source of his misreading of the following bhāṣya (saṃvarau vijñaptiḥ). All translations have aupacayika. The same division should be corrected in samādhisaṃbhūtānyau pacayikāny."
+    },
+    {
+      "page": 201,
+      "pradhan": "akuśalaṃ vastu karma kāmadhātau veditavyam",
+      "proposed": "akuśalaṃ tu karma kāmadhātau veditavyam",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.9b line 11 (crop 0.45-1.00): akuśalaṃ tu karma kāmadhātau veditavyaṃ, clearly tu with no vas-.",
+        "tib": "mi dge ba'i las ni 'dod pa'i khams na yod par rig par bya'o (ni = tu; no word for vastu).",
+        "xuanzang": "於中不善在欲非餘 (no 'vastu').",
+        "paramartha": "若惡業，應知唯於欲界中 (no 'vastu').",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "vastu karma ('a thing, karma') has no construction here. This bhāṣya sentence simply resolves kārikā aśubhaṃ punaḥ kāme."
+      },
+      "ms_ref": [{"side": "4.9b", "line": 11}],
+      "witnesses": {"MS": "akuśalaṃ tu karma", "Tib": "mi dge ba'i las ni", "T1559": "若惡業"},
+      "rationale": "vastu is meaningless in the sentence. The MS reads tu, and the Tibetan has the matching particle ni. Possibly a slip of our transcription rather than Pradhan's print, but in either case the text should read tu."
+    },
+    {
+      "page": 201,
+      "pradhan": "kuśalāvyākṛtaṃ tu sarvatrāprativedhāt",
+      "proposed": "kuśalāvyākṛtaṃ tu sarvatrāpratiṣedhāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.10a line 1 (crop 0.30-0.55): sarvatrāprati-?-dhāt. The third akṣara looks like ṣe, but ṣ and v are close in this hand, and the OCR reads ve.",
+        "tib": "dge ba dang lung du ma bstan pa ni ma bkag pa'i phyir thams cad na yod do: 'because they are not excluded' (bkag pa = pratiṣiddha).",
+        "xuanzang": "以於頌中不別遮故: 'because the verse does not specifically exclude them'.",
+        "paramartha": "以不遮故",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra (T1563): 不別遮故. The argument is that the kārikā restricts only the akuśala to kāmadhātu, and does not exclude (pratiṣedha) kuśala and avyākṛta elsewhere. aprativedha ('non-penetration') makes no sense here."
+      },
+      "ms_ref": [{"side": "4.10a", "line": 1}],
+      "witnesses": {"MS": "sarvatrāpratiṣedhāt (ṣe/ve hard to distinguish)", "Tib": "ma bkag pa'i phyir", "T1558": "不別遮故", "T1559": "以不遮故"},
+      "rationale": "The reason is that the verse does not prohibit kuśala and avyākṛta karma in the higher spheres. All three translations and Saṅghabhadra render 'not prohibited/excluded' (apratiṣedhāt), while aprativedhāt is a v/ṣ confusion yielding an irrelevant word."
+    },
+    {
+      "page": 201,
+      "pradhan": "syādanāsravā vijñaptivat",
+      "proposed": "syādanāsravāvijñaptivat",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.10a line 2 (crop 0.30-0.60): syādanāsravāvijñaptivat, written continuously.",
+        "tib": "zag pa med pa'i rnam par rig byed ma yin pa bzhin no: 'like the anāsrava avijñapti'.",
+        "xuanzang": "如起無漏心有無漏無表 (無漏無表 = anāsrava avijñapti).",
+        "paramartha": "譬如無流無教",
+        "yasomitra": "y18913 anāsravāvijñaptivad iti, explained y18914-19 as: just as the anāsrava avijñapti has no anāsrava mahābhūtas but arises from those of the level where one is born.",
+        "pradhan_fn": "none",
+        "other": "The objection says that an ārūpya avijñapti should exist in one who has entered the ārūpya samāpatti (in kāma/rūpa births), like the anāsrava avijñapti, which takes the bhūtas of the birth level. The reply tasyā dhātvapatitatvāt refers to that anāsrava avijñapti."
+      },
+      "ms_ref": [{"side": "4.10a", "line": 2}],
+      "witnesses": {"MS": "anāsravāvijñaptivat", "Tib": "zag pa med pa'i rnam par rig byed ma yin pa bzhin", "T1558": "無漏無表", "T1559": "無流無教", "Yaś": "anāsravāvijñaptivad iti"},
+      "rationale": "Pradhan's division gives '[it] would be anāsrava, like vijñapti', which makes no sense. The compound anāsrava-avijñapti-vat ('like the pure avijñapti') is attested by Yaśomitra's pratīka and all the translations, and it is presupposed by the reply tasyā dhātvapatitatvāt."
+    },
+    {
+      "page": 201,
+      "pradhan": "kathaṃ tatra śabdāyatanaṃ bāhyamahābhūtahetukam/",
+      "proposed": "kathaṃ tatra śabdāyatanam? bāhyamahābhūtahetukam/",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.10a line 10 (crop 0.00-0.55): ...kathaṃ tatra śabdāyatanaṃ bāhyamahābhūtahetukam / anye punar āhuḥ. No daṇḍa between the two words, but the MS punctuates sparsely.",
+        "tib": "sgra'i skye mched ji ltar yod ce na / phyi'i 'byung ba chen po'i rgyur byas pa yod do: question, then answer.",
+        "xuanzang": "上地既無言，何得有聲處？ 有外大種為因發聲。",
+        "paramartha": "云何有聲入？ 以外四大為因，故有聲入。",
+        "yasomitra": "y18953-5 bāhyamahābhūtahetukam iti. vāyuprabhṛtīnāṃ śabdāyatanam. vijñaptiśabdapratiṣedhaparam etad vacanam (treats it as the answer).",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563: 語表既無，何有聲處？ 有外大種為因發聲."
+      },
+      "ms_ref": [{"side": "4.10a", "line": 10}],
+      "witnesses": {"MS": "kathaṃ tatra śabdāyatanaṃ bāhyamahābhūtahetukam", "Tib": "sgra'i skye mched ji ltar yod ce na/ phyi'i 'byung ba chen po'i rgyur byas pa yod do", "T1558": "何得有聲處？有外大種為因發聲", "T1559": "云何有聲入？以外四大為因", "Yaś": "bāhyamahābhūtahetukam iti"},
+      "rationale": "Pradhan prints one sentence, as if the question were 'how is there a sound-sphere caused by external elements?'. Every witness divides into a question (how is there śabdāyatana above, without vāgvijñapti?) and an answer (it is caused by external mahābhūtas). Yaśomitra comments on bāhyamahābhūtahetukam as the answer."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 199, "base": "nahi sarvatra dravyamanto dharmāḥ", "probably": "nahi sarvatra dravyasanto dharmāḥ (Tib rdzas su yod pa'i chos; MS OCR '...santo'; म/स OCR confusion). If Pradhan really printed dravyamanto, it is a misprint for dravyasanto."},
+    {"page": 199, "base": "bhūmau saparivartamānasya", "probably": "bhūmau saṃparivartamānasya (MS 4.8b l.10 image shows saṃpari-; anusvāra probably lost in transcription)"},
+    {"page": 199, "base": "kāmāvacarāṇye- va", "probably": "kāmāvacarāṇyeva"},
+    {"page": 199, "base": "saṃniśrayārthena /,", "probably": "saṃniśrayārthena /"},
+    {"page": 201, "base": "prathame ca dhyāne'na tata ūrdhvam", "probably": "prathame ca dhyāne na tata ūrdhvam"},
+    {"page": 201, "base": "nāsti vijñaptiḥ ' kāmadhātau", "probably": "nāsti vijñaptiḥ kāmadhātau"},
+    {"page": 201, "base": "dauḥśīl‍yapratipakṣeṇa", "probably": "dauḥśīlyapratipakṣeṇa (stray zero-width joiner)"}
+  ],
+  "notes": "All six MS sides (4.8a-4.10b) are legible; I checked every place used above on the images. Not proposed: (1) yadi punar avijñaptereva dauḥśīlyaṃ pratibadhnīyāt: the MS (4.8b l.2) agrees, and the ablative can be construed with an implied personal subject, although the Tibetan treats avijñapti as the subject. (2) bhindyāt: Y. (fn 2) has bhidyāt and the MS OCR reads bhidyāt (not checked on the image); Pradhan's form is the grammatical one. (3) mahābrāhmaṇo hi śāṭhyasamutthitaṃ kāyakarma śrūyate ... ātmānaṃ kṣiptavān: the MS (4.10a l.9) has kāyakarma and kṣepārtham ātmānaṃ k-ptavān, but D4090 has ngag gi las (D4091 lus dang ngag gi las), both Chinese versions speak of speech, and all translations render the last clause as 'praised himself' (bdag nyid rnam par bsngags, 矯自歎, 讚歎自身). The editor may want to look at this; I could not establish a better Sanskrit reading. (4) yadi bādhitvotpadyate / na / vipākarūpasya...: the 'na' is also in the MS (4.9b l.2), so I left it. (5) The bhāṣya statements vijñaptistu naiḥṣyandikī / upāttā tu kāyikī are rendered as verse by Xuanzang (表唯等流性，屬身有執受), so they may be kārikā text that Pradhan does not mark; I left this to the kārikā apparatus. The Tibetan alignment for s7207-s7213 is loose: D4090 runs the 2/3/5-fold sentence directly into the avijñapti statement."
+}

@@ -1,0 +1,204 @@
+{
+  "chunk": "c11_p357-359",
+  "proposals": [
+    {
+      "page": 357,
+      "pradhan": "majjanyadho'lpamapi vāriṇi saṃhataṃ hi",
+      "proposed": "majjaty ayo 'lpam api vāriṇi saṃhataṃ hi",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.23a line 2 (right half): I read मज्जत्ययो ल्पमपि वारिणि, i.e. majjaty ayo 'lpam api (OCR 'majjatyakhālyamapi'). No ध, so no adho.",
+        "tib": "lcags kyi gong bu chung yang chu yi gting du 'bying 'gyur: 'a lump of iron, though small, sinks to the bottom of the water'. lcags = ayas.",
+        "xuanzang": "如團鐵小亦沈水: 'a small lump of iron sinks too'",
+        "paramartha": "如小圓鐵必沈水: small round iron sinks",
+        "yasomitra": "y29181-29184: 'loham alpam api saṃhataṃ piṇḍarūpāvasthitam udake majjati'. He glosses ayaḥ with loham and paraphrases majjati.",
+        "pradhan_fn": "none",
+        "other": "Neuter saṃhataṃ needs a neuter noun as subject. ayas (n.) supplies it, and tad eva in pāda d refers back to it (the same iron, made into a bowl, floats). Pradhan's 'majjan adhaḥ' leaves the participle without a finite verb and the line without a subject."
+      },
+      "rationale": "This is the iron simile: a small, compact lump of iron sinks, but the same iron made into a bowl floats. Pradhan's majjanyadho (majjan + adhaḥ) gives no finite verb and no subject for saṃhataṃ/tad eva. The MS, all three translations and Yaśomitra's gloss loham ... majjati agree on majjaty ayaḥ."
+    },
+    {
+      "page": 357,
+      "pradhan": "śloke tu dvayorgrahaṇaṃ srotaāpannasya paścātprahīṇe sati tatpratipa-kṣānāsravendriyasyāmuktasiddhatvāt",
+      "proposed": "śloke tu dvayor grahaṇam/ srotaāpannasya paścāt prahīṇe sati tatpratipakṣānāsravendriyalābhasyānuktasiddhatvāt",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.23b line 2 (left): °kṣānāsravendriyalābhasyānuktasiddhatvāt, with lābhasya and anukta clearly present. 6.23a line 10 has grahaṇam / followed by a daṇḍa, then srotaāpannasya paścāt prahīṇe sati.",
+        "tib": "de'i gnyen po zag pa med pa'i dbang po thob pa ni ma smos kyang grub pa'i phyir: 'because the obtaining (thob pa) of the pure faculty that counteracts it is established though unstated (ma smos kyang grub)'. Both lābha and anukta-siddha are there.",
+        "xuanzang": "成能治彼諸無漏根。義准已成，故不具說: 'established by implication, so not stated'",
+        "paramartha": "得惑對治無流根義，不由說成: 'established without being stated'",
+        "yasomitra": "y29228: 'tatpratipakṣasya ... anāsravasyendriyasya lābhas tasyānuktasiddhatvāt ślokena tasyāgrahaṇaṃ'",
+        "pradhan_fn": "none",
+        "other": "āmukta ('put on') makes no sense here. The argument is that the indriya criterion is left out of the verse because it follows without being stated."
+      },
+      "rationale": "The bhāṣya explains why the verse names only two of the three criteria: the third, obtaining the counteracting pure faculties, is 'established without being stated' (anukta-siddha). Pradhan's °indriyasyāmukta° loses lābha and misreads anukta. MS, Tibetan, both Chinese versions and Yaśomitra all have lābhasya anukta-siddhatvāt."
+    },
+    {
+      "page": 357,
+      "pradhan": "nahi tasyaikaḥ prakāraḥ phalaṃ vighnayituṃ samarthaḥ/ ⟦s12180⟧ ekavīcikasyeva dhātvanatikramāt/",
+      "proposed": "na hi tasyaikaḥ prakāraḥ phalaṃ vighnayituṃ samartha ekavīcikasyeva, dhātvanatikramāt/",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.23b line 3: samarthaḥ / ekavīcikasyeva dhātvatinatikramāt / . The MS puts a daṇḍa after samarthaḥ, but MS daṇḍas are not authoritative on construal.",
+        "tib": "de'i rnam pa gcig gis ni bar chad gcig pa'i bzhin du 'bras bu la bgegs bya bar mi nus te/ khams las mi 'da' ba'i phyir ro: 'its one prakāra cannot obstruct the fruit as [that] of the ekavīcika [can], because it does not cross the realm'. The comparison goes with mi nus, and the reason is separate.",
+        "xuanzang": "非一品惑能障得果，猶如一間未越界故: ambiguous, the comparison can be read either way",
+        "paramartha": "非一品惑能障觀行人所應得果，如於一間人不度界故: ambiguous",
+        "yasomitra": "y29256-29263: 'ekavīcikasyeveti. viparītadṛṣṭānta eṣaḥ. yathaikavīcikasyaikaḥ prakāro navamo 'nāgāmiphalaṃ vighnayituṃ samarthaḥ, naivam asya ... dhātvanatikramād iti. ekavīciko hi kāmadhātum atikrāmati.' The simile belongs to 'samarthaḥ', and dhātvanatikramāt is the separate reason.",
+        "pradhan_fn": "fn 3 Ms. °vīcikasyaiva; fn 4 Ms. dhātvatinati°",
+        "other": "Below (p. 358) the ekavīcika's one prakāra can obstruct precisely because of dhātvatikramāt. So 'like the ekavīcika, because he does not cross the realm' contradicts the text."
+      },
+      "rationale": "With Pradhan's daṇḍa, ekavīcikasyeva attaches to dhātvanatikramāt and says the ekavīcika does not cross the realm. That is the opposite of p. 358 (dhātvatikramāt). The simile is a contrastive example to 'na ... samarthaḥ', as Yaśomitra says explicitly and the Tibetan construes, so the daṇḍa belongs after ekavīcikasyeva."
+    },
+    {
+      "page": 357,
+      "pradhan": "dve trīṇi vā kulāni saṃśritya parinirvāti",
+      "proposed": "dve trīṇi vā kulāni saṃsṛtya parinirvāti",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.23b line 4 (right): saṃśri[tya]. I see an i-mātrā before श्र, so the MS agrees with Pradhan (saṃśritya). MS ś/s confusion is common, but the vowel is i, not ṛ.",
+        "tib": "rigs gnyis sam gsum du 'khor nas: 'having circled/transmigrated through two or three families'. 'khor ba renders saṃ-√sṛ (saṃsāra), not saṃ-√śri (brten/gnas).",
+        "xuanzang": "生三二家: 'being born in three or two families', neutral",
+        "paramartha": "往二三家: 'going to two or three families', closer to saṃsṛtya than to saṃśritya",
+        "yasomitra": "y29267: 'tadyathā trāyastriṃśeṣu satyāni dṛṣṭvā dve trīṇi vā kulāni saṃsṛtya tatraiva ... parinirvāti'",
+        "pradhan_fn": "fn 5 Y. saṃsṛtya",
+        "other": "kulaṃkula means passing from family to family (transmigration), not 'resorting to' families."
+      },
+      "rationale": "Yaśomitra's paraphrase and the Tibetan 'khor nas point to saṃsṛtya, 'having transmigrated through' two or three families, which is what kulaṃkula means. saṃśritya ('having resorted to') is a weaker sense and is easily produced from saṃsṛtya by the common ś/s and ṛ/ri confusions. The MS supports Pradhan, hence only possible."
+    },
+    {
+      "page": 358,
+      "pradhan": "tasya caikaṃ janmavyavahitatvāt nirvāṇasya",
+      "proposed": "tasya caikajanmavyavahitatvān nirvāṇasya",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.24a line 4 (left): स्य चैकजन्मव्यवहितत्वान्निर्वाणस्य. No anusvāra after caika, so it is one compound (OCR 'caika janmasya bahitatvāt').",
+        "tib": "mya ngan las 'das pa la tshe gcig gis chod pa'i phyir: 'because nirvāṇa is separated by one birth'. eka qualifies janma.",
+        "xuanzang": "彼餘一生為間隔故，不證圓寂: 'one remaining birth intervenes'",
+        "paramartha": "在唯一生，障此人般涅槃故",
+        "yasomitra": "y29295-29297: pratīka 'tasyavaikajanmavyavahitatvād iti ... ekena janmanā vyavahitatvān nirvāṇasya'. He reads one compound, with vā/va where the MS has ca.",
+        "pradhan_fn": "fn 1 Y. vaika°",
+        "other": "Parallel to the next member, ekakleśaprakāravyavahitatvād vā anāgāmiphalasya, which is one compound with eka- as its first member."
+      },
+      "rationale": "Pradhan's ekaṃ is left without a construction (accusative/neuter, agreeing with nothing). The sense is 'because his nirvāṇa is separated by one birth', i.e. ekajanma-vyavahitatvāt, parallel to ekakleśaprakāra-vyavahitatvāt. The MS writes it as one compound, Yaśomitra's pratīka and gloss do too, and so does the Tibetan. Yaśomitra's vaika° (tasya vā, matching the following vā) may also be right, but the MS has ca."
+    },
+    {
+      "page": 358,
+      "pradhan": "prahāṇādityucyate prahāṇasaṃkulanāt/",
+      "proposed": "prahāṇād\" ity ucyate prahāṇasaṃkalanāt/",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.24a line 7: प्रहाणसंकलनात् (saṃkalanāt), OCR 'prahāṇasaṃkalanāt'",
+        "tib": "spangs pa sdom pa'i phyir: 'because of summing up/totalling the abandonments' (sdom pa = saṃkalana)",
+        "xuanzang": "然於此時總集斷故: 'because at this point they are abandoned in total'",
+        "paramartha": "此五滅，由合數故說: 'said by adding up the count'",
+        "yasomitra": "y29309: 'prahāṇasaṃkalanāt' (pratīka); y29319: 'sākalyena paṃcānāṃ prahāṇād'",
+        "pradhan_fn": "fn 3 Y. °saṃkalanāt",
+        "other": "saṃkulana is not a Sanskrit word in this sense. The open quotation mark before pañcānām should close after prahāṇāt (the sūtra phrase), as Yaśomitra's 'prahāṇāt anāgāmīty ucyate sūtre' shows."
+      },
+      "rationale": "The point is that the sūtra speaks of abandoning all five lower fetters by 'adding up' abandonments, two or three of which happened earlier. That is saṃkalana. MS, Yaśomitra (as Pradhan's own note reports), the Tibetan sdom pa and both Chinese versions agree, and saṃkulana is a non-word here."
+    },
+    {
+      "page": 358,
+      "pradhan": "evamutpannasya saṃskāreṇāsaṃskāreṇeti yojyam",
+      "proposed": "evam utpanne 'sya saṃskāreṇāsaṃskāreṇeti yojyam",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.24a line 8 (OCR): evamutpannasya saṃskāreṇāsaṃskāreṇeti yojyam, consistent with Pradhan. Not checked letter by letter, as the OCR is clean here.",
+        "tib": "de bzhin du skyes nas dang / 'du byed pa dang 'du byed pa med pa la yang sbyar bar bya'o: 'likewise apply to \"having been born\", with and without effort'. Does not show the case.",
+        "xuanzang": "此於生已 ... 般涅槃故，名生般等: 'when born', locative sense, does not decide",
+        "paramartha": "如此已生，即般涅槃: does not decide",
+        "yasomitra": "y29325-29331: 'yat tūktam evam utpannasyeti tan na budhyāmahe ... tenaivam iha pāṭhaṃ paśyāmaḥ evam utpanne 'syeti. lekhakenaikāro 'tra vināśita iti.' He then offers forced defences of utpannasya (anādare ṣaṣṭhī etc.).",
+        "pradhan_fn": "fn 4 Y. suggests one reading to be evam utpanne 'sya",
+        "other": "Analysis model just given: antarā parinirvṛtir asyety antarāparinirvṛtiḥ, i.e. locative + parinirvṛti + asya. utpanne 'sya reproduces that model, utpannasya does not."
+      },
+      "rationale": "The bahuvrīhi analysis just given (antarā parinirvṛtir asya) requires 'utpanne [parinirvṛtir] asya' for the next member. A genitive utpannasya does not yield a bahuvrīhi, as Yaśomitra argues; he diagnoses a lost e-sign. The MS and Pradhan agree on utpannasya, so this is a conjecture, hence only possible."
+    },
+    {
+      "page": 359,
+      "pradhan": "sābhisaṃskāraṃ parinirvātyabhiyuktavāhimārgatvāt",
+      "proposed": "sābhisaṃskāraṃ parinirvāty abhiyuktāvāhimārgatvāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.24b line 3 (right): भियुक्तवाहि, with no ā-stroke between क्त and वा, so the MS has abhiyuktavāhi° (as Pradhan's fn 4 reports).",
+        "tib": "D4090: mngon par brtson pa dang lam ngang gis 'byung ba ma yin pa'i phyir: 'because he is exerting himself and his path does not flow by itself (not vāhin)'. D4091: mngon par brtson pa'i lam nyams 'og tu ma chud pa. Both negate the vāhi-path.",
+        "xuanzang": "此唯有勤修無速進道故: 'he has only diligent practice, no swiftly-progressing path'. Explicitly abhiyukta + a-vāhi.",
+        "paramartha": "恒修習運載道故: seems to read vāhi without the negation, so it does not support",
+        "yasomitra": "y29387-29388: pratīka 'abhiyuktāvāhimārgatvād iti. abhiyuktatvāt avāhimārgatvāc ca tasya yoginaḥ'. Also y29397-29402: upapadyaparinirvāyin has both abhiyoga and vāhī mārga, sābhisaṃskāra has abhiyoga but not vāhī mārga, anabhisaṃskāra has neither.",
+        "pradhan_fn": "fn 4 Ms. °bhiyuktavāhi (the footnote mark is missing in our transcription. It most likely belongs here, which would mean Pradhan printed abhiyuktāvāhi° and our base has dropped the ā. Check against the print.)",
+        "other": "With Pradhan's text the reason for sābhisaṃskāra is word for word the reason for upapadyaparinirvāyin, which cannot be: the three types are distinguished by having or lacking abhiyoga and vāhimārga."
+      },
+      "rationale": "The scheme distinguishes upapadyaparinirvāyin (abhiyukta + vāhimārga), sābhisaṃskāra (abhiyukta, path not vāhin) and anabhisaṃskāra (neither). The reason for sābhisaṃskāra must therefore be abhiyukta-avāhi-mārgatvāt, as Yaśomitra's pratīka, Xuanzang and the Tibetan show. The MS has lost the ā. If Pradhan already printed abhiyuktāvāhi° (fn 4), this is a transcription slip in our base rather than a Pradhan error."
+    },
+    {
+      "page": 359,
+      "pradhan": "saṃskṛtāsaṃskṛtālambanamārganirvāṇādityapare",
+      "proposed": "saṃskṛtāsaṃskṛtālambanamārgaparinirvāṇād ity apare",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.24b line 5: …लम्बनमा[र्ग]निर्वाणादित्यपरे, with no pari. The MS agrees with Pradhan.",
+        "tib": "'dus byas dang 'dus ma byas pa la dmigs pa'i lam gyis yongs su mya ngan las 'da' ba'i phyir: yongs su = pari-",
+        "xuanzang": "由緣有為無為聖道，如其次第得涅槃故: neutral",
+        "paramartha": "由有為無為道般涅槃故: 般涅槃 = parinirvāṇa",
+        "yasomitra": "y29403: pratīka 'saṃskṛtāsaṃskṛtālaṃbanamārgaparinirvāṇād iti'; y29415 repeats °mārgaparinirvāṇāt",
+        "pradhan_fn": "none",
+        "other": "The terms being explained are sābhisaṃskāra-/anabhisaṃskāra-parinirvāyin, so parinirvāṇa is the expected word."
+      },
+      "rationale": "The opinion explains the names of the two parinirvāyin types by the object of the path through which they reach parinirvāṇa. Yaśomitra quotes it twice with parinirvāṇāt, and the Tibetan (yongs su) and Paramārtha (般涅槃) agree. The MS lacks pari, and a haplography of pari after mārga is easy, but nirvāṇa alone is not impossible, so only possible."
+    },
+    {
+      "page": 359,
+      "pradhan": "upapadyaparinirvāyīyastu vāhitaro'dhimātrataraśca",
+      "proposed": "upapadyaparinirvāyiṇas tu vāhitaro 'dhimātrataraś ca",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.24b line 8: उपपद्यपरिनिर्वायिणस्तु, clearly yiṇas tu",
+        "tib": "skyes nas yongs su mya ngan las 'da' ba ni lam ches ngang gis 'byung ba dang ches che ba ...: 'the upapadyaparinirvāyin's path is …'. A genitive/topic construction.",
+        "xuanzang": "生般涅槃得最速進最上品道: consistent",
+        "paramartha": "生滅者，最能運載道及最上品道: consistent",
+        "yasomitra": "y29437: 'upapadyaparinirvāyiṇas tu mārgo vāhitaro jitataraḥ'",
+        "pradhan_fn": "none",
+        "other": "°yī yas tu has no relative clause to complete it. mārgo and anuśayā need a genitive possessor."
+      },
+      "rationale": "The sentence says the upapadyaparinirvāyin's path is more vāhin and stronger and his anusayas weaker, so a genitive upapadyaparinirvāyiṇaḥ is required. Pradhan's °yīyas tu is a non-construction, probably a misprint, while the MS and Yaśomitra's pratīka have °yiṇas tu."
+    },
+    {
+      "page": 359,
+      "pradhan": "dhyānāni vyavakīrya dhyānacayāt parihīṇaḥ",
+      "proposed": "dhyānāni vyavakīrya dhyānatrayāt parihīṇaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 6.25a line 2 (left): ध्यानत्रयात्परिहीणः, clearly dhyānatrayāt (OCR 'ntyānatrayāt')",
+        "tib": "bsam gtan gsum las yongs su nyams: 'fallen from the three dhyānas'",
+        "xuanzang": "遇緣退失上三靜慮: 'falls from the upper three dhyānas'",
+        "paramartha": "已退上三定: 'has fallen from the upper three dhyānas'",
+        "yasomitra": "y29451: 'iha dhyānāni vyavakīrya dhyānatrayāt parihīyata iti'; y29458: 'dhyānatrayāt parihīṇa iti', explained as falling from the 4th–2nd dhyānas so that rebirth in the first is possible",
+        "pradhan_fn": "none",
+        "other": "dhyānacaya ('accumulation of dhyāna') gives no sense here. The pluta falls back to the first dhyāna (prathamaṃ dhyānam āsvādya), i.e. from the upper three."
+      },
+      "rationale": "The pluta falls from the three upper dhyānas, tastes the first and is reborn among the Brahmakāyikas. The MS, Yaśomitra (twice), the Tibetan and both Chinese versions have 'three'. dhyānacayāt is a misprint of dhyānatrayāt (Devanāgarī त्र read as च)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 357, "base": "anyo'pi ca syātsaptakṛtvaḥparamo'na tu niyata", "probably": "anyo 'pi ca syāt saptakṛtvaḥparamo na tu niyata (stray ' before na)"},
+    {"page": 357, "base": "devakulaṃkulo 'yo deveṣa dve", "probably": "devakulaṃkulo yo deveṣu dve (deveṣu in MS 6.23b l.4)"},
+    {"page": 357, "base": "kasmānna pañcaprakāraprahāṇāt 2/", "probably": "footnote numeral 2 left in the text"},
+    {"page": 359, "base": "sa'dhyāne vyavakīrṇo 'kaniṣṭhagaḥ", "probably": "sa dhyāne vyavakīrṇo 'kaniṣṭhagaḥ (stray apostrophe)"},
+    {"page": 359, "base": "ūrdhvasrotā dvivadho hetutaḥ", "probably": "ūrdhvasrotā dvividho hetutaḥ"},
+    {"page": 359, "base": "vyavakorṇāvyavakīrṇadhyānatvāt", "probably": "vyavakīrṇāvyavakīrṇadhyānatvāt"},
+    {"page": 359, "base": "dṛṣṭisyānatvādekanāyakatvācceti", "probably": "dṛṣṭisthānatvād ekanāyakatvāc ceti (MS OCR, Yaś y29464 and Tib lta ba'i gnas all have sthāna. If Pradhan really printed syāna, it is a misprint to be corrected.)"},
+    {"page": 359, "base": "upapadyaparinirvāyīyastu", "probably": "if not a Pradhan misprint, an OCR doubling; in any case read upapadyaparinirvāyiṇas tu (see proposal)"},
+    {"page": 359, "base": "sābhisaṃskāraṃ parinirvātyabhiyuktavāhimārgatvāt", "probably": "Pradhan's fn 4 (Ms. °bhiyuktavāhi) has no mark in the base. If it belongs here, Pradhan printed abhiyuktāvāhi° and our base dropped the ā."}
+  ],
+  "notes": "MS sides 6.23a–6.25a are legible. I checked the images at every place a proposal depends on the MS. Places considered and not proposed: (1) p.357 'anyo 'pi ca syāt' vs Y. 'anyo 'pi vā' (fn 1). The Tibetan 'gzhan yang' does not decide, and ca/vā makes no real difference. (2) p.357 'paścāt prahīṇe sati': Yaśomitra paraphrases 'paścāt prahāṇe sati'. The MS (6.23a l.10) has prahīṇe, and the impersonal locative is tolerable. (3) p.357 manuṣyakulaṃkula: Tib D4090 and Xuanzang add 'two or three families' as for devakulaṃkula, but the MS (6.23b l.5) has none, so it is elliptical in Sanskrit. (4) p.358 'prahīṇasaptāṣṭaprakāraḥ/ pūrvaprahīṇaprakārastu': Tib D4090, Xuanzang and Paramārtha spell out 'previously abandoned 3–4 or 7–8 prakāras'. That looks like translators' expansion (D4091 is terse: sngar nyon mongs pa spangs). Pradhan stands. (5) p.359 kārikā 'sa dhyāne vyavakīrṇo': the bhāṣya later has the locative absolute 'dhyāne vyavakīrṇe 'kaniṣṭhago', but the MS (6.24b l.9) seems to read vyavakīrṇo, so not proposed. (6) p.359 'yatropapannas tasyādhas tatra ca': Yaś's pratīka has 'tatas', but MS and Tib (de'i 'og dang de nyid du) support Pradhan. (7) Footnote 1 on p.358 (Y. vaika°) refers to 'tasya caika-/vaika-janma…'; see the misdivision proposal. Tibetan alignment: two D4090 recensions (D4090-2 and a D4091 stream) are interleaved, and the D4091 lines are sometimes a sentence off."
+}

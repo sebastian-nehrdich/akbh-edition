@@ -1,0 +1,184 @@
+{
+  "chunk": "p319-321",
+  "proposals": [
+    {
+      "page": 319,
+      "pradhan": "bhavatīti/ kaścauddhatyakaukṛtyanivaraṇasyāhāraḥ/ śamatha iti/",
+      "proposed": "bhavatīti/ kaścauddhatyakaukṛtyanivaraṇasyānāhāraḥ/ śamatha iti/",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.30a line 5 (row 4 L): clearly ...kaukṛtyanivaraṇasyānāhāraḥ / śamatha iti (the question begins at the end of line 4: kaścau-).",
+        "tib": "rgod pa dang 'gyod pa'i sgrib pa'i zas ma yin pa gang zhe na: 'what is the non-food (anāhāra) of the auddhatya-kaukṛtya hindrance?'",
+        "xuanzang": "何等名為此蓋非食？謂奢摩他。",
+        "paramartha": "何法非掉悔蓋食？謂奢摩他。",
+        "yasomitra": "not commented here",
+        "pradhan_fn": "none",
+        "other": "The preceding sentence announces eka āhāra eko 'nāhāraḥ; the āhāra (four dharmas) has just been given, so this second question must ask for the anāhāra, which is answered by śamatha. As printed, the same question kaścauddhatyakaukṛtyanivaraṇasyāhāraḥ is asked twice with two different answers."
+      },
+      "ms_ref": [{"side": "5.30a", "line": 4}, {"side": "5.30a", "line": 5}],
+      "witnesses": {"MS": "kaścauddhatyakaukṛtyanivaraṇasyānāhāraḥ", "Tib": "sgrib pa'i zas ma yin pa gang", "T1558": "此蓋非食", "T1559": "非掉悔蓋食"},
+      "rationale": "Pradhan's text repeats the question about the āhāra verbatim, so that śamatha appears as the 'food' of excitement and regret, which is absurd. The MS, the Tibetan and both Chinese versions have anāhāraḥ, as required by the preceding statement that the two share one food and one non-food."
+    },
+    {
+      "page": 319,
+      "pradhan": "hasitakrīḍitaramitaparibhāvitasyānusmartā",
+      "proposed": "hasitakrīḍitaramitaparicāritasyānusmartā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 5.30a line 4: the MS reads ...ramitaparibhāvitasyānusmartā, i.e. the same as Pradhan (bhā and vi fairly clear).",
+        "tib": "dgod pa dang rtses pa dang dga' ba dang dga' mgur yongs su spyad pa rnams rjes su dran pa: yongs su spyad pa = paricārita ('enjoyed, indulged in'), not paribhāvita.",
+        "xuanzang": "隨念昔種種所更戲笑歡娛承奉等事: 承奉 'serving, attending' = paricārita.",
+        "paramartha": "數憶昔所更事，謂遊戲安樂給侍: 給侍 'attending, being served' = paricārita.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Stock canonical list of former pleasures: hasita, krīḍita, ramita, paricārita (paricāraṇā = sensual enjoyment). paribhāvita ('perfumed, cultivated') does not fit the series. Saṅghabhadra (T1563) also has 笑戲歡娛承奉."
+      },
+      "ms_ref": [{"side": "5.30a", "line": 4}],
+      "witnesses": {"MS": "paribhāvitasyānusmartā", "Tib": "dga' mgur yongs su spyad pa rnams rjes su dran pa", "T1558": "承奉", "T1559": "給侍"},
+      "rationale": "All three translations render the fourth member of the list as 'served/enjoyed' (paricārita), the standard term in this canonical formula of remembered pleasures; paribhāvita gives no suitable sense. The MS shares the corruption (cā > bhā, ri > vi is an easy graphic slip), so the emendation rests on the translations and the formula."
+    },
+    {
+      "page": 319,
+      "pradhan": "samādhiprayuktasya hi styānamiddhādvayam/",
+      "proposed": "samādhiprayuktasya hi styānamiddhād bhayam/",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.30a line 12: styānamiddhā + one conjunct + yaṃ; the conjunct is cramped and can be read dbha or dva (OCR: dvayam).",
+        "tib": "ting nge 'dzin la brtson pa ni rmugs pa dang gnyid kyis 'jigs la / chos rab tu rnam par 'byed pa la brtson pa ni rgod pa dang 'gyod pas 'jigs so: 'jigs = fears.",
+        "xuanzang": "修等持者怖畏惛眠，修擇法者怖畏掉悔。",
+        "paramartha": "若人修行定觀，怖畏睡弱；若人修行簡擇法，怖畏掉悔。",
+        "yasomitra": "y26369: samādhiprayuktasya hi styānamiddhād bhayaṃ samānarūpakalpatvāt; y26370: evaṃ dharmapravicayaprayuktasyauddhatyakaukṛtyād bhayam iti.",
+        "pradhan_fn": "none",
+        "other": "The following clause dharmapravicayaprayuktasyauddhatyakaukṛtyād iti is elliptical and needs bhayam supplied from this clause."
+      },
+      "ms_ref": [{"side": "5.30a", "line": 12}],
+      "witnesses": {"MS": "styānamiddhād?ayaṃ (dbha/dva ambiguous)", "Tib": "rmugs pa dang gnyid kyis 'jigs", "T1558": "怖畏惛眠", "T1559": "怖畏睡弱", "Yaś": "styānamiddhād bhayaṃ"},
+      "rationale": "dvayam ('pair') makes no sense with the ablative styānamiddhāt; the sentence says that one devoted to concentration fears torpor-and-sleep. Yaśomitra quotes bhayam, and the Tibetan and both Chinese versions translate 'fear'."
+    },
+    {
+      "page": 319,
+      "pradhan": "\"etasyāṃ tu kalpanāyāṃ samādhiskandhavirodhina auddhatyakaukṛtyanivaraṇasya pūrvaṃ grahaṇaṃ prāpnoti/ ato yathāsaṃkhyametābhyāṃ samādhiprajñāskandhopaghāta\" ityapare/\"",
+      "proposed": "etasyāṃ tu kalpanāyāṃ samādhiskandhavirodhina auddhatyakaukṛtyanivaraṇasya pūrvaṃ grahaṇaṃ prāpnoti/ \"ato yathāsaṃkhyametābhyāṃ samādhiprajñāskandhopaghāta ityapare/ samādhiprayuktasya hi styānamiddhād bhayam/ dharmapravicayaprayuktasyauddhatyakaukṛtyād\" iti//",
+      "type": "quotation boundary",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "5.30a lines 11-12: ...grahaṇaṃ prāpnoti / ato yathāsaṃkhyam etābhyāṃ samādhiprajñāskandhopaghāta ity apare / samādhiprayuktasya hi ... kaukṛtyād iti (looked at line 12; no punctuation that settles the attribution).",
+        "tib": "gzhan dag na re rtog pa 'di la ni ... sngar smos par 'gyur te / de'i phyir grangs bzhin du ... gnod par byed pa yin te / ... 'jigs so zhes zer ro: the Tibetan attributes everything, including the objection, to 'others', ending at the final iti (zhes zer ro).",
+        "xuanzang": "若作如是解釋經意，掉悔理應惛眠前說 ... 依如是理，有餘師言：此五蓋中，惛眠、掉悔如次能障定蘊慧蘊 ... 修等持者怖畏惛眠，修擇法者怖畏掉悔: the objection is the author's, the 'others' begin with ato and their view includes the fear explanation.",
+        "paramartha": "於此執中...掉悔蓋應在慧障前。是故餘師說：如其次第能破定聚及慧聚。若人修行定觀，怖畏睡弱... : same division as Xuanzang.",
+        "yasomitra": "y26358-26370: etasyāṃ tu kalpanāyām ... na caivam ato naitat kāraṇam ity abhiprāyaḥ. kiṃ punar atra kāraṇam ity āha. ato yathāsaṃkhyam ... upaghāta iti. katham ity āha. samādhiprayuktasya hi styānamiddhād bhayaṃ ...: the ato-sentence answers the objection, and the hi-sentence explains it.",
+        "pradhan_fn": "none",
+        "other": "ato ('therefore') shows that the objection motivates the others' view rather than belonging to it; the explanatory hi-sentence ends with the iti that closes the view."
+      },
+      "ms_ref": [{"side": "5.30a", "line": 11}, {"side": "5.30a", "line": 12}],
+      "witnesses": {"MS": "...prāpnoti / ato ... upaghāta ity apare / samādhiprayuktasya hi ... kaukṛtyād iti", "Tib": "gzhan dag na re ... 'jigs so zhes zer ro", "T1558": "依如是理，有餘師言", "T1559": "是故餘師說", "Yaś": "kiṃ punar atra kāraṇam ity āha. ato yathāsaṃkhyam"},
+      "rationale": "Pradhan puts the objection (etasyāṃ tu kalpanāyām ...) inside the others' quotation and closes the quotation before the explanation samādhiprayuktasya hi ..., which ends with its own iti. Both Chinese versions and Yaśomitra take the objection as the author's and the apare view as running from ato to ...kaukṛtyād iti. The Tibetan instead attributes the whole stretch to the 'others', hence only possible."
+    },
+    {
+      "page": 319,
+      "pradhan": "styānamiddhamauddhatyakaukṛtyaṃ vicikitsā ca yathākramaṃ śamathavipaśyanayorantarāyaṃ",
+      "proposed": "styānamiddhamauddhatyakaukṛtyavicikitse ca yathākramaṃ śamathavipaśyanayorantarāyaṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "illegible (5.30b, damaged negative; looked at the side: this stretch cannot be read)",
+        "tib": "rmugs pa dang gnyid dang rgod pa dang 'gyod pa dang the tshom ni zhi gnas dang lhag mthong dag la bar chad byed: no help on the compound.",
+        "xuanzang": "由此便起惛眠、掉悔，如其次第障奢摩他、毘鉢舍那: doubt is not in this list at all.",
+        "paramartha": "起睡弱、掉悔、疑，如次第障奢摩他毘鉢舍那: no help on the form.",
+        "yasomitra": "y26377-26383: śamathasya styānamiddham antarāyaṃ karoti ... vipaśyanāyā auddhatyakaukṛtyavicikitse antarāyaṃ kurutaḥ. auddhatyakaukṛtyasya kṛtadvaṃdvaikavadbhāvasya vicikitsayā saha punar dvaṃdvaḥ. auddhatyakaukṛtyaṃ ca vicikitsā ca auddhatyakaukṛtyavicikitse iti. y26384-85: apare punar evaṃ pāṭhaṃ paṭhanti: styānamiddham auddhatyakaukṛtyaṃ vicikitsā ceti.",
+        "pradhan_fn": "p. 319 fn 2: Y. one reading is auddhatyakaukṛtyavicikitse.",
+        "other": "The verb is dual (kurutaḥ) and yathākramam distributes over two objects (śamatha, vipaśyanā), so the subject should be two items: styānamiddham and the dvandva auddhatyakaukṛtyavicikitse."
+      },
+      "ms_ref": [],
+      "witnesses": {"Tib": "rmugs pa dang gnyid dang rgod pa dang 'gyod pa dang the tshom ni", "T1558": "惛眠、掉悔，如其次第", "T1559": "睡弱、掉悔、疑，如次第", "Yaś": "auddhatyakaukṛtyavicikitse (main reading); styānamiddham auddhatyakaukṛtyaṃ vicikitsā ca (reading of apare)"},
+      "rationale": "Pradhan prints the reading that Yaśomitra reports only as that of 'others'; Yaśomitra's own text, which he analyses grammatically, has the dvandva auddhatyakaukṛtyavicikitse. That reading gives exactly two subjects for the dual kurutaḥ and for yathākramam with two objects, whereas Pradhan's three subjects do not fit the dual."
+    },
+    {
+      "page": 319,
+      "pradhan": "tatrālambanaparijñānād duḥkhasamudayadarśanaheyānāṃ svabhūmyālambanānāmanāsravālambanānāṃ ca/",
+      "proposed": "tatrālambanaparijñānād duḥkhasamudayadarśanaheyānāṃ svabhūmyālambanānāṃ nirodhamārgadarśanaheyānām anāsravālambanānāṃ ca/",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "illegible (5.30b, damaged negative)",
+        "tib": "D4090 (both alignments): sdug bsngal dang kun 'byung mthong bas spang bar bya ba rang gi sa la dmigs pa rnams dang / 'gog pa dang lam mthong bas spang bar bya ba zag pa med pa la dmigs pa rnams. D4095 (a different work) has only zag pa med pa la dmigs pa'o.",
+        "xuanzang": "謂見苦集斷自界緣，及見滅道斷無漏緣。",
+        "paramartha": "謂見苦集所滅惑，能緣自地起，及緣無流法為境: no explicit 'seen by nirodha/mārga'.",
+        "yasomitra": "y26403 comments only on the first group; does not quote the second.",
+        "pradhan_fn": "none",
+        "other": "The parallel clause below reads ālambanaprahāṇān nirodhamārgaheyānāṃ sāsravālambanānām, and the opening problem (s11000) speaks of nirodhamārgadarśanaprahātavyānāṃ ca sāsravālambanānām."
+      },
+      "ms_ref": [],
+      "witnesses": {"Tib": "'gog pa dang lam mthong bas spang bar bya ba zag pa med pa la dmigs pa rnams", "T1558": "及見滅道斷無漏緣", "T1559": "及緣無流法為境"},
+      "rationale": "Without the qualifier, the genitive anāsravālambanānām stands loosely after a compound restricted to duḥkha- and samudaya-heya defilements, to which it cannot belong. The Tibetan and Xuanzang both have 'abandoned by seeing nirodha and mārga', matching the parallel wording of the next clauses. The MS is illegible here and Paramārtha is not explicit, so the addition remains possible."
+    },
+    {
+      "page": 320,
+      "pradhan": "prahāṇādhārabhūtatva'dūṣaṇākhyaścaturvidhaḥ /",
+      "proposed": "prahāṇādhāradūratvadūṣaṇākhyaścaturvidhaḥ /",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.31a lines 2-3: line 2 ends prahāṇādhāra-, line 3 begins dūratvadūṣaṇākhyaś caturvidhaḥ (dū-ra-tva clearly, no bhū).",
+        "tib": "D4095 (a different work quoting the verse): spong ba dang gzhi dang srid nyid rnam par ni sun 'byin zhes bya: garbled (srid nyid); no D4090 rendering of the verse line in the dossier.",
+        "xuanzang": "verse not in the aligned material; the bhāṣya names 斷對治、持對治、遠分對治、厭患對治.",
+        "paramartha": "bhāṣya: 滅對治、持對治、遠離對治、厭惡對治.",
+        "yasomitra": "comments the four as prahāṇapratipakṣa, ādhārapratipakṣa, dūrībhāvapratipakṣa, vidūṣaṇāpratipakṣa (y26422-26453).",
+        "pradhan_fn": "p. 320 fn 1: G. dūratva. It seems to be correct.",
+        "other": "The bhāṣya explains the four types as prahāṇa-, ādhāra-, dūrībhāva-, vidūṣaṇā-pratipakṣa; dūratva is the verse equivalent of dūrībhāva. 'bhūtatva' names none of them. Metre is a regular śloka pāda either way."
+      },
+      "ms_ref": [{"side": "5.31a", "line": 2}, {"side": "5.31a", "line": 3}],
+      "witnesses": {"MS": "prahāṇādhāra-dūratvadūṣaṇākhyaś caturvidhaḥ", "T1558": "遠分對治 (bhāṣya)", "T1559": "遠離對治 (bhāṣya)", "Yaś": "dūrībhāvapratipakṣa iti vistaraḥ"},
+      "rationale": "The kārikā must name the four antidotes that the bhāṣya then explains; the third is dūrībhāvapratipakṣa, i.e. dūratva, not 'bhūtatva'. The MS clearly reads dūratva, and Pradhan's own footnote already accepts Gokhale's dūratva as correct. (The apostrophe before dūṣaṇā in our base is a stray mark.)"
+    },
+    {
+      "page": 320,
+      "pradhan": "ādhārapratipakṣastasmātpareṇāryo mārgo yena tatprāpitaṃ prahāṇamādhāryate",
+      "proposed": "ādhārapratipakṣastasmātpareṇa yo mārgo yena tatprāpitaṃ prahāṇamādhāryate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 5.31a line 4: ...pratipakṣas tasmāt pareṇāryo mārgo yena..., i.e. the MS has the same reading as Pradhan.",
+        "tib": "gzhi('i) gnyen po ni de yan chad kyi lam gang yin pa ste / gang gis ...: 'the path that (gang yin pa) is after that', a relative yo, nothing for ārya.",
+        "xuanzang": "二持對治，謂此後道，由彼能持此斷得故: 'the path after this', no 'noble'.",
+        "paramartha": "二持對治，謂次此後道: no 'noble'.",
+        "yasomitra": "y26429-26431: ādhārapratipakṣas tasmāt pareṇeti. tasmād ānaṃtaryamārgāt pareṇa. yo mārgo vimuktimārgaḥ.",
+        "pradhan_fn": "none",
+        "other": "Exactly parallel wording in the next definition: dūrībhāvapratipakṣo vimuktimārgāt pareṇa yo mārgaḥ."
+      },
+      "ms_ref": [{"side": "5.31a", "line": 4}],
+      "witnesses": {"MS": "pareṇāryo mārgo", "Tib": "de yan chad kyi lam gang yin pa", "T1558": "此後道", "T1559": "次此後道", "Yaś": "tasmāt pareṇeti ... yo mārgo vimuktimārgaḥ"},
+      "rationale": "The definition should read 'the path that comes after it' (pareṇa yo mārgaḥ), as in the parallel definition of the dūrībhāvapratipakṣa immediately following; Yaśomitra glosses yo mārgaḥ, and the Tibetan has the relative gang yin pa. The adjective ārya is in no translation and is an easy misreading of a yo as āryo, which the MS shares."
+    },
+    {
+      "page": 320,
+      "pradhan": "na hi saṃprayogāt kleśo vivecayituṃ śakyate ālambanācca śakyate /",
+      "proposed": "na hi saṃprayogāt kleśo vivecayituṃ śakyate ālambanāt tu śakyate /",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 5.31a line 10: ...vivecayituṃ śakyate / ālambanāt tu śakyate / yasmān na punas ta-.",
+        "tib": "mtshungs par ldan pa las ni nyon mongs pa rnam par dbye bar mi nus so / dmigs pa las ni nus te: contrastive ni.",
+        "xuanzang": "不可令其離相應法，但可令彼遠離所緣: 但 'but only'.",
+        "paramartha": "不可令與相續相離相應 ... 可令與境界相離: no particle.",
+        "yasomitra": "pratīka y26467 stops at śakyata iti; not quoted.",
+        "pradhan_fn": "p. 320 fn 7 'Ms. °lambanaṃ' may belong to this place or to tad-ālambya; the image shows ālambanāt tu here.",
+        "other": "The two clauses are opposed (cannot be separated from what is associated, can be separated from the object), which calls for adversative tu."
+      },
+      "ms_ref": [{"side": "5.31a", "line": 10}],
+      "witnesses": {"MS": "ālambanāt tu śakyate", "Tib": "dmigs pa las ni nus te", "T1558": "但可令彼遠離所緣"},
+      "rationale": "The sentence contrasts what is impossible (separation from the associated dharmas) with what is possible (separation from the object); the MS reads the adversative tu, matched by Tibetan ni and Xuanzang's 但. Pradhan's ca blurs the contrast and has no support in the MS."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 320, "base": "so'pi hi tāṃ prāpti dūrīkaroti", "probably": "so'pi hi tāṃ prāptiṃ dūrīkaroti (MS 5.31a l.6 prāptiṃ; Yaś tāṃ kleśaprāptiṃ)"},
+    {"page": 320, "base": "prahāṇādhārabhūtatva'dūṣaṇākhyaś", "probably": "stray apostrophe before dūṣaṇā (in addition to the bhūtatva/dūratva problem proposed above)"},
+    {"page": 320, "base": "athālambana parijñānātprahātavya", "probably": "athālambanaparijñānātprahātavya"},
+    {"page": 321, "base": "kāladūratā yathā atītānāgatadūramucyate", "probably": "kāladūratā yathā atītānāgataṃ dūramucyate (Tib D4091 'das pa dang ma 'ongs pa ni ring ngo; Yaś tad dhy atītānāgataṃ dūram ucyate)"},
+    {"page": 320, "base": "te hyanāsravālamba-nāsteṣāmālambanam", "probably": "te hyanāsravālambanāsteṣāmālambanam (line-break hyphen)"}
+  ],
+  "notes": "Sides 5.30b and 5.31b (damaged negative B017) are illegible on the photographs; for p. 319 from cāragatasya to the end of p. 319 and for p. 321 from vilakṣaṇadūratā to akāritrāt the MS gives no help. 5.30a, 5.31a and 5.32a are readable. Considered but not proposed: Pradhan's aprayogeṇa (p. 319, s10995) against Tib rigs pa ma yin par / Paramārtha 不如理修, which may point to ayogena (MS illegible, translations not decisive); asaṃskṛtaṃ cāpyavyavahitatvāt where MS 5.32a l.2 and Yaś read cāvyavahitatvāt (api harmless); Yaś na te tadā (fn 3), Yaś omits hi/eṣām, sarvānantarya (fns), all trivial. MS 5.32a l.3 seems to read asaṃprāptatvād [antikaṃ, apparently cancelled, cf. Pradhan fn 7] atītaṃ ca pracyutatvād iti; Yaś glosses tatpracyutatvāt, but this may be his own gloss. Tibetan alignment around s11043-s11045 and s11049 is shifted by a segment; D4095 lines are from a different work and were used only with caution."
+}

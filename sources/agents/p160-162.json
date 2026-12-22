@@ -1,0 +1,126 @@
+{
+  "chunk": "p160-162",
+  "proposals": [
+    {
+      "page": 160,
+      "pradhan": "mṛdu cācchaṃ ca niṣpratikaṃ ca",
+      "proposed": "mṛdu cācchaṃ ca niṣpūtikaṃ ca",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.44b line 7 (row 5 R, at its start): the word reads niṣpūtikaṃ (ṣpa with a u/ū hook below, no ra stroke); OCR 'niṣpratikat' is a misreading.",
+        "tib": "dri nga ba med pa 'free of foul smell' (both D4090 versions)",
+        "xuanzang": "六不臭 'sixth, not foul-smelling'",
+        "paramartha": "清香 'clear and fragrant'",
+        "yasomitra": "y17002 aṣṭāṅgasaṃgraha verse: śītalācchalaghusvādumṛduniḥpūtigaṃdhikaṃ",
+        "pradhan_fn": "none at this word",
+        "other": "niṣpratika is not a word. The list gives the eight qualities of the water, and the sixth is 'not putrid' (niṣpūtika)."
+      },
+      "ms_ref": [{"side": "3.44b", "line": 7}],
+      "witnesses": {"MS": "niṣpūtikaṃ", "Tib": "dri nga ba med pa", "T1558": "不臭", "T1559": "清香", "Yaś": "niḥpūtigaṃdhikaṃ"},
+      "rationale": "Pradhan's niṣpratikaṃ is a non-word, either a misprint or a misreading of pū as pra. The MS, Yaśomitra's summary verse and all three translations ('without bad smell') point to niṣpūtikaṃ."
+    },
+    {
+      "page": 161,
+      "pradhan": "śeṣaṃ bāhyo mahodadheḥ",
+      "proposed": "śeṣaṃ bāhyo mahodadhiḥ",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 3.45a line 2: after visarpaṇāt / śeṣaṃ bāhyo the word ends -dadhiḥ followed by a daṇḍa. There is no e-mātrā (OCR 'mahodāraḥ' also has a final -aḥ/-iḥ, not -eḥ).",
+        "tib": "lhag ma phyi'i mtsho chen yin 'the rest is the outer great ocean' (nominative predicate)",
+        "xuanzang": "第八名外 (the kārikā gives no case)",
+        "paramartha": "所餘名外海 'what remains is called the outer ocean'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "bāhyaḥ (nom. sg. m.) must agree with a nominative noun. The bhāṣya glosses it with bāhyo mahāsamudro lavaṇaḥ (nom.)."
+      },
+      "ms_ref": [{"side": "3.45a", "line": 2}],
+      "witnesses": {"MS": "mahodadhiḥ", "Tib": "phyi'i mtsho chen yin", "T1559": "名外海"},
+      "rationale": "The kārikā says 'the remainder is the outer great ocean', so bāhyo needs a nominative noun. The genitive mahodadheḥ leaves bāhyo without a noun and makes no sense. The MS has mahodadhiḥ."
+    },
+    {
+      "page": 161,
+      "pradhan": "sumerupārśve pūrvaṃ videho dvīpaḥ",
+      "proposed": "sumerupārśve pūrvavideho dvīpaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.45a line 9 (right half): itaḥ pūrveṇa sumerupārśve pūrvavideho dvīpaḥ. The akṣara rva has only a repha and no anusvāra, and it is written straight on to vi.",
+        "tib": "shar gyi lus 'phags kyi gling 'the island of Pūrvavideha' (proper name)",
+        "xuanzang": "not aligned here (東勝身洲 in the kārikā gloss)",
+        "paramartha": "有洲名弗婆毘提訶 'an island named Pūrvavideha'",
+        "yasomitra": "y13075 pūrvavidehaḥ sumeroḥ pūrveṇa (the name is used as a compound throughout)",
+        "pradhan_fn": "none",
+        "other": "Parallel sentences: itaḥ paścimena sumerupārśve 'paragodānīyo dvīpaḥ; ... uttarakurudvīpaḥ. The island's name is Pūrvavideha (cf. pūrvavidehaparivārau on p. 162)."
+      },
+      "ms_ref": [{"side": "3.45a", "line": 9}],
+      "witnesses": {"MS": "pūrvavideho", "Tib": "shar gyi lus 'phags kyi gling", "T1559": "弗婆毘提訶", "Yaś": "pūrvavidehaḥ"},
+      "rationale": "The island's name is the compound Pūrvavideha, as in the parallel sentences on Aparagodānīya and Uttarakuru and in the MS. Pradhan's pūrvaṃ, an adverb meaning 'in the east', only repeats itaḥ pūrveṇa. If our transcription is right, the reading comes from Pradhan and not from the MS."
+    },
+    {
+      "page": 162,
+      "pradhan": "samo yathaikaṃ pārśvaṃ dviyojanasahasre / tathā'nyāni stokamapi nādhikam",
+      "proposed": "samo yathaikaṃ pārśvaṃ dviyojanasahasre tathā'nyāni / stokamapi nādhikam",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.45b line 4: samo yathaikaṃ pārśvaṃ dviyojanasahasre tathā 'nyāni, with no clear punctuation that settles it. The MS agrees with Pradhan's words.",
+        "tib": "ji ltar ngos gcig la dpag tshad nyis stong yod pa ltar gzhan dag kyang de dang 'dra ste / cung zad kyang lhag ma med do: 'just as one side has 2000 yojanas, so too the others; not even a little more'",
+        "xuanzang": "四邊量等，面各二千。等言為明無少增減。",
+        "paramartha": "如一邊二千由旬，餘邊亦爾，無微毫增減",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "yathā ... tathā is a single correlative clause. The daṇḍa belongs after anyāni, before the separate remark stokam api nādhikam."
+      },
+      "ms_ref": [{"side": "3.45b", "line": 4}],
+      "witnesses": {"MS": "yathaikaṃ pārśvaṃ dviyojanasahasre tathā'nyāni", "Tib": "ji ltar ... ltar gzhan dag kyang de dang 'dra ste / cung zad kyang lhag ma med do", "T1559": "如一邊二千由旬，餘邊亦爾，無微毫增減"},
+      "rationale": "Pradhan's daṇḍa cuts the yathā ... tathā correlative in two and joins tathānyāni to stokam api nādhikam. Tibetan and Paramārtha both close the comparison at 'so are the others' and give 'not even a little more' as a separate clause."
+    },
+    {
+      "page": 162,
+      "pradhan": "pūrṇamaṣṭāṅgasyāṅgopetasyāmbhasaḥ",
+      "proposed": "pūrṇamaṣṭāṅgopetasyāmbhasaḥ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 3.46a lines 2-3. Line 2 ends 'pañcāśadāyāmaḥ / pūrṇam aṣṭāṅga' plus one akṣara at the edge that is unclear (OCR 'syā'; it could be ṅgo). Line 3 begins 'petasyāmbhasaḥ'. There is not enough room for both -syā- and -ṅgo-, so the MS does not clearly support Pradhan's double form.",
+        "tib": "yan lag brgyad dang ldan pa'i chus gang ngo 'full of water endowed with the eight qualities'",
+        "xuanzang": "八功德水盈滿其中",
+        "paramartha": "遍滿八功德水",
+        "yasomitra": "y17001 aṣṭāṃgopetasyeti (pratīka for the same phrase at p. 160)",
+        "pradhan_fn": "none",
+        "other": "Cf. p. 160 pūrṇā aṣṭāṅgopetasya pānīyasya, the same formula."
+      },
+      "ms_ref": [{"side": "3.46a", "line": 2}, {"side": "3.46a", "line": 3}],
+      "witnesses": {"MS": "pūrṇam aṣṭāṅga[?]|petasyāmbhasaḥ", "Tib": "yan lag brgyad dang ldan pa'i chus", "T1558": "八功德水", "T1559": "八功德水", "Yaś": "aṣṭāṃgopetasya (at p. 160)"},
+      "rationale": "aṣṭāṅgasyāṅgopetasya ('of the eight-membered, member-endowed water') is a conflation or dittography. The fixed formula, used on p. 160, is aṣṭāṅgopetasya, and Yaśomitra and all translations render that."
+    },
+    {
+      "page": 162,
+      "pradhan": "kīṭādri navakāddhimavān",
+      "proposed": "kīṭādrinavakāddhimavān",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 3.45b line 10: ihottareṇa kīṭādrinavakād dhimavān, written continuously.",
+        "tib": "ri nag po dgu 'das gangs ri 'beyond the nine black mountains, the Himavat'",
+        "xuanzang": "此北九黑山",
+        "paramartha": "九山邊雪山",
+        "yasomitra": "y17046-17048 kīṭādrinavakād iti. kīṭākṛtīnāṃ parvatānāṃ navakāt",
+        "pradhan_fn": "fn 4: MS kīṭadri",
+        "other": "The bhāṣya gloss navabhyaḥ kīṭaparvatebhyaḥ pareṇa shows a single compound 'the group of nine kīṭa mountains'."
+      },
+      "ms_ref": [{"side": "3.45b", "line": 10}],
+      "witnesses": {"MS": "kīṭādrinavakād", "Tib": "ri nag po dgu", "T1558": "九黑山", "Yaś": "kīṭādrinavakād"},
+      "rationale": "kīṭādri-navakāt is one compound ('from the group of nine kīṭa mountains'). Pradhan's separated kīṭādri reads as a stray nominative or vocative. Yaśomitra's pratīka and gloss confirm the compound. The space might come from our transcription, hence 'possible'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 160, "base": "tato'rdhena īśādhara ityevam", "probably": "tato'rdhena īṣādhara ityevam (the mountain is Īṣādhara/Īṣādhāra, 'plough-pole holder', Tib gshol mda' 'dzin; p. 161 base has yugandharasyeṣādhārasya; Yaś y13350 īṣādhāra)"},
+    {"page": 161, "base": "ardhārdhenāparāḥ śītāḥ bhavanti", "probably": "ardhārdhenāparāḥ śītā bhavanti"},
+    {"page": 161, "base": "viṃśatirdve ca ,", "probably": "viṃśatirdve ca / (stray comma)"},
+    {"page": 162, "base": "dehā videhāḥ 'kuravaḥ", "probably": "dehā videhāḥ kuravaḥ (stray mark)"}
+  ],
+  "notes": "Sides 3.44a-3.46a are legible, though 3.44b is a poor alt photograph. Points checked and not proposed: (1) p. 160 tadā'sau śītā'bhyantaraḥ samudraḥ: tad asau would read better (Tib 'rol mtsho de ni'), but the MS (3.44b l.10, start) seems to have tadā/tada and is unclear, so I left it. (2) p. 160 pārśvatastriguṇo: Pradhan fn says Y. adds tu (Yaś y17005 pārśvatas tu triguṇo), and Tib ngos la ni suggests a contrast, but the MS (3.44b l.10) has pārśvatastriguṇo with no tu. Merely different, not recorded. (3) p. 162 iha uttareṇa: the parallels have itaḥ pūrveṇa / itaḥ paścimena and Tib has 'di nas, so ita uttareṇa is possible, but the MS (3.45b l.2) seems to read iha. Not recorded. (4) p. 162 tasyā adhikāreṇa: MS (3.46a l.4) has tasyādhikāreṇa and Yaś tadadhikāreṇa, both equivalent. (5) p. 161 atibahuprakarṣavisarpaṇāt: the translations (煩多, 多量差別, 'byams klas) do not clearly decide between prakarṣa and prakāra, and the MS has prakarṣa. Translation alignment is mostly good in this stretch, with the usual one-segment slippage."
+}

@@ -1,0 +1,201 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  211,
+  224
+ ],
+ "pages_read": [
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 212,
+   "printed_page": "412",
+   "note": "1",
+   "quote": "īṣādhāraḥ¹ khadirakaḥ sudarśanagiris tathā // 1 A īṣādharaḥ; D, E īśādhāraḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 158,
+   "pradhan_line": 22,
+   "cited_ref": "[D] p. 158",
+   "old": "īśādhāraḥ khadirakaḥ",
+   "new": "īṣādhāraḥ khadirakaḥ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.48c. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Pradhan's footnote 8 gives G. ईषाधरः; Pradhan's bhāṣya (p.160 l.7) itself has ईषाधर."
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "414",
+   "note": "1",
+   "quote": "aśvakarṇo vinatako¹ nimindharagiris tataḥ / ... 1 A, D, E vinitako",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 1,
+   "cited_ref": "[D] p. 159",
+   "old": "aśvakarṇo vinitako",
+   "new": "aśvakarṇo vinatako",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.49a. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Pradhan's footnote 1 gives G. विनतको; Chinese 毘那怛迦 supports vinataka."
+  },
+  {
+   "jp_page": 214,
+   "printed_page": "416",
+   "note": "2",
+   "quote": "magnā¹ ūrdhvaṃ jalān² merur bhūyo 'śītisahasrakaḥ // ... 2 D, E jalāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 160,
+   "pradhan_line": 4,
+   "cited_ref": "[D] pp. 159-160",
+   "old": "jalāt merurbhūyo",
+   "new": "jalān merurbhūyo",
+   "already": false,
+   "evidence": [
+    "other: sandhi"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.50c. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Sandhi correction (t + m -> n). Note 1 (A, B magna vs book magnā) does not concern Pradhan (Pradhan has magnāḥ)."
+  },
+  {
+   "jp_page": 215,
+   "printed_page": "418",
+   "note": "1",
+   "quote": "ardhārdhahānir aṣṭāsu samocchrayaghanāś¹ ca te / ... 1 C, D, E, G, H, I °cchrāya°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 160,
+   "pradhan_line": 10,
+   "cited_ref": "[D] p. 160",
+   "old": "samocchrāyaghanāśca te",
+   "new": "samocchrayaghanāśca te",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.51b. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. The book reads samucchraya with short a against Pradhan's °cchrāya° (Pradhan's own bhāṣya p.160 l.5 has samucchrayaḥ). Note 2 (C saptarāntarāṇy) does not concern Pradhan."
+  },
+  {
+   "jp_page": 216,
+   "printed_page": "420",
+   "note": "2",
+   "quote": "ardhārdhenāparāḥ śītāḥ¹ śeṣaṃ bāhyo mahodadhiḥ² // ... 2 D, E mahodadheḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 161,
+   "pradhan_line": 5,
+   "cited_ref": "[D] pp. 160-161",
+   "old": "bāhyo mahodadheḥ",
+   "new": "bāhyo mahodadhiḥ",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.52d. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Nominative mahodadhiḥ for Pradhan's mahodadheḥ. Note 1 (A, B sītāḥ) does not concern Pradhan."
+  },
+  {
+   "jp_page": 218,
+   "printed_page": "424",
+   "note": "2",
+   "quote": "pārśvatrayaṃ tathāsyaikaṃ sārdhatriśatayojanam² // ... 2 C, D, E sārdhaṃ triśatayojanam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 161,
+   "pradhan_line": 21,
+   "cited_ref": "[D] p. 161",
+   "old": "ekaṃ sārdhaṃ 5 triśatayojanam",
+   "new": "ekaṃ sārdhatriśatayojanam",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.54d. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Compound sārdhatriśatayojanam against Pradhan's sārdhaṃ triśatayojanam (same syllable count). Pradhan's footnote 5 gives G. सार्धत्रि...; the '5' in our transcription is Pradhan's footnote marker."
+  },
+  {
+   "jp_page": 220,
+   "printed_page": "428",
+   "note": "1",
+   "quote": "aṣṭau tadantaradvīpāḥ śāṭhā¹ uttaramantriṇaḥ // 1 D, E °dvīpā gāṭhā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 162,
+   "pradhan_line": 11,
+   "cited_ref": "[D] p. 162",
+   "old": "tadantaradvīpā gāṭhā",
+   "new": "tadantaradvīpāḥ śāṭhā",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.56d. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. Pradhan's footnote 2 gives G. शाठा. The same name appears in Pradhan's bhāṣya as gāṭhottaramantriṇāv (p.162), which the book does not discuss."
+  },
+  {
+   "jp_page": 223,
+   "printed_page": "434",
+   "note": "text",
+   "quote": "teṣāṃ caturdiśaṃ śītā anye 'ṣṭāv arbudādayaḥ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 164,
+   "pradhan_line": 22,
+   "cited_ref": "[D] pp. 163-165",
+   "old": "'ṣṭāvarvudādayaḥ",
+   "new": "'ṣṭāvarbudādayaḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.59d. The book records no variant for D; Pradhan's print reads अर्बुदा (b). Our e-text's arvudā (v) is a transcription error, not a reading of Pradhan. Kārikā number printed as 56 in our text."
+  },
+  {
+   "jp_page": 224,
+   "printed_page": "436",
+   "note": "1",
+   "quote": "ardharātro 'stagamanaṃ¹ madhyāhna udayaḥ sakṛt // 1 D 'staṃga°; E 'staṅga°., m. c.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 165,
+   "pradhan_line": 22,
+   "cited_ref": "[D] p. 165",
+   "old": "ardharātro'staṃgamanaṃ",
+   "new": "ardharātro'stagamanaṃ",
+   "already": false,
+   "evidence": [
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.60c. Sigla in this book: A = La Vallée Poussin, D = Pradhan, E = Shastri; the book's kārikā text is the adopted reading. The book reads 'stagamanaṃ metri causa (m. c.) against Pradhan's 'staṃgamanaṃ."
+  }
+ ]
+}

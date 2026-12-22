@@ -1,0 +1,46 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  407,
+  420
+ ],
+ "pages_read": [
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420
+ ],
+ "notes_seen": 21,
+ "items": [
+  {
+   "jp_page": 414,
+   "printed_page": "四〇六",
+   "note": "10",
+   "quote": "玄奘譯には「盤根深廣五踰繕那」とあり、これについて校註本の頭註を見ると、婆沙論・順正理論・顯宗論に據つて、碩疏が「五十踰繕那」としてあるのを誤りであるとして却けてゐる。けれども西藏譯によれば、碩疏の所説は必ずしも誤りではない。眞諦譯はこれらと異なつて「樹徑五由旬」とある。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 168,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "tasya pañca yojanāni",
+   "new": "tasya pañcāśad yojanāni",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "The book translates from the Tibetan: 「その根は五十由旬〔地中に〕入る」 (p.411). The note backs the Tibetan 50 against Xuanzang's 5, but it never mentions the Sanskrit. Pradhan reads pañca yojanāni mūlābhiniveśo. Recorded only as an implied doubt. Audit: kept as uncertain; the note is a Tib-vs-Xuanzang matter, with no Sanskrit cited. Pradhan pañca agrees with Xuanzang. Checked against page images 414-415.",
+   "audit": "kept"
+  }
+ ]
+}

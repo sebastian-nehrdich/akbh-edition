@@ -1,0 +1,298 @@
+{
+  "chunk": "p100-102",
+  "proposals": [
+    {
+      "page": 100,
+      "pradhan": "āyatanadravyalakṣaṇaniyamenālambane",
+      "proposed": "āyatanadravyakṣaṇaniyamenālambane",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.55a line 10 (row 7, left): '-ttā dharmā (ā)yatanadravyakṣaṇaniyamenālambane yathāsvaṃ niyatāḥ'; I see dra-vya-kṣa-ṇa directly before niyame-, with no la akṣara (OCR also has 7 akṣaras for ya-ta-na-dra-vya-kṣa-ṇa).",
+        "tib": "skye mched dang / rdzas dang / skad cig ma nges pas = āyatana, dravya, kṣaṇa (skad cig = kṣaṇa).",
+        "xuanzang": "於所緣處、事、剎那三皆決定: 處 = āyatana, 事 = dravya, 剎那 = kṣaṇa.",
+        "paramartha": "由定入物剎那: 入 = āyatana, 物 = dravya, 剎那 = kṣaṇa.",
+        "yasomitra": "y12130 pratīka āyatanadravyakṣaṇaniyameneti; y12131 āyatanaṃ ca dravyaṃ ca kṣaṇaś ca teṣāṃ niyamaḥ; y12139-42 explain kṣaṇaniyama (nīlarūpakṣaṇa).",
+        "pradhan_fn": "fn 5 MS dharmāyatana (only the sandhi of dharmā āyatana).",
+        "other": "The three restrictions are āyatana, dravya and moment, so lakṣaṇa makes no sense."
+      },
+      "ms_ref": [{"side": "2.55a", "line": 10}],
+      "witnesses": {"MS": "āyatanadravyakṣaṇaniyamena", "Tib": "skye mched dang rdzas dang skad cig ma nges pas", "T1558": "處、事、剎那三皆決定", "T1559": "由定入物剎那", "Yaś": "āyatanadravyakṣaṇaniyameneti (y12130)"},
+      "rationale": "The objects are restricted by sense-sphere, entity and moment. The MS, all three translations and Yaśomitra's pratīka with gloss read kṣaṇa. Pradhan's lakṣaṇa is a misreading."
+    },
+    {
+      "page": 100,
+      "pradhan": "kimastyādhikyam",
+      "proposed": "kimasyādhikyam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.55b line 2 (right part): 'adhipatipratyayāpīti kim asyādhikyā(ṃ)': the akṣara after kima is sya, with no t component (no stya).",
+        "tib": "'di la lhag pa ci zhig yod: 'di la = asya.",
+        "xuanzang": "此增上緣何獨體廣: 此 = asya.",
+        "paramartha": "此二緣何者廣: loose rendering.",
+        "yasomitra": "not commented verbatim.",
+        "pradhan_fn": "fn 7 MS ...dhikrāṃ (Pradhan reports only the ending).",
+        "other": "The answer repeats the pronoun: 'bhavanti tv adhipatipratyaya ity asyaivādhikyam'."
+      },
+      "ms_ref": [{"side": "2.55b", "line": 2}],
+      "witnesses": {"MS": "kim asyādhikyā(ṃ)", "Tib": "'di la lhag pa ci zhig yod", "T1558": "此增上緣何獨體廣", "Yaś": "—"},
+      "rationale": "The question 'what is its superiority?' is answered by 'ity asyaivādhikyam', and the MS and the Tibetan ('di la) both have the pronoun. Pradhan's asty is a misreading of sya (or possibly a misprint)."
+    },
+    {
+      "page": 100,
+      "pradhan": "sahotpanne'pi phale tayorvyāpāraḥ",
+      "proposed": "sahotpanne hi phale tayorvyāpāraḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.55b line 6 (right end): 'kāritraṃ kurvataḥ sahotpanne hi phale ta-' (line 7 'yor vyāpāraḥ'). I clearly see हि, not 'pi.",
+        "tib": "D4095 de gnyis ni lhan cig 'byung ba'i 'bras bu la bya ba byed pa'i phyir ro (causal); D4090 without phyir.",
+        "xuanzang": "由此二因令俱生果有作用故: causal 故.",
+        "paramartha": "何以故？於俱生果中此因有功能: given as the reason.",
+        "yasomitra": "y12167 mithaḥphalatvāt samāśrayatvāc ca sahabhūsaṃprayuktakahetvoḥ: a justification for the activity at the present moment.",
+        "pradhan_fn": "fn 10 MS ...rvyāpāra (silent on hi/'pi).",
+        "other": "The sentence gives the reason why these two causes are active in the nirudhyamāna (present) state, which hi expresses and api does not."
+      },
+      "ms_ref": [{"side": "2.55b", "line": 6}],
+      "witnesses": {"MS": "sahotpanne hi phale", "Tib": "lhan cig 'byung ba'i 'bras bu la bya ba byed pa'i phyir ro", "T1558": "令俱生果有作用故", "T1559": "何以故？於俱生果中此因有功能"},
+      "rationale": "The MS reads hi, and the Chinese and one Tibetan version mark the clause as the reason. 'Even in a co-arisen fruit' gives no sense in the argument. The point is that their operation is on a simultaneous fruit, hence in the present."
+    },
+    {
+      "page": 101,
+      "pradhan": "hetupratyayau dvidhā kṛtvoktas",
+      "proposed": "hetupratyayo dvidhā kṛtvoktas",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.55b line 8: 'yena kāritranyāyena hetupratyayo dvidhā || kṛtvoktas tadviparyayāt': यो is clear.",
+        "tib": "rgyu'i rkyen rnam pa gnyis su byas nas bshad pa: one hetupratyaya made twofold.",
+        "xuanzang": "no direct rendering.",
+        "paramartha": "分因緣為二: one hetupratyaya divided in two.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "uktaḥ is singular, and the hetupratyaya is one pratyaya divided into two time-groups (dvau hetū / trayaḥ)."
+      },
+      "ms_ref": [{"side": "2.55b", "line": 8}],
+      "witnesses": {"MS": "hetupratyayo", "Tib": "rgyu'i rkyen rnam pa gnyis su byas nas bshad pa", "T1559": "分因緣為二"},
+      "rationale": "The dual hetupratyayau clashes with the singular uktaḥ and with the sense (one pratyaya split two ways). The MS has hetupratyayo. Possibly a slip of our transcription, carried over from the following pratyayau."
+    },
+    {
+      "page": 101,
+      "pradhan": "samantarapratyayo jāyamāne",
+      "proposed": "samanantarapratyayo jāyamāne",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.56a line 2: 'samanantarapratyayo jāyamāne kāritraṃ karoty avakāśadānāt'.",
+        "tib": "mtshungs pa de ma thag pa'i rkyen",
+        "xuanzang": "等無間緣",
+        "paramartha": "次第緣",
+        "yasomitra": "y12181 samanantarapratyayo jāyamāne kāritraṃ karoty avakāśadānāt.",
+        "pradhan_fn": "none",
+        "other": "samantara- is not the term. The same slip recurs at s3738."
+      },
+      "ms_ref": [{"side": "2.56a", "line": 2}],
+      "witnesses": {"MS": "samanantarapratyayo", "Tib": "mtshungs pa de ma thag pa'i rkyen", "T1558": "等無間緣", "T1559": "次第緣", "Yaś": "samanantarapratyayo jāyamāne (y12181)"},
+      "rationale": "A dropped akṣara gives a non-term. Every witness has samanantara. It could be a slip of our transcription, but it recurs twice on the page."
+    },
+    {
+      "page": 101,
+      "pradhan": "samantarapratyayaḥ pūrvakāścittacaittā",
+      "proposed": "samanantarapratyayaḥ pūrvakāścittacaittā",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.56a line 5: 'samanantarapratyayaḥ / pūrvakāś cittacaittāḥ'.",
+        "tib": "mtshungs pa de ma thag pa'i rkyen ni sems dang sems las byung ba snga ma",
+        "xuanzang": "等無間緣，謂前無間已生",
+        "paramartha": "次第緣者，在前心心法",
+        "yasomitra": "not quoted here.",
+        "pradhan_fn": "none",
+        "other": "Same slip as s3730."
+      },
+      "ms_ref": [{"side": "2.56a", "line": 5}],
+      "witnesses": {"MS": "samanantarapratyayaḥ", "Tib": "mtshungs pa de ma thag pa'i rkyen", "T1558": "等無間緣", "T1559": "次第緣"},
+      "rationale": "samantara is not the technical term. All witnesses read samanantara."
+    },
+    {
+      "page": 101,
+      "pradhan": "yathāvihitameva/ āha tu pratyayebhyo bhāvā upajāyante",
+      "proposed": "yathāvihitameva hetupratyayebhyo bhāvā upajāyante",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.56b line 2: 'jāyante / yathāvihitamevāhetupratyayebhyo bhāvā upajāyante / na punaḥ...'. The MS has a single stretch '-mevāhetupratyayebhyo' with no daṇḍa (the ā of vā is a scribal lengthening). Pradhan's fn 5 reports exactly this ('...mevāhetu') and divided it as eva / āha tu.",
+        "tib": "D4090 ji skad bshad pa'i rgyu dang rkyen rnams kho na las skye'i ... 'di la gtan tshigs ci zhig yod = yathāvihitebhya eva hetupratyayebhyaḥ; D4091 dngos po rnams ni rgyu dang rkyen las skye ba.",
+        "xuanzang": "一切世間唯從如上所說諸因諸緣所起: 如上所說 = yathāvihita, 唯 = eva, 諸因諸緣 = hetupratyaya.",
+        "paramartha": "follows s3751 with 從如前所立六因四緣，一切有生法得生.",
+        "yasomitra": "not quoted.",
+        "pradhan_fn": "fn 5 MS ...mevāhetu.",
+        "other": "'āha tu' has no subject and breaks the thesis that the following 'ko 'tra hetuḥ' questions."
+      },
+      "ms_ref": [{"side": "2.56b", "line": 2}],
+      "witnesses": {"MS": "yathāvihitamevāhetupratyayebhyo", "Tib": "ji skad bshad pa'i rgyu dang rkyen rnams kho na las", "T1558": "唯從如上所說諸因諸緣所起", "T1559": "從如前所立六因四緣"},
+      "rationale": "The thesis is that beings arise only from the causes and conditions just set out, not from one cause like Īśvara. Pradhan split 'eva hetu-' into 'eva / āha tu' and lost the hetu- of hetupratyayebhyaḥ, which the Tibetan and Xuanzang render."
+    },
+    {
+      "page": 101,
+      "pradhan": "pradhānādikaṃ kāraṇamiti",
+      "proposed": "pradhānādikam ekaṃ kāraṇamiti",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.56b line 2 (right): 'īśvarapuruṣapradhānādikam ekaṃ kāraṇam iti'. I see -dikamekaṃ with an anusvāra on ekaṃ.",
+        "tib": "D4090 'gro ba thams cad kyi rgyu gcig pu dbang phyug ... med; D4091 rgyu gcig pu ni med: gcig pu = ekam.",
+        "xuanzang": "非自在天我勝性等一因所起: 一因.",
+        "paramartha": "不如自在我勝性等為一生因: 一生因.",
+        "yasomitra": "y12213 ekam īśvaraḥ puruṣa iti vā kāraṇaṃ sarvasya jagataḥ (paraphrasing the thesis).",
+        "pradhan_fn": "none",
+        "other": "The reply refers back to the same words: 'asya vādasya vyudāsaḥ prāpnoty ekaṃ kāraṇam īśvarādikaṃ sarvasyeti'."
+      },
+      "ms_ref": [{"side": "2.56b", "line": 2}],
+      "witnesses": {"MS": "īśvarapuruṣapradhānādikam ekaṃ kāraṇam", "Tib": "rgyu gcig pu", "T1558": "一因", "T1559": "一生因", "Yaś": "ekam ... kāraṇaṃ sarvasya jagataḥ"},
+      "rationale": "What is denied is a single cause of the world, not Īśvara etc. as a cause at all. The MS, all three translations and the following refutation ('ekaṃ kāraṇam īśvarādikaṃ') have ekam, which Pradhan dropped."
+    },
+    {
+      "page": 102,
+      "pradhan": "syāttaddhetorīśvarasyābhinnatvāt",
+      "proposed": "cāpi cchandabhedo yugapat syāttaddhetorīśvarasyābhinnatvāt",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 2.56b line 7 (right) and line 8: 'siddham anekaṃ kāraṇaṃ syāt sa cāpi cchandabhe- | do yugapat syāt taddhetor īśvarasyābhinnatvāt'. Read on the image.",
+        "tib": "D4090 jumps from 'dod pa tha dad pa'i phyir rgyu du mar 'grub par 'gyur la (s3761) to s3763; segment 3762 is unaligned (no anchor in Pradhan either).",
+        "xuanzang": "not clearly aligned here.",
+        "paramartha": "由欲有異，此義得成，謂因不一是欲有異，應一時俱起: 'should arise simultaneously' = yugapat syāt.",
+        "yasomitra": "y12236-38 sa cāpīti vistaraḥ. sa cāpi chandabhedo yugapat syāt. taddhetoś chandabhedahetor īśvarasyābhinnatvāt.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'sa syāt taddhetor...' has no predicate. The argument needs 'the difference of wishes itself would be simultaneous, because its cause, Īśvara, is undivided'."
+      },
+      "ms_ref": [{"side": "2.56b", "line": 7}, {"side": "2.56b", "line": 8}],
+      "witnesses": {"MS": "sa cāpi cchandabhedo yugapat syāt taddhetor", "T1559": "應一時俱起", "Yaś": "sa cāpi chandabhedo yugapat syāt (y12237)"},
+      "rationale": "An eye-skip from sa to syāt dropped 'cāpi cchandabhedo yugapat', which the MS has and Yaśomitra quotes word for word. Pradhan's p. 101 ends with 'sa', so the restored text reads 'sa cāpi cchandabhedo yugapat syāt taddhetor īśvarasyābhinnatvāt'."
+    },
+    {
+      "page": 102,
+      "pradhan": "syādityanantarabhedāyāḥ",
+      "proposed": "syādityanantabhedāyāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.56b line 10: 'syād ity ananta(?)rabhedāyāḥ kāraṇaparaṃparāyā'. The akṣara after anan- looks like ntu/nta followed by ra, so the MS most likely reads anantara- like Pradhan. Not decisive.",
+        "tib": "rgyu gcig nas gcig tu brgyud pa'i bye brag mtha' yas pa thog ma med pa nyid du khas blangs pa'i phyir: mtha' yas pa = ananta.",
+        "xuanzang": "若許諸因展轉差別無有邊際: 無有邊際 = ananta.",
+        "paramartha": "是因傳傳無邊差別: 無邊 = ananta.",
+        "yasomitra": "y12246 aparyavasānaprasaṃgaḥ: endless regress.",
+        "pradhan_fn": "none",
+        "other": "The preceding clause is anavasthāprasaṅga, an endless series, which is what the opponent then accepts as beginningless."
+      },
+      "ms_ref": [{"side": "2.56b", "line": 10}],
+      "witnesses": {"MS": "anantarabhedāyāḥ (probably)", "Tib": "bye brag mtha' yas pa", "T1558": "展轉差別無有邊際", "T1559": "傳傳無邊差別", "Yaś": "aparyavasānaprasaṃgaḥ"},
+      "rationale": "All three translations render 'endless distinctions' (ananta), which follows from the anavasthā just stated. anantara 'immediate' gives no point here and is an easy dittography of -ra-. The MS probably shares the error."
+    },
+    {
+      "page": 102,
+      "pradhan": "śākyapūrvīyameva",
+      "proposed": "śākyaputrīyameva",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.56b line 10 (right end): 'īśvarakāraṇādhimuktaḥ śākyaputrīyam eva' (śā-kya-pu-trī-ya-me-va).",
+        "tib": "shAkya'i sras po'i lus kho na las ma 'das pa: sras po = putra.",
+        "xuanzang": "不越釋門因緣正理: 釋門, the Buddhist (Śākyaputra) school.",
+        "paramartha": "不過釋迦弟子所顯道理: 釋迦弟子 = śākyaputra.",
+        "yasomitra": "y12247 śākyaputrīyam eva nyāyam iti; y12248 śākyaputrīyaṃ nyāyaṃ nātikrāntaḥ syāt.",
+        "pradhan_fn": "none",
+        "other": "śākyapūrvīya is not a word."
+      },
+      "ms_ref": [{"side": "2.56b", "line": 10}],
+      "witnesses": {"MS": "śākyaputrīyam eva", "Tib": "shAkya'i sras po'i", "T1558": "釋門", "T1559": "釋迦弟子", "Yaś": "śākyaputrīyam eva nyāyam"},
+      "rationale": "The Īśvara believer would not go beyond the doctrine of the sons of the Śākya (beginningless causal chains). The MS, Yaśomitra's pratīka and all translations have śākyaputrīya. Pradhan's form is a non-word."
+    },
+    {
+      "page": 102,
+      "pradhan": "svānyevaiṣāṃ karmāṇi",
+      "proposed": "svānyevainaṃ karmāṇi",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.57a line 9: 'svāny evainaṃ karmāṇi tasyāṃ tasyāṃ jātau janayanti'. I see -vai-naṃ with an anusvāra above na, not ṣāṃ (OCR 'svānyevaine').",
+        "tib": "'di ni rang gi las rnams kho nas skye ba de dang der skye bar byed do: 'di = the world, the object of 'generate'.",
+        "xuanzang": "彼彼生中別別造業 (loose).",
+        "paramartha": "是自所造業，於道於雜能生世間: 生世間 has the world as object.",
+        "yasomitra": "No comment here, but cf. the same idiom at y17737 'svāny evainaṃ sattvaṃ karmāṇy utpādayanti'.",
+        "pradhan_fn": "none",
+        "other": "With eṣāṃ, janayanti has no object. enam takes up lokasya from the preceding sentence."
+      },
+      "ms_ref": [{"side": "2.57a", "line": 9}],
+      "witnesses": {"MS": "svāny evainaṃ", "Tib": "'di ni rang gi las rnams kho nas ... skye bar byed", "T1559": "能生世間", "Yaś": "cf. svāny evainaṃ ... karmāṇy utpādayanti (y17737)"},
+      "rationale": "'Its own karmas alone produce it (the world) in each birth': janayanti needs an object, and the MS has enam. The Tibetan and Paramārtha render it, and Yaśomitra uses the same idiom elsewhere."
+    },
+    {
+      "page": 102,
+      "pradhan": "vipākaphalaṃ cānubhavanta",
+      "proposed": "vipākaphalaṃ puruṣakāraphalaṃ cānubhavanta",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.57a line 9 end and line 10 start: 'svaṃ svaṃ vipākaphalaṃ cānubha- | vanta īśvaram aparaṃ mithyā'. The MS has no puruṣakāraphalaṃ (there is a small interlinear correction under īśvara-paraṃ, not an insertion of words).",
+        "tib": "rang rang gi rnam par smin pa'i 'bras bu dang / skyes bu byed pa'i 'bras bu nyams su myong ba na = vipākaphalaṃ puruṣakāraphalaṃ ca.",
+        "xuanzang": "自受異熟及士用果: 異熟 + 士用果.",
+        "paramartha": "自受自果報果，及自受功力果: 果報果 + 功力果.",
+        "yasomitra": "not commented (y12327 glosses only akṛtabuddhayaḥ).",
+        "pradhan_fn": "none",
+        "other": "'ca' after vipākaphalaṃ implies a second member. The preceding argument (s3776) is about denying the visible puruṣakāra."
+      },
+      "ms_ref": [{"side": "2.57a", "line": 9}, {"side": "2.57a", "line": 10}],
+      "witnesses": {"MS": "vipākaphalaṃ cānubhavanta (omits)", "Tib": "rnam par smin pa'i 'bras bu dang skyes bu byed pa'i 'bras bu", "T1558": "異熟及士用果", "T1559": "果報果，及自受功力果"},
+      "rationale": "All three translations independently have two fruits, maturation and human-effort fruit. The 'ca' left over in the Sanskrit shows that the second member fell out (homoioteleuton -phalaṃ ... -phalaṃ). Pradhan follows the defective MS."
+    },
+    {
+      "page": 102,
+      "pradhan": "bhūtānuvidhāyitvāt puruṣakāraphalādācāryādiniḥśrayavat",
+      "proposed": "bhūtānuvidhāyitvādācāryādiniḥśrayavat",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.57b line 3 (right end) to line 4: 'bhūtānuvidhāyitvāt puruṣakāraphalā- | d ācāryādiniḥśrayavat'. The MS has the words, so Pradhan follows it.",
+        "tib": "D4090 and D4091: skyes pa 'byung ba'i rjes su mthun par byed pa'i phyir te / slob dpon la sogs pa la brten pa bzhin no: nothing for puruṣakāraphala.",
+        "xuanzang": "如依師等說為依因: nothing for puruṣakāraphala.",
+        "paramartha": "二依止因，已生隨逐此故: nothing.",
+        "yasomitra": "y1491 quotes the passage in full: 'niśrayahetur jātasya bhūtānuvidhāyitvād ācāryādiniśrayavat. pratiṣṭhāhetur ādhārabhāvāt citrakuḍyavat.' The words are absent.",
+        "pradhan_fn": "none",
+        "other": "puruṣakāraphalāt does not construe in the sentence: neither a second reason nor part of the simile. It looks like an intruded gloss (the pupil as 'fruit of effort'?)."
+      },
+      "ms_ref": [{"side": "2.57b", "line": 3}, {"side": "2.57b", "line": 4}],
+      "witnesses": {"MS": "bhūtānuvidhāyitvāt puruṣakāraphalād ācāryādiniḥśrayavat", "Tib": "'byung ba'i rjes su mthun par byed pa'i phyir te slob dpon la sogs pa la brten pa bzhin", "T1558": "如依師等", "T1559": "已生隨逐此故", "Yaś": "bhūtānuvidhāyitvād ācāryādiniśrayavat (y1491)"},
+      "rationale": "Yaśomitra's verbatim quotation of the whole sentence and all three translations lack puruṣakāraphalāt. The word has no syntactic place, so it is probably an intrusion into the MS tradition. Recorded as possible because the MS (Pradhan's only source) has it."
+    },
+    {
+      "page": 102,
+      "pradhan": "pratiṣṭhāheturādhārabhāvāt / citrakṛtyavat",
+      "proposed": "pratiṣṭhāheturādhārabhāvāt citrakuḍyavat",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 2.57b line 4 (end) and line 5 (start): 'pratiṣṭhāhetur ādhārabhāvā- | t citrakuḍyavat / upastambha-'. I read ku-ḍya on the image, with no daṇḍa before citra.",
+        "tib": "gnas pa'i rgyu ni rten du gyur pa'i phyir te (simile not in the aligned excerpt).",
+        "xuanzang": "如壁持畫說為立因: a wall holding a painting.",
+        "paramartha": "譬如畫色與壁: painting and wall.",
+        "yasomitra": "y1492 quotes 'pratiṣṭhāhetur ādhārabhāvāt citrakuḍyavat'.",
+        "pradhan_fn": "none",
+        "other": "citrakṛtya gives no image of support. The wall bearing the painting does."
+      },
+      "ms_ref": [{"side": "2.57b", "line": 4}, {"side": "2.57b", "line": 5}],
+      "witnesses": {"MS": "ādhārabhāvāt citrakuḍyavat", "T1558": "如壁持畫", "T1559": "譬如畫色與壁", "Yaś": "ādhārabhāvāt citrakuḍyavat (y1492)"},
+      "rationale": "The simile for the 'support' cause is the painting on the wall (citrakuḍya). The MS, Yaśomitra's quotation and both Chinese versions confirm it. The daṇḍa that Pradhan places before the simile should also go."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 101, "base": "caturbhiborderccittacaittā hi", "probably": "caturbhiścittacaittā hi"},
+    {"page": 101, "base": "pūrvotpannā samānabhūmikāḥ", "probably": "pūrvotpannāḥ samānabhūmikāḥ"},
+    {"page": 102, "base": "11sahakāriṣu cānyeṣukāraṇeṣvīśvaro", "probably": "sahakāriṣu cānyeṣu kāraṇeṣvīśvaro (footnote digit 11 and missing space)"},
+    {"page": 100, "base": "utpannāstvāśrayasahitā' anutpannā", "probably": "utpannāstvāśrayasahitā anutpannā (stray pencil mark)"},
+    {"page": 102, "base": "rudra ucyata” iti /’", "probably": "rudra ucyata” iti / (stray mark)"}
+  ],
+  "notes": "Sides 2.55a–2.57b are all legible, and every proposal was checked on the image. Not recorded: (1) p.101 'varttamānaiścittacaittairgrahaṇāt': Yaś reads 'vartamānagrahaṇāt' (Pradhan fn 2), but the MS (2.56a l.2) and the Tibetan agree with Pradhan. (2) p.100 'anutpannā hyatītā': the Tibetan (ma skyes pa rnams dang 'das pa rnams) suggests 'atītāś ca'. The MS glyphs on 2.55a l.11 are unclear, so this was left aside. (3) p.102 'ekaṃ khalvapi': MS and Yaś have evaṃ (Yaś adapts the sentence for pradhāna), but the Tibetan (rgyu gcig tu) and Xuanzang (一因) support Pradhan's ekaṃ. (4) p.102 'gatametadyattu ... iti / atha kathaṃ': the translations join the yat-clause to the question, but 'atha' makes Pradhan's division defensible. Several proposals (hetupratyayau, samantara x2, kimasty-) differ from the MS by one akṣara and might be slips of our transcription rather than of Pradhan's print. Segment s3762 has no anchor in the base text, which fits the omission restored at p.102 'sa cāpi cchandabhedo yugapat syāt'."
+}

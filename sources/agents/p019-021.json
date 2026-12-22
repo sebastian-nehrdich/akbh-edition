@@ -1,0 +1,127 @@
+{
+  "chunk": "p019-021",
+  "proposals": [
+    {
+      "page": 19,
+      "pradhan": "sanidarśanaṃ eko'tra rūpaṃ",
+      "proposed": "sanidarśana eko'tra rūpaṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 1.14b line 6: 'sanidarśana eko 'tra rūpaṃ', no anusvāra after sanidarśana.",
+        "tib": "no help (Tib. kārikā wording for this line not in the dossier)",
+        "xuanzang": "一有見謂色: 'one is visible, namely rūpa'; does not decide the form",
+        "paramartha": "no help",
+        "yasomitra": "y2990 pratīka 'sanidarśana eko 'tra rūpam'; y2996 'sanidarśana eko rūpadhātuḥ'",
+        "pradhan_fn": "fn 1: 'G. sanidarśanam' (so Pradhan may be following G., or may have printed sanidarśana and only reported G.)",
+        "other": "Kārikā I.29a: the predicate agrees with masculine eko (dhātuḥ): sanidarśana eko."
+      },
+      "ms_ref": [{"side": "1.14b", "line": 6}],
+      "witnesses": {"MS": "sanidarśana eko 'tra rūpaṃ", "T1558": "一有見謂色", "Yaś": "sanidarśana eko 'tra rūpam"},
+      "rationale": "A neuter sanidarśanaṃ cannot agree with masculine eko (sc. dhātuḥ). The MS and Yaśomitra's pratīka both read sanidarśana eko. If Pradhan actually printed sanidarśana and footnoted G.'s sanidarśanam, this is a slip of the transcription instead."
+    },
+    {
+      "page": 19,
+      "pradhan": "kaḥ punaḥ svasminviṣaye pravarttamānamālambane vā pratihanyata ityucyate",
+      "proposed": "kathaṃ punaḥ svasminviṣaye pravarttamānamālambane vā pratihanyata ityucyate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 1.15a line 4: 'tadālambanaṃ kaḥ punaḥ svasmin viṣaye pravarttamāna...', so the MS has kaḥ like Pradhan.",
+        "tib": "yang ji ltar na rang gi yul la dmigs pa la 'jug pa la thogs pa zhes bya zhe na: ji ltar na = 'how?'",
+        "xuanzang": "云何眼等於自境界所緣轉時說名有礙: 云何 'how'",
+        "paramartha": "云何此根於自境相續生…說名有礙: 云何",
+        "yasomitra": "question not quoted; the answer is quoted at y3055 'tasmāt pareṇāpravṛtter iti'",
+        "pradhan_fn": "fn 8: 'It seems to be kutaḥ or ko hetuḥ'. Pradhan himself doubted kaḥ.",
+        "other": "kaḥ (masc. nom.) has nothing to agree with: the subject is the neuter pravartamānam. The answer is in the ablative (pareṇāpravṛtteḥ), which fits a 'how / why' question."
+      },
+      "ms_ref": [{"side": "1.15a", "line": 4}],
+      "witnesses": {"MS": "kaḥ punaḥ", "Tib": "ji ltar na", "T1558": "云何", "T1559": "云何"},
+      "rationale": "Pradhan's kaḥ does not construe with the neuter pravartamānam ... pratihanyate. All three translations render the question as 'how?' (ji ltar na, 云何), and Pradhan's own footnote already suspects the word. kathaṃ (or kutaḥ) is needed, but because the MS reads kaḥ, the fix remains conjectural."
+    },
+    {
+      "page": 20,
+      "pradhan": "tatra sapta dhātavo'lobhādisaṃprayuktāḥ kuśalāḥ",
+      "proposed": "tatra sapta cittadhātavo'lobhādisaṃprayuktāḥ kuśalāḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 1.15b line 6: 'tatra sapta cittadhātavo 'lobhādisaṃprayu-' (citta clearly written).",
+        "tib": "D4090 de la sems kyi khams bdun ma chags pa la sogs pa dang mtshungs par ldan pa dag ni dge ba; D4091 rnam par shes pa'i khams bdun",
+        "xuanzang": "謂七心界與無貪等相應名善",
+        "paramartha": "此中七識界，與無貪等相應是善性",
+        "yasomitra": "y3106 'alobhadveṣamohahryapatrapāsaṃprayuktāḥ saptacittadhātavaḥ kuśalāḥ'",
+        "pradhan_fn": "none",
+        "other": "Elsewhere the text always says sapta cittadhātavaḥ (p. 19 'prathamā koṭiḥ sapta cittadhātavaḥ'). Bare 'sapta dhātavaḥ' does not say which seven of the ten dhātus are meant."
+      },
+      "ms_ref": [{"side": "1.15b", "line": 6}],
+      "witnesses": {"MS": "sapta cittadhātavo", "Tib": "sems kyi khams bdun", "T1558": "七心界", "T1559": "七識界", "Yaś": "saptacittadhātavaḥ"},
+      "rationale": "The ten dhātus just named include rūpa, śabda and dharma, so 'sapta dhātavaḥ' is ambiguous. All witnesses (MS, Tib., both Chinese, Yaśomitra) specify the seven citta-dhātus. The word may have dropped out in the transcription and not in Pradhan's print, so his page should be checked."
+    },
+    {
+      "page": 20,
+      "pradhan": "kati kāmadhātvāptāḥ kati rūpadhātvāptāḥ",
+      "proposed": "kati kāmadhātvāptāḥ kati rūpārūpyadhātvāptāḥ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 1.15b line 10: 'kati kāmadhātvāptāḥ kati rūpadhātvāptāḥ / kāmadhātvāptāḥ sarve', so the MS agrees with Pradhan.",
+        "tib": "D4090 'dod par gtogs pa rnams ni du / gzugs dang gzugs med par gtogs pa rnams ni du; D4091 'dod pa dang gzugs dang gzugs med par gtogs pa ni du: both include ārūpya",
+        "xuanzang": "幾欲界繫、幾色界繫、幾無色界繫",
+        "paramartha": "幾於欲界相應？幾於色界無色界相應？ (rūpa and ārūpya joined in one question, as in rūpārūpya°)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The answer (kārikā I.30–31a) covers all three realms, ending with 'ārūpyāptā manodharmamanovijñānadhātavaḥ'. Saṅghabhadra's T1563 also asks about all three."
+      },
+      "ms_ref": [{"side": "1.15b", "line": 10}],
+      "witnesses": {"MS": "kati rūpadhātvāptāḥ", "Tib": "gzugs dang gzugs med par gtogs pa rnams ni du", "T1558": "幾色界繫、幾無色界繫", "T1559": "幾於色界無色界相應"},
+      "rationale": "The question should cover all three realms, since the answer does. Tibetan and both Chinese translations have the ārūpya member, and Paramārtha's joined 色界無色界 suggests a compound rūpārūpya°. Its loss in the MS is easily explained as eye-skip (rūpa-/rūpya-). The MS agrees with Pradhan, hence 'possible'."
+    },
+    {
+      "page": 21,
+      "pradhan": "'śrayaśobhaiva na syāditi vyavahāraśca",
+      "proposed": "'śrayaśobhaiva na syādabhivyāhāraśca",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 1.16a line 9: 'prayojanan tābhyāṃ hi vinā 'śrayaśobhaiva na syād iti vyāhāraś ca', so the MS has vyāhāra, not vyavahāra (cf. Pradhan fn 1).",
+        "tib": "de dag med par ni rten mdzes pa nyid dang / mngon par brjod par yang mi 'gyur ro: mngon par brjod pa = abhivyāhāra/abhilāpa, coordinated with āśrayaśobhā under one negation, with no 'iti'",
+        "xuanzang": "謂起言說及莊嚴身 (speech)",
+        "paramartha": "若離此二，身則醜陋…又言說不成 (speech)",
+        "yasomitra": "y3171 'vinā śarīraśobhaiva na syāt vāgvijñaptiś ca'; y3190 '...āśrayaśobhābhivyāhāraprayojanatvāt saprayojanaṃ', which restates this very argument with the compound āśrayaśobhā-abhivyāhāra",
+        "pradhan_fn": "fn 1: MS drops vya; fn 2: MS prayojanantābhyāṃ; fn 3: Y. śarīra",
+        "other": "The reply then speaks of 'śobhārthaṃ vacanārthaṃ ca', i.e. speech, not vyavahāra (worldly usage)."
+      },
+      "ms_ref": [{"side": "1.16a", "line": 9}],
+      "witnesses": {"MS": "na syād iti vyāhāraś ca", "Tib": "rten mdzes pa nyid dang mngon par brjod par yang mi 'gyur", "T1558": "起言說", "T1559": "言說不成", "Yaś": "āśrayaśobhābhivyāhāra°; vāgvijñaptiś ca"},
+      "rationale": "Pradhan's 'iti vyavahāraś ca' leaves a meaningless iti and a dangling noun, and vyavahāra is his correction of the MS's vyāhāra. The MS's 'd iti vyā-' is most simply a miscopy of 'd abhivyā-', which is confirmed by Tib. mngon par brjod pa and by Yaśomitra's restatement āśrayaśobhābhivyāhāraprayojanatvāt. Read 'āśrayaśobhaiva na syād abhivyāhāraś ca': 'neither the beauty of the body nor speech would exist'."
+    },
+    {
+      "page": 21,
+      "pradhan": "puruṣendriyamapi vā kiṃ na nivarttate",
+      "proposed": "puruṣendriyamapi vā kiṃ na nirvarttate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 1.16b line 4: 'vā kiṃ na nivarttate', with only one repha (over tta), so the MS has nivarttate as in Pradhan.",
+        "tib": "yang na pho'i dbang po yang ci ste 'grub par mi 'gyur: 'grub pa = nirvṛt-, 'come into being'",
+        "xuanzang": "或應許彼男根亦生 ('should then also arise')",
+        "paramartha": "男根云何不生",
+        "yasomitra": "y3217 'puruṣendriyam api vā kiṃ nirvartata ity ācārya eva vikalpaṃ vāhayati'; y3219 '... puruṣendriyam api vā na nirvartate'; y3224 'puruṣendriyam api kiṃ na nirvartata'",
+        "pradhan_fn": "fn 5: Y. nirvarttate",
+        "other": "The context is about organs arising (abhinirvṛtti, utpatti): if nose and tongue arise in the rūpadhātu without a purpose, why does the male organ not arise too? nivartate ('cease, turn back') makes no sense here."
+      },
+      "ms_ref": [{"side": "1.16b", "line": 4}],
+      "witnesses": {"MS": "kiṃ na nivarttate", "Tib": "ci ste 'grub par mi 'gyur", "T1558": "男根亦生", "T1559": "男根云何不生", "Yaś": "kiṃ na nirvartata"},
+      "rationale": "The argument asks why the male organ does not come into being in the rūpadhātu, which requires nirvartate. Yaśomitra quotes nirvartate three times, and Tibetan 'grub pa and Chinese 生 both mean 'arise'. The MS's nivarttate is the common loss of a repha."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 20, "base": "ta evārūpaśabdakāḥ // 26 //", "probably": "ta evārūpaśabdakāḥ // 29 //"},
+    {"page": 19, "base": "yathoktaṃ prajñaptā \"vasti cakṣurjale", "probably": "yathoktaṃ prajñaptāv \"asti cakṣur jale (quotation mark placement)"},
+    {"page": 19, "base": "nālambanapratighātena /4 pañcendriyāṇi", "probably": "nālambanapratighātena / pañcendriyāṇi (footnote digit)"},
+    {"page": 21, "base": "[yuktastadasaṃbhavo", "probably": "yuktastadasaṃbhavo"},
+    {"page": 21, "base": "ghrāṇa -jihvādhiṣṭhānaṃ", "probably": "ghrāṇajihvādhiṣṭhānaṃ"}
+  ],
+  "notes": "MS sides 1.14b–1.17a are legible. Checked on the images: 1.14b l6, 1.15a l4, 1.15b l6 and l10, 1.16a l9, 1.16b l4. Considered and not proposed: kośagatavastiguhyānāṃ kiṃ na śobheta (Yaś śobhate; a mere variant); tittīla° (Yaś titīlā; spelling); MS eṣām aṣṭādaśānāṃ dhātūnāṃ for eṣāmaṣṭādaśadhātūnāṃ (merely different); 'tatropapattir ato' could take a daṇḍa after °upapattiḥ (Yaś y3288 'tatropapattiḥ. ato'), but this is minor. After kārikā I.31a the MS (1.17a l3) continues 'pañcadaśa dhātavaḥ śeṣās tv ekāntasāsravāḥ'; this probably falls on Pradhan p. 22 and is outside this chunk. The Tibetan alignment mixes D4090 with D4091/D4095 lines; for s708 the D4091 line belongs elsewhere."
+}

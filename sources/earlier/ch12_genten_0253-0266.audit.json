@@ -1,0 +1,112 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  253,
+  266
+ ],
+ "pages_read": [
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267
+ ],
+ "notes_seen": 8,
+ "items": [
+  {
+   "jp_page": 262,
+   "printed_page": "258",
+   "note": "1",
+   "quote": "新訳は「唯留三月不増減者、越此更無所化事故、滅此利生不究竟故」という。傍点の箇所は他本のすべてに欠ける。称友疏・安慧疏にも見えないが、玄奘の伝えた伝承にはこれらの句があったのであろう。…「受化弟子利益事」とあり、チベット訳に gdul ba'i don とあるところを見ると、vineya-kārya でなく vineyârtha という形も伝えられていたらしい。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 44,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "vineyakāryābhāvāt",
+   "new": "vineyārthābhāvāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "doubts",
+   "comment": "The book only notes that Tib gdul ba'i don and Xuanzang 受化弟子利益事 point to a transmitted variant vineyārtha beside Pradhan's vineyakārya; it does not emend. Xuanzang's extra phrases (傍点) are noted as absent from all other versions; no Sanskrit change proposed for them. Audit: verified on image (PDF p.262 note 1); Pradhan 44.15 vineyakāryābhāvāt.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 261,
+   "printed_page": "259",
+   "note": "1",
+   "quote": "tuが語の順序を破っていることについては、種々な説明が見られる。称友疏は tad ekaṁ savipākaṁ tu とあれば tu の位置は正常であるが、それではシラブルが一つ多くて韻律を乱すので、本文（tat tv ekaṁ savipākam）のように tat のあとに tu を置いたのである、という。…原文のままの方が理解しやすい。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 45,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "tattvekaṃ savipākaṃ",
+   "new": "tat tv ekaṃ savipākaṃ",
+   "already": true,
+   "evidence": [
+    "metre",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.10c. The book's 本文 is tat tv ekaṁ savipākam (needed by the bhāṣya's tuśabda); the Devanagari OCR of Pradhan's print gives तच्चैकं (tac caikaṃ), which may be Pradhan's misprint or an OCR error. Our transcription already reads tattvekaṃ. The note itself keeps the received word order against Yaśomitra's/Sthiramati's discussion of tu; low-value item, recorded for completeness.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 264,
+   "printed_page": "260",
+   "note": "2",
+   "quote": "この句は新訳に「強思起故」と見え、他本には欠けるが、在った方がよい。称友疏には vikalpa-viśeṣôtpādyatvāt と見えている (Yaś p. 108, l. 8)。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 45,
+   "pradhan_line": 21,
+   "cited_ref": "Yaś p. 108, l. 8",
+   "old": "nahi tadavyākṛtamasti, nāpyanāsravam",
+   "new": "nahi tadavyākṛtamasti vikalpaviśeṣotpādyatvāt, nāpyanāsravam",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation (PDF p. 261) supplies 〔特殊な分別から生起せしめられるからである。〕 after 'この憂は無記でない'; note marker (2) is on p. 261, note text on p. 264. Missing in Tib and Paramārtha; Xuanzang 強思起故; Yaśomitra's gloss vikalpaviśeṣotpādyatvāt. Exact Sanskrit wording of the insertion is the commentary's form. Audit: verified on image (PDF p.264); printed form vikalpa-viśeṣôtpādyatvāt.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 266,
+   "printed_page": "262",
+   "note": "1",
+   "quote": "原文はここに nêdaṁ sthānaṁ vidyate（その道理は無い）という一句を有するがチベット訳にも両漢訳にも無く、必要とも思われないので除いた。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 46,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "kārayiṣyati / nedaṃ sthānaṃ vidyate / sthānametat",
+   "new": "kārayiṣyati / sthānametat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) on PDF p. 263 in the sūtra quotation (女が梵天となる…道理もなく可能性もない). Deleted in translation.",
+   "audit": "kept"
+  }
+ ]
+}

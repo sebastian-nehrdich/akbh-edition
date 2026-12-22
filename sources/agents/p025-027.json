@@ -1,0 +1,110 @@
+{
+  "chunk": "p025-027",
+  "proposals": [
+    {
+      "page": 25,
+      "pradhan": "bhavatu phalahetau phalopacāro",
+      "proposed": "bhavatu vā hetau phalopacāro",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.19b line 3 (right half): bhavatu phalahetau phalopacāro yathā phala(hetū)pacāraḥ. The MS has phalahetau and no vā, so Pradhan follows it.",
+        "tib": "yang na rgyu la 'bras bu btags pa yin te: 'or [the name of] the effect is applied to the cause'. yang na = vā, and plain rgyu = hetau.",
+        "xuanzang": "或於因上假立果名: 或 = vā, 因 = hetau, with no 'effect-cause' compound.",
+        "paramartha": "復次於因可立果名: 復次 marks an alternative, 於因 = hetau.",
+        "yasomitra": "y3623 pratīka: 'bhavatu vā hetau phalopacāra iti vistaraḥ'. The gloss y3624 'avipākasvabhāvo 'pi karmalakṣaṇo hetur vipāka ity ucyate' shows the locus is the hetu itself.",
+        "pradhan_fn": "fn 1: 'Y. adds vā and omits phala'.",
+        "other": "This is the third of three alternative etymologies of vipākaja: (1) vipākahetor jātāḥ; (2) phalakālaprāptaṃ vā karma; (3) bhavatu vā hetau phalopacāraḥ. Each is marked by vā. 'phalahetau' ('on the cause of the effect') is redundant next to phalopacāra. It most likely arose by anticipation of the following 'phalopacāro' / 'phale hetūpacāraḥ'."
+      },
+      "ms_ref": [{"side": "1.19b", "line": 3}],
+      "witnesses": {"MS": "bhavatu phalahetau phalopacāro", "Tib": "yang na rgyu la 'bras bu btags pa", "T1558": "或於因上假立果名", "T1559": "復次於因可立果名", "Yaś": "bhavatu vā hetau phalopacāra iti (y3623)"},
+      "rationale": "Yaśomitra's pratīka and all three translations agree on 'or, [let there be] metaphorical use of the effect for the cause'. That calls for vā and a plain hetau. The MS's phalahetau lacks the disjunctive particle that the sequence of alternatives needs, and it doubles 'phala-' without reason, probably anticipating phalopacāra."
+    },
+    {
+      "page": 26,
+      "pradhan": "anyasaṃbhūtasaṃskṛto nāsti kaścidanaiḥṣyandikaḥ",
+      "proposed": "anyaḥ saṃskṛto nāsti kaścid anaiḥṣyandikaḥ",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 1.20a line 6 (row 4R): a-nya-saṃ-bhū-ta-saṃ-skṛ-to nāsti / kaścid anaiḥṣyandikaḥ. The MS does seem to have the extra syllables, so Pradhan follows it.",
+        "tib": "'dus byas gzhan ni rgyu mthun pa las ma byung ba 'ga' yang med do: 'no other conditioned [dharma] is not outflow-born'. Nothing renders saṃbhūta.",
+        "xuanzang": "餘有為法無非等流: 'other conditioned dharmas'. No counterpart for saṃbhūta.",
+        "paramartha": "no help (not aligned here)",
+        "yasomitra": "not commented (y3711–3713 discuss kṣaṇika, not this sentence)",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 also has 餘有為法無非等流. In the argument, 'saṃbhūta' adds nothing: the point is only that every other saṃskṛta is naiṣyandika."
+      },
+      "ms_ref": [{"side": "1.20a", "line": 6}],
+      "witnesses": {"MS": "anyasaṃbhūtasaṃskṛto nāsti", "Tib": "'dus byas gzhan ni", "T1558": "餘有為法", "Yaś": "not commented"},
+      "rationale": "Tibetan, Xuanzang and Saṅghabhadra all have just 'another conditioned (dharma)', and 'anyasaṃbhūtasaṃskṛtaḥ' does not construe naturally. The syllables -saṃbhūta- may be a scribal intrusion, perhaps a dittography or a misread 'anyaḥ punaḥ/tu'. The MS seems to support Pradhan, so the fix is uncertain. The place needs an editor's decision."
+    },
+    {
+      "page": 26,
+      "pradhan": "dvitīyādidhyānopapannaścakṣurvijñānasaṃmukhī",
+      "proposed": "dvitīyādidhyānopapannaś cakṣurvijñānaṃ saṃmukhī",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 1.20b line 2: cakṣurvijñāna(ṃ?)saṃmukhīkurvāṇas tatpracyutaś. There is a single anusvāra-like mark above, between na and sa, so the MS is ambiguous between -vijñāna saṃ- and -vijñānaṃ saṃ-.",
+        "tib": "mig gi rnam par shes pa mngon du byed pa: 'making eye-consciousness manifest', with an object construction. This does not decide the Sanskrit form.",
+        "xuanzang": "眼識現起: no help on the form",
+        "paramartha": "引眼識現前: no help on the form",
+        "yasomitra": "Wherever Yaśomitra restates this condition he uses the accusative: y3799 'cakṣurvijñānaṃ saṃmukhīkurvāṇa', y3826 'cakṣurvijñānaṃ saṃmukhīkurvāṇaḥ'. But he also writes a compound 'tadasaṃmukhīkurvāṇatvāt' (y3773).",
+        "pradhan_fn": "fn 4: 'Y. vijñānaṃ saṃmukhī..., D. vijñānam asaṃmukho...'",
+        "other": "A present participle normally governs the accusative rather than standing in a tatpuruṣa. The MS commonly omits anusvāra."
+      },
+      "ms_ref": [{"side": "1.20b", "line": 2}],
+      "witnesses": {"MS": "cakṣurvijñāna(ṃ) saṃmukhīkurvāṇas", "Tib": "mig gi rnam par shes pa mngon du byed pa", "Yaś": "cakṣurvijñānaṃ saṃmukhīkurvāṇaḥ (y3826)"},
+      "rationale": "Pradhan prints a compound with a present participle. Yaśomitra's restatements, which his reading confirms per Pradhan's fn 4, have the regular accusative object. The MS mark is ambiguous and could be the anusvāra of -naṃ. This is only possible because compounds of this type do occur (e.g. Yaś's tadasaṃmukhīkurvāṇatvāt). The parallel 'cakṣurvijñānāsaṃmukhīkurvāṇaḥ' (s965) is left as is, since the MS clearly writes -nā-."
+    },
+    {
+      "page": 27,
+      "pradhan": "cittasyāśrayabhāvena pratyāsannatvāt",
+      "proposed": "cittasyāśrayabhāvena pratyāsannabhāvāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.21a line 1: ...cittasyāśrayabhāvena pratyāsannabhāvāt / cakṣurādīnām ādhyātmikatvaṃ. The MS clearly has -bhāvāt.",
+        "tib": "sems bdag tu gyur pa'i rten gyi dngos por nye bar gyur pa'i phyir: 'because of being near as the basis'. Does not distinguish -tvāt from -bhāvāt.",
+        "xuanzang": "眼等為此所依親近: no help on the form",
+        "paramartha": "為此依止及親近故: no help on the form",
+        "yasomitra": "y3865 'ye dharmāḥ pratyāsannabhāvāt āśrayabhāvena vartante'. y3869 then asks 'kaḥ punaḥ pratyāsannabhāvaḥ', treating pratyāsannabhāva as the bhāṣya's term.",
+        "pradhan_fn": "none (Pradhan does not report the MS reading)",
+        "other": "This is parallel to 'rūpādīnāṃ viṣayabhāvād bāhyatvam' in the same sentence: āśraya-bhāva/pratyāsanna-bhāva contrasts with viṣaya-bhāva."
+      },
+      "ms_ref": [{"side": "1.21a", "line": 1}],
+      "witnesses": {"MS": "pratyāsannabhāvāt", "Tib": "nye bar gyur pa'i phyir", "T1558": "親近", "T1559": "親近故", "Yaś": "pratyāsannabhāvāt (y3865); kaḥ punaḥ pratyāsannabhāvaḥ (y3869)"},
+      "rationale": "The MS reads pratyāsannabhāvāt, and Pradhan silently prints pratyāsannatvāt. Yaśomitra's commentary asks what this 'pratyāsannabhāva' is, which presupposes the MS wording in the bhāṣya. The -bhāva form also matches viṣayabhāvāt in the same sentence."
+    },
+    {
+      "page": 27,
+      "pradhan": "sabhāgaśceti caśabdaḥ",
+      "proposed": "sabhāgāś ceti caśabdaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 1.21a line 10: tatsabhāgāś ca śeṣāḥ / sabhāgaśceti caśabdaḥ / ko 'yaṃ. No ā sign is visible after ga, so the MS = Pradhan.",
+        "tib": "D4090 kyang zhes bya ba'i sgra ni brten pa dang bcas pa dag kyang yin pa'o, and D4095 likewise: the plural 'dag' points to sabhāgāḥ.",
+        "xuanzang": "皆有同分及彼同分 (plural subject 餘十七界); no help on the exact form",
+        "paramartha": "非等分亦有等分: no help on number",
+        "yasomitra": "y3915 'caśabdena sabhāgāś ceti'",
+        "pradhan_fn": "none",
+        "other": "The ca supplies a predicate to 'śeṣāḥ' (plural), as in 'tatsabhāgāś ca śeṣāḥ'."
+      },
+      "ms_ref": [{"side": "1.21a", "line": 10}],
+      "witnesses": {"MS": "sabhāgaśceti", "Tib": "brten pa dang bcas pa dag kyang yin pa", "Yaś": "caśabdena sabhāgāś ceti (y3915)"},
+      "rationale": "The particle ca adds 'sabhāga' as a second predicate to the plural 'śeṣāḥ (dhātavaḥ)'. Yaśomitra's paraphrase and the Tibetan have the plural. The MS singular could be a citation form of the term or a lost ā sign, so the change is only possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 25, "base": "kati dravayuktāḥ", "probably": "kati dravyayuktāḥ (MS 1.19a l.11 dravyayuktāḥ; Pradhan's misprint or OCR slip)"},
+    {"page": 25, "base": "kati naiṣyandikā kati", "probably": "kati naiḥṣyandikāḥ kati"},
+    {"page": 25, "base": "naiḥṣyandi-kaॱvipākajāḥ", "probably": "naiḥṣyandikavipākajāḥ"},
+    {"page": 25, "base": "nendriyāṇyacchatvāmmaṇiprabhāvat", "probably": "nendriyāṇyacchatvānmaṇiprabhāvat"},
+    {"page": 26, "base": "cayābhāvāt ' //", "probably": "cayābhāvāt // (stray mark)"},
+    {"page": 27, "base": "niyato' yadi", "probably": "niyato yadi (stray mark)"},
+    {"page": 27, "base": "na syāt' atīte'pyadhvani", "probably": "na syāt atīte'pyadhvani (stray mark)"}
+  ],
+  "notes": "The MS (1.19a–1.21a) is legible throughout this stretch. (1) p. 25 s902: Pradhan puts the question 'kati vipākajāḥ ... kati kṣaṇikāḥ' in square brackets as if he supplied it, but the MS has it (1.19a ll. 10–11: kati vipākajā dhātavaḥ katyaupacayikāḥ ... kati kṣaṇikā āha), so the brackets are unwarranted. (2) p. 25 s924 'īhātaḥ pravṛtteḥ': MS 1.19b l. 8 (image) has ī/ihātaḥ, but Yaś's pratīka (y3653) and sādhana (y3660) read icchātaḥ, and Tib 'dod dgur, T1558 隨欲 and T1559 隨欲 fit either. Not proposed because īhā gives acceptable sense, but the editor may want to weigh Yaśomitra. (3) p. 26 s944: Pradhan rightly adds dharmadhātur against the MS (fn 2), with Tib and Paramārtha in support. (4) p. 26 s965 'cakṣurvijñānāsaṃmukhīkurvāṇaḥ': MS 1.20b l. 4 clearly writes -vijñānāsaṃmukhī- (with an unclear extra akṣara before kurvāṇaḥ, possibly -bhā-). Yaś y3770/y3839 have cakṣurvijñānam asaṃmukhīkurvāṇaḥ, but this was not proposed. (5) p. 27 s991: the OCR's 'iti dhātavaḥ' at 1.21a l. 5 is an OCR error. The image shows kati dhātavaḥ. (6) p. 27 s989: Yaś reads 'yadi vā' (fn 2), but MS, Tib (gal te yang) and T1558 (又若) support Pradhan's 'yadi ca'. The Tibetan alignment is off by about one sentence around s944–s948 and s1001–s1003."
+}

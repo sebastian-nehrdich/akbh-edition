@@ -1,0 +1,167 @@
+{
+  "chunk": "p259-261",
+  "proposals": [
+    {
+      "page": 259,
+      "pradhan": "prāptibhiśca karmaṇo'nekaphalatvāt",
+      "proposed": "prāptibhiśca karmaṇānekaphalatvāt",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.55a line 4 (right half): '...bhiś ca karmaṇā' followed by 'nekaphalatvāt', i.e. karmaṇānekaphalatvāt (instrumental karmaṇā, not genitive karmaṇo). The OCR ('kasmin / nekapaṭatvāb') is noise.",
+        "tib": "D4090 215a: 'las dang 'bras bu ma yin pa'i phyir' ('not [of one] fruit with the karma'), i.e. karmaṇā (las dang); D4091 'las pas 'bras bu mang ba' is garbled.",
+        "xuanzang": "以與諸業非一果故 'because they do not have one fruit together with the karmas' = karmaṇā anekaphalatvāt.",
+        "paramartha": "與業不同果故 'because they do not share the fruit with the karma' = karmaṇā.",
+        "yasomitra": "y22552 pratīka 'karmaṇānekaphalatvāt', glossed y22553 'tadākṣepakeṇa karmaṇā saha bhavantyo 'pi prāptayo na tena sahaikaphalā iti'.",
+        "pradhan_fn": "fn. 2: 'Y. karmaṇā'.",
+        "other": "The argument parallels karmāsahabhūtatvāt just before: what matters is the relation of the prāptis to the projecting karma (karmaṇā saha), not that karma has many fruits."
+      },
+      "ms_ref": [{"side": "4.55a", "line": 4}],
+      "witnesses": {"MS": "karmaṇā nekaphalatvāt", "Tib": "las dang 'bras bu ma yin pa'i phyir", "T1558": "與諸業非一果故", "T1559": "與業不同果故", "Yaś": "karmaṇānekaphalatvāt"},
+      "rationale": "The prāptis do not project the nikāyasabhāga because they do not have one and the same fruit as the karma (karmaṇā anekaphalatvāt). The MS, Yaśomitra's pratīka and gloss and both Chinese versions all have the instrumental. Pradhan's karmaṇo 'nekaphalatvāt ('because karma has many fruits') gives no reason for why the prāptis cannot project."
+    },
+    {
+      "page": 259,
+      "pradhan": "na tu samūho 'pyājasrikaḥ",
+      "proposed": "na tu mando 'pyājasrikaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.55b line 1: 'nihantuṃ na tu mando pyājasrikaḥ' (मन्दो clearly written; OCR 'ma mṛdvo'). There is no 'samūho'.",
+        "tib": "D4091: 'rgyun du 'byung ba ni shugs dal yang mi nus te' ('the continuous one, even of weak force, cannot [be destroyed]'); D4090 has 'dpal yang', an error for dal yang. Both imply 'mando 'pi', set against 'shugs drag kyang' = adhimātravego 'pi.",
+        "xuanzang": "於下品中數行煩惱雖非猛利而難伏除 'a continuous kleśa of the lower grade, though not sharp, is hard to suppress'.",
+        "paramartha": "非輕品惑恒起 'not [so] a light-grade kleśa that arises continually'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence contrasts adhimātravego 'pi ... kādācitkaḥ with mando 'pi ... ājasrikaḥ. 'samūhaḥ' ('mass') makes no sense here."
+      },
+      "ms_ref": [{"side": "4.55b", "line": 1}],
+      "witnesses": {"MS": "na tu mando pyājasrikaḥ", "Tib": "shugs dal yang", "T1558": "下品…雖非猛利", "T1559": "輕品惑恒起"},
+      "rationale": "The point is that a strong but occasional kleśa can be destroyed, while even a weak one cannot be destroyed if it is continuous. The MS clearly reads mando 'pi, and the Tibetan (shugs dal) and both Chinese versions (下品, 輕品) render a word for 'weak'. Pradhan's samūho is a misreading."
+    },
+    {
+      "page": 259,
+      "pradhan": "tasmāt evāvaraṇaṃ",
+      "proposed": "tasmāt sa evāvaraṇaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.55b line 2: 'tasmāt sa evāvaraṇaṃ / trividhā du...' (तस्मात्स एवावरणं), with 'sa' clearly written.",
+        "tib": "de'i phyir de nyid sgrib pa yin no ('therefore that very one is the obscuration'), where de nyid = sa eva.",
+        "xuanzang": "no direct rendering (paraphrased in the preceding sentence)",
+        "paramartha": "此惑是正障 'this kleśa is the real obscuration'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The base text's unsandhied 'tasmāt evā-' itself suggests that a word dropped out after tasmāt. This may be a slip of our transcription rather than of Pradhan's print."
+      },
+      "ms_ref": [{"side": "4.55b", "line": 2}],
+      "witnesses": {"MS": "tasmāt sa evāvaraṇaṃ", "Tib": "de'i phyir de nyid sgrib pa yin no", "T1559": "此惑是正障"},
+      "rationale": "The sentence needs a subject, the continuous (tīvra) kleśa: 'therefore it alone is an obscuration'. The MS and the Tibetan (de nyid) both have sa eva. Without sa, 'tasmāt evāvaraṇaṃ' has no subject and is not proper sandhi."
+    },
+    {
+      "page": 259,
+      "pradhan": "sudarśakāni suprajñakāni",
+      "proposed": "sudarśakāni suprajñapakāni",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.55b line 6: 'sudarśakāni suprajñakāni', so the MS agrees with Pradhan.",
+        "tib": "bstan par sla zhing gdags par bya ba ('easy to show and to designate'), where gdags pa = prajñapti, implying a form of prajñapaya-.",
+        "xuanzang": "易見易知 (no help on the form)",
+        "paramartha": "not rendered",
+        "yasomitra": "y22573–22577: 'evaṃ sukhena prajñapyante ātmaneti suprajñeyāni. suprajñeyāny eva suprajñapakāni. svārthe kaḥ. paryāye dvayaṃ caitat. sudarśakāni suprajñapakānīti'. Also y22584, y22610, y22611 'suprajñapakāni'.",
+        "pradhan_fn": "fn. 6: 'Y. suprajñapakāni'.",
+        "other": "suprajñaka- ('very wise') is not the needed sense, while suprajñapaka- (from prajñapayati, with svārthe ka) matches sudarśaka-."
+      },
+      "ms_ref": [{"side": "4.55b", "line": 6}],
+      "witnesses": {"MS": "suprajñakāni", "Tib": "gdags par bya ba", "T1558": "易知", "Yaś": "suprajñapakāni (repeatedly, with derivation from prajñapyante)"},
+      "rationale": "Yaśomitra quotes and explains suprajñapakāni several times and derives it from prajñapyante, and the Tibetan gdags par bya ba points to the same verb. The MS form suprajñakāni looks like a haplography of -pa-. Because the MS agrees with Pradhan, the change is only possible."
+    },
+    {
+      "page": 259,
+      "pradhan": "janmanyacikitso bhavatyuttarottarāvāhanāditi vaibhāṣikāḥ",
+      "proposed": "janmanyacikitso bhavati / uttarottarāvāhanāditi vaibhāṣikāḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.55b lines 8–9: '...janmany acikitso bhavaty uttarottarāvā- / hanād iti vaibhāṣikāḥ', with no daṇḍa (the MS gives no help on the punctuation).",
+        "tib": "D4090 215b: 'de gnyis kyis ni tshe phyi ma la yang gsor mi rung bar 'gyur ro/ bye brag tu smra ba rnams na re phyi ma phyi ma 'dren pa'i phyir ro zhes zer ro', with a sentence end after 'gsor mi rung bar 'gyur ro'. Only the 'uttarottarāvāhana' reason is attributed to the Vaibhāṣikas.",
+        "xuanzang": "以有此者第二生內亦不可治。毘婆沙師作如是釋：由前能引後，故後輕於前, with the Vaibhāṣika explanation separate.",
+        "paramartha": "由此二於第二生，是人不可治。毘婆沙師說：後後能乘故，故次第說, also separate.",
+        "yasomitra": "y22613–22618: 'uttarottarāvāhanād iti. yasmāt kleśāvaraṇaṃ karmāvaraṇam āvahati, karmāvaraṇaṃ cāpāye 'niṣṭaṃ vipākam āvahatīti. kleśāvaraṇaṃ sarvapāpiṣṭhaṃ, tataḥ karmāvaraṇaṃ laghu, tato vipākāvaraṇaṃ'. Here uttarottarāvāhana is the reason for the order of gravity, not for acikitsya.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's continuous text makes 'uttarottarāvāhanāt' the reason why one is incurable in the next life."
+      },
+      "ms_ref": [{"side": "4.55b", "line": 8}, {"side": "4.55b", "line": 9}],
+      "witnesses": {"MS": "bhavaty uttarottarāvāhanād iti (no daṇḍa)", "Tib": "gsor mi rung bar 'gyur ro/ bye brag tu smra ba rnams na re phyi ma phyi ma 'dren pa'i phyir ro", "T1558": "第二生內亦不可治。毘婆沙師…由前能引後", "T1559": "第二生，是人不可治。毘婆沙師說：後後能乘故", "Yaś": "uttarottarāvāhanād iti … kleśāvaraṇaṃ sarvapāpiṣṭhaṃ tataḥ karmāvaraṇaṃ laghu"},
+      "rationale": "Two separate reasons are given for the ranking. The first, 'tābhyāṃ hi … acikitso bhavati', is the author's own. The second, 'uttarottarāvāhanāt', is the Vaibhāṣika reason (each draws the next). All three translations and Yaśomitra separate them, so a daṇḍa belongs after bhavati."
+    },
+    {
+      "page": 260,
+      "pradhan": "tadevāsaṃvarābhāve kāraṇamuddiṣṭam",
+      "proposed": "yadevāsaṃvarābhāve kāraṇamuddiṣṭam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.56a line 2: 'kiṃ kāraṇam / yad evāsaṃvarābhāve kāraṇam uddiṣṭam / api cālpopakārālajjitvāt' (य clearly written).",
+        "tib": "sdom pa med pa'i gtan tshigs gang yin pa de nyid kyi phyir ro ('because of that very reason which is [the reason] for the absence of asaṃvara'). 'gang yin pa de nyid' reflects a relative 'yad eva'.",
+        "xuanzang": "即前所說彼無斷善不律儀因，即是此中無逆所以 (relative construction)",
+        "paramartha": "護因即是此因",
+        "yasomitra": "y22634 pratīka 'yad evāsaṃvarabhāve kāraṇam iti'.",
+        "pradhan_fn": "none",
+        "other": "This is an elliptical answer to kiṃ kāraṇam ('[the same as] that which was stated as the reason for the absence of asaṃvara'). The relative pronoun is idiomatic in this question-and-answer form."
+      },
+      "ms_ref": [{"side": "4.56a", "line": 2}],
+      "witnesses": {"MS": "yad evāsaṃvarābhāve kāraṇam uddiṣṭam", "Tib": "sdom pa med pa'i gtan tshigs gang yin pa de nyid kyi phyir ro", "T1558": "即前所說…因，即是此中無逆所以", "Yaś": "yad evāsaṃvarabhāve kāraṇam"},
+      "rationale": "The MS and Yaśomitra's pratīka both read yad eva, and the Tibetan 'gang yin pa de nyid' renders the relative construction. Pradhan's tad is an unattested normalization. Both give acceptable sense, so the change is only possible."
+    },
+    {
+      "page": 260,
+      "pradhan": "na tīvraṃ hyapatrāpyaṃ",
+      "proposed": "na tīvraṃ hrīvyapatrāpyaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.56a lines 4–5: 'teṣām api na [an extra akṣara, tra/vra] tīvraṃ [smudged] h(?)ya-pa-trā / -pyaṃ mātāpitror antike'. The ligature before 'pa' is unclear (it could be hy or hrīvy), so the image cannot settle the point.",
+        "tib": "D4091: 'pha ma la ngo tsha ba dang khrel ba'i 'du shes chung ngur gnas'; D4090: 'ngo tsha shes pa dang khrel yod pa'i shas chen po nye bar mi gnas'. Both have hrī (ngo tsha) plus apatrāpya (khrel).",
+        "xuanzang": "彼於父母慚愧心微 (慚愧 = hrī + apatrāpya)",
+        "paramartha": "某於父母不起重品慚羞 (慚羞 = both)",
+        "yasomitra": "y22643: 'yasya hrīvyapatrāpyasya vipādanād vikopanād ānantaryeṇa spṛśyeran ṣaṇḍhādayaḥ, tat teṣāṃ mātāpitror antike na tīvraṃ bhavati'; y22670: 'na ca manuṣyasyāmanuṣyayor mātāpitror antike tīvraṃ hrīvyapatrāpyaṃ saṃtiṣṭhate'.",
+        "pradhan_fn": "none",
+        "other": "Compare y20501 on the parallel passage on asaṃvara: 'tīvrasya ca hrīvyapatrāpyasyābhāvāt'. The 'hi' of Pradhan's text has no function, since the sentence already has 'api'."
+      },
+      "ms_ref": [{"side": "4.56a", "line": 4}, {"side": "4.56a", "line": 5}],
+      "witnesses": {"MS": "na ?tīvraṃ h(r)y-apatrāpyaṃ (ligature unclear)", "Tib": "ngo tsha ba dang khrel ba", "T1558": "慚愧", "T1559": "慚羞", "Yaś": "hrīvyapatrāpyasya … tīvraṃ hrīvyapatrāpyaṃ"},
+      "rationale": "The point is that eunuchs and the like lack strong shame and modesty (hrī and apatrāpya) toward their parents, and that violating this would bring the ānantarya sin. Yaśomitra quotes the compound hrīvyapatrāpya twice for this sentence, and the Tibetan and both Chinese versions render both members. Pradhan's 'hy apatrāpyaṃ' is a misreading of the ligature hrīvy as hy."
+    },
+    {
+      "page": 260,
+      "pradhan": "manuṣyeṣu vipākāvaraṇam / kauravā deveṣvasaṃjñisattvāḥ",
+      "proposed": "manuṣyeṣu vipākāvaraṇaṃ kauravāḥ / deveṣvasaṃjñisattvāḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.56a line 9: 'manuṣyeṣu vipākāvaraṇam / kauravā deveṣv asaṃjñisattvāḥ', so the MS has the daṇḍa where Pradhan has it (the scribe's punctuation).",
+        "tib": "'mi dag gi nang na ni rnam par smin pa'i sgrib pa ni sgra mi snyan pa rnams so// lha dag gi nang na ni 'du shes med pa'i sems can rnams so' ('among humans the retribution-obscuration is the Kurus; among gods the asaṃjñisattvas').",
+        "xuanzang": "然於人趣唯北俱盧，在天趣中唯無想處",
+        "paramartha": "果報障者，於人道中北洲人，於天道中無想天",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "It parallels the kārikā 66 commentary 'sugateś ca pradeśaḥ auttarakauravā asaṃjñisattvāś ca'. 'kauravā deveṣu' would place the Kurus among the gods."
+      },
+      "ms_ref": [{"side": "4.56a", "line": 9}],
+      "witnesses": {"MS": "manuṣyeṣu vipākāvaraṇam / kauravā deveṣv asaṃjñisattvāḥ", "Tib": "mi dag gi nang na … sgra mi snyan pa rnams so/ lha dag gi nang na ni 'du shes med pa'i sems can rnams so", "T1558": "於人趣唯北俱盧，在天趣中唯無想處", "T1559": "於人道中北洲人，於天道中無想天"},
+      "rationale": "The sentence pairs manuṣyeṣu with kauravāḥ and deveṣu with asaṃjñisattvāḥ, as all three translations show. Pradhan's daṇḍa (taken over from the MS) makes 'kauravā deveṣu' a unit, as if the Kurus were among the gods. The daṇḍa belongs after kauravāḥ."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 260, "base": "asāmagrī nāna cittaviprayuktaḥ", "probably": "asāmagrī nāma cittaviprayuktaḥ"},
+    {"page": 261, "base": "bhikṣudṛ̭kcarito vṛttī bhinatti", "probably": "bhikṣurdṛkcarito vṛttī bhinatti"},
+    {"page": 259, "base": "hyadhimātravego-'pi", "probably": "hyadhimātravego'pi"},
+    {"page": 259, "base": "so'nantaro bha-vati", "probably": "so'nantaro bhavati"},
+    {"page": 260, "base": "kṛ- tvā", "probably": "kṛtvā"},
+    {"page": 259, "base": "asaṃjñisattvāśca //6", "probably": "asaṃjñisattvāśca // (kārikā number garbled)"},
+    {"page": 260, "base": "tadavadya 4mṛṣāvādastena", "probably": "tadavadyaṃ mṛṣāvādastena (the anusvāra may have been lost before the footnote digit)"}
+  ],
+  "notes": "The MS sides 4.55a–4.56b are legible, though 4.55a is blurred (line 4 could still be read for karmaṇā). The kārikā numbers in the base (//65//, //66//, //67//, //68//, then // 96 //, // 100//) are inconsistent, probably from the transcription. At p. 260 'tadavadya(ṃ) mṛṣāvādaḥ' (kārikā), MS 4.56b line 3 ends 'tada' and line 4 begins 'dyaṃ(?) mṛṣāvādas tena'. The anusvāra is not certain, so nothing is proposed. p. 260 'amānuṣau mātāpitarau' (Y. amānuṣaṃ mātāpitaraṃ, fn. 3) is merely a variant and is not recorded. At p. 259 'tīvraśca ya abhīkṣṇakaḥ', the sandhi spelling is ignored as instructed. The Tibetan alignment around s9169–s9175 and s9187–s9188 mixes the D4091 and D4090 lines but was usable."
+}

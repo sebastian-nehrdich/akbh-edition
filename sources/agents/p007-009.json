@@ -1,0 +1,166 @@
+{
+  "chunk": "p007-009",
+  "proposals": [
+    {
+      "page": 7,
+      "pradhan": "jighatsā bhojanābhilāṣakṛt / kāraṇe kāryopacārāt",
+      "proposed": "jighatsā bhojanābhilāṣakṛt / pipāsā pānābhilāṣakṛt / kāraṇe kāryopacārāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.5b line 9 (right half): '... śītam uṣṇābhilāṣakṛt / jighatsā bhojanābhilāṣakṛt / kāraṇe kāryopacārāt / ya-'. The MS too has no pipāsā clause, so Pradhan follows it; the gap looks like an eye-skip from one -abhilāṣakṛt to the next.",
+        "tib": "D4090 31a: bkres pa ni zas 'dod par byed pa'o / skom pa ni skom 'dod par byed pa'o / rgyu la 'bras bu btags pa'i phyir: has a definition of thirst (skom pa) before the kāraṇe kāryopacārāt clause.",
+        "xuanzang": "食欲名飢。飲欲名渴。此三於因立果名故: thirst is defined, and the upacāra remark covers three items (cold, hunger, thirst).",
+        "paramartha": "食愛為飢。飲愛為渴。於因立果名: thirst is defined.",
+        "yasomitra": "y1362-1371 comments on kāraṇe kāryopacārād iti by explaining jighatsā and ends 'evaṃ pipāsāpi vaktavyā' (y1371). He does not quote a pipāsā definition, so his text gives no direct evidence either way.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya lists all eleven tangibles and defines each one in turn (ślakṣṇatva, karkaśatva, gurutva, laghutva, śīta, jighatsā). Only pipāsā is left out, although the remark that follows (kāraṇe kāryopacārāt) applies to it as much as to śīta and jighatsā."
+      },
+      "ms_ref": [{"side": "1.5b", "line": 9}],
+      "witnesses": {"MS": "jighatsā bhojanābhilāṣakṛt / kāraṇe (no pipāsā)", "Tib": "skom pa ni skom 'dod par byed pa'o", "T1558": "飲欲名渴", "T1559": "飲愛為渴", "Yaś": "evaṃ pipāsāpi vaktavyā (y1371)"},
+      "rationale": "Every item of the list is defined except pipāsā, and all three translations have its definition in this place. The MS omission is easily explained by eye-skip between two identical endings in -abhilāṣakṛt. The exact Sanskrit wording is a reconstruction (pāna- after 飲 and skom 'dod), so the confidence is probable, not certain."
+    },
+    {
+      "page": 7,
+      "pradhan": "maṇisamūhaṃ ca dūrāt paśyataḥ",
+      "proposed": "maṇisamūhaṃ vā dūrāt paśyataḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 1.6a line 2 (right half): 'maṇisamūhaṃ vā dūrāt paśyataḥ': the MS clearly has vā.",
+        "tib": "dmag bshams pa 'am / nor bu'i tshogs: 'am = vā, alternative examples.",
+        "xuanzang": "軍眾山林、無量顯形珠寶聚等: an open list, so it does not settle the conjunction.",
+        "paramartha": "譬如軍眾有無量顯形色，及遠見眾寶: 及 ('and'), weak support for ca.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Here the two examples (an army in battle order, a heap of jewels) are alternative cases of the same kind of perception, so vā is the natural conjunction."
+      },
+      "ms_ref": [{"side": "1.6a", "line": 2}],
+      "witnesses": {"MS": "maṇisamūhaṃ vā", "Tib": "dmag bshams pa 'am nor bu'i tshogs", "T1558": "軍眾山林…珠寶聚等", "T1559": "軍眾…及…眾寶"},
+      "rationale": "The MS reads vā and the Tibetan 'am agrees. The two examples are alternatives, not a pair seen together. The gain in sense is small, hence only possible."
+    },
+    {
+      "page": 8,
+      "pradhan": "apiśabdenāvikṣiptasucittasyāpīti vijñāyate",
+      "proposed": "apiśabdenāvikṣiptasacittakasyāpīti vijñāyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.6b line 1 (left part): 'apiśabdenāvikṣi,ptasyā sucittasyāpīti vijñāyate': the akṣara before -cittasyā looks like su, preceded by -ptasyā(?). This is unclear, but the MS does not have sacittaka-.",
+        "tib": "D4090: yang zhes bya ba'i sgras ni ma g.yengs pa sems dang bcas pa'i yang yin no: sems dang bcas pa = sacitta(ka), 'possessed of mind', not su- 'good mind'. D4091: rnam par ma g.yengs pa dang sems dang bcas pa'i.",
+        "xuanzang": "等，言顯示不亂有心: 有心 = sacitta(ka).",
+        "paramartha": "顯非亂心及有心故言耶: 有心 = sacitta(ka).",
+        "yasomitra": "y1468 pratīka: 'apiśabdenāvikṣiptasacittakasyāpīti vijñāyata iti'. y1609-1611: 'ata eva cāpiśabdenāvikṣiptasacittakasyāpīty uktam ācāryeṇa … itarathā hy apiśabdenāvikṣiptacittakasyāpīty evāvakṣyat sacittakasyāpīti vā': he argues explicitly from the wording avikṣipta-sacittaka.",
+        "pradhan_fn": "p. 8 fn 2: Y. सचित्तकस्यापीति",
+        "other": "The api of the kārikā adds a third person, the opposite of both vikṣipta and acittaka. That person is avikṣipta and sacittaka. 'sucitta' answers neither term."
+      },
+      "ms_ref": [{"side": "1.6b", "line": 1}],
+      "witnesses": {"MS": "avikṣi(pta)syā(?) sucittasyāpīti", "Tib": "ma g.yengs pa sems dang bcas pa'i yang", "T1558": "不亂有心", "T1559": "非亂心及有心", "Yaś": "apiśabdenāvikṣiptasacittakasyāpīti (y1468, y1609)"},
+      "rationale": "The third person whom api brings in is the opposite of both vikṣipta and acittaka, so 'not distracted and with mind' (sacittaka) is needed. Yaśomitra quotes the word twice and builds an argument on it, and the Tibetan and both Chinese versions all render 'with mind'. The MS su- is a graphic error for sa-, and -ka has been lost."
+    },
+    {
+      "page": 8,
+      "pradhan": "hiśabdastannāmakaraṇavijñāpanārthaḥ",
+      "proposed": "hiśabdastannāmakaraṇajñāpanārthaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 1.6b lines 2–3: line 2 ends 'hiśabdastannāma-', and line 3 begins 'karaṇajñāpanārthaḥ rūpakriyā-'. There is no vi before jñāpana.",
+        "tib": "de'i ming shes par bya ba'i phyir te: shes par bya ba = jñāpana ('to make known'), not rnam par rig par byed pa (vijñāpana).",
+        "xuanzang": "顯立名因，故言由此: no help on the lexeme.",
+        "paramartha": "欲顯立名因故言何: no help on the lexeme.",
+        "yasomitra": "y1499: 'tannāmakaraṇajñāpanārtha iti' (pratīka without vi-).",
+        "pradhan_fn": "p. 8 fn 3 'Y. विज्ञा.' (as OCR'd; it is not clear what it refers to, and the Vyākhyā as available reads jñāpana).",
+        "other": "In this passage vijñāpana/vijñāpayati is the technical term for what vijñapti does and avijñapti does not do. Using it for hi's function ('makes known the reason for the name') is a likely assimilation to the next sentence."
+      },
+      "ms_ref": [{"side": "1.6b", "line": 2}, {"side": "1.6b", "line": 3}],
+      "witnesses": {"MS": "tannāmakaraṇajñāpanārthaḥ", "Tib": "de'i ming shes par bya ba'i phyir", "T1558": "顯立名因", "T1559": "欲顯立名因", "Yaś": "tannāmakaraṇajñāpanārtha iti (y1499)"},
+      "rationale": "The MS, Yaśomitra's pratīka and the Tibetan shes par bya ba all point to jñāpana-. Pradhan's vi- seems to come from the vijñāpayati of the next sentence. The sense hardly changes, so this is only possible."
+    },
+    {
+      "page": 8,
+      "pradhan": "rūpakriyāsvabhāvo'pi satī",
+      "proposed": "rūpakriyāsvabhāvāpi satī",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 1.6b line 3 (right half): 'rūpakriyāsvabhāvāpi sa[tī] vijñaptivat': the MS has -svabhāvāpi.",
+        "tib": "gzugs dang byed pa'i rang bzhin yin yang: no help on gender.",
+        "xuanzang": "無表雖以色業為性: no help on gender.",
+        "paramartha": "此法雖以有色業為性: no help on gender.",
+        "yasomitra": "y1500: 'yasmād rūpakriyāsvabhāvāpi satī vijñaptivat paraṃ na vijñāpayati'; y1502: 'rūpakriyāsvabhāvāpīty ubhayaviśeṣaṇaṃ'.",
+        "pradhan_fn": "none",
+        "other": "The subject is avijñaptiḥ (fem.), and satī is feminine. The bahuvrīhi must agree with it, so -svabhāvā, not -svabhāvaḥ."
+      },
+      "ms_ref": [{"side": "1.6b", "line": 3}],
+      "witnesses": {"MS": "rūpakriyāsvabhāvāpi satī", "Tib": "gzugs dang byed pa'i rang bzhin yin yang", "T1558": "雖以色業為性", "T1559": "雖以有色業為性", "Yaś": "rūpakriyāsvabhāvāpi satī (y1500, y1502)"},
+      "rationale": "Pradhan's masculine -svabhāvo does not agree with the feminine satī and the implied subject avijñapti. The MS and two pratīkas in Yaśomitra read the feminine -svabhāvā."
+    },
+    {
+      "page": 8,
+      "pradhan": "ato ya īraṇāsvabhāvo dharmaḥ sa vāyuriti",
+      "proposed": "ato ya īraṇāsvabhāvo dharmaḥ sa vāyudhāturiti",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 1.7a line 2 (right half): 'ato ya īraṇāsvabhāvo dharmaḥ sa vāyudhāturiti karmaṇāsya svabhāvo-': the MS clearly reads vāyudhātur.",
+        "tib": "de ni rlung gi khams shes pa ste: rlung gi khams = vāyudhātu.",
+        "xuanzang": "故應風界動為自性: 風界 = vāyudhātu.",
+        "paramartha": "說動為風界: 風界 = vāyudhātu.",
+        "yasomitra": "y1682-1684: 'yad īraṇātmakaṃ laghutvaṃ. sa vāyudhātur iti. laghusamudīraṇo vāyudhātuḥ.'",
+        "pradhan_fn": "none",
+        "other": "The passage defines the element (dhātu) as against derived lightness. The very next question (kaḥ punaḥ pṛthivyādīnāṃ pṛthivīdhātvādīnāṃ ca viśeṣaḥ) and k. 13 (vāyus tu dhātur eva) set the worldly vāyu apart from vāyudhātu, so plain 'vāyu' here blurs the distinction."
+      },
+      "ms_ref": [{"side": "1.7a", "line": 2}],
+      "witnesses": {"MS": "sa vāyudhāturiti", "Tib": "de ni rlung gi khams", "T1558": "風界", "T1559": "風界", "Yaś": "sa vāyudhātur iti (y1683)"},
+      "rationale": "All witnesses (MS, Tibetan, both Chinese versions, Yaśomitra) read vāyudhātu. The conclusion should name the element defined in the quoted sūtra/prakaraṇa ('vāyudhātuḥ katamaḥ'). The following section makes a point of the difference between vāyu and vāyudhātu."
+    },
+    {
+      "page": 9,
+      "pradhan": "avijñaptistarhi na prāpnoti",
+      "proposed": "avijñaptistarhi na rūpaṃ prāpnoti",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 1.7b line 2 (right half): '… rūpam indhanavat / avijñaptistarhi na prāpnoti / sāpi vijñapti-': the MS, like Pradhan, has no rūpam.",
+        "tib": "'o na ni rnam par rig byed ma yin pa gzugs ma yin par 'gyur ro: 'gzugs' is expressed, but Tibetan would need it in any case.",
+        "xuanzang": "諸無表色應不名色: 色 is expressed.",
+        "paramartha": "若爾，無教不應成色: 色 is expressed.",
+        "yasomitra": "y1748: 'avijñaptis tarhi na rūpaṃ prāpnoti. kasmāt. apratighatvāt.' (phrased as a quotation of the objection).",
+        "pradhan_fn": "p. 9 fn 4: Y. adds रूपम्",
+        "other": "The two parallel objections just before both have rūpam: 'paramāṇurūpaṃ tarhi rūpaṃ na prāpnoti', 'atītānāgataṃ tarhi rūpaṃ na prāpnoti'."
+      },
+      "ms_ref": [{"side": "1.7b", "line": 2}],
+      "witnesses": {"MS": "avijñaptistarhi na prāpnoti", "Tib": "gzugs ma yin par 'gyur ro", "T1558": "應不名色", "T1559": "不應成色", "Yaś": "avijñaptis tarhi na rūpaṃ prāpnoti (y1748)"},
+      "rationale": "The objection belongs to a series whose other members say 'tarhi rūpaṃ na prāpnoti'. Yaśomitra reads rūpam here too. Without it the sentence can only be understood by carrying rūpam over. The MS agrees with Pradhan and the translations would supply 'rūpa' anyway, so this is only possible."
+    },
+    {
+      "page": 9,
+      "pradhan": "idaṃ tāvadvaibhāṣikīyaṃ vṛkṣamāśritya",
+      "proposed": "idaṃ tāvadavaibhāṣikīyaṃ vṛkṣamāśritya",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 1.7b line 8 (right half), end of line: 'idaṃ tāvad avaibhāṣi-', continued at the start of line 9: '-kīyaṃ vṛkṣam āśritya'. The a- of avaibhāṣikīyaṃ is clearly written.",
+        "tib": "'di ni re zhig bye brag tu smra ba ma yin te: 'this is not Vaibhāṣika [doctrine]'.",
+        "xuanzang": "且非符順毘婆沙義",
+        "paramartha": "此執非毘婆沙義",
+        "yasomitra": "y1795: 'idaṃ tāvad avaibhāṣikīyam iti vistaraḥ'; y1796: 'naitad vaibhāṣikamataṃ'. He goes on to explain that for the Vaibhāṣikas shadow and light rest on their own four elements, not on the tree or the jewel.",
+        "pradhan_fn": "none",
+        "other": "The next sentence (cchāyādivarṇaparamāṇūnāṃ pratyekaṃ svabhūtacatuṣkāśritatvābhyupagamāt) gives the reason why the tree/jewel image is not Vaibhāṣika doctrine. With Pradhan's text the argument contradicts itself."
+      },
+      "ms_ref": [{"side": "1.7b", "line": 8}, {"side": "1.7b", "line": 9}],
+      "witnesses": {"MS": "tāvad avaibhāṣikīyaṃ", "Tib": "re zhig bye brag tu smra ba ma yin te", "T1558": "且非符順毘婆沙義", "T1559": "非毘婆沙義", "Yaś": "idaṃ tāvad avaibhāṣikīyam iti (y1795)"},
+      "rationale": "The sentence rejects the analogy as un-Vaibhāṣika, and the next clause gives the reason (shadow and light atoms rest on their own elements). Pradhan's 'vaibhāṣikīyaṃ' says the opposite. Every witness has the negative, so restore tāvad avaibhāṣikīyaṃ."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 9, "base": "vijñaptinivṛttau cā vijñaptinivṛttiḥ", "probably": "vijñaptinivṛttau cāvijñaptinivṛttiḥ"},
+    {"page": 9, "base": "tasmādrū popādānaskandha", "probably": "tasmādrūpopādānaskandha"},
+    {"page": 9, "base": "vijñaptirūpaṇādrū pitā", "probably": "vijñaptirūpaṇādrūpitā"},
+    {"page": 9, "base": "āśrayabhūtarūpaṇādityapare / [evaṃ tarhi", "probably": "āśrayabhūtarūpaṇādityapare / evaṃ tarhi (stray '[')"},
+    {"page": 9, "base": "rūpatvaprasaṅgaḥ / /", "probably": "rūpatvaprasaṅgaḥ //"},
+    {"page": 7, "base": "naiveṣṭavya 1 iti", "probably": "naiveṣṭavya iti (footnote digit)"}
+  ],
+  "notes": "All MS sides for this stretch (1.5a–1.7b) are clear, and every reading cited was checked on the image. I considered and did not propose the following: (1) p. 8 'śubhāśubha iti kuśalākuśalaḥ / kuśalākuśale prāptipravāho'py astīdṛśa': the MS (1.6b l.1) also has the repeated 'kuśalākuśale'. Tibetan (thob pa'i rgyun yang 'di lta bu yod pas) and Yaśomitra's pratīka (prāptipravāho 'py asti īdṛśa iti) do not have it, so the word may be a dittography, but I left it because the evidence is not decisive. (2) p. 9 'pāṇisparśenāpi': the MS seems to read pāṇisaṃsparśenāpi (cf. Tib lag pa'i 'dus te reg pa), which is not better in sense. (3) p. 8 'prasarpaṇaṃ ca' (Y. vā) and p. 9 'samṛdhyanti' (Y. samṛdhyante): these are mere variants. The Tibetan alignment is good. Paramārtha is sometimes shifted by one segment (e.g. s290/s291)."
+}

@@ -1,0 +1,147 @@
+{
+  "chunk": "p154-156",
+  "proposals": [
+    {
+      "page": 155,
+      "pradhan": "apacayāhārastu narakeṣu lakṣaṇaprāptatvāt",
+      "proposed": "apacayāhārastu narakeṣvāhāralakṣaṇaprāptatvāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.40a line 9: the MS reads 'narakeṣu lakṣaṇaprāptatvāt' with no āhāra, so it agrees with Pradhan here",
+        "tib": "zas kyi mtshan nyid thob pa'i phyir: 'because it has the defining mark of food (āhāra)'",
+        "xuanzang": "得食相故亦名為食: has the mark of food",
+        "paramartha": "損害食於地獄中亦有食相: the mark of food",
+        "yasomitra": "y16700 pratīka 'āhāralakṣaṇaprāptatvād iti', glossed y16701 'kavaḍīkārāhāralakṣaṇaprāptatvāt'",
+        "pradhan_fn": "p.155 fn 3: Y. adds āhāra",
+        "other": "The next sentence (so 'pi hi jighatsāṃ pipāsāṃ hantuṃ samarthaḥ) shows that the hell-food meets the definition of āhāra. 'lakṣaṇa' with nothing to qualify it leaves out what definition is meant"
+      },
+      "ms_ref": [{"side": "3.40a", "line": 9}],
+      "witnesses": {"MS": "narakeṣu lakṣaṇaprāptatvāt", "Tib": "zas kyi mtshan nyid thob pa'i phyir", "T1558": "得食相故", "T1559": "亦有食相", "Yaś": "āhāralakṣaṇaprāptatvād iti"},
+      "rationale": "Yaśomitra's pratīka and all three translations have 'the mark of food' (āhāralakṣaṇa). Without āhāra the reason clause does not say what definition the hell-food fulfils. The MS lacks the word, probably because a scribe skipped it after narakeṣu/narakeṣv-."
+    },
+    {
+      "page": 155,
+      "pradhan": "bodhisattva eva tveṣu jambūdvīpaṣaṇḍeṣu niṣaṇṇo yujyate",
+      "proposed": "bodhisattva eva tveṣa jambūṣaṇḍe niṣaṇṇo yujyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.40b line 5: 'bodhisattva eva tveṣu jambū-' and then the syllables ṣaṇḍe niṣaṇṇo (OCR 'varṇe navastro'). The MS has no -dvīpa- and only one locative syllable (-ṇḍe), not -ṇḍeṣu. The vowel sign after tv-e-ṣ looks like u",
+        "tib": "byang chub sems dpa'i 'dzam bu'i tshal na bzhugs pa: 'the bodhisattva sitting in the Jambu grove' (singular, no 'continent')",
+        "xuanzang": "後身菩薩居贍部林: in the Jambu grove (林), not the continent",
+        "paramartha": "菩薩正在剡浮密林中行: in the Jambu thicket",
+        "yasomitra": "y16749 'bodhisattva eva tv eṣa jambuṣaṇḍe niṣaṇṇo yujyata iti'; y16732 'bodhisattva eva tv eṣa jaṃbuṣaṇḍagata iti'; y16733 tells the story of the bodhisattva sitting under the jambu tree",
+        "pradhan_fn": "p.155 fn 9...9: Y. tveṣa jaṃbūṣaṇḍagato",
+        "other": "The sūtra term is jambūṣaṇḍagata (singular). The text alludes to the one Jambu tree under which the young Siddhārtha reached the first dhyāna, so a plural 'Jambudvīpa-groves' has no sense"
+      },
+      "ms_ref": [{"side": "3.40b", "line": 5}],
+      "witnesses": {"MS": "tveṣu jambūṣaṇḍe niṣaṇṇo", "Tib": "byang chub sems dpa'i 'dzam bu'i tshal na bzhugs pa", "T1558": "居贍部林", "T1559": "正在剡浮密林中行", "Yaś": "bodhisattva eva tv eṣa jambuṣaṇḍe niṣaṇṇo yujyata"},
+      "rationale": "Yaśomitra quotes this sentence verbatim as 'tv eṣa jambuṣaṇḍe niṣaṇṇaḥ'. The MS has the singular jambūṣaṇḍe without dvīpa, and all translations speak of the Jambu grove. Pradhan's plural 'jambūdvīpaṣaṇḍeṣu' has no witness. The MS 'eṣu' with a singular locative is ungrammatical, so read eṣa, referring to the jambūṣaṇḍagata pṛthagjana under discussion."
+    },
+    {
+      "page": 155,
+      "pradhan": "yadevaṃ paryudasya",
+      "proposed": "yadenaṃ paryudasya",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.40b line 6: 'itthaṃ caitad evaṃ yad e?aṃ paryudasya'. I cannot tell whether the akṣara after yad e- is va or na (n and v are very alike in this hand). Pradhan's footnote implies that he read evaṃ",
+        "tib": "'di ltar de ma gtogs pa'i: 'excluding him/that one': an object pronoun",
+        "xuanzang": "由後世尊除彼異生: 'excluding that pṛthagjana'",
+        "paramartha": "由除此人: 'excluding this person'",
+        "yasomitra": "y16750 'yad enaṃ bodhisattvam apāsya'",
+        "pradhan_fn": "p.155 fn 11: Y. yadenaṃ; fn 12: (Y.) apāsya",
+        "other": "paryudasya needs an object. The proof is that the Buddha, leaving *him* (the bodhisattva) aside, compared the srotaāpattiphalapratipannaka with the outsiders. 'evaṃ' repeats the preceding 'itthaṃ ... evaṃ' and leaves the gerund without an object"
+      },
+      "ms_ref": [{"side": "3.40b", "line": 6}],
+      "witnesses": {"MS": "yad e(v/n)aṃ paryudasya (v/n indistinct)", "Tib": "de ma gtogs pa'i", "T1558": "除彼異生", "T1559": "由除此人", "Yaś": "yad enaṃ bodhisattvam apāsya"},
+      "rationale": "All three translations and Yaśomitra's gloss have an object pronoun ('him') for the gerund 'excluding'. 'yad evaṃ' leaves paryudasya without an object and is an easy n/v confusion."
+    },
+    {
+      "page": 155,
+      "pradhan": "kaścātra viśeṣaḥ/ syādyadi bhūyasaḥ",
+      "proposed": "kaścātra viśeṣaḥ syādyadi bhūyasaḥ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 3.40b line 2: 'kaś cātra viśeṣaḥ' followed by a mark the OCR reads as a daṇḍa (the MS punctuation is not decisive)",
+        "tib": "so so'i skye bo mang po la zas byin na bsod nams mang por 'gyur gyi ... ma yin no zhes bya ba gang yin pa 'di la khyad par ci zhig yod: one question, 'what distinction is there in this, that ...'",
+        "xuanzang": "又於此中有施無量異生者食，理勝以食施少外道離欲仙人，何足為奇挍量歎勝: one rhetorical question",
+        "paramartha": "若施多凡夫食，此福德勝施一凡夫，是義可然: paraphrase, no help on the boundary",
+        "yasomitra": "y16720-22 'kaś cātra viśeṣa iti. kim atrāścaryaṃ yad bahūṃ bhojayitvā bahu puṇyaṃ syāt. na tv alpīyasaḥ śatamātrān vītarāgān': the if-clause is the content of 'atra' in a single question",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's daṇḍa, 'syād yadi ... puṇyaṃ syāt' becomes a free-standing clause with two syāt and no main sense. Read as one question it means: 'what would be remarkable here, if more merit came from feeding more ordinary people than from feeding fewer passionless ones?'"
+      },
+      "ms_ref": [{"side": "3.40b", "line": 2}],
+      "witnesses": {"MS": "kaś cātra viśeṣaḥ / syād yadi (daṇḍa per OCR)", "Tib": "... zhes bya ba gang yin pa 'di la khyad par ci zhig yod", "T1558": "何足為奇", "Yaś": "kim atrāścaryaṃ yad bahūṃ bhojayitvā bahu puṇyaṃ syāt"},
+      "rationale": "syāt belongs to the question kaś cātra viśeṣaḥ syāt, and the yadi-clause states what would be unremarkable. The Tibetan and Yaśomitra's paraphrase both take it as one sentence. The daṇḍa after viśeṣaḥ leaves 'syād yadi ... syāt' stranded."
+    },
+    {
+      "page": 156,
+      "pradhan": "visabhāgabhūmikatvādabhisaṃskārikatvādanugrāhakatvācca",
+      "proposed": "visabhāgabhūmikatvādābhisaṃskārikatvādanugrāhakatvācca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.41a lines 9-10: the MS reads visabhāga-|bhūmikatvād anugrāhakatvāc ca and leaves out the middle reason altogether",
+        "tib": "mngon par 'du byed pa las byung ba nyid yin pa'i phyir: 'because it arises from effort (abhisaṃskāra)', a taddhita derivative",
+        "xuanzang": "加行生故",
+        "paramartha": "功用所成故",
+        "yasomitra": "y16791-16794 'ābhisaṃskārikatvād iti. abhisaṃskāro yatnaḥ. abhisaṃskāreṇa nirvṛttam ābhisaṃskārikaṃ. tadbhāvaḥ': he derives the word explicitly with vṛddhi",
+        "pradhan_fn": "p.156 fn 2: Y. ābhisaṃskārikatvāt",
+        "other": "The derivative of abhisaṃskāra 'produced by effort' is ābhisaṃskārika (taddhita -ika with vṛddhi), the usual Abhidharma term"
+      },
+      "ms_ref": [{"side": "3.41a", "line": 9}, {"side": "3.41a", "line": 10}],
+      "witnesses": {"MS": "omits the word (visabhāgabhūmikatvād anugrāhakatvāc ca)", "Tib": "mngon par 'du byed pa las byung ba nyid yin pa'i phyir", "T1558": "加行生故", "T1559": "功用所成故", "Yaś": "ābhisaṃskārikatvād iti ... abhisaṃskāreṇa nirvṛttam ābhisaṃskārikaṃ"},
+      "rationale": "The MS lacks the word, but all translations confirm it. Yaśomitra quotes it as ābhisaṃskārikatvāt and explains the vṛddhi formation. Pradhan's abhisaṃskārika- is not the correct taddhita form."
+    },
+    {
+      "page": 156,
+      "pradhan": "yadā cāsyāśrayo vipariṇantumārabhate",
+      "proposed": "yadā cāsyāśrayo vipariṇantumārabheta",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 3.41a line 10: 'yadā cāsyāśrayo vipariṇantum ārabheta' (OCR ārabheta). The final akṣara is ta with the e-sign before bha, as I read the image",
+        "tib": "gang gi tshe de'i lus yongs su 'jig par rtsom pa: no help on mood",
+        "xuanzang": "若所依身將欲變壞: no help on mood",
+        "paramartha": "是時依止若欲起變異: no help",
+        "yasomitra": "y16810 pratīka 'yadā cāsyāśrayo vipariṇantum ārabheteti'; y16820 'yadā cāśrayo vipariṇaṃtum ... ārabheta'",
+        "pradhan_fn": "none",
+        "other": "The main clause has the optative pracyaveta, and the whole passage is hypothetical (śakyeta, pracyaveta)"
+      },
+      "ms_ref": [{"side": "3.41a", "line": 10}],
+      "witnesses": {"MS": "ārabheta", "Yaś": "yadā cāsyāśrayo vipariṇantum ārabheteti"},
+      "rationale": "Both the MS and Yaśomitra's pratīka (given twice) read the optative ārabheta, which matches the optative pracyaveta of the main clause. Pradhan's present ārabhate has no witness."
+    },
+    {
+      "page": 156,
+      "pradhan": "marmacchedavedanābhyāṃ hatānāṃ",
+      "proposed": "marmacchedavedanābhyāhatānāṃ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.41b line 10: written continuously, '...marmacchedavedanābhyāhatānāṃ jāyate' (OCR 'chedavedanābhyāhatasau')",
+        "tib": "gnad 'chad pa'i tshor bas nyen pa'i srog chags rnams: 'beings afflicted by the feeling of the cutting of the vital points': a single (singular) feeling of marmaccheda, not 'marmaccheda and feeling'",
+        "xuanzang": "多為斷末摩苦受所逼: 'oppressed by the painful feeling of the cutting of the marman', singular",
+        "paramartha": "為斫末摩苦受所逼: same",
+        "yasomitra": "not commented (y16884 comments only prāyeṇa)",
+        "pradhan_fn": "none",
+        "other": "Compare durbhikṣābhyāhatena on the previous folio (3.39a line 3). abhyāhata 'struck, afflicted' is the regular word in this construction"
+      },
+      "ms_ref": [{"side": "3.41b", "line": 10}],
+      "witnesses": {"MS": "marmacchedavedanābhyāhatānāṃ (scriptio continua)", "Tib": "gnad 'chad pa'i tshor bas nyen pa'i", "T1558": "斷末摩苦受所逼", "T1559": "斫末摩苦受所逼"},
+      "rationale": "All the translations render a single feeling, that of the cutting of the vital points, by which the dying are afflicted: marmacchedavedanā-abhyāhata. Pradhan's division into a dual instrumental 'marmacchedavedanābhyāṃ' plus 'hatānāṃ' turns it into two separate agents, 'struck by marmaccheda and by feeling', which none of the witnesses supports."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 154, "base": "pūrvako hi dvau dhātrīsthānīyau", "probably": "pūrvakau hi dvau dhātrīsthānīyau"},
+    {"page": 155, "base": "pratītyasamutpādoyathāvasthitiścyutirapyuktā", "probably": "pratītyasamutpādo yathāvasthitiścyutirapyuktā"},
+    {"page": 155, "base": "parihāṇiścyutirūpapattiśca", "probably": "parihāṇiścyutirupapattiśca"},
+    {"page": 156, "base": "arhastu", "probably": "arhaṃstu (MS ahaṃstu with anusvāra; Yaś y16846 arhaṃs tu)"},
+    {"page": 156, "base": "cittacchedahetvabhāvāddinā ca kleśenānupapatter", "probably": "cittacchedahetvabhāvādvinā ca kleśenānupapatter (MS 3.41a l.11 vinā; Yaś y16830 vinā ca kleśena)"},
+    {"page": 156, "base": "te hyetaducya-nte", "probably": "te hyetaducyante (hyphen is a page-break artefact; I could not read the MS 3.41b l.10 end clearly enough to check etad)"}
+  ],
+  "notes": "The MS (3.39a l.9) skips from mahāsamudre 'vataranti straight to sautrāntikāḥ, leaving out the Saṃgītiparyāya's own account (tatra yāsāṃ ... tad etan na varṇayanti). This is an MS eye-skip; Pradhan's text is confirmed by Tib and Paramārtha. At p.154 'mā bhūt parakīyeṇāhāreṇāhāra iti' the Tibetan (zas dang bcas par 'gyur) suggests sāhāraḥ. But the MS (3.39a l.10) has an independent ā- glyph ('ṇā āhāra', as Pradhan's fn 4 reports) and Paramārtha has 他食得成, so I did not propose a change. At p.154 'bhavasyākaraṇe prādhānyam' the OCR reads 'āharaṇe', but on the image (3.39b l.6) the akṣara looks more like ka than ha, so I left Pradhan's text as it is. Tib 'skyed pa' and Xuanzang 引起 would fit either reading. At 'sa hi pṛthagjana kāmavairāgyasambandhena' the MS (3.40b l.5) writes pṛthagjanakāmavairāgya- continuously, which supports a compound (Paramārtha agrees). Y. has pṛthagjanaḥ, but this is not worth an emendation. Yaś's sequence puts 'kāyendriyasya teṣu nirodhāt' before 'teṣām api hṛdaye', but the MS, Tib and Xuanzang keep Pradhan's order. The Tibetan alignment for s5649-s5654 and s5703-s5708 is somewhat loose."
+}

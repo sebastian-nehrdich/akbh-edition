@@ -1,0 +1,322 @@
+{
+  "chunk": "p265-267",
+  "proposals": [
+    {
+      "page": 265,
+      "pradhan": "kurvato dhanikā upatiṣṭhante",
+      "proposed": "kurvato dhanikā uttiṣṭhante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.59b line 9 checked: kurvato dhanikā upatiṣṭhante (the u-pa- is clear); MS agrees with Pradhan.",
+        "tib": "D4090 219a-24 dper na mi zhig yul 'dor bar byed pa la bu lon pa dag ldang ba bzhin no: ldang ba 'rise up' = ut-sthā, whereas the karmas in the same passage are rendered nye bar gnas (= upa-sthā). The translator distinguishes the two verbs.",
+        "xuanzang": "一切債主皆極為障 (paraphrase, no help for the verb)",
+        "paramartha": "一切債主皆起 'all creditors rise up' = uttiṣṭhante",
+        "yasomitra": "y22896 yathā puruṣasya deśatyāgaṃ kurvato dhanikā uttiṣṭhaṃte tathaivety arthaḥ",
+        "pradhan_fn": "fn 1: Y. उत्तिष्ठन्ते",
+        "other": "Creditors 'rising up' against a man who leaves the country is the natural idiom. The MS upatiṣṭhante is probably assimilated to the twice-repeated vighnāyopatiṣṭhante around it."
+      },
+      "ms_ref": [
+        {
+          "side": "4.59b",
+          "line": 9
+        }
+      ],
+      "witnesses": {
+        "MS": "dhanikā upatiṣṭhante",
+        "Tib": "bu lon pa dag ldang ba",
+        "T1559": "一切債主皆起",
+        "Yaś": "dhanikā uttiṣṭhaṃte (y22896)"
+      },
+      "rationale": "Yaśomitra's paraphrase of the simile reads uttiṣṭhante, and both Tibetan (ldang ba, kept distinct from nye bar gnas for the karmas) and Paramārtha (皆起) render 'rise up'. The MS reading is best explained as assimilation to the surrounding vighnāyopatiṣṭhante."
+    },
+    {
+      "page": 265,
+      "pradhan": "jātismaraśca bhavati / sarvasyāṃ jātau nivartata iti nivṛt",
+      "proposed": "jātismaraśca bhavati sarvasyāṃ jātau / nivartata iti nivṛt",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.60a line 7 checked: jātismaraśca bhavati / sarvasyāṃ jātau nivartata ity (MS has a daṇḍa after bhavati, like Pradhan)",
+        "tib": "D4090 219b-13 skye ba thams cad du yang tshe rabs dran par 'gyur ro/ then 219b-14 nur bas na ldog pa'o: 'in every birth' goes with remembering births; the nivṛt gloss starts a new sentence. D4091 187b-31 likewise ('gro ba thams cad du yang tshe rabs dran par 'gyur ro).",
+        "xuanzang": "生生常能憶念宿命 'in every birth he remembers former lives'",
+        "paramartha": "此人憶一切生中一切宿住事 'remembers in all births'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "sarvasyāṃ jātau nivartata iti nivṛt gives no sense ('he who turns back in every birth' is not the meaning of the negated quality); the gloss of nivṛt is simply nivartata iti nivṛt, as in the parallel vyakṣa gloss."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60a",
+          "line": 7
+        }
+      ],
+      "witnesses": {
+        "MS": "jātismaraśca bhavati / sarvasyāṃ jātau nivartata ity",
+        "Tib": "skye ba thams cad du yang tshe rabs dran par 'gyur ro/ nur bas na ldog pa'o",
+        "T1558": "生生常能憶念宿命",
+        "T1559": "憶一切生中一切宿住事"
+      },
+      "rationale": "All three translations construe sarvasyāṃ jātau with jātismaraḥ ('he remembers his births in every birth') and begin the nivṛt gloss with nivartata iti. Pradhan, following the MS daṇḍa, attaches the locative to the etymology of nivṛt, where it makes no sense."
+    },
+    {
+      "page": 265,
+      "pradhan": "sattvebhyaḥ sarvakadarthānāṃ",
+      "proposed": "sattvebhyaḥ sarvakadarthanānāṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.60a line 11 checked: sattvebhyaḥ sarvakadarthānāṃ soḍhāro (no -na-); MS agrees with Pradhan.",
+        "tib": "D4090 219b-22 sems can thams cad kyis brnyas gnod byas pa thams cad bzod cing: 'all contempt and harm done by beings', a noun of action; does not settle the stem.",
+        "xuanzang": "一切難求事中皆能堪忍 (free)",
+        "paramartha": "能忍受一切最難求 (free)",
+        "yasomitra": "y22902 kadarthanā mahāparibhavapūrvikā viheṭhanā; y22903 ... yaṃtraṇety ucyate: he glosses kadarthanā beside yantraṇā",
+        "pradhan_fn": "fn 7: Y. seems to be कदर्थनानां",
+        "other": "Parallel member sarvaśramayantraṇānāṃ has the -anā action noun. kadartha is normally an adjective ('worthless'), and the noun for 'torment' is kadarthanā. Haplography of -na- before -nāṃ is easy."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60a",
+          "line": 11
+        }
+      ],
+      "witnesses": {
+        "MS": "sarvakadarthānāṃ",
+        "Tib": "brnyas gnod byas pa thams cad",
+        "Yaś": "kadarthanā (y22902)"
+      },
+      "rationale": "Yaśomitra glosses the word as kadarthanā, the regular action noun ('harassment'), parallel to yantraṇānāṃ in the next clause. The MS and Pradhan's kadarthānāṃ is probably a haplography of -na-. Kept as possible because the MS clearly has the shorter form."
+    },
+    {
+      "page": 266,
+      "pradhan": "kalpaśate ca śeṣa ākṣipati na bahubhaveṣu",
+      "proposed": "kalpaśate ca śeṣa ākṣipati na bahutareṣu",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.60b line 3 checked (centre of the line): ākṣipati na ba-hu-ta-re-ṣu /; the third akṣara is ta, not bha (OCR also gives 'na va ha ta ra stu').",
+        "tib": "D4090 219b-31 bskal pa brgya lus pa'i tshe 'phen gyi mang po lus pa'i tshe ni ma yin no: 'not when many [kalpas] remain', i.e. a locative absolute with śeṣa understood, not 'in many existences'.",
+        "xuanzang": "唯餘百劫造修非多 'only in the remaining hundred kalpas, not more'",
+        "paramartha": "於餘時謂百大劫量，非於多餘 'not when more remain'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "kalpaśate śeṣe is a locative absolute ('when a hundred kalpas remain'); the contrast must be with a larger remainder (bahutareṣu [śeṣeṣu]), not with 'many births'."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60b",
+          "line": 3
+        }
+      ],
+      "witnesses": {
+        "MS": "na bahutareṣu",
+        "Tib": "mang po lus pa'i tshe ni ma yin",
+        "T1558": "非多",
+        "T1559": "非於多餘"
+      },
+      "rationale": "The MS reads na bahutareṣu, and all translations contrast 'a hundred kalpas remaining' with 'more remaining', which is what bahutareṣu (scil. kalpeṣu śeṣeṣu) says. bahubhaveṣu ('in many existences') breaks the locative-absolute construction and has no support."
+    },
+    {
+      "page": 266,
+      "pradhan": "coktaṃ “mito'haṃ",
+      "proposed": "coktam “ito'haṃ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.60b line 4 checked: ata eva coktam ito haṃ grāmaṇīreka- (written continuously as coktamitohaṃ).",
+        "tib": "D4090 220a-4 grong dpon ngas 'di nas bzung ste: 'di nas = itaḥ 'from now', ngas = aham",
+        "xuanzang": "我憶九十一劫以來",
+        "paramartha": "我從此生前所經九十一劫",
+        "yasomitra": "y22910 ito 'haṃ grāmaṇi ekanavataṃ kalpam upādāyeti vistaraḥ",
+        "pradhan_fn": "fn 2: MS .. मितोह्; fn 3: Y ग्रामणि एकनवतं",
+        "other": "mito'haṃ is not a word; the m belongs to coktam (sandhi before the vowel of ito)."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60b",
+          "line": 4
+        }
+      ],
+      "witnesses": {
+        "MS": "coktamitohaṃ",
+        "Tib": "ngas 'di nas bzung ste",
+        "T1559": "我從此生前",
+        "Yaś": "ito 'haṃ grāmaṇi ekanavataṃ kalpam upādāya (y22910)"
+      },
+      "rationale": "The quotation begins ito 'haṃ ('from now back, I...'), as Yaśomitra's pratīka and the Tibetan 'di nas show; Pradhan has detached the final m of coktam and attached it to the quotation, producing the non-word mito'haṃ."
+    },
+    {
+      "page": 266,
+      "pradhan": "pakṣabhikṣāpradānahetoḥ",
+      "proposed": "pakvabhikṣāpradānahetoḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.60b line 5 (end) and line 6 (start) checked: yadekakulamapi pa-kva(or kka)-bhi-kṣā / pradānahetoḥ; the second akṣara is a stacked k-conjunct (kv/kk) clearly different from the kṣa of -kṣā that follows.",
+        "tib": "D4090 220a-6 zas smin pa ster bar bya ba'i phyir: 'in order to give cooked (smin pa = pakva) food'. D4091 188a-19 zas tshol ba ster bar bya ba'i phyir (bhikṣā).",
+        "xuanzang": "不見一家因施我食有少傷損",
+        "paramartha": "因施一熟食有間有損: 熟食 = cooked food (pakva)",
+        "yasomitra": "not commented on this word; y22908 frames the story (famine, bhikṣām aṭasi)",
+        "pradhan_fn": "none",
+        "other": "The sūtra is the Kula-sutta (Pali SN 42.9), where the Buddha tells the headman that he knows no family that was ever harmed pakkabhikkhānuppadānamattena 'merely by giving cooked alms food'. pakṣa-bhikṣā gives no sense."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60b",
+          "line": 5
+        },
+        {
+          "side": "4.60b",
+          "line": 6
+        }
+      ],
+      "witnesses": {
+        "MS": "pakvabhikṣā / pradānahetoḥ (kv/kk conjunct)",
+        "Tib": "zas smin pa ster bar bya ba'i phyir",
+        "T1559": "因施一熟食",
+        "T1558": "因施我食"
+      },
+      "rationale": "Tibetan (zas smin pa) and Paramārtha (熟食) both translate 'cooked food', i.e. pakva-bhikṣā, the wording of the Pali parallel pakka-bhikkhā; the MS has a k-conjunct, not kṣa. pakṣa- ('side, fortnight') makes no sense here and is a misreading of the similar akṣara."
+    },
+    {
+      "page": 266,
+      "pradhan": "tataḥ prabhṛti prakṛtijātismaratvāt prathamakalpāsaṃkhyeyaniryāta",
+      "proposed": "tataḥ prabhṛti prakṛtijātismaratvāt / prathamakalpāsaṃkhyeyaniryāta",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.60b line 7 checked: prakṛtijātismaratvāt followed by what seems to be a daṇḍa stroke before prathama-.",
+        "tib": "D4090 220a-8 de tshun chad rang bzhin gyis tshe rabs dran pa'i phyir ro/ ends the sentence; 220a-9 sngon gyi slob dpon rnams na re bskal pa dang po tshar phyin pa'i byang chub sems dpa' kho nas ... begins a new one. D4091 188a-20 also closes the sentence there.",
+        "xuanzang": "從此自性恒憶宿生，是故但言九十一劫。 宿舊師說：菩薩出初無數劫來... (new sentence)",
+        "paramartha": "...何況大事，從此時自性念宿住故。 已出初阿僧祇菩薩... (new sentence)",
+        "yasomitra": "y22911 etāṃś caturo doṣān vyāvartayatīti: treats the four faults clause separately",
+        "pradhan_fn": "none",
+        "other": "The ablative explains why the Buddha speaks of only 91 kalpas: from the start of the lakṣaṇa-karman he naturally remembers his births. The following prathamakalpāsaṃkhyeyaniryāta eva ... iti pūrvācāryāḥ is a separate opinion of the old masters."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60b",
+          "line": 7
+        }
+      ],
+      "witnesses": {
+        "MS": "prakṛtijātismaratvāt / prathama- (stroke apparently a daṇḍa)",
+        "Tib": "de tshun chad rang bzhin gyis tshe rabs dran pa'i phyir ro/ sngon gyi slob dpon rnams na re",
+        "T1558": "從此自性恒憶宿生，是故但言九十一劫。宿舊師說",
+        "T1559": "從此時自性念宿住故。已出初阿僧祇菩薩"
+      },
+      "rationale": "All translations close the sentence after prakṛtijātismaratvāt, which gives the reason for the 91-kalpa limit of the quoted sūtra. Run on as in Pradhan, it wrongly becomes the cause of the old masters' view that the bodhisattva leaving the first asaṃkhyeya discards the four faults."
+    },
+    {
+      "page": 266,
+      "pradhan": "dvau ca guṇo pratilabhata",
+      "proposed": "dvau ca guṇau pratilabhata",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.60b line 8 checked: ...ṇo pratilabhata iti pūrvācāryā; MS has guṇo.",
+        "tib": "D4090 220a-10 yon tan gnyis po ni 'thob bo (number not marked in form)",
+        "xuanzang": "得二功德",
+        "paramartha": "恒得二種最勝德",
+        "yasomitra": "y22913 dvau ca guṇau pratilabhate; y22914 jātismaratāguṇam anivartakatāguṇaṃ ceti",
+        "pradhan_fn": "none",
+        "other": "dvau requires the dual accusative guṇau; o for au is a common MS slip."
+      },
+      "ms_ref": [
+        {
+          "side": "4.60b",
+          "line": 8
+        }
+      ],
+      "witnesses": {
+        "MS": "guṇo",
+        "Yaś": "dvau ca guṇau pratilabhate (y22913)"
+      },
+      "rationale": "guṇo is ungrammatical after dvau; Yaśomitra's pratīka has guṇau. Pradhan reproduces a MS slip (o for au). May also be a transcription slip, but the MS shows the same form."
+    },
+    {
+      "page": 267,
+      "pradhan": "bhaveyamiti no'pyevaṃ kaliyuga",
+      "proposed": "bhaveyamiti so'pyevaṃ kaliyuga",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.61a line 6 checked: bhaveyamiti / so 'pyevaṃ ka-: the akṣara after the daṇḍa has the looped form of sa (OCR misread it as no).",
+        "tib": "D4090 220b-6 de yang 'di bzhin du rtsod pa'i dus kho na la byung la: de yang = so 'pi 'he too, likewise arose just in the kali age'. D4091 188b-13 de yang 'di bzhin du rtsod pa'i dus nyid la byung bar gyur la.",
+        "xuanzang": "彼佛亦於末劫出世 'that Buddha also appeared in the degenerate age': 彼...亦 = so 'pi",
+        "paramartha": "昔時世尊，如今末世時生",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "no 'pi gives no construction: the subject of utpannavān must be the earlier Śākyamuni (so), and tasyāpi in the next clause refers back to him."
+      },
+      "ms_ref": [
+        {
+          "side": "4.61a",
+          "line": 6
+        }
+      ],
+      "witnesses": {
+        "MS": "so 'pyevaṃ",
+        "Tib": "de yang 'di bzhin du",
+        "T1558": "彼佛亦",
+        "T1559": "昔時世尊，如今"
+      },
+      "rationale": "The sentence needs a subject for utpannavān: 'he too likewise appeared in the kali age, like the noble one, and his teaching too lasted to the end of a thousand years'. Tibetan de yang and Xuanzang's 彼佛亦 give so 'pi, and the MS has so; no 'py evaṃ is meaningless (possibly an n/s slip in the transcription of Pradhan)."
+    },
+    {
+      "page": 267,
+      "pradhan": "paripūrirvajropamasamādhau svasyāḥ saṃpadaḥ pāragamanāt pāramitāḥ",
+      "proposed": "paripūrirvajropamasamādhau / svasyāḥ saṃpadaḥ pāragamanāt pāramitāḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.61b line 6 checked: (samā)dhau / svasyāḥ saṃpadaḥ pāragamanāt pāramitāḥ //; the MS has a daṇḍa after samādhau.",
+        "tib": "D4090 221a-1 ... rdo rje lta bu'i ting nge 'dzin gyi tshe bsam gtan dang shes rab kyi pha rol tu phyin pa dag yongs su rdzogs te/ rang rang gi phun sum tshogs pa'i pha rol tu phyin pa'i phyir pha rol tu phyin pa dag yin no: separate statement for all pāramitās. D4091 189a-9 the same.",
+        "xuanzang": "齊此定慧波羅蜜多修習圓滿。能到自所往圓德彼岸，故此六名曰波羅蜜多: separate sentence about all six",
+        "paramartha": "no help (covers only the first clause)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The plural pāramitāḥ is the general etymology of all six perfections, not part of the statement about dhyāna and prajñā in the vajropama-samādhi."
+      },
+      "ms_ref": [
+        {
+          "side": "4.61b",
+          "line": 5
+        },
+        {
+          "side": "4.61b",
+          "line": 6
+        }
+      ],
+      "witnesses": {
+        "MS": "samādhau / svasyāḥ saṃpadaḥ",
+        "Tib": "yongs su rdzogs te/ rang rang gi phun sum tshogs pa'i pha rol tu phyin pa'i phyir pha rol tu phyin pa dag yin no",
+        "T1558": "能到自所往圓德彼岸，故此六名曰波羅蜜多"
+      },
+      "rationale": "Without a stop, svasyāḥ saṃpadaḥ pāragamanāt reads as the cause of the fulfilment of dhyāna and prajñā in the vajropama-samādhi. The MS daṇḍa, the Tibetan and Xuanzang ('therefore these six are called pāramitā') show it is a separate etymological statement about all the pāramitās."
+    }
+  ],
+  "transcription_suspects": [
+    {
+      "page": 266,
+      "base": "śeṣa ākṣipate hi tat // 106 //",
+      "probably": "śeṣa ākṣipate hi tat // 109 // (verse number between 108 and 110)"
+    },
+    {
+      "page": 267,
+      "base": "tejodhātusamāpannadṛṣṭvā",
+      "probably": "tejodhātusamāpannaṃ dṛṣṭvā (MS 4.61a line 11 shows samāpanna dṛṣṭvā, anusvāra not clearly visible; the accusative is required)"
+    },
+    {
+      "page": 265,
+      "base": "yaccai tallakṣaṇavipākaṃ",
+      "probably": "yaccaitallakṣaṇavipākaṃ (spacing)"
+    },
+    {
+      "page": 265,
+      "base": "bo-dhisattvaḥ",
+      "probably": "bodhisattvaḥ (line-break hyphen)"
+    }
+  ],
+  "notes": "All relevant MS sides (4.59b, 4.60a, 4.60b, 4.61a, 4.61b) are legible. Places looked at and left unchanged: mūrdhabhyaḥ kṣāntim ākirata (MS 4.59b l8 clearly ā-ki-ra-ta; Tib thob pa, Xuanzang 將得忍; I suspect an older reading such as ākramataḥ, but have no witness, so not proposed). nānyaḥ kulīnaḥ (MS 4.60a l5 has the same; Tib rigs dma' bar ni mi skye 'not born in a low family' might point to a different wording, unclear). grāmaṇīr (classical vocative, Yaś grāmaṇi; orthographic only). trisāhasramahāsāhasrako loko 'bhinivartata (Yaś pratīka trisāhasrako nirvartata, but the MS supports Pradhan, and the difference does not change the sense). caṇḍālakumārakasadṛśam: Tib D4090 khyi dang 'dra bar 'like a dog' differs, but the MS (4.60a l10-11) is too unclear in the OCR and I did not check it closely, so no proposal. Kārikā/bhāṣya division in 4.110 (pratilomānukrameṇa yathākramam / asaṃkhyeyatrayāntyajāḥ) not touched. The translation alignment is off by one segment in places (e.g. s9405-9406), but the passages could be matched."
+}

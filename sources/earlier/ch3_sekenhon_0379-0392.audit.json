@@ -1,0 +1,271 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  379,
+  392
+ ],
+ "pages_read": [
+  379,
+  380,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "emends",
+   "jp_page": 379,
+   "printed_page": "三七一",
+   "note": "7",
+   "quote": "「法」は梵文に「實體 (dravya)」とあり、プーサン氏もこのままを採用して訂正してはゐないが、西藏譯と新舊の漢譯の俱舍論に何れも「法 (dharma)」とあり、また西藏譯稱友疏も chos (法) の誤りと思はれる chu をもつて譯してあるから、今は「法」と訂正した。",
+   "pradhan_page": 159,
+   "pradhan_line": 21,
+   "old": "tasyaiva tu dravyasyānyathībhāvamātraṃ",
+   "new": "tasyaiva tu dharmasyānyathībhāvamātraṃ",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "other: Tib of Yaśomitra (chu for chos)"
+   ],
+   "comment": "Note marker 7 stands on 「その同じ法」 in Yaśomitra's commentary (p.377 = 三六九) quoting the bhāṣya sentence tasyaiva tu dravyasyānyathībhāvamātraṃ pariṇāmaḥ; the bhāṣya translation on p.375 (三六七) also reads 「その同じ法が別様なるものとなる」. 梵文 = the Sanskrit known to the authors (pre-Pradhan, via Vyākhyā/Poussin), but the correction concerns the AKBh sentence itself; Poussin's translation keeps dravya. Audit: note marker 7 is on the Yaśomitra quotation (p.377), not on the bhāṣya translation p.375 (no marker there), but the note argues from the Tib and both Chinese translations of the Kośa itself, so it concerns the bhāṣya sentence.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 379,
+   "printed_page": "三七一",
+   "note": "text",
+   "quote": "それらの間は七海 (sītāḥ; rol-mtsho) なり。",
+   "pradhan_page": 160,
+   "pradhan_line": 12,
+   "old": "śītāḥ saptāntarāṇyeṣāṃ",
+   "new": "sītāḥ saptāntarāṇyeṣāṃ",
+   "evidence": [
+    "other: Sanskrit form in parentheses; Pradhan fn. G. sītāḥ"
+   ],
+   "comment": "Kārikā 3.51c. No note; the book consistently writes sītā (also sītā-nadī p.382) where Pradhan prints śītā. Orthographic variant (sea/river name Sītā); weak item. Same spelling also in prose 'sapta śītā ucyante' and 3.52a 'ardhārdhenāparāḥ śītāḥ' (p.161), not separately recorded.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 386,
+   "printed_page": "三七八",
+   "note": "text",
+   "quote": "舎搋 (Śāṭha) と嗢怛羅漫怛里拏 (Uttara-mantrin) となり。",
+   "pradhan_page": 162,
+   "pradhan_line": 11,
+   "old": "gāṭhā 2 uttaramantriṇaḥ",
+   "new": "śāṭhā uttaramantriṇaḥ",
+   "evidence": [
+    "other: Sanskrit form in parentheses; Pradhan fn. 2 G. śāṭhā; Chinese 舎搋"
+   ],
+   "comment": "Kārikā 3.56. Our transcription includes Pradhan's footnote marker '2'. The prose below (gāṭhottaramantriṇāv, line 12) is translated 舎搋 likewise; recorded separately.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 386,
+   "printed_page": "三七八",
+   "note": "text",
+   "quote": "舎搋と嗢怛羅漫怛里拏とは西牛貨〔洲〕の〔眷屬〕なり。",
+   "pradhan_page": 162,
+   "pradhan_line": 12,
+   "old": "gāṭhottaramantriṇāvapar",
+   "new": "śāṭhottaramantriṇāvapar",
+   "evidence": [
+    "other: follows the form Śāṭha given in the kārikā translation"
+   ],
+   "comment": "Consequential to the kārikā reading Śāṭha; no separate Sanskrit given here.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 388,
+   "printed_page": "三八〇",
+   "note": "text",
+   "quote": "恒河 (Gaṅgā)・信度河 (Sindhu)・徙多河 (Sītā)・縛芻河 (Vakṣu) が流出す。",
+   "pradhan_page": 162,
+   "pradhan_line": 20,
+   "old": "sindhuḥ śītā vakṣuśca",
+   "new": "sindhuḥ sītā vakṣuśca",
+   "evidence": [
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "River name Sītā (徙多) for Pradhan's śītā. Orthographic; weak item.",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 390,
+   "printed_page": "三八二",
+   "note": "text",
+   "quote": "餘の諸〔の地獄〕においても異熟生 (vipākaja) としては樂受はなしと雖も、等流 (niṣyanda) として生じたる〔樂〕は遮せず",
+   "pradhan_page": 163,
+   "pradhan_line": 6,
+   "old": "sukhā vedanā vipāko nāsti",
+   "new": "sukhā vedanā vipākajā nāsti",
+   "evidence": [
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "Pradhan: vipāko; the translation glosses 異熟生 (vipākaja), parallel to niṣyanda for naiḥṣyandikī. May be only a gloss of the concept, not a reading.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 390,
+   "printed_page": "三八二",
+   "note": "text",
+   "quote": "兇惡なる者の業によりて (raudra-karmebhiḥ) 充滿す。",
+   "pradhan_page": 163,
+   "pradhan_line": 13,
+   "old": "raudrakarmabhirākīrṇāḥ",
+   "new": "raudrakarmebhirākīrṇāḥ",
+   "evidence": [
+    "other: Sanskrit form in parentheses (verse quotation, BHS form)"
+   ],
+   "comment": "Verse quoted from sūtra; the book gives the Middle-Indic/BHS instrumental -ebhiḥ (probably from Poussin's French translation notes).",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 391,
+   "printed_page": "三八三",
+   "note": "text",
+   "quote": "多百由旬において 諸の火焔もて (jvālābhiḥ) 遍滿 (sphuṭa) して住す。」",
+   "pradhan_page": 163,
+   "pradhan_line": 17,
+   "old": "sphuṭā tiṣṭhati arciṣe",
+   "new": "sphuṭā tiṣṭhati jvālābhiḥ",
+   "evidence": [
+    "parallel",
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "Pradhan l.17: anekayojanaśatā sphuṭā tiṣṭhati arciṣe 'ti. The book glosses 諸の火焔もて with jvālābhiḥ (instead of arciṣā/arciṣe), probably from Poussin's Sanskrit; word order of the book's source not stated. Audit: new reading corrected to keep the passage aligned (only arciṣe replaced).",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "jp_page": 392,
+   "printed_page": "三八四",
+   "note": "text",
+   "quote": "また諸の黑斑色 (śyāmala-śabala) の狗 (śvāna) が食ふ。",
+   "pradhan_page": 164,
+   "pradhan_line": 2,
+   "old": "ś‍yāmaśabalāśca",
+   "new": "śyāmalaśabalāśca",
+   "evidence": [
+    "Yaśomitra",
+    "other: Sanskrit form in parentheses; Pradhan fn. 3 Y. śyāmala"
+   ],
+   "comment": "Our transcription has a zero-width joiner after ś.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 385,
+   "printed_page": "三七七",
+   "note": "text",
+   "quote": "これより東方の妙高山の面に向ひて東勝身 (Pūrva-videha) 洲あり。",
+   "pradhan_page": 161,
+   "pradhan_line": 18,
+   "old": "sumerupārśve pūrvaṃ videho dvīpaḥ",
+   "new": "sumerupārśve pūrvavideho dvīpaḥ",
+   "evidence": [
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "Pradhan prints पूर्वं विदेहो (probably a misprint for pūrvavideho, cf. pūrvavidehaparivārau p.162). The book's gloss gives the compound Pūrva-videha."
+  },
+  {
+   "target": "AKBh",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 390,
+   "printed_page": "三八二",
+   "note": "text",
+   "quote": "大熱 (Pratāpana)・炎熱 (Tapana)・大叫 (Mahā-raurava)・號叫 (Raurava)・衆合 (Saṃghāta)・黒繩 (Kālasūtra)・等活 (Saṃjīva)",
+   "pradhan_page": 163,
+   "pradhan_line": 8,
+   "old": "pratāpanastāpano",
+   "new": "pratāpanastapano",
+   "evidence": [
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "Pradhan tāpana; the book glosses Tapana (the usual name of the hell)."
+  },
+  {
+   "target": "uncertain",
+   "kind": "replace",
+   "cited_ref": "",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 392,
+   "printed_page": "三八四",
+   "note": "text",
+   "quote": "そこに娘矩吒蟲 (nyaṭkuṭā) と稱するものあり",
+   "pradhan_page": 163,
+   "pradhan_line": 23,
+   "old": "yatra nyaṅkuṭā nāma",
+   "new": "yatra nyaṭkuṭā nāma",
+   "evidence": [
+    "other: Sanskrit form in parentheses"
+   ],
+   "comment": "Image clearly prints nyaṭkuṭā (ṭ with dot below) against Pradhan's न्यङ्कुटा; may be a misprint in the book for nyaṅkuṭā rather than a different reading. Term begins on p.391 (娘矩吒蟲), gloss on p.392."
+  }
+ ]
+}

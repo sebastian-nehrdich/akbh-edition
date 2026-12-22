@@ -1,0 +1,22 @@
+{"tag": "ch4_funahashi", "pages": [463, 476], "pages_read": [463,464,465,466,467,468,469,470,471,472,473,474,475,476],
+ "notes_seen": 9,
+ "items": [
+  {"jp_page": 466, "printed_page": "450", "note": "1",
+   "quote": "註(1) 梵文 nāna は nāma の誤り。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 260, "pradhan_line": 18, "cited_ref": "梵文二六〇頁一六行 (section heading)",
+   "old": "asāmagrī nāna cittaviprayuktaḥ", "new": "asāmagrī nāma cittaviprayuktaḥ", "already": false,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note marker on p. 465 (449) after 不和合と名づけられた; note printed on p. 466. Pradhan's Devanagari print apparently already reads नाम; our IAST transcription has nāna."},
+  {"jp_page": 472, "printed_page": "456", "note": "1",
+   "quote": "註(1) 称友疏に引用せられているものは、「諸羯磨を」となっている。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 262, "pradhan_line": 6, "cited_ref": "",
+   "old": "vyagrāḥ karma kurvanti", "new": "vyagrāḥ karmāṇi kurvanti", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "doubts",
+   "comment": "Marker on p. 471 (455) after 分裂して羯磨 (karma). The book only reports that Yaśomitra's lemma reads karmāṇi (= Pradhan fn. 1 'Y. कर्माणि'); the translation keeps singular. Not an explicit emendation."},
+  {"jp_page": 474, "printed_page": "458", "note": "1",
+   "quote": "註(1) 梵文の -nyāya を -nyāyā- と訂正して、「道理」と読む。玄奘訳の「法爾」がこれに当るか。真諦訳とチベット訳は欠。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 262, "pradhan_line": 15, "cited_ref": "",
+   "old": "bhinnanyāyaparivāsāttena", "new": "bhinnanyāyāparivāsāttena", "already": false,
+   "evidence": ["Xuanzang", "conjecture"], "stance": "emends",
+   "comment": "Marker on p. 472 (456) at 道(1)理. Read bhinna-nyāyā-(a)parivāsāt 'since even when split, by rule it does not pass the night'; Xuanzang 法爾 possibly corresponds; Paramārtha and Tib lack it."}
+ ]}

@@ -1,0 +1,111 @@
+{
+  "chunk": "p037-039",
+  "proposals": [
+    {
+      "page": 37,
+      "pradhan": "ābhidhārmikāstu ṣaḍāyatanavyavasthānamādṛtya jīvitendriyānantaraṃ manaindriyaṃ paṭhanti",
+      "proposed": "ābhidhārmikās tu ṣaḍāyatanavyavasthām anādṛtya jīvitendriyānantaraṃ manaindriyaṃ paṭhanti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 1.29b line 2 (end: ābhidhārmikāstu ṣaḍāyata-) and line 3 (start): clearly -navyavasthāmanādṛtya jīvitendriyānantaraṃ manaindriyaṃ. OCR agrees (vyavasthāmanādṛtya).",
+        "tib": "skye mched drug gi rnam par gzhag pa la ma gus pas 'not respecting the arrangement of the six āyatanas'",
+        "xuanzang": "皆越經中六處次第 'they all go beyond the order of the six āyatanas in the sūtra'",
+        "paramartha": "破安立六內入次第 'break the established order of the six inner āyatanas'",
+        "yasomitra": "y4729 pratīka: ābhidhārmikās tu ṣaḍāyatanavyavasthām anādṛtyeti; y4730 ṣaḍāyatanavyavasthāṃ yuktarūpām anādṛtya",
+        "pradhan_fn": "none",
+        "other": "The Ābhidharmikas move manaindriya away from its place among the six āyatanas; they disregard, not respect, that order. Pradhan's -vyavasthānam ādṛtya says the opposite."
+      },
+      "ms_ref": [{"side": "1.29b", "line": 2}, {"side": "1.29b", "line": 3}],
+      "witnesses": {"MS": "ṣaḍāyatanavyavasthām anādṛtya", "Tib": "rnam par gzhag pa la ma gus pas", "T1558": "越經中六處次第", "T1559": "破安立六內入次第", "Yaś": "ṣaḍāyatanavyavasthām anādṛtya"},
+      "rationale": "All witnesses say the Ābhidharmikas disregard (an-ādṛtya) the six-āyatana order, which is why they read manaindriya after jīvitendriya. Pradhan's ṣaḍāyatanavyavasthānam ādṛtya is a misdivision of -vyavasthām anādṛtya that inverts the sense; MS, Yaśomitra, the Tibetan and both Chinese translations agree."
+    },
+    {
+      "page": 37,
+      "pradhan": "ye dharmā hetuprabhavā hetusteṣāṃ tathāgato hyavadat",
+      "proposed": "ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hy avadat",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.29b line 8: ye dharmā hetuprabhavā hetun teṣāṃ (hetu + n-ligature before t), i.e. hetuṃ teṣāṃ; OCR 'detanteṣāṃ' also shows the nasal.",
+        "tib": "no help (scribal colophon, not translated)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 37 fn 4: MS. ...vadatte ṣāṃ (concerns the second pāda)",
+        "other": "avadat needs an accusative object: 'the Tathāgata told their cause'. Nominative hetus gives no construction. This is the ye dharmā formula in the scribe's colophon, outside the Bhāṣya proper."
+      },
+      "ms_ref": [{"side": "1.29b", "line": 8}],
+      "witnesses": {"MS": "hetun teṣāṃ"},
+      "rationale": "In the ye dharmā verse the cause is the object of avadat, so the accusative hetuṃ is required. The MS has hetun teṣāṃ (= hetuṃ teṣāṃ). Pradhan's hetus teṣāṃ is ungrammatical. Only the scribal colophon is affected."
+    },
+    {
+      "page": 38,
+      "pradhan": "tadviprayuktavikalpānāṃ",
+      "proposed": "tadviyuktavikalānāṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 2.1b line 12: tathā hi tadviyuktavikalpānāṃ ṣaṇḍhapaṇḍakobhayavyañjanānām; MS has viyukta (not viprayukta) but vikalpānāṃ (same lp ligature as vikalpayoḥ on line 11).",
+        "tib": "de dag dang mi ldan pa dang / nyams pa ... (D4090) = 'deprived of them and deficient'; D4091 de dang mi ldan pa dang ma tshang ba = 'without them and incomplete' (vikala), not 'distinction' (vikalpa)",
+        "xuanzang": "renders only the persons: 扇搋半擇及二形人; no help on the word",
+        "paramartha": "...及二根人; no help on the word",
+        "yasomitra": "y4809 pratīka tadviyuktavikalānām iti; y4810-11 viyuktāś ca te vikalāś ca viyuktavikalāḥ, tābhyāṃ strīpuruṣendriyābhyāṃ viyuktavikalāḥ",
+        "pradhan_fn": "p. 38 fn 3: Y. vikalānāṃ",
+        "other": "The compound qualifies ṣaṇḍha, paṇḍaka and ubhayavyañjana: those lacking or defective in the sexual organs (Yaś y4814-4841). vikalpa ('distinction') makes no sense here."
+      },
+      "ms_ref": [{"side": "2.1b", "line": 12}],
+      "witnesses": {"MS": "tadviyuktavikalpānāṃ", "Tib": "de dag dang mi ldan pa dang nyams pa", "Yaś": "tadviyuktavikalānām"},
+      "rationale": "Yaśomitra quotes and analyses the compound as tadviyukta-vikala ('deprived of or deficient in the two organs'), and the Tibetan renders vikala (nyams pa / ma tshang ba). The MS confirms viyukta against Pradhan's viprayukta; its vikalpānāṃ is a slip influenced by sattvavikalpa just before. Read tadviyuktavikalānāṃ."
+    },
+    {
+      "page": 38,
+      "pradhan": "jīvitendriyasya nikāyasabhāgasaṃbandhasādhāraṇayoḥ",
+      "proposed": "jīvitendriyasya nikāyasabhāgasaṃbandhasaṃdhāraṇayoḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 2.2a line 2: nikāyasabhāgasaṃbandhasandhāraṇayoḥ (OCR 'saṃvāraṇayoḥ' misreads the dh).",
+        "tib": "ris mthun par mtshams sbyor ba dang / yang dag par 'dzin pa dag la = 'connecting with and holding together (saṃdhāraṇa) the nikāyasabhāga'",
+        "xuanzang": "謂於眾同分能續及能持 'continuing and maintaining'",
+        "paramartha": "於聚同分相應及執持中增上 'connection and holding'",
+        "yasomitra": "y4861 pratīka nikāyasabhāgasambandhasaṃdhāraṇayor iti; y4864 nikāyasabhāgasaṃdhāraṇe cādhipatyam",
+        "pradhan_fn": "none",
+        "other": "Kārikā 3 (p. 39) nikāyasthiti- corresponds to saṃdhāraṇa (maintaining); sādhāraṇa 'common' is meaningless here."
+      },
+      "ms_ref": [{"side": "2.2a", "line": 2}],
+      "witnesses": {"MS": "saṃbandhasandhāraṇayoḥ", "Tib": "yang dag par 'dzin pa", "T1558": "能持", "T1559": "執持", "Yaś": "nikāyasabhāgasambandhasaṃdhāraṇayor"},
+      "rationale": "The life faculty governs both the linking to and the maintaining (saṃdhāraṇa) of the nikāyasabhāga. The MS, Yaśomitra's pratīka and all three translations have saṃdhāraṇa; Pradhan's sādhāraṇa ('common') makes no sense. It may be a slip in our transcription of Pradhan, but either way the text must read saṃdhāraṇayoḥ."
+    },
+    {
+      "page": 39,
+      "pradhan": "\"yasmāt sukhitasya cittaṃ samādhīyate\"// duḥkhopaniṣacchraddhāṣaṇṇaiṣkramyāśritāḥ saumanasyādaya iti",
+      "proposed": "yasmāt \"sukhitasya cittaṃ samādhīyate\", \"duḥkhopaniṣac chraddhā\", \"ṣaṇ naiṣkramyāśritāḥ saumanasyādayaḥ\" iti",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 2.2a line 6 (end: yasmāt /) and line 7: sukhitasya cittaṃ samādhīyate / duḥkhopaniṣacchraddhāṣaṇṇaiṣkramyāśritāḥ saumanasyādaya iti vaibhāṣikāḥ //; single daṇḍa after samādhīyate. OCR 'chrutvāṣaṭpreṣṇamy-' is an OCR misreading of chraddhāṣaṇṇaiṣkramy-.",
+        "tib": "'di ltar bde bar gyur pa'i sems mnyam par 'jog par 'gyur ro zhes bya ba dang / sdug bsngal gyi rgyu can gyi dad pa zhes bya ba dang / yid bde ba la sogs pa nges par 'byung ba la rten pa drug ces 'byung ba'i phyir ro zhes zer ro: three separate quoted phrases, all governed by the same 'because' ('di ltar ... phyir)",
+        "xuanzang": "如契經說：「樂故心定」、「苦為信依」，亦「出離依喜及憂、捨」: three separate sūtra phrases under one 如契經說",
+        "paramartha": "由安樂故，心則得定 (only the first phrase; rest not covered in the aligned text)",
+        "yasomitra": "y4897 yasmāt sukhitasya cittaṃ samādhīyata ity uktaṃ sūtre; y4898 duḥkhopaniṣac chraddhā (glossed separately y4899-4903); y4904 ṣaṇ ṇaiṣkramyāśritāḥ saumanasyādaya iti (glossed y4905-4920)",
+        "pradhan_fn": "p. 39 fn 2: Y. adds ityuktaṃ sūtre",
+        "other": "yasmāt introduces the reason and is not part of the sūtra. 'duḥkhopaniṣac chraddhā' (faith caused by suffering) and 'ṣaṇ naiṣkramyāśritāḥ saumanasyādayaḥ' are two further, separate sūtra citations, not one compound."
+      },
+      "ms_ref": [{"side": "2.2a", "line": 6}, {"side": "2.2a", "line": 7}],
+      "witnesses": {"MS": "yasmāt / sukhitasya cittaṃ samādhīyate / duḥkhopaniṣacchraddhāṣaṇṇaiṣkramyāśritāḥ saumanasyādaya iti", "Tib": "... zhes bya ba dang / ... dad pa zhes bya ba dang / ... drug ces 'byung ba'i phyir ro", "T1558": "「樂故心定」、「苦為信依」，亦「出離依喜及憂、捨」", "Yaś": "duḥkhopaniṣac chraddhā / ṣaṇ ṇaiṣkramyāśritāḥ saumanasyādaya iti"},
+      "rationale": "Pradhan puts yasmāt inside the quotation and closes the argument with // after the first sūtra phrase, then prints the next two citations as one compound. In fact all three phrases are proof-texts under the same yasmāt, and the opponents use them to show that the feelings also govern purification. The Tibetan, Xuanzang and Yaśomitra all keep the three citations separate."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 37, "base": "upekṣe-ndriyaṃ", "probably": "upekṣendriyaṃ"},
+    {"page": 38, "base": "ṣaṇḍha paṇḍakobhayavyañjanānām", "probably": "ṣaṇḍhapaṇḍakobhayavyañjanānām (MS and Yaś y4813 compound)"},
+    {"page": 39, "base": "[nanu cārthānāmapyatrādhipatyam", "probably": "nanu cārthānāmapyatrādhipatyam (stray '[')"},
+    {"page": 39, "base": "sukhādīnāmādhipatyamityapare/,", "probably": "sukhādīnāmādhipatyamityapare/ (stray comma)"},
+    {"page": 39, "base": "cakṣūrūpopalabdhāvadhikamaiśvaryam/,", "probably": "...aiśvaryam (stray comma)"},
+    {"page": 39, "base": "jīvitaṃvedanāḥ", "probably": "jīvitaṃ vedanāḥ"},
+    {"page": 39, "base": "vyavas‍thāpyete", "probably": "vyavasthāpyete (zero-width joiner in transcription)"},
+    {"page": 39, "base": "svasyārthasyopalabdhāvādhipa-tyam", "probably": "svasyārthasyopalabdhāvādhipatyam"}
+  ],
+  "notes": "All MS sides for this stretch (1.28b, 1.29b, 2.1b, 2.2a, 2.2b) are legible. Checked and not proposed: (1) p. 39 cakṣuṣaś cakṣūrūpopalabdhāv: 'cakṣūrūpa' is odd and the Tibetan (mig ni ... gzugs la dmigs par bya ba la) suggests simply cakṣuṣo rūpopalabdhāv. But on 2.2b line 2 (right edge, partly under the string-hole) the MS seems to have cakṣuṣaś c(a/akṣu)... rūpo-, which I could not read with certainty, so I left it alone. (2) viṣkabhyante (p. 39; MS 2.2b line 11 has viṣkabhyante, Y. viṣkambhyante): the nasal-less passive of skambh is grammatical, not a misprint. (3) tadanuśayitvāt vs Yaś tadanuśāyitvāt (2.2a line 6): the MS image is ambiguous, and both forms are possible. (4) MS vijñānād rūpadarśanaṃ (fn 3) vs Pradhan/Yaś vijñānād anyad: Pradhan is correct. (5) stryākṛtiḥ svaraceṣṭā abhiprāyāḥ vs Y. compound stryākṛtisvaraceṣṭābhiprāyāḥ: the MS agrees with Pradhan, and the sense is not affected. (6) ātmabhāvaparikarṣaṇa (Tib bsrung ba, Paramārtha 引護): MS and Yaś have no variant, so it is kept. The Tibetan alignment around s1375-s1384 is off by a sentence or so."
+}

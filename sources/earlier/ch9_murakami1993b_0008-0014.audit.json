@@ -1,0 +1,634 @@
+{
+ "tag": "ch9_murakami1993b",
+ "pages": [
+  8,
+  14
+ ],
+ "pages_read": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "notes_seen": 43,
+ "items": [
+  {
+   "jp_page": 8,
+   "printed_page": "112",
+   "note": "84",
+   "quote": "〔大〕師が全知であることが破られたのである。(84) [note 84 (notes section, PDF p. 20): utpāditam (p. 471¹⁶). Read utsāditam (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 16,
+   "cited_ref": "p. 471¹⁶",
+   "old": "sarvajñatvaṃ śāsturutpāditaṃ",
+   "new": "sarvajñatvaṃ śāsturutsāditaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 84; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. Previous evidence 'conjecture' replaced: note gives =E.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 8,
+   "printed_page": "112",
+   "note": "85",
+   "quote": "世尊が全知であるか否か、(85)ということも、だんだんに言ってはならぬことにされるであろう。 [note 85 (notes section, PDF p. 20): sarvajño vāna vā bhagavān na veti (p. 471¹⁹). Read sarvajño vā bhagavān na veti (=E).]",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 471,
+   "pradhan_line": 19,
+   "cited_ref": "p. 471¹⁹",
+   "old": "sarvajño vā na vā bhagavānna veti",
+   "new": "sarvajño vā bhagavānna veti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 85; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 8,
+   "printed_page": "113",
+   "note": "88",
+   "quote": "なぜなら輪廻そのものが(88)輪廻するとは、正しくないからである。 [note 88 (notes section, PDF p. 20): saṃṣāra eṣa (p. 471²⁴). Read saṃsāra eva (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 24,
+   "cited_ref": "p. 471²⁴",
+   "old": "nahi saṃsāra 11 eṣa saṃsaratīti",
+   "new": "nahi saṃsāra eva saṃsaratīti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 88; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. Previous target 'uncertain'/stance 'suggests' corrected: note 88 explicitly reads saṃsāra eva (=E).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "91",
+   "quote": "〔その人格主体は〕永遠(常住)となるであろう。(91) [note 91 (notes section, PDF p. 20): śāśvato hi syāt (p. 472⁶). Read śāśvataḥ tarhi syāt (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 6,
+   "cited_ref": "p. 472⁶",
+   "old": "sa evāsau / śāśvato hi syāt",
+   "new": "sa evāsau / śāśvatastarhi syāt",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 91; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "93",
+   "quote": "そこで彼らに(93)有身見(sat-kāya-dṛṣṭi)があるであろう。 [note 93 (notes section, PDF p. 20): saiṣā syāt (p. 472⁹) Read saiṣāṃ syāt (Y p. 710²⁵ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 9,
+   "cited_ref": "p. 472⁹",
+   "old": "saiṣā syātsatkāyadṛṣṭiḥ",
+   "new": "saiṣāṃ syātsatkāyadṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 93; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. Evidence per note: Y. p. 710 = E.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "94",
+   "quote": "このように彼らがより堅固な我〔愛〕・我所愛に執らわれた束縛をもっていると(94)、解脱はより遠くなるであろう。 [note 94 (notes section, PDF p. 20): dṛḍhatarâtmâtmīya-sneha-parisādita-bandhanānām. Y p. 710²⁶ ... -parigāhita- (instead of -parisādita- =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 10,
+   "cited_ref": "Y p. 710²⁶",
+   "old": "sneha parisādita 3bandhanānāṃ",
+   "new": "snehaparigāhitabandhanānāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 94; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. old/new aligned with note 94 (includes following word).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "text",
+   "quote": "それゆえにこれ〔この教えにおいて生じた見解の腫瘍(dṛṣṭy-arbuda, 見瘡疱)",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 11,
+   "cited_ref": "472^7",
+   "old": "dṛṣṭacyarvudam",
+   "new": "dṛṣṭyarbudam",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "No note. Book quotes dṛṣṭy-arbuda (見瘡疱); our e-text 'dṛṣṭacyarvudam' is a transcription garble (Pradhan prints dṛṣṭy-arvudam / -arbudam, Devanagari OCR unclear). Rather a correction of our transcription and/or b/v spelling than a position of the book; kept as uncertain.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "95",
+   "quote": "またおよそ誰でも我は別の実体であると考える外道(tīrtha-kāra, 教祖)たちがいるが、彼らには解脱がないというこの過失(95)は動かない。 [note 95 (notes section, PDF p. 20): teṣām eva (p. 472¹⁴). Read teṣām eṣa (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 14,
+   "cited_ref": "p. 472¹⁴",
+   "old": "teṣāmeva mokṣābhāvadoṣo",
+   "new": "teṣāmeṣa mokṣābhāvadoṣo",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 95; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "115",
+   "note": "96",
+   "quote": "しかし両方の仕方で〔特殊の心が記憶を生ずることが〕できると、このようにして記憶が生ずる。他の〔特殊の心〕には〔記憶を生ずる〕能力が見られないからである。(96) [note 96 (notes section, PDF p. 20): anyasyāṃ sāmarthyâdarśanāt (p. 472²²). Read anyasya tatsāmarthyâdarśanāt (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 22,
+   "cited_ref": "p. 472²²",
+   "old": "smṛtirbhavatyanyasyāṃ 6 sāmarthyādarśanāt",
+   "new": "smṛtirbhavatyanyasya tatsāmarthyādarśanāt",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 96; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "116",
+   "note": "97",
+   "quote": "〔問〕我が無いなら、(97)まさに誰が記憶するのか。 [note 97 (notes section, PDF p. 20): ka eṣa smarati (p. 472²⁷). Read ka eva smarati (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 27,
+   "cited_ref": "p. 472²⁷",
+   "old": "asatyātmani ka eṣa smarati",
+   "new": "asatyātmani ka eva smarati",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 97; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "116",
+   "note": "98",
+   "quote": "(98)そのチャイトラという連続態から生ずるその〔記憶〕を見て、チャイトラが記憶すると言われる。 [note 98 (notes section, PDF p. 20): tato caitrâkhyāt (p. 473¹). Read tato hi caitrâkhyāt (1st ed. =E).]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 473,
+   "pradhan_line": 1,
+   "cited_ref": "p. 473¹",
+   "old": "tato caitrākhyātasaṃtānāttāṃ",
+   "new": "tato hi caitrākhyātasaṃtānāttāṃ",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 98; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "117",
+   "note": "99",
+   "quote": "なぜなら、それ(牛)に依存して(99)その〔牛〕を運搬や搾乳等に駆使することである。 [note 99 (notes section, PDF p. 20): tadādhino (p. 473⁴). Read tadadhīno (1st ed. =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 4,
+   "cited_ref": "p. 473⁴",
+   "old": "tadādhīno hi tasyā",
+   "new": "tadadhīno hi tasyā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 99; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "119",
+   "note": "101",
+   "quote": "たとえばデーヴァダッタが行くように、そのように(101)認識するのである。 [note 101 (notes section, PDF p. 20): yathā vijānāti (p. 473¹⁹⁻). Read tathā vijānāti (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 19,
+   "cited_ref": "p. 473¹⁹⁻",
+   "old": "devadatto gacchati yathā vijānāti",
+   "new": "devadatto gacchati tathā vijānāti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 101; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "119",
+   "note": "102",
+   "quote": "自らの連続態が他の場所に生ずる(行く)のに(102)原因となると、デーヴァダッタが行くと言われる。 [note 102 (notes section, PDF p. 20): saṃtānasya deśântare (p. 473²¹). Read saṃtānasya deśântarôtpattau (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 21,
+   "cited_ref": "p. 473²¹",
+   "old": "saṃtānasya deśāntare kāraṇaṃ",
+   "new": "saṃtānasya deśāntarotpattau kāraṇaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 102; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "119",
+   "note": "103",
+   "quote": "そして他の場所に生ずること(deśântara-utpatti)が行く(gati)という。(103) [note 103 (notes section, PDF p. 20): deśântarôpattir gatir ita (p. 473²²). Read deśântarôtpattir gatir iti (1st ed. =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 22,
+   "cited_ref": "p. 473²²",
+   "old": "deśāntaropattirgatirita",
+   "new": "deśāntarotpattirgatiriti",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 103; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. Previous agent took this as a text-only item; it is note 103 (1st ed. =E).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "119",
+   "note": "104",
+   "quote": "また同じそれら〔諸潜勢力〕が再び認識の原因であると、デーヴァダッタが認識する、(104)と言われる。 [note 104 (notes section, PDF p. 21): jānāti (p. 473²⁴). Read vijānāti (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 24,
+   "cited_ref": "p. 473²⁴",
+   "old": "ucyante jānāti devadatta",
+   "new": "ucyante vijānāti devadatta",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 104; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "106",
+   "quote": "因に対して作者という語が示されるからである。〔…と言うのは〕過失がない。(106) [note 106 (notes section, PDF p. 21): vacanān nirdoṣam (p. 474³). Read vacanan nirdoṣam (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 3,
+   "cited_ref": "p. 474³",
+   "old": "vacanānnirdoṣaṃ",
+   "new": "vacanaṃ nirdoṣaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 106; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "107",
+   "quote": "それ(灯火)が諸の他の場所に生じている(行く)と、それぞれの(107)場所に行くと言われる。 [note 107 (notes section, PDF p. 21): taṃ deśaṃ (p. 474⁶). Read taṃ taṃ deśaṃ (=Y. p. 713⁶ =E).]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "p. 474⁶",
+   "old": "taṃ deśaṃ 2 gacchatītyucyate",
+   "new": "taṃ taṃ deśaṃ gacchatītyucyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 107; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. Evidence per note: Y. p. 713 = E (and Ms. °mānastantadeśaṃ, Pradhan fn 2).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "108",
+   "quote": "それ〔識〕が諸の他の対象に生じていると、それぞれの(108)対象を認識する、と言われる。 [note 108 (notes section, PDF p. 21): taṃ viṣayaṃ (p. 474⁷). Read taṃ taṃ viṣayaṃ (Y. p. 713⁸ =E).]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 7,
+   "cited_ref": "p. 474⁷",
+   "old": "taṃ 3 viṣayaṃ vijānātītyucyate",
+   "new": "taṃ taṃ viṣayaṃ vijānātītyucyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 108; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "109",
+   "quote": "またたとえば色が有る(成る)、生ずる、留まるという(109)場合に [note 109 (notes section, PDF p. 21): yathā cābhijāyate tiṣṭhati rupam ity (p. 474⁸). Read yathā vā bhavati jāyate tiṣṭhati rūpam ity (=Y. p. 713⁹ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 8,
+   "cited_ref": "p. 474⁸",
+   "old": "yathā cābhijāyate tiṣṭhati rūpamityatra",
+   "new": "yathā vā bhavati jāyate tiṣṭhati rūpamityatra",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 109; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. new corrected: note reads 'yathā vā bhavati jāyate' (vā, not ca).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "110",
+   "quote": "なぜなら、それ(甲)から生ずべきもの(心)は、(110)それ(甲)からだけ生ずるのであるから [note 110 (notes section, PDF p. 21): yato nūtpattavyaṃ (p. 474¹³). Read yato yad utpattavyaṃ (=E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 13,
+   "cited_ref": "p. 474¹³",
+   "old": "yato nūtpattavyaṃ",
+   "new": "yato yadutpattavyaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 110; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "121",
+   "note": "111",
+   "quote": "たとえば、(111)〔或る〕女に関する心のすぐ後に [note 111 (notes section, PDF p. 21): yadyathā (p. 474¹⁷). Read tadyathā (=1st ed. =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 17,
+   "cited_ref": "p. 474¹⁷",
+   "old": "gotraviśeṣāt / yadyathā",
+   "new": "gotraviśeṣāt / tadyathā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 111; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "121",
+   "note": "112",
+   "quote": "およそそれよりもより多くの、より明らかな、或いはより近い(112)その〔心〕だけが生ずる。 [note 112 (notes section, PDF p. 21): bahutaram āsannataraṃ vā (p. 474¹⁹). Read tato yad bahutaraṃ paṭutaram āsannataraṃ vā (=E cf. Y. p. 714⁷).]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 19,
+   "cited_ref": "p. 474¹⁹",
+   "old": "cittamutpannaṃ, bahutaramāsannataraṃ vā",
+   "new": "cittamutpannaṃ, tato yadbahutaraṃ paṭutaramāsannataraṃ vā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 112; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. old/new aligned with note 112: also inserts 'tato yad' (=E cf. Y. p. 714).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "122",
+   "note": "117",
+   "quote": "我に(117)〔場所の〕限定があるという不都合な結果になる(pariccheda-prasaṅgaḥ)。 [note 117 (notes section, PDF p. 21): ātmānaḥ (p. 475⁵). Read ātmanaḥ (Y. p. 715¹⁶ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 5,
+   "cited_ref": "p. 475⁵",
+   "old": "lakṣaṇavyākhyānāccātmānaḥ",
+   "new": "lakṣaṇavyākhyānāccātmanaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 117; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "122",
+   "note": "118",
+   "quote": "或いは〔我が〕消滅(118)〔するという結果になる〕。 [note 118 (notes section, PDF p. 21): virāgasya vā (p. 475⁶). Read vināśasya vā (=Y. p. 715²¹ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 6,
+   "cited_ref": "p. 475⁶",
+   "old": "saṃcāraprasaṅgo virāgasya vā",
+   "new": "saṃcāraprasaṅgo vināśasya vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 118; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. old aligned with note chunk (longer, unique).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "121",
+   "quote": "しかし特殊の潜勢力にもとづく心だけから(121)〔特殊の意識が〕生ずるとしよう。 [note 121 (notes section, PDF p. 21): saṃskāra-viśeṣâpekṣatvāt (p. 475⁹). Read saṃskāra-viśeṣâpekṣāt (=Y. p. 716⁹ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 9,
+   "cited_ref": "p. 475⁹",
+   "old": "cittādevāstu saṃskāraviśeṣāpekṣatvāt",
+   "new": "cittādevāstu saṃskāraviśeṣāpekṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 121; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "122",
+   "quote": "我があると、その〔潜勢力と心との〕両者が可能となる(122)、ともしいうならば [note 122 (notes section, PDF p. 21): saṃyoga (p. 475¹¹). Read saṃbhava (=Y. p. 716¹⁸ =E).]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "p. 475¹¹",
+   "old": "satyātmani tayoḥ saṃyoga iti cet",
+   "new": "satyātmani tayoḥ saṃbhava iti cet",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 122; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "123",
+   "quote": "凝げるものであることと離れるものであることという過失があるからである(pratighāti-yutatva-doṣāt)(123)。 [note 123 (notes section, PDF p. 21): pratighātiyuta-doṣāt (p. 475¹⁸). Y. p. 716²⁷ (=E) に従って改めた。]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 18,
+   "cited_ref": "p. 475¹⁸",
+   "old": "pratighātiyutadoṣāt",
+   "new": "pratighātiyutatvadoṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 123; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 14,
+   "printed_page": "125",
+   "note": "125",
+   "quote": "〔問〕この自我意識は何を対象とするのか。(125) [note 125 (notes section, PDF p. 21): skandha-viṣayaḥ (p. 476⁵). Read kiṃviṣayo 'yam ahaṃkāraḥ | skandha-viṣayaḥ (=E).]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 476,
+   "pradhan_line": 4,
+   "cited_ref": "p. 476⁵",
+   "old": "yadviṣayo'yamahaṃkāraḥ / skandhaviṣayaḥ",
+   "new": "yadviṣayo'yamahaṃkāraḥ / kiṃviṣayo'yamahaṃkāraḥ / skandhaviṣayaḥ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation on this page follows the reading of note 125; same item as in the notes-section chunk (0015-0021), keep one when deduplicating. ",
+   "audit": "added"
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "text",
+   "quote": "それら(潜勢力と心と)は、〔壁の〕絵や〔盆の中の〕棗の実などのように容れ支えられるもの(ādhārya)ではないし、それ(我)も〔絵を描く〕壁や〔棗を入れる〕盆などのように容れ支えるもの(ādhāra, 基体)であるのも正しくはない",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "475^9",
+   "old": "citravadarādivadādhārye'nāpi",
+   "new": "citrabadarādivadādhāryāḥ nāpi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Removed: no note and no bracketed remark; the translation only glosses ādhārya / ādhāra. Inferring ādhāryāḥ is interpretation, not a documented position of the book. (Also note our e-text 'citravadara' vs Pradhan print 'citrabadara' is a b/v transcription matter.)",
+   "audit": "removed"
+  }
+ ]
+}

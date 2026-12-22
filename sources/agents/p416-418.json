@@ -1,0 +1,164 @@
+{
+  "chunk": "p416-418",
+  "proposals": [
+    {
+      "page": 416,
+      "pradhan": "anantaprabhedaṃ tu tadvidyamānaṃ jāyate",
+      "proposed": "anantaprabhedaṃ tu tad vibhajyamānaṃ jāyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.17b line 7 end 'tadvi' (or 'tadbhi'), line 8 begins with a single akṣara read as 'ya/ma' + 'mānaṃ jāyate'. There is no clear 'dya' conjunct, so the MS does not plainly read 'vidyamānaṃ'. It looks like a damaged '-vi[bhaj]yamānaṃ' (a 'bhaj' possibly dropped).",
+        "tib": "de dbye na ni mtha' yas par 'gyur te (D4090, 'if it is divided it becomes endless'); other recensions: de ni dbye na rab tu dbye ba mtha' yas par 'gyur, i.e. vibhajyamāna",
+        "xuanzang": "若別分析則有無邊 ('if analysed separately, it is endless')",
+        "paramartha": "若分別此勝德差別則無有邊",
+        "yasomitra": "not commented (y33989 tasyānantaprabhedatvenātibahutvād gives the sense only)",
+        "pradhan_fn": "none",
+        "other": "'vidyamānaṃ' (existing) makes no point here. The contrast with sāmāsikam ('in brief') needs 'when divided into its parts'."
+      },
+      "ms_ref": [{"side": "7.17b", "line": 7}, {"side": "7.17b", "line": 8}],
+      "witnesses": {"MS": "tadvi | yamānaṃ jāyate (one akṣara, no clear dya)", "Tib": "de dbye na", "T1558": "若別分析", "T1559": "若分別"},
+      "rationale": "This contrasts with ityetat sāmāsikam: the greatness, stated in brief, becomes endless when analysed. All three translations render 'being divided/analysed'. 'vidyamānaṃ' gives no sense, and the MS does not clearly have 'dya'."
+    },
+    {
+      "page": 416,
+      "pradhan": "ekāntike nābhiprasannā",
+      "proposed": "ekāntikenābhiprasannā (= ekāntikena abhiprasannāḥ)",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.18a line 3: 'kenāpyekāntikenābhiprasannā' written continuously",
+        "tib": "gcig tu rab tu dang ba de dag ni dang ba tsam gyis kyang ... (positive: 'those who are wholly devoted'); D4091 gcig tu mngon par rab tu zhugs pas kyang",
+        "xuanzang": "彼由一念極信重心 (positive)",
+        "paramartha": "此人由一向淨信心 (ekāntika, positive)",
+        "yasomitra": "y33996 śraddhāmātrakeṇāpīti. niradhigamenety arthaḥ (no negation implied)",
+        "pradhan_fn": "fn 7 Ms. mātrakenā....",
+        "other": "With 'na' the sentence says the wise are not devoted. That contradicts the preceding sentence (paṇḍitās tu ... abhiprapadyante) and the result clause (they overcome evil and head for nirvāṇa)."
+      },
+      "ms_ref": [{"side": "7.18a", "line": 3}],
+      "witnesses": {"MS": "ekāntikenābhiprasannā", "Tib": "gcig tu rab tu dang ba", "T1559": "一向淨信心", "T1558": "極信重心"},
+      "rationale": "Pradhan's division 'ekāntike nābhiprasannā' brings in a negation that reverses the sense. The instrumental ekāntikena (abhiprasāda) 'with complete devotion' is what all translations render. If the space is only from our transcription, this is a transcription slip, not an emendation."
+    },
+    {
+      "page": 416,
+      "pradhan": "mānuṣīṃ ca śriyamabhibhūya",
+      "proposed": "mānuṣīṃ ca śriyam anubhūya",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.18a line 3: 'śriyamabhi-' then a blurred akṣara, apparently 'bhūya'. The MS seems to agree with Pradhan (abhibhūya repeated), so the error is probably old.",
+        "tib": "lha dang mi'i legs pa nyams su myong nas ('having experienced the divine and human glory') = anubhūya; D3897 dpal phun sum tshogs pa nyams su myong nas",
+        "xuanzang": "攝受殊勝人天 ('receive')",
+        "paramartha": "受人天道吉祥樂報 ('receive/experience')",
+        "yasomitra": "y34000 deveṣu bhavā daivī (glosses daivī only)",
+        "pradhan_fn": "none",
+        "other": "The sentence already has 'abhibhūya' for overcoming the heaps of evil (pāpānāṃ rāśīn abhibhūya). One does not 'overcome' divine and human fortune on the way to nirvāṇa: one enjoys it (cf. the verse: vicitraṃ svargam āgamya te lapsyante 'mṛtaṃ padam)."
+      },
+      "ms_ref": [{"side": "7.18a", "line": 3}],
+      "witnesses": {"MS": "śriyamabhibhūya (apparently)", "Tib": "nyams su myong nas", "T1558": "攝受", "T1559": "受"},
+      "rationale": "The second 'abhibhūya' repeats the first mechanically and gives the wrong sense. Divine and human glory is experienced before nirvāṇa, as the quoted verse says. Tibetan and both Chinese versions render 'experience/receive', i.e. anubhūya, against the MS."
+    },
+    {
+      "page": 416,
+      "pradhan": "ye'nyānāpi jine",
+      "proposed": "ye 'lpān api jine",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.18a line 4: 'ye' followed by a conjunct that looks like 'lpā' (OCR read 'nyā'), then 'na pi jina kārān'. Reading: ye 'lpān api.",
+        "tib": "gang dag rgyal ba rnam 'dren la/ bya ba chung ngu byed 'gyur ba'ang (chung ngu = alpa); D3897 mchod pa chung ba'ang",
+        "xuanzang": "能殖少分善 ('even a small good')",
+        "paramartha": "於佛行少善",
+        "yasomitra": "y34009 kārān ity upakārān pūjādikān (glosses kārān only)",
+        "pradhan_fn": "none",
+        "other": "'nāpi' is not a word, and 'anyān' gives no sense. The point (avandhya-phala) is that even small services bear fruit. Metre: ye 'lpān api jine kārān = 8 syllables."
+      },
+      "ms_ref": [{"side": "7.18a", "line": 4}],
+      "witnesses": {"MS": "ye 'lpān api (lpā likely)", "Tib": "bya ba chung ngu", "T1558": "少分善", "T1559": "少善"},
+      "rationale": "Pradhan's 'ye'nyānāpi' is a non-word. All translations render 'small (deeds)', and the MS glyph is best read 'lpā'. The verse illustrates that even small acts toward the Jina lead to heaven and nirvāṇa."
+    },
+    {
+      "page": 417,
+      "pradhan": "nāpareṣāṃ kleśa udapādītyevaṃ",
+      "proposed": "mā pareṣāṃ kleśa udapādīty evaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.18b line 3: 'ālambanaṃ mā pareṣāṃ kleśa uda(pā)dītyevaṃ'. 'mā' is clear.",
+        "tib": "pha rol po dag nyon mongs pa skye bar ma gyur cig ces ... de ltar zhugs pa'i phyir ('may no defilement arise in others', prohibitive/optative)",
+        "xuanzang": "not covered in this alignment",
+        "paramartha": "願他諸惑勿生 ('wishing: may others' defilements not arise')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 4 Ms. māparoṣāṃ; fn 5 Ms. udayīdītyevaṃ",
+        "other": "The 'iti' clause gives the wish with which araṇā proceeds. Prohibitive mā + aorist (udapādi) is the construction. 'na' + aorist would be a statement of fact ('no defilement arose'), which does not fit the future objects (anāgatāḥ kleśāḥ)."
+      },
+      "ms_ref": [{"side": "7.18b", "line": 3}],
+      "witnesses": {"MS": "mā pareṣāṃ", "Tib": "skye bar ma gyur cig", "T1559": "願...勿生"},
+      "rationale": "The MS (as Pradhan's own footnote shows) reads mā. Prohibitive mā with the aorist is required for the wish 'may defilement not arise in others' that Tibetan and Paramārtha render. Pradhan's 'nā' turns the wish into a past statement."
+    },
+    {
+      "page": 418,
+      "pradhan": "niṣpannacaritaviśeṣāt",
+      "proposed": "niṣyandacaritaviśeṣāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.18b line 8: 'kiṃ tarhi niṣya(nda)caritaviśeṣāt'. The second akṣara looks like 'ṣya' (OCR 'ṣpa'), the third is a nasal conjunct (nda/nna).",
+        "tib": "rgyu mthun pa dang spyod pa'i bye brag las shes te (rgyu mthun pa = niṣyanda)",
+        "xuanzang": "觀彼因行及彼等流差別故 (等流 = niṣyanda)",
+        "paramartha": "由等流行差別則可比知",
+        "yasomitra": "y34045 niṣyandacaritaviśeṣād iti. y34046 tatra niṣyaṃdo mandamandatā. y34047 caritam ārūpyasamāpattivihāraḥ.",
+        "pradhan_fn": "fn 2 Y. niṣyanda°",
+        "other": "Inference by effect and cause (y34048-9) needs niṣyanda (the outflow), not 'niṣpanna'."
+      },
+      "ms_ref": [{"side": "7.18b", "line": 8}],
+      "witnesses": {"MS": "niṣyanda° (ṣya visible)", "Tib": "rgyu mthun pa", "T1558": "等流", "T1559": "等流", "Yaś": "niṣyandacaritaviśeṣād iti"},
+      "rationale": "Yaśomitra's pratīka and gloss, Tibetan rgyu mthun pa and both Chinese 等流 all give niṣyanda. The MS shows 'ṣya'. Pradhan's niṣpanna is a misreading of ṣya as ṣpa."
+    },
+    {
+      "page": 418,
+      "pradhan": "sarvastatsamādhiviṣayaḥ",
+      "proposed": "yāvāṃs tatsamādhiviṣayaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.18b line 10: after 'jānāti' the MS appears to read 'sa rvās tatsamādhiviṣayaḥ'. The MS supports Pradhan (possibly a misreading of yāvāṃs).",
+        "tib": "ting nge 'dzin de'i yul du ji tsam zhig gyur pa gang yin pa de yang dag pa ji lta ba bzhin du rab tu shes pa'o (ji tsam = yāvat)",
+        "xuanzang": "隨所入定勢力勝劣 ... 皆如實知 ('according to the strength of the samādhi entered')",
+        "paramartha": "隨此定近遠行力，知近遠亦爾",
+        "yasomitra": "y34064 yāvāṃs tatsamādhiviṣaya iti. y34065 yāvāṃ cchrāvakasya viṣayaḥ. y34066 tāvaj jānāti.",
+        "pradhan_fn": "fn 4 Y. yāvāṃstat....",
+        "other": "Yaś's gloss 'tāvaj jānāti' shows the limiting correlative: one knows as much as is within that samādhi's range. 'sarvaḥ' would make the knowledge unlimited, which the following praṇidhijñāna doctrine (e.g. ārūpya not known directly) denies."
+      },
+      "ms_ref": [{"side": "7.18b", "line": 10}],
+      "witnesses": {"MS": "sarvās tatsamādhiviṣayaḥ (apparently)", "Tib": "ji tsam zhig gyur pa", "T1558": "隨所入定勢力勝劣", "T1559": "隨此定近遠", "Yaś": "yāvāṃs tatsamādhiviṣaya iti"},
+      "rationale": "Yaśomitra quotes yāvāṃs and glosses it with tāvat. Tibetan ji tsam and both Chinese 'according to the range' agree. The knowledge reaches only as far as the samādhi's range. The MS's 'sarvās' looks like a corruption of yāvāṃs."
+    },
+    {
+      "page": 418,
+      "pradhan": "nāmapadavyañjanakāyeṣvarthavācitā avivartyajñānaṃ",
+      "proposed": "nāmapadavyañjanakāyeṣv arthe vāci cāvivartyaṃ jñānaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.19a line 4: '°kāyeṣvarthavāci' + an akṣara read 'tā' (ta/ca are close in this hand) + 'avivartya jñānam'. The MS is close to Pradhan but consistent with 'arthavāci ca' / 'arthe vāci ca'.",
+        "tib": "ming dang tshig dang yi ge'i tshogs rnams dang /_don dang ngag la thogs pa med par shes pa ('in the groups of names, phrases and syllables, in the meaning and in speech')",
+        "xuanzang": "緣能詮法名句文身 ... 緣所詮義 ... 緣方言詞",
+        "paramartha": "於名句字聚中、於義中、於言語中，不可迴轉智",
+        "yasomitra": "not quoted (y34077 avivartyam iti. aśakyaṃ vivartayituṃ)",
+        "pradhan_fn": "none",
+        "other": "Kārikā 38ab nāmārthavāgjñānam avivartya yathākramam: three objects, name(-groups), meaning, speech, matching the three pratisaṃvids. 'arthavācitā' ('expressiveness of meaning') leaves vāc unrendered and has no construction."
+      },
+      "ms_ref": [{"side": "7.19a", "line": 4}],
+      "witnesses": {"MS": "°kāyeṣvarthavāci tā(/ca?) avivartya jñānam", "Tib": "don dang ngag la", "T1559": "於義中、於言語中", "T1558": "所詮義 ... 方言詞"},
+      "rationale": "The bhāṣya expands the kārikā's nāma-artha-vāc into three locatives, the objects of dharma-, artha- and nirukti-pratisaṃvid. Tibetan and Paramārtha give exactly three loci. Pradhan's 'arthavācitā' is a garbled 'arthe vāci ca' (the MS's tā is probably ca)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 417, "base": "kaścidevāhan", "probably": "kaścidevārhan (repha dropped by OCR; Pradhan's fn 1 records Ms. kaścidevāhaṃ na, implying he printed arhan; Tib dgra bcom pa la la, Xuanzang 阿羅漢)"},
+    {"page": 416, "base": "āyṷrutsargādhiṣṭhāna", "probably": "āyurutsargādhiṣṭhāna"},
+    {"page": 416, "base": "padami\"ti", "probably": "padam iti"},
+    {"page": 417, "base": "pratisaṃvidabhijñādhyānā rūpyāpramāṇa", "probably": "pratisaṃvidabhijñādhyānārūpyāpramāṇa (one compound)"}
+  ],
+  "notes": "All MS sides here (7.17b, 7.18a, 7.18b, 7.19a) are legible. Considered and not proposed: (1) 'yadyanekāsaṃkhyeyaṃ kalpaṃ' (p.416): Y. anekāsaṃkhyeyakalpaṃ (y33986 bahuvrīhi with jīvitam). MS 7.17b l.8-9 reads 'anekāsaṃkhyeyaṃ kalpa | jīvitam' (no visible anusvāra on kalpa), so it may support the compound. Pradhan's text is construable, so no proposal. (2) 'vajrasārāsthisaṃpat': Y. °śarīratāsaṃpat, MS = Pradhan. (3) 'āvṛtākāśadūra...alpabahutvapraveśana': Y. sudūra, °bahupraveśa. MS supports Pradhan's bahutva. (4) 'sarvālambaṃ tu tat' (kārikā 37b): MS sarvālambanaṃ, Yaś pratīka sarvālaṃbanaṃ tu tad, but metre requires Pradhan's form. (5) 'karṣaka' vs Y. kārṣaka: valid variant. (6) 'pratibhānasaṃvit' vs Yaś pratibhānapratisaṃvid: abbreviation shared by the MS. Alignment: s13914 Xuanzang entry covers s13914-13917. The Xuanzang for s13933 is placed one segment early."
+}

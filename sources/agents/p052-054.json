@@ -1,0 +1,167 @@
+{
+  "chunk": "p052-054",
+  "proposals": [
+    {
+      "page": 52,
+      "pradhan": "dhātuprabhedaprasaṅge nāgatānāṃ",
+      "proposed": "dhātuprabhedaprasaṅgenāgatānāṃ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.12b line 4 (left half): dhātuprabhedaprasaṅgenāgatānāṃ written continuously; scriptio continua, so the MS does not decide the division, but nothing stands against prasaṅgena āgatānāṃ.",
+        "tib": "khams rab tu dbye ba'i zhar la 'ongs pa'i dbang po rnams: 'the faculties that came up incidentally (zhar la 'ongs pa = prasaṅgena āgata) in the analysis of the elements'. No negation.",
+        "xuanzang": "因分別界根非根差別，乘茲廣辯二十二根竟: 'on the occasion of (乘茲) the analysis of the elements': incidental arrival, no negation.",
+        "paramartha": "諸根由分別界差別義，所引來依廣分別義已說: 所引來 = 'brought in (āgata) by' the analysis of the elements.",
+        "yasomitra": "y6260 pratīka: ukta indriyāṇāṃ dhātuprabhedaprasaṃgenāgatānāṃ vistareṇa prabheda iti; y6261 glosses dhātuprabhedaprasaṃgena (instrumental) and y6264 indriyāṇi āgatāni.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's division gives na āgatānāṃ, 'of the faculties that did not come up', which is the opposite of the sense. The same idiom prasaṃgenāgatam occurs at Yaś y25378."
+      },
+      "ms_ref": [{"side": "2.12b", "line": 4}],
+      "witnesses": {"MS": "dhātuprabhedaprasaṅgenāgatānāṃ (continuous)", "Tib": "khams rab tu dbye ba'i zhar la 'ongs pa'i", "T1558": "因分別界…乘茲", "T1559": "由分別界差別義，所引來", "Yaś": "dhātuprabhedaprasaṃgenāgatānāṃ (y6260); dhātuprabhedaprasaṃgena (y6261)"},
+      "rationale": "The faculties were treated at length because they came up incidentally (prasaṅgena āgata) in the analysis of the dhātus. Pradhan's spacing 'prasaṅge nāgatānāṃ' reads a negation that every translation and Yaśomitra's pratīka exclude. If the space is only an artefact of our transcription, this belongs under transcription suspects."
+    },
+    {
+      "page": 52,
+      "pradhan": "yato nānyataro vijñāyeta",
+      "proposed": "yato nālpataro vijñāyeta",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.12b line 7: yato nānyataro vijñāyate; the conjunct looks like nya (same shape as in nānyatamena later on the line). So Pradhan follows the MS for the word (and normalises the verb to the optative).",
+        "tib": "de bas chung ba ni mi mngon no (D4091) / de las ches chung ba ni mi mngon no (D4090): 'anything smaller than that is not perceived'. This presupposes alpataro (ches chung ba).",
+        "xuanzang": "為顯更無細於此者: 'to show that there is nothing finer than this'.",
+        "paramartha": "欲令知無餘物細於彼者: 'nothing finer than it'.",
+        "yasomitra": "not commented (y6287–6291 discuss saṃghātaparamāṇu but give no pratīka of this clause).",
+        "pradhan_fn": "none",
+        "other": "'from which no other one would be cognised' has no clear sense in the definition of the smallest aggregate. 'than which nothing smaller is cognised' is what the definition (sarvasūkṣmo hi rūpasaṃghātaḥ) requires. In Nepalese hands nya and lpa are easily confused (the OCR itself reads nānyad as nālpad on 2.14a line 2)."
+      },
+      "ms_ref": [{"side": "2.12b", "line": 7}],
+      "witnesses": {"MS": "yato nānyataro vijñāyate", "Tib": "de las ches chung ba ni mi mngon no", "T1558": "更無細於此者", "T1559": "無餘物細於彼者"},
+      "rationale": "The clause explains why the aggregate is called the 'atom': nothing smaller than it can be perceived. All three translations render a comparative 'smaller/finer' (alpatara), not 'another' (anyatara). The MS reading nānyataro is probably an old nya/lpa confusion; uncertain because the MS clearly has nya."
+    },
+    {
+      "page": 53,
+      "pradhan": "sūcītūnīkalāpasparśavat",
+      "proposed": "sūcītūlīkalāpasparśavat",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.13a line 7 (right half): sūcītū?īkalāpasparśavat; the akṣara after tū looks like nī, so the MS appears to have tūnī, as Pradhan prints.",
+        "tib": "kha ba dang sdong bu'i tshogs la reg pa: 'touch of a bundle of thorns and stalks'. sdong bu = stalk, which fits tūlī ('reed stalks' per Yaś), not tūṇī ('quiver').",
+        "xuanzang": "如覺針鋒與籌合觸: needles and (wooden) sticks.",
+        "paramartha": "譬如針鋒及綿觸: 綿 'cotton/floss', i.e. tūla/tūlī.",
+        "yasomitra": "y6324 sūcītūlīkulāpasparśavat; y6326 tūlyo vīraṇādipuṣpamūladaṇḍāḥ; y6328 sūcīnāṃ tūlīnāṃ ca kalāpaḥ; y6329 sūcītūlīkalāpasparśaḥ; y6335–36 contrasts the sharpness of sūcī with the bluntness of tūlī.",
+        "pradhan_fn": "Y. tulī (fn 5, p. 53)",
+        "other": "tūnī is not a word in this sense (tūṇī means 'quiver'); the simile needs something soft or blunt mixed with needles."
+      },
+      "ms_ref": [{"side": "2.13a", "line": 7}],
+      "witnesses": {"MS": "sūcītūnīkalāpa- (n/l uncertain, looks like n)", "Tib": "kha ba dang sdong bu'i tshogs", "T1558": "針鋒與籌", "T1559": "針鋒及綿", "Yaś": "sūcītūlī(ka)lāpasparśavat; tūlyo vīraṇādipuṣpamūladaṇḍāḥ"},
+      "rationale": "Yaśomitra quotes and explains tūlī ('reed stalks/tufts') four times, and Paramārtha's 綿 and the Tibetan sdong bu support an l-word. Pradhan's tūnī reproduces an n/l slip of the MS and gives no sense in the simile."
+    },
+    {
+      "page": 53,
+      "pradhan": "saṃspandato gandhagrahaṇāt",
+      "proposed": "saṃsargato gandhagrahaṇād vā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.13a line 11 (right half): nānumānīyaḥ saṃpa?(ṛ/ḍ)to gandhagrahaṇāt tasya varṇāvyabhicārāt; the second akṣara is pa, followed by an unclear akṣara (Pradhan fn: saṃpandato). No vā after grahaṇāt.",
+        "tib": "yang na 'dres par dri 'dzin pa'i phyir te: yang na = vā; 'dres pa = 'mixed, in contact' = saṃsarga.",
+        "xuanzang": "或所合香現可取故: 或 = vā; 所合 'combined with' = saṃsarga.",
+        "paramartha": "由相雜能持香故: 相雜 'mixture' = saṃsarga (no 'or').",
+        "yasomitra": "y6393 pratīka: saṃsargato gandhagrahaṇād veti; y6394 asti vānumānam iti darśayati (the vā marks a second answer: there is an inference after all); y6395 gandhavatā tu dravyeṇa vāyoḥ saṃparkād gandha upalabhyate.",
+        "pradhan_fn": "MS. saṃpandato; Y. saṃsargato (fn 8, p. 53)",
+        "other": "The argument: wind is perceived to carry smell through contact with odorous substances, and smell never occurs without colour. 'Vibration' (saṃspanda) gives no ground for perceiving smell. The vā is needed because this is an alternative to the preceding answer (śraddhānīya eṣo'rtho nānumānīyaḥ)."
+      },
+      "ms_ref": [{"side": "2.13a", "line": 11}],
+      "witnesses": {"MS": "saṃpa?to gandhagrahaṇāt (no vā)", "Tib": "yang na 'dres par dri 'dzin pa'i phyir", "T1558": "或所合香現可取故", "T1559": "由相雜能持香故", "Yaś": "saṃsargato gandhagrahaṇād veti"},
+      "rationale": "Pradhan's saṃspandato is a conjecture on the corrupt MS saṃpa?to. Yaśomitra's pratīka and all three translations show saṃsargato ('through contact'), which the argument requires. Yaś, the Tibetan (yang na) and Xuanzang (或) also have vā, which marks this as a second answer after 'this is to be believed, not inferred'. The MS lost it."
+    },
+    {
+      "page": 53,
+      "pradhan": "kiṃcidāyatanaṃ dravyaṃ gṛhyate",
+      "proposed": "kiṃcid atrāyatanaṃ dravyaṃ gṛhyate",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.13b lines 7–8: line 7 ends 'kiṃ', line 8 begins 'cidatrāyatanaṃ dravyaṃ gṛhyate'; the trā is clear.",
+        "tib": "'dir cung zad cig ni skye mched kyi rdzas la rdzas su gzung ste: 'dir = atra, parallel to the first member ('dir cung zad cig ni rdzas kho na).",
+        "xuanzang": "一分依處說: no separate 'here' in either member.",
+        "paramartha": "有處約入說物: no separate 'here'.",
+        "yasomitra": "y6459 kiṃcid atrāyatanadravyaṃ gṛhyate yad āśrayibhūtaṃ (with atra), parallel to y6458 kiṃcid atra dravyam eva dravyaṃ gṛhyate.",
+        "pradhan_fn": "none",
+        "other": "The two members are parallel: kiṃcid atra dravyam eva … kiṃcid atrāyatanaṃ dravyaṃ …"
+      },
+      "ms_ref": [{"side": "2.13b", "line": 7}, {"side": "2.13b", "line": 8}],
+      "witnesses": {"MS": "kiṃcidatrāyatanaṃ dravyaṃ gṛhyate", "Tib": "'dir cung zad cig ni skye mched kyi rdzas", "Yaś": "kiṃcid atrāyatanadravyaṃ gṛhyate"},
+      "rationale": "The MS, Yaśomitra's citation and the Tibetan all have atra in the second member, parallel with the first (kiṃcid atra dravyam eva dravyaṃ). Pradhan dropped it, probably by haplography of -id atr-/-id ā-."
+    },
+    {
+      "page": 53,
+      "pradhan": "yadāśritabhūtam",
+      "proposed": "yadāśrayibhūtam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.13b line 8: yadāśrayibhūtaṃ; yi is visible between śra and bhū.",
+        "tib": "rten can du gyur pa gang yin pa'o: rten can 'possessing a support' = āśrayin (āśrita would be brten pa), contrasted with rten du gyur pa = āśrayabhūta.",
+        "xuanzang": "謂能依造色: 能依 'that which depends', ambiguous between āśrita and āśrayin.",
+        "paramartha": "謂能依止物: same, ambiguous.",
+        "yasomitra": "y6441 pratīka: yad āśrayibhūtam iti, glossed rūpaṃ gandho rasaḥ spraṣṭavyaikadeśaś ca; y6459 again yad āśrayibhūtaṃ.",
+        "pradhan_fn": "none",
+        "other": "The pair āśrayabhūta / āśrayibhūta (support / supported) is the standard Vaibhāṣika opposition of bhūta and bhautika."
+      },
+      "ms_ref": [{"side": "2.13b", "line": 8}],
+      "witnesses": {"MS": "yadāśrayibhūtaṃ", "Tib": "rten can du gyur pa", "T1558": "能依", "T1559": "能依止", "Yaś": "yad āśrayibhūtam"},
+      "rationale": "The MS, Yaśomitra (twice) and the Tibetan rten can all read āśrayi-, the exact counterpart of āśraya- in the preceding member. Pradhan's āśrita- gives the same meaning but is unsupported by any witness and is a normalising misreading."
+    },
+    {
+      "page": 54,
+      "pradhan": "kaḥ punaryatsa evaṃ vikalpena vaktum",
+      "proposed": "kaḥ punar yatna evaṃ vikalpena vaktum",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.13b line 10: kaḥ punaryatna evaṃ vikalpena vā(ktuṃ); the conjunct after ya is tna (OCR 'tma'), followed by e.",
+        "tib": "de ltar 'bad de bye brag tu bshad ci dgos: 'bad = effort (yatna); 'what need to take the trouble to explain with such distinctions?'",
+        "xuanzang": "何用分別如是語為: 'what is the use of distinguishing such words?' (no explicit 'effort').",
+        "paramartha": "何須作此功用為分別說: 功用 = effort (yatna).",
+        "yasomitra": "y6457 pratīka only evaṃ vikalpena vaktum iti.",
+        "pradhan_fn": "none",
+        "other": "yatsa is not a word; kaḥ punar yatnaḥ + infinitive = 'what is the point of the effort to …'."
+      },
+      "ms_ref": [{"side": "2.13b", "line": 10}],
+      "witnesses": {"MS": "kaḥ punaryatna evaṃ", "Tib": "de ltar 'bad de … ci dgos", "T1558": "何用分別", "T1559": "何須作此功用", "Yaś": "evaṃ vikalpena vaktum iti"},
+      "rationale": "yatsa is a non-word. The MS reads yatna, and Tibetan 'bad and Paramārtha's 功用 render 'effort'. It may be a slip of our OCR of Pradhan rather than of Pradhan himself; either way the text must read yatna."
+    },
+    {
+      "page": 54,
+      "pradhan": "ke punaḥ sarvatra cetasi/",
+      "proposed": "ke punaḥ sarvatra cetasi bhavanti /",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.14a lines 6–7: line 6 ends 'ke punaḥ sarva', line 7 begins 'tra cetasi bhavanti // vedanā cetanā…'; bhavanti is clearly written.",
+        "tib": "gang dag sems thams cad la 'byung ba de dag kyang gang zhe na: 'byung ba = bhavanti.",
+        "xuanzang": "彼法是何: abbreviated, no help.",
+        "paramartha": "何法於一切心有: 有 = bhavanti.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "It picks up the preceding ye sarvatra cetasi bhavanti."
+      },
+      "ms_ref": [{"side": "2.14a", "line": 6}, {"side": "2.14a", "line": 7}],
+      "witnesses": {"MS": "ke punaḥ sarvatra cetasi bhavanti", "Tib": "sems thams cad la 'byung ba de dag kyang gang", "T1559": "何法於一切心有"},
+      "rationale": "The MS has bhavanti, and the Tibetan and Paramārtha translate a verb. Pradhan's elliptical question is grammatically tolerable, so this is a minor omission against the witnesses rather than a necessary repair."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 52, "base": "[ājñāsyāmīndriyādīnāmapi", "probably": "ājñāsyāmīndriyādīnāmapi"},
+    {"page": 52, "base": "rūpa 5 saṃghātaḥ", "probably": "rūpasaṃghātaḥ (footnote 5 = MS rūpaṃ)"},
+    {"page": 52, "base": "anā- sravāṇi", "probably": "anāsravāṇi"},
+    {"page": 53, "base": "saśabdā punarete", "probably": "saśabdāḥ punarete (MS and Yaś y6301 saśabdāḥ)"},
+    {"page": 54, "base": "[ke punaḥ sarvatra cetasi/", "probably": "ke punaḥ sarvatra cetasi /"},
+    {"page": 54, "base": "pañcadhā caittā mahābhūmyādibhedataḥ / / 23 / /", "probably": "… bhedataḥ // 23 //"},
+    {"page": 54, "base": "pra-vāheṣvapi", "probably": "pravāheṣvapi"}
+  ],
+  "notes": "All relevant MS sides (2.12a–2.14a) are legible. The alignment of the translations is good for this stretch. Not proposed: MS readings Pradhan reports and rejects for good reasons (punardviliṅgaḥ, cānyatamat, kaṭhināṃ, dravāṇādi-). Also not proposed: Yaś's cittacaittāḥ for kārikā 23a cittaṃ caittāḥ (both metrical, MS = Pradhan); viprayuktā vs Yaś cittaviprayuktāś (MS = Pradhan); and viṣayanimittodgrahaḥ vs Yaś nimittagrāhaḥ (Pradhan's udgraha agrees with Yaś's own y6273 nimittodgrahaṇaṃ). 'avaśyaṃ hi taddravyasaṃsthānenāpi' (Tib de la dbyibs kyang) is slightly odd, but no witness gives a better text. For the yatsa/yatna item and the prasaṅge nāgatānāṃ spacing, someone should check the printed Pradhan to rule out a slip in our transcription."
+}

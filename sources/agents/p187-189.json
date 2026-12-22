@@ -1,0 +1,187 @@
+{
+  "chunk": "p187-189",
+  "proposals": [
+    {
+      "page": 187,
+      "pradhan": "rājño lobhāt saṃvibhāgamakurvvantaḥ sattvānāṃ",
+      "proposed": "rājño lobhāt saṃvibhāgam akurvataḥ sattvānāṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.66a line 7 (left half into right half): rājño lobhāt saṃvibhāgam akurvvataḥ sattvānāṃ tāskaryaṃ: after rvva I read ta + visarga, no anusvāra/nta (OCR 'madgarvaṃtuḥ' is noise).",
+        "tib": "rgyal po zhig ba gam pa'i phyir bsgo bar ma byas pas / ... gis chags pas sems can rnams la ma bgos pa: the king is the one who does not share out; supports a participle agreeing with rājñaḥ.",
+        "xuanzang": "後時有王貪悋財物，不能均給國土人民: the king does not distribute.",
+        "paramartha": "後時有一王，由貪惜財物，於民不行分施恩事: same.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Genitive absolute with anyatamasya rājñaḥ: 'when a certain king, out of greed, did not distribute, theft became rampant among beings'. Nominative plural akurvantaḥ has no subject to agree with (sattvānāṃ is genitive)."
+      },
+      "ms_ref": [{"side": "3.66a", "line": 7}],
+      "witnesses": {"MS": "saṃvibhāgamakurvvataḥ", "Tib": "rgyal po zhig ... ma bgos pa", "T1558": "有王貪悋財物，不能均給", "T1559": "有一王...於民不行分施"},
+      "rationale": "The one who fails to distribute is the king, so the participle must be genitive singular agreeing with anyatamasya rājñaḥ (genitive absolute). Pradhan's nominative plural akurvantaḥ is ungrammatical here; the MS reads akurvvataḥ and all translations make the king the subject."
+    },
+    {
+      "page": 188,
+      "pradhan": "punardaśavarṣāyuṣāṃ taireva doṣairdevā",
+      "proposed": "punar daśavarṣāyuṣāṃ manuṣyāṇāṃ taireva doṣair devā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.66b line 6, right half: punardaśavarṣāyuṣām manuṣyāṇāṃ, then line 7 taireva doṣair devo...; manuṣyāṇāṃ is clearly written.",
+        "tib": "yang mi tshe lo bcu pa rnams la nyes pa dag nyid kyis lhas char pa mi 'bebs: 'mi' (men) rendered, as in the parallel sentence before (yang mi tshe lo bcu pa rnams la ... mi ma yin pa rnams kyis).",
+        "xuanzang": "又中劫末十歲時人: '十歲時人' (people of ten years) as in the preceding parallel.",
+        "paramartha": "是十歲人由罪過多故: '十歲人'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Parallel sentence just before: punaḥ kalpasya niryāṇakāle daśavarṣāyuṣāṃ manuṣyāṇāṃ taireva doṣair amanuṣyā ītim utsṛjanti; and before that daśavarṣāyuṣāṃ manuṣyāṇām. daśavarṣāyuṣāṃ alone is an adjective without head noun."
+      },
+      "ms_ref": [{"side": "3.66b", "line": 6}],
+      "witnesses": {"MS": "punardaśavarṣāyuṣām manuṣyāṇāṃ", "Tib": "mi tshe lo bcu pa rnams la", "T1558": "十歲時人", "T1559": "是十歲人"},
+      "rationale": "The MS has manuṣyāṇāṃ, matching the two parallel sentences of the same passage, and the translations all render the noun. Pradhan's text drops it (possibly by eye-skip or a printing slip), leaving the adjective daśavarṣāyuṣāṃ without its noun."
+    },
+    {
+      "page": 188,
+      "pradhan": "samudreṣu cānāgatajanatā",
+      "proposed": "samudgeṣu cānāgatajanatā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.66b line 10: kālaṃ kurvanti / samudgeṣu cānāgatajanatānugrahārthaṃ bījāny avasthāpayanti; I read dge (d + g ligature), not dre.",
+        "tib": "ma 'ongs pa'i skye bo rnams la phan gdags pa'i phyir gab tse dag gi nang du sa bon dag 'jog: 'into boxes (gab tse)', the same word that renders cañca/samudga just before (gab tse la yang gab tse zhes bya).",
+        "xuanzang": "輟其所食置於小篋擬為種子: 'put in small boxes'.",
+        "paramartha": "藏舉少糧及種子置奩子中: 'put in boxes'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The passage explains the famine name cañca by two reasons: samavāya (gathering) and samudga (box): samudgo 'pi cañcaḥ. The second reason requires that seeds are stored in boxes (samudgeṣu). 'In the oceans' makes no sense."
+      },
+      "ms_ref": [{"side": "3.66b", "line": 10}],
+      "witnesses": {"MS": "samudgeṣu", "Tib": "gab tse dag gi nang du", "T1558": "置於小篋", "T1559": "置奩子中"},
+      "rationale": "The etymology of cañca rests on the double sense 'gathering' and 'box' (samudgo 'pi cañcaḥ), so the seeds must be stored in boxes, samudgeṣu. The MS reads samudgeṣu and all three translations say 'boxes'; Pradhan's samudreṣu 'in the oceans' is a misreading or misprint."
+    },
+    {
+      "page": 188,
+      "pradhan": "ekaharītakī vā saṃghāyakapiṇḍapāto vā",
+      "proposed": "ekaharītakī vā saṃghāyaikapiṇḍapāto vā",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.67a line 4 ends ekaharītakī vā saṃghā-, line 5 begins yaikapiṇḍapāto vā satkṛtyānupradatto: the ai-mātrā on ya is visible.",
+        "tib": "dge 'dun la a ru ra 'ga' dang / bsod snyoms 'ga' zhig gus par byas te phul ba: 'to the saṅgha ... a single alms-meal' ('ga' zhig = eka).",
+        "xuanzang": "若有能以一摶之食，起殷淨心奉施僧眾: 'one morsel of food to the saṅgha'.",
+        "paramartha": "或於大眾起恭敬心能施一食: 'one meal'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Parallel with ekāham and ekaharītakī in the same sentence: the minimum act in each case is 'one'. saṃghāyaka- is not a word; read saṃghāya (dative) + ekapiṇḍapātaḥ."
+      },
+      "ms_ref": [{"side": "3.67a", "line": 4}, {"side": "3.67a", "line": 5}],
+      "witnesses": {"MS": "saṃghāyaikapiṇḍapāto", "Tib": "dge 'dun la ... bsod snyoms 'ga' zhig", "T1558": "以一摶之食...奉施僧眾", "T1559": "於大眾...能施一食", "Yaś": "not commented"},
+      "rationale": "saṃghāyaka- is a non-word; the sense is 'one alms-meal (eka-piṇḍapāta) given to the saṅgha (saṃghāya)', parallel to ekāham and ekaharītakī. The MS reads saṃghāyaikapiṇḍapāto and the translations render 'one meal to the saṅgha'. If Pradhan printed ऐ correctly this would be a transcription slip instead."
+    },
+    {
+      "page": 188,
+      "pradhan": "vaivastryadaurbalye jighatsāpipāse ca",
+      "proposed": "vaivarṇyadaurbalye jighatsāpipāse ca",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.67a line 11: vyāpāda udrekaprāpto bhavati / vaivarṇyadaurbalye jighatsāpipāse; I read rṇya (repha over ṇya), not stra.",
+        "tib": "kha dog ngan pa dang / nyam chung ba dang / bkres pa dang skom par: kha dog ngan pa = 'bad colour' = vaivarṇya.",
+        "xuanzang": "謂瞋增盛身力羸劣，數加飢渴: only daurbalya rendered; vaivarṇya not separately rendered.",
+        "paramartha": "瞋恚於彼增長，至重黑瘦惡色，及身羸弱: 惡色 'bad colour' = vaivarṇya.",
+        "yasomitra": "y17801 tadā tayor daurbalyaṃ (gloss for the disease counterpart; does not quote the first member).",
+        "pradhan_fn": "none",
+        "other": "vaivarṇya (pallor, loss of colour) + daurbalya (weakness) is the natural pair for the counterpart of disease. vaivastrya 'lack of clothing' has no place here and is not supported by any witness."
+      },
+      "ms_ref": [{"side": "3.67a", "line": 11}],
+      "witnesses": {"MS": "vaivarṇyadaurbalye", "Tib": "kha dog ngan pa dang nyam chung ba", "T1558": "身力羸劣", "T1559": "黑瘦惡色，及身羸弱"},
+      "rationale": "The counterpart of disease in the other two continents is pallor and weakness, vaivarṇya-daurbalye. The MS reads vaivarṇya, Tibetan kha dog ngan pa and Paramārtha 惡色 confirm 'bad colour'; Pradhan's vaivastrya ('nakedness') fits neither context nor witnesses."
+    },
+    {
+      "page": 189,
+      "pradhan": "mā bhūdbījakaḥ sthūlānāṃ prādurbhāva iti",
+      "proposed": "mā bhūd abījakaḥ sthūlānāṃ prādurbhāva iti",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.67b line 3 (middle): kasmātta evamicchanti / mā bhū d(a) bījakaḥ / sthūlānāṃ: a full akṣara (da, shaped like ya in this hand) stands before bī, not a d+b ligature, i.e. bhūd abījakaḥ. The OCR 'dbī' is wrong here.",
+        "tib": "rags pa rnams rgyu med pa can du 'byung bar 'gyur na mi rung ngo snyam mo: 'lest the coarse arise as causeless (rgyu med pa can = abījaka)'.",
+        "xuanzang": "勿後麁事生無種子故: 'lest coarse things arise without seed'.",
+        "paramartha": "諸餘大物後更生時，勿彼生無種子: 'lest they arise without seed'.",
+        "yasomitra": "not commented directly; Tib. Vyākhyā on s6787 says dngos po rnams rgyu med pa can du 'byung ba (things would arise without cause).",
+        "pradhan_fn": "none",
+        "other": "The tīrthikas keep permanent atoms precisely so that the coarse world does not arise without a seed; the reply (nanu ... vāyur bījam uktam) shows a seed is provided anyway. With bījakaḥ the sentence says the opposite."
+      },
+      "ms_ref": [{"side": "3.67b", "line": 3}],
+      "witnesses": {"MS": "mā bhūd abījakaḥ", "Tib": "rgyu med pa can du 'byung bar 'gyur na mi rung", "T1558": "勿後麁事生無種子故", "T1559": "勿彼生無種子"},
+      "rationale": "The purpose clause must say 'lest the appearance of coarse things be seedless' (abījakaḥ); the following objection ('but the wind was said to be the seed') presupposes it. Pradhan's bhūdbījakaḥ (bhūt + bījakaḥ) reverses the sense; MS and all translations have the negative. Could be a Devanāgarī halanta slip in Pradhan or in the transcription."
+    },
+    {
+      "page": 189,
+      "pradhan": "citro hi guṇadharmo dravyaṃ tu naivam",
+      "proposed": "citro hi guṇadharmo dravyadharmas tu naivam",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.67b line 8: citro hi guṇadharmo dravyas tu naivam / samāna-: dravyas tu (masc. -s, no dharma).",
+        "tib": "yon tan gyi chos ni sna tshogs yin gyi rdzas kyi chos ni de lta ma yin te: 'the property of substance (rdzas kyi chos) is not so'.",
+        "xuanzang": "德法有殊，實法不爾: 實法 = dravya-dharma, parallel to 德法 = guṇa-dharma.",
+        "paramartha": "求那法種種不同，踏臘脾法不爾: 踏臘脾 (transcription of dravya) + 法.",
+        "yasomitra": "y17842 tad evaṃ guṇadharmo dravyadharmaṃ prati anudāharaṇaṃ: Yaś's gloss contrasts guṇadharma with dravyadharma.",
+        "pradhan_fn": "p.189 fn 2: MS. द्रव्यस्तु.",
+        "other": "The contrast is between the nature of qualities and the nature of substances; the MS's masculine dravyas tu (dravya is neuter) is best explained as a haplography of dravya(dharma)s tu. Pradhan normalised to dravyaṃ tu."
+      },
+      "ms_ref": [{"side": "3.67b", "line": 8}],
+      "witnesses": {"MS": "dravyastu", "Tib": "rdzas kyi chos ni", "T1558": "實法不爾", "T1559": "踏臘脾法不爾", "Yaś": "guṇadharmo dravyadharmaṃ prati anudāharaṇaṃ"},
+      "rationale": "Tibetan, both Chinese versions and Yaśomitra's gloss all set dravyadharma against guṇadharma, and the MS's ungrammatical dravyas tu looks like the remnant of dravyadharmas tu. Pradhan's dravyaṃ tu is a normalisation of the corrupt MS reading rather than the likely original."
+    },
+    {
+      "page": 189,
+      "pradhan": "ta eva hi te yathāsaṃniviṣṭāstāṃ tāṃ saṃjñāṃ labhante",
+      "proposed": "ta eva hi te tathāsaṃniviṣṭās tāṃ tāṃ saṃjñāṃ labhante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.68a line 2 (right half): ta eva hi te tathāsaṃniviṣṭās tāṃ tāṃ(?) saṃjñāṃ labhante / pipī-: tathā written with dha-like tha; clearly ta-, not ya-.",
+        "tib": "de dag dang de dag kho na de ltar gnas pa la de dang de'i ming thob ste: de ltar = tathā.",
+        "xuanzang": "即藤縷合，安布不同得枝衣名: not decisive.",
+        "paramartha": "是竹是縷，如此聚集故得別名: 如此 = tathā.",
+        "yasomitra": "y17843 pratīka: ta eva hi te tatheti vistaraḥ; y17844 vīraṇādaya eva hi te tathā tena prakāreṇa kaṭādirūpeṇa saṃniviṣṭāḥ; y17848 tathā saṃniviṣṭāḥ paṅktir iti saṃjñāṃ labhante.",
+        "pradhan_fn": "none",
+        "other": "Yaśomitra's pratīka quotes the word itself, and his comparison with the ant-row repeats tathā saṃniviṣṭāḥ."
+      },
+      "ms_ref": [{"side": "3.68a", "line": 2}],
+      "witnesses": {"MS": "tathāsaṃniviṣṭās", "Tib": "de ltar gnas pa la", "T1559": "如此聚集", "Yaś": "ta eva hi te tatheti vistaraḥ"},
+      "rationale": "The MS, Yaśomitra's pratīka (ta eva hi te tatheti) and the Tibetan de ltar all read tathā 'arranged in that way'. Pradhan's yathāsaṃniviṣṭāḥ has no witness and loosens the demonstrative correlation with tāṃ tāṃ saṃjñām."
+    },
+    {
+      "page": 189,
+      "pradhan": "cakṣuḥsparśanābhyāmavayavavijñānaṃ na syāt",
+      "proposed": "cakṣuḥsparśanābhyām avayavivijñānaṃ na syāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.68a line 7 (right half): cakṣuḥsparśanābhyām avayavivijñānaṃ na syāt / tasmā-: the extra vi is clearly written.",
+        "tib": "mig dang reg pa dag rim gyis yan lag rnams dang phrad na yang yan lag can ni shes par mi 'gyur ro: yan lag can = avayavin (the whole), not yan lag (part).",
+        "xuanzang": "則應眼身唯得諸分，不應說彼得有分衣: 有分 = avayavin.",
+        "paramartha": "不應說由眼由身證得為有分: 有分 = avayavin.",
+        "yasomitra": "y17891-17895 kramasaṃnikarṣe ceti vistaraḥ ... tadā paṭagrahaṇaṃ na syāt: the cloth (the whole) would not be grasped.",
+        "pradhan_fn": "none",
+        "other": "Argument: if the senses contact the parts only one after another, eye and touch would never cognise the whole (avayavin); next sentence concludes avayavivyavasāyād avayaveṣv eva tadbuddhiḥ. Cognition of the parts is exactly what would occur, so avayava- inverts the argument."
+      },
+      "ms_ref": [{"side": "3.68a", "line": 7}],
+      "witnesses": {"MS": "avayavivijñānaṃ", "Tib": "yan lag can ni shes par mi 'gyur", "T1558": "不應說彼得有分衣", "T1559": "不應說...證得為有分", "Yaś": "tadā paṭagrahaṇaṃ na syāt"},
+      "rationale": "The Vaiśeṣika whole (avayavin) is what eye and touch could not grasp under successive contact; the parts are precisely what they do grasp. MS, Tibetan (yan lag can), both Chinese versions (有分) and Yaśomitra's paraphrase (paṭagrahaṇaṃ na syāt) all require avayavi-; Pradhan's avayava- turns the argument upside down."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 187, "base": "durbhikṣeṇa ca nirgamaḥ / ... daśāyuṣaḥ //68//", "probably": "kārikā number //98// (and //99// after yathākramam, base has //66//): OCR of Devanāgarī ९ as ६"},
+    {"page": 188, "base": "ya. idānīṃ samavāyaḥ", "probably": "ya idānīṃ samavāyaḥ"},
+    {"page": 188, "base": "jighatsā daurbalyaparītāḥ", "probably": "jighatsādaurbalyaparītāḥ"},
+    {"page": 188, "base": "bījāvyavasthāpayanti", "probably": "bījānyavasthāpayanti (MS 3.66b line 10 bījāny avasthāpayanti; न्य/व्य OCR confusion; if Pradhan printed it, it is a misprint)"},
+    {"page": 188, "base": "gṛheṣvāmirṣaṃ", "probably": "gṛheṣvāmiṣaṃ (MS 3.67a line 3 āmiṣaṃ, no repha; Tib zas; if Pradhan printed āmirṣaṃ, it is a misprint)"},
+    {"page": 188, "base": "satkṛtyānupradatto bhavati' sa", "probably": "satkṛtyānupradatto bhavati sa"},
+    {"page": 189, "base": "saṃvarttannyyaḥ punastisro", "probably": "saṃvartanyaḥ punas tisro"},
+    {"page": 189, "base": "paṭasyādarśanaṃ citra darśanaṃ vā", "probably": "paṭasyādarśanaṃ citradarśanaṃ vā"}
+  ],
+  "notes": "MS sides 3.65b-3.68a are legible (Sāṅkṛtyāyana k3 plates); the OCR line split on 3.67b around the string hole (OCR lines 4-5) duplicates one physical row, so it is not a MS dittography. Considered and not proposed: (1) Yaśomitra y17778 has a pratīka 'amātṛjñā apitṛjñā iti vistaraḥ' after mithyādharmaparītāḥ (p.188, Pradhan fn 1), implying his bhāṣya had a longer list there; the MS (3.66b line 2) goes straight on to teṣāṃ vyāpāda and the Tibetan for this segment is not in the dossier, so it is left for the editor to check against the Tibetan. (2) kathaṃ gamyeta (p.189): MS 3.68a line 3 and Yaś y17850 have kathaṃ gamyate, the usual idiom; not proposed as the optative is not wrong. (3) tāpaprakāśabhede vā (p.189): Yaś pratīka reads ca (fn 8), but the MS (3.68a line 10, end) clearly has vā; kept. (4) dhānyasthānavivarebhyaś ca: MS omits sthāna but Tib 'bru'i gnas kyi gseb supports Pradhan. (5) Pradhan's devā (MS devo, fn 3) kept because the verb is plural. (6) A daṇḍa could stand after mṛgaṃ dṛṣṭvā (p.188, Tib takes the simile with the preceding clause) but Xuanzang connects it with the following; not proposed. Pradhan's brackets around yaduktam ... saṃvartanyaḥ (p.188) are supported by the MS (3.67a lines 11-12), which has the passage."
+}

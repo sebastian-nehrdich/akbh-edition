@@ -1,0 +1,205 @@
+{
+  "chunk": "p223-225",
+  "proposals": [
+    {
+      "page": 223,
+      "pradhan": "bhagavatoktam “bhikṣurbhavatyaśramaṇo'śākyaputrīyo",
+      "proposed": "bhagavatoktam “abhikṣurbhavatyaśramaṇo'śākyaputrīyo",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.27b: line 6 ends 'yattarhi bhagavatoktam a-/bhi-' (OCR 'kāvatoku ma bhū'), line 7 begins '-kṣurbhavatyaśramaṇo...'; the MS has the negative a-.",
+        "tib": "dge slong ma yin dge sbyong ma yin shAkya'i bu ma yin: 'not a bhikṣu, not a śramaṇa, not a son of the Śākya', so abhikṣur.",
+        "xuanzang": "不名苾芻、不名沙門非釋迦子: negative.",
+        "paramartha": "此人非比丘、非沙門、非釋子: negative.",
+        "yasomitra": "y20341 'yat bhagavatoktam abhikṣur bhavaty aśramaṇa iti'; y20348 'abhikṣur bhavaty aśramaṇa iti vacanāt'.",
+        "pradhan_fn": "none",
+        "other": "The point of the objection is that the Buddha calls the pārājika 'not a monk'. Without a- the citation says the opposite of what the argument needs, and it would not match the series aśramaṇo 'śākyaputrīyo."
+      },
+      "ms_ref": [{"side": "4.27b", "line": 6}, {"side": "4.27b", "line": 7}],
+      "witnesses": {"MS": "bhagavatoktam abhi|kṣur bhavaty", "Tib": "dge slong ma yin", "T1558": "不名苾芻", "T1559": "非比丘", "Yaś": "abhikṣur bhavaty aśramaṇa iti"},
+      "rationale": "The sūtra citation needs the negative: 'he becomes a non-bhikṣu, a non-śramaṇa, not a son of the Śākya'. The MS, all three translations and Yaśomitra's pratīka have abhikṣur. Pradhan's text (or its 'quotation' opening) has lost the a-."
+    },
+    {
+      "page": 223,
+      "pradhan": "katamasya bhavati śrāmaṇyaṃ dhvastaṃ",
+      "proposed": "hatamasya bhavati śrāmaṇyaṃ dhvastaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.27b line 7: after 'bhikṣubhāvāt /' the MS reads 'hatamasya bhavati śrā(ma)ṇya'; the first akṣara is ha, not ka (OCR also 'hatamasya').",
+        "tib": "de'i dge sbyong gi tshul zhig par 'gyur / nyams pa dang / bcom pa dang / ltung ba dang / pham par 'gyur: bcom pa = hata, de'i = asya. No interrogative.",
+        "xuanzang": "破苾芻體、害沙門性，壞滅墮落: 害 renders hata.",
+        "paramartha": "從比丘護沙門義斷墮滅退: list of participles, no interrogative.",
+        "yasomitra": "y20327 quotes only 'yat tarhi bhagavatoktam iti vistareṇa yāvat parājitam iti' and supplies 'tat katham' as adhyāhāra (y20328): the question is not in the sūtra text.",
+        "pradhan_fn": "none relevant",
+        "other": "katamasya ('of which one?') makes no sense inside the quotation; the clause is a series of participles predicated of śrāmaṇyam (hataṃ dhvastaṃ patitaṃ parājitam)."
+      },
+      "ms_ref": [{"side": "4.27b", "line": 7}],
+      "witnesses": {"MS": "hatamasya bhavati śrāṇya[ṃ]", "Tib": "de'i ... bcom pa", "T1558": "害沙門性", "Yaś": "not quoted (vistareṇa yāvat parājitam)"},
+      "rationale": "The MS reads hatam asya; 'katamasya' is a misreading of ha as ka that turns the sūtra statement into a meaningless question. Tibetan bcom pa and Xuanzang 害 confirm hata as the first member of the series hataṃ ... dhvastaṃ patitaṃ parājitam."
+    },
+    {
+      "page": 223,
+      "pradhan": "na maulīmadhyāpattimāpannasyāsti",
+      "proposed": "na maulīmapyāpattimāpannasyāsti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.27b line 4: 'na maulīm adhyāpattim āpannasyāsti' (the MS itself has dhyā; Pradhan follows it).",
+        "tib": "rtsa ba'i ltung ba byung ba la yang sdom pa gtong ba med do: 'la yang' = api ('even when a root offence has occurred').",
+        "xuanzang": "犯根本罪時，不捨出家戒: no particle.",
+        "paramartha": "若人犯根本罪，不捨比丘戒: no particle.",
+        "yasomitra": "y20321 pratīka 'na maulīm apy āpattim āpannasyeti', glossed y20322 'patanīyām apy āpattim āpannasyety arthaḥ'.",
+        "pradhan_fn": "fn 2: 'Y. adhyāpattim' (Pradhan's report, but the Vyākhyā as given reads apy āpattim).",
+        "other": "The next sentence 'naiva cānyām apy āpattim āpannasyāsti śīlacchedaḥ' has the same construction with api. 'adhyāpattim āpanna' is not an idiom; āpattim āpadyate is."
+      },
+      "ms_ref": [{"side": "4.27b", "line": 4}],
+      "witnesses": {"MS": "maulīm adhyāpattim āpannasyāsti", "Tib": "rtsa ba'i ltung ba byung ba la yang", "T1558": "犯根本罪時", "T1559": "若人犯根本罪", "Yaś": "na maulīm apy āpattim āpannasyeti"},
+      "rationale": "The Kāśmīra thesis is concessive: 'even when one has incurred a root offence the bhikṣu-saṃvara is not lost', parallel to 'naiva cānyām apy āpattim'. Yaśomitra's pratīka and gloss and the Tibetan 'yang' read api; the MS dhyā is an easy misreading of pyā."
+    },
+    {
+      "page": 223,
+      "pradhan": "mastakācchinno'bhavyo'ṅkuritatvāya",
+      "proposed": "mastakācchinno'bhavyo haritatvāya",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.28a line 3 ends '...tālo mastakācchinno 'bhavyo ha-', line 4 begins '-ritatvāya abhavyo virūḍhiṃ vṛddhiṃ': MS haritatvāya.",
+        "tib": "shing ta la'i mgo bcad na sngon por 'gyur du mi btub: 'cannot become green' = haritatvāya.",
+        "xuanzang": "必不復能生長廣大: paraphrase, no help for this word.",
+        "paramartha": "更不生荑 ('no longer puts out shoots'): free rendering, could reflect either word.",
+        "yasomitra": "not commented (y20349-50 only 'mastakacchinnatālopamāṃ').",
+        "pradhan_fn": "none at this word",
+        "other": "aṅkuritatva is not attested in the MS; haritatva ('becoming green again') is the reading of the MS and of the Tibetan."
+      },
+      "ms_ref": [{"side": "4.28a", "line": 3}, {"side": "4.28a", "line": 4}],
+      "witnesses": {"MS": "'bhavyo ha|ritatvāya", "Tib": "sngon por 'gyur du mi btub", "T1559": "更不生荑"},
+      "rationale": "Pradhan prints 'ṅkuritatvāya, which the MS does not have: the MS clearly reads haritatvāya, and the Tibetan sngon por 'gyur ba ('becoming green') translates exactly that. The palm whose crown is cut cannot become green again; the text should follow the MS."
+    },
+    {
+      "page": 224,
+      "pradhan": "dagdhakāṣṭhaśuṣkahṛdaśukanāśāpūtibījālātacakramṛtasattvavat",
+      "proposed": "dagdhakāṣṭhaśuṣkahradaśukanāsāpūtibījālātacakramṛtasattvavat",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.28b line 2: '...kāṣṭhaśuṣkahradaśukanāśāpūtibījālātacakramṛtasattvavat'; the MS has hrada and writes nāśā with ś.",
+        "tib": "mtshe'u skams pa ('dried-up pond') = śuṣkahrada; ne tso'i mchu ('parrot's beak') = śukanāsā.",
+        "xuanzang": "涸池 (dried pond), 假鸚鵡𭪿 (artificial parrot's beak).",
+        "paramartha": "枯池, 鸚鵡嘴.",
+        "yasomitra": "y20378 'hradaś ca śuṣko 'pi hrada ity ucyate'; y20379-80 'śukanāsā gṛhādiṣu rūpakārakṛtā. śukanāsākṛtitvāc chukanāsety ucyate'.",
+        "pradhan_fn": "fn 3: 'Y. śukanāsā' (so Pradhan printed nāśā deliberately, after the MS).",
+        "other": "hṛda is not a word (hṛd 'heart'); nāśā (for nāsā 'nose') is the MS's s/ś spelling, but in a printed text it yields the wrong lexeme nāśa 'destruction'."
+      },
+      "ms_ref": [{"side": "4.28b", "line": 2}],
+      "witnesses": {"MS": "śuṣkahradaśukanāśā", "Tib": "mtshe'u skams pa, ne tso'i mchu", "T1558": "涸池, 鸚鵡𭪿", "T1559": "枯池, 鸚鵡嘴", "Yaś": "hradaś ca śuṣko; śukanāsā"},
+      "rationale": "The list of things that keep only the form is 'a burnt log, a dried-up lake, an (ornamental) parrot's beak, a rotten seed...'. hrada and śukanāsā are guaranteed by Yaśomitra's glosses and all translations. hṛda is a misprint (the MS has hrada), and nāśā is the MS spelling of nāsā that Pradhan kept against Y."
+    },
+    {
+      "page": 224,
+      "pradhan": "kaścāyamanartha nibandho",
+      "proposed": "kaścāyamanarthanirbandho",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.28b line 7 ends 'kaścāyam anartha nir-', line 8 begins '-(b)ndho yadyasau tathābhūto 'pi': MS nirbandho (OCR 'anarthe nirvyandho').",
+        "tib": "don med pa 'di la ci zhig 'bad de: 'why strive / insist on this pointless matter?' = nirbandha (insistence).",
+        "xuanzang": "於此無義，苦救何為: 'why defend this so obstinately' = nirbandha.",
+        "paramartha": "於此毀損，功用何益: 'what use is this effort'.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "nirbandha 'insistence, obstinacy' is the standard word in such rebukes (cf. Yaś y11184 'atrācāryo na nirbaṃdhaṃ karoti'); nibandha 'binding, composition' gives no sense."
+      },
+      "ms_ref": [{"side": "4.28b", "line": 7}, {"side": "4.28b", "line": 8}],
+      "witnesses": {"MS": "anartha nir|bandho", "Tib": "don med pa 'di la ci zhig 'bad", "T1558": "於此無義，苦救何為", "T1559": "功用何益"},
+      "rationale": "Vasubandhu asks 'what is this pointless insistence?' The MS has nirbandho, and the Tibetan and Xuanzang render striving or obstinate defence; Pradhan's nibandho has lost the r and makes no sense."
+    },
+    {
+      "page": 224,
+      "pradhan": "bhūmisaṃcārādūrdhvaṃ cāvaśyaṃ parihāṇito",
+      "proposed": "bhūmisaṃcārādūrdhvamadho vā parihāṇito",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.28b line 11: 'bhūmisaṃcārād ūrdhvaṃ cāvaśya parihāṇito vā'; the MS supports Pradhan (it is the source of the corruption).",
+        "tib": "D4090: gong ma 'og tu skye ba ste sa 'phos pa las sam; second version: steng ngam 'og tu skye ba las te sa 'phos pa las: 'birth above or below', with nothing for avaśyam.",
+        "xuanzang": "謂從下地生上地時，或上地沒來生下地: both directions.",
+        "paramartha": "或由受上地生度餘地: only upward mentioned, no 'necessarily'.",
+        "yasomitra": "y20420-21 'ūrdhvam upapadyamāno 'dharaṃ parityajati. adhaś copapadyamāna uparibhūmikam': both directions.",
+        "pradhan_fn": "fn 8: 'MS. cātraśya. D. vā 'dho vā in place of cāvaśyaṃ'.",
+        "other": "Birth in a lower stage also gives up the dhyāna-good of the upper stage; 'ūrdhvaṃ cāvaśyam' ('and necessarily upward') limits the rule to upward birth, which the commentary and translations contradict."
+      },
+      "ms_ref": [{"side": "4.28b", "line": 11}],
+      "witnesses": {"MS": "ūrdhvaṃ cāvaśya", "Tib": "gong ma 'og tu skye ba", "T1558": "從下地生上地 ... 或上地沒來生下地", "T1559": "受上地生", "Yaś": "ūrdhvam upapadyamāno ... adhaś copapadyamāna"},
+      "rationale": "Loss of the dhyāna-good by change of stage happens both by rising and by falling, as the Tibetan, Xuanzang and Yaśomitra all say. 'cāvaśyaṃ' (MS cāvaśya) looks like a corruption of 'adho vā' or 'adhaś ca'. The exact wording of the fix is uncertain."
+    },
+    {
+      "page": 224,
+      "pradhan": "samāpatternikāyasabhāgatvācca kiṃcit",
+      "proposed": "samāpatternikāyasabhāgatyāgācca kiṃcit",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.28b line 11: 'samāpatte nikāyasabhāgatyāgād[u] kiṃcit': MS tyāgād.",
+        "tib": "ris mthun pa btang ba las kyang cung zad gtong bar 'gyur ro: 'by giving up the nikāyasabhāga some is also given up'.",
+        "xuanzang": "捨眾同分亦捨少分殊勝善根.",
+        "paramartha": "或由捨聚同分.",
+        "yasomitra": "y20423 pratīka 'nikāyasabhāgatyāgāc ca kiṃcid iti'; y20425 'nikāyasabhāgatyāgena tyajyate'.",
+        "pradhan_fn": "none",
+        "other": "'nikāyasabhāgatvāt' ('because of being a nikāyasabhāga') gives no cause of abandonment; the argument requires 'by giving up the nikāyasabhāga' (death and rebirth in the same stage)."
+      },
+      "ms_ref": [{"side": "4.28b", "line": 11}],
+      "witnesses": {"MS": "nikāyasabhāgatyāgād", "Tib": "ris mthun pa btang ba las", "T1558": "捨眾同分", "T1559": "捨聚同分", "Yaś": "nikāyasabhāgatyāgāc ca kiṃcid iti"},
+      "rationale": "Some dhyāna-good (the nirvedhabhāgīyas) is lost by abandoning the nikāyasabhāga, i.e. at death even without change of stage. The MS, all translations and Yaśomitra's pratīka read tyāgāt; Pradhan's sabhāgatvāt is a misreading."
+    },
+    {
+      "page": 225,
+      "pradhan": "śastrajālatyāge'pyakaraṇāśayataḥ / saṃvaramantareṇāsaṃvaracchedo nāsti",
+      "proposed": "śastrajālatyāge'pyakaraṇāśayataḥ saṃvaramantareṇāsaṃvaracchedo nāsti",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.29a line 6: '...śastrajālatyāge 'py akaraṇāśayataḥ / saṃvaram antareṇā-': the MS has a daṇḍa here too (scribal daṇḍa, not decisive).",
+        "tib": "mtshon dang rgya mi bya ba'i bsam pa thag pa nas bor du zin kyang sdom pa med par sdom pa ma yin pa 'chad pa med de: one sentence, concessive 'kyang'.",
+        "xuanzang": "雖或有時起不作思捨刀網等，若不受得諸善律儀，諸不律儀無容棄捨: one sentence.",
+        "paramartha": "若人捨杖網等，由不欲作意故，雖捨離緣起，若不受對治護，不護無斷義: one sentence.",
+        "yasomitra": "y20446 'etat karma na kariṣyāmīty āśayato 'pi śastrajālatyāge vinā saṃvaragrahaṇenāsaṃvaracchedo na bhavati': one sentence.",
+        "pradhan_fn": "none",
+        "other": "'śastrajālatyāge 'py akaraṇāśayataḥ' has no verb and is a concessive clause ('even when one gives up knife and net with the intention not to act') to the main clause."
+      },
+      "ms_ref": [{"side": "4.29a", "line": 6}],
+      "witnesses": {"MS": "akaraṇāśayataḥ / saṃvaram", "Tib": "bor du zin kyang sdom pa med par ... 'chad pa med", "T1558": "雖或有時起不作思捨刀網等，若不受得...無容棄捨", "Yaś": "āśayato 'pi śastrajālatyāge vinā saṃvaragrahaṇenāsaṃvaracchedo na bhavati"},
+      "rationale": "Pradhan's daṇḍa leaves the concessive locative clause standing alone as a fragment. All translations and Yaśomitra's paraphrase take it as one sentence: even if one gives up the tools with the intention of not acting, the asaṃvara is not cut without taking a saṃvara."
+    },
+    {
+      "page": 225,
+      "pradhan": "pradīpta ivāyaḥpiṇḍaḥ punaḥ śyāmatāṃ nāprayujyamāno gacchatītyapare",
+      "proposed": "pradīpta ivāyaḥpiṇḍaḥ punaḥ śyāmatām / nāprayujyamāno gacchatītyapare",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.29a line 9: '...pradīpta ivāyaḥpiṇḍaḥ punaḥ śyāmatā // nāprayujyamāno gacchatīty apare': the MS has a double daṇḍa after śyāmatā.",
+        "tib": "kha cig na re gtan du gtong ba'i bsam pa med pa'i phyir sdom pa ma yin par 'gyur te / lcags kyi thu lum 'bar ba yang sngon por 'gyur ba bzhin no zhes zer ro / gzhan dag na re ... sbyor ba mi byed na mi 'gyur ro zhes zer ro: the iron-ball simile ends the first opinion; 'not without effort' begins the second.",
+        "xuanzang": "得不律儀，惡阿世耶非永捨故，如停熱鐵赤滅青生。 有餘師言：若不更作，無緣令彼得不律儀: same division.",
+        "paramartha": "還入不護，以捨意不定故，譬如赤鐵更還青色: simile belongs to the first view.",
+        "yasomitra": "not commented on the division (y20451 tallābhasyeti).",
+        "pradhan_fn": "none",
+        "other": "Pradhan's run-on makes the simile ('as a heated iron ball turns dark again') part of the apare's denial, which reverses its sense: the simile illustrates the return to asaṃvara."
+      },
+      "ms_ref": [{"side": "4.29a", "line": 9}],
+      "witnesses": {"MS": "punaḥ śyāmatā // nāprayujyamāno", "Tib": "sngon por 'gyur ba bzhin no zhes zer ro / gzhan dag na re", "T1558": "如停熱鐵赤滅青生。 有餘師言", "T1559": "譬如赤鐵更還青色"},
+      "rationale": "The simile of the glowing iron ball that turns dark again illustrates the first opinion (eke: the man falls back into asaṃvara). The second opinion (apare) begins with 'nāprayujyamāno gacchati'. The MS daṇḍa and all translations put the boundary after śyāmatām; Pradhan's punctuation hands the simile to the wrong party."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 223, "base": "saddharmasyāntardhānāditya 1 pare", "probably": "saddharmasyāntardhānādityapare (footnote digit 1 inside the word)"},
+    {"page": 223, "base": "vina ye nirdeśaḥ +", "probably": "vinaye nirdeśaḥ"},
+    {"page": 223, "base": "atra śāstreva datto'nuyoga", "probably": "atra śāstraiva datto'nuyoga (fn 8 'MS. śāstreva' implies Pradhan printed something else; if Pradhan really printed śāstreva it must be emended to śāstraiva: Yaś y20350 'śāstraiva datto 'nuyoga', Tib ston pa de nyid kyis; MS 4.28a l.3 has śāstreva)"},
+    {"page": 224, "base": "ākṛtimātrāvaśeṣatvācchamaṇa", "probably": "ākṛtimātrāvaśeṣatvācchramaṇa"},
+    {"page": 225, "base": "tenāsaṃvaḥ śchyate", "probably": "tenāsaṃvaraśchidyate"},
+    {"page": 225, "base": "ye-na hyasau", "probably": "yena hyasau"},
+    {"page": 225, "base": "11yadi samādānaṃ", "probably": "yadi samādānaṃ (footnote digits)"}
+  ],
+  "notes": "All four MS sides (4.27b, 4.28a, 4.28b, 4.29a; 4.29b for the end of p. 225) are legible. Places checked on the images: 4.27b l.4, 6, 7; 4.28a l.3-4; 4.28b l.2, 7-8, 11; 4.29a l.6, 9. The Tibetan alignment is good here, and Paramārtha is a sentence off in places (s8011-8013). Not proposed: Y.'s sakala (for kṛtsna), cānyāpattim, ekapārṣṇi (omitting pāda), mārgadaiśiko and kiṃ na punaḥ are merely different. Yaśomitra's 'madhyama iti ca paṭhitavyam' (k. 41) is a suggestion of his, not a variant. MS parityajyate (twice, 4.29a l.1) for Pradhan's parityakṣyate in s8034-35: future is odd beside parityajyate elsewhere but the Tibetan 'gtong bar 'gyur' could render either, so not proposed. The 'viruḍhiṃ' of the base is presumably virūḍhiṃ (MS virūḍhiṃ), orthographic."
+}

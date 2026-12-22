@@ -1,0 +1,134 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  309,
+  322
+ ],
+ "pages_read": [
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  304,
+  305,
+  306,
+  307,
+  308
+ ],
+ "notes_seen": 29,
+ "items": [
+  {
+   "jp_page": 311,
+   "printed_page": "三〇三",
+   "note": "text",
+   "quote": "初靜慮地に屬する〔意近行〕は十を成就す。〔即ち〕香と味とを所緣とするものを除きて〔餘の〕、染汚の四の喜近行と、未至地に屬する六の捨近行とを成就す。第二と第三と第四との靜慮と無色とに屬するもの(ārūpya-ja)を〔成就すること〕は前の如し。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 149,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "dvitīyadhyānabhūmikairaṣṭābhiḥ /4 tṛtīyacaturthadhyānā",
+   "new": "dvitīyatṛtīyacaturthadhyānā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Reading adopted silently in the translation (made from the Tibetan): after the first-dhyāna clause there is no separate clause 'dvitīyadhyānabhūmikair aṣṭābhiḥ'; the second dhyāna is included in 'as before' together with third, fourth and ārūpya. Agrees with Yaśomitra (Pradhan fn 4: 'Y. omits dhyānabhūmikair aṣṭābhiḥ and reads dvitīyatṛtīya...'); Yaśomitra's explanation translated on p.314 confirms. No note discusses it. Audit: narrowed to the deletion only (the -ja ending is the separate next item, so the two do not overlap). Our transcription 'tṛtīyacaturthadhyānā rūpyabhūmikaiḥ' is defective: Pradhan's print reads tṛtīyacaturthadhyānānvārūpyabhūmikaiḥ.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 311,
+   "printed_page": "三〇三",
+   "note": "text",
+   "quote": "第二と第三と第四との靜慮と無色とに屬するもの(ārūpya-ja)を〔成就すること〕は前の如し。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 149,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "rūpyabhūmikaiḥ pūrvavat",
+   "new": "rūpyajaiḥ pūrvavat",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation (ārūpya-ja); matches Yaśomitra's lemma (Pradhan fn 5: 'Y. ...rūpyajaiḥ'). The book predates Pradhan and takes its Sanskrit from the Vyākhyā. Audit: kept as separate item from the deletion above.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 312,
+   "printed_page": "三〇四",
+   "note": "text",
+   "quote": "念を具し正知にして捨に住す (upekṣako bhavati)、といふより、意によりて諸法を識り已りて、といふに至るまで、同様に説かれたるが如し。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 150,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "upekṣako viharati",
+   "new": "upekṣako bhavati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation; matches Yaśomitra's lemma (Pradhan fn 7: 'Y. bhavati'). Sūtra quotation; no note discusses it.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 312,
+   "printed_page": "三〇四",
+   "note": "text",
+   "quote": "復た同じそれら善等は、耽嗜に依止せる（gardhāśrita）と出離に依止せる（naiṣkramyāśrita）との差別によりて、師句（śāstṛ-pada）は三十六となる。…その中、耽嗜に依止せるものは諸の染汚のものなり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 150,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "tatra gardhāśritāḥ kliṣṭā",
+   "new": "tatra gardhāśritāḥ kliṣṭā",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Sanskrit form in parentheses in the bhāṣya translation (image: gardhāśrita; the OCR's 'gṛdhāśrita' is wrong). Pradhan's print (Devanagari OCR) reads गेर्धनैष्क्रम्या... (l.8) and गेहाश्रिताः (l.9); our transcription already has gardha- in both places. Note 21 (p.321), on Yaśomitra's text, also corrects bhava- to gardha- and remarks that Poussin's edition spells gredha. Recorded because it differs from Pradhan's print; already in our text.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 312,
+   "printed_page": "三〇四",
+   "note": "text",
+   "quote": "かくの如くんば、「受（vedanā）」といへるこの有支（bhavāṅga）の差別は多くあり、と知るべし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 150,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "evametadvedanākhyaṃ bhavāṅgam",
+   "new": "evametadvedanākhyaṃ bhavāṅgam",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation reads 'this bhavāṅga called vedanā' (vedanākhyam). The Devanagari OCR of Pradhan's print at l.9 has एवमेतद्भेदात्सर्वं भवाङ्गम्, while our transcription already reads evametadvedanākhyaṃ bhavāṅgam. Check the printed page; if the print really has bhedāt sarvaṃ, the book supports our corrected reading.",
+   "audit": "added"
+  }
+ ],
+ "audit_notes": "Notes on p.310 (1)-(6) belong to section 第四項: (1) tatra in bhāṣya (Pradhan 148 has tatra tayor abhāvāt: agrees, no item); (2) kāmāvacarāṇāṃ>kāmāvacarā, (3) rasāv ālambanau>ras'ālambanau, (5) ārūpyā vs ārūpyam: all in Yaśomitra's commentary (markers on pp.307-308), not AKBh. Notes (1)-(21) on pp.318-321: (1)-(5) are on the bhāṣya but interpretive or report Tib edition variants (Peking vs Derge for pratihanyate, Tib 'shes zer ro') with no difference from Pradhan; (6)-(21) are all in Yaśomitra's commentary (citta, viśiṣṭaiḥ>akliṣṭaiḥ, dharma, apratisaṃkhyāya...akuśalatvaṃ, saumanasya/daurmanasya/upekṣā in Anamitavarman's sūtra quote, bhava>gardha): Vyākhyā corrections, not recorded. Notes on p.322 are kārikā references only."
+}

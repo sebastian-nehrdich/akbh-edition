@@ -1,0 +1,200 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  351,
+  364
+ ],
+ "pages_read": [
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364
+ ],
+ "notes_seen": 28,
+ "items": [
+  {
+   "jp_page": 353,
+   "printed_page": "三四五",
+   "note": "25",
+   "quote": "梵文は「如何なる (kaścit)」と「總べて (sarvaḥ)」との二語を缺く。前者は西藏譯に據つて補つたもの〔プーサン氏も同じ〕、後者は西藏譯並びにプーサン氏校訂本に據つて補つたものである。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 154,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "yaḥ kaścit kavaḍīkāraḥ",
+   "new": "yaḥ kaścit kavaḍīkāraḥ",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "other: La Vallée Poussin's edition"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the translation of Yaśomitra's Vyākhyā (p.337 of the book), on his lemma quoting the bhāṣya 'yaḥ kaścit kavaḍīkāraḥ sarvaḥ sa āhāraḥ'. The '梵文' here is the Vyākhyā text, which lacks kaścit and sarvaḥ (Pradhan fn 5: 'Y. omits kaścit'). Pradhan's AKBh already reads both words, so this agrees with our text; recorded only because the lemma quotes the bhāṣya. Notes 17-24 and 26-32 on these pages concern Yaśomitra's own wording and are not recorded."
+  },
+  {
+   "jp_page": 364,
+   "printed_page": "三五六",
+   "note": "3",
+   "quote": "眞諦譯には「心斷因不有故」とあつて、西藏譯と全く一致するが、玄奘譯ではこれが「以無因故」となつてゐる爲に、光記は「無心の位においては潤生の煩惱の因なきを以つての故に」と解してゐるが、誤りである。ここの意味は、「受生の分位においては心の斷ずる因がないから、二無心定に入つたままで受生することは有り得ない、」といふことである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 156,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "cittacchedahetvabhāvād",
+   "new": "cittacchedahetvabhāvād",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation (p.347): 心の斷ずる (cheda) 因なきが故に = citta-cheda-hetv-abhāvāt, defended in the note from Tib and Paramārtha against Xuanzang/Puguang. Pradhan's print (per the Devanagari OCR) reads °hetubhāvād; our transcription already has hetvabhāvād."
+  },
+  {
+   "jp_page": 355,
+   "printed_page": "三四七",
+   "note": "text",
+   "quote": "また受生 (upapatti) においても、心の斷ずる (cheda) 因なきが故に、及び煩惱なくしては受生せざるが故に、無心なることは理に應ぜず。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 156,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "cittacchedahetvabhāvāddinā ca",
+   "new": "cittacchedahetvabhāvād vinā ca",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Implicit only: 煩惱なくしては = vinā ca kleśena. Pradhan prints 'dinā', an obvious misprint for vinā; no note in the book."
+  },
+  {
+   "jp_page": 355,
+   "printed_page": "三四七",
+   "note": "text",
+   "quote": "無心なることは理に應ぜず。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 156,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "kleśenānupapatterayuktam",
+   "new": "kleśenānupapatter ayuktam",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Implicit only: 理に應ぜず = ayuktam acittakatvam. Pradhan's print (Devanagari OCR) reads °ttair yuktam; our transcription already has ayuktam."
+  },
+  {
+   "jp_page": 355,
+   "printed_page": "三四七",
+   "note": "text",
+   "quote": "蓋し、餘の二受は明利にして、明利なる識によりて死と生とあることは相應はしからざればなり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 156,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "na ca paṭuvijñāne",
+   "new": "na ca paṭuvijñāne",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Implicit only: 明利なる識 = paṭuvijñāne. Pradhan's print reads pañcavijñāne; our transcription already has paṭuvijñāne."
+  },
+  {
+   "jp_page": 356,
+   "printed_page": "三四八",
+   "note": "text",
+   "quote": "頓死 (sakṛccyuti) のときは意とともに身根が忽ちにして滅すべし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 156,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "sakṛnmaraṇe samanaskaṃ",
+   "new": "sakṛccyutau samanaskaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the translation (made from Tib): sakṛccyuti, parallel to krama-cyuti of the kārikā, against Pradhan's sakṛnmaraṇe. May be a reconstruction from Tib 'chi 'pho rather than a reading; no note."
+  },
+  {
+   "jp_page": 357,
+   "printed_page": "三四九",
+   "note": "text",
+   "quote": "それら〔末摩〕はまた、水と火と風との諸界の隨一が甚だしく違亂せるものとなりて、鋭利なる刀によりて切られたると等しきとき",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 157,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "anyatamenātiprāyaṃ gatena",
+   "new": "anyatamenātiprakopaṃ gatena",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Implicit only: 甚だしく違亂せる (excessively disturbed) implies atiprakopaṃ gatena (Tib 'khrugs) rather than Pradhan's atiprāyaṃ (MS prayaṃ). No note; the new reading is my reconstruction of what the translation presupposes."
+  },
+  {
+   "jp_page": 357,
+   "printed_page": "三四九",
+   "note": "text",
+   "quote": "即ち、諸の衣服と諸の嚴具とより不可意の聲が生ずるに至る",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 157,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "ābharaṇānāṃ ca manojñaḥ śabdo",
+   "new": "ābharaṇānāṃ cāmanojñaḥ śabdo",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Implicit only: the translation (from Tib) has 不可意の聲 = amanojñaḥ śabdaḥ (an unpleasant sound, a sign of decline), against Pradhan's manojñaḥ. No note."
+  },
+  {
+   "jp_page": 357,
+   "printed_page": "三四九",
+   "note": "text",
+   "quote": "動く本性を有するにもかかはらず心 (mati) が一境に住するに至る",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 157,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "viṣaye buddhiravatiṣṭhate",
+   "new": "viṣaye matiravatiṣṭhate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses (mati, probably reconstructed from Tib blo) against Pradhan's buddhiḥ. Likely not a deliberate textual claim."
+  }
+ ]
+}

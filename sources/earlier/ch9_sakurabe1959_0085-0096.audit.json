@@ -1,0 +1,105 @@
+{
+ "tag": "ch9_sakurabe1959",
+ "pages": [
+  85,
+  96
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 86,
+   "printed_page": "一〇五",
+   "note": "3",
+   "quote": "③ 兩漢譯は、身・身業についてのみ言い、語・語業の文字は無い。しかしそれは省略されたものと見るべきであつて具さには身・語の兩方ともに擧ぐべきであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 476,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "tatra kāyakarmaṇi tāvat kāyasya cittaparatantrā",
+   "new": "tatra kāyavākkarmaṇi tāvat kāyavācoś cittaparatantrā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Sakurabe translates from the Tibetan (身と語とは、身と語との業において) and says both Chinese versions name only body/bodily action, which he takes as an abbreviation; Pradhan (published later) agrees with the Chinese. The exact Sanskrit wording of the supplement is our reconstruction. Audit: checked on image p.86 (notes for p.105 are printed on p.106); old spans Pradhan 476 lines 20-21.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 86,
+   "printed_page": "一〇五",
+   "note": "5",
+   "quote": "⑤ 明瞭義の梵文では「語」が缺けているが、正しくない。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 476,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "cittasyāpi kāye svakāraṇaparatantrā",
+   "new": "cittasyāpi kāyavāci svakāraṇaparatantrā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Note is on 心も亦、身〔と語と〕において. Sakurabe says the Sanskrit of Yaśomitra's Vyākhyā lacks 'speech' and that this is wrong; Pradhan's bhāṣya also reads only kāye here. Formally a remark on the Vyākhyā lemma, hence uncertain. Exact form of the supplement (kāyavāci / kāye vāci ca) is ours. Audit: jp_page set to 86 where the note is printed.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "一〇九",
+   "note": "2",
+   "quote": "② srid paḥi ñe bar len pa daṅ bcas paḥi ḥchi baḥi sems = bhavasya sopādāna-cyuticitta (?) 順正理論では「如有取識爲命終心」と譯す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "sopādānaṃ maraṇacittaṃ punarbhavasya",
+   "new": "sopādānaṃ cyuticittaṃ punarbhavasya",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "doubts",
+   "comment": "Tentative (?) back-translation from the Tibetan made before Pradhan's edition; it has cyuticitta and bhavasya where Pradhan has maraṇacittaṃ punarbhavasya. Probably not a deliberate emendation; recorded as uncertain.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 91,
+   "printed_page": "一一一",
+   "note": "3",
+   "quote": "③ tasyā vṛtti-labhaṁ tataḥ phalam. 眞諦譯の「勝類果報位及淨」は意味がよく理解できない。玄奘譯は「至此時與果」とする。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 478,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "tasyā vṛttilābhaṃ tataḥ phalam",
+   "new": "tasyā vṛttilabhaṃ tataḥ phalam",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit verse as quoted (probably from Yaśomitra)"
+   ],
+   "stance": "doubts",
+   "comment": "The book only quotes the pāda with -labhaṁ (short a) and discusses its meaning; probably a misprint or Vyākhyā form, not a deliberate emendation. Recorded for completeness. Audit: image confirms -labhaṁ printed twice in the note (consistent, not a one-off OCR error); kept as uncertain.",
+   "audit": "kept"
+  }
+ ]
+}

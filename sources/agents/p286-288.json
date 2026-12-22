@@ -1,0 +1,206 @@
+{
+  "chunk": "p286-288",
+  "proposals": [
+    {
+      "page": 286,
+      "pradhan": "āveṇikī ca duḥkhasamudayaprahātavye cāvidyā",
+      "proposed": "āveṇikī ca duḥkhasamudayadarśanaprahātavye cāvidyā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.8b line 9 checked: the MS clearly writes duḥkhasamudayadarśanaprahātavye, then vā/cāvidyā (v/c not distinguishable).",
+        "tib": "sdug bsngal ba dang kun 'byung mthong bas spang bar bya ba'i ma rig pa ma 'dres pa: 'mthong bas' = darśana-.",
+        "xuanzang": "唯見苦集所斷 ... 不共無明: 見 = darśana.",
+        "paramartha": "獨行無明，皆見苦集所滅: 見 = darśana.",
+        "yasomitra": "y24344: dve avidye duḥkhasamudayadarśanaprahātavye eva.",
+        "pradhan_fn": "none",
+        "other": "The same sentence opens with duḥkhasamudayadarśanaprahātavyā dṛṣṭayaḥ. 'duḥkhasamudayaprahātavya' is not a category of the system: the anuśayas are classed by darśana/bhāvanā."
+      },
+      "ms_ref": [{"side": "5.8b", "line": 9}],
+      "witnesses": {"MS": "duḥkhasamudayadarśanaprahātavye vā(cā)vidyā", "Tib": "sdug bsngal ba dang kun 'byung mthong bas spang bar bya ba'i ma rig pa", "T1558": "見苦集所斷", "T1559": "見苦集所滅", "Yaś": "duḥkhasamudayadarśanaprahātavye"},
+      "rationale": "The printed text drops 'darśana', which gives a category that does not exist ('abandoned by duḥkha and samudaya'). The MS, Yaśomitra and all three translations have 'abandoned by seeing duḥkha and samudaya', as in the parallel phrase at the start of the same sentence. This may be a misprint in Pradhan or a slip of the base transcription."
+    },
+    {
+      "page": 286,
+      "pradhan": "sabhāgadhātu-",
+      "proposed": "sabhāgadhātusarvatragāḥ, sapta dṛṣṭayo dve vicikitse dve avidye, sakalasvadhātvālambanatvāt / (no daṇḍa after sarvatragāḥ; the run continues on p. 287)",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.8b line 9 checked: the MS too puts a daṇḍa after sarvatragāḥ (and one after ekādaśānuśayāḥ), so it gives no support here. sakalasvadhātvālambanatvāt is on 5.8b line 10.",
+        "tib": "de ltar na lta ba bdun dang the tshom gnyis dang ma rig pa gnyis dang phra rgyas bcu gcig po de dag ni rang gi khams mtha' dag la dmigs pa'i phyir skal ba mnyam pa'i khams kun du 'gro ba yin no: one sentence, with the ablative giving the reason for 'sarvatraga'.",
+        "xuanzang": "力能遍行自界地五部故，此十一皆得遍行名，謂七見、二疑、二無明十一: the reason and the name go together.",
+        "paramartha": "七見二疑二無明故成十一，緣具自界生起故: the reason follows the list directly.",
+        "yasomitra": "y24361-63: sakalasvadhātvālaṃbanatvād iti. yasmād ete sakalaṃ svadhātum ālaṃbaṃte. tasmāt sarvatragā ity ucyaṃte: the ablative is the reason for 'sarvatragāḥ'.",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's daṇḍa, 'sapta dṛṣṭayo dve vicikitse dve avidye sakalasvadhātvālambanatvāt' is a sentence with no predicate."
+      },
+      "ms_ref": [{"side": "5.8b", "line": 9}, {"side": "5.8b", "line": 10}],
+      "witnesses": {"MS": "sabhāgadhātusarvatragāḥ / sapta dṛṣṭayo dve vicikitse dve avidye sakalasvadhātvālambanatvāt /", "Tib": "rang gi khams mtha' dag la dmigs pa'i phyir skal ba mnyam pa'i khams kun du 'gro ba", "T1558": "力能遍行自界地五部故 ... 皆得遍行名", "T1559": "緣具自界生起故", "Yaś": "yasmād ete sakalaṃ svadhātum ālaṃbaṃte tasmāt sarvatragā ity ucyaṃte"},
+      "rationale": "The ablative sakalasvadhātvālambanatvāt explains why these eleven are called sarvatraga. The enumeration of the seven views, two doubts and two ignorances is in apposition to ekādaśānuśayāḥ. Pradhan's daṇḍa after sarvatragāḥ (taken over from the MS) cuts the reason off from its claim and leaves the following words without a predicate. Tib, Yaśomitra and the Chinese translations read it as one sentence. The pradhan string is the last word on p. 286 (the stretch runs on to 'avidye' sakalasvadhātvālambanatvāt/' on p. 287)."
+    },
+    {
+      "page": 287,
+      "pradhan": "akāraṇaṃ vā kāraṇataḥ sakalaṃ nocyate sakalaṃ yugapadālambanta iti",
+      "proposed": "akāraṇaṃ vā kāraṇataḥ sakalam / nocyate sakalaṃ yugapadālambanta iti",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.9a line 2 checked: akāraṇaṃ vā kāraṇataḥ / sakalaṃ nocyate / sakalaṃ yugapadālambanta iti. The words are the same as in Pradhan, but the MS daṇḍas group the first sakalaṃ with nocyate.",
+        "tib": "su zhig 'dod pa'i khams mtha' dag gis 'dag par yid ches par 'gyur ba'am / mtha' dag rgyu ma yin pa las rgyur yid ches par 'gyur / ... mtha' dag la ni cig car du dmigs so zhes ni mi zer ro: 'mtha' dag' (sakalam) belongs to the question ('or who takes the whole [kāmadhātu], which is not a cause, as a cause?'), and the answer begins with 'it is not said'.",
+        "xuanzang": "誰復普於欲界諸法頓計為勝能得清淨或世間因？不說頓緣自界地一切: 普 goes with the question, and the answer opens with 不說.",
+        "paramartha": "以非因緣計執為因緣？不說具由緣具自界: the answer opens with 不說.",
+        "yasomitra": "y24366: akāraṇaṃ vā kāraṇataḥ sakalaṃ kāmadhātuṃ pratyetīty adhikṛtam. y24368: pratīka 'nocyate sakalaṃ ... yugapad ālaṃbaṃte'. The answer starts with nocyate.",
+        "pradhan_fn": "p. 287 fn. 1: Y. nocyate sakalam.",
+        "other": "The question needs an object for the second alternative ('who takes the whole as a cause?'), parallel to sakalena kāmadhātunā in the first. The answer then quotes the claim 'sakalaṃ yugapad ālambante' with one sakalam."
+      },
+      "ms_ref": [{"side": "5.9a", "line": 2}],
+      "witnesses": {"MS": "akāraṇaṃ vā kāraṇataḥ / sakalaṃ nocyate / sakalaṃ yugapadālambanta iti", "Tib": "mtha' dag rgyu ma yin pa las rgyur yid ches ... / mtha' dag la ni cig car du dmigs so zhes ni mi zer ro", "T1558": "誰復普於欲界諸法頓計為勝...或世間因？不說頓緣", "T1559": "不說具由緣具自界", "Yaś": "nocyate sakalaṃ ... yugapad ālaṃbaṃte"},
+      "rationale": "With no daṇḍa after kāraṇataḥ, Pradhan's text reads 'sakalaṃ nocyate', as his footnote shows. But the first sakalam is the object of the objection's second alternative ('or who believes the whole, which is not a cause, to be a cause?'). The Vaibhāṣika reply then begins 'nocyate sakalaṃ yugapad ālambanta iti'. Tib, Xuanzang and Yaśomitra's pratīka all point to this division. The MS's daṇḍas follow the wrong division but have the same words."
+    },
+    {
+      "page": 287,
+      "pradhan": "dṛṣṭireśā na dṛṣṭiriti",
+      "proposed": "dṛṣṭireṣā na dṛṣṭiriti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.9b line 3 checked: dṛṣṭir e(ṣā/vā) na dṛṣṭir iti. The second akṣara looks like ṣā or vā in this hand. It is not śā.",
+        "tib": "de la dmigs pa gzhan dag ni lta ba yin gyi 'di ni lta ba ma yin: 'di = eṣā.",
+        "xuanzang": "此亦緣彼而非見耶: 此 = eṣā.",
+        "paramartha": "not covered",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn. 12 is on tadālambanā (Ms. tad lambanā) and does not touch this word.",
+        "other": "'eśā' is not a Sanskrit word. The contrast is anyā (dṛṣṭiḥ) / eṣā (na dṛṣṭiḥ)."
+      },
+      "ms_ref": [{"side": "5.9b", "line": 3}],
+      "witnesses": {"MS": "dṛṣṭireṣā (ṣ/v ambiguous) na dṛṣṭiriti", "Tib": "'di ni lta ba ma yin", "T1558": "此亦緣彼而非見"},
+      "rationale": "'dṛṣṭireśā' is a non-word for dṛṣṭir eṣā: 'another (view) with the same object is a view, but this one is not a view'. The pronoun is confirmed by Tib 'di and Xuanzang 此. The ś/ṣ confusion may be a slip of the base transcription, not Pradhan's print. Check it against the printed page."
+    },
+    {
+      "page": 287,
+      "pradhan": "na dṛṣṭiriti siddhāntastu pramāṇayitavyaḥ",
+      "proposed": "na dṛṣṭiriti / siddhāntastu pramāṇayitavyaḥ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.9b line 3 checked: no daṇḍa between iti and siddhāntas in the MS either.",
+        "tib": "... zhes bya ba 'di ga las she na / grub pa'i mtha' ni tshad mar bya dgos so: the question (marked 'she na') ends at iti, and the answer is a separate sentence.",
+        "xuanzang": "何緣所餘緣彼是見，此亦緣彼而非見耶？以宗為量，故作是說: question, then answer.",
+        "paramartha": "not covered",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "kuto nu khalu ... iti is an objection, and siddhāntas tu ... is the (resigned) answer. The 'tu' marks the new sentence."
+      },
+      "ms_ref": [{"side": "5.9b", "line": 3}],
+      "witnesses": {"MS": "na dṛṣṭiriti siddhāntastu pramāṇayitavyaḥ (no daṇḍa)", "Tib": "'di ga las she na / grub pa'i mtha' ni tshad mar bya dgos so", "T1558": "...而非見耶？以宗為量"},
+      "rationale": "Without a daṇḍa, iti could be taken as closing the content of the siddhānta ('the doctrine that this is not a view'). In fact the kuto nu khalu question ends at iti, and siddhāntas tu pramāṇayitavyaḥ is the reply ('one must simply take the school's doctrine as the authority'). Tib and Xuanzang mark the question and its answer clearly."
+    },
+    {
+      "page": 288,
+      "pradhan": "na sarvatrahetunā heturiti",
+      "proposed": "na sarvatragahetunā heturiti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.9b line 5 checked: na sarvatra | (string hole) gahetunā hetur iti. The MS has sarvatragahetunā.",
+        "tib": "phra rgyas kun du 'gro ba'i rgyus rgyu ma yin pa: kun du 'gro ba'i rgyu = sarvatragahetu.",
+        "xuanzang": "諸遍行隨眠，皆遍行因不: 遍行因.",
+        "paramartha": "不由遍行因成因.",
+        "yasomitra": "y24458: na sarvatvagahetur (= sarvatragahetuḥ) anāgatāvasthāyāṃ sarvatragahetor anavasthāpanāt. y24460: sarvatragahetur bhavanti.",
+        "pradhan_fn": "none",
+        "other": "The technical term is sarvatragahetu (AKBh II.54). 'sarvatrahetu' does not exist."
+      },
+      "ms_ref": [{"side": "5.9b", "line": 5}],
+      "witnesses": {"MS": "sarvatragahetunā", "Tib": "kun du 'gro ba'i rgyus", "T1558": "遍行因", "T1559": "遍行因", "Yaś": "sarvatragahetuḥ"},
+      "rationale": "The tetralemma contrasts the sarvatraga anuśayas with the sarvatraga-hetu. Pradhan's 'sarvatrahetunā' drops the -ga- of the technical term. The MS, Yaśomitra and all the translations have sarvatragahetu."
+    },
+    {
+      "page": 288,
+      "pradhan": "dvitīyā'tītapratyupannāstatsahabhuvaḥ",
+      "proposed": "dvitīyā'tītapratyutpannāstatsahabhuvaḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.9b line 6 checked (start of line): tīyā'tītapratyutpannās tatsahabhuvaḥ.",
+        "tib": "'das pa dang da ltar byung ba'i lhan cig 'byung ba rnams: da ltar byung ba = pratyutpanna.",
+        "xuanzang": "過現世彼俱有法.",
+        "paramartha": "過去現世俱起餘法.",
+        "yasomitra": "y24459: dvitīyā atītapratyutpannās tatsahabhuvaḥ.",
+        "pradhan_fn": "none",
+        "other": "'pratyupanna' is a non-word for pratyutpanna."
+      },
+      "ms_ref": [{"side": "5.9b", "line": 6}],
+      "witnesses": {"MS": "atītapratyutpannās", "Tib": "'das pa dang da ltar byung ba", "T1558": "過現世", "T1559": "過去現世", "Yaś": "atītapratyutpannās"},
+      "rationale": "'pratyupanna' is a misprint, or possibly a slip of the base transcription, for pratyutpanna ('present'). The MS, Yaśomitra's pratīka and all the translations have it."
+    },
+    {
+      "page": 288,
+      "pradhan": "tṛtīyācaturthau yojye",
+      "proposed": "tṛtīyacaturthyau yojye",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.9b line 6 checked: tṛtīyacaturth(y)o yo | (hole) jyā. The first member has short -ya. The ending of the second member is a feminine-looking -rthyo/-rtho, not clearly legible.",
+        "tib": "gsum pa dang bzhi pa dag ni sbyar bar bya'o: no help on gender.",
+        "xuanzang": "第三第四如理應辯: no help.",
+        "paramartha": "第三第四，應自思立: no help.",
+        "yasomitra": "y24462: tṛtīyacatuṣṭhyau (sic, for -caturthyau) yojye. y24463-64: tṛtīyā ... caturthī.",
+        "pradhan_fn": "p. 288 fn. 2: Ms. Y. tṛtīya. fn. 3: Ms. yojyā.",
+        "other": "The noun is koṭi (f.): prathamā koṭiḥ, dvitīyā. A dual dvandva of the two feminine ordinals is tṛtīyacaturthyau, with the first member in stem form. -caturthau is masculine."
+      },
+      "ms_ref": [{"side": "5.9b", "line": 6}],
+      "witnesses": {"MS": "tṛtīyacaturth(y)o yojyā", "Tib": "gsum pa dang bzhi pa dag", "T1558": "第三第四", "T1559": "第三第四", "Yaś": "tṛtīyacatuṣṭhyau yojye"},
+      "rationale": "The ordinals agree with koṭi (fem.), as prathamā and dvitīyā do just before. Pradhan's 'tṛtīyācaturthau' has a long ā in the first member against MS and Yaś (his own fn.), and a masculine dual ending. Yaśomitra's tṛtīyacatuṣṭhyau (a misprint for -caturthyau in the Wogihara text) gives the right form."
+    },
+    {
+      "page": 288,
+      "pradhan": "mārgaḥ sarva evālambanam / yo'pi rūpārūpyapratipakṣaḥ / rūpārūpyāvacarāṇām",
+      "proposed": "mārgaḥ sarva evālambanaṃ yo'pi rūpārūpyapratipakṣaḥ / rūpārūpyāvacarāṇām",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 5.10a lines 3-4 checked: sarva evā- | -lambanaṃ / yo 'pi rūpārūpyapratipakṣaḥ / rūpārūpyāvaca-. The MS punctuates like Pradhan, so it gives no support.",
+        "tib": "D4091: sa drug gi chos shes pa'i phyogs kyi lam dang / gang yang gzugs dang gzugs med pa'i gnyen po thams cad la dmigs pa nyid do. D4090: ... lam thams cad yin te / gang yang gzugs dang gzugs med pa'i gnyen po yang yin no. In both, the relative clause belongs to the kāmāvacara sentence.",
+        "xuanzang": "唯緣六地法智品道，若治欲界、若能治餘，皆彼所緣: 'even what counteracts the others' is part of the object of the kāmāvacara anuśayas.",
+        "paramartha": "一切六地法智類道為境。若色無色界對治 ...: the alignment is loose but compatible.",
+        "yasomitra": "y24514: kāmāvacarā mārgālaṃbanā mithyādṛṣṭyādayo rūpārūpyapratipakṣam api ... dharmajñānam ālambaṃte. y24520: dharmajñānaṃ ... rūpārūpyapratipakṣam apy ālambate.",
+        "pradhan_fn": "none",
+        "other": "The point is that the kāma-sphere anuśayas take as object all of the dharmajñāna-side path, even the part that counteracts rūpa and ārūpya. This is what the following objection (dharmajñānaṃ tarhi rūpārūpyapratipakṣatvāt ...) builds on."
+      },
+      "ms_ref": [{"side": "5.10a", "line": 3}, {"side": "5.10a", "line": 4}],
+      "witnesses": {"MS": "sarva evālambanaṃ / yo 'pi rūpārūpyapratipakṣaḥ /", "Tib": "gang yang gzugs dang gzugs med pa'i gnyen po yang yin no", "T1558": "若治欲界、若能治餘，皆彼所緣", "Yaś": "rūpārūpyapratipakṣam api ... dharmajñānam ālambante"},
+      "rationale": "With daṇḍas on both sides, 'yo 'pi rūpārūpyapratipakṣaḥ' floats, and it invites a correlative reading with the following 'sa eva'. But it qualifies the dharmajñāna-side path that the kāmāvacara anuśayas cognize: 'all of it is the object, even that which counteracts rūpa and ārūpya'. Tib, Xuanzang and Yaśomitra's gloss read it this way."
+    },
+    {
+      "page": 288,
+      "pradhan": "rūpārūpyāvacarāṇāmapyadṛṣṭabhūmikānāṃ",
+      "proposed": "rūpārūpyāvacarāṇāmapyaṣṭabhūmikānāṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.10a line 5 checked (row 4 R, start): rūpārūpyāvaca|rāṇām apy aṣṭabhūmikānāṃ navabhūmikaḥ. The MS has apyaṣṭa-, with no -dṛ-. The OCR 'ja pya nta ha mi' is noise.",
+        "tib": "gzugs dang gzugs med pa na spyod pa sa brgyad po rnams = aṣṭabhūmika.",
+        "xuanzang": "色無色界八地各有三種隨眠.",
+        "paramartha": "行色界無色界八地惑.",
+        "yasomitra": "y24512-13: prathamadhyānabhūmikānām ... evaṃ yāvad bhavāgrabhūmikānām: the eight upper levels.",
+        "pradhan_fn": "p. 288 fn. 5: D. mapyaṣṭabhūmikānāṃ (?)",
+        "other": "There are eight upper levels (4 dhyānas + 4 ārūpyas), set against the 6 (kāma) and 9 (path-levels) of the kārikā."
+      },
+      "ms_ref": [{"side": "5.10a", "line": 5}],
+      "witnesses": {"MS": "apyaṣṭabhūmikānāṃ", "Tib": "sa brgyad po rnams", "T1558": "八地", "T1559": "八地", "Yaś": "prathamadhyāna- ... yāvad bhavāgrabhūmikānām"},
+      "rationale": "'adṛṣṭabhūmika' ('of unseen levels') makes no sense here. The anuśayas of rūpa and ārūpya belong to eight levels, each of which takes the ninefold anvayajñāna-side path as object. The MS reads apy aṣṭabhūmikānāṃ, which Pradhan's own fn. 5 suggests, and Tib and both Chinese versions say 'eight levels'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 286, "base": "sa-ntītyuktamasmimānaśca", "probably": "santītyuktamasmimānaśca"},
+    {"page": 287, "base": "dve avidye' sakalasvadhātvālambanatvāt", "probably": "dve avidye sakalasvadhātvālambanatvāt"},
+    {"page": 287, "base": "[evamapi yatrātmadṛṣṭi", "probably": "evamapi yatrātmadṛṣṭi"},
+    {"page": 287, "base": "[kiṃ khalvanuśayāḥ eva", "probably": "kiṃ khalvanuśayā eva"},
+    {"page": 287, "base": "ekādaśānuśayā uktāḥ 1", "probably": "ekādaśānuśayā uktāḥ / (stray '1')"},
+    {"page": 287, "base": "satkāyānta- grāhadṛṣṭī", "probably": "satkāyāntagrāhadṛṣṭī"},
+    {"page": 288, "base": "mārgalambanānāmālambanaṃ", "probably": "mārgālambanānāmālambanaṃ"},
+    {"page": 288, "base": "saṃprayuktā''veṇikī ca mārgadarśanaprahātavyā", "probably": "saṃprayuktā''veṇikī ca / mārgadarśanaprahātavyā (MS 5.9b l.8 has a daṇḍa)"}
+  ],
+  "notes": "All the MS sides here (5.8a-5.10b) are legible. I checked these lines on the images: 5.8b l.9-10, 5.9a l.2, 5.9b l.3, 5.9b l.5-6 and 5.10a l.3-5, 7-8. Considered and rejected: (1) p.286 yāvadvibhavatṛṣṇāyā (Y. bhavatṛṣṇāyā). The MS, Tib ('jig pa'i sred pa'i bar du) and Paramārtha all read vibhava, and the kārikā's 'vibhavecchā tathā' covers the bhavatṛṣṇā-pradeśa, so I keep Pradhan. (2) p.288 'na kāmāvacarā mārgālambanā anvayajñānapakṣānālambante'. The MS (5.10a l.8) seems to read anvayajñānapakṣyāṃ/-ān te nālambante, with a smudge, and with the preceding 'na' that would be a double negation. Pradhan's text gives the right sense, so I made no proposal. (3) p.288 'atatpratipakṣatvāt' (Y. etadapratipakṣatvāt). The MS has atat-, and the sense is the same. (4) p.288 'navabhūmikaḥ / sa evānvayajñānapakṣyo'. Tib (thams cad), Xuanzang (通) and Yaś (sa sarva eva) suggest sarva, but the MS clearly has 'sa eva' (5.10a l.5), so no change. (5) p.287 metre: the kārikā 'sarvagāḥ' is right against Ms. sarvvatragāḥ. The Tibetan alignment is good in this stretch. Paramārtha's segments are sometimes shifted by one sentence."
+}

@@ -1,0 +1,109 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  211,
+  224
+ ],
+ "pages_read": [
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224
+ ],
+ "notes_seen": 4,
+ "items": [
+  {
+   "jp_page": 211,
+   "printed_page": "209",
+   "note": "2",
+   "quote": "称友疏に icchātas とあるに依る。原文は īhātas であり、意味に大きな相違はないが、旧訳・チベット訳などから推される原語も icchātas らしく思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 25,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "īhātaḥ pravṛtteḥ",
+   "new": "icchātaḥ pravṛtteḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation follows Yaśomitra's icchātas against Pradhan's īhātaḥ; Pradhan's own fn. 4 records Y. icchāt. The note marker is on the preceding printed page (before PDF 211).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 220,
+   "printed_page": "216",
+   "note": "1",
+   "quote": "ここに挙げる二つの理由の中、前者は凡夫性・身語業・非第六生なる五識というすべてに適用され、後者は凡夫性に対してのみ適用される（Yaś p. 78, ll. 27-35. Wogihara ed. および荻原和訳が 'anālambakatvācca' の一句を論の本文と見ているのは誤まりで、ここの ca は先の satyeṣv avipratipatteḥ とこの anālambakatvāt とを結ぶものである。したがって国訳大蔵経、同一切経の脚註も正しくない）。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 29,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "satyeṣva vipratipatter",
+   "new": "satyeṣv avipratipatter",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "The translation (〔四〕諦に対して誤った了解をなすのでないから) and the note read satyeṣv avipratipatteḥ, i.e. a- belongs to vipratipatteḥ, against Pradhan's printed word division सत्येष्व विप्रतिपत्तेः (MS. satyeṣv api vipra-, Pradhan fn. 9). The rest of the note concerns Wogihara's Vyākhyā edition (anālambakatvāc ca is Yaśomitra's, not AKBh text; Pradhan does not have it, so nothing to delete). Changed target uncertain -> AKBh and stance suggests -> emends: the book adopts this division in its translation.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 220,
+   "printed_page": "216",
+   "note": "text",
+   "audit": "added",
+   "quote": "その他の見所断〔の法〕もあるではないか。〔すなわち、〕凡夫性と悪趣〔へ生まれる果〕を招く身・語業とである。〔これらは〕聖道に違背するからである。〔否、〕それ〔ら〕は見所断ではない。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 29,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kāyavākkarma 3 ] āryamārgavirodhi-tvāt na tad",
+   "new": "kāyavākkarma āryamārgavirodhitvāt ] na tad",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation puts āryamārgavirodhitvāt at the end of the objection (reason why pṛthagjanatva and the āpāyika bodily/vocal karma should be darśanaheya), and starts the reply with na tad darśanaprahātavyam. Pradhan closes his bracket before āryamārgavirodhitvāt, making it the reason of the reply. The '3' in old is Pradhan's footnote number in our transcription."
+  },
+  {
+   "jp_page": 221,
+   "printed_page": "219",
+   "note": "text",
+   "audit": "added",
+   "quote": "〔もし「眼が見る」というならば、〕眼は、〔他によって〕牴触されるものであるから蔽い隠された〔色〕を見ることは無いということになろうからして、〔汝の言う如くならば、眼根も〕身根と同じく、直接境に触れて〔はじめてそれを見る〕のであるか。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 30,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "yata āvṛtaṃ na paśyet/ sapratighatvāt/",
+   "new": "yata āvṛtaṃ na paśyet sapratighatvāt/",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation takes sapratighatvāt as the reason inside the yata-clause (the eye would not see what is covered because it is sapratigha), so Pradhan's daṇḍa after paśyet is removed and the sentence ends after sapratighatvāt. Pradhan fn. 6: MS joins ...ghatvāt kācābhra-, i.e. MS has no daṇḍa after sapratighatvāt either; the book does not follow that."
+  }
+ ],
+ "audit_notes": "Notes on 211 (1-3), 217 (1), 220 (1). Note 1 on 211 (Xuanzang's extra phrase, 'not in the original'), note 3 on 211 (Cf. Mvy), note 1 on 217 (正 for 生 in Xuanzang's text) concern other texts: not recorded. Markers (1) on PDF 222 (śakyam avijñātum -> avaśyaṃ kartum) and (2) on PDF 223 have their note text on PDF 226 and are recorded in ch12_genten_0225-0238.json."
+}

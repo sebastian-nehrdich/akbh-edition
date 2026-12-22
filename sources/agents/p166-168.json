@@ -1,0 +1,184 @@
+{
+  "chunk": "p166-168",
+  "proposals": [
+    {
+      "page": 166,
+      "pradhan": "tato'parapārśve chāyā patantī",
+      "proposed": "tato'syāparapārśve chāyā patantī",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.49a line 4 (right half): after 'patanti /' the MS reads ततोऽस्यापरपार्श्वे छाया पत(न्ती), i.e. tato 'syāparapārśve; the OCR 'tato'lpāparapārve' is a misreading of स्या.",
+        "tib": "D4090 'des na de'i phyi rol gyi ngos su grib ma bab pas': des na = tataḥ, de'i = asya ('its' other/outer side); D4095 'des na de'i pha rol gyi ngos su' likewise.",
+        "xuanzang": "餘邊發影自覆月輪: 'the other side casts a shadow that covers the moon disk itself'; no pronoun, does not decide.",
+        "paramartha": "由此日影覆月餘邊: 'the other side of the moon'; implies a possessive, not decisive.",
+        "yasomitra": "y17141 pratīka 'aparapārśve chāyā patantī vikalaṃ maṇḍalaṃ darśayatīti' (begins after the pronoun, so neither for nor against).",
+        "pradhan_fn": "none",
+        "other": "The pronoun makes clear that the shadow falls on the far side of the moon's own palace (the 'tasmin vimāne' of the previous sentence)."
+      },
+      "ms_ref": [{"side": "3.49a", "line": 4}],
+      "witnesses": {"MS": "tato 'syāparapārśve", "Tib": "des na de'i phyi rol gyi ngos su", "T1558": "餘邊", "T1559": "月餘邊", "Yaś": "aparapārśve chāyā patantī"},
+      "rationale": "The MS has asya, which Pradhan drops without a note, and the Tibetan renders both tataḥ and asya (des na de'i). The pronoun ties the 'other side' to the moon's palace just named. Small, but supported by the MS and the Tibetan."
+    },
+    {
+      "page": 167,
+      "pradhan": "atastasyāṃ mahārājakāyikā devā ityuktam",
+      "proposed": "atastasyāṃ mahārājikā devā ityuktam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 3.49b line 4 (right half): the MS reads (a)tas tasyāṃ mahārājakāyikā devā ity uktam, i.e. it agrees with Pradhan.",
+        "tib": "'de'i phyir na rgyal chen bzhi pa'i lha rnams zhes bshad do': does not distinguish mahārājika from (cātur)mahārājakāyika. No help.",
+        "xuanzang": "故經依此說四大王眾天: no help.",
+        "paramartha": "not covered separately.",
+        "yasomitra": "y17168-17171: pratīka 'cāturmahārājikā devā ity uktam iti', explained 'yasmāc caturthyāṃ pariṣaṇḍāyāṃ catvāro mahārājānaḥ svayaṃ prativasaṃti, ata evam uktaṃ mahārājikā devā iti. mahārājeṣu bhavā iti kṛtvā'.",
+        "pradhan_fn": "none",
+        "other": "'ity uktam' quotes the kārikā (III.64 'mahārājikadevāś ca'), which is metrically fixed as mahārājika-. Yaśomitra explains the word mahārājika ('mahārājeṣu bhavāḥ') at this point, which only makes sense if the bhāṣya cites that word."
+      },
+      "ms_ref": [{"side": "3.49b", "line": 4}],
+      "witnesses": {"MS": "mahārājakāyikā devā ity uktam", "Tib": "rgyal chen bzhi pa'i lha rnams zhes bshad do", "T1558": "說四大王眾天", "Yaś": "cāturmahārājikā devā ity uktam iti ... mahārājikā devā iti, mahārājeṣu bhavā iti kṛtvā"},
+      "rationale": "The sentence explains why the kārikā says 'mahārājikadevāḥ' for the fourth terrace: the Great Kings themselves live there. So the bhāṣya should quote the kārikā word mahārājika-, and Yaśomitra's pratīka and gloss show a -rājika form. The MS (and Pradhan) has probably normalised it to the common mahārājakāyika-, the word used just before for the three lower classes."
+    },
+    {
+      "page": 167,
+      "pradhan": "dairghye sārdhatṛtīyayojanasahasre",
+      "proposed": "dairghyeṇārdhatṛtīye yojanasahasre",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.50a line 3: नगरं दैर्घ्येणार्द्धतृतीये योजनसहस्रे एकैकं पार्श्वं, i.e. dairghyeṇārdhatṛtīye yojanasahasre (OCR 'dairghyenārdhabhūtīye yojanasahaye').",
+        "tib": "'ngos re re zhing yang dpag tshad nyis stong lnga brgya pa' = 2,500 yojanas on each side.",
+        "xuanzang": "面二千半 (2,500 a side).",
+        "paramartha": "縱廣各二千五百由旬 (2,500).",
+        "yasomitra": "not commented here; but for the parallel phrase about the Vaijayanta he quotes 'dairghyeṇārdhatṛtīyaṃ yojanaśataṃ pārśvam' (y17189).",
+        "pradhan_fn": "none",
+        "other": "The kārikā says sārdhadvisāhasrapārśvam (2,500). ardhatṛtīya = 2½; 'sārdhatṛtīya' is not the idiom and literally suggests 3½. The parallel at p. 168 (Vaijayanta) reads 'dairghyeṇārdhatṛtīye yojanaśate pārśvaṃ pārśvam'."
+      },
+      "ms_ref": [{"side": "3.50a", "line": 3}],
+      "witnesses": {"MS": "dairghyeṇārdhatṛtīye yojanasahasre", "Tib": "dpag tshad nyis stong lnga brgya", "T1558": "面二千半", "T1559": "縱廣各二千五百由旬", "Yaś": "(parallel) dairghyeṇārdhatṛtīyaṃ yojanaśataṃ pārśvam"},
+      "rationale": "Pradhan's 'dairghye sārdha-' is a misdivision of the MS's dairghyeṇārdha- (ण read as स). The MS gives the normal number word ardhatṛtīya '2½', which agrees with the kārikā (sārdhadvisāhasra) and all the translations (2,500). The construction is the same as in the Vaijayanta sentence on p. 168."
+    },
+    {
+      "page": 168,
+      "pradhan": "sarvānyabhavanaśrīmahimnā hrepaṇo",
+      "proposed": "sarvānyabhavanaśrīmahimnāṃ hrepaṇo",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.50a line 7 (right part): ...bhavanaśrīmahimnā hrepaṇo dairghyeṇā-; I can see no anusvāra on -mnā, so the MS agrees with Pradhan.",
+        "tib": "'gnas gzhan thams cad kyi dpal gyi che ba'i bdag nyid ngo tsha bar byed pa': the 'greatness of the splendour of all other abodes' is the object made ashamed, not the instrument.",
+        "xuanzang": "蔽餘天宮故名殊勝: it outshines the other palaces (they are the object).",
+        "paramartha": "not covered.",
+        "yasomitra": "y17187-17188 'sarvānyabhavanānāṃ śriyas tāsāṃ mahimāno mahattvāni. hrepaṇo lajjano lajjājanaka ity arthaḥ': the gloss uses the plural mahimānaḥ, and hrepaṇa 'that causes shame' needs an object.",
+        "pradhan_fn": "none",
+        "other": "With the instrumental, the palace would shame something unnamed by means of the other palaces' splendour, which is the wrong way round. An objective genitive plural fits hrepaṇa (a kṛt noun) and the name Vaijayanta."
+      },
+      "ms_ref": [{"side": "3.50a", "line": 7}],
+      "witnesses": {"MS": "sarvānyabhavanaśrīmahimnā hrepaṇo", "Tib": "gnas gzhan thams cad kyi dpal gyi che ba'i bdag nyid ngo tsha bar byed pa", "T1558": "蔽餘天宮", "Yaś": "sarvānyabhavanānāṃ śriyas tāsāṃ mahimāno ... hrepaṇo lajjājanakaḥ"},
+      "rationale": "The palace puts the grandeur of all other abodes to shame, so mahiman- has to be the object of hrepaṇa (genitive), not an instrument. Yaśomitra glosses it as a plural (mahimānaḥ), and the Tibetan and Xuanzang treat the other palaces as the object. The MS has lost the anusvāra, an easy slip."
+    },
+    {
+      "page": 168,
+      "pradhan": "iyaṃ tāvannagarasyābhiramatā",
+      "proposed": "iyaṃ tāvannagarasyābhirāmatā",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.50a line 9 (left half): (nagara)syābhirāmatā / bahiḥ punaḥ; the OCR also reads 'syā bhi rā ma tā'.",
+        "tib": "'re zhig 'di ni grong gi mngon par dga' ba yin no': 'delightfulness', fits abhirāmatā.",
+        "xuanzang": "是謂城中諸可愛事 ('lovely things').",
+        "paramartha": "於大城內有如是等最勝可愛相.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "abhirāmatā 'charm, loveliness' (from abhirāma) is the normal abstract; *abhiramatā is not a proper formation."
+      },
+      "ms_ref": [{"side": "3.50a", "line": 9}],
+      "witnesses": {"MS": "abhirāmatā", "Tib": "mngon par dga' ba", "T1558": "諸可愛事", "T1559": "最勝可愛相"},
+      "rationale": "The abstract noun of abhirāma 'delightful' is abhirāmatā, and the MS has it. Pradhan's abhiramatā is a dropped vowel sign, possibly in Pradhan's print or in our transcription."
+    },
+    {
+      "page": 168,
+      "pradhan": "pañcāśadyojana yojanāni prativātam",
+      "proposed": "pañcāśadyojanāni prativātam",
+      "type": "addition",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.50b line 4 (left half): vāti / pañcāśad yojana yojanāni prativātaṃ; the MS has the same dittography.",
+        "tib": "'rdzi phyogs ma yin par ni dpag tshad lnga bcur ldang ngo': fifty yojanas, a single word for yojana.",
+        "xuanzang": "若逆風時猶遍五十.",
+        "paramartha": "香逆風薰滿五十由旬.",
+        "yasomitra": "y17210 'paṃcāśadyojanāni prativātaṃ gandho vātīti'; y17216 'uktaṃ ca paṃcāśadyojanāni prativātam iti'.",
+        "pradhan_fn": "p. 168 fn. 5: 'Y. omits yojana'.",
+        "other": "Same idiom just before: 'yojanaśatamanuvātaṃ'."
+      },
+      "ms_ref": [{"side": "3.50b", "line": 4}],
+      "witnesses": {"MS": "pañcāśad yojana yojanāni", "Tib": "dpag tshad lnga bcur", "T1558": "五十", "T1559": "五十由旬", "Yaś": "paṃcāśadyojanāni prativātam"},
+      "rationale": "'yojana yojanāni' is a dittography that Pradhan copied from the MS. Yaśomitra quotes the phrase twice without it, and no translation has anything extra. Pradhan's own footnote records Yaśomitra's reading."
+    },
+    {
+      "page": 168,
+      "pradhan": "nahi nāma saprativātaṃ vāto vāti",
+      "proposed": "na hi nāma sa prativātaṃ vāto bhavati",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at images 3.50b lines 5–6: line 5 ends 'na hi nāma sa prati-', line 6 begins '-vātaṃ vāto bhavati / tasyaiva tu...'. So the MS has 'sa' as a separate word and 'bhavati', not 'vāti'.",
+        "tib": "'de rdzi phyogs su ma yin par 'gro ba ma yin gyi': 'it (de = sa) does not go against the wind'; renders the sense freely, no noun 'wind'.",
+        "xuanzang": "香無逆熏義 (in the preceding sentence): sense only.",
+        "paramartha": "無香得逆風薰故: sense only.",
+        "yasomitra": "y17212 'na hi nāma prativātaṃ vāto bhavati' (without sa).",
+        "pradhan_fn": "p. 168 fn. 6: 'Y. omits sa'.",
+        "other": "Pradhan gives no note for vāti, so it is either a silent change or a misprint."
+      },
+      "ms_ref": [{"side": "3.50b", "line": 5}, {"side": "3.50b", "line": 6}],
+      "witnesses": {"MS": "na hi nāma sa prativātaṃ vāto bhavati", "Tib": "de rdzi phyogs su ma yin par 'gro ba ma yin", "T1559": "無香得逆風薰", "Yaś": "na hi nāma prativātaṃ vāto bhavati"},
+      "rationale": "The MS and Yaśomitra's pratīka agree on 'vāto bhavati' ('for there is no wind going against the wind'). Pradhan's 'vāti' has no support and no footnote. 'sa' should be printed as a separate word, as Pradhan's footnote on it implies."
+    },
+    {
+      "page": 168,
+      "pradhan": "sā gandhasya tādṛśo prabhāvasaṃpadeṣṭavyā",
+      "proposed": "sā gandhasya tādṛśī prabhāvasaṃpadeṣṭavyā",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.50b line 6: tasyaiva tu sā gandhasya tādṛśī prabhāvasaṃpad eṣṭavyā.",
+        "tib": "'dri de nyid kyi phun sum tshogs pa ... de lta bur 'dod par bya'o': no help on the form.",
+        "xuanzang": "理實圓生有如是德: no help on the form.",
+        "paramartha": "此一樹花香威德有如此事: no help on the form.",
+        "yasomitra": "y17219 'tasyaiva tv iti vistaraḥ' (no help on the form).",
+        "pradhan_fn": "none",
+        "other": "tādṛśa- must agree with the feminine prabhāvasaṃpad (and sā)."
+      },
+      "ms_ref": [{"side": "3.50b", "line": 6}],
+      "witnesses": {"MS": "tādṛśī"},
+      "rationale": "'tādṛśo' does not agree with the feminine 'sā ... prabhāvasaṃpad'. The MS has the correct tādṛśī. This may be a slip in our transcription (ो for ी) rather than in Pradhan's print."
+    },
+    {
+      "page": 168,
+      "pradhan": "svabhūtāśrita evamapuṣpagandhasaṃtāno vartate",
+      "proposed": "svabhūtāśrita eva sa puṣpagandhasaṃtāno vartate",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.50b line 9: kiṃ punaḥ svabhūtāśrita eva sa puṣpagandhasaṃtāno vartate utāho vāyur adhivāsito jāyate (OCR 'evasayuṣyayantusattāno').",
+        "tib": "'ji me tog gi dri'i rgyun de rang gi 'byung ba kho na la brten nas 'jug gam': me tog gi dri'i rgyun de = sa puṣpagandhasaṃtānaḥ; kho na = eva.",
+        "xuanzang": "如是花香，為依自地隨風相續轉至餘方: 'this flower scent'; positive flower scent, no negation.",
+        "paramartha": "花香相續，為依止自四大能薰餘處: 'flower-scent series'.",
+        "yasomitra": "y17226-17227 comments on 'utāho vāyur adhivāsito jāyata iti' and speaks of 'puṣpagandhād gandhāntaram ... na sa pauṣpo gandhaḥ', i.e. the subject is the flower's scent.",
+        "pradhan_fn": "none",
+        "other": "'apuṣpagandha' ('non-flower scent') makes no sense: the question is whether the flower scent's own series travels or whether the wind becomes perfumed."
+      },
+      "ms_ref": [{"side": "3.50b", "line": 9}],
+      "witnesses": {"MS": "eva sa puṣpagandhasaṃtāno", "Tib": "me tog gi dri'i rgyun de ... kho na la", "T1558": "如是花香", "T1559": "花香相續", "Yaś": "na sa pauṣpo gandhaḥ"},
+      "rationale": "Pradhan's 'evam apuṣpagandha-' misreads 'eva sa puṣpagandha-' and gives the opposite of the sense (non-flower scent). The MS, the Tibetan ('kho na' = eva, 'de' = sa) and both Chinese versions all have the flower scent as subject."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 167, "base": "madhye sārdhadvisāhasrapārśva madhyardhayojanam", "probably": "madhye sārdhadvisāhasrapārśvam adhyardhayojanam (Yaś y17178-17182 'adhyardham ... adhyardhayojanam'; MS 3.50a l.2 has -pārśvamadhyardha- written continuously). If Pradhan really printed the space before m, it is a misdivision."},
+    {"page": 167, "base": "catvāri pārśvanyasya", "probably": "catvāri pārśvānyasya (MS 3.49b l.7 pārśvānyasya)"},
+    {"page": 168, "base": "taccai trarathapāruṣyamiśranandanabhūṣitam", "probably": "taccaitrarathapāruṣyamiśranandanabhūṣitam"},
+    {"page": 168, "base": "paraspa- raspardhayaiva", "probably": "parasparaspardhayaiva (line-break hyphen)"},
+    {"page": 168, "base": "nahi nāma saprativātaṃ", "probably": "na hi nāma sa prativātaṃ (Pradhan fn. 6 treats sa as a separate word)"}
+  ],
+  "notes": "All relevant sides (3.48b–3.50b) are legible. MS readings were checked on the images for every proposal. Not proposed: (1) p. 168 'tasya pañca yojanāni mūlābhiniveśo': the Tibetan (dpag tshad lnga bcu) and Xuanzang/Saṅghabhadra (盤根深廣五十) give the Pārijāta's roots 50 yojanas, while the MS (3.50b l.2, OCR 'pañca') and Paramārtha (樹徑五由旬, though that is the trunk) support 5. Worth a look by the editor, but the MS supports Pradhan. (2) p. 167: 'natonnataṃ śakrasya devānāmindrasya rājadhānī' lacks a daṇḍa before śakrasya (the rājadhānī is the city, not the ground). This is minor punctuation, and the MS has no daṇḍa either. (3) 'yato na tathā viprakṛṣṭam' (Y. ato, fn. 8): relative yataḥ is acceptable, so it is not proposed. (4) In the MS the kārikā at 3.50a l.2 appears to be written 'sārdhaṃ dvisāhasra-', and 3.50a l.3 seems to read 'pārśvaṃ samucchrāyeṇa' (Pradhan 'pārśvam ucchrāyeṇa'). Neither changes the sense. (5) The Tibetan alignment for s6063–s6068 and s6089–s6104 mixes D4090 with the commentary witnesses (D4091/D4095) and is off by a sentence in places."
+}

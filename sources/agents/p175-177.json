@@ -1,0 +1,291 @@
+{
+ "chunk": "p175-177",
+ "proposals": [
+  {
+   "page": 175,
+   "pradhan": "arbudā dviṃśatiguṇaprativṛddhyāyuṣaḥ pare",
+   "proposed": "arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ pare",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.56a line 3 (right part): ...kṣayāyuṣaḥ / arbudādviṃśatiguṇaprati... written continuously with the cluster dvi; the MS gives no word division, so it is equally arbudā viṃśati with a doubled d before v or arbudād viṃśati.",
+    "tib": "D4090 kārikā: ... til gcig phyung bas zad gyur pa / chu bur can gyi tshe yin te / gzhan gyi tshe ni nyi shur 'gyur: 'it is the lifespan of those in Arbuda; the others' lifespan is twentyfold'. Arbuda is the subject of the first half (nominative), not an ablative.",
+    "xuanzang": "kārikā not given in the dossier; the bhāṣya (61c22-27) says the Arbuda life is that of the sesame-vāha, the next twentyfold.",
+    "paramartha": "從婆訶百年，除麻盡為壽，頞浮陀二十，倍倍後餘壽: ambiguous on case.",
+    "yasomitra": "not commented here.",
+    "pradhan_fn": "fn 2: G. arbadā viṃśati (i.e. Gokhale divides arbudā viṃśati).",
+    "other": "vāhād ... kṣayāyuṣaḥ needs a subject; arbudāḥ (nom. pl., sandhi arbudā before v) supplies it, and pare 'the others' contrasts with it. Pradhan's dviṃśati is not a word."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "arbudādviṃśati (continuous)",
+    "Tib": "chu bur can gyi tshe yin te / gzhan gyi tshe ni nyi shur 'gyur",
+    "T1559": "頞浮陀二十，倍倍後餘壽"
+   },
+   "rationale": "Pradhan's division arbudā dviṃśati- yields the non-word dviṃśati. The kārikā means 'those in Arbuda have a life ending with the emptying of the vāha; the others have a life increasing twentyfold', so arbudāḥ is nominative and the compound begins viṃśati-, as the Tibetan shows and Gokhale reads."
+  },
+  {
+   "page": 176,
+   "pradhan": "tuṣitasthasyaikajātibaddhasya bodhisattvasya",
+   "proposed": "tuṣitasthasyaikajātipratibaddhasya bodhisattvasya",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.56a line 12 (left): tuṣitasthasyaikajātibaddhasya bo... The MS agrees with Pradhan.",
+    "tib": "D4090: byang chub sems dpa' skye ba gcig gis thogs pa: thogs pa normally renders pratibaddha ('held back by one birth').",
+    "xuanzang": "一生所繫菩薩 (does not distinguish).",
+    "paramartha": "一生補處菩薩 (does not distinguish).",
+    "yasomitra": "y17405 pratīka: ekajātipratibaddhasyeti, glossed y17406 ekajanmapratibadhabuddhatvasya.",
+    "pradhan_fn": "fn 2: Y. pratibaddhasya.",
+    "other": "ekajātipratibaddha is the standard term for the bodhisattva in Tuṣita."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56a",
+     "line": 12
+    }
+   ],
+   "witnesses": {
+    "MS": "ekajātibaddhasya",
+    "Tib": "skye ba gcig gis thogs pa",
+    "T1558": "一生所繫",
+    "T1559": "一生補處",
+    "Yaś": "ekajātipratibaddhasyeti (y17405)"
+   },
+   "rationale": "Yaśomitra's pratīka quotes the bhāṣya as ekajātipratibaddhasya, and the Tibetan thogs pa fits pratibaddha. The MS has the shorter baddha, which may be a haplographic or scribal simplification of the technical term. Possible only, since the MS and Pradhan agree."
+  },
+  {
+   "page": 176,
+   "pradhan": "jinādiṣṭasya jinabhūtasya śraddhādharmānusāriṇo",
+   "proposed": "jinādiṣṭasya jinadūtasya śraddhādharmānusāriṇo",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.56a line 12 (middle): jinādiṣṭasya jinadūtasya śraddhā... The akṣara after jina is d with subscript ū (same d-form as in ādiṣṭa), not bhū; the OCR's 'bhū' is a misreading.",
+    "tib": "D4090: rgyal bas bstan pa dang / rgyal ba'i thad du btang ba'i pho nya dang: 'the messenger sent by the Jina' = jinadūta.",
+    "xuanzang": "佛記佛使: 'prophesied by the Buddha, messenger of the Buddha'.",
+    "paramartha": "佛所記、佛所使.",
+    "yasomitra": "not commented here; but y8718 (another passage on persons who cannot die prematurely) explains jinadūto yo buddhena bhagavatā dūtaḥ kaścit saṃpreṣitaḥ.",
+    "pradhan_fn": "none at this word.",
+    "other": "jinabhūta 'who has become a Jina' cannot belong to a list of persons who do not die an untimely death before reaching a goal; the parallel list known to Yaśomitra has jinadūta."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56a",
+     "line": 12
+    }
+   ],
+   "witnesses": {
+    "MS": "jinadūtasya",
+    "Tib": "rgyal ba'i thad du btang ba'i pho nya",
+    "T1558": "佛使",
+    "T1559": "佛所使",
+    "Yaś": "jinadūto yo buddhena ... dūtaḥ saṃpreṣitaḥ (y8718, parallel)"
+   },
+   "rationale": "All three translations have 'messenger of the Jina', the MS reads jinadūtasya on inspection, and Yaśomitra knows jinadūta as a person who cannot be killed. Pradhan's jinabhūtasya is a misreading (d/bh) that makes no sense in the list."
+  },
+  {
+   "page": 176,
+   "pradhan": "noktamiti vaktavyaṃ nānā ca sarveṣāṃ vyavasthānamatastasyāpi",
+   "proposed": "noktam iti vaktavyam / nāmnā ca sarveṣāṃ vyavasthānam atas tasyāpi",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.56b line 2 (end): ...noktam iti vaktavyaṃ nāmnā; line 3 begins ca sarveṣāṃ vyavasthānam atas tasyāpi paryanto vaktavyaḥ. The MS clearly has nāmnā.",
+    "tib": "D4090: de dag thams cad kyi rnam par gzhag pa yang ming yin pas de'i mtha' yang brjod par bya ste: 'since the establishment of all of these is by name, the limit of that [name] too must be stated'.",
+    "xuanzang": "only paraphrases (二量不同未說應說).",
+    "paramartha": "如此一切用名分別，此名窮量，亦應顯說: 'all these are distinguished by name; the limit of this name too should be stated'.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none.",
+    "other": "tasyāpi paryantaḥ needs an antecedent other than yojana and varṣa; the kārikā that follows gives three limits, of rūpa, nāman and adhvan, so nāman is the antecedent."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56b",
+     "line": 2
+    },
+    {
+     "side": "3.56b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "nāmnā ca sarveṣāṃ",
+    "Tib": "thams cad kyi rnam par gzhag pa yang ming yin pas",
+    "T1559": "一切用名分別，此名窮量"
+   },
+   "rationale": "nānā 'various' leaves tasyāpi without a referent; the argument is that everything is fixed by name, therefore the limit of name (akṣara) must also be given, which is exactly what the next kārikā does. The MS, the Tibetan and Paramārtha all have nāmnā / 'by name'."
+  },
+  {
+   "page": 176,
+   "pradhan": "balavatpuruṣāṅgyamātreṇa pañcaṣaṣṭiḥ kṣaṇā",
+   "proposed": "balavatpuruṣācchaṭāmātreṇa pañcaṣaṣṭiḥ kṣaṇā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.56b line 5 (right): ...gacchati / balavatpuruṣācchaṭāmātreṇa paṃcaṣaṣṭi kṣaṇā... The cluster cch followed by ṭā is clear (the OCR's 'kṣaḥ // sāteśa' is a misreading).",
+    "tib": "D4090: skyes bu stobs dang ldan pa'i se gol gtogs pa tsam gyis: 'by the mere snap of the fingers of a strong man' (se gol = acchaṭā).",
+    "xuanzang": "如壯士一疾彈指頃六十五剎那.",
+    "paramartha": "強力丈夫一彈指頃，經六十五剎那.",
+    "yasomitra": "not commented here (acchaṭā occurs in the Vyākhyā elsewhere, y22294, as a sound).",
+    "pradhan_fn": "fn 10: MS. vela... (for bala-), nothing for the following word.",
+    "other": "aṅgya is not a word; acchaṭā 'finger snap' is the standard measure in this definition."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "balavatpuruṣācchaṭāmātreṇa",
+    "Tib": "skyes bu stobs dang ldan pa'i se gol gtogs pa tsam gyis",
+    "T1558": "壯士一疾彈指頃",
+    "T1559": "強力丈夫一彈指頃"
+   },
+   "rationale": "The MS, the Tibetan and both Chinese versions all have the finger snap (acchaṭā). The base text's aṅgya- is a non-word. It may be a misprint in Pradhan or a slip in our transcription of it; the correct text is acchaṭāmātreṇa either way."
+  },
+  {
+   "page": 176,
+   "pradhan": "tāni sapta likṣāstadudbhavā yūketyarthaḥ",
+   "proposed": "tāni sapta likṣāḥ / tāḥ sapta tadudbhavā yūkety arthaḥ",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.56b line 9: tāni sapta likṣās tadudbhavā yūkety arthaḥ, as in Pradhan. The MS has no extra words.",
+    "tib": "D4090: sro ma bdun la ni de las byung ba ste / sro ma las byung ba ni shig ces bya ba'i tha tshig go: 'seven likṣā make the tadudbhava; the one arising from likṣā means yūkā'. D4091 also has de bdun la ni sro ma'o / de bdun la ni de las byung ba ste.",
+    "xuanzang": "隙塵七為蟣，七蟣為一虱.",
+    "paramartha": "七隙光中塵為一蟣，七蟣為一虱.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none.",
+    "other": "Every other step of the series is stated as 'seven X = Y'; as transmitted, the likṣā→yūkā step is only implied by the gloss."
+   },
+   "ms_ref": [
+    {
+     "side": "3.56b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "tāni sapta likṣās tadudbhavā yūkety arthaḥ",
+    "Tib": "sro ma bdun la ni de las byung ba ste",
+    "T1558": "七蟣為一虱",
+    "T1559": "七蟣為一虱"
+   },
+   "rationale": "The Tibetan and both Chinese versions state 'seven likṣā = one yūkā' as a separate step, which the Sanskrit lacks. A haplography (sapta ... sapta) in the Sanskrit tradition is plausible, but the translators may also have spelled out what the gloss implies, so this is possible only."
+  },
+  {
+   "page": 177,
+   "pradhan": "vyāsenetyarthaḥ",
+   "proposed": "vyāmetyarthaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.57a line 3 (middle): dhanuḥ / vyā?etyarthaḥ / pañcaśatāny eṣāṃ. The akṣara after vyā has e-mātrā and is m, l or s (similar shapes in this hand). The OCR has le, and Pradhan's footnote reports se. There is no -na-, so MS has vyā?ety arthaḥ, which suits vyāmety arthaḥ.",
+    "tib": "D4090: khru bzhi la ni gzhu gang ngo / 'dom gang ngo zhes bya ba'i tha tshig go: ''dom gang (a fathom = vyāma) is meant'.",
+    "xuanzang": "no help in the dossier.",
+    "paramartha": "四肘名一尋，亦名一弓: 尋 = a fathom (vyāma).",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "fn 2: MS. vyāsetyarthaḥ.",
+    "other": "Four hastas (cubits) = one vyāma, the span of the outstretched arms; the gloss identifies dhanus with the vyāma. Pradhan's vyāsena 'in breadth' is his conjecture from the MS form vyāse-."
+   },
+   "ms_ref": [
+    {
+     "side": "3.57a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "vyā(m/l/s)etyarthaḥ",
+    "Tib": "'dom gang ngo zhes bya ba'i tha tshig go",
+    "T1559": "四肘名一尋，亦名一弓"
+   },
+   "rationale": "The Tibetan ('dom) and Paramārtha (尋) both gloss dhanus as a fathom, i.e. vyāma, and the MS form vyā?ety arthaḥ is vyāmety arthaḥ with m/s confusion. Pradhan's vyāsena is a conjecture with no support in the translations."
+  },
+  {
+   "page": 177,
+   "pradhan": "krośamātraṃ ca grāmādi raṇyamiṣṭam",
+   "proposed": "krośamātraṃ ca grāmād araṇyam iṣṭam",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.57a line 4: krośaḥ / krośamātraṃ ca grāmād araṇyam iṣṭaṃ (grāmādaraṇya-, no i-mātrā).",
+    "tib": "D4090: grong nas rgyang grags tsam gyi thag la ni dgon pa yin par 'dod do: 'at a distance of one krośa from the village is held to be araṇya'.",
+    "xuanzang": "no help in the dossier.",
+    "paramartha": "亦名村亦名阿練若: does not match the construal.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none.",
+    "other": "The kārikā krośo 'raṇyaṃ ca tan matam is glossed: araṇya is one krośa away from the village (grāmāt, ablative)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.57a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "grāmādaraṇyam iṣṭaṃ",
+    "Tib": "grong nas rgyang grags tsam gyi thag la ni dgon pa",
+    "T1559": "亦名阿練若"
+   },
+   "rationale": "grāmādi 'village etc.' plus the non-word raṇyam makes no sense. The MS and the Tibetan ('from the village') give grāmād araṇyam, the gloss of the kārikā's araṇya."
+  },
+  {
+   "page": 177,
+   "pradhan": "te'ṣṭau yojanamityāhuḥ",
+   "proposed": "te'ṣṭau yojanamityāhuḥ / te'ṣṭau krośā yojanamityāhuḥ /",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.57a line 4: te'ṣṭau yojanam ity āhuḥ / te'ṣṭau krośā yojanam ity āhuḥ / uktaṃ yojanasya pramāṇam. The bhāṣya repetition is clearly present.",
+    "tib": "D4090 and D4091: de brgyad dpag tshad ces bya'o / rgyang grags de dag brgyad la dpag tshad ces bya'o: the kārikā and then the bhāṣya gloss.",
+    "xuanzang": "說八俱盧舍為一踰繕那 (the krośa is named).",
+    "paramartha": "偈曰：此八一由旬。釋曰：此八俱盧舍為一由旬: kārikā and bhāṣya both present.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none.",
+    "other": "Throughout the passage each kārikā quarter is followed by a bhāṣya gloss; here the gloss supplies the referent of te (the krośas)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.57a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "te'ṣṭau krośā yojanam ity āhuḥ",
+    "Tib": "rgyang grags de dag brgyad la dpag tshad ces bya'o",
+    "T1558": "八俱盧舍為一踰繕那",
+    "T1559": "釋曰：此八俱盧舍為一由旬"
+   },
+   "rationale": "Pradhan dropped the bhāṣya sentence that glosses te with krośāḥ, probably by eye-skip over the identical ending yojanam ity āhuḥ. The MS, the Tibetan and Paramārtha all have it."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 175,
+   "base": "sa pretānāmhorātraḥ",
+   "probably": "sa pretānām ahorātraḥ"
+  },
+  {
+   "page": 175,
+   "base": "viṃśati rbudā",
+   "probably": "viṃśatirarbudā"
+  },
+  {
+   "page": 175,
+   "base": "[evameṣāmāyuṣmatāṃ",
+   "probably": "evameṣāmāyuṣmatāṃ (stray bracket)"
+  },
+  {
+   "page": 176,
+   "base": "prasi- ddhameveti",
+   "probably": "prasiddhameveti (line-break hyphen)"
+  }
+ ],
+ "notes": "The MS sides for this stretch (3.55b-3.57a) are well legible. Checked on the images: arbudādviṃśati (3.56a l3), ekajātibaddhasya and jinadūtasya (3.56a l12), nāmnā ca (3.56b l2-3), samānākhyānārtham (3.56b l3, agrees with Pradhan), ācchaṭāmātreṇa (3.56b l5), likṣās tadudbhavā (3.56b l9), vyā?ety arthaḥ (3.57a l3), grāmād araṇyam and the repeated te'ṣṭau krośā yojanam ity āhuḥ (3.57a l4). Considered but not proposed: teṣāṃ samānākhyānārtham (Tib yang dag par bstan pa'i phyir might suggest samākhyāna, but the MS agrees with Pradhan and the sense 'a common account' is acceptable); śraddhādharmānusāriṇo (Y. śraddhānusāridharmānusāriṇoḥ is a gloss; the sandhi -ṇo before b- should be -ṇor, which is minor); tridaśāhorātrā (= 30, acceptable); cūḍikā/cūlikā (Yaś cūlikā; orthographic). The base-text form aṅgya- in balavatpuruṣāṅgyamātreṇa may be a transcription slip rather than Pradhan's misprint; please check against the print. The Tibetan D4090 has khal brgyad cu pa (80) for viṃśatikhārīka; D4091 and both Chinese have 20, so no change there."
+}

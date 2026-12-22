@@ -1,0 +1,91 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  127,
+  140
+ ],
+ "pages_read": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 134,
+   "printed_page": "118",
+   "note": "7",
+   "quote": "梵文は āmnāyamānā であるが、シャーストリ本のように、『称友疏』の引用によって、これを a-mlāyamānā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 204,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "āmnāyamānā hi buddhānāṃ",
+   "new": "amlāyamānā hi buddhānāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Shastri",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (7) is in the bhāṣya translation on PDF p.121 (意気銷沈しているものではない); note printed on p.134 (printed 118). Pradhan fn. 4 already gives Y. amlāyamānā; Funahashi's Vy translation (p.130) explains it as a present participle in -māna. Checked on image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 134,
+   "printed_page": "118",
+   "note": "8",
+   "quote": "梵文は -eka-tānā であるが、シャーストリ本のように -eka-santānā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 204,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "kuśalaikatānā hi buddhānāṃ",
+   "new": "kuśalaikasaṃtānā hi buddhānāṃ",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Marker (8) on PDF p.122 (善の一相続). Book prints -eka-santānā (= saṃtānā); Pradhan fn. 5 says MS looks like ...saṃtānā (sa possibly cancelled), Y. ...tānā. Funahashi's Vy translation (p.130: 善の一相続 (saṃtāna) = prabandha) supports saṃtāna. Checked on image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 134,
+   "printed_page": "118",
+   "note": "10",
+   "quote": "プラダン本の脚註のように、括弧の中は称友疏の所引から補ったもの。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 205,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "vijñaptiriti/ evaṃ 3 vaktavyam",
+   "new": "evaṃ tu vaktavyam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Marker (10) verified on image of PDF p.123 (printed 107) at the bracketed 〔これとは異なって〕 before 次のように説かれるべきである. The note says the bracket is supplied from Yaśomitra's citation 'as in Pradhan's footnote'; Pradhan fn. 3 on p.205 reads 'Y. adds tu', so the supplied word is adversative tu (rendered これとは異なって), not 'anyathā' as the first pass inferred. Our transcription keeps the footnote digit 3 in 'evaṃ 3 vaktavyam'.",
+   "audit": "corrected"
+  }
+ ]
+}

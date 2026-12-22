@@ -1,0 +1,21 @@
+{"tag": "ch4_funahashi", "pages": [547, 560], "pages_read": [547,548,549,550,551,552,553,554,555,556,557,558,559,560], "notes_seen": 10,
+ "items": [
+  {"jp_page": 548, "printed_page": "五三二", "note": "1",
+   "quote": "註(1) 梵文は lipi- であるが、lipir とすべきであろう。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 275, "pradhan_line": 1, "cited_ref": "梵文二七五頁一行",
+   "old": "lipimudrāgaṇanā kāvyaṃ", "new": "lipir mudrā gaṇanā kāvyaṃ", "already": false,
+   "evidence": ["conjecture"], "stance": "suggests",
+   "comment": "Note marker (1) is on PDF p. 546 after 「…数である」 in the AKBh translation of the opening question; note text printed on p. 548. Book reads nominative lipir instead of compound-initial lipi-; the word division of the rest (mudrā gaṇanā) is our inference."},
+  {"jp_page": 548, "printed_page": "五三二", "note": "2",
+   "quote": "(2) 平川索引のように、梵文 samutthāpanam を sasamutthānam と訂正する。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 275, "pradhan_line": 5, "cited_ref": "梵文二七五頁一行",
+   "old": "kāyakarma samutthāpanam", "new": "kāyakarma sasamutthānam", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Marker (2) on p. 546 after 「身業と及び能等起とである」. Pradhan fn. 2 gives Y. (Yaśomitra) samemutthānam (sic)."},
+  {"jp_page": 552, "printed_page": "五三六", "note": "2",
+   "quote": "(2) 「おわり (samāptam)」の語が落ちている。",
+   "target": "AKBh", "kind": "insert", "pradhan_page": 275, "pradhan_line": 20, "cited_ref": "",
+   "old": "caturthaṃ kośasthānamiti", "new": "caturthaṃ kośasthānaṃ samāptam iti", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Marker (2) on p. 549 in the AKBh colophon (「第四倶舎処〔おわり〕」, supplied in brackets). Source not named; position of samāptam before iti is our inference."}
+ ]}

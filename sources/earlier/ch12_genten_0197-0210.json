@@ -1,0 +1,15 @@
+{"tag": "ch12_genten", "pages": [197, 210], "pages_read": [197,198,199,200,201,202,203,204,205,206,207,208,209,210], "notes_seen": 7,
+ "items": [
+  {"jp_page": 210, "printed_page": "206", "note": "1",
+   "quote": "原文は奇妙にも andhatvāt（暗いから）となっているが、諸訳や称友疏は明らかに acchatvāt に一致している。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 24, "pradhan_line": 23, "cited_ref": "",
+   "old": "maṇiprabhāvadandhatvāt", "new": "maṇiprabhāvadacchatvāt", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha", "Yaśomitra", "parallel"], "stance": "suggests",
+   "comment": "Note refers to translation p. 205 (PDF 207) 宝珠の光のように透明であるから (na cāpi cchindanti). Pradhan fn 14 records Y. ...d acchatvāt; the same phrase on p. 25 (nendriyāṇy acchatvān maṇiprabhāvat) already reads acchatvāt. The book does not formally emend but says all translations and Yaśomitra agree with acchatvāt; the translation follows acchatvāt."},
+  {"jp_page": 204, "printed_page": "200", "note": "1",
+   "quote": "このあとに新訳は「以行相麤外門転故」という句を置く。チベット訳にもそれに相当する句があり、安慧疏（Sthi 238-4-3）にも見出される。",
+   "target": "uncertain", "kind": "insert", "pradhan_page": 22, "pradhan_line": 4, "cited_ref": "",
+   "old": "avadhāraṇārtho hiśabdaḥ//", "new": "avadhāraṇārtho hiśabdaḥ [+ phrase = Xuanzang 以行相麤外門転故, wording not given]//", "already": false,
+   "evidence": ["Xuanzang", "Tib", "other: Sthiramati"], "stance": "doubts",
+   "comment": "Note marker after こそという語は確言するためである (avadhāraṇārtho hiśabdaḥ). The book only points out that Xuanzang and the Tibetan have an extra reason clause (because their mode of activity is coarse and turned outward) absent from Pradhan's Sanskrit; it proposes no Sanskrit wording and does not add it to its translation. Exact placement in Xuanzang is right after 五識界定與尋伺相應, i.e. possibly after nityam ete vitarkavicārābhyāṃ saṃprayuktāḥ."}
+ ]}

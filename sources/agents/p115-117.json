@@ -1,0 +1,186 @@
+{
+  "chunk": "p115-117",
+  "proposals": [
+    {
+      "page": 115,
+      "pradhan": "rūpiṇaḥ santi nānātvakāyā ekatvasaṃjñinastadyathā",
+      "proposed": "rūpiṇaḥ santi sattvā nānātvakāyā ekatvasaṃjñinastadyathā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.5b line 9 (checked): रूपिणः सन्ति सत्वा नानात्वकाया एकत्वसंज्ञि-, i.e. sattvā present.",
+        "tib": "sems can gzugs can lus tha dad cing 'du shes gcig pa dag kyang yod de (sems can = sattvāḥ), in both D4090 and the D4091 citation.",
+        "xuanzang": "有色有情身異想一 (有情 = sattvāḥ)",
+        "paramartha": "有色眾生身異想一 (眾生 = sattvāḥ)",
+        "yasomitra": "not commented here; his citation of the sūtra list (y13561) has rūpiṇaḥ santi sattvā nānātvakāyā... for the first item and says the 2nd-4th are as in the vijñānasthitis (y13563).",
+        "pradhan_fn": "none",
+        "other": "The other three sūtra formulae in this passage (s4253, s4278, s4299) all read rūpiṇaḥ santi sattvā ...; only the second lacks sattvā."
+      },
+      "ms_ref": [{"side": "3.5b", "line": 9}],
+      "witnesses": {"MS": "rūpiṇaḥ santi satvā nānātvakāyā", "Tib": "sems can gzugs can", "T1558": "有色有情", "T1559": "有色眾生"},
+      "rationale": "The sūtra formula for the second vijñānasthiti has the same shape as the other three, all of which have sattvā. The MS, the Tibetan and both Chinese versions have the word, so its absence in Pradhan is an omission (his or possibly our transcription's)."
+    },
+    {
+      "page": 115,
+      "pradhan": "ityabhinnakārasaṃjñānādekatvasaṃjñinaḥ",
+      "proposed": "ityabhinnakāraṇasaṃjñānādekatvasaṃjñinaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.5b line 11 (checked): -त्यभिन्नकारणसंज्ञानादेकत्वसंज्ञिनः, with कारण clearly written.",
+        "tib": "'du shes kyi rgyu tha mi dad pa'i phyir (rgyu = kāraṇa/hetu): 'because the cause of the perception is not different'.",
+        "xuanzang": "同想一因故名想一 (一因 = abhinnakāraṇa)",
+        "paramartha": "由同思想大梵為一因故，故言想一 (一因)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The point is that Brahmā and his retinue both perceive one and the same cause (Brahmā as creator). 'abhinnākāra' (same aspect) does not fit the compound as printed (-kāra-, not -ākāra-) and is not what the translations render."
+      },
+      "ms_ref": [{"side": "3.5b", "line": 11}],
+      "witnesses": {"MS": "abhinnakāraṇasaṃjñānād", "Tib": "'du shes kyi rgyu tha mi dad pa'i phyir", "T1558": "同想一因", "T1559": "大梵為一因"},
+      "rationale": "Their 'unity of perception' consists in perceiving an identical cause, namely Brahmā as their maker. The MS reads abhinnakāraṇa-, and the Tibetan (rgyu) and both Chinese versions (一因) translate kāraṇa. Pradhan's abhinnakāra- has lost an akṣara."
+    },
+    {
+      "page": 116,
+      "pradhan": "sāmantakādupekṣendriyaṃ saṃmukhībhavanti",
+      "proposed": "sāmantakādupekṣendriyaṃ saṃmukhīkurvanti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.6b line 3 (checked): उपेक्षेन्द्रियं संमुखीभवन्ति, so the MS agrees with Pradhan here. The next clause on the same line and line 4 has संमुखीकुर्वन्ति.",
+        "tib": "btang snyoms kyi dbang po mngon (sum) du byed (do/la): 'make present', the same verb as in the next sentence (mngon du byed de).",
+        "xuanzang": "起近分地捨根現前 (起…現前: they cause it to appear, as in the next sentence)",
+        "paramartha": "從方便地引捨根令現前 (引…令現前: causative)",
+        "yasomitra": "y13512 quotes this sentence (adapted to the Śubhakṛtsnas): te hi maulyāṃ bhūmau sukhendriyaparikhinnāḥ sāmantakopekṣendriyaṃ saṃmukhīkurvaṃtīti",
+        "pradhan_fn": "fn 7: 'Is it saṃmukhīkurvanti? MS. ...bhavanti.'",
+        "other": "With the plural agent te and the object upekṣendriyaṃ, the intransitive saṃmukhībhavanti does not construe. The parallel clause in s4285 has saumanasyendriyaṃ saṃmukhīkurvanti."
+      },
+      "ms_ref": [{"side": "3.6b", "line": 3}],
+      "witnesses": {"MS": "upekṣendriyaṃ saṃmukhībhavanti", "Tib": "mngon du byed", "T1558": "起…現前", "T1559": "引…令現前", "Yaś": "sāmantakopekṣendriyaṃ saṃmukhīkurvaṃti"},
+      "rationale": "The gods (te, plural) bring the faculty of equanimity into presence, so the construction needs the transitive saṃmukhīkurvanti, as in the immediately following parallel clause. Yaśomitra quotes the sentence with saṃmukhīkurvanti, and the Tibetan and both Chinese versions translate a transitive or causative verb. The MS's saṃmukhībhavanti is a scribal anticipation of -bhavanti that Pradhan printed against his own doubt."
+    },
+    {
+      "page": 116,
+      "pradhan": "dharmaratiparikhinnāḥ kāmaratimiti",
+      "proposed": "dharmaratiparikhinnāḥ punaḥ kāmaratimiti",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.6b line 5 (checked): धर्मरतिपरिखिन्नाः पुनः कामरतिमिति, so punaḥ is present.",
+        "tib": "chos kyi dga' bas yongs su skyo nas ni yang 'dod pa'i dga' ba ... (ni yang = punaḥ)",
+        "xuanzang": "厭法樂已復受欲樂 (復 = punaḥ)",
+        "paramartha": "厭極法樂更受欲樂 (更 = punaḥ)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This is the simile of the preceding sentence, where the return to the main stage is marked by punar (punar maulyā bhūmeḥ). The simile repeats that structure."
+      },
+      "ms_ref": [{"side": "3.6b", "line": 5}],
+      "witnesses": {"MS": "dharmaratiparikhinnāḥ punaḥ kāmaratim iti", "Tib": "ni yang", "T1558": "復受欲樂", "T1559": "更受欲樂"},
+      "rationale": "The MS, the Tibetan and both Chinese versions all mark the return to sensual pleasure with 'again', which mirrors punar maulyā bhūmeḥ in the sentence being illustrated. Pradhan has dropped the word."
+    },
+    {
+      "page": 116,
+      "pradhan": "sūtra uktaṃ \"yathā te nānātvasaṃjñinaḥ / tatra ye sattvā",
+      "proposed": "sūtra uktaṃ yathā te nānātvasaṃjñinaḥ / \"tatra ye sattvā",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.6b line 8 (checked): सूत्र उक्तं यथा ते नानात्वसंज्ञिनः । तत्र ये सत्वा. The wording agrees with Pradhan, and the MS has no quotation marks.",
+        "tib": "D4090: mdo sde pa rnams ni mdo las [tatra ye sattvā … quoted] zhes de dag ji ltar 'du shes tha dad pa dag yin par bshad de. 'yathā te nānātvasaṃjñinaḥ' is rendered outside the quotation, as the content of what the sūtra explains.",
+        "xuanzang": "有餘契經釋彼天中有想異義，謂極光淨有天新生… ('another sūtra explains the sense of their diverse perception, namely…'). The yathā-clause is the frame, not sūtra wording.",
+        "paramartha": "有經顯彼想不一。經言… ('a sūtra shows their non-single perception. The sūtra says: …'). The quotation begins after this sentence.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sūtra text proper starts with tatra ye sattvā ābhāsvare devanikāye … and ends at antarhita iti (s4297). 'yathā te nānātvasaṃjñinaḥ' is Vasubandhu's statement of what the sūtra shows."
+      },
+      "ms_ref": [{"side": "3.6b", "line": 8}],
+      "witnesses": {"MS": "sūtra uktaṃ yathā te nānātvasaṃjñinaḥ / tatra ye satvā", "Tib": "mdo las … zhes de dag ji ltar 'du shes tha dad pa dag yin par bshad", "T1558": "有餘契經釋彼天中有想異義", "T1559": "有經顯彼想不一。經言"},
+      "rationale": "Pradhan opens the sūtra quotation at yathā, but 'how they are of diverse perception' is the Sautrāntika's framing ('it is stated in a sūtra how they are nānātvasaṃjñin'). All three translations treat it as outside the sūtra wording, so the quotation should begin at tatra ye sattvā."
+    },
+    {
+      "page": 116,
+      "pradhan": "sahaivaiṣā'rciḥ śūnyaṃ brāhmaṃ vimānaṃ",
+      "proposed": "mā haivaiṣā'rciḥ śūnyaṃ brāhmaṃ vimānaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.6b line 10 (checked with a close crop): after आपद्यन्ते। the MS has मा(?)हैवैषार्चिः शून्यं ब्राह्मं. The first akṣara is m-, not s-, as Pradhan's footnote also says. Whether the ā-stroke is distinct is not quite certain.",
+        "tib": "D4090: me lce de … 'dir 'ong bar 'gyur na mi rung ngo ('it would be terrible if it came here'). D4091: 'dir 'ong bar mi 'gyur ram ('might it not come here?'). Both express apprehension.",
+        "xuanzang": "勿彼火焰燒盡梵宮令彼皆空上侵我處 (勿 = mā: 'may it not…')",
+        "paramartha": "謂火光焰勿燒空梵王處，已從下至於我處 (勿 = mā)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 9: 'MS. looks like mahaivaiṣārciḥ'",
+        "other": "mā haiva + future (āgamiṣyati) is the idiom for fearful apprehension ('let it not…!'). It is what the frightened newly-arisen gods say, and the older gods answer mā bhaiṣṭa. Pradhan's sahaiva ('together with') gives no sense."
+      },
+      "ms_ref": [{"side": "3.6b", "line": 10}],
+      "witnesses": {"MS": "mā haivaiṣārciḥ (Pradhan: 'looks like mahaivaiṣārciḥ')", "Tib": "'ong bar 'gyur na mi rung ngo / 'ong bar mi 'gyur ram", "T1558": "勿彼火焰…", "T1559": "勿燒…"},
+      "rationale": "The newly arisen Ābhāsvara gods fear that the flame, having burnt the empty Brahmā palace, will come up to them: 'mā haiva … āgamiṣyati' ('may it not come here!'). The MS has m-, and both Chinese versions (勿) and the Tibetan render a prohibitive or apprehensive particle. Pradhan's sahaiva is a misreading of the MS."
+    },
+    {
+      "page": 116,
+      "pradhan": "bhītā bhītasaṃjñitvācca",
+      "proposed": "bhītābhītasaṃjñitvācca",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.7a line 2 (checked, close crop): -गमसंज्ञित्वात् भी[?]संज्ञित्वाच्च. Only about two akṣaras stand between -tvāt and saṃjñi-, so the MS seems to have just bhīta- (in line with Pradhan fn 11). The cramped akṣaras are not fully legible.",
+        "tib": "skrag pa dang mi skrag par 'du shes pa'i phyir ('because they perceive [themselves as] frightened and not frightened'), in D4090 and D4091.",
+        "xuanzang": "怖不怖想 ('perception of fear and of no fear')",
+        "paramartha": "怖不怖想故",
+        "yasomitra": "y13523-24: bhītabhītasaṃjñitvāt. yathākramam aciraciropapannatvāt te nānātvasaṃjñinaḥ. 'yathākramam' assigns the two members to the newly arisen and the long-established gods respectively, so the compound is bhītābhīta-.",
+        "pradhan_fn": "fn 11: 'MS. seems to drop bhītā'",
+        "other": "Parallel to āgamavyapagama- in the same sentence: two opposite perceptions held by two groups of gods. That diversity is what makes them nānātvasaṃjñinaḥ."
+      },
+      "ms_ref": [{"side": "3.7a", "line": 2}],
+      "witnesses": {"MS": "bhīta(?)saṃjñitvāc ca (bhītā apparently dropped)", "Tib": "skrag pa dang mi skrag par 'du shes pa'i phyir", "T1558": "怖不怖想", "T1559": "怖不怖想", "Yaś": "bhīta[ā]bhītasaṃjñitvāt … yathākramam"},
+      "rationale": "The diversity of perception lies in some gods perceiving themselves as frightened and others as not frightened (the old gods reassure the new ones). That calls for the dvandva bhītābhīta-saṃjñitvāt. Pradhan's separated bhītā bhīta- yields a nominative 'frightened' plus 'perceiving fright', which loses the contrast. The Tibetan, both Chinese versions and Yaśomitra's yathākramam all require bhīta + abhīta."
+    },
+    {
+      "page": 117,
+      "pradhan": "bhavāgrānapaṭupracāratvānna",
+      "proposed": "bhavāgramapaṭupracāratvānna",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.7b line 3 (checked, close crop): शुद्धावासान् । भवाग्रान पटुप्रचारत्वान्न विज्ञानस्थि-. The MS seems to have bhavāgrān (n), as Pradhan prints. The akṣaras between śuddhāvāsān and bhavāgrā- are cramped and not fully certain.",
+        "tib": "srid pa'i rtse mo ni rgyu ba mi gsal ba'i phyir rnam par shes pa gnas pa ma yin no ('the Peak of Existence is not a vijñānasthiti because its activity is not clear'). bhavāgra is the nominative subject.",
+        "xuanzang": "有頂昧劣故非識住 (有頂 subject)",
+        "paramartha": "有頂心細昧故，彼非識住 (有頂 subject)",
+        "yasomitra": "y13554-56: apaṭupracāratvād iti. cittacaittānām atra mandapracāratvāt (atra = in bhavāgra)",
+        "pradhan_fn": "none",
+        "other": "bhavāgrān (acc. pl.) has no governing word. The preceding accusative śuddhāvāsān depends on praveṣṭukāmāḥ, but the Peak of Existence is not something the āryas of the 4th dhyāna wish to enter. It is the third item of the list (durgati, 4th dhyāna, bhavāgra) and needs the nominative singular."
+      },
+      "ms_ref": [{"side": "3.7b", "line": 3}],
+      "witnesses": {"MS": "bhavāgrān apaṭupracāratvān na", "Tib": "srid pa'i rtse mo ni", "T1558": "有頂", "T1559": "有頂", "Yaś": "apaṭupracāratvād iti"},
+      "rationale": "The sentence moves to the third excluded place, the Peak of Existence, which is not a vijñānasthiti because of the dullness of its mental activity. The subject must be bhavāgram (nom. sg.), as all translations construe it. Pradhan's bhavāgrān (from the MS) is a scribal n for m before a vowel, or was attracted to the preceding śuddhāvāsān. A locative bhavāgre 'paṭu- is also conceivable, hence 'possible'."
+    },
+    {
+      "page": 117,
+      "pradhan": "sthitivedanopagā",
+      "proposed": "sthitirvedanopagā",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.7b line 8 (checked): रूपोपगा विज्ञानविज्ञानस्थितिर्वेदनोपगा, with dittography of vijñāna (Pradhan fn 2) but the visarga-r before vedanopagā clearly written.",
+        "tib": "rnam par shes pa gnas pa gzugs su nye bar 'gro ba dang / tshor bar (yang) nye bar 'gro ba dang … (separate items)",
+        "xuanzang": "識隨色住，識隨受住… (separate items)",
+        "paramartha": "愛色識住、愛受識住… (separate items)",
+        "yasomitra": "y13596: rūpopagā vijñānasthitir iti",
+        "pradhan_fn": "fn 2: 'MS. vijñāna vijñāna...'",
+        "other": "The sūtra list is rūpopagā vijñānasthitir vedanopagā saṃjñopagā saṃskāropagā. 'sthitivedanopagā' is not a valid compound in this list."
+      },
+      "ms_ref": [{"side": "3.7b", "line": 8}],
+      "witnesses": {"MS": "vijñānavijñānasthitir vedanopagā", "Tib": "rnam par shes pa gnas pa gzugs su nye bar 'gro ba dang / tshor bar nye bar 'gro ba", "T1558": "識隨色住，識隨受住", "T1559": "愛色識住、愛受識住", "Yaś": "rūpopagā vijñānasthitir"},
+      "rationale": "vijñānasthitiḥ is the nominative head of rūpopagā and must stand as a separate word before vedanopagā. The MS writes -sthitir vedanopagā. Pradhan's (or our transcription's) sthitivedanopagā drops the -r and fuses the two items. It may be a slip of the OCR near Pradhan's footnote marker 2; if Pradhan prints -sthitir-, this entry should move to transcription suspects."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 116, "base": "punamaulyā bhūmeḥ", "probably": "punarmaulyā bhūmeḥ (MS 3.6b l.3-5 also has punar maulyā)"},
+    {"page": 116, "base": "te nānātvasaṃjñino 'na sukhāduḥkhāsukhasaṃjñitvāditi", "probably": "te nānātvasaṃjñino na sukhāduḥkhāsukhasaṃjñitvāditi (stray mark)"},
+    {"page": 117, "base": "praveṣṭukāmā 'āryāḥ", "probably": "praveṣṭukāmā āryāḥ (stray mark)"},
+    {"page": 115, "base": "grāmopacāra grahaṇavat", "probably": "grāmopacāragrahaṇavat (footnote-marker space)"},
+    {"page": 115, "base": "brahmaṇā sṛṣṭā iti 1,", "probably": "brahmaṇā sṛṣṭā iti / (stray '1,')"},
+    {"page": 116, "base": "saṃmukhībhavanti /7", "probably": "saṃmukhībhavanti / (footnote digit 7)"},
+    {"page": 117, "base": "akāmakāḥ 1 karmarākṣasairāvāsyante", "probably": "akāmakāḥ karmarākṣasairāvāsyante (footnote digit)"}
+  ],
+  "notes": "MS sides 3.4b-3.7b are well legible. Checked on the images and found to agree with Pradhan (so not proposed): grāmopacāra- (3.5a l.2, no -vi-, against Y.'s grāmopavicāra); cyutideśa evotpādanāt in s4237 (3.5a l.7, MS has utpādanāt; s4239 has utpādāt, and utpādāt could be considered there too); avyākṛtā eva tu gatayaḥ in s4246 (3.5a l.11, no anivṛta- although Tib and both Chinese versions render anivṛtāvyākṛta); pūrvanivāsam asmārṣuḥ (3.6a l.4, against Y. anvasmārṣuḥ, which is Yaśomitra's paraphrase); samanusmaranta eva (3.6a l.9; Tib de ltar might suggest evaṃ, but the MS has eva). Pradhan's labdhāyāṃ vā (Y. ca), pratisaṃdhicittāni (Y. saṃdhi-), sthātuḥ parihāreṇa (Y. parivarjanena, which is probably a gloss) were left as they are. In the Tibetan the phrase rim bzhin du rig par bya'o comes after the kārikā (s4249-52); the Sanskrit MS has yathākramaṃ veditavyāḥ before it, as in Pradhan. In s4237-s4245 the translation alignment is off by about one sentence."
+}

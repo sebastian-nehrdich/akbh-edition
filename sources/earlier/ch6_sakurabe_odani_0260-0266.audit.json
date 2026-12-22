@@ -1,0 +1,19 @@
+{"tag": "ch6_sakurabe_odani", "pages": [260, 266], "pages_read": [256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266], "notes_seen": 13,
+ "items": [
+  {"jp_page": 263, "printed_page": "243", "note": "1",
+   "quote": "abhiyuktāvhāhi-mārgatvāt は平川索引（III）では abhiyukta-vāhi-mārgatvāt と訂正されているが、訂正しない方がよい。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 359, "pradhan_line": 3, "cited_ref": "AKBh, 358, 21ff. (section heading)",
+   "old": "sābhisaṃskāraṃ parinirvātyabhiyuktavāhimārgatvāt", "new": "sābhisaṃskāraṃ parinirvātyabhiyuktāvāhimārgatvāt", "already": false,
+   "evidence": ["Hirakawa index", "other: keeps abhiyukta-avāhi- against Hirakawa's correction; translation p.256 renders 'striving, but whose path does not bring quick results'"],
+   "stance": "emends",
+   "comment": "Note marker (1) stands on p.256 (printed 236) in the translation of the sābhisaṃskāraparinirvāyin clause (有行般涅槃者は、努めはげむ者であるが道が速やかに効果をもたらす者でないから), i.e. the SECOND occurrence, Pradhan 359.3-4 (Pradhan fn. 4: Ms. °bhiyuktavāhi). The book's 'abhiyuktāvhāhi' is a misprint for abhiyuktāvāhi- (= abhiyukta-avāhi-). Our transcription reads abhiyuktavāhi- (Hirakawa's form), which the book rejects. The first occurrence (359.1, upapadyaparinirvāyin) is translated as vāhi- and is not concerned.",
+   "audit": "corrected"},
+  {"jp_page": 263, "printed_page": "243", "note": "2",
+   "quote": "-nirvāṇad, 西蔵訳、真諦、AKVy は般涅槃 parinirvāṇad. 玄奘は涅槃。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 359, "pradhan_line": 5, "cited_ref": "",
+   "old": "saṃskṛtāsaṃskṛtālambanamārganirvāṇādityapare", "new": "saṃskṛtāsaṃskṛtālambanamārgaparinirvāṇādityapare", "already": false,
+   "evidence": ["Tib", "Paramārtha", "Yaśomitra"],
+   "stance": "doubts",
+   "comment": "Marker (2) on p.257 at 涅槃するから in the AKBh translation. The book only reports that Tib, Paramārtha and AKVy have parinirvāṇād against Xuanzang (涅槃, = Pradhan); its own AKBh translation keeps 涅槃, so it does not adopt the variant (the Vyākhyā translation p.260 has 般涅槃する).",
+   "audit": "corrected"}
+ ]}

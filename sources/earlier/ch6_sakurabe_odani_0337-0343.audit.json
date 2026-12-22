@@ -1,0 +1,39 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  337,
+  343
+ ],
+ "pages_read": [
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 342,
+   "printed_page": "三三二",
+   "note": "1",
+   "quote": "idaṃ tu は西蔵訳（dkyus ma）に従い prakṛtam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 368,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 368, 15",
+   "old": "idaṃ tu vaktavyam",
+   "new": "prakṛtaṃ vaktavyam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p.340 (printed 330) at 目下の論点 in the bhāṣya translation of AKBh 368,15 (gatam ānuṣaṅgikam. idaṃ tu vaktavyam). Book reads prakṛtam after Tib dkyus ma; the note replaces the whole of idaṃ tu by prakṛtam, so tu is dropped. Note 4 on the same page makes the same correction (idam -> prakṛtam) in the Vyākhyā lemma; not recorded. Notes 3-5 on p.340 (tayaiva-tad-, niḥśaraṇa, alpābhisaṃskāratvāt) and note 5 on p.342 (antara- -> anantara-) correct Wogihara's Vyākhyā and are not recorded. Audit: re-read all pages 337-343 from images; marker (1) on p.340 at 目下の論点 confirmed in the bhāṣya section (AKBh 368,15). Bhāṣya notes 1-2 on p.338 (marker after 逆らうからである, 出離し得ないからである) and notes 2-3 on p.342 (markers on p.340 at 不動法阿羅漢, 生ずる) are doctrinal/interpretive; notes 3-5 on p.340 and 4-5 on p.342 have their markers in the 称友疏 sections (p.339, p.341) and concern Wogihara's Vyākhyā. Notes 1-3 for p.343 fall outside this range.",
+   "audit": "kept"
+  }
+ ]
+}

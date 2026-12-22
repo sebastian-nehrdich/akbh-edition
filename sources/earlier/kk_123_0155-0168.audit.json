@@ -1,0 +1,108 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 6,
+ "items": [
+  {
+   "jp_page": 155,
+   "printed_page": "298",
+   "note": "text",
+   "quote": "Skt caturbhiś cittacaittā hi samāpattidvayaṃ tribhiḥ / dvābhyām anye tu jāyante neśvarādeḥ kramādibhiḥ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 101,
+   "pradhan_line": 7,
+   "cited_ref": "〔D〕pp. 101—102",
+   "old": "caturbhiborderccittacaittā hi",
+   "new": "caturbhiś cittacaittā hi",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's printed Devanagari"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.64a. Not a correction of Pradhan: our e-text (and its Devanagari OCR) has the junk string 'border' inside caturbhiś cittacaittā; the book's kārikā text gives the correct form. Transcription fix for our e-text only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 163,
+   "printed_page": "314",
+   "note": "text",
+   "quote": "Skt vipākajairyāpathikaśailpasthānikanairmitam / caturdhāvyākṛtaṃ kāme rūpe śilpavivarjitam¹ // 1 B ṣilpa°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕pp. 106—109",
+   "old": "śailyasthānikanairmitam",
+   "new": "śailpasthānikanairmitam",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (LVP fragments A, Gokhale B, Shastri)",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.72a. The book's kārikā text reads śailpa- where Pradhan prints śailya- (also śailyasthānikaṃ twice in the following bhāṣya, not addressed by the book). No apparatus note records Pradhan's (D) śailya, so the book silently treats it as a misprint. Audit: apparatus note 1 reads 'B ṣilpa°' (Gokhale's ṣ for ś in śilpavivarjitam), not 'śilpa°'; it concerns 72d, not śailpa-.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 163,
+   "printed_page": "314",
+   "note": "text",
+   "quote": "Skt vipākajairyāpathikaśailpasthānikanairmitam / caturdhāvyākṛtaṃ kāme rūpe śilpavivarjitam¹ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕pp. 106—109",
+   "old": "vipākajaryāpathika",
+   "new": "vipākajairyāpathika",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's printed Devanagari"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.72a. Pradhan's print (विपाकजैर्यापथिक...) already reads vipākajairyāpathika like the book; the missing i is an error in our e-text transcription, not in Pradhan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "318",
+   "note": "text (Skt apparatus 1)",
+   "quote": "Skt nārakapretatiryañco¹ manuṣyāḥ² ṣaḍ divaukasaḥ / kāmadhātuḥ sa narakadvīpabhedena viṃśatiḥ // 1 B, C, D, E, G, H, I naraka° 2 A, C mānuṣāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 111,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕p.111",
+   "old": "narakapretatiryañco",
+   "new": "nārakapretatiryañco",
+   "already": false,
+   "evidence": [
+    "other: LVP kārikā fragments (siglum A)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.1a. The book adopts nāraka- (inhabitants of hell; Skt和 地獄の罪人) from LVP's fragment edition (A) against Gokhale (B), Shastri (C, E), Pradhan (D) and the Vyākhyā editions (G, H, I), which all read naraka-. Variant 2 (A, C mānuṣāḥ) is not adopted; Pradhan and the book both read manuṣyāḥ.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reader re-read all 14 PDF pages (printed pp. 298-325) on the images. Kārikās II.64-73 and III.1-4 compared word by word with Pradhan: no further differences apart from sandhi (śubhān/śubhāt) and Pradhan's split of kārikā pāda inside the bhāṣya. Apparatus variants not adopted by the book (A aṣṭabhya, B nivṛtam, B trībhyo, A nivṛtaṃ, A,B ṣaṭkān, E ºgikaupaº, E,G,H,I tridhātuke, G pṛthakpṛthak, C,E,H,I niḥśritā, A,C mānuṣāḥ) are not recorded since the adopted text equals Pradhan. The 註 notes (pp.155,156,161,166) concern Chinese versions/Otani MS only."
+}

@@ -1,0 +1,113 @@
+{
+  "chunk": "p419-421",
+  "proposals": [
+    {
+      "page": 419,
+      "pradhan": "sarvadharmaśchedarthā daśa jñānāni",
+      "proposed": "sarvadharmāś ced artho daśa jñānāni",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.19a line 10 (checked): ...pratisaṃvit sarvadharmāś ced arthā daśa jñānāni; the MS has arthā, which Pradhan follows (his fn. 2 gives Y. artho).",
+        "tib": "gal te don chos thams cad yin na ni shes pa bcu yin no: 'if the object (don) is all dharmas'; Tibetan does not mark number, but it is built exactly like the next sentence (gal te don mya ngan las 'das pa yin na).",
+        "xuanzang": "若諸法皆名為義，義無礙解則十智攝; does not mark number.",
+        "paramartha": "若以一切法為義，此解以十智為性; does not mark number.",
+        "yasomitra": "y34098 pratīka: sarvadharmāś ced artho daśa jñānānīti; y34101 nirvāṇaṃ ced arthaḥ ṣaṭ jñānānīti",
+        "pradhan_fn": "p. 419 fn. 2: Y. °artho",
+        "other": "The next sentence is nirvāṇaṃ ced arthaḥ ṣaṭ jñānāni, with artha in the singular as the term being defined ('if artha means all dharmas ... if artha means nirvāṇa'). arthā (= arthāḥ) breaks the parallel."
+      },
+      "ms_ref": [{"side": "7.19a", "line": 10}],
+      "witnesses": {"MS": "sarvadharmāś ced arthā daśa jñānāni", "Tib": "gal te don chos thams cad yin na", "T1558": "若諸法皆名為義", "T1559": "若以一切法為義", "Yaś": "sarvadharmāś ced artho daśa jñānānīti"},
+      "rationale": "The two sentences define what 'artha' in arthapratisaṃvid stands for: artha as all dharmas (ten knowledges) or as nirvāṇa (six). The second has the singular arthaḥ, and Yaśomitra's pratīka of the first has artho. The MS's arthā is an easy ā/o slip that Pradhan kept."
+    },
+    {
+      "page": 419,
+      "pradhan": "dharmapratisaṃvit pañcabhūmikā kāmadhātucaturthadhyānasaṃgṛhītā",
+      "proposed": "dharmapratisaṃvit pañcabhūmikā kāmadhātucaturdhyānasaṃgṛhītā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.19a line 12 (checked): kāmadhātu-ca-tu-rtha(?)-dhyānasaṃgṛhītā. Four akṣaras stand between dhātu and dhyā, so the MS most likely has caturtha like Pradhan. The akṣaras are blurred.",
+        "tib": "sa lnga po 'dod pa'i khams dang bsam gtan bzhis bsdus pa: 'comprised by the desire realm and the FOUR dhyānas' (bzhi, not bzhi pa 'fourth')",
+        "xuanzang": "法無礙解通依五地，謂欲界、四靜慮",
+        "paramartha": "法無礙解有五地，欲界及四定所攝故",
+        "yasomitra": "not commented (y34108 comments only on ūrdhvaṃ nāmakāyābhāvāt: ārūpyadhātau dharmapratisaṃvin nāsti)",
+        "pradhan_fn": "none",
+        "other": "pañcabhūmikā requires five bhūmis, the kāmadhātu and the four dhyānas. 'kāmadhātu and the fourth dhyāna' would be two. The reason given, ūrdhvaṃ nāmakāyābhāvāt, puts the cut-off above the fourth dhyāna, that is, at the ārūpya (Yaś)."
+      },
+      "ms_ref": [{"side": "7.19a", "line": 12}],
+      "witnesses": {"MS": "kāmadhātucaturthadhyāna° (probably)", "Tib": "'dod pa'i khams dang bsam gtan bzhis bsdus pa", "T1558": "欲界、四靜慮", "T1559": "欲界及四定所攝"},
+      "rationale": "The dharmapratisaṃvid is said to belong to five stages, and all three translations list them as the kāmadhātu plus the four dhyānas. caturtha- ('fourth') makes the compound contradict pañcabhūmikā. The confusion caturdhyāna/caturthadhyāna is a trivial scribal one, so caturdhyāna should be restored against the MS."
+    },
+    {
+      "page": 419,
+      "pradhan": "nāmakāyādivāgālambanasvabhāvatvāt",
+      "proposed": "nāmakāyādivāgālambanatvāt",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 7.19a line 12 (checked): ...jñānasvabhāve nāmakāyādivāgālambanasvabhāva[tvāt], so the MS has svabhāva, like Pradhan.",
+        "tib": "ming gi tshogs la sogs pa dang /_ngag la dmigs pa yin pa'i phyir (D4091) / ... dmigs pa'i phyir ro (D4090-2): 'because they take nāmakāya etc. and speech as object'. Nothing renders svabhāva.",
+        "xuanzang": "緣名身等及世言詞事境界故: no 'nature'",
+        "paramartha": "緣名句等言語為境故: no 'nature'",
+        "yasomitra": "y34103 pratīka: nāmakāyādivāgālambanatvād iti",
+        "pradhan_fn": "none",
+        "other": "The word svabhāva has just been used in saṃvṛtijñānasvabhāve, and a scribe could easily have repeated it in the next compound (dittography)."
+      },
+      "ms_ref": [{"side": "7.19a", "line": 12}],
+      "witnesses": {"MS": "°vāgālambanasvabhāvatvāt", "Tib": "ming gi tshogs la sogs pa dang ngag la dmigs pa('i phyir)", "T1558": "緣名身等及世言詞事境界故", "T1559": "緣名句等言語為境故", "Yaś": "nāmakāyādivāgālambanatvād iti"},
+      "rationale": "Yaśomitra quotes the reason as nāmakāyādivāgālambanatvāt, and none of the three translations has anything for svabhāva. The extra svabhāva in the MS is redundant and probably repeats the svabhāva of the immediately preceding saṃvṛtijñānasvabhāve. Because the MS supports Pradhan, this remains possible only."
+    },
+    {
+      "page": 419,
+      "pradhan": "prajñaptau tu pratisaṃvidāmeva nirdeśaḥ",
+      "proposed": "prajñaptau tu pratisaṃvidām evaṃ nirdeśaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 7.19b line 2, end (checked): prajñaptau tu pratisaṃvidām eva, with no anusvāra visible on va. nirdeśaḥ begins line 3. The MS often omits the anusvāra, so its reading counts for little here.",
+        "tib": "btags pa las ni so so yang dag par rig pa dag ni 'di skad du ston te (D4091); btags pa ni so so yang dag par rig pa rnams 'di skad du ... zhes ston te (D4090-2): 'di skad du = evam, 'thus' introducing the quotation",
+        "xuanzang": "《施設足論》釋此四言: neutral",
+        "paramartha": "於《分別假名論》中，分別四無礙解云: 云 introduces the quotation, which fits evam",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The quotation 'padavyañjane ... dharmādipratisaṃvida' iti follows at once. evaṃ nirdeśaḥ ('the definition is as follows') is the expected formula. eva ('precisely of the pratisaṃvids') has no point here, because nothing is being contrasted."
+      },
+      "ms_ref": [{"side": "7.19b", "line": 2}],
+      "witnesses": {"MS": "pratisaṃvidām eva (anusvāra not visible)", "Tib": "'di skad du ston te", "T1559": "分別四無礙解云"},
+      "rationale": "The sentence introduces a verbatim definition from the Prajñapti, and the Tibetan renders it with 'di skad du ('thus'), which presupposes evam. Pradhan's eva is a restrictive particle with no contrast to restrict. The difference is only an anusvāra, which this MS often omits."
+    },
+    {
+      "page": 420,
+      "pradhan": "pragatā'ntakoṭirasyeti kṛtvā",
+      "proposed": "pragatāntā koṭir asyeti kṛtvā",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.20a line 5 (checked): prāntakoṭikam / pragatāntakoṭir asyeti kṛtvā. There is no ā after nta, and the MS gives no separate word boundary.",
+        "tib": "D4091 'di ni mtha'i tha mar rab tu phyin pa tsam yin pa'i phyir; D4090-2 'di la mthar rab tu phyin pa yod pa'i phyir ro: 'because it has [a limit] gone forth to the end' (mthar rab tu phyin pa = pragatā antam)",
+        "xuanzang": "此中邊名顯無越義: paraphrase, no help for the wording",
+        "paramartha": "not rendered (only 際者 ... follows)",
+        "yasomitra": "y34156-58: pragatā antā koṭir asyeti. pragatā antaṃ prāntā. prāntā koṭir asyeti prāntakoṭikā.",
+        "pradhan_fn": "p. 420 fn. 2: Y. 'ntā",
+        "other": "The word to be explained is prānta-koṭika. Its first member prāntā (pra + anta) is analysed as pragatā antam, 'gone to the end', and it qualifies koṭi. So the vigraha should be pragatāntā koṭir asyeti, with -ntā agreeing with koṭiḥ."
+      },
+      "ms_ref": [{"side": "7.20a", "line": 5}],
+      "witnesses": {"MS": "pragatāntakoṭir asyeti", "Tib": "mthar rab tu phyin pa yod pa'i phyir", "Yaś": "pragatā antā koṭir asyeti; pragatā antaṃ prāntā"},
+      "rationale": "Pradhan's pragatā 'ntakoṭiḥ ('whose end-limit has gone forth') does not account for the prefix in prānta. The etymology needs prāntā koṭiḥ, 'a limit gone to the end', as Yaśomitra's pratīka and gloss show and as the Tibetan renders. The MS reading pragatāntakoṭir differs only by one vowel length (ā lost before k), so the change is minimal."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 419, "base": "sarvadharmaśchedarthā", "probably": "sarvadharmāścedarthā (MS and Yaś have dharmāś; the proposal above corrects arthā)"},
+    {"page": 419, "base": "dharmāvipratisaṃvida", "probably": "dharmādipratisaṃvida (MS 7.19b l.3 dharmādi; Tib chos la sogs pa; T1559 法等)"},
+    {"page": 419, "base": "nāmakā-yābhāvāt", "probably": "nāmakāyābhāvāt"},
+    {"page": 420, "base": "yasya caikā'tasyāvaśyaṃ", "probably": "yasya caikā tasyāvaśyaṃ"},
+    {"page": 420, "base": "vikalābhirna̭ tallābhī", "probably": "vikalābhir na tallābhī"},
+    {"page": 420, "base": "tadbalena lābho'na tu sā", "probably": "tadbalena lābho na tu sā"},
+    {"page": 420, "base": "dhyā-namantyaṃ", "probably": "dhyānam antyaṃ"},
+    {"page": 421, "base": "ṛddhhiśrotramanaḥpūrvajanmacyutyudayakṣaye", "probably": "ṛddhiśrotramanaḥpūrvajanmacyutyudayakṣaye"},
+    {"page": 421, "base": "jñātasākṣotkriyā'bhijñā", "probably": "jñānasākṣātkriyābhijñā (MS 7.20a l.10 jñānasākṣātkriyābhijñā)"},
+    {"page": 421, "base": "śrāvakasādhāraṇaguṇā/ abhijñādayaḥ", "probably": "śrāvakasādhāraṇaguṇāḥ / abhijñādayaḥ"}
+  ],
+  "notes": "Sides 7.19a, 7.19b, 7.20a and 7.20b are legible. The crops are slightly offset: the requested line usually appears as the middle of the three rows shown. Places checked and NOT proposed: (1) the Prajñapti quotation begins padavyañjane in the MS (7.19b l.3) and in the Tibetan (tshig dang yi ge), although both Chinese versions have 名句文/名句字, so no nāma- was added. (2) nāpy eteṣv akṛtakauśalās (MS 7.19b l.6 nāpy) was kept. (3) ete punaḥ buddhaguṇāḥ: the MS (7.20a l.6-7) seems to read the same; Pradhan's punaḥ before b is a sandhi matter. (4) ṣaḍ daśa jñānānīti on p. 421: the MS (7.20b l.5) has ṣaḍ daśa with no vā. All translations render 'six or ten', but the asyndetic alternative is acceptable Sanskrit, so it was left as is. (5) cyutyutpāda° on p. 421 (Y. cyutyupapāda°, fn. 5) is a synonym, and the MS supports Pradhan. (6) In the kārikā, the Tibetan places ṣaḍātmakam after the list araṇā ... prāntakoṭikam. Pradhan's daṇḍa after ṣaḍātmakam does not distort the sense. Several translation alignments are shifted by a segment (e.g. s13984 Xuanzang, s14005 Xuanzang)."
+}

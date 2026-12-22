@@ -1,0 +1,222 @@
+{
+  "chunk": "p253-255",
+  "proposals": [
+    {
+      "page": 254,
+      "pradhan": "kāmamithyācāreṇa sa saṃpannadāraḥ",
+      "proposed": "kāmamithyācāreṇa sa sapatnadāraḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.51a line 9 checked: kāmamithyācāreṇa sa sa pa[tna?]dāraḥ; double sa clear, no anusvāra, the conjunct after pa is blurred but compatible with tna (OCR 'sasapannadāraḥ').",
+        "tib": "'dod pas log par g.yem pas ni dgra dang bcas pa'i chung ma can du 'gyur ro = 'one whose wife has rivals/enemies' = sapatnadāra.",
+        "xuanzang": "not aligned here",
+        "paramartha": "由邪婬故，多怨憎，於妻妾有障礙 (enemies, trouble with wives) = sapatna-, not saṃpanna-.",
+        "yasomitra": "y22209 'sa sapatnadāratā kṛtā'; y22232 'na sa sapatnadāraḥ kṛtaḥ' (in the explanation of the three fruits of kāmamithyācāra).",
+        "pradhan_fn": "fn 2: D sapatnadāraḥ.",
+        "other": "All the niṣyanda fruits listed are misfortunes; 'saṃpannadāra' (having an accomplished wife) is the opposite of what the argument needs."
+      },
+      "ms_ref": [{"side": "4.51a", "line": 9}],
+      "witnesses": {"MS": "sa sapa(tna)dāraḥ", "Tib": "dgra dang bcas pa'i chung ma can", "T1559": "多怨憎，於妻妾有障礙", "Yaś": "sa sapatnadāratā kṛtā; na sa sapatnadāraḥ kṛtaḥ"},
+      "rationale": "Pradhan's saṃpannadāraḥ is a misreading of sapatnadāraḥ: the niṣyanda fruit of sexual misconduct is to have a wife shared with rivals, as Yaśomitra's gloss (sapatnadāratā), the Tibetan and Paramārtha show. The MS has sa sapa-, with no anusvāra. One could also write sasapatnadāraḥ; Yaśomitra's 'sa sapatnadāraḥ' supports keeping sa as a pronoun."
+    },
+    {
+      "page": 254,
+      "pradhan": "pāruṣyeṇoparajāṅgalā",
+      "proposed": "pāruṣyeṇoṣarajāṅgalāḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.51b line 6 checked: pāruṣyeṇo?arajaṃgalāḥ pratikṛṣṭāḥ; the letter after ṇo is ṣa/va-shaped (OCR 'ṇovara'), certainly not pa.",
+        "tib": "tshig rtsub pos ni sa tshwa sgo can dang / dgon dung dang / tha chad dang / sdig pa can gyi sar 'gyur = saline (ūṣara), wild (jāṅgala), inferior, bad lands.",
+        "xuanzang": "麁惡語故田多荊棘磽确醎鹵 (醎鹵 = saline = ūṣara).",
+        "paramartha": "其地惡味，高燥相違 (saline taste, high and dry).",
+        "yasomitra": "y22151-2 'ūṣarajaṃgalāḥ. ūṣarāś ca jaṃgalāś ca te.'",
+        "pradhan_fn": "fn 6: Y. ...jaṃgalāḥ.",
+        "other": "'oparajāṅgala' is not a word; ṇa + ūṣara gives ṇoṣara by sandhi."
+      },
+      "ms_ref": [{"side": "4.51b", "line": 6}],
+      "witnesses": {"MS": "pāruṣyeṇo(ṣ)arajaṃgalāḥ", "Tib": "sa tshwa sgo can dang dgon dung", "T1558": "磽确醎鹵", "Yaś": "ūṣarajaṃgalāḥ"},
+      "rationale": "Pradhan's oparajāṅgalā is a non-word from misreading ṣa as pa. Yaśomitra's pratīka and gloss (ūṣarāś ca jaṃgalāś ca) and the saline land in Tibetan and both Chinese translations fix the reading as (pāruṣyeṇa) ūṣarajāṅgalāḥ."
+    },
+    {
+      "page": 254,
+      "pradhan": "śuṣkaphalāḥ vyāpādena",
+      "proposed": "sūkṣmaphalāḥ vyāpādena",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.51b line 7 checked: abhidhyāyā śū/sū + a tall conjunct that looks like kṣma (k-ṣ with m below), not ṣka, + phalāḥ (OCR 'śūkṣyaphalāḥ'). Pradhan reports MS śūṣka.",
+        "tib": "brnab sems kyis ni 'bras bu phra mor 'gyur ro (all three D4090/4091/4095): phra mo = sūkṣma 'small, fine'.",
+        "xuanzang": "貪故果少 (small fruit)",
+        "paramartha": "由貪欲故，一切所種菓實少弱 (fruits few and weak)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 7: MS abhidhyāyā; fn 8: MS śūṣka.",
+        "other": "Saṅghabhadra 貪故果少. The series has kaṭukaphalāḥ for vyāpāda and alpaphalā aphalā vā for mithyādṛṣṭi, so it describes the size and taste of fruits. 'Dry fruits' is unattested in any translation."
+      },
+      "ms_ref": [{"side": "4.51b", "line": 7}],
+      "witnesses": {"MS": "śū(kṣma)phalāḥ", "Tib": "'bras bu phra mo", "T1558": "果少", "T1559": "菓實少弱"},
+      "rationale": "Tibetan phra mo and both Chinese translations ('small fruit') point to sūkṣmaphalāḥ, not śuṣkaphalāḥ. On the image the conjunct looks like kṣma, so Pradhan's report of the MS (śūṣka) is probably a misreading. Sibilant spelling aside, the MS and the translations agree."
+    },
+    {
+      "page": 254,
+      "pradhan": "tatra prayogeṇeha maulenetyeke / pare / saparivāragrahaṇāttu",
+      "proposed": "tatra prayogeṇeha maulenetyapare / saparivāragrahaṇāttu",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.51b line 10 checked: maulenetyeke, then a small mark (possibly a correction mark or visarga-like dots), then pare / saparivāra-. Pradhan's ityeke / pare follows the MS letters.",
+        "tib": "gzhan dag na re der ni sbyor bas yin la / 'dir ni dngos kyis yin te / 'khor dang bcas pa smos pa'i phyir srog gcod pas zhes gsungs par zad do zhes zer ro: one view (apare), including the saparivāra clause.",
+        "xuanzang": "有餘復言：二果因別，先謂加行、後謂根本… 雖復總說一殺生言，而實通收根本眷屬 (one further view).",
+        "paramartha": "有餘師說：昔時由前分，今時由根本，由執共伴類故是所說 (one view, including the saparivāra clause).",
+        "yasomitra": "y22174-82: 'āha. yadi tatra prayogeṇeha maulena, kasmād evam uktaṃ… saparivāragrahaṇād iti': the saparivāra clause answers an objection to the same view.",
+        "pradhan_fn": "none",
+        "other": "The preceding view is already 'tenaivety eke'. A second 'ity eke' followed by a stranded 'pare' gives no construction."
+      },
+      "ms_ref": [{"side": "4.51b", "line": 10}],
+      "witnesses": {"MS": "maulenetyeke(:) pare / saparivāra", "Tib": "gzhan dag na re … zhes zer ro", "T1558": "有餘復言", "T1559": "有餘師說", "Yaś": "yadi tatra prayogeṇeha maulena … saparivāragrahaṇād iti"},
+      "rationale": "Pradhan isolates 'pare' between daṇḍas, which makes no sense, and repeats 'ity eke' for a second, different opinion. All translations and Yaśomitra treat 'tatra prayogeṇa, iha maulena; saparivāragrahaṇāt tu …' as one view introduced by 'others'. The MS 'ityeke pare' looks like a conflation of ity apare (perhaps marked for correction). At the least, the daṇḍa after pare must go and the view must run on to …uktam iti."
+    },
+    {
+      "page": 254,
+      "pradhan": "duḥkhānmāraṇādojonāśanāttrividhaṃ phalam",
+      "proposed": "duḥkhanānmāraṇādojonāśanāttrividhaṃ phalam",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.52a line 2 checked: ato 'sya duḥkhanānmāraṇādojonāśanā(t tri)vidhaṃ phalaṃ, with duḥkhanān clearly written.",
+        "tib": "sdug bsngal phyir dang gsad phyir dang / gzi byin med phyir 'bras rnam gsum (kārikā): no help with the form.",
+        "xuanzang": "no help",
+        "paramartha": "由困苦除命，滅勢味果三 (困苦 = causing suffering, i.e. duḥkhana)",
+        "yasomitra": "y22201 (applying the kārikā to theft): 'ato 'sya duḥkhanād bhogatyājanād ojonāśanāc ca trividhaṃ phalaṃ'.",
+        "pradhan_fn": "none",
+        "other": "Meter: kārikā 85cd needs 8 syllables in pāda c: duḥ-kha-nān mā-ra-ṇā-d o-jo; with duḥkhān it has 7. The bhāṣya that follows reads 'parasya duḥkhanād vipākaphalena'."
+      },
+      "ms_ref": [{"side": "4.52a", "line": 2}],
+      "witnesses": {"MS": "duḥkhanānmāraṇād", "Tib": "sdug bsngal phyir", "T1559": "由困苦", "Yaś": "duḥkhanād bhogatyājanād ojonāśanāc ca"},
+      "rationale": "The kārikā reads duḥkhanāt ('from causing suffering'), as the MS shows, the bhāṣya's own gloss parasya duḥkhanād repeats it, and Yaśomitra uses it in his parallel. Pradhan's duḥkhāt leaves the pāda a syllable short and changes the sense from causing suffering to suffering."
+    },
+    {
+      "page": 255,
+      "pradhan": "dveṣamohajau tu kāyavākkarmāntau",
+      "proposed": "dveṣamohaje tu kāyavākkarmaṇī mithyāvākkarmāntau",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 4.52a lines 9 and 10 checked: end of line 9 'dveṣamoha(je?) tu kāyavā-', line 10 begins '-kkarmāntau / sa caiṣa tābhyāṃ pṛthak kṛtaḥ'. The MS has the same short text as Pradhan. The ending after moha is faint, je or jau (OCR 'dveṣamādaje').",
+        "tib": "D4090 212a-21: lus dang ngag gi las kyi mtha' zhe sdang las skyes pa dang gti mug las skyes pa ni log pa'i ngag dang log pa'i las kyi mtha' yin no: subject 'bodily and vocal action born of hatred and delusion', predicate 'wrong speech and wrong action'.",
+        "xuanzang": "瞋癡所生語身二業，如次名為邪語邪業 (subject + predicate 'named wrong speech, wrong action').",
+        "paramartha": "若於眾生從瞋癡生身口二業，名邪語邪業 (same structure).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This answers 'ko 'yam anyas tābhyāṃ mithyājīvaḥ' (mithyāvāk, mithyākarmānta). Pradhan's text gives no predicate naming mithyāvāk and mithyākarmānta, and 'kāyavākkarmāntau' (dual of body-speech-karmānta) is an odd compound."
+      },
+      "ms_ref": [{"side": "4.52a", "line": 9}, {"side": "4.52a", "line": 10}],
+      "witnesses": {"MS": "dveṣamoha(je) tu kāyavākkarmāntau", "Tib": "lus dang ngag gi las kyi mtha' … log pa'i ngag dang log pa'i las kyi mtha' yin no", "T1558": "瞋癡所生語身二業，如次名為邪語邪業", "T1559": "從瞋癡生身口二業，名邪語邪業"},
+      "rationale": "All three translations have a subject (body and speech action born of dveṣa and moha) and a predicate (wrong speech and wrong action), parallel to 'lobhajaṃ kāyavākkarma mithyājīvaḥ'. The transmitted text can be explained by an eye-skip from -vākkarm(aṇī mithyāvākkarm)āntau. The wording of the restoration is uncertain, but the predicate is missing, and the MS gives no direct support."
+    },
+    {
+      "page": 255,
+      "pradhan": "duḥśodhā gṛhiṇāṃ dṛṣṭinityaṃ",
+      "proposed": "duḥśodhā gṛhiṇā dṛṣṭir nityaṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.52a line 11 checked: duḥśodhā gṛhiṇā dṛṣṭirnityaṃ vividhadṛṣṭinā, with no anusvāra on gṛhiṇā and the repha of dṛṣṭir clearly present.",
+        "tib": "khyim pas lta ba sbyang bar dka' (instrumental khyim pas = gṛhiṇā), parallel to dge slong gis.",
+        "xuanzang": "俗邪見難除 (no case information)",
+        "paramartha": "在家見難治 (no case information)",
+        "yasomitra": "y22236 'vividhadṛṣṭineti' (does not quote gṛhiṇā)",
+        "pradhan_fn": "none",
+        "other": "Pāda c has the instrumental bhikṣuṇā; the verse is built on the parallel 'difficult to purify by a householder … by a monk'. dṛṣṭi needs its nominative ending -r as subject of duḥśodhā."
+      },
+      "ms_ref": [{"side": "4.52a", "line": 11}],
+      "witnesses": {"MS": "gṛhiṇā dṛṣṭirnityaṃ", "Tib": "khyim pas lta ba sbyang bar dka'", "T1558": "俗邪見難除", "T1559": "在家見難治"},
+      "rationale": "The MS reads the instrumental gṛhiṇā, as the Tibetan (khyim pas) does, matching bhikṣuṇā in the second half of the verse. 'dṛṣṭinityaṃ' lacks the nominative -r that the MS has, which is needed for dṛṣṭiḥ as the subject of duḥśodhā. Pradhan's genitive gṛhiṇāṃ is possible Sanskrit but breaks the parallelism and has no witness."
+    },
+    {
+      "page": 255,
+      "pradhan": "pareṣvāyattadṛṣṭine",
+      "proposed": "pareṣvāyattavṛttine",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.52a line 11 checked: pareṣvāyattadṛṣṭineti. The MS has dṛṣṭi here, like Pradhan.",
+        "tib": "gzhan la 'tsho ba rag lus pa'i dge slong (whose livelihood depends on others) = āyattavṛtti.",
+        "xuanzang": "由資具屬他 (because his requisites depend on others)",
+        "paramartha": "資生屬他故 (because his livelihood depends on others)",
+        "yasomitra": "y22238 pratīka 'pareṣv āyattavṛttineti', glossed y22239-41: the monk's requisites depend on others, 'tasya paradhīnavṛtteḥ'.",
+        "pradhan_fn": "none",
+        "other": "'A monk whose view depends on others' makes no sense as a reason why ājīva is hard to purify. dṛṣṭi was carried over from vividhadṛṣṭinā in pāda b."
+      },
+      "ms_ref": [{"side": "4.52a", "line": 11}],
+      "witnesses": {"MS": "pareṣvāyattadṛṣṭineti", "Tib": "gzhan la 'tsho ba rag lus pa", "T1558": "由資具屬他", "T1559": "資生屬他故", "Yaś": "pareṣv āyattavṛttineti"},
+      "rationale": "Yaśomitra's pratīka (āyattavṛttinā) and all three translations ('livelihood dependent on others') show that the verse speaks of the monk's livelihood. The MS and Pradhan's dṛṣṭinā repeat dṛṣṭi from pāda b, which makes the reason meaningless."
+    },
+    {
+      "page": 255,
+      "pradhan": "nṛttagītādi ājīvayoga",
+      "proposed": "nṛttagītādiṣvājīvayoga",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.52b line 1 checked: na hy ātmaratinimittaṃ nṛttagītādiṣvājīvayoga iti, with -ādiṣvā- clearly written (OCR 'nṛttagātādiṣvājīvayoga').",
+        "tib": "bdag dga' bar bya ba'i ched du gar dang glu len pa la sogs pa ni log pa'i 'tsho ba yin par mi rigs so: no help with the case.",
+        "xuanzang": "為自戲樂作歌舞等，非資命故",
+        "paramartha": "為自身遊戲於舞歌等，不立為命資糧 (於 'in dance, song', locative-like)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'nṛttagītādi ājīvayoga' has an unsandhied hiatus i + ā, which shows that a syllable has dropped."
+      },
+      "ms_ref": [{"side": "4.52b", "line": 1}],
+      "witnesses": {"MS": "nṛttagītādiṣvājīvayoga", "T1559": "於舞歌等"},
+      "rationale": "The MS reads the locative nṛttagītādiṣu: 'there is no wrong livelihood in dancing, singing etc. done for one's own pleasure'. Pradhan's form leaves an impossible hiatus before ājīvayoga, a sign that -ṣv was dropped. Paramārtha's 於 agrees with the locative."
+    },
+    {
+      "page": 255,
+      "pradhan": "katibhiḥ phalaiḥ prahāṇam",
+      "proposed": "katibhiḥ phalaiḥ saphalam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 4.52b lines 3 and 4 checked: line 3 ends 'katamat karma / katibhiḥ phalaiḥ sa-', line 4 begins '-phalaṃ / prahāṇamārgeṇa samale'. The MS reads saphalaṃ.",
+        "tib": "las gang zhig 'bras bu du zhig gi 'bras bu dang bcas pa yin zhe na ('with how many fruits is it endowed with fruit') = saphalam.",
+        "xuanzang": "此中何業有幾果耶",
+        "paramartha": "於中何業由幾果有果 (有果 = saphalam)",
+        "yasomitra": "not commented (y22303 quotes only 'yāni pūrvaṃ paṃca phalāny uktānīti')",
+        "pradhan_fn": "none",
+        "other": "The kārikā answers in the same terms: 'saphalaṃ karma pañcabhiḥ', 'caturbhiḥ phalaiḥ saphalam'. 'prahāṇam' was picked up from the following prahāṇamārge."
+      },
+      "ms_ref": [{"side": "4.52b", "line": 3}, {"side": "4.52b", "line": 4}],
+      "witnesses": {"MS": "katibhiḥ phalaiḥ saphalaṃ", "Tib": "'bras bu du zhig gi 'bras bu dang bcas pa", "T1558": "有幾果", "T1559": "由幾果有果"},
+      "rationale": "The question must be 'which karma has fruit through how many fruits' (saphalam), as the MS, the Tibetan and Paramārtha show and as the kārikā and bhāṣya answer (saphalaṃ … pañcabhiḥ). Pradhan's 'prahāṇam' makes the question meaningless and probably comes from the following kārikā word prahāṇa-."
+    },
+    {
+      "page": 255,
+      "pradhan": "tadyathā'dhimuktimārgastatsahabhuvaśca",
+      "proposed": "tadyathā vimuktimārgastatsahabhuvaśca",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.52b line 8 checked: dharmāstadyathā vimuktimārga-, with vi clearly written and no avagraha. Line 9 continues '-statsahabhuvaśca'.",
+        "tib": "rnam par grol ba'i lam = vimuktimārga",
+        "xuanzang": "士用果者，謂道所牽俱有解脫… (解脫 = vimukti[mārga])",
+        "paramartha": "謂解脫道及俱起諸法",
+        "yasomitra": "y22335 'tadyathā vimuktimārgaḥ' (in the repetition of this definition for the pure path); Saṅghabhadra 言解脫者，謂無間生即解脫道.",
+        "pradhan_fn": "none",
+        "other": "Doctrine: the ānantaryamārga draws after it the vimuktimārga as puruṣakāraphala. The adhimuktimārga has no place here."
+      },
+      "ms_ref": [{"side": "4.52b", "line": 8}],
+      "witnesses": {"MS": "tadyathā vimuktimārga", "Tib": "rnam par grol ba'i lam", "T1558": "解脫", "T1559": "解脫道", "Yaś": "tadyathā vimuktimārgaḥ"},
+      "rationale": "The puruṣakāraphala of the ānantaryamārga is the vimuktimārga that follows it immediately. The MS, Yaśomitra, the Tibetan and both Chinese translations all read vimukti-. Pradhan's 'dhimukti- (with avagraha) is a misreading."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 253, "base": "śeṣa kṛtaḥ śeṣitaḥ", "probably": "śeṣaḥ kṛtaḥ śeṣitaḥ (MS 4.51a l.2 clearly śeṣaḥ kṛ-)"},
+    {"page": 253, "base": "śeṣito 'gatirvā", "probably": "śeṣito gatirvā (dhātu or gati; Tib khams sam 'gro ba; the stray ' is a pencil mark)"},
+    {"page": 254, "base": "māra[ṇanniḥṣyandaphalenālpāyurbhavati", "probably": "māraṇānniḥṣyandaphalenālpāyurbhavati"},
+    {"page": 254, "base": "etattrividhaphalamabhinirvṛtate", "probably": "etattrividhaphalamabhinirvartate (abhinirvṛtate is a non-word; if Pradhan printed it, it is a misprint)"},
+    {"page": 255, "base": "mithyaviṣayaparibhogāt", "probably": "mithyāviṣayaparibhogāt (MS 4.52b l.2 and Yaś y22302 mithyā-)"}
+  ],
+  "notes": "All MS sides for this stretch (4.50a–4.52b) are legible. Checked but not proposed: (1) p.253 'tiryakpretadeveṣvasaṃvaranirmuktāḥ': Pradhan's fn says Y. seems to read 'deveṣu saṃvaranirmuktāḥ', and Yaś y22109 lemmatizes 'saṃvaranirmuktā' = naivasaṃvaranāsaṃvarasaṃgṛhītā. But the Tibetan (sdom pa ma yin pa ma gtogs) and Xuanzang (無不律儀) support asaṃvaranirmuktāḥ, so Pradhan's text is kept. (2) 'pratikṛṣṭāḥ' vs Yaś 'pratikruṣṭā vigarhitāḥ': both are possible; the MS looks like pratikṛṣṭāḥ/pratikruṣṭāḥ (unclear), and the Tib tha chad fits pratikṛṣṭa. (3) 'ata ājīvo duḥkhaśodha': Tib D4090 renders 'ji srid 'tsho'i bar du sbyang dka'' (taking ājīva as ā jīvāt), which is a translator's construal; not emended. (4) 'svabhūmāviṣṭo vipākaḥ' = svabhūmāv iṣṭo (Tib yid du 'ong ba, Xuanzang 可愛), only a matter of word division in the printing. Tib D4090 has yid du mi 'ong ba, a slip. (5) In the kārikā 'prahāṇamārge samale' the MS has prahāṇamārgeṇa (Pradhan fn 4). The bhāṣya (tasmin sāsrave) supports the locative, so it is kept. The translation alignment is good through this stretch."
+}

@@ -1,0 +1,104 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  190,
+  196
+ ],
+ "pages_read": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 195,
+   "printed_page": "175",
+   "note": "1",
+   "quote": "esa は西蔵訳（de dag gi）により esām に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 351,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "abhiprāya eṣa draṣṭavyaḥ",
+   "new": "abhiprāya eṣāṃ draṣṭavyaḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the 世親釈 translation of section (2) (notes 1-7 = AKBh, notes 8-20 = 称友疏). eṣām refers to the nikāyāntarīyas. Pradhan's own note: Ms. eṣo.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "175",
+   "note": "2",
+   "quote": "satyesu は西蔵訳（de ni）と旧訳（此四諦観）とにより sa tv esa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 351,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "ucyate / satyeṣu / tridhā",
+   "new": "ucyate / sa tv eṣa / tridhā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "旧訳 = Paramārtha (此四諦観). Pradhan prints satyeṣu as a separate kārikā segment before tridhā (k. 27b).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "175",
+   "note": "3",
+   "quote": "-samprayuktair vedanādibhir api は西蔵訳、両漢訳からすれば -samprayuktair api であったかと思われる。AKVy も -sam-prayuktair api vedanādibhir となっていて、vedanādibhir の語は api の後にあり、AKBh の語ではないことを示唆している。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 351,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "ālambanābhisamayastatsaṃprayuktairvedanādibhirapi",
+   "new": "ālambanābhisamayastatsaṃprayuktairapi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Book suggests vedanādibhir is a gloss from the Vyākhyā (AKVy lemma: -saṃprayuktair api, followed by gloss vedanādibhir). Passage runs over Pradhan lines 13-14 (vedanādi-/bhirapi).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "175",
+   "note": "6",
+   "quote": "SĀ 435-437, 本庄 A, Chap. 6 [35], 本庄 C, p. 161. cf. SN 56, 44. pūrvābhisamaya は平川索引により anupūrvābhisamaya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 352,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "satyānāmekābhisamayo'pi pūrvābhisamaya",
+   "new": "satyānāmekābhisamayo'py anupūrvābhisamaya",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote 1 already suggests anupūrvābhisamaya (see Sphuṭārthā p. 543).",
+   "audit": "kept"
+  }
+ ]
+}

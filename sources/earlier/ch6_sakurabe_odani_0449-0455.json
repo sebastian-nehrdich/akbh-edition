@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [449, 455], "pages_read": [447, 448, 449, 450, 451, 452, 453, 454, 455, 456], "notes_seen": 20,
+ "items": [
+  {"jp_page": 449, "printed_page": "429", "note": "1",
+   "quote": "svabhādha は平川索引により svabhāva に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 383, "pradhan_line": 14, "cited_ref": "",
+   "old": "prajñāvīryasamādhisvabhāvā hi", "new": "prajñāvīryasamādhisvabhāvā hi", "already": true,
+   "evidence": ["Hirakawa index", "misprint"], "stance": "emends",
+   "comment": "Note belongs to the AKBh section (AKBh 383) on bodhipakṣyas; marker on an earlier page (445-446, outside range). Pradhan's print evidently has svabhādhā; our transcription already reads svabhāvā. Placement on line 14 inferred (only svabhāva- form in the section)."},
+  {"jp_page": 449, "printed_page": "429", "note": "3",
+   "quote": "samyagrstaś は samyagdrstiś に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 383, "pradhan_line": 16, "cited_ref": "",
+   "old": "samyagdṛṣṭiśca prajñaiva", "new": "samyagdṛṣṭiśca prajñaiva", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Pradhan's print evidently has samyagṛṣṭaś (misprint); our transcription already reads samyagdṛṣṭiś. Note marker on an earlier page (outside range)."},
+  {"jp_page": 453, "printed_page": "433", "note": "2",
+   "quote": "śraddhadhāno は平川索引（四）により śraddadhāno に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 384, "pradhan_line": 10, "cited_ref": "",
+   "old": "śraddadhāno hi phalārthaṃ", "new": "śraddadhāno hi phalārthaṃ", "already": true,
+   "evidence": ["Hirakawa index", "misprint"], "stance": "emends",
+   "comment": "Marker on JP p. 450 in the AKBh translation (信を持する者は(2)). Our transcription already reads śraddadhāno."}
+ ]}

@@ -1,0 +1,242 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  225,
+  238
+ ],
+ "pages_read": [
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 6,
+   "jp_page": 227,
+   "printed_page": "213",
+   "note": "1",
+   "quote": "プラダン本脚註に記るすように、否定語 na を補って読んだ。",
+   "kind": "insert",
+   "pradhan_page": 220,
+   "cited_ref": "marker on p.220 : 或る〔有情〕についてではない(1)",
+   "old": "saṃvaro labhyate kebhyaścit",
+   "new": "saṃvaro labhyate na kebhyaścit",
+   "evidence": [
+    "Pradhan's own note",
+    "Paramārtha"
+   ],
+   "comment": "Pradhan fn. 2: D. adds na (supported by Chinese). [audit: printed page corrected from 223 to 213 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 16,
+   "jp_page": 227,
+   "printed_page": "213",
+   "note": "2",
+   "quote": "チベット訳及び両漢訳に拠って、否定の語を補って訳した。",
+   "kind": "insert",
+   "pradhan_page": 220,
+   "cited_ref": "marker on p.221 : 五つの定限を為さない(2)者は別解脱律儀を獲る",
+   "old": "pañca niyamā n kurvan",
+   "new": "pañca niyamān akurvan",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "Negation supplied in translation ('one who does not make the five restrictions'); exact Sanskrit form not given (na kurvan / akurvan). Our transcription splits niyamā n at Pradhan's folio marker. [audit: printed page corrected from 223 to 213 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 17,
+   "jp_page": 227,
+   "printed_page": "213",
+   "note": "3",
+   "quote": "梵文には「定限より」(niyamāt)とあるが、チベット訳から推して「定限を(niyamān)」と訂正して読んだ。",
+   "kind": "replace",
+   "pradhan_page": 220,
+   "cited_ref": "marker on p.222 : 場合(samaya)との定限(3)を",
+   "old": "sattvāṅgadeśakālasamayaniyamāt",
+   "new": "sattvāṅgadeśakālasamayaniyamān",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "[audit: printed page corrected from 223 to 213 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 4,
+   "jp_page": 227,
+   "printed_page": "213",
+   "note": "4",
+   "quote": "梵文は pūrvabuddhaparinirvṛtebhyaḥ であるが、玄奘訳では「前仏及所度生已般涅槃者」となっており、真諦訳では「於前仏所一切已般涅槃衆生」とあり、チベット訳では「仏となって般涅槃した前の衆生」とある。いまはチベット訳に拠って訳した。",
+   "kind": "replace",
+   "pradhan_page": 221,
+   "cited_ref": "marker on p.223",
+   "old": "pūrvabuddhaparinirvṛtebhya",
+   "new": "pūrvabuddhaparinirvṛtebhya",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "Translates after Tib ('former beings who became buddhas and attained parinirvāṇa') without proposing a Sanskrit form; new = old, only a doubt about the sense/wording. [audit: printed page corrected from 223 to 213 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 5,
+   "jp_page": 227,
+   "printed_page": "213",
+   "note": "5",
+   "quote": "「すべての」は玄奘訳・真諦訳・チベット訳に拠って補った。『称友疏』も恐らく同様であろう。",
+   "kind": "insert",
+   "pradhan_page": 221,
+   "cited_ref": "marker on p.223: すべての諸〔仏〕が〔すべ(5)ての〕有情に対して",
+   "old": "sarveṣāṃ sattvebhyo lābhāt",
+   "new": "sarveṣāṃ sarvasattvebhyo lābhāt",
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "Yaśomitra"
+   ],
+   "comment": "'all' supplied before sattvebhyo in the translation; Sanskrit form inferred. [audit: printed page corrected from 223 to 213 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 14,
+   "jp_page": 230,
+   "printed_page": "216",
+   "note": "2",
+   "quote": "梵文は asaṃvare bhavatvāt であるが、チベット訳に従って訳した。或は梵文を asaṃvara-bhavatvāt と訂正した方がよいかも知れない。",
+   "kind": "word-division",
+   "pradhan_page": 221,
+   "cited_ref": "marker on p.228 : そこに住することによって不律儀(2)",
+   "old": "asaṃvare bhavatvāt",
+   "new": "asaṃvarabhavatvāt",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 2,
+   "jp_page": 233,
+   "printed_page": "219",
+   "note": "1",
+   "quote": "梵文には否定の語が欠けているが、諸訳を参照して否定語(na)を補って読んだ。",
+   "kind": "insert",
+   "pradhan_page": 222,
+   "cited_ref": "marker on p.231 : 〔与えられないものを〕取(1)らず",
+   "old": "janmanāpyādatte",
+   "new": "janmanāpi nādatte",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "[audit: printed page corrected from 229 to 219 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 2,
+   "jp_page": 233,
+   "printed_page": "219",
+   "note": "2",
+   "quote": "梵文には「前の」(pūrva-)とあるが、諸訳みな「すべての」(sarva-)の意味にとっているので、平川索引のように訂正した。しかし「前の」とは「前説の」の意味であるとすれば、意味が通じないことはない。",
+   "kind": "replace",
+   "pradhan_page": 222,
+   "cited_ref": "marker on p.231: すべて(2)の支について",
+   "old": "pūrvaṅgebhyo'saṃvaraḥ",
+   "new": "sarvāṅgebhyo'saṃvaraḥ",
+   "evidence": [
+    "Hirakawa index",
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "Pradhan prints pūrvāṅgebhyo (Devanagari); our transcription has pūrvaṅgebhyo. Book concedes pūrva- 'aforesaid' could make sense. [audit: printed page corrected from 229 to 219 per image]",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 3,
+   "jp_page": 233,
+   "printed_page": "219",
+   "note": "3",
+   "quote": "梵文には「〔善の〕意欲が損なわれていない」(-avipanna-)とあるが、諸訳を参照して否定の語を削除した。",
+   "kind": "delete",
+   "pradhan_page": 222,
+   "cited_ref": "marker on p.231: 〔善の(3)〕意欲が損なわれているからである",
+   "old": "āśayasyāvipannatvāt",
+   "new": "āśayasya vipannatvāt",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "[audit: printed page corrected from 229 to 219 per image]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 228,
+   "printed_page": "214",
+   "note": "text",
+   "quote": "その場合、次の如きものが不律儀者である。即ち諸の、屠羊者・屠鶏者・屠猪者・捕鳥者・死刑執行人・牢獄の役人・象を搏る人・犬料理人及び罠をかける人である。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 221,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "śākunikā mātsikā mṛgalubdhakāścaurā vadhyaghātakā",
+   "new": "śākunikā vadhyaghātakā",
+   "already": false,
+   "evidence": [
+    "other: translation omits the items without a note"
+   ],
+   "stance": "doubts",
+   "comment": "The translation of the list of āsaṃvarikas has no equivalent for mātsikāḥ, mṛgalubdhakāḥ, caurāḥ (all present in Pradhan; Xuanzang also has 捕魚・獵獸・劫盜). No note; probably a translation oversight rather than a textual position. Pradhan prints mātsyikā (our e-text mātsikā).",
+   "audit": "added"
+  }
+ ],
+ "audit_notes": "Note 6 on p.227 (Shastri, ca) has its marker on p.225 inside the 称友疏 section (Wogihara 384.1): concerns the Vyākhyā, not recorded. Note 1 p.229 (Tib only has kila) and note 4 p.233 (aviramāt, marker in 称友疏 on p.232) concern Tib / Vyākhyā, not recorded. 'また (ca)' on p.230 agrees with Pradhan (yadi cā-, Y. vā): no item. Markers (1)-(3) on pp.236-237 have their notes after p.238 (outside range)."
+}

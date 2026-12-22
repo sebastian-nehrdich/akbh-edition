@@ -1,0 +1,267 @@
+{
+  "chunk": "p467-469",
+  "proposals": [
+    {
+      "page": 467,
+      "pradhan": "tattāvadaśocam",
+      "proposed": "tat tāvad apoḍham",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.6b line 10 (start): 'veti tattāvada-śo-ḍhaṃ /'. The last akṣara is clearly ḍhaṃ (with anusvāra), not cam; the akṣara before it looks like śo (not the pa-shape of 'viparyāsa' in line 9). So the MS has aśoḍhaṃ (= asoḍhaṃ with ś/s?) or a mis-shaped apoḍhaṃ; Pradhan's 'aśocam' reproduces neither.",
+        "tib": "s15329 '... zhes smras pa gang yin pa ni bsal to' = 'what was said ... is removed/refuted' = apoḍham/apāstam.",
+        "xuanzang": "便違前說… ('this then contradicts the earlier statement'): free, no direct help.",
+        "paramartha": "此言最不可忍 ('this statement is utterly intolerable'): would fit asoḍham.",
+        "yasomitra": "y36736–7: '... yat kaścit pūrvaṃ no tu vaktavyaṃ rūpāṇi vā no vety uktam. apoḍham apāstaṃ tad bhavati ātmano 'nyatvāt.'",
+        "pradhan_fn": "fn 2: Y. apoḍham.",
+        "other": "'aśocam' is not a word. Sense: by the sūtra 'the skandhas, āyatanas, dhātus are not the self', the earlier claim that the pudgala is neither the same as nor different from rūpa is eliminated."
+      },
+      "ms_ref": [{"side": "9.6b", "line": 10}],
+      "witnesses": {"MS": "tattāvadaśoḍhaṃ", "Tib": "bsal to", "T1559": "此言最不可忍", "Yaś": "apoḍham apāstaṃ tad bhavati"},
+      "rationale": "Pradhan's 'aśocam' is a non-word, and the MS clearly ends in -ḍhaṃ. Yaśomitra's pratīka with its gloss (apoḍham apāstam) and the Tibetan bsal agree on apoḍham. The MS's aśoḍhaṃ can be read as the same word with p/ś confused, or as asoḍham, which matches Paramārtha's 'intolerable'. Either way the text needs a participle in -ḍham, and apoḍham has the best support."
+    },
+    {
+      "page": 467,
+      "pradhan": "rāśidhārāvat",
+      "proposed": "rāśidhārādivat",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.7a line 4: 'tasmāt prajñaptisatpudgalo rāśidhārāvat // ya-': the MS has no ādi.",
+        "tib": "s15337 'phung po dang rgyun la sogs pa bzhin no' = rāśi-dhārā-ādi-vat ('like a heap, a stream, etc.').",
+        "xuanzang": "s15336: 如聚如流 (no 等).",
+        "paramartha": "s15337: 譬如聚流等 (等 = ādi).",
+        "yasomitra": "y36753–5: 'rāśidhārādivad iti. rāśivad dhārāvac ca. ādiśabdena pānakādigrahaṇaṃ.'",
+        "pradhan_fn": "fn 6: Y. rāśidhārādivat.",
+        "other": ""
+      },
+      "ms_ref": [{"side": "9.7a", "line": 4}],
+      "witnesses": {"MS": "rāśidhārāvat", "Tib": "phung po dang rgyun la sogs pa bzhin", "T1558": "如聚如流", "T1559": "如聚流等", "Yaś": "rāśidhārādivad iti … ādiśabdena pānakādigrahaṇaṃ"},
+      "rationale": "Yaśomitra's pratīka has ādi and he glosses it explicitly (it brings in other examples such as a drink). The Tibetan la sogs pa and Paramārtha's 等 independently confirm it. The MS's rāśidhārāvat looks like a haplographic loss of -di-."
+    },
+    {
+      "page": 468,
+      "pradhan": "yadi skandhā eva pudgalāḥ",
+      "proposed": "yadi skandhā eva pudgalaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 9.7b line 1: 'yadi skandhā eva pudgalaḥ kasmād idam āha': singular, with visarga.",
+        "tib": "s15354 'gal te phung po rnams kho na gang zag yin na': number of gang zag not marked.",
+        "xuanzang": "若唯五取蘊名補特伽羅 ('if only the five skandhas are called the pudgala').",
+        "paramartha": "若唯五陰名人.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Compare p. 469 'yadi skandhamātraṃ pudgalaḥ' and 'pañca skandhā ekaḥ pudgala iti'. The plural seems to be taken over from the preceding 'na pudgalā yuṣmābhiḥ'."
+      },
+      "ms_ref": [{"side": "9.7b", "line": 1}],
+      "witnesses": {"MS": "pudgalaḥ", "T1558": "名補特伽羅", "T1559": "名人"},
+      "rationale": "The question is whether the skandhas alone are 'the pudgala' (singular predicate, as in the parallel 'yadi skandhamātraṃ pudgalaḥ' on p. 469). The MS has the singular. Pradhan's plural has no witness and slightly changes the claim to 'are persons'."
+    },
+    {
+      "page": 468,
+      "pradhan": "nityo vā avaktavyaṃ veti",
+      "proposed": "nityo vāvaktavyo veti",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 9.7b line 6 (right half): '... vijñāyi nityo vā 'vaktavyo' (masculine -o), then 've ti' at the start of line 7.",
+        "tib": "s15364 'rtag pa'am gang zag ces bya ba gzhan du shes par mi 'gyur ba': free, no help on the form.",
+        "xuanzang": "s15365: 不可說常住實有: no help on the form.",
+        "paramartha": "s15366: 或執為常住、或執為不可言.",
+        "yasomitra": "y36797: 'mānyathā vijñāyi nityo vāvaktavyo vā dravyasatpudgala iti.'",
+        "pradhan_fn": "none",
+        "other": "The predicate goes with the masculine subject (the pudgala, 'sa eṣa'), in parallel with nityaḥ."
+      },
+      "ms_ref": [{"side": "9.7b", "line": 6}, {"side": "9.7b", "line": 7}],
+      "witnesses": {"MS": "nityo vā 'vaktavyo veti", "Yaś": "nityo vāvaktavyo vā"},
+      "rationale": "Pradhan's neuter 'avaktavyaṃ' does not agree with the masculine subject (sa eṣa = the pudgala) and breaks the parallel with 'nityo'. Both the MS and Yaśomitra's pratīka read 'avaktavyo'."
+    },
+    {
+      "page": 468,
+      "pradhan": "pudgalasya sattveṣvantarbhāvāt",
+      "proposed": "pudgalasya satyeṣv anantarbhāvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 9.8a lines 2–3: 'pudgalasya' at the end of line 2, then 'sattveṣv antarbhāvāt /' at the start of line 3. So the MS has Pradhan's reading (tv for ty, and no an-).",
+        "tib": "s15376 'gang zag bden pa rnams kyi khongs su ma gtogs pa'i phyir ro' = 'because the pudgala is not included in the truths' = satyeṣv anantarbhāvāt.",
+        "xuanzang": "s15375: 補特伽羅非諦攝故.",
+        "paramartha": "Not rendered at this point (s15376 is misaligned).",
+        "yasomitra": "y36805–8: 'pudgalasya satyeṣv anantarbhāvād iti. yasmād yathāparikalpitasya pudgalasya satyeṣu duḥkhādiṣu nānantarbhāvaḥ [sic]. na hi pudgalo duḥkhaṃ yāvan mārga iti. ato na satyadarśanaprahātavyaiṣā...'",
+        "pradhan_fn": "fn 4: Y. satyeṣv anantarbhāvāt.",
+        "other": "The argument: a view is abandoned by seeing the truth about which it errs, or by cultivation if it bears on duḥkha or samudaya. The pudgala falls under no truth, so a view denying it can be abandoned in neither way. 'Because the pudgala is included among beings' gives no reason at all."
+      },
+      "ms_ref": [{"side": "9.8a", "line": 2}, {"side": "9.8a", "line": 3}],
+      "witnesses": {"MS": "sattveṣv antarbhāvāt", "Tib": "bden pa rnams kyi khongs su ma gtogs pa'i phyir", "T1558": "非諦攝故", "Yaś": "pudgalasya satyeṣv anantarbhāvād iti"},
+      "rationale": "The reason must explain why a view about the pudgala can be abandoned neither by darśana nor by bhāvanā. It can only be that the pudgala belongs to none of the four truths. Yaśomitra's pratīka, the Tibetan and Xuanzang all say exactly this. The MS's 'sattveṣv antarbhāvāt' arose from ty/tv confusion together with a haplography of an-."
+    },
+    {
+      "page": 468,
+      "pradhan": "phalgu sūtre coktam \"upādatta iti phalgu na vadāmīti",
+      "proposed": "phalgunasūtre coktam \"upādatta iti phalguna na vadāmīti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.8a line 11 (start): 'ti / phalgusūtre 'py uktam / upādatta iti phalguṃ(?) na vadāmīti /'. The sūtra title looks like phalgu-; the vocative is unclear (phalguṃ or phalgun).",
+        "tib": "s15389 'dbo las skyes kyi mdo las kyang / dbo las skyes len ces mi smra'o' = Phalguna (dbo las skyes, 'born in Phālguna') in both places.",
+        "xuanzang": "頗勒具那契經 = Phalguna-sūtra.",
+        "paramartha": "頗求那經 = Phalguna-sūtra.",
+        "yasomitra": "y36834: 'upādatta iti phālguna na vadāmīti.'",
+        "pradhan_fn": "fn 6/7: Y. seems to be phālguna; Y. phālguna.",
+        "other": "The interlocutor is the monk Phalguna (Pāli Moḷiya Phagguna). 'phalgu' is neither his name nor a possible vocative of it."
+      },
+      "ms_ref": [{"side": "9.8a", "line": 11}],
+      "witnesses": {"MS": "phalgusūtre 'py uktam … phalguṃ(?) na vadāmīti", "Tib": "dbo las skyes kyi mdo … dbo las skyes", "T1558": "頗勒具那契經", "T1559": "頗求那經", "Yaś": "phālguna na vadāmīti"},
+      "rationale": "All three translations transliterate or translate the name Phalguna, and Yaśomitra's pratīka has the vocative phālguna. Pradhan's 'phalgu' (from a defective MS) is an impossible vocative and the wrong name of the sūtra. Phalguna or Phālguna should be restored in both places; Yaśomitra's long ā is an orthographic choice the editor can make."
+    },
+    {
+      "page": 468,
+      "pradhan": "nāpi nikṣiptā",
+      "proposed": "nāpi nikṣeptā",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 9.8a line 11: 'nāpi nikṣiptā /' (the MS has Pradhan's reading).",
+        "tib": "s15390 ''dor bar byed pa yang med do' = 'nor is there anyone who lays down' (agent noun).",
+        "xuanzang": "s15390: 能於世間取捨諸蘊 (agent: 'one who can take up and lay down').",
+        "paramartha": "s15390: 能捨諸陰 (agent).",
+        "yasomitra": "y36837: '... kaścid upādātā nāpi nikṣipteti' (= nikṣiptā; Yaś's text shows the same form).",
+        "pradhan_fn": "fn 8: Is it nikṣeptā? Y. also nikṣiptā.",
+        "other": "Parallel with the agent noun upādātā. The nominative of nikṣeptṛ is nikṣeptā; nikṣiptā is a feminine past participle and does not fit."
+      },
+      "ms_ref": [{"side": "9.8a", "line": 11}],
+      "witnesses": {"MS": "nikṣiptā", "Tib": "'dor bar byed pa", "T1558": "能…捨", "Yaś": "nikṣipteti"},
+      "rationale": "The sentence needs an agent noun parallel to upādātā ('one who takes up'), i.e. nikṣeptā, and that is how all the translations construe it. Since the MS and Yaśomitra's transmitted text both have nikṣiptā, the error may be old (or a Buddhist-Sanskrit spelling), so this is offered only as a possible correction, as Pradhan already suggested in his note."
+    },
+    {
+      "page": 468,
+      "pradhan": "tāvadbrūvānyājñikaṃ",
+      "proposed": "tāvad bhavān yājñikaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 9.8a line 11 (end): 'kaṃ ca tāvad bhavān yākṣikaṃ yāvad vyā-': bhavān is clear (bha + vā + n). The MS's 'yākṣikaṃ' for yājñikaṃ is a scribal slip (Pradhan fn 9 reports it as pākṣikaṃ).",
+        "tib": "s15391 're zhig khyod mchod sbyin pa nas rga ba'i bar gang gi dbang du byas nas dper byed' (khyod = 'you').",
+        "xuanzang": "又汝所引祠者等生… (汝 = 'you').",
+        "paramartha": "汝今信執何延若師生乃至病者生 (汝 … 信執 = bhavān … adhimucyate).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 9 (on yājñikaṃ): Ms. pākṣikaṃ.",
+        "other": "'brūvān' is not a word (the participle would be bruvan or bruvāṇaḥ). The construction needs a subject for the finite verb adhimucyate in the third person, i.e. the honorific bhavān."
+      },
+      "ms_ref": [{"side": "9.8a", "line": 11}],
+      "witnesses": {"MS": "tāvad bhavān yākṣikaṃ", "Tib": "khyod", "T1558": "汝", "T1559": "汝今信執"},
+      "rationale": "'brūvān' is a non-word and leaves adhimucyate without a subject. The MS clearly reads bhavān, and all three translations have 'you'. Read 'kaṃ ca tāvad bhavān yājñikaṃ yāvad vyādhitam adhimucyate': 'whom, sir, do you take to be the sacrificer … the sick man?'"
+    },
+    {
+      "page": 469,
+      "pradhan": "cittacaittāḥ / na /",
+      "proposed": "cittacaittān /",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.8b line 2: '... pudgalaṃ yadi so 'siddhaḥ / atha cittacaittā n / teṣāṃ pratikṣaṇam apūrvotpattir eva / atha śarīraṃ tasyāpi tathā'. There is no daṇḍa between caittā and n, and only one daṇḍa, after the n. This can be read either as cittacaittān or as cittacaittā(ḥ) na.",
+        "tib": "s15396 '... dag skad cig re re la sngon med pa las skye ba kho na yin no': no negation visible in the aligned part (the preceding words are cut off by the alignment).",
+        "xuanzang": "s15397: 若許是身，亦如心等: no negation word reported for citta/caitta.",
+        "paramartha": "no help",
+        "yasomitra": "y36838–41: 'tasyāpi tatheti. pratikṣaṇam apūrvotpattir evety arthaḥ. yadi pudgalaḥ. so 'siddha …': no 'na'.",
+        "pradhan_fn": "none",
+        "other": "The three alternatives are objects of 'kaṃ … adhimucyate': pudgalaṃ yadi / atha cittacaittān / atha śarīram. Each is followed directly by its refutation (so 'siddhaḥ; teṣāṃ …; tasyāpi tathā)."
+      },
+      "ms_ref": [{"side": "9.8b", "line": 2}],
+      "witnesses": {"MS": "cittacaittān / teṣāṃ (or cittacaittā na)", "Yaś": "tasyāpi tatheti. pratikṣaṇam apūrvotpattir eva"},
+      "rationale": "Pradhan's separate 'na' ('no') breaks the uniform pattern of the three alternatives (pudgalaṃ yadi … / atha … / atha śarīram …). In that pattern each alternative is an accusative object of adhimucyate and is answered directly. The MS letters are equally well read as 'cittacaittān / teṣāṃ', which gives the expected accusative and removes an unwanted negation."
+    },
+    {
+      "page": 469,
+      "pradhan": "jīrṇa śarīrāntarameva",
+      "proposed": "jīrṇaṃ śarīrāntaram eva",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.8b line 3: 'jīrṇṇa śarīrāntaram eva vyādhitaṃ ca /'. No anusvāra is visible after jīrṇṇa.",
+        "tib": "s15400 'rga ba dang na ba yang lus gzhan kho na yin no' ('the old and the sick are just other bodies').",
+        "xuanzang": "老病二身各與前別.",
+        "paramartha": "老病此二是別身.",
+        "yasomitra": "y36849: 'jīrṇaṃ taṃ śarīrāntaram eva vyādhitaṃ ceti …'",
+        "pradhan_fn": "fn 2: Ms. jīrṇṇa.",
+        "other": "jīrṇam and vyādhitam (neuter, agreeing with the implied śarīram) are both predicated as 'just another body'."
+      },
+      "ms_ref": [{"side": "9.8b", "line": 3}],
+      "witnesses": {"MS": "jīrṇṇa śarīrāntaram eva", "Tib": "rga ba dang na ba yang lus gzhan kho na", "Yaś": "jīrṇaṃ taṃ śarīrāntaram eva vyādhitaṃ ca"},
+      "rationale": "The bare stem 'jīrṇa' does not construe: it is not compounded (Pradhan prints it as a separate word) and it must be parallel to 'vyādhitaṃ'. Yaśomitra's pratīka has 'jīrṇaṃ'. The MS has simply lost the anusvāra."
+    },
+    {
+      "page": 469,
+      "pradhan": "tasmādadṛṣṭāntā ete",
+      "proposed": "tasmād apadṛṣṭāntā ete",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.8b line 3: 'tasmād adṛṣṭāntā ete /' (no pa).",
+        "tib": "s15402 'de lta bas na 'di dag ni dpe ngan pa yin no' = 'these are bad examples' = apadṛṣṭāntāḥ (not dpe ma yin).",
+        "xuanzang": "故彼所引為喻不成 (consistent with either reading).",
+        "paramartha": "是故延若師等不成譬 (consistent with either reading).",
+        "yasomitra": "y36972: '… vistareṇa yāvad apadṛṣṭāntā eta iti.'",
+        "pradhan_fn": "fn 4: Y. seems to be apadṛṣṭāntā.",
+        "other": "apadṛṣṭānta (a faulty example) is the technical term for an example that fails, here because it is asiddha."
+      },
+      "ms_ref": [{"side": "9.8b", "line": 3}],
+      "witnesses": {"MS": "tasmād adṛṣṭāntā ete", "Tib": "dpe ngan pa", "T1558": "為喻不成", "T1559": "不成譬", "Yaś": "apadṛṣṭāntā eta iti"},
+      "rationale": "Yaśomitra quotes the end of this passage as 'apadṛṣṭāntā ete', and the Tibetan 'dpe ngan pa' ('bad example') renders apa-dṛṣṭānta, not a-dṛṣṭānta. The examples are adduced as examples but fail, so they are 'faulty examples', not 'non-examples'. The MS's adṛṣṭāntā can be explained by the loss of one akṣara."
+    },
+    {
+      "page": 469,
+      "pradhan": "rūpaṃ tvekaṃ",
+      "proposed": "rūpaṃ caikaṃ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 9.8b line 6 (end of left half): 'kathaṃ tāvad bhūtāni catvāri rūpaṃ (c/v)ekaṃ /'. A single consonant with e-mātrā (c/v, the two being alike in this hand), not a tv-conjunct. Most likely caikaṃ.",
+        "tib": "s15405 'gzugs ni gcig yin la': no help on ca/tu.",
+        "xuanzang": "造色唯一: no help.",
+        "paramartha": "四大色一: no help.",
+        "yasomitra": "y36857: 'bhūtāni catvāri rūpaṃ caikam iti.'",
+        "pradhan_fn": "fn 5: Y. caikam.",
+        "other": ""
+      },
+      "ms_ref": [{"side": "9.8b", "line": 6}],
+      "witnesses": {"MS": "rūpaṃ ceka(ṃ) (most likely)", "Yaś": "rūpaṃ caikam"},
+      "rationale": "Pradhan's 'tu' has no witness: Yaśomitra's pratīka has 'caikam', and the MS shows a simple ce/ve, not tve. The sense hardly changes, but the transmitted 'ca' should be restored over an unsupported reading."
+    },
+    {
+      "page": 469,
+      "pradhan": "romṇo'ntaḥ kharatā",
+      "proposed": "romṇaḥ kharatā",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 9.8b line 11: 'kaurmasye(va/ca) romṇaḥ kha-ratā mṛdutā vā /'. Visarga after romṇa-, then kha-; no 'ntaḥ'.",
+        "tib": "s15414 'rus sbal gyi yul [sic, for spu?] bshor ram 'jam zhes bya ba bzhin no' ('like roughness or softness of tortoise [hair]'): no 'inside'.",
+        "xuanzang": "如不可記龜毛䩕軟 ('like the roughness or softness of tortoise hair'): no 'inside'.",
+        "paramartha": "譬如龜毛強澁軟滑: no 'inside'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 7: Ms. kaurmasye ca (concerns the preceding word only).",
+        "other": "The point is that a non-existent thing (a tortoise's hair) can have no qualities. 'antaḥ' ('inside') adds nothing and makes the genitive phrase awkward."
+      },
+      "ms_ref": [{"side": "9.8b", "line": 11}],
+      "witnesses": {"MS": "romṇaḥ kharatā", "T1558": "龜毛䩕軟", "T1559": "龜毛強澁軟滑"},
+      "rationale": "No witness has 'antaḥ': the MS reads 'romṇaḥ kharatā', and both Chinese versions (and the Tibetan) say only 'the roughness or softness of a tortoise's hair'. Pradhan's 'romṇo 'ntaḥ' seems to be a misreading of the MS's visarga and the following akṣara."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 467, "base": "[kathamidaṃ gamyate", "probably": "kathamidaṃ gamyate (stray bracket)"},
+    {"page": 467, "base": "ye ca buddhā anāgatā ' :/", "probably": "ye ca buddhā anāgatāḥ /"},
+    {"page": 468, "base": "samudāye'pyekopacārādeka tilaika taṇḍulavat", "probably": "samudāye'pyekopacārādekatilaikataṇḍulavat"},
+    {"page": 469, "base": "dṛṣṭātaṃ karoti", "probably": "dṛṣṭāntaṃ karoti"},
+    {"page": 469, "base": "kathamamyatvaṃ nocyate", "probably": "kathamanyatvaṃ nocyate"},
+    {"page": 469, "base": "[katamasminpakṣe", "probably": "katamasminpakṣe (stray bracket)"},
+    {"page": 469, "base": "sa jīvastaccharīrakanyo veti", "probably": "sa jīvastaccharīramanyo veti (MS: taccharīram anyo; Yaś: tac charīram anyo veti)"},
+    {"page": 469, "base": "sa ca kasmiścinnāstīti", "probably": "sa ca kasmiṃścinnāstīti (MS kasmiṃścit)"},
+    {"page": 469, "base": "kaliṅge na rājñopasaṃkramyoktaḥ", "probably": "kaliṅgena rājñopasaṃkramyoktaḥ (instrumental agent; if Pradhan really printed 'kaliṅge na' it is a misdivision)"},
+    {"page": 469, "base": "bahuvollakāśca śravaṇā bhavanti", "probably": "bahuvollakāśca śramaṇā bhavanti (Tib dge sbyong, Chin. 沙門; MS śramaṇā)"},
+    {"page": 469, "base": "kaścidābhravṛkṣo'stītyāha", "probably": "kaścidāmravṛkṣo'stītyāha"},
+    {"page": 469, "base": "pratotyasamutpādasyājñānāt", "probably": "pratītyasamutpādasyājñānāt"}
+  ],
+  "notes": "All MS sides for this stretch (9.6b–9.9a) are legible; every MS reading cited was checked on the image. 9.8a line 1 is a short marginal or interlinear line, and its OCR ('samānānyam tatra caturthaṃ') is not bhāṣya text. Places considered and left alone: (1) the kārikā pāda 'tathā sarvavideṣṭavyo 'sakṛtsarvasya vedanāt': the MS has 'na sakṛt' (hypermetric), and all three translations negate ('not by knowing everything at once'). Pradhan's metrical 'asakṛt' gives essentially the same sense, so it was not proposed. (2) 'kiṃ ca punaḥ \"nātmā/ skandhāyatanadhātavaḥ\"': the Tibetan and both Chinese versions take this as a question and answer ('what is non-self? the skandhas…'), whereas the MS and Yaśomitra (y36736) read 'nātmā skandhāyatanadhātavaḥ' as a single sūtra statement. Pradhan's punctuation mixes the two; the editor may want to settle it. (3) 'iha caivaṃ vikalpyate': the Tibetan ''di kho na la yang ji ltar rtog' suggests 'iha ca kathaṃ vikalpyate', but the MS has caivaṃ, so it was not proposed. (4) 'ityarthameva' (Y. adds ca) and 'apāṭha eva tvatra' (Y. cātra): the MS agrees with Pradhan, and the variants are not better. (5) In the Paramārthaśūnyatā quotation, Pradhan's daṇḍa after 'nopalabhyate' separates the relative clause 'ya imāṃś ca skandhān…' from kārakaḥ, which it defines (Tibetan and Yaś y36827–31 construe it as one sentence). This is a minor punctuation point and was not proposed. (6) The Tibetan alignment drops s15365–s15368 (merged into s15364) and s15392–s15395."
+}

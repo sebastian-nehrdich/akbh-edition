@@ -1,0 +1,11 @@
+{"tag": "ch5_nasu2007", "pages": [8, 14], "pages_read": [8, 9, 10, 11, 12, 13, 14], "notes_seen": 82,
+ "items": [
+  {"jp_page": 12, "printed_page": "53", "note": "111",
+   "quote": "(111)A.,P.f.:atītam anāgataṃ← P.,Ś.:atītānāgataṃ",
+   "target": "AKBh", "kind": "word-division",
+   "pradhan_page": 297, "pradhan_line": 20, "cited_ref": "{2-3} その三 AKBh(Skt.) yac ca tat kāritram atītam anāgataṃ(111) pratyutpannaṃ cocyate",
+   "old": "kāritramatītānāgataṃ", "new": "kāritram atītam anāgataṃ", "already": false,
+   "evidence": ["Yaśomitra", "Pradhan's own note", "other: A. (edition siglum used by Nasu, probably Akimoto)"],
+   "stance": "emends",
+   "comment": "Nasu's AKBh text adopts atītam anāgataṃ (A. and Pradhan's footnote 7: 'Y. seems to be atītam anāgatam') against Pradhan and Shastri atītānāgataṃ. Notes 112 (tat kathaṃ, rejecting G. kiṃ vighnakṛt kathaṃ given in Pradhan's fn. 8) and 113 (anyad asti kāritram, rejecting a P.f. variant anyat kāritram asti) keep Pradhan's reading, so not recorded. All other notes on pp. 8-14 concern Akimoto's translations or the Tibetan of Sthiramati (TA) and Pūrṇavardhana (LA), Yaśomitra (SA, W./Ś.), or Saṃghabhadra (大/明 variants), not the AKBh."}
+ ]}

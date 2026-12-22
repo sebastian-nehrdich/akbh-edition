@@ -1,0 +1,378 @@
+[
+ {
+  "n": 69,
+  "id": "h020-0092",
+  "verdict": "fix_ref",
+  "ejima_text": "tad eva sapratighaṃ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "1",
+    "text": "Ms:tat=sapratighaṃ. YM(59.28) reads so; it is metrically better."
+   }
+  ],
+  "ref": "p. 31, n. 1",
+  "ms": "differs",
+  "comment": "Our ref used the PDF page number; Ejima's printed page is PDF-24. Also in Corrigenda p. 61 (20.2 -> 31.1)."
+ },
+ {
+  "n": 70,
+  "id": "h020-0093",
+  "verdict": "not_ejima",
+  "ejima_text": "eṣām aṣṭādaśadhātūnāṃ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Cf. KAH『雜心』1(Taisho 28,874b17-c12):《無記謂八種 余則善不善》..."
+   }
+  ],
+  "ref": "p. 31, l. 4 (n. 4 not textual)",
+  "ms": "agrees",
+  "comment": "At this place (31.4, before 'kati kuśalāḥ') Ejima prints aṣṭādaśadhātūnāṃ like PR. His n. 9 and Corrigenda 20.16 -> 31.21 concern the later occurrence (before 'kati kāmadhātvāptāḥ'), which is entry n=75."
+ },
+ {
+  "n": 71,
+  "id": "h020-0094",
+  "verdict": "fix_ref",
+  "ejima_text": "pañcendriyāṇi gandharasaspraṣṭavyadhātavaś ca",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "6",
+    "text": "Ms:paṃcendriyāṇi gandharasaspraṣṭavy⟨ā⟩dhātavaś=ca. A vertical line for “-ā” just after “vy(a)” is scratched out with one tiny stroke on it. PR:pañcendriyāṇi gandharasaspraṣṭavyā dhātavaś ca, Ms misread."
+   }
+  ],
+  "ref": "p. 31, n. 6",
+  "ms": "agrees",
+  "comment": "Our ref used the PDF page number; Ejima's printed page is PDF-24. Ms has -vyā- with the ā stroke scratched out, so the corrected Ms agrees with Ejima."
+ },
+ {
+  "n": 72,
+  "id": "p019-021-03",
+  "verdict": "fix_ref",
+  "ejima_text": "tatra sapta cittadhātavo 'lobhādisaṃprayuktāḥ kuśalāḥ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "8",
+    "text": "Ms:sic, PR:sapta dhātavo."
+   }
+  ],
+  "ref": "p. 31, n. 8",
+  "ms": "agrees",
+  "comment": "Our ref used the PDF page number; Ejima's printed page is PDF-24."
+ },
+ {
+  "n": 73,
+  "id": "h020-0097",
+  "verdict": "fix_ref",
+  "ejima_text": "anye 'vyākṛtāḥ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [],
+  "ref": "p. 31, l. 16-17 (text, no note)",
+  "ms": "agrees",
+  "comment": "Ejima 31.16-17 prints anye 'vyākṛtāḥ (after '...samuttho 'kuśalaḥ/') with no footnote and no Corrigenda entry; ms assumed to agree from absence of a note. Worth checking our Pradhan transcription (anyo'vyākṛtaḥ) against Pradhan's print."
+ },
+ {
+  "n": 74,
+  "id": "h020-0097",
+  "verdict": "fix_reading",
+  "ejima_text": "anye 'vyākṛtāḥ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [],
+  "ref": "p. 31, l. 16-17 (text, no note)",
+  "ms": "agrees",
+  "comment": "Ejima reads anye 'vyākṛtāḥ (plural throughout), not just 'anye' with singular 'vyākṛtaḥ; same place as n=73, so this alternative is redundant."
+ },
+ {
+  "n": 75,
+  "id": "h020-0098",
+  "verdict": "fix_ref",
+  "ejima_text": "eṣām aṣṭādaśānāṃ dhātūnāṃ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "9",
+    "text": "Ms:=aṣṭādaśānāṃn=dhātūnāṃ. PR:aṣṭādaśadhātūnāṃ."
+   }
+  ],
+  "ref": "p. 31, n. 9",
+  "ms": "agrees",
+  "comment": "Note 9 belongs here (31.21), not to n=70. Corrigenda p. 61: 20.16 aṣṭādaśadhātūnāṃ -> aṣṭādaśānāṃ dhātūnāṃ 31.21."
+ },
+ {
+  "n": 76,
+  "id": "p019-021-04",
+  "verdict": "fix_ref",
+  "ejima_text": "kati kāmadhātvāptāḥ kati rūpārūpyadhātvāptāḥ",
+  "pdf_page": 55,
+  "printed_page": "31",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:kati rūpadhātvāptāḥ. T:gzugs daṅ gzugs med par gtogs pa rnams ni du; Z(167b27-28):幾於色界無色界相応.; X(7b24):幾色界繫,幾無色界繫."
+   }
+  ],
+  "ref": "p. 31, n. 10",
+  "ms": "differs",
+  "comment": "Our ref used the PDF page number; Ejima's printed page is PDF-24. Emended against Ms from T, Z, X."
+ },
+ {
+  "n": 77,
+  "id": "p019-021-05",
+  "verdict": "fix_ref",
+  "ejima_text": "tābhyāṃ hi vināśrayaśobhaiva na syād abhivyāhāraś ca",
+  "pdf_page": 56,
+  "printed_page": "32",
+  "notes": [
+   {
+    "n": "9",
+    "text": "Ms:...=iti vyāhāraś=ca. PR:... iti vyavahāraś ca. T:... mṅon par brjod par yaṅ mi ḥgyur ro; Z(167c15):...又言説不成; X(7c11):...起言説(rendered in the affirmative)."
+   }
+  ],
+  "ref": "p. 32, n. 9",
+  "ms": "differs",
+  "comment": "Our 'p. 85' is the Corrigenda (printed p. 61: 21.5 iti vyavahāraś ca -> abhivyāhāraś ca 32.21); the note is p. 32, n. 9. Ejima also drops 'iti'."
+ },
+ {
+  "n": 78,
+  "id": "h021-0101",
+  "verdict": "fix_ref",
+  "ejima_text": "ghrāṇajihvendriyādhiṣṭhānaṃ",
+  "pdf_page": 56,
+  "printed_page": "32",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:ghrāṇa[16b]jihvādh(i)ṣṭhānaṃ, “indriya” omitted. T:sna daṅ lceḥi dbaṅ poḥi rten; YM(61.25-26):ghrāṇajihvendriyādhiṣṭhānaṃ."
+   }
+  ],
+  "ref": "p. 32, n. 10",
+  "ms": "differs",
+  "comment": "Our 'p. 85' is the Corrigenda (printed p. 61, 21.7 -> 32.26). Emended against Ms from YM."
+ },
+ {
+  "n": 79,
+  "id": "h021-0102",
+  "verdict": "not_ejima",
+  "ejima_text": "niṣprayojanāpīndriyābhinirvṛttir",
+  "pdf_page": 56,
+  "printed_page": "32",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:niḥprayojanā-."
+   }
+  ],
+  "ref": "p. 32, n. 11",
+  "ms": "agrees",
+  "comment": "Only visarga-sandhi orthography (niḥp- vs niṣp-) and avagraha; no wording difference. Ms niḥprayojanā- = PR."
+ },
+ {
+  "n": 80,
+  "id": "h021-0103",
+  "verdict": "not_ejima",
+  "ejima_text": "niṣprayojanā",
+  "pdf_page": 57,
+  "printed_page": "33",
+  "notes": [
+   {
+    "n": "1",
+    "text": "Ms:niḥprayojanā."
+   }
+  ],
+  "ref": "p. 33, n. 1",
+  "ms": "agrees",
+  "comment": "Only visarga-sandhi orthography (niḥp- vs niṣp-); Ejima does list it in Corrigenda p. 61 (21.9 -> 33.2), but it is not a wording change."
+ },
+ {
+  "n": 81,
+  "id": "p019-021-06",
+  "verdict": "fix_ref",
+  "ejima_text": "puruṣendriyam api vā kiṃ na nirvartate",
+  "pdf_page": 57,
+  "printed_page": "33",
+  "notes": [
+   {
+    "n": "2",
+    "text": "Ms and PR:nivarttate. T:ḥgrub par; Z(167c24) and X(7c19):生; YM(62.9):nirvartate(T 65b8:ḥgrub par)."
+   }
+  ],
+  "ref": "p. 33, n. 2",
+  "ms": "differs",
+  "comment": "Our 'p. 85' is the Corrigenda (printed p. 61, H 21.11 nivarttate -> nirvartate 33.4). Emended against Ms after YM."
+ },
+ {
+  "n": 82,
+  "id": "h021-0105",
+  "verdict": "fix_ref",
+  "ejima_text": "tair ahīnendriyā iti",
+  "pdf_page": 57,
+  "printed_page": "33",
+  "notes": [
+   {
+    "n": "6",
+    "text": "Ms and PR:tair=avikalā ahīnendriyā iti, “avikalā” added. This word left out in the other versions. T:de dag gis dbaṅ po med pa ma yin pas; Z(167c29):(...経言“彼人具足根無闕少”...)説“無闕少”; X(7c24):(...契経所説“彼無支欠不減諸根”...)説為“不減”; YM(62.33):tair ahīnendriyā iti(T 76b5:de dag gis dbaṅ po med pa ma yin no shes bya bar)."
+   }
+  ],
+  "ref": "p. 33, n. 6",
+  "ms": "differs",
+  "comment": "Our 'p. 85' is the Corrigenda (printed p. 61, 21.14 -> 33.11). Ejima deletes 'avikalā' against Ms and PR."
+ },
+ {
+  "n": 83,
+  "id": "h022-0106",
+  "verdict": "fix_ref",
+  "ejima_text": "tathā hy eta audārikā bahirmukhatvāt/",
+  "pdf_page": 58,
+  "printed_page": "34",
+  "notes": [
+   {
+    "n": "2",
+    "text": "This sentence is left out in Ms, now restored provisionally. T:ḥdi ltar kha phyi rol tu bltas paḥi phyir rtsiṅ ba yin no/. Zhēn-dì(168a14) does not notice it, though in general he translates the original text very literally. But Xuán-zàng, not always so faithful translator as Zhēn-dì, puts it here “以行相麁外門転故”(8a13) with the similar purport as in T. On the other hand, Saṃghabhadra(350a7-12) alludes it and points out its logical fallacy. Sthiramati, quoting SB, decides that it should belong to the mūla text. SM(111b7):“ḥdi ltar de dag(left out in the above-mentioned T) kha phyi rol tu bltas paḥi phyir rtsiṅ ba yin no” shes bya ba ni bstan bcos kyi yi geḥo/. PV(75a8-b1) comments on it, and YM(63.29) says nothing about it."
+   }
+  ],
+  "ref": "p. 34, n. 2",
+  "ms": "differs",
+  "comment": "Sentence absent in Ms, restored provisionally by Ejima. Also Corrigenda p. 61-62 (22.4 -> 34.6)."
+ },
+ {
+  "n": 84,
+  "id": "h022-0107",
+  "verdict": "not_ejima",
+  "ejima_text": "yathaikapādako 'śvo 'pādaka iti/",
+  "pdf_page": 59,
+  "printed_page": "35",
+  "notes": [],
+  "ref": "p. 35, l. 8 (text, no note)",
+  "ms": "agrees",
+  "comment": "Sandhi only (yathā ekapādako vs yathaikapādako); no note."
+ },
+ {
+  "n": 85,
+  "id": "p022-024-02",
+  "verdict": "fix_ref",
+  "ejima_text": "teṣāṃ ca spraṣṭavyatvāt",
+  "pdf_page": 61,
+  "printed_page": "37",
+  "notes": [
+   {
+    "n": "3",
+    "text": "“ca” supplemented acc. to YM (66.18)."
+   }
+  ],
+  "ref": "p. 37, n. 3",
+  "ms": "differs",
+  "comment": "Our 'p. 86' is the Corrigenda (printed p. 62, 24.2 teṣāṃ -> teṣāṃ ca 37.4). 'ca' supplemented from YM, so not in Ms."
+ },
+ {
+  "n": 86,
+  "id": "h024-0110",
+  "verdict": "not_ejima",
+  "ejima_text": "catvāri mahābhūtāny upādāya",
+  "pdf_page": 61,
+  "printed_page": "37",
+  "notes": [
+   {
+    "n": "5",
+    "text": "Ms:ca/tvāri, a daṇḍa misplaced."
+   }
+  ],
+  "ref": "p. 37, l. 6 (n. 5 not an emendation)",
+  "ms": "agrees",
+  "comment": "At the first occurrence (cakṣur bhikṣo ... āyatanaṃ, 37.6) Ejima prints no 'ca'; note 5 only reports Ms ca/tvāri. The added 'ca' (n. 8) is at the spraṣṭavyāni occurrence, entry n=87; the quoted note belongs there."
+ },
+ {
+  "n": 87,
+  "id": "h024-0111",
+  "verdict": "fix_ref",
+  "ejima_text": "catvāri ca mahābhūtāny upādāya",
+  "pdf_page": 61,
+  "printed_page": "37",
+  "notes": [
+   {
+    "n": "8",
+    "text": "Ms:sic, omitted in PR."
+   }
+  ],
+  "ref": "p. 37, n. 8",
+  "ms": "agrees",
+  "comment": "In 'spraṣṭavyāni ... catvāri mahābhūtāni catvāri ca mahābhūtāny upādāya' (37.11-12). Corrigenda p. 62: 24.7 -> 37.11."
+ },
+ {
+  "n": 88,
+  "id": "h024-0112",
+  "verdict": "fix_reading",
+  "ejima_text": "dharmaś cittaniśritaḥ",
+  "pdf_page": 62,
+  "printed_page": "38",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:=cittānvayac=cittaniśrita. T:sems la brten paḥo; Z(168c19):依心生; X(8c25):依止心. In any case “cittānvayas” or “cittānvayāt”(PR reads so) is superfluous(cf. YM 67.25). See the next note on the source of this quotation."
+   }
+  ],
+  "ref": "p. 38, n. 4",
+  "ms": "differs",
+  "comment": "Ejima prints cittaniśritaḥ with short a (image checked), and the Ms note reads =cittaniśrita, not cittāniśrita. He only omits cittānvayāc (Corrigenda p. 62: 24.12 citānvayāc (to be omitted) 38.5). Our quote also misreports the Ms note."
+ },
+ {
+  "n": 89,
+  "id": "h024-0112",
+  "verdict": "fix_ref",
+  "ejima_text": "dharmaś cittaniśritaḥ",
+  "pdf_page": 62,
+  "printed_page": "38",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:=cittānvayac=cittaniśrita. T:sems la brten paḥo; Z(168c19):依心生; X(8c25):依止心. In any case “cittānvayas” or “cittānvayāt”(PR reads so) is superfluous(cf. YM 67.25). See the next note on the source of this quotation."
+   }
+  ],
+  "ref": "p. 38, n. 4",
+  "ms": "differs",
+  "comment": "Correct reading (= PR minus cittānvayāc); needs the ref p. 38, n. 4."
+ },
+ {
+  "n": 90,
+  "id": "h024-0114",
+  "verdict": "fix_ref",
+  "ejima_text": "paramāṇusaṃghātatvāt// aṣṭādaśānāṃ",
+  "pdf_page": 62,
+  "printed_page": "38",
+  "notes": [
+   {
+    "n": "9",
+    "text": "Ms adds here another explanatory sentence: śeṣā na saṃcitā iti siddhaṃ bhavati/. Z(168c23),T and the commentaries(SM 121b6-7; PV 82a4-5;YM 68.4-5) do not take it for the sentence of the Bhāṣya. But only Xuánzàng, who very often inserts his own explanations freely in translation, adds also here(X 8c28-29) the following sentences:義准余八非可積集,非極微故.如是已説可積集等."
+   }
+  ],
+  "ref": "p. 38, n. 9",
+  "ms": "differs",
+  "comment": "Ejima omits 'śeṣā na saṃcitā iti siddhaṃ bhavati' although it is in the Ms. Corrigenda p. 62: 24.16 (to be omitted) 38.11."
+ },
+ {
+  "n": 91,
+  "id": "p022-024-01",
+  "verdict": "fix_ref",
+  "ejima_text": "na cāpi cchindanti/ maṇiprabhāvad acchatvāt/",
+  "pdf_page": 63,
+  "printed_page": "39",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:=andhatvāt. T:daṅ baḥi phyir ro; Z(169a14):清浄故; X(9a10):以浄妙故; YM(68.32):acchatvāt. See below line 4."
+   }
+  ],
+  "ref": "p. 39, n. 4",
+  "ms": "differs",
+  "comment": "Our 'p. 86' is the Corrigenda (printed p. 62, H 24.23 andhatvāt -> acchatvāt 39.6). Emended against Ms from YM."
+ }
+]

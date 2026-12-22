@@ -1,0 +1,248 @@
+{
+ "chunk": "p061-063",
+ "proposals": [
+  {
+   "page": 61,
+   "pradhan": "kathamidānīṃ prathamaṃ dhyānaṃ pañcāṅgayuktam? bhūmitastat pañcāṅgayuktaṃ na kṣaṇataḥ",
+   "proposed": "kathamidānīṃ prathamaṃ dhyānaṃ pañcāṅgam uktam? bhūmitastat pañcāṅgam uktaṃ na kṣaṇataḥ",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.19b line 11 (row 8): both places look like -ṅgayuktaṃ (ya with u-sign before kta), but ya and ma look alike in this hand, so the MS cannot tell -ṅgam uktam from -ṅgayuktam",
+    "tib": "bsam gtan dang po yan lag lnga par bshad ... sa las de yan lag lnga par bshad kyi skad cig las ni ma yin: 'is taught (uktam) as having five members' both times",
+    "xuanzang": "云何契經中說：於初靜慮具足五支 ... 具五支言就一地說: 'it is said in the sūtra', a statement",
+    "paramartha": "云何初定說具五分 ... 約地說五分: 說 = uktam",
+    "yasomitra": "y7233 katham idānīṃ prathamaṃ dhyānaṃ paṃcāṅgam iti vistaraḥ; y7235 paṃcāṃgam uktaṃ; y7237 bhūmitas tat paṃcāṅgam uktaṃ na kṣaṇata iti; y7234 quotes the sūtra formula for the first dhyāna",
+    "pradhan_fn": "p.61 fn16: Y. pañcāṅgam uktam",
+    "other": "The objection is about what the sūtra says (the first dhyāna is taught as five-membered), so 'uktam' fits. -yuktam would claim the dhyāna is actually joined with five members, which the reply 'with regard to the stage, not the moment' qualifies. That only makes sense of a statement."
+   },
+   "ms_ref": [
+    {
+     "side": "2.19b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "pañcāṅgayuktaṃ (twice; ya/ma ambiguous)",
+    "Tib": "yan lag lnga par bshad",
+    "T1558": "契經中說...具足五支 / 具五支言",
+    "T1559": "說具五分 / 約地說五分",
+    "Yaś": "paṃcāṅgam uktaṃ ... bhūmitas tat paṃcāṅgam uktaṃ na kṣaṇata iti"
+   },
+   "rationale": "Yaśomitra's pratīka and all three translations read 'pañcāṅgam uktam', i.e. 'is taught as five-membered', in both sentences. That is the sense the argument needs: the sūtra's description is defended as referring to the stage, not to a single moment. Pradhan's -yuktam is a ma/ya misreading (the MS hand does not tell them apart clearly)."
+  },
+  {
+   "page": 61,
+   "pradhan": "mānamadayoḥ kiṃ nānā-kāraṇam",
+   "proposed": "mānamadayoḥ kiṃ nānākaraṇam",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked: 2.19b line 11 ends 'nānā', 2.20a line 2 begins 'kāraṇaṃ' with what looks like an ā-stroke. At the parallel question on 2.19a line 10 (vitarkavicārayoḥ kiṃ nānākaraṇam, p.60) the MS clearly writes 'nānākaraṇaṃ' with a short a",
+    "tib": "nga rgyal dang rgyags pa dag la tha dad du bya ba ci zhig yod: tha dad du bya ba = nānākaraṇa ('making different, distinction'), not a cause",
+    "xuanzang": "no help (summary sentence)",
+    "paramartha": "慢與醉異相云何: 'difference', not 'cause'",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "nānākaraṇa 'difference' is the standard question formula of the Bhāṣya (cf. vitarkavicārayoḥ kiṃ nānākaraṇam just before). nānākāraṇa 'various causes' does not fit: the answer gives the distinction, not causes."
+   },
+   "ms_ref": [
+    {
+     "side": "2.19b",
+     "line": 11
+    },
+    {
+     "side": "2.20a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "nānā | kāraṇaṃ (ā probable); nānākaraṇaṃ at the parallel 2.19a l.10",
+    "Tib": "tha dad du bya ba ci zhig yod",
+    "T1559": "異相云何"
+   },
+   "rationale": "The question asks for the distinction between māna and mada, which is the fixed term nānākaraṇa (Tib. tha dad du bya ba). The same formula with nānākaraṇam stands in the MS a few lines earlier for vitarka/vicāra. 'kāraṇa' here is a scribal lengthening that Pradhan took over. Given only possible, since the MS seems to write kā here."
+  },
+  {
+   "page": 61,
+   "pradhan": "yathā madyaja evaṃ rāgajaḥ/ saṃpraharṣaṇaviśeṣo mada ityapare/",
+   "proposed": "yathā madyaja evaṃ rāgajaḥ saṃpraharṣaviśeṣo mada ityapare/",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.20a line 3: '...paryādānaṃ yathā madyaja evaṃ rāgajaḥ saṃpraharṣaviśeṣo mada ityapare' with no daṇḍa after rāgajaḥ, and saṃpraharṣa- without -ṇa",
+    "tib": "gzhan dag na re chang las skyes pa ji lta ba de bzhin du rgyags pa yang 'dod chags las skyes pa'i kun tu dga' ba'i bye brag yin no zhes zer ro: the madyaja/rāgaja comparison is part of the 'others' view",
+    "xuanzang": "有餘師說：如因酒生欣舉差別說名為醉，如是貪生欣舉差別說名為憍: the same, one sentence of the 'others'",
+    "paramartha": "Attaches 如飲酒惛迷 to the first definition (loose rendering); no clear help",
+    "yasomitra": "y7250 saṃpraharṣaviśeṣo mada iti; y7251 kliṣṭasaumanasyam abhipretaṃ (a kind of joy)",
+    "pradhan_fn": "none",
+    "other": "'rāgaja' qualifies saṃpraharṣaviśeṣa: a particular elation born of passion, like the one born of drink. Standing alone after the first definition, 'yathā madyaja evaṃ rāgajaḥ' has nothing to agree with."
+   },
+   "ms_ref": [
+    {
+     "side": "2.20a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "rāgajaḥ saṃpraharṣaviśeṣo (no daṇḍa)",
+    "Tib": "chang las skyes pa ji lta ba de bzhin du ... 'dod chags las skyes pa'i kun tu dga' ba'i bye brag ... zhes zer ro",
+    "T1558": "如因酒生欣舉差別...如是貪生欣舉差別",
+    "Yaś": "saṃpraharṣaviśeṣo mada iti"
+   },
+   "rationale": "Tibetan and Xuanzang both construe 'just as [the elation] born of drink, so [the one] born of passion' with saṃpraharṣaviśeṣa, as part of the opinion of the apare. The daṇḍa after rāgajaḥ leaves the comparison without a head noun. The MS has no daṇḍa there. MS and Yaśomitra's pratīka also read saṃpraharṣa- (a state of joy, glossed kliṣṭasaumanasya) for Pradhan's saṃpraharṣaṇa-."
+  },
+  {
+   "page": 61,
+   "pradhan": "paribhāṣyante/ pravacana etābhiḥ sadvyavahārāt",
+   "proposed": "paribhāṣyante pravacana etābhiḥ saṃvyavahārāt",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked, 2.20a line 4 (row 4 L): 'pravacana etābhiḥ savyavahārāt' (no d; no anusvāra visible, which the scribe often omits)",
+    "tib": "gsung rab las 'di dag gis tha snyad du 'dogs pa'i phyir de dag gi ming 'di dag brjod de: 'because in the scripture one designates (vyavahāra) by these, these names of theirs are stated'. The reason clause goes with the main verb, and nothing renders 'sat'",
+    "xuanzang": "然心心所於契經中隨義建立種種名想: no trace of 'sat'",
+    "paramartha": "佛世尊假立眾名，於正法中由此說教故: no 'sat'",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "saṃvyavahāra 'conventional designation' is the usual term for usage of names. 'sadvyavahāra' is unidiomatic here. The daṇḍa before pravacana cuts the ablative reason off from paribhāṣyante."
+   },
+   "ms_ref": [
+    {
+     "side": "2.20a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "pravacana etābhiḥ savyavahārāt",
+    "Tib": "gsung rab las 'di dag gis tha snyad du 'dogs pa'i phyir",
+    "T1559": "於正法中由此說教故"
+   },
+   "rationale": "The MS has sa(ṃ)vyavahārāt with no d, and the Tibetan renders only vyavahāra ('tha snyad du 'dogs pa'), with the clause as the reason for paribhāṣyante. saṃvyavahārāt ('because the teaching designates [things] by these [names]') is the idiomatic reading. Pradhan's sad- looks like a misreading of sa-. If Pradhan actually printed saṃvyavahārāt, this is a slip of the transcription instead."
+  },
+  {
+   "page": 62,
+   "pradhan": "keyaṃ samatā / yathaiva hyekaṃ cittamevaṃ caittā apyekaikā iti",
+   "proposed": "keyaṃ dravyasamatā / yathaiva hyekaṃ cittamevaṃ caittā apyekaikā iti",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 2.20a line 11 (row 8): '...kāladravyasamatābhiḥ keyaṃ dravyasamatā / yathaiva hyekaṃ cittam...' (केयं द्रव्यसमता clearly)",
+    "tib": "rdzas mtshungs pa gang zhe na: 'what is dravyasamatā?'",
+    "xuanzang": "事平等者，一相應中如心體一，諸心所法各各亦爾: 事平等 = dravyasamatā",
+    "paramartha": "何法為物平等: 物平等 = dravyasamatā",
+    "yasomitra": "y7311-7314 explains only the last item (yathā ca cittadravyam ekam ... tenedam evāntyaṃ durgamam iti vyācaṣṭe): the question is about the last, difficult sameness, dravya",
+    "pradhan_fn": "none",
+    "other": "The answer ('just as the citta is one, so the caittas are one each') defines only dravyasamatā. A general 'what is this sameness?' would need all five explained."
+   },
+   "ms_ref": [
+    {
+     "side": "2.20a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "keyaṃ dravyasamatā",
+    "Tib": "rdzas mtshungs pa gang zhe na",
+    "T1558": "事平等者",
+    "T1559": "何法為物平等",
+    "Yaś": "tenedam evāntyaṃ durgamam iti vyācaṣṭe"
+   },
+   "rationale": "MS, Tibetan, Xuanzang and Paramārtha all have dravya- in the question. The answer explains only the fifth sameness, which Yaśomitra says is the one singled out as hard to understand. Pradhan dropped 'dravya'."
+  },
+  {
+   "page": 63,
+   "pradhan": "mṛdumadhyādhimātrakleśotpattibhedo na syāt prāpyabhedāt",
+   "proposed": "mṛdumadhyādhimātrakleśotpattibhedo na syāt prāptyabhedāt",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 2.21a line 10 (row 7): '...bhedo na syāt prāptyabhedāt //' (OCR prāptyabhedāt agrees)",
+    "tib": "thob pa bye brag med pa'i phyir ro: 'because the prāpti is without difference'",
+    "xuanzang": "得無別故",
+    "paramartha": "無差別故 (with 至 'prāpti' as subject)",
+    "yasomitra": "y7515-7518 kasmāt. prāptyabhedāt ... prāptīnāṃ tulyatvāt",
+    "pradhan_fn": "none",
+    "other": "The argument: in someone with all bonds the prāptis of the kleśas are all equal, so if prāpti were the cause of arising, weak, middle and strong kleśas could not arise differently. 'prāpya' (what is to be obtained) has no place in the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "2.21a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "prāptyabhedāt",
+    "Tib": "thob pa bye brag med pa'i phyir",
+    "T1558": "得無別故",
+    "Yaś": "prāptyabhedāt ... prāptīnāṃ tulyatvāt"
+   },
+   "rationale": "All witnesses read prāptyabhedāt 'because there is no difference in the prāpti'. That is the point of the objection to prāpti as cause of arising. 'prāpyabhedāt' is a misprint, or possibly a slip of our transcription."
+  },
+  {
+   "page": 63,
+   "pradhan": "prāptau satyāmetatsidhyati tadvigamāvigamāt",
+   "proposed": "prāptau tu satyāmetatsidhyati tadvigamāvigamāt",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked: 2.21b line 2 ends '...aprahīṇa iti / prāptau', line 3 begins 'tu satyām etat sidhyati tadvigamāvigamāt'",
+    "tib": "thob pa yod na ni de dang bral ma bral las 'di yang 'grub bo: 'ni' marks the contrast",
+    "xuanzang": "許有得者斷未斷成: no particle",
+    "paramartha": "若信有至，如此等事則成: no particle",
+    "yasomitra": "y7560 prāptau tu satyāṃ kleśaprāptyā etat sidhyati vyavasthānaṃ",
+    "pradhan_fn": "none",
+    "other": "'tu' marks the Vaibhāṣika's contrast: without prāpti, how could one say whose kleśa is abandoned? But if there is prāpti it works."
+   },
+   "ms_ref": [
+    {
+     "side": "2.21b",
+     "line": 2
+    },
+    {
+     "side": "2.21b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "prāptau tu satyām",
+    "Tib": "thob pa yod na ni",
+    "Yaś": "prāptau tu satyāṃ"
+   },
+   "rationale": "MS and Yaśomitra's pratīka agree on 'prāptau tu satyām', and the Tibetan 'ni' fits the contrast. The particle sets the Vaibhāṣika answer against the preceding rhetorical question, so Pradhan's text has lost a word the witnesses share. Minor in sense, hence possible."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 61,
+   "base": "7āpekṣikī",
+   "probably": "āpekṣikī (footnote marker 7 fused)"
+  },
+  {
+   "page": 61,
+   "base": "sadvyavahārāt+",
+   "probably": "stray '+' (pencil mark); see also the proposal on sad-"
+  },
+  {
+   "page": 61,
+   "base": "nānā-kāraṇam",
+   "probably": "nānākāraṇam (hyphen is a line-break artefact)"
+  },
+  {
+   "page": 63,
+   "base": "[prāptirnāmāsti",
+   "probably": "prāptirnāmāsti (stray '[')"
+  },
+  {
+   "page": 63,
+   "base": "sūtravacanāt +",
+   "probably": "sūtravacanāt (stray '+')"
+  },
+  {
+   "page": 63,
+   "base": "prāpyabhedāt",
+   "probably": "prāptyabhedāt (may be a transcription slip and not Pradhan's; also proposed above)"
+  }
+ ],
+ "notes": "Sides 2.19a–2.21b are on good negatives and legible. The crop tool's 'line N' images sometimes show neighbouring rows: in each case I checked the right row against the OCR text. Checked and rejected: 'prakāraśaḥ' (p.61 and p.62, where Yaś reads prakāreṇa). The MS and the Tibetan 'rnam pa re re nas' support Pradhan's prakāraśaḥ, and the MS has 'ākaraṇāt' (Yaś ākāraṇāt), so no change. 'abījībhūte āśraye' (Yaś nominative abījībhūta āśrayaḥ): MS and Tib ('na') support Pradhan's locative. 'lābhaḥ' (Y pratilambhaḥ): MS and Tib support Pradhan. p.62 'ata eva hi coktam abhidharme ... sarvasattvā iti': Tib (D4090 'zhes grag go') and Xuanzang (傳說) mark this as reported speech, i.e. a 'kila'. The MS (2.20b line 9) reads 'ata eva hi ?oktam abhidha-' with an unclear syllable (lo/co), and no kila is visible, so nothing is proposed. The editor may want to look at it again. Tib D4090 has 'dus ma byas for saṃskṛteṣu at s2260, a Tibetan error."
+}

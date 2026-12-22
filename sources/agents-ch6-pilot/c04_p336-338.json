@@ -1,0 +1,276 @@
+{
+  "chunk": "c04_p336-338",
+  "proposals": [
+    {
+      "page": 336,
+      "pradhan": "teṣāṃ tuṣṭyātmakāstrayaḥ //7// saṃtuṣṭisvabhāvāḥ /",
+      "proposed": "teṣāṃ tuṣṭyātmakāstrayaḥ //7// prathamāstrayaḥ saṃtuṣṭisvabhāvāḥ /",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.9a line 3 (good side), image checked: after the kārikā words '...tuṣṭyātmakāstrayaḥ' the MS continues 'prathamāstrayaḥ saṃtuṣṭisvabhāvāḥ / cīvarapiṇḍapāta...'. OCR agrees ('prathamāstrayaḥ saṃtaptisvabhāvāḥ').",
+        "tib": "D4090-2 'dang po gsum po ... chog shes pa'i rang bzhin dag yin no'; D4091 'dang po'i gsum ni chog shes pa'i rang bzhin yin te': both have 'the first three' as subject of the bhāṣya sentence.",
+        "xuanzang": "四中前三體唯喜足 ('of the four, the first three are by nature contentment'): has 前三.",
+        "paramartha": "釋曰：前三謂隨得衣服飲食住處知足: has 前三.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya regularly restates the kārikā's subject when glossing; without 'prathamās trayaḥ' the gloss 'saṃtuṣṭisvabhāvāḥ' has no subject in the commentary."
+      },
+      "rationale": "The MS and all translations have 'the first three' as subject of the bhāṣya gloss on 'teṣāṃ tuṣṭyātmakās trayaḥ'. Pradhan dropped the words, leaving the gloss without a subject and without saying which three of the four are meant."
+    },
+    {
+      "page": 336,
+      "pradhan": "karmāntena 2 tribhirvṛttiḥ ;",
+      "proposed": "karmāntyena tribhirvṛttiḥ ;",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.9a line 5, image checked: the ligature after 'karmā-' looks like 'ntye' (i.e. karmāntyena), but the reading is not fully certain. OCR has 'karmāntesa...', which is uncertain.",
+        "tib": "'gsum gyis tshul de tha ma las' (D4091; D4095 'tshul bstan tha ma las'): 'by three, livelihood; by the LAST, karma'. tha ma = antya.",
+        "xuanzang": "前三即是助道生具，最後即是助道事業: 最後 = the last.",
+        "paramartha": "後顯業三生 ('by the last, karma; by three, livelihood').",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 2: G. कर्मान्त्येन (karmāntyena).",
+        "other": "The bhāṣya glosses it as 'tribhir āryavaṃśair vṛttiś caturthena karma': caturthena = antyena. 'karmāntena' would wrongly suggest the compound karmānta 'occupation' (used just after in parityaktasvavṛttikarmāntebhyaḥ), which is not what the kārikā contrasts with 'tribhiḥ'. The metre is unaffected."
+      },
+      "rationale": "The kārikā contrasts 'by the last (one), karma' with 'by three, livelihood'; the bhāṣya paraphrases this as caturthena karma. Tibetan tha ma, Xuanzang's 最後 and Paramārtha's 後 all translate antya, and Pradhan's own footnote records karmāntyena."
+    },
+    {
+      "page": 336,
+      "pradhan": "utpadyate pratitiṣṭhanti pratitiṣṭhati",
+      "proposed": "utpadyate pratitiṣṭhantī pratitiṣṭhati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.9a line 10, image checked: 'pratitiṣṭhantī pratitiṣṭhati' with long ī. OCR has the same reading.",
+        "tib": "'gnas pa na gnas so' ('when it stays, it stays'): a participle clause, parallel to 'skye ba na' and 'mngon par zhen pa na'.",
+        "xuanzang": "應住時住: no help on the form, but parallels 應生時生.",
+        "paramartha": "欲住住: same parallel construction.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The parallel members are utpadyamānā utpadyate and abhiniviśamānā 'bhiniviśate, with feminine participles agreeing with tṛṣṇā. So the middle member needs the feminine participle pratitiṣṭhantī; 'pratitiṣṭhanti' is a 3rd plural verb with no subject."
+      },
+      "rationale": "The sūtra phrase is a series of feminine participle + finite verb pairs agreeing with tṛṣṇā. The MS has pratitiṣṭhantī. Pradhan's 'pratitiṣṭhanti' (3rd pl.) breaks the construction. (It may be a transcription slip of the long ī, but if printed it is an error.)"
+    },
+    {
+      "page": 337,
+      "pradhan": "sa evārthaḥ punaḥ pariśeṣeṇocyate/",
+      "proposed": "sa evārthaḥ punaḥ paryāyeṇocyate/",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "on side 6.9b (damaged negative), illegible; not usable",
+        "tib": "'don de nyid rnam grangs kyis ston te/' (both D4091 and D4090-2): rnam grangs kyis is the standard rendering of paryāyeṇa 'in another way, by another formulation'.",
+        "xuanzang": "即依此義更異門說 ('on this same meaning it is stated again by a different approach'): 異門 = paryāya.",
+        "paramartha": "是前所說義復有別意，故須更說 ('the meaning stated before has another sense, so it must be said again').",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Kārikā 8cd restates the same point (the four āryavaṃśas as antidotes) in different terms (mamakāra/ahaṃkāra). 'pariśeṣeṇa' ('by elimination, as the remainder') makes no sense here. 'punaḥ paryāyeṇa' is the normal way to introduce such a restatement."
+      },
+      "rationale": "The verse gives the same point again in other words, which Sanskrit says with paryāyeṇa. All three translations render 'by another formulation'. 'pariśeṣeṇa' ('by elimination') fits neither the argument nor any witness and looks like a misreading of a similar akṣara group."
+    },
+    {
+      "page": 337,
+      "pradhan": "avicitrālambanatvādeṣāṃ vitarkopacchedāya saṃvartata ityeke/",
+      "proposed": "avicitrālambanatvādeṣā vitarkopacchedāya saṃvartata ityeke/",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "on side 6.9b (damaged), illegible",
+        "tib": "D4090-2 ''di ni sna tshogs la mi dmigs pa'i phyir rnam par rtog pa gcod par byed pa yin': ''di' is singular and refers to ānāpānasmṛti.",
+        "xuanzang": "此持息念非多緣故能止亂尋 ('this mindfulness of breathing, because its object is not manifold, stops scattered thought'): singular subject = ānāpānasmṛti.",
+        "paramartha": "此念由不緣多種境故…能作滅離覺觀: singular 此念.",
+        "yasomitra": "y27712 'eṣā vitarkopacchedāya saṃvartata iti prakṛtaṃ': explicitly quotes eṣā as subject.",
+        "pradhan_fn": "none",
+        "other": "saṃvartate is singular and needs a nominative subject. The subject is ānāpānasmṛti (feminine), contrasted with 'aśubhā tu...' in the next sentence. A genitive plural eṣāṃ has nothing to refer to."
+      },
+      "rationale": "The verb saṃvartate needs a feminine singular subject (ānāpānasmṛti), which the following 'aśubhā tu' contrasts with. Yaśomitra quotes the bhāṣya as 'eṣā vitarkopacchedāya saṃvartata', and all translations have a singular 'this (mindfulness)'."
+    },
+    {
+      "page": 337,
+      "pradhan": "aśubhā tu yatra saṃsthānaviśeṣālambanatvādvitarkamāvahatīti/",
+      "proposed": "aśubhā tu varṇasaṃsthānaviśeṣālambanatvādvitarkamāvahatīti/",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "on side 6.9b (damaged), illegible",
+        "tib": "'mi sdug pa ni kha dog dang dbyibs kyi bye brag la dmigs pa'i phyir rnam par rtog pa 'dren par byed do' (both versions): kha dog dang dbyibs = varṇa-saṃsthāna.",
+        "xuanzang": "不淨多緣顯形差別引多尋故: 顯形 = varṇa (顯色) and saṃsthāna (形色).",
+        "paramartha": "對治不淨觀由緣多種差別色形為境能引生覺觀: 色形 = varṇa and saṃsthāna.",
+        "yasomitra": "y27710 on the counter-position: 'vāyau varṇasaṃsthānavaicitryānupalabdheḥ' ('because in breath no variety of colour and shape is found'), which presupposes varṇa-saṃsthāna as the pair at issue.",
+        "pradhan_fn": "none",
+        "other": "'yatra' has no function in the sentence (there is no correlative). The four rāgas listed just after (varṇa-, saṃsthāna-...) and the later 'kiṃ punar dṛśyam' gloss (varṇa and saṃsthāna) use the same pair."
+      },
+      "rationale": "'yatra' is syntactically idle, and all three translations, plus the logic of Yaśomitra's gloss on the opposing view, have 'colour and shape' as the varied objects of aśubhā that bring on discursive thought. The word should be varṇa in compound with saṃsthāna."
+    },
+    {
+      "page": 337,
+      "pradhan": "vinīlakādyālambanāmaśubhāṃ varjayanti,",
+      "proposed": "vinīlakādyālambanāmaśubhāṃ varṇayanti,",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "probably on 6.9b end / 6.10a line 1, both illegible in the image (6.10a line 1 is a dark blot)",
+        "tib": "D4091 '... la dmigs pa brjod do'; D4090-2 '... la dmigs pa'i mi sdug pa rjod par byed do': brjod/rjod par byed = 'they state, describe' = varṇayanti.",
+        "xuanzang": "緣青瘀等修不淨觀治第一貪: renders the doctrine, so no help on the verb.",
+        "paramartha": "諸師說：為對治第一欲，修觀行人應緣壞黑等色為境作不淨觀 ('the masters say: ...'): reports an opinion, as varṇayanti does.",
+        "yasomitra": "pratīka y27715 'vinīlakādyākārālabanām' does not reach the verb",
+        "pradhan_fn": "fn 1 concerns the MS's repetition of 'lakādyā' only",
+        "other": "'varjayanti' ('they avoid') turns the sentence upside down: aśubhā on the livid corpse etc. is prescribed as the antidote to the first rāga, not avoided. varṇayanti ('they explain, teach') is the usual verb for a reported view, and Yaśomitra uses it the same way elsewhere (e.g. y1128, y2004)."
+      },
+      "rationale": "The passage prescribes which aśubhā counteracts each of the four rāgas. 'They avoid' contradicts this, while 'they explain/teach' fits and is what Tibetan brjod do and Paramārtha's 諸師說 reflect. The two words differ by one akṣara (rja/rṇa)."
+    },
+    {
+      "page": 337,
+      "pradhan": "tṛtīyasya vipaṭumnā pūyanibaddhāsthyālambanāṃ,",
+      "proposed": "tṛtīyasya vipaṭumakasnāyunibaddhāsthyālambanāṃ,",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.10a line 2, image checked: the MS has 'vipaṭu' followed by a conjunct that looks like 'mnā' or 'snā', then a cluster read by Pradhan as 'pūya' (possibly 'yu'), then 'nibaddhāsthyālambanāṃ'. The MS seems itself corrupt here (probably haplography of -ka-). OCR has 'vipaṭusā prapanibaddhā...'.",
+        "tib": "D4090-2 'gsum pa'i ni rnam par 'bus gzhigs pa dang rgyus pas brang breng du sbrel ba'i keng rus la dmigs pa'o': 'bus gzhigs pa = worm-eaten (vipaṭumaka), rgyus pa = sinew (snāyu), 'bones bound together by sinews'.",
+        "xuanzang": "緣蟲蛆等修不淨觀治第三貪 ('worms and maggots' = vipaṭumaka).",
+        "paramartha": "應緣赤筋相連骨為境 ('bones connected by red sinews' = snāyunibaddhāsthi).",
+        "yasomitra": "y27716 'vipaṭumakam iti yad utpannakrimikaṃ': pratīka confirms the bhāṣya word vipaṭumaka(m). y2840 lists vipaṭumaka among the standard aśubhā objects.",
+        "pradhan_fn": "fn 2: 'Y. The word seems to be vipūyaka' (Pradhan was unsure of the word).",
+        "other": "'pūya' (pus) is not supported by any translation. 'bones bound by sinews' is a standard aśubhā image."
+      },
+      "rationale": "Yaśomitra's pratīka secures vipaṭumaka, and Tibetan and Paramārtha both have 'bones bound by sinews' (snāyu), not 'pus'. Pradhan's 'vipaṭumnā pūya-' is an unintelligible reading of a damaged akṣara group in the MS. Snāyu is the less certain half of the emendation."
+    },
+    {
+      "page": 338,
+      "pradhan": "sarvametaccaturvidhaṃ rāgastu nāstīti//",
+      "proposed": "sarvametaccaturvidhaṃ rāgavastu nāstīti//",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.10a line 3, image checked: 'caturvidhaṃ rāgavastu nāstīti' clearly with -va-. OCR has the same reading.",
+        "tib": "'chags pa'i dngos po 'di bzhi char med do' / 'chags pa'i gzhi rnam pa bzhi po 'di dag thams cad med do': chags pa'i dngos po/gzhi = rāgavastu.",
+        "xuanzang": "以骨鎖中無四貪境: 貪境 = the objects of rāga.",
+        "paramartha": "四種欲境品類皆悉不有: 欲境 = rāgavastu.",
+        "yasomitra": "y27717 'caturvidhaṃ rāgavastu nāstīti', glossed y27718 'varṇasaṃsthānasparśopacārātmakam'.",
+        "pradhan_fn": "none",
+        "other": "Neuter caturvidhaṃ/etat requires a neuter noun. rāgaḥ is masculine, and 'rāgas tu' would also make nonsense (it is not that rāga is absent in the skeleton)."
+      },
+      "rationale": "The point is that the skeleton lacks all four objects of rāga (colour, shape, touch, bearing), so it counteracts all four. MS, Yaśomitra's pratīka, the neuter agreement and all three translations have rāgavastu."
+    },
+    {
+      "page": 338,
+      "pradhan": "sa tatra māṃsakledapītā 3 dhimokṣakrameṇāsthi viśodhayan",
+      "proposed": "sa tatra māṃsakledapātādhimokṣakrameṇāsthi viśodhayan",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.10a lines 7–8, image checked: line 7 ends 'sa tatra māṃsakledapā-' and line 8 begins 'tādhimokṣakrameṇa'. The vowel on the p-akṣara looks like ā. OCR has 'māṃsatkudapātā dhimokṣa'.",
+        "tib": "'sha myags shing zags par mos pa' ('imagining the flesh rotting and falling off'): zags pa = pāta.",
+        "xuanzang": "not in the aligned excerpt (no help)",
+        "paramartha": "除皮肉血等 ('removing skin, flesh, blood'): consistent with the flesh falling away.",
+        "yasomitra": "y27730 'asthino māṃsam apanayan' ('removing the flesh from the bone'): consistent with flesh falling away.",
+        "pradhan_fn": "fn 3: 'It is not clear' (Pradhan was unsure of his reading).",
+        "other": "māṃsa-kleda-pāta-adhimokṣa-krameṇa 'by the gradual imagining of the flesh rotting and falling away'. 'pītā' ('drunk', or 'yellow') makes no sense and has nothing to agree with."
+      },
+      "rationale": "Pradhan marked the place as unclear. The MS reads -pātā- and Tibetan has 'rotting and falling off', so the compound is māṃsakledapātādhimokṣa-. This also fits Yaśomitra's 'removing the flesh'."
+    },
+    {
+      "page": 338,
+      "pradhan": "punaśca saṃkṣipannyāyāvadekāmeva",
+      "proposed": "punaśca saṃkṣipan yāvadekāmeva",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.10a line 10, image checked: 'punaśca saṃkṣipanyāvadekāmeva'. OCR has the same reading.",
+        "tib": "'yang bsdus pa na ... bdag gcig bu'i bar la' ('again, when contracting, ... up to one's own single [skeleton]'): bar = yāvat.",
+        "xuanzang": "於所廣事漸略而觀，乃至唯觀一具骨鎖: 乃至 = yāvat.",
+        "paramartha": "後更縮減前觀，乃至假想唯見自身骨聚: 乃至 = yāvat.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'saṃkṣipannyāyāvad' is not a word: the syllable 'nyā' is doubled, giving 'nyāya'. The construction is saṃkṣipan (present participle) + yāvat."
+      },
+      "rationale": "Pradhan's string is a non-word that comes from doubling a syllable. The MS and the sense (participle 'contracting' + 'up to') give saṃkṣipan yāvad."
+    },
+    {
+      "page": 338,
+      "pradhan": "hitvā'rdhaṃ manasi karoti kṣayakṛtaparijayaḥ//",
+      "proposed": "hitvā'rdhaṃ manasi karoti / ayaṃ kṛtaparijayaḥ//",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "on 6.10b line 2 (damaged negative), image checked: illegible",
+        "tib": "D4091/D4090-2/D4095 '... yid la byed pa 'di ni yongs su sbyang ba byas pa yin no' ('this is the one who has done the preparatory practice'): 'di ni = ayam.",
+        "xuanzang": "齊此轉略不淨觀成，名瑜伽師已熟修位 (closing statement naming the stage).",
+        "paramartha": "於此位中是人名已數習成行 ('in this stage this person is called...').",
+        "yasomitra": "y27740 'kṛtaparijayas tu tathaiva yāvat kapālārdhaṃ' (no 'kṣaya')",
+        "pradhan_fn": "none",
+        "other": "This exactly parallels the closing formulas of the other two stages: 'ayam ādikarmiko yogācāraḥ' and 'ayaṃ kilāśubhāyām atikrāntamanaskāro yogācāraḥ'. 'kṣaya-kṛtaparijaya' ('destruction-practised') is meaningless."
+      },
+      "rationale": "Each of the three stages ends with 'ayam ... yogācāraḥ', and Tibetan has ''di ni' here. 'kṣaya' is a misreading of 'ayaṃ' (with the preceding daṇḍa or visarga), producing a non-term."
+    },
+    {
+      "page": 338,
+      "pradhan": "jitā jitamanaskārayorajitajitamanaskārayośca",
+      "proposed": "jitājitamanaskārayorajitajitamanaskārayośca",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.10b line 5 (damaged): OCR 'jitajitanamankārayora...'; image not legible enough to judge word spacing (MS scriptio continua anyway)",
+        "tib": "D4090-2 'yid la byed pa sbyang ba byas pa dang sbyang ba ma byas pa dag dang, yid la byed pa sbyang ba ma byas pa dang sbyang ba byas pa dag': 'of the [two] with practised-and-unpractised attention, and of the [two] with unpractised-and-practised attention', one dvandva-based compound in each member.",
+        "xuanzang": "此由作意已熟未熟未熟已熟: one compound pair 已熟未熟 / 未熟已熟.",
+        "paramartha": "已熟未熟思惟、未熟已熟思惟.",
+        "yasomitra": "y27744 'jitājitamanaskārayor iti vistaraḥ'; the four koṭis (y27745–55) are then explained with jita-/ajitamanaskāra.",
+        "pradhan_fn": "none",
+        "other": "The two genitive duals are symmetrical: jitājita- / ajitajita-. A separate 'jitā' (fem. nom.) has no construction."
+      },
+      "rationale": "The phrase is two parallel dual compounds, jitājitamanaskārayor and ajitajitamanaskārayoś, which Yaśomitra quotes as one word. Pradhan's separate 'jitā' breaks the first compound and leaves a stray feminine nominative."
+    },
+    {
+      "page": 338,
+      "pradhan": "kiṃ punardṛśyavastusaṃsthātī/",
+      "proposed": "kiṃ punardṛśyam / varṇasaṃsthānam /",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.10b line 8 (damaged negative), image checked: after 'dṛśyālambanā / kiṃ punardṛśyaṃ' comes an akṣara group beginning 'va' + a conjunct (OCR 'vantu'; could be 'rṇa' or 'stu'), then clearly 'saṃsthāna-' (not 'saṃsthātī'). OCR 'kiṃ punardṛśyaṃ vantu saṃsthāna...'.",
+        "tib": "'snang ba zhes bya ba ci zhe na/ kha dog dang dbyibs yin te/' ('What is meant by visible? Colour and shape.'): question and answer, with varṇa-saṃsthāna.",
+        "xuanzang": "所見者何？謂顯形色 ('What is the visible? Colour and shape.').",
+        "paramartha": "所見謂色及形.",
+        "yasomitra": "y27760 on the next sentence: 'varṇasaṃsthānālaṃbanatvād arthālaṃbanā': the bhāṣya's answer must have been varṇasaṃsthāna, since 'ata eva' ('for this very reason') refers back to it.",
+        "pradhan_fn": "none",
+        "other": "'saṃsthātī' is not a word. The question 'kiṃ punar dṛśyam' needs an answer, and the following 'ata evārthālambaneti siddham' depends on the answer being varṇa-saṃsthāna (Yaśomitra)."
+      },
+      "rationale": "Pradhan's 'dṛśyavastusaṃsthātī' runs together a question and its answer and ends in a non-word. All translations have 'What is the visible? Colour and shape', and Yaśomitra's gloss on the next sentence presupposes varṇasaṃsthāna. The MS shows 'dṛśyaṃ' and 'saṃsthāna'. 'varṇa' is the most likely reading of the damaged group 'va..'."
+    },
+    {
+      "page": 338,
+      "pradhan": "nānyasyāṃ gatau / kuta eva dhātau /",
+      "proposed": "nānyasyāṃ gatau / kuta evānyadhātau /",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.10b line 8 (damaged), image checked: illegible at this point. OCR 'nānyanyān aṭo katāra dhvato' gives no clear reading.",
+        "tib": "D4090-2 ''gro ba gzhan du yang ma yin na khams gzhan du lta smos kyang ci dgos' ('not even in another destiny, let alone in another realm').",
+        "xuanzang": "尚非餘趣況餘界生 ('not even other destinies, let alone birth in other realms').",
+        "paramartha": "餘道則無，何況餘界 ('not in other destinies, how much less in other realms').",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'kuta eva dhātau' ('how then in the realm?') is meaningless. The a fortiori argument requires 'another realm' (the aśubhā arises only in humans, hence certainly not in rūpa/ārūpya births)."
+      },
+      "rationale": "All translations have 'let alone in another realm'. Pradhan's 'kuta eva dhātau' lacks the qualifier that makes the a fortiori argument work. The exact wording (anyadhātau, anyasmin dhātau, dhātvantare) cannot be read in the damaged MS, hence the confidence is only 'possible', but something meaning 'other' is clearly missing."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 336, "base": "tridhātuko cāpratisaṃyuktau ca", "probably": "traidhātukau cāpratisaṃyuktau ca (dual; Tib. khams gsum pa dag)"},
+    {"page": 336, "base": "punaranayoralpecchatāsaṃtuṣṭacyoḥ", "probably": "punaranayoralpecchatāsaṃtuṣṭyoḥ"},
+    {"page": 336, "base": "piṇḍapātahetoḥ'śayyāsanahetoriti", "probably": "piṇḍapātahetoḥ śayyāsanahetoriti (stray mark)"},
+    {"page": 337, "base": "ma- māha kāravastvicchā tatkālātyantaśāntaye //8//", "probably": "mamāhaṃkāravastvicchātatkālātyantaśāntaye //8//"},
+    {"page": 337, "base": "tasyānāpānasmṛtyeti' /", "probably": "tasyānāpānasmṛtyeti /"},
+    {"page": 337, "base": "avahimukhatvādityapare", "probably": "abahirmukhatvādityapare (Yaśomitra y27711 abahirmukhatvād; if Pradhan really printed avahimukha- it is a misprint to correct)"},
+    {"page": 337, "base": "dvitīya-sya vikhāditakavikṣiptā lambanāṃ", "probably": "dvitīyasya vikhāditakavikṣiptālambanāṃ (MS 6.10a l.2 vikṣiptālambanāṃ, one word)"},
+    {"page": 337, "base": "abhadena tu śasyate", "probably": "abhedena tu śasyate (MS abhedena; if printed, a misprint)"},
+    {"page": 337, "base": "śaṃkalā sarvarāgiṇām //6//", "probably": "śaṃkalā sarvarāgiṇām //9// (verse numbering 7, 8, [9], 10, 11)"},
+    {"page": 338, "base": "punardvitīyāmadhimucyate' yāvad", "probably": "punardvitīyāmadhimucyate yāvad"},
+    {"page": 338, "base": "ayamādikarmiko yogācāraḥ'//", "probably": "ayamādikarmiko yogācāraḥ//"},
+    {"page": 338, "base": "pādāsthna ākapālārthatyāgāt", "probably": "pādāsthna ākapālārdhatyāgāt (MS OCR -ārdha-; Tib thod phyed; Y. kapālārdhaṃ; if Pradhan printed -ārtha- it should be corrected)"},
+    {"page": 338, "base": "catuṣkoṭikam +,", "probably": "catuṣkoṭikam (stray marks)"}
+  ],
+  "notes": "Side 6.9a and 6.10a are legible and were checked where proposals depend on them. 6.8b, 6.9b and 6.10b belong to the damaged negative. Most of p. 337 up to the four rāgas (pariśeṣeṇa, eṣāṃ, yatra, varjayanti) falls on 6.9b and cannot be checked in the MS, so those proposals rest on the translations and Yaśomitra. 6.10b (kṣaya-, dṛśyavastusaṃsthātī, kuta eva dhātau) is only partly legible. Considered and not proposed: Y.'s upanibadhnāti for nibadhnāti (MS 6.10a l.7 shows nibadhnāti, and the sense is the same); Y.'s vinīlakādyākārālambanām (Tib. has no ākāra); a daṇḍa after 'caturtha āryavaṃśaḥ' (MS has one, but Pradhan's single-question reading is also acceptable); Ms. hyetau for hyete (Pradhan's feminine dual ete is correct). The Tibetan alignment for s11532–s11536 is off by a sentence (D4095 lines intrude)."
+}

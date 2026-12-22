@@ -1,0 +1,208 @@
+{
+ "chunk": "c01_p327-329",
+ "proposals": [
+  {
+   "page": 328,
+   "pradhan": "yasya hi satyasyā-bhisamayaḥ pūrvasya pūrvanirdeśaḥ",
+   "proposed": "yasya hi satyasyābhisamayaḥ pūrvas tasya pūrvanirdeśaḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 6.2a line 2 (left part) checked: the MS clearly reads bhisamayaḥ pūrvasya pūrvanirdeśaḥ, i.e. the same as Pradhan. The corruption, if it is one, is in the MS itself (haplography pūrvastasya > pūrvasya).",
+    "tib": "bden pa gang zhig sngar mngon par rtogs pa de sngar bstan to: 'the truth whose comprehension is earlier, that (de) is taught earlier'. This has a correlative de = tasya, and sngar goes with the comprehension.",
+    "xuanzang": "謂現觀中先所觀者便在先說: 'what is seen first in the comprehension is taught first'. Same relative/correlative structure.",
+    "paramartha": "若觀先緣此諦起，依觀立此諦為先: also correlative ('this truth').",
+    "yasomitra": "not commented (y27015-18 only paraphrase itarathā hi).",
+    "pradhan_fn": "p.328 fn 1: 'Is it pūrvas tasya?' (Pradhan's own suggestion).",
+    "other": "Without the correlative the relative clause yasya hi satyasya ... has no main clause, and pūrvasya leaves the nominative abhisamayaḥ without a predicate."
+   },
+   "rationale": "As printed, the yasya clause has no correlative and abhisamayaḥ has no predicate. Reading pūrvas tasya gives 'the truth whose comprehension comes first is taught first', which matches the Tibetan (de sngar bstan) and both Chinese translations. The MS reading pūrvasya is easy to explain as haplography of -s tasya. Pradhan already suspected this in his footnote."
+  },
+  {
+   "page": 328,
+   "pradhan": "paścātko'sya heturiti samudāyasatyaṃ",
+   "proposed": "paścāt ko 'sya hetur iti samudayasatyaṃ",
+   "type": "misprint",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 6.2a line 8 checked: the MS reads hetur iti samudayasatyaṃ, with short -da- (no ā-stroke after da). The OCR also gives samudayasatyaṃ.",
+    "tib": "kun 'byung gi bden pa: the standard rendering of samudayasatya.",
+    "xuanzang": "因即集諦",
+    "paramartha": "故次簡擇集",
+    "yasomitra": "The Vyākhyā consistently writes samudayasatya (e.g. y27017 samudayasatyanirdeśaḥ, y27054 samudayasatyasya).",
+    "pradhan_fn": "none",
+    "other": "The technical term is samudaya-satya. The bhāṣya itself derives it at s11255 samudety asmād iti kṛtvā (samudaya < sam-ud-i), and at s11220 it has duḥkhasamudayasatye. The same slip, samudāyasatyam, appears again at p.328 s11254 hetubhūtāḥ samudāyasatyam, where the MS (side 6.2b) is illegible. It should be corrected the same way."
+   },
+   "rationale": "samudāya ('aggregate') is the wrong lexeme for the second noble truth. Elsewhere the text and the Vyākhyā have samudaya, and the MS has it here. This is either Pradhan's misprint or a transcription slip; it occurs twice in the base (also s11254 hetubhūtāḥ samudāyasatyam). Both places should read samudaya-."
+  },
+  {
+   "page": 328,
+   "pradhan": "caturbhiraṅgaiḥ samanvāgato bhiṣaktalpasartte”tyatra",
+   "proposed": "caturbhir aṅgaiḥ samanvāgato bhiṣak śalyāpahartety atra",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Images 6.2a lines 10-11 checked: after samanvāga- (end of l.10) the MS reads approximately to bhiṣakkalpasattety atra. It is corrupt, as Pradhan's footnote says, and is the source of his reading.",
+    "tib": "yan lag bzhi dang ldan pa'i sman pas zug rngu 'byin pa: 'a physician endowed with four limbs, who pulls out the dart'. zug rngu 'byin pa = śalyāpahartṛ.",
+    "xuanzang": "夫醫王者，謂具四德能拔毒箭: 'able to pull out the poisoned arrow'.",
+    "paramartha": "若醫與四分德相應，能拔治他刺: 'able to pull out others' thorns'.",
+    "yasomitra": "y27060 quotes the sūtra: caturbhir aṃgaiḥ samanvāgato bhiṣak śalyāpahartā rājārhaś ca bhavati ...; y27066 ... anuttaro bhiṣak śalyāpahartety ucyate.",
+    "pradhan_fn": "p.328 fn 3: 'Ms. looks like bhiṣakkalpasattaiṃ. Y. adopts bhiṣak śalyāpahartā and gives in note kalpāpahaṃ Mss.'",
+    "other": "bhiṣaktalpasartte is not Sanskrit. kalpasatte/talpasartte is a visual corruption of śalyāpaharte (śa/ka, -lyāpaha- > -lpa-sa)."
+   },
+   "rationale": "Pradhan prints a non-word taken from a corrupt MS. The sūtra quoted is the vyādhisūtra on the physician who 'pulls out the dart' (śalyāpahartā). The Vyākhyā quotes it in full, and all three translations render 'pulls out the arrow/thorn'."
+  },
+  {
+   "page": 328,
+   "pradhan": "pūrvavedhāt /",
+   "proposed": "pūrvāvedhāt /",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 6.2a line 11 (right part) checked: the MS reads satyābhisamayaḥ pūrvāvedhāt, with a clear ā-stroke after rva. The OCR gives pūrvāvadhāt.",
+    "tib": "sngar 'phangs pa'i phyir: 'because of the earlier projection (impulse)'. 'phangs pa = āvedha/ākṣepa, not vedha 'piercing'.",
+    "xuanzang": "由加行力所引發故: 'because it is impelled by the force of the preparatory stage'.",
+    "paramartha": "由先習利故",
+    "yasomitra": "y27072-3: pūrvāvedhād iti. pūrvākṣepāt.",
+    "pradhan_fn": "none",
+    "other": "āvedha 'impetus, initial throw' fits the following simile of a horse running on ground it has already seen. vedha 'piercing, penetration' does not."
+   },
+   "rationale": "The MS, the Vyākhyā's pratīka (glossed pūrvākṣepāt) and the Tibetan 'phangs pa all point to āvedha 'impetus'. Pradhan's pūrvavedhāt drops the ā and gives the wrong word, 'penetration'."
+  },
+  {
+   "page": 328,
+   "pradhan": "yathā vedanaikadeśo duḥkhasvabhāvaḥ,†",
+   "proposed": "yadā vedanaikadeśo duḥkhasvabhāvaḥ,",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Side 6.2b is a damaged negative. I looked at the image around the passage and it is illegible.",
+    "tib": "gang gi tshe tshor ba'i phyogs gcig sdug bsngal gyi rang bzhin yin pa de'i tshe ji ltar na 'du byed zag pa dang bcas pa thams cad sdug bsngal zhes brjod: 'when (gang gi tshe) only a part of feeling is suffering by nature, then (de'i tshe) how ...'. gang gi tshe = yadā.",
+    "xuanzang": "唯受一分是苦自體，所餘並非。如何可言諸有漏行皆是苦諦: concessive-temporal, no comparison.",
+    "paramartha": "若受一分是苦自性，云何說...: 'if/when'.",
+    "yasomitra": "y27110: (VI.3) yadā vedanaikadeśo duḥkhasvabhāva iti.",
+    "pradhan_fn": "none (Pradhan's base has a dagger here)",
+    "other": "This is an objection: 'Since only part of feeling is suffering by nature, how can all impure saṃskāras be called suffering?' A comparative yathā has no tathā and gives no sense."
+   },
+   "rationale": "The sentence is an objection: 'when (since) only one part of feeling is suffering by nature, how are all impure conditioned things called suffering?' Yaśomitra's pratīka reads yadā. The Tibetan gang gi tshe ... de'i tshe renders yadā ... (tadā), and the Chinese render it as a conditional or concessive. yathā is a d/th slip."
+  },
+  {
+   "page": 329,
+   "pradhan": "saṃskāreṇaiva duḥkhatā/ “pratyayābhisaṃskaraṇādyadanityaṃ tadduḥkhami”ti/",
+   "proposed": "saṃskāreṇaiva duḥkhatā pratyayābhisaṃskaraṇāt / “yad anityaṃ tad duḥkham” iti /",
+   "type": "quotation boundary",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 6.3a line 6 checked: saṃskāreṇaiva duḥkhatā / pratyayābhisaṃskaraṇā(d) ... yad anityaṃ tad duḥkham iti. The MS has a daṇḍa after duḥkhatā, but MS daṇḍas do not settle where the quotation starts.",
+    "tib": "rkyen gyis mngon par 'du byed pa'i phyir 'du byed kho nas sdug bsngal ba nyid de / gang mi rtag pa de ni sdug bsngal ba yin no zhes 'byung ngo: the reason 'because it is conditioned by causes' belongs to the statement, and only 'what is impermanent is suffering' is quoted ('byung ngo).",
+    "xuanzang": "不苦不樂受由行成苦性，眾緣造故。如契經言：若非常即是苦。 The reason 眾緣造故 goes with the preceding statement. The sūtra quotation is only 若非常即是苦.",
+    "paramartha": "不苦不樂受由行故苦，因緣所生起故。如經言：若無常即是苦。 Same division as Xuanzang.",
+    "yasomitra": "y27150-53: tenoktaṃ. pratyayābhisaṃskaraṇād iti. pratyayair abhisaṃskriyate yasmāt. tasmāt tad duḥkham iti. Also y27159-62: ... saṃskāreṇaiva duḥkhatā. pratyayābhisaṃskaraṇāt. yad anityam. tad duḥkham iti.",
+    "pradhan_fn": "none",
+    "other": "Parallel to the two preceding cases, where the sūtra quotation contains only the sūtra words (utpādasukhā sthitisukhā vipariṇāmaduḥkhā; utpādaduḥkhā sthitiduḥkhā). The sūtra dictum is yad anityaṃ tad duḥkham."
+   },
+   "rationale": "pratyayābhisaṃskaraṇāt is Vasubandhu's reason for why neutral feeling is suffering 'by conditioning' (saṃskāreṇa). It is not part of the sūtra quotation, which is only yad anityaṃ tad duḥkham. Both Chinese translations and the Tibetan attach the reason to the preceding statement and quote only the dictum. Yaśomitra's analysis does the same."
+  },
+  {
+   "page": 329,
+   "pradhan": "yadāpi duḥkhamapyatrāsti",
+   "proposed": "yadā sukham apy atrāsti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Side 6.3b (damaged negative): I looked at the image and it is illegible.",
+    "tib": "gang gi tshe 'di dag la bde ba yang yod pa de'i tshe ci'i phyir sdug bsngal kho na 'phags pa'i bden pa zhes bya zhe na: 'when there is also pleasure (bde ba yang) here, why is only suffering called a noble truth?'. Tib has no api after yadā; yang goes with bde ba.",
+    "xuanzang": "若諸法中亦許有樂，何緣但說苦為聖諦: 'if pleasure too is admitted'.",
+    "paramartha": "於諸法中若有樂受，云何說唯苦聖諦",
+    "yasomitra": "not commented directly. The answers commented at y27208ff (mudgādibhāve 'pi māṣarāśyapadeśavat; pariṣekasukhāṇuka) presuppose that the objection concerns the presence of pleasure.",
+    "pradhan_fn": "none",
+    "other": "The reply sukhasyālpatvāt ... māṣarāśyapadeśavat ('because the pleasure is small, as a heap of māṣa beans is so called although it contains mudga') only answers an objection about pleasure. 'Since suffering too is here' makes no objection at all."
+   },
+   "rationale": "The objection has to be that pleasure also exists among the impure dharmas. The reply (pleasure is small, as in the bean-heap and boil examples) and all three translations show this. duḥkham here repeats duḥkham from the following clause. yadāpi probably carries over api from the preceding yadāpi te nirvāṇaṃ ...; the Tibetan has no 'also' after 'when', so yadā alone is likely. The sukham correction is certain; dropping -pi is a possible further correction."
+  },
+  {
+   "page": 329,
+   "pradhan": "tasmāt duḥkhamevāryasatyamucyate",
+   "proposed": "kasmād duḥkham evāryasatyam ucyate",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Side 6.3b illegible (damaged negative).",
+    "tib": "de'i tshe ci'i phyir sdug bsngal kho na 'phags pa'i bden pa zhes bya zhe na: ci'i phyir = kasmāt, with zhe na marking a question.",
+    "xuanzang": "何緣但說苦為聖諦: 何緣 'for what reason', interrogative.",
+    "paramartha": "云何說唯苦聖諦: interrogative.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The next sentence begins the answers (sukhasyālpatvāt ... ity eke; ko hi vidvān ...; āha khalv api ...), so this sentence has to be a question."
+   },
+   "rationale": "This is the objector's question 'why is only suffering called a noble truth?', and the following answers ('some say: because pleasure is small ...') presuppose it. All translations have an interrogative. tasmāt gives the opposite of the argument: an assertion instead of a question."
+  },
+  {
+   "page": 329,
+   "pradhan": "pariṣekasukhāṇukena gaṇḍasukhamiti vyavasyet",
+   "proposed": "pariṣekasukhāṇukena gaṇḍaṃ sukham iti vyavasyet",
+   "type": "misdivision",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Side 6.3b illegible (damaged negative). Not readable at this place.",
+    "tib": "mkhas pa su zhig chus btab pa'i bde ba chung ngus 'bras bu bde ba yin no snyam du sems par 'gyur: \"which wise man would think 'the boil ('bras bu) is pleasant'\". bde ba yin no is predicative, so gaṇḍa and sukha are separate.",
+    "xuanzang": "誰有智者瀝水澆癰有少樂生，計癰為樂: 'would reckon the boil as pleasure'. Predicative.",
+    "paramartha": "何智慧人由以冷水稍稍澆癰所生輕樂計癰為樂: 'reckon the boil as pleasure'.",
+    "yasomitra": "y27211-13 comments only pariṣekasukhāṇuka.",
+    "pradhan_fn": "none",
+    "other": "In the parallel structure ... duḥkham iti sukhaṃ vyavasyanti, vyavasyati takes object + iti predicate. A compound gaṇḍasukham would mean 'the pleasure of the boil', which is not the point being made."
+   },
+   "rationale": "The sense required, and given by all three translations, is 'would decide that the boil is pleasant' because a little pleasure arises from sprinkling it. That needs gaṇḍaṃ sukham iti as object plus predicate. gaṇḍasukham as a compound obscures this. It may only be a lost anusvāra (in Pradhan or in the transcription), so the confidence is limited."
+  },
+  {
+   "page": 329,
+   "pradhan": "tadiṣṭerduḥkhaṃ sukhamiti 7 vyavasyanti",
+   "proposed": "tadiṣṭer duḥkham iti sukhaṃ vyavasyanti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Side 6.3b illegible (damaged negative). Pradhan's fn reports Ms. duḥkhaduḥkham iti.",
+    "tib": "bde ba sdug bsngal zhes rtog go: 'they consider pleasure as suffering'. sukha is the object and duḥkha the predicate.",
+    "xuanzang": "說樂亦名苦: 'pleasure is also called suffering'.",
+    "paramartha": "故說樂為苦",
+    "yasomitra": "y27225-26: ata ebhyaḥ kāraṇebhyo duḥkham iti sukhaṃ vyavasyaṃtīti.",
+    "pradhan_fn": "p.329 fn 7: Ms. duḥkhaduḥkham iti. Y. duḥkham iti sukham.",
+    "other": "Metre (āryā, second half = 27 morae, 6th gaṇa a single light syllable). With Y's order: duḥ khe | ca sa ti ta | di ṣṭer | duḥ kha mi | ti su khaṃ | vya | va syan | ti = 27, correct. With Pradhan's order duḥkhaṃ sukham iti vyavasyanti, 'ti' becomes heavy before vy-, so the 5th gaṇa (su kha mi ti) has 5 morae and the line has 28. The three reasons in the verse (cause of suffering, arises together with much suffering, desired only when there is suffering) explain why pleasure is regarded as suffering, not the reverse."
+   },
+   "rationale": "Pradhan's word order says 'they determine suffering to be pleasure', the reverse of the point of the verse and of the whole passage. Yaśomitra's pratīka duḥkham iti sukhaṃ vyavasyanti gives the right sense, which the Tibetan and both Chinese translations confirm. It also restores a correct āryā second half. The MS's duḥkhaduḥkham iti (per Pradhan) is closer to Y's order, with duḥkham iti written first."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 327,
+   "base": "satyānyuktāni catvāri kvotkāni",
+   "probably": "satyāny uktāni catvāri / kvoktāni"
+  },
+  {
+   "page": 327,
+   "base": "tathaivetipradarśanārthastathāśabdaḥ",
+   "probably": "tathaiveti pradarśanārthas tathāśabdaḥ"
+  },
+  {
+   "page": 328,
+   "base": "abhisaṃbodha' iṇo bodhanārthatvāt",
+   "probably": "abhisaṃbodhaḥ / iṇo bodhanārthatvāt"
+  },
+  {
+   "page": 328,
+   "base": "hetubhūtāḥ samudāyasatyam",
+   "probably": "hetubhūtāḥ samudayasatyam (see proposal on samudāyasatyaṃ, s11240; may be Pradhan's own misprint)"
+  },
+  {
+   "page": 328,
+   "base": "kasmādanāsrava eva'na sāsravaḥ",
+   "probably": "kasmād anāsrava eva na sāsravaḥ (stray mark)"
+  },
+  {
+   "page": 329,
+   "base": "[evaṃ tarhi mārgasyāpi",
+   "probably": "evaṃ tarhi mārgasyāpi (stray bracket)"
+  }
+ ],
+ "notes": "MS coverage: 6.2a and 6.3a are legible and were checked at the places used (6.2a l.2, 8, 10-11; 6.3a l.6, 10). 6.1b, 6.2b and 6.3b (damaged negative B017) are illegible, so p.327, the second half of p.328 (from about s11253 to s11272) and the end of p.329 (from about s11298) have no usable MS evidence. Considered and rejected: (1) tāṃs tv āryā eva paśyanti vs Y. tāṃ: the MS (6.3a l.10, checked, ताँस्त्वार्या) and the Tibetan (de dag, plural) both support Pradhan's tāṃs, so it is not recorded. (2) vedanāvat tadvedanīyā api saṃskārā ucyante vs Y. veditavyāḥ: the MS (OCR 6.3a l.7: ucyante) and the Tibetan (brjod do) agree with Pradhan. (3) keṣāṃcid utpattyanukūlā vs Y. upapattyanukūlā: same sense, Tib skye ba is ambiguous, MS OCR is unclear; not better. (4) aśvadhāvanavat vs Y. aśvaprasaraṇavat: Yaśomitra himself reports aśvadhāvanavat as a known reading (y27077); merely different. (5) Kārikā VI.2c nirodhamārga iti: a singular nominative is odd for a list of two truths (dual -mārgāv or plural -mārgā would be expected). The translations do not help and the MS is illegible, so I leave it as an observation only. (6) In saṃskārā eva duḥkhatety apare (s11288), Y's paraphrase (y27164) has singular saṃskāra eva duḥkhatā, but the MS (6.3a l.8) reads saṃskārā; not recorded. Translation alignment is adequate in this stretch. Some Paramārtha segments are shifted by one sentence (e.g. s11268 'three truths' is his own wording, not a variant)."
+}

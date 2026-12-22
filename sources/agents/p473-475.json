@@ -1,0 +1,507 @@
+{
+ "chunk": "p473-475",
+ "proposals": [
+  {
+   "page": 473,
+   "pradhan": "tato caitrākhyātasaṃtānāttāṃ bhavantīṃ",
+   "proposed": "tato hi caitrākhyātsaṃtānāttāṃ bhavantīṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.11b line 11 (right half): 'tato hi caitrākhyāt saṃtānāt tāṃ bhavantī(ṃ) dṛṣṭvocya-' — hi is clearly written after tato, and the compound is caitrākhyāt, not caitrākhyāta-.",
+    "tib": "nag pa zhes bya ba'i rgyud de las de skye bar mthong nas = 'from the stream called Caitra, seeing it arise'; consistent with caitrākhyāt saṃtānāt.",
+    "xuanzang": "此於蘊相續立制怛羅名。從先見心後憶念起 — paraphrase, no help on hi.",
+    "paramartha": "從此相續稱名 ... — paraphrase.",
+    "yasomitra": "y37081 (parallel passage for vijñāna): 'tato hi caitrākhyāt saṃtānād bhavad dṛṣṭvocyate' — has hi and caitrākhyāt saṃtānāt.",
+    "pradhan_fn": "p.473 fn1: Y. seems to be saṃtānāt bhavaddṛṣṭvocyate only.",
+    "other": "'tato caitrā-' is itself a sandhi impossibility (tataś before c), which betrays the loss of hi."
+   },
+   "ms_ref": [
+    {
+     "side": "9.11b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "tato hi caitrākhyāt saṃtānāt tāṃ bhavantīṃ",
+    "Tib": "nag pa zhes bya ba'i rgyud de las",
+    "Yaś": "tato hi caitrākhyāt saṃtānād"
+   },
+   "rationale": "Pradhan's 'tato caitrā-' is impossible sandhi and lacks the explanatory hi; MS and Yaśomitra's parallel pratīka both read 'tato hi caitrākhyāt saṃtānāt'. 'caitrākhyāta-' as a compound member is Pradhan's misreading of the ablative caitrākhyāt."
+  },
+  {
+   "page": 473,
+   "pradhan": "viniyoktavyā ya evaṃ tasyāḥ",
+   "proposed": "viniyoktavyā yata evaṃ tasyāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.12a line 2: after viniyoktavyā the MS has 'ya' + a ta-like akṣara + 'van tasyāḥ svāmī', i.e. most likely 'yata evaṃ tasyāḥ'; not a bare 'ya evaṃ'. Reading of the second akṣara not fully certain.",
+    "tib": "dran pa gang du sbyar bar bya na/ 'di ltar de'i rje bo btsal — 'where is memory to be employed, that you thus seek its owner?' ('di ltar = evaṃ).",
+    "xuanzang": "欲於何所驅役於念，而勤方便尋求念主？ — consecutive 'so that/that you' seek, implies yataḥ.",
+    "paramartha": "若爾，此念於何處可使？由此以我為彼主。 — 由此 = yataḥ.",
+    "yasomitra": "y37085: 'kva ca punar vijñānaṃ viniyoktavyaṃ yata etasya svāmī mṛgyate' (parallel for vijñāna); y37406 'yata etasya svāmi mṛgyate' (for ahaṃkāra).",
+    "pradhan_fn": "p.473 fn3: Y. etasyāḥ.",
+    "other": "'ya evaṃ' leaves a relative pronoun without correlative; the argument needs 'for the sake of which (yataḥ)'."
+   },
+   "ms_ref": [
+    {
+     "side": "9.12a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "yata(?) evan tasyāḥ",
+    "Tib": "'di ltar de'i rje bo btsal",
+    "T1558": "而勤方便尋求念主",
+    "T1559": "由此以我為彼主",
+    "Yaś": "yata etasya svāmī mṛgyate"
+   },
+   "rationale": "Yaśomitra's pratīkas for the two parallel arguments both have 'yata', Paramārtha has 由此, and the MS seems to show 'yata evaṃ'. Pradhan's 'ya evaṃ' gives an unconstruable relative. Tib 'di ltar supports keeping evaṃ tasyāḥ (Y.'s etasya/etasyāḥ is his variant)."
+  },
+  {
+   "page": 473,
+   "pradhan": "phale 'phalena ca tadvān",
+   "proposed": "phale phalena ca tadvān",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.12a line 5: '...hetor ādhipatyaṃ phale phalena ca tadvān' — no avagraha.",
+    "tib": "'bras bu la dbang byed la 'bras bu yang de dang ldan na = 'has power over the fruit, and through the fruit is possessed of it': phalena, not aphalena.",
+    "xuanzang": "由因增上令果得生 ... 果於生時是因所有 — fruit belongs to cause.",
+    "paramartha": "由因於果果有增上，由果因有所得 — 'through the fruit the cause has something'.",
+    "yasomitra": "y37417–18 (parallel for ahaṃkāra): 'yasmād dhetor ādhipatyaṃ phale. phalena ca tadvān hetur iti.'",
+    "pradhan_fn": "none",
+    "other": "'aphalena' would say the cause is 'tadvat' through a non-fruit, which destroys the svāmin/sva correlation just stated (hetur eva svāmī, phalam eva svam). The avagraha may be a stray pencil mark of our scan; if so, this is a transcription slip, not Pradhan's."
+   },
+   "ms_ref": [
+    {
+     "side": "9.12a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "phale phalena",
+    "Tib": "'bras bu la ... 'bras bu yang",
+    "T1559": "由果因有所得",
+    "Yaś": "phale. phalena ca tadvān"
+   },
+   "rationale": "The cause owns the fruit and is 'possessed of it' by the fruit: phalena. The printed avagraha yields 'aphalena', contrary to MS, Yaś and all translations."
+  },
+  {
+   "page": 473,
+   "pradhan": "tatra yathā devadatto gacchati yathā vijānāti",
+   "proposed": "tatra yathā devadatto gacchati tathā vijānāti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 9.12b line 2: 'yathā devadatto gacchati tathā vijānāti' — tathā clearly written.",
+    "tib": "de la ji ltar lhas byin 'gro ba de bzhin du rnam par shes so — ji ltar ... de bzhin du = yathā ... tathā.",
+    "xuanzang": "如天授能行，識能了亦爾 — 如 ... 亦爾.",
+    "paramartha": "此中如說天與行，說天與識亦爾.",
+    "yasomitra": "not quoted; y37107 'anena dṛṣṭāntena vijānāti devadatta iti sidhyati' presupposes a comparison.",
+    "pradhan_fn": "none",
+    "other": "Correlative yathā ... tathā needed."
+   },
+   "ms_ref": [
+    {
+     "side": "9.12b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "tathā vijānāti",
+    "Tib": "de bzhin du rnam par shes so",
+    "T1558": "識能了亦爾",
+    "T1559": "說天與識亦爾"
+   },
+   "rationale": "The sentence is a comparison: as Devadatta goes, so he cognizes. The second 'yathā' leaves it without a main clause; the MS and all translations have the correlative tathā."
+  },
+  {
+   "page": 474,
+   "pradhan": "vijñānaṃ vijānātīti vacanānnirdoṣaṃ",
+   "proposed": "vijñānaṃ vijānātīti vacanaṃ nirdoṣaṃ",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.12b line 10: 'vijānātīti vacanan nirdoṣaṃ' — the akṣara na after vaca has no ā-stroke, i.e. vacanaṃ (assimilated nasal), not vacanāt.",
+    "tib": "rnam par shes pas rnam par shes so zhes gsungs pas nyes pa med de — 'gsungs pas' could reflect vacanāt or just 'in saying'; ambiguous.",
+    "xuanzang": "說識能了亦無有失 — 'to say that vijñāna cognizes is also faultless': fits vacanaṃ nirdoṣam.",
+    "paramartha": "說識識境。此言無失 — 'this statement is faultless' = vacanaṃ nirdoṣam.",
+    "yasomitra": "y37114–18 comment on kāraṇabhāvāt and kāraṇe kartṛśabdaniveśāt; vacana not quoted.",
+    "pradhan_fn": "none",
+    "other": "With vacanāt the predicate nirdoṣam has no subject; with vacanaṃ the two ablatives (kāraṇabhāvāt, kartṛśabdanirdeśāt) give reasons for 'the statement is faultless'."
+   },
+   "ms_ref": [
+    {
+     "side": "9.12b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vacanan nirdoṣaṃ",
+    "Tib": "gsungs pas nyes pa med",
+    "T1558": "說識能了亦無有失",
+    "T1559": "此言無失"
+   },
+   "rationale": "'The statement \"vijñāna cognizes\" is faultless, since the agent-word is applied to the cause.' The MS reads vacanaṃ, and Paramārtha's 此言無失 confirms the statement is the subject of nirdoṣam; Pradhan's vacanāt leaves nirdoṣam subjectless."
+  },
+  {
+   "page": 474,
+   "pradhan": "deśāntareṣūtpadyamānastaṃ deśaṃ",
+   "proposed": "deśāntareṣūtpadyamānastaṃ taṃ deśaṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.13a line 3: '...deśāntareṣūtpadyamānas tan taddeśaṃ gacchatīty ucyate' — the pronoun is doubled (taṃ tad-/taṃ).",
+    "tib": "yul gzhan dag tu 'byung ba las yul de dang der 'gro'o — 'de dang der' = taṃ taṃ.",
+    "xuanzang": "燈於異處相續生時說為燈行 — no help.",
+    "paramartha": "說燈行餘處 — no help.",
+    "yasomitra": "y37125: 'taṃtaṃ deśaṃ gacchatīty ucyate'.",
+    "pradhan_fn": "p.474 fn2: Ms. °mānas tan taṃ deśaṃ.",
+    "other": "Distributive taṃ taṃ answers the plural deśāntareṣu; parallel viṣayāntareṣu ... taṃ taṃ viṣayaṃ below."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "tan taddeśaṃ (taṃ taṃ)",
+    "Tib": "yul de dang der",
+    "Yaś": "taṃtaṃ deśaṃ"
+   },
+   "rationale": "Arising in various places (deśāntareṣu), the flame-series is said to go to 'this and that' place. MS (Pradhan's own fn), Yaś and Tib all have the distributive taṃ taṃ; Pradhan dropped one taṃ."
+  },
+  {
+   "page": 474,
+   "pradhan": "tadviṣayāntareṣūtpadyamānaṃ taṃ viṣayaṃ",
+   "proposed": "tadviṣayāntareṣūtpadyamānaṃ taṃ taṃ viṣayaṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.13a line 4: '...utpadyamānaṃ ta[d/t]viṣayaṃ vijānātīty ucyate' — after utpadyamānaṃ there is a second t-akṣara (written as a conjunct with vi), i.e. 'taṃ t(ad)viṣayaṃ', not a bare taṃ viṣayaṃ. Partly ambiguous.",
+    "tib": "de yul gzhan dag la skye ba la yul de dang de rnam par shes so — 'de dang de' = taṃ taṃ.",
+    "xuanzang": "於異境生時說名能了 — no help.",
+    "paramartha": "此心相續於餘塵中生識，此識彼塵 — no help.",
+    "yasomitra": "y37128: 'viṣayāntareṣūtpadyamānaṃ taṃtaṃ viṣayaṃ vijānātīty ucyate'.",
+    "pradhan_fn": "p.474 fn3: Y. taṃ taṃ.",
+    "other": "Strict parallel with the pradīpa sentence (taṃ taṃ deśaṃ)."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "taṃ t(ad)viṣayaṃ",
+    "Tib": "yul de dang de",
+    "Yaś": "taṃtaṃ viṣayaṃ"
+   },
+   "rationale": "Same distributive construction as in the lamp simile: arising among various objects, consciousness is said to cognize 'this and that' object. Yaś and Tib have taṃ taṃ, and the MS shows a doubled t-syllable."
+  },
+  {
+   "page": 474,
+   "pradhan": "yathā cābhijāyate tiṣṭhati rūpam",
+   "proposed": "yathā vā bhavati jāyate tiṣṭhati rūpam",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.13a line 4: 'yathā cābhijāyate tiṣṭhati rūpam ity atra bhavitur bhāvād' — MS has the same corrupt reading as Pradhan.",
+    "tib": "yang na ji ltar gzugs 'gyur ro/ skye'o gnas so — 'or, as: form becomes, arises, stays' = yathā vā bhavati jāyate tiṣṭhati.",
+    "xuanzang": "或如色有色生色住 — 或 = vā; 有 生 住 = bhavati jāyate tiṣṭhati.",
+    "paramartha": "復次譬如世間說，色有色生色住 — three verbs.",
+    "yasomitra": "y37130 'yathā vā rūpaṃ bhavatīti vistaraḥ'; y37131 'bhavitū rūpasya bhāvāj janitur jāteḥ sthātuḥ sthiteḥ'.",
+    "pradhan_fn": "p.474 fn4: Y. seems to be yathā vā bhavati jāyate tiṣṭhati rūpam.",
+    "other": "The next words 'bhavitur bhāvād anarthāntaratvam' presuppose the verb bhavati; 'cābhi-' is a remnant of 'vā bhavati' (loss of -vat-), and the sentence introduces an alternative explanation (vā)."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "yathā cābhijāyate tiṣṭhati",
+    "Tib": "yang na ji ltar gzugs 'gyur ro/ skye'o gnas so",
+    "T1558": "或如色有色生色住",
+    "T1559": "色有色生色住",
+    "Yaś": "yathā vā rūpaṃ bhavati"
+   },
+   "rationale": "The comment 'bhavitur bhāvād anarthāntaratvam' only makes sense if bhavati stands in the example, and all three translations and Yaś give three verbs bhavati jāyate tiṣṭhati introduced by 'or'. 'cābhijāyate' (MS and Pradhan) is a corruption of 'vā bhavati jāyate'."
+  },
+  {
+   "page": 474,
+   "pradhan": "nātmānaḥ, kasmānna",
+   "proposed": "nātmanaḥ, kasmānna",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Images 9.13a line 5 end 'nā' + line 6 start 'tmanaḥ' (short a).",
+    "tib": "bdag las ma yin na = ablative 'not from a self'.",
+    "xuanzang": "從識非我",
+    "paramartha": "不從我生",
+    "yasomitra": "y37136 'nātmana iti'.",
+    "pradhan_fn": "none",
+    "other": "ātmānaḥ is nom./acc. pl.; the construction (vijñānād ... na ātmanaḥ) needs the ablative singular. May be a slip of our transcription rather than of Pradhan."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13a",
+     "line": 5
+    },
+    {
+     "side": "9.13a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "nātmanaḥ",
+    "Tib": "bdag las ma yin",
+    "T1558": "非我",
+    "T1559": "不從我生",
+    "Yaś": "nātmana"
+   },
+   "rationale": "Ablative 'not from the self' parallel to vijñānāt; 'ātmānaḥ' is a wrong form."
+  },
+  {
+   "page": 474,
+   "pradhan": "yato nūtpattavyaṃ tata eva",
+   "proposed": "yato yadutpattavyaṃ tata eva",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 9.13a line 10: 'yato notpattavyaṃ tata eva tasyotpādāt' — MS has no (as Pradhan's fn7 reports).",
+    "tib": "gang las gang zhig skye bar 'gyur ba de kho na las de skye ba'i phyir — 'because from whatever (mind) whatever is to arise, from that alone it arises' = yato yad utpattavyaṃ tata eva tasyotpādāt.",
+    "xuanzang": "若此心次彼心應生，於此心後彼必生故 — relative structure 'after this mind that mind should arise'.",
+    "paramartha": "若心應從此心生，從此彼必定生故 — same.",
+    "yasomitra": "y37157 quotes only 'kramo 'pi hi cittānām niyatam eveti'; the clause is not commented.",
+    "pradhan_fn": "p.474 fn7: Ms. notpattavyaṃ.",
+    "other": "'nūtpattavyaṃ' is not a word, and 'no utpattavyaṃ' (MS) contradicts 'tasyotpādāt'; tasya needs a relative antecedent."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "yato notpattavyaṃ",
+    "Tib": "gang las gang zhig skye bar 'gyur ba",
+    "T1558": "若此心次彼心應生",
+    "T1559": "若心應從此心生"
+   },
+   "rationale": "The sentence must say that whatever mind is to arise from a given mind arises from that one alone; 'tasya' requires a relative 'yad', which Tib renders explicitly (gang zhig) and the Chinese imply. Pradhan's 'nūtpattavyaṃ' and the MS 'notpattavyaṃ' are corrupt (perhaps from 'yad u-' misread as 'no'); the exact original wording is uncertain."
+  },
+  {
+   "page": 474,
+   "pradhan": "bahutaramāsannataraṃ vā tadevotpadyate",
+   "proposed": "yadbahutaraṃ paṭutaramāsannataraṃ vā tadevotpadyate",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.13b line 1: '...cittam utpannaṃ bahutaram āsannataraṃ vā tad evotpadyate' — MS agrees with Pradhan (no yad, no paṭutaram).",
+    "tib": "de las ches mang ba dang / ches gsal ba dang / ches nye bar skyes pa gang yin pa de kho na skye — three comparatives (mang = bahu, gsal = paṭu, nye = āsanna) plus relative gang yin pa ... de kho na.",
+    "xuanzang": "若先數起、明了近起，先起非餘 — 數 (bahutara), 明了 (paṭutara), 近 (āsannatara).",
+    "paramartha": "若心多生、明了生、最近生 — same three.",
+    "yasomitra": "y37181: 'yad bahutaraṃ pravāhataḥ paṭutaraṃ śaktitaḥ āsannataraṃ vā'; y37183 and y37189 repeat 'bahutarasya paṭutarasyāsannatarasya vā'.",
+    "pradhan_fn": "p.474 fn11: Y. seems to add paṭutaram.",
+    "other": "tad eva requires a relative yad."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "bahutaram āsannataraṃ vā tad evotpadyate",
+    "Tib": "ches mang ba dang ches gsal ba dang ches nye bar skyes pa gang yin pa de kho na",
+    "T1558": "數起、明了近起",
+    "T1559": "多生、明了生、最近生",
+    "Yaś": "yad bahutaraṃ ... paṭutaraṃ ... āsannataraṃ vā"
+   },
+   "rationale": "Tibetan, both Chinese versions and Yaśomitra (three times) all have the triad 'more frequent, more vivid, nearer', and Tib and Yaś have the relative yad that tad eva requires. The MS shares Pradhan's omission, so this is a common-ancestor loss."
+  },
+  {
+   "page": 475,
+   "pradhan": "saṃyoginostu paricchinnatvād",
+   "proposed": "saṃyoginośca paricchinnatvād",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.13b line 9: 'saṃyoginos tu paricchinnatvād' — MS = Pradhan.",
+    "tib": "'brel pa can dag yongs su chad pa'i phyir dang / ... rnam par bshad pa'i phyir — 'dang' coordinates the two reasons.",
+    "xuanzang": "我與餘合非極成故，又二物合有分限故 — 又 = 'moreover', additive.",
+    "paramartha": "由二和合物有定量故 — no particle.",
+    "yasomitra": "y37227 'saṃyoginoś ceti vistaraḥ' and y37228 'abhyupagate 'pi saṃyoge saṃyoginoś ceti vistaraḥ'.",
+    "pradhan_fn": "p.475 fn1: Y. ca.",
+    "other": "The clause adds a second argument (and correlates with 'lakṣaṇavyākhyānāc ca'), so ca … ca; adversative tu does not fit."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃyoginos tu",
+    "Tib": "... phyir dang",
+    "T1558": "又",
+    "Yaś": "saṃyoginoś ca"
+   },
+   "rationale": "The bhāṣya adds a second, concessive objection ('even granting conjunction, and because...'), coordinated with the following 'lakṣaṇavyākhyānāc ca'; Yaśomitra twice quotes 'saṃyoginoś ca', Tib has dang, Xuanzang 又. 'tu' (MS, Pradhan) is a t/c confusion."
+  },
+  {
+   "page": 475,
+   "pradhan": "lakṣaṇavyākhyānāccātmānaḥ paricchedaprasaṅgaḥ",
+   "proposed": "lakṣaṇavyākhyānāccātmanaḥ paricchedaprasaṅgaḥ",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 9.13b line 9: 'lakṣaṇavyākhyānāc cātmanaḥ paricchedaprasaṅgaḥ' — short a.",
+    "tib": "bdag yongs su chad par thal bar 'gyur — genitive of a single self.",
+    "xuanzang": "我與意合應有分限",
+    "paramartha": "則應立我有定量",
+    "yasomitra": "y37233 'tataḥ kim ātmanaḥ paricchedaprasaṃgaḥ'.",
+    "pradhan_fn": "none",
+    "other": "Genitive singular needed; ātmānaḥ is nom./acc. pl. Possibly a slip of our transcription."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "cātmanaḥ",
+    "Tib": "bdag yongs su chad par",
+    "Yaś": "ātmanaḥ paricchedaprasaṃgaḥ"
+   },
+   "rationale": "The consequence is that the (one) self would be limited: genitive singular ātmanaḥ, as in MS and Yaś."
+  },
+  {
+   "page": 475,
+   "pradhan": "saṃcāraprasaṅgo virāgasya vā",
+   "proposed": "saṃcāraprasaṅgo vināśasya vā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 9.13b line 10: 'saṃcāraprasaṅgo virāgasya vā' — MS = Pradhan.",
+    "tib": "bdag 'pho ba'am/ nyams par thal bar 'gyur — 'the self would move or perish' (nyams pa = decay/destruction).",
+    "xuanzang": "意移轉故我應移轉，或應與意俱有壞滅 — 壞滅 = vināśa.",
+    "paramartha": "亦應說我有行及滅 — 滅 = vināśa.",
+    "yasomitra": "y37251–55: 'vināśasya vā. prasaṃga iti vartate. ātmana iti ca. yatrayatra manaḥ saṃcarati tatratatrātmā vinaśyatīti', y37257 'ātmano nityatvanivṛtteḥ'.",
+    "pradhan_fn": "p.475 fn3: Y. vināśasya.",
+    "other": "'virāga' (dispassion) has no place in an argument about conjunction of ātman and manas; vināśa (loss of permanence) is the second absurd consequence; ra/na and ga/śa are common confusions."
+   },
+   "ms_ref": [
+    {
+     "side": "9.13b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "virāgasya vā",
+    "Tib": "nyams par",
+    "T1558": "壞滅",
+    "T1559": "滅",
+    "Yaś": "vināśasya vā"
+   },
+   "rationale": "If the self must be where manas is (conjunction preceded by non-contact), it either moves with manas or perishes where manas leaves. Yaś quotes and explains vināśasya, and all three translations render 'destruction'; 'virāgasya' is meaningless here."
+  },
+  {
+   "page": 475,
+   "pradhan": "cittādevāstu saṃskāraviśeṣāpekṣatvāt",
+   "proposed": "cittādevāstu saṃskāraviśeṣāpekṣāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Images 9.14a lines 2–3: 'cittād evāstu saṃskā-|raviśeṣāpekṣatvān na hi' — MS = Pradhan.",
+    "tib": "'du byed kyi khyad par la ltos pa'i sems kho na las yin par zad kyi — 'only from the mind that depends on special saṃskāras': -apekṣa as adjective of citta.",
+    "xuanzang": "則應但心待行差別能生異識 — 'mind, depending on special saṃskāras' (adjectival).",
+    "paramartha": "但從功用差別相應心智差別生 — adjectival.",
+    "yasomitra": "y37288 'cittād eva saṃskāraviśeṣāpekṣād buddhiviśeṣo 'stu'; y37474 quotes the sentence as 'cittād evāstu saṃskāraviśeṣāpekṣāt'.",
+    "pradhan_fn": "p.475 fn8: Y. seems to be °pekṣāt.",
+    "other": "It answers the opponent's 'saṃskāraviśeṣāpekṣād ātmamanaḥsaṃyogāt': the same adjective is transferred from the conjunction to citta."
+   },
+   "ms_ref": [
+    {
+     "side": "9.14a",
+     "line": 2
+    },
+    {
+     "side": "9.14a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃskāraviśeṣāpekṣatvān",
+    "Tib": "'du byed kyi khyad par la ltos pa'i sems kho na las",
+    "T1558": "但心待行差別",
+    "Yaś": "cittād evāstu saṃskāraviśeṣāpekṣāt"
+   },
+   "rationale": "Vasubandhu turns the opponent's own formula (saṃskāraviśeṣāpekṣād ātmamanaḥsaṃyogāt) against him: let it come from the mind alone, depending on special saṃskāras. Yaś quotes exactly this wording, and Tib and Xuanzang construe -apekṣa as qualifying citta. The abstract '-apekṣatvāt' (MS) turns it into a loose causal clause."
+  },
+  {
+   "page": 475,
+   "pradhan": "satyātmani tayoḥ saṃyoga iti cet",
+   "proposed": "satyātmani tayoḥ saṃbhava iti cet",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 9.14a line 3: 'satyātmani tayo(ḥ) saṃyoga iti cet vāṅmātram' — MS reads saṃyoga (Pradhan fn12: Ms. tayo).",
+    "tib": "gal te bdag yod na de gnyis srid do zhe na — srid = saṃbhava, 'the two are possible/exist'.",
+    "xuanzang": "若謂此二由我故有 — 'these two exist because of the self'.",
+    "paramartha": "由我有此二得成 — 'because there is a self these two come about'.",
+    "yasomitra": "y37303–06: 'saty ātmani tayoḥ saṃbhava iti cet. syān mataṃ. saty ātmani tayoḥ saṃskāracittayoḥ saṃbhavaḥ. ity ato 'sty ātmeti.'",
+    "pradhan_fn": "p.475 fn13: Y. saṃbhava.",
+    "other": "tayoḥ = citta and saṃskāra (the subject of the preceding sentence); the opponent claims they exist only if there is a self, a claim answered by 'vāṅmātram' and then by the āśraya argument. 'saṃyoga' is a perseveration from the preceding ātma-manaḥ-saṃyoga discussion."
+   },
+   "ms_ref": [
+    {
+     "side": "9.14a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "tayo saṃyoga",
+    "Tib": "de gnyis srid",
+    "T1558": "此二由我故有",
+    "T1559": "由我有此二得成",
+    "Yaś": "tayoḥ saṃbhava"
+   },
+   "rationale": "The opponent's reply is that mind and saṃskāras can only exist if there is a self. Yaś quotes and glosses saṃbhava, and all three translations render 'exist/come about'; 'conjunction of the two' is not what the opponent argues here."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 473,
+   "base": "sā ca deśāntaropattirgatirita /",
+   "probably": "sā ca deśāntarotpattirgatiriti / (MS 9.12b l4 'deśāntarotpattir ... iti'; Tib yul gzhan du 'byung ba)"
+  },
+  {
+   "page": 474,
+   "base": "gotraviśeṣāt / yadyathā strīcittānantaraṃ",
+   "probably": "gotraviśeṣāt / tadyathā strīcittānantaraṃ (MS 9.13a l11 clearly 'tadyathā'; if Pradhan really printed yadyathā it is a misprint)"
+  },
+  {
+   "page": 475,
+   "base": "citravadarādivadādhārye'nāpi sa kuḍacakuṇḍādivadādhāro",
+   "probably": "citrabadarādivadādhārye / nāpi sa kuḍyakuṇḍādivadādhāro (Yaś y37483–84; 'kuḍaca' and the avagraha look like transcription slips)"
+  },
+  {
+   "page": 473,
+   "base": "na tu khalu kaścidekaścaitro nāmāsti'na cāpi gauḥ",
+   "probably": "stray mark: nāmāsti na cāpi gauḥ"
+  },
+  {
+   "page": 475,
+   "base": "dravyāśritatvāt' teṣāṃ",
+   "probably": "stray mark: dravyāśritatvāt teṣāṃ"
+  }
+ ],
+ "notes": "All seven MS sides (9.11a–9.14b) are on the good negative and legible. Several readings where Pradhan follows the MS against Yaś and all three translations (vināśasya, saṃbhava, paṭutaram, vā bhavati jāyate) are shared MS corruptions. Not proposed (judged variants, not improvements): gavākhyasvāmī (MS agrees; Yaś glosses gavākhyasya), 'athavā tathātrāpi' (MS has tathātrāpi), pratighātiyuta- vs Y. -yutatva-, sa eva paricodyate vs Y. evopari codyate, Y. kaḥ kasya, nirdhārayati/vijñāyeran. A possible omission of -utpattau in 'svasya saṃtānasya deśāntare kāraṇaṃ' (Tib 'byung ba la, Xuanzang 異處生因; MS and Paramārtha lack it) was left out as too uncertain. Alignment for s15580–s15583 is merged; s15554 Tib is merged into s15553."
+}

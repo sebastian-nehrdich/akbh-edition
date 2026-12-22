@@ -1,0 +1,112 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  197,
+  210
+ ],
+ "pages_read": [
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 207,
+   "printed_page": "191",
+   "note": "4",
+   "quote": "稱友の疏（二八九頁・一〇、一一行）を見ると、梵文は tṛṣṇāvidyayor apy antarbhāvaḥ prāpnoti であつて、稱友はこれを前後に分けて引用してゐるのであるが、玄奘所譯の梵文がもしこの通りであつたとすれば、玄奘が譯したやうに逆の意味に譯しても、文法上は〔前後の意味から判斷すれば誤であるが〕誤ではないであらう。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 135,
+   "pradhan_line": 8,
+   "cited_ref": "稱友の疏 二八九頁・一〇、一一行",
+   "old": "tṛṣṇā'vidyayorapi tasyāntarbhāvaprasaṅgaḥ",
+   "new": "tṛṣṇāvidyayor apy antarbhāvaḥ prāpnoti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "The note gives the 'Sanskrit' of this bhāṣya sentence as quoted by Yaśomitra (Wogihara p.289), not Pradhan's tasyāntarbhāvaprasaṅgaḥ; Pradhan fn.2 records Y. ...ntarbhāvaḥ prāpnoti. The book does not explicitly emend Pradhan; it uses the Y. wording to discuss Xuanzang's translation. Note marker 4) is on PDF p.196 (printed 180); note text on p.207. Audit: verified on image p.207; the note only reports Yaśomitra's wording of the bhāṣya to explain Xuanzang's rendering, it does not adopt it; kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 197,
+   "printed_page": "181",
+   "note": "text",
+   "quote": "所以は諸の阿羅漢の(arhatāṃ)無明なき受は愛の縁たるに非ざればなり",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 135,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "nahi niravadyā vedanā",
+   "new": "nahi niravidyā vedanā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "other: Pradhan's print"
+   ],
+   "stance": "emends",
+   "comment": "Translation 無明なき受 presupposes niravidyā ('without ignorance'), as do Tib, Yaśomitra (commentary translated p.204) and Pradhan's printed Devanagari (निरविद्यया, i.e. niravidyā). Our transcription reads niravadyā ('faultless'), apparently an e-text error, not Pradhan's reading.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 197,
+   "printed_page": "181",
+   "note": "text",
+   "quote": "また無明なき阿羅漢の觸は顛倒に非ず、といふこの理によりてなり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 135,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "niravadyasyārhataḥ",
+   "new": "niravidyasyārhataḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "other: Pradhan's print"
+   ],
+   "stance": "emends",
+   "comment": "As the previous item: Pradhan prints निरविद्यस्य (niravidyasya); our transcription niravadyasya is an e-text error. The book's 無明なき阿羅漢 confirms niravidya.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 209,
+   "printed_page": "193",
+   "note": "text",
+   "quote": "能造作の思によりて (abhisaṃskārikayā cetanayā) 思せられたる (cetita)",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 136,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "[ābhisaṃskārikayā cetanayā",
+   "new": "[abhisaṃskārikayā cetanayā",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit form quoted in parentheses"
+   ],
+   "stance": "suggests",
+   "comment": "REMOVED: image p.209 (enlarged left half) clearly prints (ābhisaṃskārikayā cetanayā) with long ā, identical to Pradhan; the earlier reading 'abhisaṃskārikayā' came from the OCR.",
+   "audit": "removed"
+  }
+ ],
+ "audit_remarks": "Second reading of pp.197-210 against images. Notes 8-19 (pp.207-209) all belong to the translation of Yaśomitra's Vyākhyā ('梵文テキスト' = Wogihara, 'プーサン氏校訂本' = La Vallée Poussin's Vyākhyā edition): 8 iha (Tib ḥdi-na), 12 tathā vs tatra, 13 vā -> ca, 14 pratyayībhavati vs pratyayo bhavati, 15 sūtre, 16 sparśa -> saṃsparśa, 17 〔生に〕, 19 vistareṇa -> iti vistareṇa; markers checked on pp.199, 202, 204, 205, 206; not AKBh, not recorded. Notes 1-4 discuss Xuanzang/Paramārtha readings, note 5 inserts 作意 into the Tibetan following Yaśomitra (Pradhan already has ayoniśomanaskāra), notes 6-7 identify Śrīlāta and the extent of his view, 9-11, 18 references. Sanskrit glosses on pp.197-198 and 209-210 (mohaja, āvila, avidyāsaṃsparśajaṃ veditaṃ, sahavartin, vineyebhyaḥ, acodya, aparipūrṇa, asmin satīdaṃ bhavati, samanantaraṃ, pāraṃparyeṇa) agree with Pradhan. PDF jumps from printed p.193 (PDF 209) to printed p.200 (PDF 210): printed pp.194-199 are missing from the scan (Pradhan p.136 l.5 to p.139 l.1 not covered here). Note markers 1), 14), 15) of the next subsection (pp.209-210) have their note text outside this range."
+}

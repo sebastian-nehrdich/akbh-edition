@@ -1,0 +1,21 @@
+{"tag": "ch2_nasu2007", "pages": [8, 14], "pages_read": [8, 9, 10, 11, 12, 13, 14], "notes_seen": 27,
+ "items": [
+  {"jp_page": 13, "printed_page": "100", "note": "53",
+   "quote": "AKBh, IX, Jong Cheol Lee [2005] p.36: ... tatredam anumānam / sati kāraṇe kāraṇāntarasyābhāve kāryasyābhāvo dṛṣṭo bhāve ca punar bhāvas tadyathāṅkurasya /",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 461, "pradhan_line": 7, "cited_ref": "AKBh, IX, Jong Cheol Lee [2005] p.36",
+   "old": "punarbhāvistadyathāṅkurasya", "new": "punarbhāvastadyathāṅkurasya", "already": false,
+   "evidence": ["other: Lee 2005 edition of AKBh IX", "misprint"], "stance": "emends",
+   "comment": "Note 53 (starts on PDF p.12, printed p.99) quotes AKBh IX from Lee's edition. Pradhan's print reads भावस् (bhāvas); our transcription has 'bhāvis', a transcription error."},
+  {"jp_page": 13, "printed_page": "100", "note": "53",
+   "quote": "ye hi dharmāḥ santi / teṣāṃ pratyakṣam upalabdhir bhavaty asaty antarāye / tadyathā ṣaṇṇāṃ viṣayāṇāṃ manasaś ca /",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 461, "pradhan_line": 5, "cited_ref": "AKBh, IX, Jong Cheol Lee [2005] p.36",
+   "old": "upalabdhirbhavatyasatyantarāye", "new": "upalabdhirbhavatyasatyantarāye", "already": true,
+   "evidence": ["other: Lee 2005 edition of AKBh IX"], "stance": "emends",
+   "comment": "Book quotes Lee's text 'asaty antarāye' (translated 障礙が存在しないならば). Pradhan's print (per Devanagari OCR) reads असत्यन्यथा (asaty anyathā); our transcription already has antarāye."},
+  {"jp_page": 13, "printed_page": "100", "note": "53",
+   "quote": "atas tatrāpi kāraṇāntarasyābhāvo bhāvāś ca niścīyate / yac ca tat kāraṇāntaraṃ tad indriyam ity etad anumānam /",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 461, "pradhan_line": 9, "cited_ref": "AKBh, IX, Jong Cheol Lee [2005] p.36",
+   "old": "kāraṇāntarasyābhāvo bhāvaśca niścīyate", "new": "kāraṇāntarasyābhāvo bhāvāśca niścīyate", "already": false,
+   "evidence": ["other: Lee 2005 edition of AKBh IX"], "stance": "suggests",
+   "comment": "Quoted text reads 'bhāvāś ca' against Pradhan's bhāvaś ca; probably a misprint in the quotation (or in Lee), not a deliberate emendation. Recorded for completeness."}
+ ]}

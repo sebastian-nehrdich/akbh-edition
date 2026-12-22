@@ -1,0 +1,239 @@
+{
+  "chunk": "c02_p330-332",
+  "proposals": [
+    {
+      "page": 330,
+      "pradhan": "tasyāsau samudāyākāraḥ syānna duḥkhākāraḥ",
+      "proposed": "tasyāsau samudayākāraḥ syānna duḥkhākāraḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 6.3b line 11 (left half): 'tasyāsau samudayākāraḥ syānna duḥ...', short a after d, no ā (OCR also 'mudayākāraḥ').",
+        "tib": "s11315: kun 'byung gi rnam pa = samudaya-ākāra (the second noble truth's aspect), not samudāya 'aggregate'.",
+        "xuanzang": "s11316: 能為苦因是集行相 = samudaya-ākāra.",
+        "paramartha": "s11316: 此執是集相非苦相.",
+        "yasomitra": "y27242: 'tasya bhadantasyāsau samudayākāraḥ syān na duḥkhākāraḥ'.",
+        "pradhan_fn": "none",
+        "other": "The point is that seeing something as a cause of suffering is the samudaya-ākāra (hetu, samudaya, prabhava, pratyaya), not the duḥkha-ākāra. samudāya 'aggregate' makes no sense here."
+      },
+      "rationale": "The argument contrasts the aspect of the truth of origin with the aspect of suffering. 'samudāya' is the wrong lexeme. MS, Yaśomitra and all three translations have samudaya. This may also be a slip in our transcription."
+    },
+    {
+      "page": 330,
+      "pradhan": "\"duḥkhā 5 vedanā duḥkhato draṣṭavye\"ti",
+      "proposed": "\"sukhā vedanā duḥkhato draṣṭavye\"ti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 6.4a line 5 (right part): after 'duḥkhasyeti /' the MS seems to read 'duḥkhā vedanā / duḥkha[to]', so the MS appears to have the same error. Pradhan printed what the MS has.",
+        "tib": "s11328: bde ba'i tshor ba ni sdug bsngal du blta bar bya'o = sukhā vedanā duḥkhato draṣṭavyā.",
+        "xuanzang": "s11330: 汝應以苦觀於樂受 (look at pleasant feeling as suffering).",
+        "paramartha": "s11330: 應以苦相觀樂受.",
+        "yasomitra": "y27274: 'sukhā vedanā duḥkhato draṣṭavyeti. aparaṃ sūtrapadaṃ.'",
+        "pradhan_fn": "p.330 fn 6 'Y. sukhā'. This footnote has no marker in our transcription and very probably belongs to this word. (Marker 5, 'Y. adds yathā', is placed here in the transcription but may belong elsewhere.)",
+        "other": "Bhāṣya p.331 quotes the same sūtra again in the reply: 'yadapyuktaṃ sukhā vedanā duḥkhato draṣṭavyeti, ubhayaṃ tasyām asti / sukhatvaṃ ca ... duḥkhatvaṃ ca'. 'duḥkhā vedanā duḥkhato draṣṭavyā' would prove nothing for the opponent who says there is no pleasant feeling."
+      },
+      "rationale": "The opponent quotes this sūtra to show that even 'pleasant' feeling is suffering. The quotation only works with sukhā, and the Ābhidhārmika's reply on p.331 repeats it with sukhā. Yaśomitra's pratīka and all translations have sukhā. The MS reading duḥkhā is a scribal anticipation of the following duḥkhato."
+    },
+    {
+      "page": 330,
+      "pradhan": "sukhabuddhirna sukhe duḥkhavikalpe ca bālāḥ",
+      "proposed": "sukhabuddhirna sukhe / duḥkhavikalpe ca bālāḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.4b line 2 is too blurred to check the daṇḍa.",
+        "tib": "s11341: '... bde ba'i blo 'jug gi bde ba la ni ma yin no/_byis pa rnams ni sdug bsngal gyi bye brag la yang ...': a sentence end after 'na sukhe'.",
+        "xuanzang": "s11341: two sentences: 故於對治重苦因中...實無決定能生樂因。 苦易脫中愚夫謂樂...",
+        "paramartha": "s11341: 是故愚人於苦對治起樂想，非於樂； 於苦差別亦爾 ...",
+        "yasomitra": "y27293–27296 treat the two points separately: 'duḥkhapratīkāre sukhabuddhiṃ pratipādayann āha na hi tāvat sukham iti' and 'duḥkhavikalpeneti pratipādayann āha duḥkhavikalpe ca bālā iti vistaraḥ'. The second pratīka begins at 'duḥkhavikalpe ca bālāḥ'.",
+        "pradhan_fn": "none",
+        "other": "The two theses announced in s11339 (duḥkhapratīkāre sukhabuddheḥ, duḥkhavikalpe ca) are concluded one after the other. Without a break, 'na sukhe duḥkhavikalpe ca' can be misread as 'not in pleasure and in a change of suffering'."
+      },
+      "rationale": "The first argument ends with 'tasmāt pratīkāra evāviduṣāṃ sukhabuddhir na sukhe'. The second, about shifting a load from shoulder to shoulder, begins with 'duḥkhavikalpe ca bālāḥ'. Running them together blurs the construal. The translations and Yaśomitra's pratīka put the boundary there."
+    },
+    {
+      "page": 330,
+      "pradhan": "yathāṃśādaṃśaṃ bhāraṃ saṃcārayantaḥ",
+      "proposed": "yathāṃsādaṃsaṃ bhāraṃ saṃcārayantaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.4b line 2: blurred. The OCR ('nyaśādrayaṃ') hints at ś, so the MS may itself write aṃśa (s/ś confusion is common).",
+        "tib": "s11341: phrag pa nas phrag par = from shoulder to shoulder.",
+        "xuanzang": "s11341: 如荷重擔暫易肩 (shoulder).",
+        "paramartha": "s11341: 擔重易肩.",
+        "yasomitra": "y27297: 'aṃsād aṃsaṃ bhāraṃ saṃcārayaṃto bhāravāhakāḥ ...'.",
+        "pradhan_fn": "none",
+        "other": "aṃsa = shoulder, aṃśa = portion. The image is carrying a load from one shoulder to the other."
+      },
+      "rationale": "The required word is aṃsa 'shoulder', as Yaśomitra and all translations show. aṃśa 'part' is a different lexeme. If the MS writes ś this is a scribal s/ś confusion, which an editor normalises here because it changes the word. Low weight if the edition treats s/ś as orthography."
+    },
+    {
+      "page": 330,
+      "pradhan": "punaranabhipretaṃ 10 bhavatyāryāṇāṃ naivālpakāle",
+      "proposed": "punaranabhipretaṃ bhavatyāryāṇāṃ vairāgyakāle",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.4b line 5 (right end) and line 6 (start): the negative is too damaged to read. The OCR ('...ni pari / svakā tvā ta...') is noise, but it ends in '-kāle'-like letters before 'tasmād aniṣpanna-'.",
+        "tib": "s11354: 'phags pa rnams 'dod chags dang bral ba'i tshe mi bzhed pa = anabhipretaṃ āryāṇāṃ vairāgyakāle ('at the time of detachment').",
+        "xuanzang": "s11354: 以諸聖者於離染時，可愛復成非可愛故 (離染時 = vairāgyakāle).",
+        "paramartha": "s11354: 是所愛後於聖人更非所愛，謂於離欲時 (離欲時 = vairāgyakāle).",
+        "yasomitra": "y27299: pratīka 'anabhiprītaṃ bhavaty āryāṇām iti kāmasukhaṃ' stops before the word. The phrase vairāgyakāle is used elsewhere in the Vyākhyā (y24898).",
+        "pradhan_fn": "fn 10 (Y. anabhiprītaṃ) concerns the preceding word only.",
+        "other": "'naivālpakāle' ('not at all in a short time') is nonsense in context. The reply (s11356–11360) explains why the āryas find pleasant feeling undesirable 'for the sake of detachment' (vairāgyārthaṃ), which echoes vairāgyakāle."
+      },
+      "rationale": "Pradhan's 'naivālpakāle' gives no sense. All three translations independently render 'at the time of detachment', i.e. vairāgyakāle. In Devanāgarī, vairāgya- could plausibly have been misread from a damaged MS as naivālpa-. The emendation restores the opponent's point: what was desired becomes undesired for the āryas when they become detached."
+    },
+    {
+      "page": 331,
+      "pradhan": "vairāgyārthaṃ prakārāntareṇāpi 1 doṣavatīṃ paśyeyuḥ",
+      "proposed": "vairāgyārtham ākārāntareṇāpi doṣavatīṃ paśyeyuḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.4b line 10 is blurred. The OCR's 'nairāgyārthaṃ prakāśyante' suggests 'pra-' or 'ma ā-' after -rthaṃ, so the MS may read prakārāntareṇa. Not legible enough to decide.",
+        "tib": "s11360: rnam pa gzhan gyis kyang skyon can du lta bar 'gyur te. rnam pa normally renders ākāra.",
+        "xuanzang": "s11360: 以餘行相觀察樂受 (行相 = ākāra).",
+        "paramartha": "s11360: 以別道理觀察過失 (no help).",
+        "yasomitra": "y27315: 'yataḥ kāraṇāt vairāgyārtham ākārāṃtareṇāpi doṣavatīṃ paśyeyuḥ'. Also y27301: 'pramādapadatvādinākārāṃtareṇa'.",
+        "pradhan_fn": "p.331 fn 1: 'Y. ākārāntareṇāpi'.",
+        "other": "Same passage, p.331 start: 'tathā hyenām ākārāntareṇa vidūṣayanty āryāḥ' and 'na tu khalu svalakṣaṇākāreṇa'. The argument is built on ākāra."
+      },
+      "rationale": "The whole reply contrasts the svalakṣaṇākāra of pleasant feeling with another ākāra under which the āryas see it as faulty. Yaśomitra, Tibetan and Xuanzang all point to ākārāntareṇa. Pradhan kept prakāra- (perhaps from the MS). prakāra is not impossible, so this is only possible."
+    },
+    {
+      "page": 331,
+      "pradhan": "paryāyato vipariṇāmānityadharmatvāt",
+      "proposed": "paryāyato vipariṇāmānityadharmitvāt",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 6.5a line 10: the MS reads '-nityadharmatvāt' (no i-mātrā visible before rma), as Pradhan.",
+        "tib": "s11377: rnam par 'gyur ba dang mi rtag pa'i chos can yin pa'i phyir. chos can = dharmin.",
+        "xuanzang": "s11377: 亦是無常變壞法故 (ambiguous).",
+        "paramartha": "s11377: 是變異無常法故 (ambiguous).",
+        "yasomitra": "y27333–27334: pratīka 'vipariṇāmānityadharmitvād iti', glossed 'vipariṇāmadharmitvād anityadharmitvāc ca'.",
+        "pradhan_fn": "none",
+        "other": "Parallel p.330: 'udayavyayadharmitvād anityaṃ paśyanti' (Tib skye zhing 'jig pa'i chos can)."
+      },
+      "rationale": "Yaśomitra's pratīka and the Tibetan read -dharmitvāt, the usual Kośa idiom (cf. udayavyayadharmitvāt). The MS's -dharmatvāt can be construed as a bahuvrīhi + tva, so it is not ungrammatical. The emendation rests on the commentator's lemma."
+    },
+    {
+      "page": 331,
+      "pradhan": "paśyato viparyāsaḥ/ evamupapattim/",
+      "proposed": "paśyato viparyāsaḥ / kāmaguṇān alpasukhān bahuduḥkhān ekāntasukhān paśyato viparyāsaḥ / evam upapattim /",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.5b, where this passage should fall, is almost entirely lost in the photograph (only a fragment at top). Illegible.",
+        "tib": "s11389: '... gcig tu bde bar lta ba ni phyin ci log yin la/_'dod pa'i yon tan rnams la yang bde ba ni chung la sdug bsngal ni mang ba yin na gcig tu bde bar lta ba ni phyin ci log pa yin te/' = also of the kāmaguṇas, which have little pleasure and much suffering, seeing them as wholly pleasant is an inversion. Then s11390 skye ba la de dang 'dra'o.",
+        "xuanzang": "s11386: 諸妙欲境樂少苦多，唯觀為樂故成顛倒。 then 諸有亦然.",
+        "paramartha": "s11389: 欲塵少樂多苦，一向觀有樂名顛倒。 then 生處亦爾.",
+        "yasomitra": "y27339: 'evam upapattiṃ alpasukhāṃ bahuduḥkhām ekāṃtasukhāṃ paśyato viparyāsaḥ'. Yaśomitra explains 'evam upapattim' by transferring an alpasukha/bahuduḥkha formula, which presupposes such a clause about the kāmaguṇas immediately before. Also y27336–27337 comments on 'kāmaguṇā iti', the item named in the bhāṣya's list.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya lists three objects of the world's notion of pleasure: vedanā, kāmaguṇas, upapatti. Pradhan's text treats vedanā and then says 'evam upapattim' ('likewise birth'), skipping the kāmaguṇas. The accusative of 'evam upapattim' requires a model sentence with an accusative object of paśyataḥ."
+      },
+      "rationale": "All three translations have a sentence on the kāmaguṇas ('little pleasure, much suffering, seen as wholly pleasant') between the vedanā sentence and 'likewise birth'. Yaśomitra's gloss of 'evam upapattim' copies that very formula. Pradhan's text has lost it, probably by eye-skip from 'paśyato viparyāsaḥ' to 'paśyato viparyāsaḥ'. The exact wording is reconstructed from Yaśomitra's gloss: the accusative plural parallel to 'evam upapattim'."
+    },
+    {
+      "page": 332,
+      "pradhan": "sarvaveditaduḥkhatvasya saṃskāravipariṇāmānityatāṃ saṃdhāyabhāṣitavacanāt/",
+      "proposed": "sarvaveditaduḥkhatvasya saṃdhāya bhāṣitam iti vacanāt /",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "The start of p.332 falls on 6.5b, which is lost in the photograph. Pradhan fn 1 says the MS has '°vipariṇāma....', so the MS may have had some words here.",
+        "tib": "s11394: tshor ba thams cad sdug bsngal ba nyid ni ngas dgongs nas gsungs so zhes bka' stsal pa'i phyir ro = 'because [the Lord] said: I spoke of the suffering of all feeling with an intention'. No saṃskāra-vipariṇāma-anityatā. 'zhes' marks iti.",
+        "xuanzang": "s11394: 以世尊言我密說受無非苦故: no mention of saṃskāras.",
+        "paramartha": "s11394: 一切受皆苦，此言由別意說故: likewise.",
+        "yasomitra": "y27344: pratīka 'sarvaveditaduḥkhatvasya saṃdhāya bhāṣitam iti bhagavato vacanāt.' Yaśomitra then supplies the sūtra wording himself (y27345: 'saṃskārānityatām ānanda mayā saṃdhāya bhāṣitaṃ saṃskāravipariṇāmatāṃ ...').",
+        "pradhan_fn": "p.332 fn 1: 'Ms. °vipariṇāma....'",
+        "other": "The argument refers back to the sūtra already quoted on p.331. Pradhan's 'saṃskāravipariṇāmānityatāṃ' looks like a gloss or a reconstruction from that sūtra, or from Yaśomitra's explanation."
+      },
+      "rationale": "Yaśomitra's lemma and all three translations read only 'saṃdhāya bhāṣitam iti vacanāt'. The Tibetan zhes confirms the iti that Pradhan's compound 'saṃdhāyabhāṣitavacanāt' lacks. Pradhan's fn 1 shows that the MS had something with vipariṇāma here, possibly a marginal gloss taken into the text. So the deletion is offered as possible. The 'bhāṣitam iti' wording is better supported than the compound."
+    },
+    {
+      "page": 332,
+      "pradhan": "sa yāṃ kā mavasthāṃ 8 prāpya sukhaheturbhavati",
+      "proposed": "sa yāṃ kāyāvasthāṃ prāpya sukhaheturbhavati",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 6.6a line 10: 'sa yāṃ kāvasthāṃ prāpya sukhahetur bhavati'. kāvasthāṃ, as Pradhan fn 8 reports. This is a haplography of kā[yā]vasthāṃ.",
+        "tib": "s11416: de lus kyi gnas skabs gang zhig dang phrad na = 'whatever bodily state (kāyāvasthā) it meets'.",
+        "xuanzang": "s11416: 若此外境至此所依如是分位 (所依分位 = state of the basis, i.e. the body).",
+        "paramartha": "s11416: 若至此依止位差別 (state of the basis).",
+        "yasomitra": "y27429–27432 (āśrayaviśeṣa = the body). The same chunk later has 'yāvad asau tādṛśī kāyāvasthā' (y27451, y27453).",
+        "pradhan_fn": "p.332 fn 8: 'Ms. yāṃ kāvasthāṃ'.",
+        "other": "Preceding sentence: 'āśrayaviśeṣāpekṣo hi viṣayaḥ sukhahetur vā bhavati'. The avasthā meant is that of the āśraya = body. Bhāṣya p.332 below: 'yāvad asau tādṛśī kāyāvasthā'."
+      },
+      "rationale": "Pradhan normalised the MS's kāvasthāṃ to 'kām avasthāṃ' ('whatever state'). The Tibetan lus kyi gnas skabs and the argument (the object is a cause of pleasure relative to the state of the body) show that the MS lost a syllable from kāyāvasthāṃ. This keeps the MS letters and supplies the haplographed yā."
+    },
+    {
+      "page": 332,
+      "pradhan": "sa evāsvādapākahetuḥ",
+      "proposed": "sa evāsvādupākahetuḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 6.6a line 11: 'sa evāsvādupākahetuḥ', with u under d.",
+        "tib": "s11417: de nyid mi zhim par tshos pa'i rgyu = cause of non-tasty (a-svādu) cooking.",
+        "xuanzang": "s11417: 為美熟因或為違因 (no help on the form).",
+        "paramartha": "no help.",
+        "yasomitra": "y27436: 'sa evāsvādupākahetuḥ'.",
+        "pradhan_fn": "none",
+        "other": "Exact parallel to the preceding 'svādupākahetur bhavati' and the following 'svādupākahetus tāṃ'. a-svādu- is the negation of svādu-."
+      },
+      "rationale": "The contrast is svādupāka vs asvādupāka. The MS and Yaśomitra both have -svādu-. Pradhan's 'asvāda-' ('tastelessness') breaks the parallel. It may be a slip of our transcription (dropped u-mātrā)."
+    },
+    {
+      "page": 332,
+      "pradhan": "bhāvasaṃcāre'pi cāvasthāntarajaṃ sukhamevotpadyate",
+      "proposed": "bhārasaṃcāre'pi cāvasthāntarajaṃ sukhamevotpadyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.6b: the image is partly legible. The words around this point could not be read with certainty, so the reading is not checked.",
+        "tib": "s11423: khur sbed pa la yang = 'in shifting the burden too'.",
+        "xuanzang": "s11423: 又彼所說苦易脫中樂覺乃生如易肩者 (shifting shoulders, i.e. the load).",
+        "paramartha": "s11423: 於擔重易肩中 (carrying a load and shifting shoulders).",
+        "yasomitra": "Not lemmatised here. Cf. y27297 'aṃsād aṃsaṃ bhāraṃ saṃcārayaṃto bhāravāhakāḥ'.",
+        "pradhan_fn": "none",
+        "other": "The reply answers the opponent's example on p.330: 'yathāṃsād aṃsaṃ bhāraṃ saṃcārayantaḥ'. bhārasaṃcāra = shifting the load."
+      },
+      "rationale": "This refutes the opponent's example of shifting a load from shoulder to shoulder ('bhāraṃ saṃcārayantaḥ'). The compound must be bhāra-saṃcāra. 'bhāvasaṃcāra' gives no sense, and all translations have the burden. v/r confusion: possibly a slip of our transcription."
+    },
+    {
+      "page": 332,
+      "pradhan": "yāvadasau tādṛśī kāyāvasthā'ntardhīyate 12",
+      "proposed": "yāvadasau tādṛśī kāyāvasthā nāntardhīyate",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.6b around line 4: 'sukham evotpadyate / yāvad asau tādṛśī kāyāvasthā' is partly visible. The following letters fall at the string hole and are not legible, so the 'na' cannot be confirmed or excluded.",
+        "tib": "s11423: ji srid du lus kyi gnas skabs de lta bu med par ma gyur gyi bar du = 'as long as that bodily state has not ceased to exist': negative.",
+        "xuanzang": "s11423: 乃至身如是分位未滅前必有樂生 ('until/before the bodily state has not yet ceased').",
+        "paramartha": "s11423: 乃至如此相身位未滅 (未滅 'not ceased': negative).",
+        "yasomitra": "y27453: 'yāvad asau tādṛśī kāyāvasthā nāṃtarīyate'. Y reads the negation na (with antarīyate for antardhīyate).",
+        "pradhan_fn": "p.332 fn 12: 'Y. seems to be antarīyate'. Pradhan noted the verb but not the na.",
+        "other": "The sense is that pleasure born of the new bodily state keeps arising so long as that state has not vanished. 'yāvat ... na' is the standard construction. Pradhan's avagraha before 'ntardhīyate' sits exactly where 'nā-' is lost (-avasthā nāntar- vs -avasthā 'ntar-)."
+      },
+      "rationale": "Tibetan, Paramārtha and Yaśomitra all have the negation: 'as long as that bodily state does not disappear'. Pradhan's avagraha probably results from losing 'na' between -ā and a-. Without na the clause says the opposite or becomes strained."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 331, "base": "mayā saṃghāya bhāṣitaṃ", "probably": "mayā saṃdhāya bhāṣitaṃ (dh/gh OCR confusion; MS 6.5a l.2 'sandhāya')"},
+    {"page": 331, "base": "\"sukhā vedanā duḥkheta draṣṭavye\"ti", "probably": "duḥkhato (Tib sdug bsngal du; cf. p.330 'duḥkhato draṣṭavyeti')"},
+    {"page": 330, "base": "saṃskāraduḥkhataika rasatvāt", "probably": "saṃskāraduḥkhataikarasatvāt"},
+    {"page": 330, "base": "\"pratikūlatvāt duḥkham /", "probably": "pratikūlatvād duḥkham (stray quotation mark)"},
+    {"page": 332, "base": "sa yāṃ kā mavasthāṃ", "probably": "kāmavasthāṃ = kām avasthāṃ (spacing; see the proposal for the real emendation)"},
+    {"page": 332, "base": "tatra vihitaḥ pratīkāraḥ+9", "probably": "pratīkāraḥ (stray '+'; fn 9 Ms. pratīkāro yadā)"},
+    {"page": 332, "base": "[mṛdvadhimātramadhyāsu", "probably": "mṛdvadhimātramadhyāsu (stray bracket)"},
+    {"page": 332, "base": "[“ante kuto", "probably": "“ante kuto (stray bracket)"},
+    {"page": 332, "base": "dṛṣṭāni' trīṇi", "probably": "dṛṣṭāni trīṇi (stray mark)"},
+    {"page": 332, "base": "vedayate' tadā", "probably": "vedayate tadā (stray mark)"}
+  ],
+  "notes": "MS coverage: 6.3a/6.4a/6.5a/6.6a are fairly legible. 6.4b is badly blurred (the passage with naivālpakāle/prakārāntareṇa cannot be read). 6.5b is almost entirely lost, so the end of p.331 and the start of p.332 are not checked: this is the kāmaguṇa omission and the saṃskāravipariṇāma phrase. 6.6b is partly legible; the end of p.332 lies at the string hole. Pradhan's p.330 footnote markers seem displaced in our transcription. Fn 6 ('Y. sukhā') has no marker and belongs to the 'duḥkhā vedanā duḥkhato draṣṭavyeti' quotation (marked 5). Fn 5 ('Y. adds yathā') cannot be placed with certainty. Minor Y-variants not proposed: pravartate (fn 2), omission of punaḥ/pṛthak (fn 3, 4; MS has pṛthag), nāmaitad yokṣyate (fn 4, 5; the MS image 6.6a has nāmedaṃ yojyate), tīvrānubhavo (fn 6), api caivaṃ (p.331 fn 2). 'sarvaṃ veditavyaṃ duḥkham' (p.331) against 'sarvaṃ veditaṃ duḥkham' later is suspicious, but the MS (6.5a l.3) has veditavyaṃ, so it is left alone. Alignment: s11328 Tibetan covers s11328–11331, and s11389 Tibetan includes the kāmaguṇa clause."
+}

@@ -1,0 +1,338 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 62,
+ "items": [
+  {
+   "jp_page": 57,
+   "printed_page": "104",
+   "note": "1",
+   "quote": "saṃbhinnālāpapāruṣyavyāpādā¹ narake dvidhā / … 1. A, Dī bhinnapralāpapāruṣya°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 252,
+   "pradhan_line": 11,
+   "cited_ref": "業品第82頌 (A = Pradhan)",
+   "old": "bhinna 8 pralāpapāruṣyavyāpādā",
+   "new": "saṃbhinnālāpapāruṣyavyāpādā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "MS",
+    "Pradhan's own note",
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.82a. The book adopts saṃbhinnālāpa° against A (Pradhan) and Dī (Abhidharmadīpa) bhinnapralāpa°. Pradhan's own fn. 8 reports MS saṃbhinna… and G. saṃbhinnālāpa…; Pradhan's bhinnapralāpa° is a syllable short for the pāda. Our e-text has Pradhan's footnote numeral '8' inside the word.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 57,
+   "printed_page": "105",
+   "note": "2",
+   "quote": "śubhās trayas¹ tu sarvatra saṃmukhībhūtālābhataḥ² // … 2. A, Dī saṃmukhībhāvā°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 253,
+   "pradhan_line": 10,
+   "cited_ref": "業品第83頌",
+   "old": "saṃmukhībhāva'lābhataḥ",
+   "new": "saṃmukhībhūtālābhataḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.83d. Book reads saṃmukhībhūtālābhataḥ; A (Pradhan) and Dī saṃmukhībhāvā° (our e-text saṃmukhībhāva'lābhataḥ). Pradhan's fn. 2 records G. …bhūta…",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "107",
+   "note": "text",
+   "quote": "duḥkhanān māraṇād ojonāśanāt¹ trividhaṃ phalam // (no variant for A recorded)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 254,
+   "pradhan_line": 17,
+   "cited_ref": "業品第85頌",
+   "old": "duḥkhānmāraṇādojonāśanāttrividhaṃ",
+   "new": "duḥkhanānmāraṇādojonāśanāttrividhaṃ",
+   "already": false,
+   "evidence": [
+    "metre",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.85c. The book's kārikā reads duḥkhanān, Pradhan prints दुःखान्मारणाद् (duḥkhān). The apparatus does not list A here (only C ojo nāśitam), so the difference is silent; the bhāṣya itself glosses parasya duḥkhanād vipākaphalena, which supports duḥkhanāt (metre also needs the extra syllable: duḥ-kha-nān mā-ra-ṇād = 8 with ojonāśanāt…). Verified on image: kārikā prints duḥkhanān with only note 1 (C ojo nāśitam); no A variant listed. Pradhan's Devanagari line 17 reads दुःखान्मारणाद्.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 61,
+   "printed_page": "113",
+   "note": "1",
+   "quote": "svabhūmikasya¹ catvāri trīṇi dve cānyabhūmikāḥ² / … 1. A, Dī svabhūmidharmāś",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 257,
+   "pradhan_line": 2,
+   "cited_ref": "業品第91頌",
+   "old": "svabhūmidharmāścatvāri",
+   "new": "svabhūmikasya catvāri",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.91a. Book: svabhūmikasya catvāri; A (Pradhan) and Dī svabhūmidharmāś catvāri. Pradhan's fn. 1: G. svabhūmikasya catvāri. The bhāṣya glosses svabhūmikasya karmaṇaḥ svabhūmikā dharmāś catvāri phalāni.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 61,
+   "printed_page": "113",
+   "note": "2",
+   "quote": "trīṇi dve cānyabhūmikāḥ² … 2. A, Dī vā'nya°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 257,
+   "pradhan_line": 4,
+   "cited_ref": "業品第91頌",
+   "old": "dve vā'nyabhūmikāḥ",
+   "new": "dve cānyabhūmikāḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.91b. Book cānyabhūmikāḥ; A (Pradhan) and Dī vā 'nya°. Pradhan's fn. 2: G. cā…",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "115",
+   "note": "text",
+   "quote": "trīṇi catvāri caikaṃ ca dṛggheyasya tadādayaḥ / (no variant for A recorded)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 257,
+   "pradhan_line": 17,
+   "cited_ref": "業品第93頌",
+   "old": "dṛgdheyasya",
+   "new": "dṛggheyasya",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.93b. The book reads dṛggheyasya (dṛk + heya) without noting a variant for A, so it treats Pradhan as reading the same; our e-text and the Devanagari OCR of Pradhan have दृग्धेयस्य (dṛgdheyasya), either a misprint in Pradhan or an OCR/e-text error (ग्घ vs ग्ध). Verified on image: book prints dṛggheyasya, no note. Pradhan line 17 (Devanagari OCR) दृग्धेयस्य.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "119",
+   "note": "1",
+   "quote": "triṣu dvīpeṣv anantaryam¹ ṣaṇḍhādīnām² tu neṣyate / … 1. A, C ānantaryam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 1,
+   "cited_ref": "業品第97頌",
+   "old": "triṣu dvīpeṣvānantaryaṃ",
+   "new": "triṣu dvīpeṣvanantaryaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.97a. Book anantaryam (Gokhale; Pradhan's fn. 1 reports G. …ṣvanantaryaṃ) against A (Pradhan) and C (Wogihara's Vyākhyā) ānantaryam. new respaced to match our e-text's sandhi spacing.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "119",
+   "note": "2",
+   "quote": "ṣaṇḍhādīnāṃ² tu neṣyate / … 2. A śaṇḍhādīnāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 3,
+   "cited_ref": "業品第97頌",
+   "old": "ṣaṇḍhā 2dīnāṃ tu neṣyate",
+   "new": "ṣaṇḍhādīnāṃ tu neṣyate",
+   "already": true,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.97b. Corrected: the variant is ś/ṣ, not anusvāra. The book reads ṣaṇḍhādīnāṃ and reports A (Pradhan) as śaṇḍhādīnāṃ (palatal ś); Pradhan's fn. 2 'G. ṣaṇḍhā..' confirms that his printed text differs from G. Our e-text already has ṣaṇḍhā (with Pradhan's footnote numeral '2' inside the word), hence already=true.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "121",
+   "note": "1",
+   "quote": "tadavadyaṃ mṛṣāvādas¹ tena bhettā samanvitaḥ / … 1. A tadavadyamṛṣā°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 260,
+   "pradhan_line": 22,
+   "cited_ref": "業品第99頌",
+   "old": "tadavadya 4mṛṣāvādastena",
+   "new": "tadavadyaṃ mṛṣāvādastena",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.99a. Book separates tadavadyaṃ mṛṣāvādas (tad avadyaṃ: 'that sin is the false speech') against A (Pradhan) compound tadavadyamṛṣā°. Pradhan's fn. 4 gives G. tadvadyaṃ. Our e-text has the footnote numeral '4' in the word.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 66,
+   "printed_page": "122",
+   "note": "text",
+   "quote": "bhikṣur dṛkcarito vṛttī bhinatty anyatra bāliśān / (no variant for A recorded)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 261,
+   "pradhan_line": 7,
+   "cited_ref": "業品第100頌",
+   "old": "bhikṣudṛ̭kcarito",
+   "new": "bhikṣurdṛkcarito",
+   "already": false,
+   "evidence": [
+    "other: e-text error (Pradhan prints भिक्षुर्दृक्चरितो)"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: the book's kārikā (bhikṣur dṛkcarito vṛttī, verified on image) agrees with Pradhan's print भिक्षुर्दृक्चरितो; there is no A variant. Only our e-text is garbled (bhikṣudṛ̭kcarito), which is a transcription error, not a reading of the book. Kārikā 4.100a. Book = Pradhan (no A variant): bhikṣur dṛkcarito. Our e-text is garbled (bhikṣudṛ̭kcarito, lost r and stray diacritic); the Devanagari line of Pradhan reads भिक्षुर्दृक्चरितो. This is a correction of our transcription, not of Pradhan.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 67,
+   "printed_page": "125",
+   "note": "1",
+   "quote": "vyañjanāntarite¹ 'pi syān mātā yacchoṇitodbhavaḥ // … 1. A °ntarito",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 263,
+   "pradhan_line": 1,
+   "cited_ref": "業品第103頌",
+   "old": "vyañjanāntarito'pi syāt",
+   "new": "vyañjanāntarite'pi syāt",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.103c. Book vyañjanāntarite (locative absolute) against A (Pradhan) vyañjanāntarito. Pradhan's fn. 1: G. …ntarite.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 68,
+   "printed_page": "126",
+   "note": "1",
+   "quote": "nānantaryaprayuktasya vairāgyaphalasambhavaḥ¹ // … 1. A °saṃbhavaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 263,
+   "pradhan_line": 23,
+   "cited_ref": "業品第104頌",
+   "old": "vairāgyaphalasaṃbhavaḥ",
+   "new": "vairāgyaphalasambhavaḥ",
+   "already": false,
+   "evidence": [
+    "other: orthography"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.104d. Orthographic only (sambhava vs saṃbhava).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 68,
+   "printed_page": "127",
+   "note": "1",
+   "quote": "saṃghabhedamṛṣāvādo¹ mahāvadyatamo mataḥ / … 1. A saṃghabhede mṛṣā°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 264,
+   "pradhan_line": 3,
+   "cited_ref": "業品第105頌",
+   "old": "saṃghabhede mṛṣāvādo",
+   "new": "saṃghabhedamṛṣāvādo",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.105a. Book compound saṃghabhedamṛṣāvādo against A (Pradhan) saṃghabhede mṛṣāvādo (locative). Pradhan has no note here; the book's reading presumably comes from Gokhale (B).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 70,
+   "printed_page": "130",
+   "note": "1",
+   "quote": "sugatiḥ kulajo 'dhyakṣaḥ¹ pumān jātismaro 'nivṛt // … 1. A, Dī 'vyakṣaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 265,
+   "pradhan_line": 15,
+   "cited_ref": "業品第108頌",
+   "old": "kulajo'vyakṣaḥ",
+   "new": "kulajo'dhyakṣaḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (B), the book's base for the kārikā text",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.108c. Book 'dhyakṣaḥ (adhyakṣaḥ) against A (Pradhan) and Dī 'vyakṣaḥ (avyakṣaḥ). Pradhan's fn. 4: G. dhyakṣaḥ. Note that Pradhan's bhāṣya explains vyakṣaḥ / na vyakṣo 'vyakṣaḥ, so the bhāṣya supports avyakṣa; the book follows Gokhale for the kārikā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 70,
+   "printed_page": "131",
+   "note": "text",
+   "quote": "jambūdvīpe¹ pumān eva sammukhaṃ buddhacetanaḥ / … 1. Dī jambu° 2. Dī ākṣipyate (no variant for A recorded)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 266,
+   "pradhan_line": 1,
+   "cited_ref": "業品第109頌",
+   "old": "pumāneva saṃmukhaṃ buddhacetanaḥ",
+   "new": "pumāneva sammukhaṃ buddhacetanaḥ",
+   "already": false,
+   "evidence": [
+    "other: orthography; silent difference in the book's kārikā text"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 4.109b. Orthographic only and silent: the book prints sammukhaṃ, Pradhan संमुखं (saṃmukhaṃ); no A variant is noted, so this may be an unmarked normalisation. Recorded for completeness (the book does note similar m/ṃ differences elsewhere, e.g. 4.104d °sambhavaḥ).",
+   "audit": "added"
+  }
+ ]
+}

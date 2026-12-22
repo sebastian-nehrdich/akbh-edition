@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [281, 287], "pages_read": [281, 282, 283, 284, 285, 286, 287], "notes_seen": 13,
+ "items": [
+  {"jp_page": 282, "printed_page": "262", "note": "3",
+   "quote": "ūrdhvasrotā は Shastri 本に従い ūrdhvasrotāḥ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 361, "pradhan_line": 6, "cited_ref": "AKBh, 361, 3 (section d 世親釈)",
+   "old": "sravaṇadharmā ūrdhvasrotā/", "new": "sravaṇadharmā ūrdhvasrotāḥ/", "already": false,
+   "evidence": ["Shastri"], "stance": "emends",
+   "comment": "Note marker (3) is on 上流 in the 世親釈 translation (PDF p.278): ūrdhvaṃ sravaṇadharmā ūrdhvasrotāḥ. Pradhan prints ūrdhvaṃsrotā (our e-text ūrdhvasrotā). Note (2) only compares AKBh ūrdhvaṃsravaṇadharmā with AKVy ūrdhva-sravaṇa-dharmā (no correction). Notes 6-13 on this page belong to the 称友疏 section (AKVy 563,19) and correct the Vyākhyā: 9 tatra-tatra caiṣām -> tatra vaiṣām (Tib), 11 -grahātavyānām -> -prahātavyānām, 13 satpa -> sapta; not recorded."},
+  {"jp_page": 284, "printed_page": "264", "note": "text",
+   "quote": "他の生に住する〔間に修習を重ねる〕ことによって諸根がいっそう成熟しているから〔転根の要はなく〕、また勝れた所依〔身〕を獲得するから〔退することもない〕。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 362, "pradhan_line": 5, "cited_ref": "AKBh, 361, 15 (section e 世親釈)",
+   "old": "āśrayaviśeṣalābhācca", "new": "āśrayaviśeṣalābhācca", "already": true,
+   "evidence": ["other: translation"], "stance": "emends",
+   "comment": "Pradhan prints āśrayaviśeṣālābhācca (non-acquisition); the translation 勝れた所依を獲得する presupposes -viśeṣalābhācca, which our e-text already reads. No note on this."},
+  {"jp_page": 284, "printed_page": "264", "note": "text",
+   "quote": "他の生に住する〔間に修習を重ねる〕ことによって諸根がいっそう成熟しているから",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 362, "pradhan_line": 4, "cited_ref": "AKBh, 361, 15 (section e 世親釈)",
+   "old": "paripakvataratvād", "new": "paripakvataratvād", "already": true,
+   "evidence": ["other: translation"], "stance": "suggests",
+   "comment": "Pradhan prints paripakvatvād; the translation いっそう成熟 implies the comparative paripakvataratvād, which our e-text already has. No note; could be translation choice."}
+ ]}

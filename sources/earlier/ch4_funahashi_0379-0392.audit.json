@@ -1,0 +1,70 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  379,
+  392
+ ],
+ "pages_read": [
+  379,
+  380,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392
+ ],
+ "notes_seen": 9,
+ "items": [
+  {
+   "jp_page": 383,
+   "printed_page": "369",
+   "note": "1",
+   "quote": "梵文の karmāṇi を平川索引は kiṁ tarhi na と訂正したが、チベット訳及び漢訳より見て kasmāt na と訂正した。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 248,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "prayogapṛṣṭhāni karmāṇi karmapathāḥ",
+   "new": "prayogapṛṣṭhāni kasmān na karmapathāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p. 379 (translation: 加行と後起とは何故に業道ではないのか). Hirakawa's index corrects karmāṇi to kiṃ tarhi na; Funahashi prefers kasmāt na (sandhi kasmān na) after Tib and Chinese. Pradhan's print has prayoganiṣṭhāni per Devanagari OCR; our transcription reads prayogapṛṣṭhāni. Audit: Pradhan line is 7-8 (prayoga... on l.7, karmāṇi at start of l.8); set line 7. Quote diacritic fixed from image (kiṁ).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 383,
+   "printed_page": "369",
+   "note": "2",
+   "quote": "梵文は yathaudārikaṁ ca grahaṇāt であるが、『称友疏』の引用では yathaudārikasaṁgrahāt となっている。「先きに」とは六六偈で、そこでは tadaudārikasaṁgrahāt とある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 248,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "yathaudārikaṃ ca grahaṇād",
+   "new": "yathaudārikasaṃgrahād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "parallel"
+   ],
+   "stance": "doubts",
+   "comment": "Note marker on PDF p. 379; translation 「粗顕なるものを包摂するが故に」 reflects saṃgraha. The note only contrasts Pradhan's reading with Yaśomitra's lemma and kārikā 4.66 (tadaudārikasaṃgrahāt), without explicitly emending; Pradhan's own footnote 3 records the same. Audit: verified on image; Pradhan l.8.",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Notes 3-9 (PDF 383-384) concern Yaśomitra's Vyākhyā (Pāṇini ref, Shastri punctuation of ayam, Tib supplement -ādayaḥ, Tib karma-karma-pathaḥ, Vy lemma tad-artha->tad-arthaṃ per AKBh, kārikā refs): not AKBh items. Section 8 note markers (1)-(9) on PDF 384-392 have their notes after p.392 (outside range)."
+}

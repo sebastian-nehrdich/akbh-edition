@@ -1,0 +1,11 @@
+{"tag": "ch3_sekenhon", "pages": [113, 126], "pages_read": [113,114,115,116,117,118,119,120,121,122,123,124,125,126,127], "notes_seen": 11,
+ "remarks": "Audit: PDF pp.113-124 (top) translate Yasomitra's Vyakhya (Wogihara pp.272-277), no AKBh readings. Notes (1)-(11) on pp.124-127 annotate AKBh III.12 (Pradhan 121-123). Checked notes (5)-(11) on the images. Added note (7): the book gives the Sanskrit as upa-√han (= upahatya), against the reading upahṛtya of Pradhan's Devanagari print (OCR) and our e-text's corrupt 'upahatyatya'. Kept out: (5) dharmasaṃgīti, (8) deśagati, (10) hi, (11) manuṣyeṣv antarāvāso nāsti, which all agree with Pradhan. Yasomitra lemma upanītavayā (p.122 壮年は已に導き來らされ) is about the Vyakhya and is not recorded.",
+ "items": [
+  {"jp_page": 126, "printed_page": "一一〇", "note": "7",
+   "quote": "玄奘譯に「滅多壽」とあるが、冠導本・兩國譯は異本の「減多壽」を採用してゐる。しかし梵語は upa-√han であつて、西藏譯では bcom-pa と譯し、稱友は √kṣi（盡す）の語で註釋し、安慧と滿增とが phyid-pa（滿足せしめて）の語で註釋してゐるところから見て、「滅」の方が善いであらう。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 122, "pradhan_line": 18, "cited_ref": "",
+   "old": "āyurupahatyatya", "new": "āyurupahatya", "already": false,
+   "evidence": ["Tib", "Yaśomitra"], "stance": "suggests",
+   "comment": "The note is about the Chinese (滅 vs 減), but it states that the Sanskrit is upa-√han, which implies upahatya (Tib bcom-pa, Yaśomitra glosses with √kṣi). Pradhan's Devanagari print, as OCR'd, reads आयुरुपहृत्य (upahṛtya, from upa-√hṛ). Our IAST e-text has the corrupt 'āyurupahatyatya'. Check against Pradhan's print. If Pradhan really reads upahatya, then only our e-text is wrong and this is not a difference from Pradhan.",
+   "audit": "added"}
+ ]}

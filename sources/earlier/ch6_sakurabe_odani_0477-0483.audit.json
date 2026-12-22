@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [477, 483], "pages_read": [477, 478, 479, 480, 481, 482, 483], "notes_seen": 6,
+ "items": [
+  {"jp_page": 481, "printed_page": "461", "note": "1",
+   "quote": "註(1) prahajahāti は prajahāti に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 389, "pradhan_line": 8, "cited_ref": "AKBh, 389, 7 (section heading); note marker on 断ずる in k. 77cd",
+   "old": "mārgastu prajahāti tadāvṛtim", "new": "mārgastu prajahāti tadāvṛtim", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Kārikā VI.77d. Pradhan prints प्रहजहाति (prahajahāti, p. 389 line 8); our transcription already reads prajahāti.",
+   "audit": "kept"}
+ ],
+ "excluded_notes": [
+  {"jp_page": 479, "note": "4", "quote": "va は AKBh により ca に訂正。", "reason": "Marker (4) sits in the 称友疏 section (AKVy 607,28) at および; corrects Yaśomitra's Vyākhyā using the AKBh, not a correction of the AKBh."},
+  {"jp_page": 479, "note": "1-3", "reason": "Note 1 = Jñānaprasthāna reference; notes 2-3 = Fabao (法宝) quotations; interpretation only."},
+  {"jp_page": 481, "note": "2", "reason": "Fabao quotation on 正滅 = present; interpretation only."}
+ ]}

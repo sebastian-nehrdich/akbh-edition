@@ -1,0 +1,130 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  288,
+  294
+ ],
+ "pages_read": [
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 288,
+   "printed_page": "268",
+   "note": "1",
+   "quote": "西蔵訳、両漢訳により na を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 361,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 361, 15 (section e)",
+   "old": "eṣa bhedo'sti ? yasmāt",
+   "new": "eṣa bhedo'sti ? na / yasmāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) on PDF p.283 after the answer 無い。 to 'kiṃ punaḥ parivṛttajanmano'py anāgāmina eṣa bhedo'sti?'; the answer 'na' is supplied before 'yasmāt'. Verified on images of PDF pp.283 and 288: marker (1) is in the 世親釈 section e (AKBh 361,15).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 288,
+   "printed_page": "268",
+   "note": "3",
+   "quote": "śakraṇa は śakreṇa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 361,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "śakreṇoktaṃ",
+   "new": "śakreṇoktaṃ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads शक्रोक्तं (line 19); the book corrects the misprinted śakraṇa to śakreṇa. Our transcription already has śakreṇoktaṃ. Marker (3) on PDF p.284 at 帝釈〔天〕は (AKBh section). Quote diacritics corrected from image.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 288,
+   "printed_page": "268",
+   "note": "5",
+   "quote": "rūpārūpyapraveśendriya- は西蔵訳に従い rūpārūpyapraveśasya cendriya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 362,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "rūpārūpyapraveśendriyasaṃcāraparihāṇayo",
+   "new": "rūpārūpyapraveśasya cendriyasaṃcāraparihāṇayo",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print actually reads रूपारूप्यप्रवेशेनेन्द्रिय° (praveśenendriya°); our transcription has praveśendriya°, as the book quotes it. Translation: 他の生を経る聖者および色・無色[界]に入る[聖者]に転根と退は認められないのか.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 288,
+   "printed_page": "268",
+   "note": "6",
+   "quote": "西蔵訳、両漢訳により duḥsamatikrāmatvāt の後にダンダを入れる。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 362,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "nātimandatvāt duḥsamatikrāmatvāt",
+   "new": "nātimandatvāt / duḥsamatikrāmatvāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "The note literally says the daṇḍa goes after duḥsamatikrāmatvāt, but the note marker (6) (PDF p.285) and the translation put the break between Vasubandhu's answer (...anuśayānāṃ ca nātimandatvāt) and the Vaibhāṣika answer (duḥsamatikrāmatvāt kāmadhātor iti vaibhāṣikāḥ), i.e. before duḥsamatikrāmatvāt. Recorded per the translation; if read literally the daṇḍa would fall between duḥsamatikrāmatvāt and kāmadhātoḥ (old 'duḥsamatikrāmatvātkāmadhātoriti'). Audit: confirmed on PDF p.285 that marker (6) stands at the end of Vasubandhu's answer, directly before 〔いっぽう〕毘婆沙師らは「…欲界は越えがたいものだからである」, so the translation supports a daṇḍa before duḥsamatikrāmatvāt; the note's wording (の後に) conflicts with this.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 292,
+   "printed_page": "272",
+   "note": "3",
+   "quote": "pravāhāprahāsena は西蔵訳（rgyun phri nas）と平川索引（III）により pravāhāpahrāsena に訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 362,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 362, 9 (section f)",
+   "old": "evaṃ pravāhāprahāsena yadā",
+   "new": "evaṃ pravāhāpahrāsena yadā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation 〔連続する刹那の〕流れを〔次第に〕縮減することによって (PDF p.289). Verified on PDF pp.289 and 292; marker (3) in 世親釈 section f.",
+   "audit": "kept"
+  }
+ ],
+ "audit_comment": "Second reader: excluded p.288 notes 7 ('nāgāmīyaḥ -> 'nāgāmī yaḥ), 9 (aprāpti-parihāṇi), 10 (eva -> evam): markers are on PDF pp.285-286 inside the 称友疏 section (AKVy 564,17ff.), i.e. corrections to Yaśomitra's text. Excluded p.292 note 4 (caturtham は本頌の語であり改行すべき): marker on p.291 inside 称友疏 (AKVy 565,25), concerns the Vyākhyā edition layout. Pages 293-294 (sections g, h start) have no notes within the range."
+}

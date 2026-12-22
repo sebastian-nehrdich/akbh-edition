@@ -1,0 +1,160 @@
+{
+  "chunk": "c12_p360-362",
+  "proposals": [
+    {
+      "page": 360,
+      "pradhan": "iha nirvāpako'paraḥ //38//",
+      "proposed": "iha nirvāyako'paraḥ //38//",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.25b line 4 (end of line), image checked: 'iha nirvā-ya' then the line breaks. The last akṣara looks like ya rather than pa, but p and y are close in this hand. OCR also reads 'nirvāyakoparaḥ'.",
+        "tib": "s12267/68 bhāṣya only: 'gzhan ni tshe 'di kho na la yongs su mya ngan las 'da'', i.e. one who reaches nirvāṇa himself (intransitive). This does not decide the spelling.",
+        "xuanzang": "not aligned at this kārikā",
+        "paramartha": "s12267: 有餘阿那含，於今生即般涅槃 ('attains parinirvāṇa in this life'), intransitive",
+        "yasomitra": "y29811, quoting this kārikā: 'iha nirvāyako para'",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses the pāda with 'ihaiva janmany aparaḥ parinirvāti' and calls the person dṛṣṭadharmaparinirvāyin. nirvāyaka (from nir-√vā, 'who is extinguished') matches that. nirvāpaka is causative ('who extinguishes'). The same verb appears in Yaśomitra's simile 'nirvāyāt'."
+      },
+      "rationale": "The pāda names the person who is extinguished in this life, which is intransitive, so the causative nirvāpaka gives the wrong sense. Yaśomitra's pratīka reads nirvāyaka, and the manuscript appears to as well. Confidence is only 'possible' because p and y are easily confused in the MS."
+    },
+    {
+      "page": 361,
+      "pradhan": "teṣāṃ satyeva karmāṇi vṛttiḥ kuśale",
+      "proposed": "teṣāṃ satyeva karmaṇi vṛttiḥ kuśale",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.26a line 9, image checked: 'sa tye va ka rmma ṇi vṛ ttiḥ ku śa le', with no ā after the m-conjunct.",
+        "tib": "s12291: 'las dam pa dge ba kho na la 'jug cing' ('engage only in good, wholesome action'), a single locative object",
+        "xuanzang": "s12291: 皆行善業不行惡業 (no help on number)",
+        "paramartha": "s12291: 此人但行善業，不行不善業",
+        "yasomitra": "y29626 'sati ca karmaṇi vṛttiḥ', y29629 'saty eva karmaṇi vṛttir nāsati'",
+        "pradhan_fn": "none",
+        "other": "sati is locative singular and must agree with a locative singular karmaṇi. karmāṇi (nom./acc. plural) cannot be construed."
+      },
+      "rationale": "'saty eva karmāṇi' is ungrammatical: the parallel 'asaty ... akuśale' needs a locative, 'in good action'. The MS and Yaśomitra's gloss both read karmaṇi. This may be a slip of Pradhan's or of our transcription."
+    },
+    {
+      "page": 361,
+      "pradhan": "śaikṣyaḥ samyagdṛṣṭyā samanvāgata\" iti vistaraḥ",
+      "proposed": "śaikṣyā samyagdṛṣṭyā samanvāgata\" iti vistaraḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.26b line 2, image checked: 'katamaḥ / śaikṣyā samyagdṛṣṭyā samanvāgata iti vistaraḥ'. I read the akṣara as kṣyā with an ā-stroke and no visarga. OCR also reads 'śaikṣyā'. Pradhan's fn records 'Ms. शैक्ष', which does not match what I see.",
+        "tib": "s12298: 'slob pa'i yang dag pa'i lta ba dang ldan pa', 'endowed with the right view of the trainee'. slob pa'i qualifies lta ba, so śaikṣ- goes with samyagdṛṣṭyā.",
+        "xuanzang": "s12298: 謂若成就有學正見 ('who has the śaikṣa right view'). Saṅghabhadra continues 乃至成就有學正定, i.e. the list of śaikṣa path factors.",
+        "paramartha": "s12298: 有學人與正見相應 (takes śaikṣa as the person; ambiguous)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 361 fn 5: Ms. शैक्ष",
+        "other": "The sūtra formula is 'śaikṣyā samyagdṛṣṭyā samanvāgataḥ ... śaikṣeṇa samyaksamādhinā samanvāgataḥ' (a feminine instrumental agreeing with dṛṣṭi). 'śaikṣyaḥ' as a nominative masculine is not a standard form, since the noun is śaikṣa."
+      },
+      "rationale": "'śaikṣyaḥ' is not a good form. The adjective must agree with samyagdṛṣṭyā, giving śaikṣyā ('endowed with the trainee's right view'), as the MS image, the Tibetan and Xuanzang show."
+    },
+    {
+      "page": 361,
+      "pradhan": "bhavatāpyanivāraṇaṃ saṃharṣaṇīyatvāditi",
+      "proposed": "bhagavatāpyanivāraṇaṃ saṃharṣaṇīyatvāditi",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.26b line 6, image checked: clearly 'vaibhāṣikāḥ / bhagavatāpy anivāraṇaṃ saṃharṣaṇīyatvād iti'",
+        "tib": "s12312: 'yang dag par dga' bar bya ba yin pa'i phyir bcom ldan 'das kyis kyang ma bkag go', 'the Blessed One too did not prevent it'",
+        "xuanzang": "s12311: 為令喜故，佛亦不遮",
+        "paramartha": "s12312: 云何佛世尊不遮此言？ 為隨順帝釋喜心，是故不遮",
+        "yasomitra": "y29678 'bhagavatā tarhy evaṃ śṛṇvatā kasmād asau na nivāritaḥ', y29679 pratīka 'bhagavatāpy anivāraṇaṃ'",
+        "pradhan_fn": "none",
+        "other": "The objection is that the Buddha heard Śakra's wish and did not correct it. 'bhavatā' ('by you') has no referent here."
+      },
+      "rationale": "The point is that the Buddha did not refute Śakra because the wish was meant to gladden. Every witness has bhagavatā. 'bhavatā' has dropped the akṣara ga, either in Pradhan or in our transcription."
+    },
+    {
+      "page": 362,
+      "pradhan": "atha kasmādvītarāgaḥ śaikṣo nāntarāye parinirvāyī bhavati?",
+      "proposed": "atha kasmādavītarāgaḥ śaikṣo nāntarāparinirvāyī bhavati?",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.27a line 2, image checked: 'atha kasmā[dvī]tarāgaḥ śaikṣo nāntarāparinirvāyī bhavati'. The akṣara after smā looks like a dv-ligature, so the MS itself seems to read vītarāgaḥ (the error Pradhan followed). It clearly reads 'nāntarāparinirvāyī' as one word, with no 'ye'.",
+        "tib": "s12318: 'yang ci'i phyir slob pa 'dod chags dang ma bral ba bar ma dor yongs su mya ngan las 'da' bar mi 'gyur', 'a trainee not free from desire'",
+        "xuanzang": "s12318: 何緣有學未離欲貪無中有中般涅槃者",
+        "paramartha": "s12318: 復次未得離欲有學人，云何不成中滅",
+        "yasomitra": "y29691: 'tasmāt kāraṇād avītarāgaḥ śaikṣaḥ srotaāpannaḥ sakṛdāgāmī ca nāṃtarāparinirvāyī bhavati'",
+        "pradhan_fn": "none",
+        "other": "A vītarāga śaikṣa is an anāgāmin, and the antarāparinirvāyin is one kind of anāgāmin (p. 359f.). The question only makes sense for the avītarāga (srotaāpanna/sakṛdāgāmin). The Vaibhāṣika answer agrees: such a person still has to abandon akuśala kleśas and gain two or three fruits."
+      },
+      "rationale": "As printed, the question denies antarāparinirvāṇa to the vītarāga śaikṣa, who is the anāgāmin the whole section is about. It contradicts the text. All three translations and Yaśomitra have 'not free from desire', so we need kasmād avītarāgaḥ, probably lost by haplography (the MS seems to share it). 'nāntarāye parinirvāyī' is a further misprint for the term nāntarāparinirvāyī, which the MS and Yaśomitra both read."
+    },
+    {
+      "page": 362,
+      "pradhan": "mārgasyājitatvādasaṃmukhībhāvataḥ anuśayānāṃ ca nātimandatvāt duḥsamatikrāmatvātkāmadhātoriti vaibhāṣikāḥ/",
+      "proposed": "mārgasyājitatvādasaṃmukhībhāvataḥ anuśayānāṃ ca nātimandatvāt / duḥsamatikramatvātkāmadhātoriti vaibhāṣikāḥ/",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.27a lines 2–3, image checked: '...anuśayānāṃ ca nātimandatvāt duḥsamatikramatvāt kāmadhātor iti vaibhāṣikāḥ'. It reads -kramatvāt with no ā after kra. No clear daṇḍa is visible after mandatvāt.",
+        "tib": "s12319: '...phra rgyas rnams shin tu chung ba ma yin pa'i phyir ro// bye brag tu smra ba rnams na re 'dod pa'i khams las 'da' bar dka' ba'i phyir te/'. The sentence closes after the anuśaya reason, and the Vaibhāṣikas are introduced with the kāmadhātu reason only.",
+        "xuanzang": "s12319: 以彼聖道未淳熟故…所有隨眠非極劣故。 毘婆沙者作如是釋 — 諸欲界法極難越故… The first reasons are the author's; the Vaibhāṣika explanation starts with the kāmadhātu reason.",
+        "paramartha": "s12319: lists all four reasons and then 毘婆沙師說如此, so it is ambiguous",
+        "yasomitra": "y29689–29696: after glossing mārgasyājitatvāt... and anuśayānāṃ ca nātimandatvāt, 'ity ayam ācāryasya parihāraḥ. vaibhāṣikāṇāṃ kaḥ parihāra ity āha. dussamatikramatvāt kāmadhātor iti vaibhāṣikā iti.'",
+        "pradhan_fn": "none",
+        "other": "The following sentences (bahu hy anena kartavyaṃ... na śaktaḥ kartum iti) explain the Vaibhāṣika reason only."
+      },
+      "rationale": "Pradhan runs the two answers together, so Vasubandhu's own answer (unripe path, anuśayas not weak) is attributed to the Vaibhāṣikas. Yaśomitra says explicitly that the first is the ācārya's parihāra and the second the Vaibhāṣikas'. The Tibetan and Xuanzang divide it the same way, so a daṇḍa belongs after nātimandatvāt. The MS, Yaśomitra (dussamatikramatvāt) and the regular formation (duḥsamatikrama, 'hard to cross') also read -kramatvāt, not -krāmatvāt."
+    },
+    {
+      "page": 362,
+      "pradhan": "evaṃ pravāhāprahāsena yadā kila",
+      "proposed": "evaṃ pravāhāpahrāsena yadā kila",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.27a line 9, image checked at the middle of the line: 'evaṃ pravāhā pa hrā se na yadā kila'. After pravāhā I see pa, then an h+r conjunct with ā, then se and na. OCR gives 'pravāhāpakrāmema'. There is no 'pra' before hā.",
+        "tib": "s12329: 'de bzhin du rgyun phri nas', 'reducing the stream(s) in this way'",
+        "xuanzang": "s12327: 如是旋還後後漸減 ('gradually decreasing each time')",
+        "paramartha": "s12329: 由此次第，漸漸減無流有流相續",
+        "yasomitra": "not commented here. apahrāsa is Yaśomitra's own word for stepwise reduction: y10192 'ekaikāpahrāsena'.",
+        "pradhan_fn": "none",
+        "other": "prahāsa means 'laughter', which makes no sense. The procedure narrows the alternating streams step by step down to two moments."
+      },
+      "rationale": "'pravāhāprahāsena' ('by the laughter of the streams'?) cannot be construed. All translations require 'by reducing the streams'. The MS reads pravāhāpahrāsena (pravāha + apahrāsa, 'diminution'), a word Yaśomitra uses in the same sense. Pradhan has misread or misprinted pahrā as prahā."
+    },
+    {
+      "page": 362,
+      "pradhan": "yadā tvanāsravasya kṣayasyānantaraṃ sāsravaṃ",
+      "proposed": "yadā tvanāsravasya kṣaṇasyānantaraṃ sāsravaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.27a line 10, image checked: 'yadā tv anāsravasya kṣaṇasyānantaraṃ sāsravaṃ saṃmukhīkaroti'. The kṣa+ṇa is the same as in 'kṣaṇāv' on the line above.",
+        "tib": "s12331: 'zag pa med pa'i skad cig ma'i mjug thogs su', 'immediately after an anāsrava moment'",
+        "xuanzang": "not aligned verbatim. Saṅghabhadra s12331: 任運唯從一念無漏，引起一念有漏現前",
+        "paramartha": "s12331: 若人無流剎那後無間現前修有流",
+        "yasomitra": "not commented directly. y29721 explains the kṣaṇas as anāsrava/sāsrava.",
+        "pradhan_fn": "none",
+        "other": "The kārikā says 'niṣpattiḥ kṣaṇamiśraṇāt', and the next sentence has 'sāsravasya kṣaṇasyānāsravābhyāṃ miśraṇāt'."
+      },
+      "rationale": "The passage defines completion as one sāsrava moment between anāsrava moments, so 'after an anāsrava kṣaṇa' is required. kṣaya ('destruction') makes no sense here. The MS and both Tibetan and Paramārtha have kṣaṇa. This is a misprint or a slip of our transcription (ण/य)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 360, "base": "śamathacari to hyeṣaḥ", "probably": "śamathacarito hyeṣaḥ"},
+    {"page": 360, "base": "vipaśyanācaritaḥ 1//", "probably": "vipaśyanācaritaḥ //"},
+    {"page": 360, "base": "saptakṛtvaḥparamatvaṃ", "probably": "saptakṛtvaḥparamatvaṃ (spacing only: saptakṛtvaḥ paramatvaṃ)"},
+    {"page": 360, "base": "pañca rupopagā anāgāminaḥ", "probably": "pañca rūpopagā anāgāminaḥ"},
+    {"page": 360, "base": "itaścacyutvārūpyeṣūpapadyate", "probably": "itaścyutvārūpyeṣūpapadyate (MS 6.25b l.3, image checked: 'itaścyutvā', no ca; Tib. has no 'and')"},
+    {"page": 360, "base": "sa dṛṣṭadharmaparinirvāyo saptamaḥ", "probably": "sa dṛṣṭadharmaparinirvāyī saptamaḥ (MS OCR 'nirvāyī'; यो/यी)"},
+    {"page": 360, "base": "āśvanāśu-ciraparinirvāṇāditi", "probably": "āśvanāśuciraparinirvāṇāditi"},
+    {"page": 360, "base": "karmakleśendriyaviśeṣataḥ //36//", "probably": "karmakleśendriyaviśeṣataḥ //39// (between //38// and //40//)"},
+    {"page": 361, "base": "satpuruṣagatayo 'nānyāḥ", "probably": "satpuruṣagatayo nānyāḥ"},
+    {"page": 361, "base": "anāgāmi phalaṃ prāpya", "probably": "anāgāmiphalaṃ prāpya"},
+    {"page": 361, "base": "abhidharmā nabhijñatvāditi", "probably": "abhidharmānabhijñatvāditi"},
+    {"page": 362, "base": "samādhiḥ 'sukhapratipadāmagracyatvāt", "probably": "samādhiḥ sukhapratipadāmagryatvāt (Pradhan fn 5 'Y. agratvāt' implies Pradhan printed something other than agratvāt, most likely agryatvāt; MS 6.27a l.7 shows agr(y)atvāt)"},
+    {"page": 362, "base": "vyavakīryatearhannanāgāmī", "probably": "vyavakīryate / arhannanāgāmī (MS has a daṇḍa)"},
+    {"page": 362, "base": "tasmādvacyutthāya", "probably": "tasmādvyutthāya"},
+    {"page": 362, "base": "niṣpatti kṣaṇamiśraṇāt", "probably": "niṣpattiḥ kṣaṇamiśraṇāt"},
+    {"page": 362, "base": "tṛtī-yo", "probably": "tṛtīyo"}
+  ],
+  "notes": "MS sides 6.25a–6.27a are legible and were checked at every place used above. Possible transcription slips: in several proposals (karmāṇi, bhavatā, nāntarāye, kṣayasya) the base reading could be an OCR slip of our transcription, not Pradhan's own misprint, since none has a Pradhan footnote. They are listed as proposals because the printed text, as we have it, is wrong. Kārikā numbering in the base runs 38, 36 (read 39), 40, 41. Places considered and rejected: 'antarāpi tu' (Y. omits; the MS and Tib. yang support Pradhan); 'katameṣāṃ' (Y. katham; the MS, Tib. and Chinese support Pradhan); 'trayo'py upapanna-' (Y. omits; MS has it); 'teṣām api navānāṃ' (Y. omits navānāṃ but glosses it; MS has it); 'abhidharmānabhijñatvāt' (Y. dharmalakṣaṇa-; MS, Tib. and Paramārtha support Pradhan); 'ūrdhvaṃ sravaṇadharmā' vs compound (Y./MS ūrdhvasravaṇa-): no change of sense; 'prāyeṇākuśalaprahāṇāt' (Tib. and Xuanzang add kleśa but MS lacks it). Alignment is good through this stretch. s12283 has no Tibetan line because it is merged into s12282."
+}

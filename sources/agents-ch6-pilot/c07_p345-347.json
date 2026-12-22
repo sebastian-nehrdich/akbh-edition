@@ -1,0 +1,119 @@
+{
+  "chunk": "c07_p345-347",
+  "proposals": [
+    {
+      "page": 345,
+      "pradhan": "kṣāntīnāṃ sarvatra cāntyam",
+      "proposed": "kṣāntīnāṃ sarvatrāntyam",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.15a line 5 (left half): I read kṣāntīnāṃ sarvvatrāntyam / anāgatāni catvāri ākārāḥ; I see no separate ca between sarvvatra and āntyam. The OCR 'rvvatra cāntyam' is not reliable here.",
+        "tib": "bzod pa rnams la ni thams cad du tha ma yin la ma 'ongs pa ni bzhi char ro: no conjunction rendered.",
+        "xuanzang": "no help (alignment off; the passage is reworded)",
+        "paramartha": "若安相於忍中，於一切位中修最後念處: no conjunction.",
+        "yasomitra": "y28244 pratīka: kṣāṃtīnāṃ sarvatrāṃtyam iti (no ca).",
+        "pradhan_fn": "p. 345 fn 7: Y. omits ca.",
+        "other": "The ca has no function here: the sentence opens a new case (kṣānti) after the mūrdhan cases. It probably came in from the preceding '...vardhane cāntyam', where ca is needed."
+      },
+      "rationale": "Yaśomitra's pratīka and, as far as I can read it, the manuscript have sarvatrāntyam. The ca joins nothing, because this is a new heading (the kṣāntis), and no translation renders it. It looks like a copy of the cāntyam two lines above."
+    },
+    {
+      "page": 346,
+      "pradhan": "eṣāṃ dve mṛdūnī calatvāt parihāṇitaḥ kṣāntayo madhyamagradharmā adhimātram",
+      "proposed": "eṣāṃ dve mṛdūnī calatvāt parihāṇitaḥ / kṣāntayo madhyam / agradharmā adhimātram",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.15a line 7: calatvāt parihāṇitaḥ, then a daṇḍa, then kṣāntayo madhyam agradharmm(ā)dhimātram.",
+        "tib": "de dag las gnyis ni yongs su nyams pa'i sgo nas g.yo ba'i phyir chung ngu dag yin no/ bzod pa rnams ni 'bring yin no/ chos kyi mchog rnams ni chen po yin no: parihāṇitaḥ goes with calatvāt and the first two; there are three separate sentences.",
+        "xuanzang": "not aligned here",
+        "paramartha": "前二是軟品，動故。由有退墮故，忍是中品。 Paramārtha's punctuation attaches 由有退墮故 to 忍, but this contradicts the doctrine below (kṣānti cannot fall back).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 346 fn 1: Ms. dharmmādhimātram.",
+        "other": "p. 347: kṣāntyagradharmābhyāṃ tu pṛthagjanasyāpi nāsti parihāṇiḥ. So parihāṇitaḥ cannot qualify kṣāntayaḥ."
+      },
+      "rationale": "Without a daṇḍa, parihāṇitaḥ can be read with kṣāntayaḥ ('the kṣāntis, because of falling back, are middling'). The text itself denies this on p. 347, since there is no falling back from kṣānti or agradharma. The daṇḍa after parihāṇitaḥ, which the MS has and Tibetan reflects, makes parihāṇitaḥ the reason why the first two are mild, as calatvāt is."
+    },
+    {
+      "page": 347,
+      "pradhan": "agradharmāstu stryeva",
+      "proposed": "agradharmāṃs tu stry eva",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 6.15b line 10: after labhate / I read agradharmmāṃstu stryeva dvyāśrayān labhate; the anusvāra on -māṃ- seems to be there. The OCR's 'agradharmāśca' is wrong.",
+        "tib": "chos kyi mchog ni bud med kho nas gnyi ga'i rten can 'thob bo: woman as agent (kho nas), agradharma as the thing obtained.",
+        "xuanzang": "第四女身亦得二種 (the woman obtains): no case information",
+        "paramartha": "若女人得世第一，必由二依方得: agradharma is the object.",
+        "yasomitra": "y28337 stry evobhayāśrayān agradharmān labhate (accusative agradharmān).",
+        "pradhan_fn": "none",
+        "other": "Subject is strī with labhate; dvyāśrayān is accusative, so agradharmān + tu → agradharmāṃs tu. The bhāṣya paraphrases the kārikā 'agradharmān dvyāśrayān labhate 'ṅganā'."
+      },
+      "rationale": "agradharmāḥ (nominative) cannot be the object of labhate, whose subject is strī, and it disagrees with the accusative dvyāśrayān. The sandhi form agradharmāṃs tu (accusative) is what the kārikā, Yaśomitra's paraphrase and, I believe, the MS require. If Pradhan printed the anusvāra and our transcription lost it, this is only a transcription slip."
+    },
+    {
+      "page": 347,
+      "pradhan": "tyajannāryastānyapi tya-jati nānyathā bhūmityāgaḥ punarbhūmisaṃcārāt/",
+      "proposed": "tyajannāryastānyapi tyajati nānyathā / bhūmityāgaḥ punarbhūmisaṃcārāt/",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.16a line 2: jati nānyathā bhūmityāgaḥ punarbhūmisaṃcārāt; I cannot see a clear daṇḍa after nānyathā (the OCR puts one after bhūmityāgaḥ, which I cannot confirm).",
+        "tib": "de dag kyang gtong gi gzhan du ni ma yin no/ sa 'dor ba ni sa 'phos pa'i phyir ro: the sentence ends after nānyathā, and a new one begins with bhūmityāgaḥ.",
+        "xuanzang": "失地言顯遷生上地 (a separate gloss on bhūmityāga)",
+        "paramartha": "不由別因捨地。 云何？ 由得度勝地故: a separate sentence.",
+        "yasomitra": "y28351 nānyathā na mṛtyunā parihāṇyā vā; y28353 bhūmityāgaḥ punar bhūmisaṃcārād iti (separate pratīka).",
+        "pradhan_fn": "none",
+        "other": "Without the break, 'nānyathā bhūmityāgaḥ' can be misread as 'giving up the stage is not otherwise'."
+      },
+      "rationale": "nānyathā closes the statement about the ārya ('not otherwise', i.e. not by death or falling back, Y.). bhūmityāgaḥ punar bhūmisaṃcārāt is a new gloss on the word bhūmityāga, as Yaśomitra's separate pratīka and the Tibetan show. A daṇḍa after nānyathā stops nānyathā from being read with bhūmityāgaḥ."
+    },
+    {
+      "page": 347,
+      "pradhan": "ete punarvihīniparihāṇī kiṃsvabhāve",
+      "proposed": "ete punarvihāniparihāṇī kiṃsvabhāve",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.16a line 9: the OCR reads 'punarnihāniparihīṇā' (ā in the second syllable); the right half of the image shows ...parihāṇī kiṃsvabhāve / hānī dve asamanvitiḥ. I did not check the first word closely.",
+        "tib": "rnam par nyams pa dang yongs su nyams pa: vihāni and parihāṇi.",
+        "xuanzang": "失退二捨",
+        "paramartha": "違捨二退",
+        "yasomitra": "y28403 ete punar vihāniparihāṇī iti; y28410 vihāniparihāṇyoḥ.",
+        "pradhan_fn": "none",
+        "other": "The same paragraph has nāvaśyaṃ vihāniḥ. 'vihīni' is not a word."
+      },
+      "rationale": "vihīni- is a non-word. The noun is vihāni, which is used two lines later and in Yaśomitra's pratīka. This is either Pradhan's misprint or a transcription slip (ā/ī)."
+    },
+    {
+      "page": 347,
+      "pradhan": "parihāṇistu doṣakṛtā nāvaśyaṃ vihāniḥ/",
+      "proposed": "parihāṇistu doṣakṛtā / nāvaśyaṃ vihāniḥ/",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 6.16a line 10: parihāṇistu doṣakṛtā nāvaśyaṃ vihāniḥ / guṇaviśeṣakṛtā ca sā //. I see no daṇḍa after doṣakṛtā.",
+        "tib": "D4091: yongs su nyams pa ni nyes pa byas pa'o/ rnam par nyams pa ni yon tan gyi bye brag tu yang byas pa'i phyir nges pa med do: two sentences, and 'not necessarily' is predicated of vihāni.",
+        "xuanzang": "退必起過，失不必然",
+        "paramartha": "違退必由罪過成，捨退則不定",
+        "yasomitra": "y28411 parihāṇis tu doṣakṛtā. kleśakṛtety arthaḥ. y28413 nāvaśyaṃ vihānir iti. sā hi guṇakṛtāpi bhavati...; y28418-21 every parihāṇi is a vihāni, but not every vihāni is a parihāṇi.",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra 退捨必因起過而得，失捨或有由德增進."
+      },
+      "rationale": "Run on, the sentence can be read as 'parihāṇi, being caused by faults, is not necessarily vihāni'. That is the reverse of the doctrine: every parihāṇi is a vihāni. The witnesses read two statements. Parihāṇi is caused by faults, and vihāni is not necessarily so, since it can also come from special qualities. A daṇḍa after doṣakṛtā makes this clear."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 346, "base": "pūripūrakāṇyevanākṣepakāṇi", "probably": "paripūrakāṇy eva nākṣepakāṇi (Pradhan fn 6 'Y. paripūrikāṇy eva' presupposes paripūrakāṇy; the MS OCR has paripūrakā...)"},
+    {"page": 346, "base": "kāmāvacare api taḥ", "probably": "kāmāvacare 'pi staḥ (MS OCR 'api staḥ'; Tib. 'dod pa'i khams na yang yod do). If Pradhan really printed 'taḥ', it is a misprint to correct."},
+    {"page": 346, "base": "agradharmān dvacyāśrayān labhate'ṅganā", "probably": "agradharmān dvyāśrayān labhate 'ṅganā"},
+    {"page": 347, "base": "stryeva dvacāśrayān labhate", "probably": "stry eva dvyāśrayān labhate"},
+    {"page": 347, "base": "tāṃ bhūmi tyajan", "probably": "tāṃ bhūmiṃ tyajan"},
+    {"page": 347, "base": "pratimokṣasaṃvaravad", "probably": "prātimokṣasaṃvaravad (MS prāti-, Y. prātimokṣasaṃvaravad)"},
+    {"page": 346, "base": "tasyāvāhaka-tvena", "probably": "tasyāvāhakatvena (line-break hyphen)"},
+    {"page": 347, "base": "tya-jati", "probably": "tyajati (line-break hyphen)"},
+    {"page": 346, "base": "kāmāśrayāṇi ;", "probably": "kāmāśrayāṇi / (stray mark)"}
+  ],
+  "notes": "The MS sides 6.14b–6.16a are legible and fairly good. Considered and not proposed: (1) p. 345 tatpuruṣakāreṇākarṣaṇāt. Y. reads mārgākarṣaṇāt, but the MS (6.14b l.9–10) agrees with Pradhan's mārgasya tatpuruṣakāreṇa. (2) p. 346 tadabhāvaḥ kāmadhātvālambanatvāt. Xuanzang, Paramārtha and the Tibetan of the Vyākhyā (D4091) render a negative ('the ārūpya mind does not take kāmadhātu as object'), and Y.'s gloss reads kāmadhātvanālambanāt. But the bhāṣya Tibetan (D4090-2), Y.'s pratīka (y28293) and the MS OCR all have kāmadhātvālambanatvāt. Y.'s following question ('what use is a kāmadhātu-object darśanamārga?') also presupposes the positive reading, so I left it. (3) p. 346 manuṣyeṣv evotpadyante: Ms. utpādyante (fn 7) is not clearly better. (4) p. 345 vardhane vs Y. vivardhane (fn 4, 5) is a lexical variant with no change of sense. (5) p. 346 tasya ca pūrvaparijñeya-: MS and Y. have pūrvaṃ as a separate word, with no change of sense. (6) p. 347 guṇaviśeṣakṛtā ca sā: Y.'s paraphrase has 'api', but the MS has ca. The automatic alignment is roughly right in this stretch. The Xuanzang segments for s11799–s11809 are shifted by one sentence or so."
+}

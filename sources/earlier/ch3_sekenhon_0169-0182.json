@@ -1,0 +1,15 @@
+{"tag": "ch3_sekenhon", "pages": [169, 182], "pages_read": [169,170,171,172,173,174,175,176,177,178,179,180,181,182], "notes_seen": 28,
+ "items": [
+  {"jp_page": 170, "printed_page": "154", "note": "13",
+   "quote": "「肢節」に相當する梵語は、梵文テキストに aṅgam aṅgaṃ とあるけれども、プーサン氏校訂本並びに西藏譯 (yan-lag daṅ ñiṅ-lag) に據つて aṅga-pratyaṅgaṃ と訂正して讀んだ。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 130, "pradhan_line": 14, "cited_ref": "",
+   "old": "praveśyāṅgamaṅgaṃ nikṛtyādhyāharanti", "new": "praveśyāṅgapratyaṅgaṃ nikṛtyādhyāharanti", "already": false,
+   "evidence": ["Tib", "other: La Vallée Poussin's edition (ch. 3 with Vyākhyā)"], "stance": "emends",
+   "comment": "Note marker 13 sits in the 称友疏 section (PDF p.166, 「手足等の肢節を斷割して」), i.e. on Yaśomitra's lemma quoting the bhāṣya hastaṃ praveśyāṅgamaṅgaṃ nikṛtya. The rejected reading aṅgam aṅgaṃ is exactly Pradhan's bhāṣya text, so the correction applies to the bhāṣya wording as well if the lemma is a quotation; hence 'uncertain'."},
+  {"jp_page": 170, "printed_page": "154", "note": "14",
+   "quote": "「また」に相當する梵語は、梵文テキストに「或は (vā)」とあるけれども、プーサン氏校訂本並びに西藏譯本論（稱友疏の西藏譯にこの語を缺く）に據つて「また (ca; daṅ)」と訂正した。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 130, "pradhan_line": 24, "cited_ref": "",
+   "old": "niyamādagnyādīnāṃ ca pākajādiṣv", "new": "niyamādagnyādīnāṃ ca pākajādiṣv", "already": true,
+   "evidence": ["Tib", "other: La Vallée Poussin's edition"], "stance": "emends",
+   "comment": "Marker 14 is in the 称友疏 section (PDF p.167, 「また現見するに、火等は」), i.e. Yaśomitra's lemma dṛṣṭaṃ ... agnyādīnāṃ vā/ca pākajādiṣu. The book reads ca with the Tibetan of the bhāṣya. Pradhan's bhāṣya already reads agnyādīnāṃ ca (his fn. 12: Y. vā), so our text already has the reading; essentially a correction of the Vyākhyā lemma."}
+ ]}

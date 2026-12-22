@@ -1,0 +1,140 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  295,
+  308
+ ],
+ "pages_read": [
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "1",
+   "quote": "平川索引の如く「識」を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 234,
+   "pradhan_line": 2,
+   "cited_ref": "梵文二三四頁一行 (section start); marker at 意識 (yadi mano vikṣipyate)",
+   "old": "yadi mano vikṣipyate",
+   "new": "yadi manovijñānaṃ vikṣipyate",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads 「もし意識が狂い」; 識 supplied after manas following Hirakawa's index (Tib yid kyi rnam par shes pa). Exact Sanskrit form not given in the note; manovijñānaṃ is our reconstruction. See also note 2 on the same word (vi- deleted)."
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "2",
+   "quote": "梵文は vikṣipyate であるが、チベット訳には vi- がない。いまチベット訳による。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "mano vikṣipyate karmavipākajaśca",
+   "new": "mano kṣipyate karmavipākajaśca",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker after 狂い in 「もし意識が狂い」. Book translates following Tib (no vi-), i.e. kṣipyate in line with cittakṣepa. Combined with note 1: manovijñānaṃ kṣipyate."
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "3",
+   "quote": "平川索引の如く citta を cittaṃ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tadeva cittavipāka",
+   "new": "tadeva cittaṃ vipāka",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「その心そのものが異熟であるとは言わない」 (nahi brūmas tad eva cittaṃ vipāka iti)."
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "4",
+   "quote": "平川索引の如く vi- を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "kṣiptaṃ tāvanna kṣiptaṃ",
+   "new": "kṣiptaṃ tāvanna vikṣiptaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「まず狂ってはいるが乱れてはいない〔心〕」: first koṭi = kṣiptaṃ na vikṣiptam."
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "5",
+   "quote": "梵文は vikṣipta- であるが、チベット訳には vi- がない。いまチベット訳による。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "vikṣiptacittasya",
+   "new": "kṣiptacittasya",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「心狂者の不染汚心である」 (first koṭi). Book translates following Tib without vi-. See the separate 'text' item for the akliṣṭa reading implied by the translation."
+  },
+  {
+   "jp_page": 297,
+   "printed_page": "283",
+   "note": "text",
+   "quote": "まず狂ってはいるが乱れてはいない〔心〕は、心狂者の不染汚心である。乱れてはいるが狂ってはいない〔心〕は、心が健全な状態にある者の染汚〔心〕である。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "vikṣiptacittasya / kliṣṭaṃ cittaṃ vikṣiptaṃ",
+   "new": "kṣiptacittasyākliṣṭaṃ cittam / vikṣiptaṃ",
+   "already": false,
+   "evidence": [
+    "other: translation (parallel with the fourth koṭi svasthacittasyākliṣṭam)"
+   ],
+   "stance": "emends",
+   "comment": "No note. The translation gives the first koṭi as 心狂者の不染汚心 and starts the second koṭi with 乱れてはいるが狂ってはいない, so it reads Pradhan's '/ kliṣṭaṃ cittaṃ' as '-cittasyākliṣṭaṃ cittam' closing the first koṭi (danda moved, a- restored). new also includes note 5 (vi- dropped). Implicit reading, derived from the translation."
+  }
+ ]
+}

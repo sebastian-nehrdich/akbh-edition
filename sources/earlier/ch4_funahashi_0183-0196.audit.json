@@ -1,0 +1,332 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  183,
+  196
+ ],
+ "pages_read": [
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 22,
+   "jp_page": 184,
+   "printed_page": "172",
+   "note": "1",
+   "quote": "梵文には upavāsaka 〔近住者〕とあるが、平川索引の如く、これを upāsaka 〔優婆塞〕と訂正した。以下も同じ。",
+   "kind": "replace",
+   "pradhan_page": 214,
+   "cited_ref": "梵文二一四頁二二行 (note marker on p.170 = PDF 182)",
+   "old": "kiṃ khalvayamupavāsakasyaivopavāsa",
+   "new": "kiṃ khalvayamupāsakasyaivopavāsa",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Marker (1) is on PDF p.182 at 優婆塞 in the opening question; 以下も同じ extends the correction to the following occurrences. Verified on images PDF 182 (marker) and 184 (note).",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 24,
+   "jp_page": 184,
+   "printed_page": "172",
+   "note": "1",
+   "quote": "梵文には upavāsaka 〔近住者〕とあるが、平川索引の如く、これを upāsaka 〔優婆塞〕と訂正した。以下も同じ。",
+   "kind": "replace",
+   "pradhan_page": 214,
+   "cited_ref": "梵文二一四頁二二行 以下も同じ",
+   "old": "anupavāsako'pi yastamahorātraṃ",
+   "new": "anupāsako'pi yastamahorātraṃ",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Translation: 優婆塞でない者も亦; covered by 以下も同じ.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 3,
+   "jp_page": 184,
+   "printed_page": "172",
+   "note": "1",
+   "quote": "梵文には upavāsaka 〔近住者〕とあるが、平川索引の如く、これを upāsaka 〔優婆塞〕と訂正した。以下も同じ。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁一行 以下も同じ",
+   "old": "upavāsakaṃ ca māṃ dhāraya, iyatā upavāsako bhavatī",
+   "new": "upāsakaṃ ca māṃ dhāraya, iyatā upāsako bhavatī",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Mahānāmasūtra quotation; translation 私を優婆塞として憶持したまえ ... これだけ〔の条件〕で優婆塞となる; covered by 以下も同じ.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 4,
+   "jp_page": 184,
+   "printed_page": "172",
+   "note": "1",
+   "quote": "梵文には upavāsaka 〔近住者〕とあるが、平川索引の如く、これを upāsaka 〔優婆塞〕と訂正した。以下も同じ。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁 以下も同じ",
+   "old": "śaraṇagamanādevopavāsako bhavati",
+   "new": "śaraṇagamanādevopāsako bhavati",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Translation (PDF 183): 〔三〕帰依だけで優婆塞となるのであるか; covered by 以下も同じ.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 7,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "2",
+   "quote": "梵文には ity-ādy-agreṇa とあるが（校訂者の訂正したもの）、チベット訳は「今日より初めて」（adyāgreṇa）となっており、これはパーリ語のニカーヤで ajja-t-agge (adyāgre 今日より初めて) とあるのに相当すると思われるので、チベット訳のように訂正した。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁七行",
+   "old": "dhārayetyādyagreṇa",
+   "new": "dhārayādyāgreṇa",
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "comment": "Marker on PDF 184 at 今日より初めて. Pradhan's own fn 4: MS. dhārayodyāgreṇa; Pradhan's ity-ādy- is his conjecture. Pali ajjatagge.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 8,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "4",
+   "quote": "梵文の laghu を平川索引のように labdha と訂正する。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁",
+   "old": "laghusaṃvarasyāpi",
+   "new": "labdhasaṃvarasyāpi",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Translation: 〔彼は〕すでに律儀を獲てはいるが.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 11,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "5",
+   "quote": "梵文の yathaivaṃ を『称友疏』を参考にして yathaiva と訂正した。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁",
+   "old": "yathaivaṃ bhikṣur",
+   "new": "yathaiva bhikṣur",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Note marker (5) on PDF 184 at 全く同様に. Book reports Pradhan as yathaivaṃ, as does our transcription; the Devanagari OCR of the print shows यथैव (anusvara possibly lost in OCR or our transcription differs from print).",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 12,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "6",
+   "quote": "梵文の upavāsako を平川索引のように upāsako と訂正する。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁",
+   "old": "tathopavāsako'pi",
+   "new": "tathopāsako'pi",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Translation: 優婆塞も亦.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 19,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "7",
+   "quote": "シャーストリ本に随ってここで切る。次の括弧の中の文章はチベット訳に拠って補ったもの。両漢訳にも同じように出ている。",
+   "kind": "punctuation",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁",
+   "old": "na hyevaṃ sūtrapāṭhaḥ/ ukto yathā mahānāmasūtre pāṭhaḥ",
+   "new": "na hyevaṃ sūtrapāṭha uktaḥ/ yathā mahānāmasūtre pāṭhaḥ",
+   "evidence": [
+    "Shastri"
+   ],
+   "comment": "Translation: 経の文句はそのように説かれたのではないからである。(7)〔経の文句はどのようであるか〕。『摩訶男経』の文句の通りである。 i.e. ukto is construed with the preceding sentence and the cut follows it (Shastri). Sanskrit of new is our reconstruction of that division.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 19,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "7",
+   "quote": "シャーストリ本に随ってここで切る。次の括弧の中の文章はチベット訳に拠って補ったもの。両漢訳にも同じように出ている。",
+   "kind": "insert",
+   "pradhan_page": 215,
+   "cited_ref": "梵文二一五頁",
+   "old": "ukto yathā mahānāmasūtre pāṭhaḥ",
+   "new": "uktaḥ/ kathaṃ tarhi sūtrapāṭhaḥ/ yathā mahānāmasūtre pāṭhaḥ",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "The book supplies the question 〔経の文句はどのようであるか〕 from the Tibetan (also in both Chinese translations); it gives no Sanskrit, the inserted wording 'kathaṃ tarhi sūtrapāṭhaḥ' is our conjectural rendering.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 2,
+   "jp_page": 190,
+   "printed_page": "178",
+   "note": "8",
+   "quote": "「それぞれの……諸法について」(āveṇikadharmāṇāṃ) は、チベット訳にも両漢訳にも欠けている。",
+   "kind": "delete",
+   "pradhan_page": 216,
+   "cited_ref": "梵文二一六頁一行以下",
+   "old": "kuto visarjanamāveṇikadharmāṇām",
+   "new": "kuto visarjanam",
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "comment": "The book translates the word but notes its absence in Tib and both Chinese versions; no explicit deletion.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 10,
+   "jp_page": 191,
+   "printed_page": "179",
+   "note": "1",
+   "quote": "平川索引の如く sasaṁtāna を samādāna と訂正した。",
+   "kind": "replace",
+   "pradhan_page": 216,
+   "cited_ref": "梵文二一六頁八行",
+   "old": "sasaṃtānacittavaśāt",
+   "new": "samādānacittavaśāt",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Translation: 受〔戒〕の心に由る.",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 186,
+   "printed_page": "174",
+   "note": "text",
+   "quote": "諸の生命〔を救うこと〕のためであっても、正法を愛重することを顕示したのである。",
+   "kind": "replace",
+   "pradhan_page": 215,
+   "pradhan_line": 21,
+   "cited_ref": "(none; 称友疏 lemma PDF 188 and note 12 on PDF 191)",
+   "old": "prāṇairapi saddharmopagamanaṃ",
+   "new": "prāṇairapi saddharmagauravaṃ",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "No note on the AKBh passage: the translation 正法を愛重する renders saddharmagaurava (as in Yaśomitra's lemma, translated identically on PDF 188), not Pradhan's saddharmopagamana. Note 12 (PDF 191) corrects Yaśomitra's darśayati to darśayanti sma 'as in the Kośa', implying the lemma matches the Kośa. Inferred from translation only."
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 193,
+   "printed_page": "181",
+   "note": "text",
+   "quote": "八の人〔補特伽羅〕は和合僧となる、分破し得られないからである。",
+   "kind": "replace",
+   "pradhan_page": 216,
+   "pradhan_line": 19,
+   "cited_ref": "(none)",
+   "old": "saṃghībhavanti / abhedatvāt",
+   "new": "saṃghībhavanti / abhedyatvāt",
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "comment": "Translation 分破し得られない ('cannot be split') reflects abhedya-, the reading Pradhan's fn 4 reports for Y.; no note. Inferred from translation only."
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 194,
+   "printed_page": "182",
+   "note": "text",
+   "quote": "多くの人々は恐怖に逼られて、",
+   "kind": "replace",
+   "pradhan_page": 217,
+   "pradhan_line": 10,
+   "cited_ref": "(none)",
+   "old": "manuṣyā bhayavarjitāḥ",
+   "new": "manuṣyā bhayatarjitāḥ",
+   "evidence": [
+    "other: Pradhan's fn 5 D. tarjitāḥ"
+   ],
+   "comment": "Translation 恐怖に逼られて ('threatened by fear') reflects bhayatarjitāḥ (D., Dhammapada 188 bhayatajjitā), not Pradhan's bhayavarjitāḥ; no note. Inferred from translation only."
+  }
+ ]
+}

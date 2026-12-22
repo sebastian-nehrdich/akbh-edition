@@ -1,0 +1,277 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  183,
+  196
+ ],
+ "pages_read": [
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196
+ ],
+ "notes_seen": 115,
+ "items": [
+  {
+   "jp_page": 184,
+   "printed_page": "340",
+   "note": "3",
+   "quote": "tasmāc はチベット訳、両漢訳、AKVy により kasmāc に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 456,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 456,8 (section ref)",
+   "old": "tasmācchubhaṃ vimokṣam",
+   "new": "kasmācchubhaṃ vimokṣam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (3) in the 本論 translation on PDF p.182 (printed 336/337); note printed on p.184. Pradhan fn.5: 'Y. seems to be kasmāc chubhaṃ'."
+  },
+  {
+   "jp_page": 185,
+   "printed_page": "342",
+   "note": "text",
+   "quote": "〔勝処にあっては、〕意図するままに〔所縁を〕勝解するからであり",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 457,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 457,1 (section ref)",
+   "old": "yathecchamadhimokṣāt",
+   "new": "yathecchamadhimokṣāt",
+   "already": true,
+   "evidence": [
+    "other: translation 勝解する presupposes adhimokṣāt"
+   ],
+   "stance": "emends",
+   "comment": "Implicit: Pradhan prints yathecchamavimokṣāt (Devanagari); translation renders adhimokṣa (勝解). No note in the book (AKVy note 27 compares AKBh yatheccham vs AKVy yatheṣṭam). Our e-text already reads adhimokṣāt."
+  },
+  {
+   "jp_page": 188,
+   "printed_page": "348",
+   "note": "3",
+   "quote": "alobhāṣṭau は Gokhale 本により alobho 'ṣṭau に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 457,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 457,13 (section ref); k.36a",
+   "old": "teṣām alobhāṣṭau",
+   "new": "teṣām alobho'ṣṭau",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 36a. Pradhan fn.5: G. alobho'ṣṭau."
+  },
+  {
+   "jp_page": 188,
+   "printed_page": "348",
+   "note": "5",
+   "quote": "kāmāvacararūpāyatanam は AKVy により kāmāvacaraṃ rūpāyatanam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 458,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 457,13 (section ref)",
+   "old": "kāmāvacararūpāyatanameṣāṃ",
+   "new": "kāmāvacaraṃ rūpāyatanameṣāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 191,
+   "printed_page": "354",
+   "note": "3",
+   "quote": "upapattir は utpattir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 458,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 458,16 (section ref)",
+   "old": "samāpattīnāmupapattirhetukarmadharmatābalaiḥ",
+   "new": "samāpattīnāmutpattirhetukarmadharmatābalaiḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) after 静慮や無色定が起こされる on PDF p.189."
+  },
+  {
+   "jp_page": 191,
+   "printed_page": "354",
+   "note": "4",
+   "quote": "utpattum は AKVy により upapattum に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 458,16 (section ref)",
+   "old": "śakyamutpattumiti",
+   "new": "śakyamupapattumiti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (4) at 上〔地〕に生を受けることができない on PDF p.189."
+  },
+  {
+   "jp_page": 191,
+   "printed_page": "354",
+   "note": "7",
+   "quote": "kṛtsnānāṃ は平川索引により kuśalānāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 458,16 (section ref)",
+   "old": "kṛtsnānāṃ dharmāṇā mudbhūtavṛttitvāt",
+   "new": "kuśalānāṃ dharmāṇā mudbhūtavṛttitvāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.5: Y. kuśalānāṃ. Marker (7) at もろもろの善法 on PDF p.189/190."
+  },
+  {
+   "jp_page": 192,
+   "printed_page": "356",
+   "note": "1",
+   "quote": "yatreme īdṛśānāṃ は AKVy により yatrema īdṛśā に訂正。Pek, rnam pa ni 'di lta bu mngon ba'i, Der, rnam pa ni du yod, 'di lta bu mngon ba'i.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh, 459,7 (section ref)",
+   "old": "yatreme īdṛśānāṃ dharmāṇāṃ",
+   "new": "yatrema īdṛśā dharmāṇāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) in 本論 on PDF p.191. Pradhan fn.6-7: Y. ima, īdṛśā. Book prints 'yatrema īdṛśā' as given."
+  },
+  {
+   "jp_page": 193,
+   "printed_page": "358",
+   "note": "1",
+   "quote": "nityādisiddha は nityā siddha に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 460,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 459,15 (section ref)",
+   "old": "nītyādisiddha eṣo'smābhir",
+   "new": "nītyā siddha eṣo'smābhir",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) in the 本論 prose after k.40 (PDF p.192). Pradhan fn.1: Y. seems to omit ādi."
+  },
+  {
+   "jp_page": 193,
+   "printed_page": "358",
+   "note": "3",
+   "quote": "śāstro 'bhidharmo は写本およびチベット訳により śāstrā'bhidharmo に訂正。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 15,
+   "cited_ref": "AKVy, 693,33 (section ref)",
+   "old": "kimeṣa eva śāstrābhidharmo deśitaḥ",
+   "new": "kimeṣa eva śāstrābhidharmo deśitaḥ",
+   "already": true,
+   "evidence": [
+    "MS",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the 称友疏 section (correction of Wogihara's AKVy), but the sentence is the one Pradhan prints in brackets at 459,15 from Y. with śāstro (fn.9). Our e-text already reads śāstrābhidharmo."
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "362",
+   "note": "1",
+   "quote": "śāstarilokacakṣuṣi は śāstari lokacakṣuṣi に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 460,
+   "pradhan_line": null,
+   "cited_ref": "AKBh, 460,4 (section ref); k.41a",
+   "old": "śāstarilokacakṣuṣi",
+   "new": "śāstari lokacakṣuṣi",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) in the 本論 k.41 on PDF p.193."
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "362",
+   "note": "2",
+   "quote": "gaṇa- は平川索引により guṇa- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 460,
+   "pradhan_line": null,
+   "cited_ref": "AKBh, 460,4 (section ref); k.42c",
+   "old": "gaṇaghātibhirmataiḥ",
+   "new": "guṇaghātibhirmataiḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "k.42c; Pradhan fn.4: G. guṇaghātibhiḥ."
+  },
+  {
+   "jp_page": 195,
+   "printed_page": "362",
+   "note": "3",
+   "quote": "mataiḥ は平川索引により malaiḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 460,
+   "pradhan_line": null,
+   "cited_ref": "AKBh, 460,4 (section ref); k.42c",
+   "old": "ghātibhirmataiḥ niraṅkuśaiḥ",
+   "new": "ghātibhirmalaiḥ niraṅkuśaiḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "k.42c; Pradhan fn.5: G. Y. malaiḥ."
+  }
+ ]
+}

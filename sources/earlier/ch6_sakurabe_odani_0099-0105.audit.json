@@ -1,0 +1,220 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  99,
+  105
+ ],
+ "pages_read": [
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 100,
+   "printed_page": "80",
+   "note": "2",
+   "quote": "varjayanti, Tib (rjod par byed do), 真諦（説）により varṇayanti に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "vinīlakādyālambanāmaśubhāṃ varjayanti",
+   "new": "vinīlakādyālambanāmaśubhāṃ varṇayanti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p.99 (printed 79), note text on p.100. Pradhan prints vajayanti (our e-text varjayanti).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "80",
+   "note": "3",
+   "quote": "vipaṭumnā pūya- を vipaṭumakasnāyu- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "vipaṭumnā pūyanibaddhāsthyālambanāṃ",
+   "new": "vipaṭumakasnāyunibaddhāsthyālambanāṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Taken literally the note replaces 'vipaṭumnā pūya-' by 'vipaṭumakasnāyu-'; but the translation still renders 膿 (pūya): 蛆虫のわいた〔肉〕や膿に蔽われた骨, so the intended reading may be vipaṭumakasnāyupūyanibaddha-. Pradhan fn.: Y. vipūyakam. Audit: image checked, note reads exactly 'vipaṭumnā pūya- を vipaṭumakasnāyu- に訂正'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "80",
+   "note": "4",
+   "quote": "amedena は abhedena に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "abhadena tu śasyate",
+   "new": "abhedena tu śasyate",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book cites Pradhan as 'amedena'; our e-text reads 'abhadena'; Pradhan Devanagari print reads abhedena.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "80",
+   "note": "5",
+   "quote": "rāgastu は平川索引により rāgavastu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 338,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "caturvidhaṃ rāgastu nāstīti",
+   "new": "caturvidhaṃ rāgavastu nāstīti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "2",
+   "quote": "ca は vā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 338,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "yatra cāsyābhiratiḥ",
+   "new": "yatra vāsyābhiratiḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on p.101 (あるいは). Pradhan's Devanagari print already reads vāsyābhiratiḥ; our e-text has cāsya-.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "3",
+   "quote": "abhibardhana- は abhivardhana- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 338,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "mucyate'dhimokṣābhivardhanārtham",
+   "new": "mucyate'dhimokṣābhivardhanārtham",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Our e-text already reads abhivardhana-.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "4",
+   "quote": "西蔵訳により補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 338,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "yāvadvihārārāmakṣetrakrameṇa",
+   "new": "yāvadvihārārāmagrāmakṣetrakrameṇa",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 僧院に、伽藍に、〔一〕村に、〔一〕国土に; marker (4) on 村に, so grāma- is supplied from the Tibetan. Exact Sanskrit form not printed in the note.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "5",
+   "quote": "asthisaṃkalāṃ pūrṇām は asthisaṃkalā-pūrṇām に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 338,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "pṛthivīmasthisaṃkalāṃ pūrṇām",
+   "new": "pṛthivīmasthisaṃkalāpūrṇām",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "6",
+   "quote": "kṣaya- は先の初心者の場合に ayaṃ ādikarmiko yogācāraḥ となっていることを勘案して ayaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 338,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "karoti kṣayakṛtaparijayaḥ",
+   "new": "karoti ayaṃ kṛtaparijayaḥ",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari print reads ayaṃ kṛtaparijayaḥ already; our e-text has kṣaya-. Marker on p.102.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "85",
+   "note": "10",
+   "quote": "-vistāraḥ saṃkṣepād は -vistārasaṃkṣepād に訂正。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 338,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "āsamudrāsthivistārasaṃkṣepādādikarmikaḥ",
+   "new": "āsamudrāsthivistārasaṃkṣepādādikarmikaḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker is in kārikā 10ab as quoted in the 称友疏 (AKVy 526,15) section, so the note probably corrects Wogihara's AKVy; the AKBh kārikā already reads so. Notes 7-9 and 11 on p.105 concern AKVy and are not recorded. Audit: re-read; marker (10) on p.103 sits in the AKVy (称友疏 526,15) translation; notes 7 (śivipathikām), 8 (ekasmin), 9 (vistara-cittas tu) have no match in our AKBh e-text, confirming they correct Wogihara's AKVy. Kept as uncertain/already since the AKBh kārikā 10a already reads -vistārasaṃkṣepād.",
+   "audit": "kept"
+  }
+ ]
+}

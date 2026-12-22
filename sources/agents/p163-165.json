@@ -1,0 +1,396 @@
+{
+ "chunk": "p163-165",
+ "proposals": [
+  {
+   "page": 163,
+   "pradhan": "sattvānāṃ nikṣipte saṃśīryate",
+   "proposed": "sattvānāṃ nikṣipte pāde saṃśīryate",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.46b line 10 (looked): nikṣipte pāde saṃśīryate tvaṅmāṃsaśoṇitam utkṣipte pāde punar api ... (pāde written, with p/y-like shape; OCR 'yāda')",
+    "tib": "me ma mur ... sems can de dag gi rkang pa bzhag na ni ... rkang pa bteg na: 'foot' in both clauses",
+    "xuanzang": "纔下足時 ... 舉足還生: foot in both clauses",
+    "paramartha": "若下脚 ... 舉脚: foot in both clauses",
+    "yasomitra": "y17070 glosses pūrvavad as utkṣipte pāde punar api saṃjāyate (no pratīka for nikṣipte)",
+    "pradhan_fn": "none",
+    "other": "The parallel in the kṣuradhārā description has nikṣipte pāde saṃchidyate (p.164); the locative absolute needs its noun."
+   },
+   "ms_ref": [
+    {
+     "side": "3.46b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "nikṣipte pāde saṃśīryate",
+    "Tib": "rkang pa bzhag na",
+    "T1558": "纔下足時",
+    "T1559": "若下脚"
+   },
+   "rationale": "nikṣipte without a noun is an incomplete locative absolute; the balancing clause has utkṣipte pāde and the later parallel has nikṣipte pāde saṃchidyate. The MS and all translations have the foot. (Could be a slip of our transcription rather than Pradhan's, but the base as given lacks it.)"
+  },
+  {
+   "page": 163,
+   "pradhan": "naiḥ- ṣyandikī na vāryate",
+   "proposed": "naiḥṣyandikī tu na vāryate",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.46b line 2 (looked): -ṣyandikī tu na vāryate; tu clearly written before na (OCR 'yandikī tu na')",
+    "tib": "bde ba'i tshor ba rnam par smin pa las byung ba ni med kyi rgyu mthun par byung ba ni 'gag pa med do: adversative kyi",
+    "xuanzang": "雖無異熟而有等流 (concessive 雖...而)",
+    "paramartha": "雖無樂果報，不遮等流果故 (concessive)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra 雖無異熟樂...有等流樂 also contrastive."
+   },
+   "ms_ref": [
+    {
+     "side": "3.46a",
+     "line": 10
+    },
+    {
+     "side": "3.46b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "naiḥṣyandikī tu na vāryate",
+    "Tib": "... med kyi ... 'gag pa med do",
+    "T1558": "雖無異熟而有等流",
+    "T1559": "雖無樂果報，不遮等流果"
+   },
+   "rationale": "The sentence contrasts vipāka-pleasure (absent) with niṣyanda-pleasure (not excluded); the contrast particle tu is in the MS and is reflected by Tib kyi and the concessive Chinese constructions. Pradhan dropped it."
+  },
+  {
+   "page": 163,
+   "pradhan": "vibhaktā bhāgaśo'sitāḥ",
+   "proposed": "vibhaktā bhāgaśo mitāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.46b line 5 (looked): bhāgaśo mitāḥ; the akṣara before tāḥ is ma with i (OCR 'bhāgaśomitāḥ')",
+    "tib": "rnam phye ris su chad pa yin: 'divided, cut off into portions' (measured sections)",
+    "xuanzang": "巧安布分量 'skilfully laid out in measured portions' (量)",
+    "paramartha": "害具及量等 (量 'measure')",
+    "yasomitra": "not commented (only catuskandhā, ayaḥprākāraparyantā, ayasā prativarjitā, sphuṭā)",
+    "pradhan_fn": "none",
+    "other": "The verse is the canonical Devadūta-type description of the hells (cf. Pali vibhatto bhāgaso mito); asita 'black' has no support in any witness."
+   },
+   "ms_ref": [
+    {
+     "side": "3.46b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "bhāgaśo mitāḥ",
+    "Tib": "ris su chad pa",
+    "T1558": "分量",
+    "T1559": "量"
+   },
+   "rationale": "Pradhan's bhāgaśo 'sitāḥ ('black in portions') is unsupported; the MS reads mitāḥ 'measured', which both Chinese versions render with 量 and the Tibetan with 'cut into portions'. s/m are easily confused in this script."
+  },
+  {
+   "page": 163,
+   "pradhan": "ayasā prativarjitāḥ",
+   "proposed": "ayasā pratikubjitāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.46b line 6 (looked): (a)yasā prativrajitāḥ taptā ... (as Pradhan's fn 2 says); a non-word",
+    "tib": "lcags dag gis ni gang ba yin ('filled/covered with iron'); not a rendering of 'avoided'",
+    "xuanzang": "關閉以鐵扇 'shut with iron door-leaves'",
+    "paramartha": "六方皆鐵板 'iron plates on all six sides', i.e. covered",
+    "yasomitra": "y17063-66: ayasā prativarjitā iti. ayasopariṣṭhāc chāditāḥ. ayasāpithitadvārā ity apare (Wogihara text prints prativarjitā, but both glosses mean 'covered over / closed')",
+    "pradhan_fn": "MS. prativrajitāḥ; Y. pratikubjitāḥ",
+    "other": "pratikubjita 'turned over, lidded, covered' (Pali paṭikujjita in the same verse) fits both of Yaśomitra's glosses; prativarjita 'avoided/excluded' fits none."
+   },
+   "ms_ref": [
+    {
+     "side": "3.46b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "prativrajitāḥ",
+    "Tib": "lcags dag gis ni gang ba",
+    "T1558": "關閉以鐵扇",
+    "T1559": "六方皆鐵板",
+    "Yaś": "ayasopariṣṭhāc chāditāḥ / ayasāpithitadvārā (Pradhan reports Y. pratikubjitāḥ)"
+   },
+   "rationale": "Pradhan normalised the MS non-word prativrajitāḥ to prativarjitāḥ, which gives no sense ('avoided by iron'). Yaśomitra's glosses ('covered above with iron', 'with doors closed with iron'), the Chinese renderings and Pradhan's own report of Y. support pratikubjitāḥ 'covered over', of which the MS form is a corruption."
+  },
+  {
+   "page": 164,
+   "pradhan": "sāmānyādekīkriyante",
+   "proposed": "sāmānyādekīkriyate",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.47a line 5 (looked): sāmānyād ekīkriyate (no nasal before -te); the preceding line 4 ends ...trayaṃ śastrābhinipātaṃ sā-",
+    "tib": "gcig tu bya'o (number not marked)",
+    "xuanzang": "一增攝 (no help on number)",
+    "paramartha": "合為一園 (no help)",
+    "yasomitra": "y17071-73 pratīka kṣuramārgādikaṃ trayam (singular collective)",
+    "pradhan_fn": "none",
+    "other": "Subject tad etat ... trayaṃ is neuter singular."
+   },
+   "ms_ref": [
+    {
+     "side": "3.47a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "ekīkriyate",
+    "Tib": "gcig tu bya",
+    "Yaś": "kṣuramārgādikaṃ trayam"
+   },
+   "rationale": "The subject tad etat kṣuramārgādikaṃ trayaṃ is singular and the MS has the singular verb; Pradhan's plural ekīkriyante does not agree."
+  },
+  {
+   "page": 164,
+   "pradhan": "karmabhirvivartanīvāyubījavat",
+   "proposed": "karmabhirvivartanīvāyuvat",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.47b line 1 (looked): vivartanīvāyubījavat, bīja is written (OCR 'vāyurvājavat')",
+    "tib": "'chags pa'i rlung bzhin no ('like the winds of [world] formation'), no seed",
+    "xuanzang": "如成劫風 (no seed)",
+    "paramartha": "譬如成世界風等 (no seed)",
+    "yasomitra": "y17095: vivartanīvāyuvad iti yathā vivartanyāṃ vāyavo bhājanalokābhinirvṛttaye ceṣṭante",
+    "pradhan_fn": "Y. omits bīja",
+    "other": "The point is that the guardians move as the cosmogonic winds move, without being sentient; 'seed' adds nothing to the comparison."
+   },
+   "ms_ref": [
+    {
+     "side": "3.47b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "vivartanīvāyubījavat",
+    "Tib": "'chags pa'i rlung bzhin",
+    "T1558": "如成劫風",
+    "T1559": "如成世界風",
+    "Yaś": "vivartanīvāyuvad"
+   },
+   "rationale": "Yaśomitra's pratīka and all three translations compare the hell-guardians only to the winds of the world's formation; bīja is found only in the MS and spoils the simile. It may be an intrusion (cf. the bīja-bearing winds of the cosmogony), but since the MS has it the deletion is uncertain."
+  },
+  {
+   "page": 164,
+   "pradhan": "teṣveva narakeṣu/ hi ānantaryakāriṇāṃ vipākāvakāśastatra",
+   "proposed": "teṣveva narakeṣu/ yeṣvānantaryakāriṇāṃ vipākāvakāśastatra",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Images 3.47b lines 4-5 (looked): teṣv eva narakeṣu hy ā|ntaryakāriṇāṃ (line break after hyā; MS āntarya, as Pradhan fn 15). So the MS has hi, joined in sandhi to the following word.",
+    "tib": "dmyal ba de dag nyid du ste/ gang dag tu mtshams med pa byed pa rnams kyi rnam par smin pa'i go skabs yod pa de dag gi su zhig 'gog pa: relative gang dag tu = yeṣu",
+    "xuanzang": "以地獄中尚容無間所感異熟，此何理遮: causal 以 (supports hi)",
+    "paramartha": "作無間業眾生所受果報處，彼在其中何法遮: relative 'the place where' (supports yeṣu)",
+    "yasomitra": "y17107-09: teṣv eveti vistaraḥ. yeṣv ānaṃtaryakāriṇāṃ vipākāvakāśaḥ. teṣu narakeṣu teṣāṃ narakapālānāṃ ko vipratibandhaḥ",
+    "pradhan_fn": "MS āntarya; Y. teṣu (for tatra)",
+    "other": "Pradhan's 'narakeṣu/ hi ānantarya-' leaves hi sentence-initial and unsandhied, which is impossible as printed."
+   },
+   "ms_ref": [
+    {
+     "side": "3.47b",
+     "line": 4
+    },
+    {
+     "side": "3.47b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "narakeṣu hy āntaryakāriṇāṃ",
+    "Tib": "gang dag tu mtshams med pa byed pa rnams kyi",
+    "T1558": "以地獄中尚容無間所感異熟",
+    "T1559": "作無間業眾生所受果報處",
+    "Yaś": "yeṣv ānaṃtaryakāriṇāṃ vipākāvakāśaḥ"
+   },
+   "rationale": "As printed, hi begins a sentence after a daṇḍa, which is not possible. Yaśomitra's paraphrase and the Tibetan (and Paramārtha) have the correlative yeṣu ... tatra, which gives a clean sentence. Xuanzang's causal 以 favours the MS hi, so the alternative is to keep hy and remove the daṇḍa (teṣv eva narakeṣu, hy ānantarya-... = 'for there is room in them...'), hence only possible."
+  },
+  {
+   "page": 164,
+   "pradhan": "bhūtaviśeṣanivṛttervā",
+   "proposed": "bhūtaviśeṣanirvṛttervā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Images 3.47b lines 6-7 (looked): tad bhūtaviśe|ṣanirvvṛtter vā; the doubled v after ni- is the usual way the scribe writes rv, so r is present (OCR garbled)",
+    "tib": "'byung ba'i khyad par grub pa'i phyir ro (grub = nirvṛtta 'produced')",
+    "xuanzang": "或感異大種故不被燒 'because special elements are produced (感)'",
+    "paramartha": "no clear rendering",
+    "yasomitra": "y17115-16: bhūtaviśeṣanirvṛtter vā. bhūtaviśeṣās tādṛśās teṣāṃ karmabhir abhinirvṛttāḥ",
+    "pradhan_fn": "Y. ...nirvṛtter vā"
+   },
+   "ms_ref": [
+    {
+     "side": "3.47b",
+     "line": 6
+    },
+    {
+     "side": "3.47b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "bhūtaviśeṣanirvvṛtter vā",
+    "Tib": "'byung ba'i khyad par grub pa'i phyir",
+    "T1558": "感異大種",
+    "Yaś": "bhūtaviśeṣanirvṛtter vā ... abhinirvṛttāḥ"
+   },
+   "rationale": "The explanation is that special elements are produced (by karma) for the guardians, so fire does not burn them; nivṛtti 'cessation' gives the opposite sense. Yaśomitra's pratīka and gloss, the Tibetan grub and Xuanzang's 感 all require nirvṛtti."
+  },
+  {
+   "page": 165,
+   "pradhan": "sarve sattvakarmādhipatyanirvṛttāḥ",
+   "proposed": "sarve sarvasattvakarmādhipatyanirvṛttāḥ",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.48a line 1 (looked): narakāḥ sarve sattvakarmādhipatyanirvṛttāḥ, as Pradhan",
+    "tib": "D4090: sems can dmyal ba bcu drug po de rnams ni sems can thams cad kyi las kyi dbang gis; D4091: bcu drug po 'di dag thams cad kyang sems can thams cad kyi las kyi dbang gis (both 'all' and 'of all beings')",
+    "xuanzang": "十六地獄，一切有情增上業感",
+    "paramartha": "十六地獄，一切眾生增上業所起",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra 十六大獄皆諸有情增上業感 (皆 = sarve; 諸有情 ambiguous). Contrast with the following pratyekanarakās tu svaiḥ svaiḥ karmabhir ... bahūnāṃ dvayor ekasya vā, and the parallel sarvasattvasādhāraṇakarmādhipatyanirvṛttā for the winds a few lines below."
+   },
+   "ms_ref": [
+    {
+     "side": "3.48a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "sarve sattvakarmādhipatya-",
+    "Tib": "(thams cad kyang) sems can thams cad kyi las kyi dbang gis",
+    "T1558": "一切有情增上業感",
+    "T1559": "一切眾生增上業所起",
+    "T1563": "皆諸有情增上業感"
+   },
+   "rationale": "The point is that the sixteen great hells arise from the collective karma of all beings, in contrast to the isolated hells made by the individual karma of many, two or one. Every translation has 'all beings'; the MS sarve sattva- is easily explained by haplography of sarve sarvasattva- (which D4091 reflects). Saṅghabhadra and the MS keep the text possible as it stands, so only possible."
+  },
+  {
+   "page": 165,
+   "pradhan": "pratyekaṃ narakāstu svaiḥ svaiḥ",
+   "proposed": "pratyekanarakāstu svaiḥ svaiḥ",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.48a line 1 (looked): pratyekaṃ narakās tu svaiḥ svaiḥ, with anusvāra, as Pradhan",
+    "tib": "nyi tshe ba'i dmyal ba rnams ni ... so so'i las dag gis: a class of hells ('partial/isolated hells')",
+    "xuanzang": "餘孤地獄各別業招: 'the remaining isolated hells'",
+    "paramartha": "有別處地獄，由眾生自業所起: 'separate hells'",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra 餘孤地獄 likewise; the following teṣām anekaprakāro bhedaḥ sthānaṃ cāniyatam describes a distinct class."
+   },
+   "ms_ref": [
+    {
+     "side": "3.48a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "pratyekaṃ narakās tu",
+    "Tib": "nyi tshe ba'i dmyal ba rnams",
+    "T1558": "孤地獄",
+    "T1559": "別處地獄"
+   },
+   "rationale": "With pratyekaṃ as an adverb the sentence says that each hell is made by individual karma, contradicting the preceding statement about the sixteen. All translations name a separate class, 'isolated hells' (pratyekanaraka), contrasted with the sixteen; the compound is required and the MS anusvāra is a scribal slip."
+  },
+  {
+   "page": 165,
+   "pradhan": "candrārkatārāṇāṃ vordhvacāraḥ",
+   "proposed": "candrārkatārāṇāṃ voḍhāraḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.48a line 9 (looked): candrārkatārāṇāṃ voḍhāraḥ // kiyadvi-; three akṣaras vo-ḍhā-raḥ, the middle one most like ḍha (Pradhan read it as ca: fn 4 MS vocāraḥ); there is no -rdhva-",
+    "tib": "bar snang la nyi ma dang zla ba dang skar ma rnams 'phul bar byed pa'i rlung dag: winds that propel/carry sun, moon and stars",
+    "xuanzang": "運持日等令不停墜 'carry and hold up the sun etc.'",
+    "paramartha": "能制持日月及星 'control and carry sun, moon and stars'",
+    "yasomitra": "not commented",
+    "pradhan_fn": "MS vocāraḥ",
+    "other": "voḍhāraḥ, nom. pl. of voḍhṛ 'carrier', stands in apposition to vāyavaḥ."
+   },
+   "ms_ref": [
+    {
+     "side": "3.48a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "voḍhāraḥ (Pradhan: vocāraḥ)",
+    "Tib": "'phul bar byed pa'i rlung",
+    "T1558": "運持日等",
+    "T1559": "能制持日月及星"
+   },
+   "rationale": "vordhvacāraḥ ('or the upward movement') is Pradhan's conjecture for MS vocāraḥ and makes no sense here. All translations say the winds carry the sun, moon and stars; voḍhāraḥ 'carriers' matches the MS letters (ḍha/ca) and the sense."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 163,
+   "base": "sattvānā manvākrāmatāṃ",
+   "probably": "sattvānāmanvākrāmatāṃ"
+  },
+  {
+   "page": 163,
+   "base": "avīcipārśvḙṣvityapare",
+   "probably": "avīcipārśveṣvityapare"
+  },
+  {
+   "page": 164,
+   "base": "śītā anye'ṣṭāvarvudādayaḥ // 56//",
+   "probably": "// 59// (kārikā between 58 and 60)"
+  },
+  {
+   "page": 164,
+   "base": "aṭaṭohahavaḥ",
+   "probably": "aṭaṭo hahavaḥ"
+  },
+  {
+   "page": 164,
+   "base": "narakeṣuprakṣipanti",
+   "probably": "narakeṣu prakṣipanti"
+  },
+  {
+   "page": 164,
+   "base": "yamarākṣasā uktā'na tu",
+   "probably": "yamarākṣasā uktā na tu (stray mark)"
+  },
+  {
+   "page": 164,
+   "base": "ś‍yāmaśabalāśca",
+   "probably": "śyāmaśabalāśca (zero-width joiner)"
+  },
+  {
+   "page": 165,
+   "base": "kāyaśabdavikārānurūpānyetāni",
+   "probably": "kāyaśabdavikārānurūpāṇyetāni"
+  },
+  {
+   "page": 165,
+   "base": "pañcāśatsai kayojanau",
+   "probably": "pañcāśatsaikayojanau"
+  },
+  {
+   "page": 165,
+   "base": "tārakāvimānā-nāṃ",
+   "probably": "tārakāvimānānāṃ"
+  },
+  {
+   "page": 165,
+   "base": "bhedaḥ' sthānaṃ / mūlasthānaṃ' / ca' (stray marks; probably footnote numbers)",
+   "probably": "bhedaḥ sthānaṃ / mūlasthānaṃ / ca"
+  }
+ ],
+ "notes": "MS sides 3.46a-3.48b cover the whole stretch and are legible (Bengali-type script). Checked but not proposed: śastrābhinipātaṃ sāmānyād (MS has the same anusvāra and D4091 supports the appositive construal); sattvasaṃkhyātā ityeke (MS also ityeke, though Tib gzhan dag / Chinese 有說 suggest apare: 'eke ... eke' is acceptable); anugrahārtham upaghātakārthaṃ (MS 3.48b l2 unclear, Yaś paraphrases anugrahārtham upaghātārthaṃ ca; worth a second look); yasyālpapramāṇaṃ pramāṇaṃ (odd, but MS and translations do not give a clear fix). Pradhan's fn 2 on p.163 reports Y. pratikubjitāḥ while the Wogihara Vyākhyā in the dossier prints prativarjitā."
+}

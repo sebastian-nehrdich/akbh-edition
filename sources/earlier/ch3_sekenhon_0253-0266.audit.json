@@ -1,0 +1,167 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  253,
+  266
+ ],
+ "pages_read": [
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266
+ ],
+ "notes_seen": 25,
+ "items": [
+  {
+   "jp_page": 259,
+   "printed_page": "251",
+   "note": "text",
+   "quote": "餘師は曰く、「此の世において身を棄捨したるとき、餘の生〔有〕に（upapatty antare）轉變するが故に、名は無色の諸蘊なり、」と。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "kāya upapattyantare namanān",
+   "new": "kāya upapattyantare namanān",
+   "already": true,
+   "evidence": [
+    "other: reading adopted in translation (Sanskrit in parentheses)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads उपपद्यते(fn 13: MS. उपपद्य)न्तरे, i.e. upapadyate'ntare; the book reads upapatty-antare, which our transcription already has.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 264,
+   "printed_page": "256",
+   "note": "text",
+   "quote": "これに對して諸の阿遮梨耶の覺慧（mati）はそれぞれ異なれり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 143,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "bhedaṃ gatā buddhayaḥ",
+   "new": "bhedaṃ gatā matayaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit form given in parentheses in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "The translation glosses 覺慧 with 'mati' where Pradhan has buddhayaḥ. Possibly only a lexical gloss (or the Vyākhyā's paraphrase), not a variant; no note. Second reader: kept as uncertain; the Vyākhyā lemma may underlie the gloss.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 265,
+   "printed_page": "257",
+   "note": "text",
+   "quote": "この故に、果と因との體にてある所のものが觸の體として（sparśa-bhāvena）安立せられたるなり、」と。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 143,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "kāryakāraṇabhāvaste sparśabhāve vyavasthāpitā",
+   "new": "kāryakāraṇabhāvaste sparśabhāvena vyavasthāpitā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book reads sparśabhāvena, the reading Pradhan's fn 6 reports from Y. (Yaśomitra); Pradhan prints sparśabhāve. Note (1) on this page concerns the following/preceding sentence and is printed after p.266.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 265,
+   "printed_page": "257",
+   "note": "text",
+   "quote": "「觸は和合より別なるものなり、」と説く人人は、「これら三法が結合して和合せるときの聚集なるもの、それが觸なり、」と説かれたるこの經に對して、いかやうに答ふるか。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 143,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "eṣāṃ trayāṇāṃ saṃgatiḥ saṃnipātaḥ samavāyaḥ sa sparśa",
+   "new": "eṣāṃ trayāṇāṃ dharmāṇāṃ saṃgatiḥ saṃnipātaḥ samavāyaḥ sa sparśa",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "The second citation of the sūtra is translated with 三法 (trayāṇāṃ dharmāṇāṃ) as in the first citation (p.143 l.6-7); Pradhan's second citation lacks dharmāṇāṃ. May be only translational harmonisation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 265,
+   "printed_page": "257",
+   "note": "text",
+   "quote": "〔曰く〕「實に〔彼等は〕かくの如く誦せず。或はこれは因において果を假設（upacāra）せるなり、」と。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 143,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "na vā evaṃ paṭhanti / kiṃ tarhi / saṃgateḥ saṃnipātāt samavāyāditi paṭhanti kāraṇe vā",
+   "new": "na vā evaṃ paṭhanti / kāraṇe vā",
+   "already": false,
+   "evidence": [
+    "other: text omitted in translation (based on pre-Pradhan sources)"
+   ],
+   "stance": "doubts",
+   "comment": "The translation has no equivalent of 'kiṃ tarhi saṃgateḥ saṃnipātāt samavāyād iti paṭhanti' and 'bruvanti'; possibly their Sanskrit (reconstructed from the Vyākhyā lemmata / Tib) lacked it. Not discussed in a note in this range.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 265,
+   "printed_page": "257",
+   "note": "text",
+   "quote": "ここに論議は極多廣大の品類に展開するが故に、〔之をもつて〕傍論（prasaṅgena āgatam）を止む。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 143,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "kathetyalaṃ prasaṅgena",
+   "new": "kathetyalaṃ prasaṅgenāgatena",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit form given in parentheses in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Book gives 'prasaṅgena āgatam' for 傍論; Pradhan has only 'alaṃ prasaṅgena'. Possibly a Vyākhyā gloss rather than a different AKBh reading; exact form of a proposed new reading unclear. Second reader: 'prasaṅgenāgatam' looks like the Vyākhyā's gloss of alaṃ prasaṅgena; kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 265,
+   "printed_page": "257",
+   "note": "text",
+   "quote": "阿毘達磨の諸論師は（Ābhidhārmikāḥ）曰く、「全く別の觸あり、」と。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 143,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "varṇayantyābhidhārmikāḥ",
+   "new": "varṇayantyābhidhārmikāḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads वर्णयन्त्यभिधार्मिकाः (abhidhārmikāḥ, short a); the book has Ābhidhārmikāḥ, which our transcription already reads.",
+   "audit": "kept"
+  }
+ ],
+ "second_reader_note": "Notes 11, 12 (p.258) and 7 (p.263) concern the Sanskrit of Yaśomitra's Vyākhyā (Poussin ed.), not AKBh; not recorded. Notes 1-6, 8-10, 13-17 (pp.257-258) and 1-6, 8 (pp.261-263) are interpretation, Chinese/Tibetan translations or references. Our e-text p.143 l.6 has 'sakṛṃnipātameva' where Pradhan prints saṃnipātameva (transcription error, not a book item)."
+}

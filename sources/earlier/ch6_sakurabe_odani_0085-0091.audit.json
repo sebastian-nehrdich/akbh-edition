@@ -1,0 +1,81 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  85,
+  91
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "jp_page": 89,
+   "printed_page": "69",
+   "note": "1",
+   "quote": "註(1) prayujyate.　samādhau tasya を西蔵訳に従って prayujyate samādhau. tasya と訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 334,
+   "pradhan_line": 16,
+   "cited_ref": "section header AKBh, 334, 13; anchor 三昧を行ずる(1) on PDF p.86",
+   "old": "prayujyate / samādhau tasya",
+   "new": "prayujyate samādhau / tasya",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Sentence boundary moved: samādhau goes with bhāvanāyāṃ prayujyate (translation: 思惟して修習を[すなわち]三昧を行ずる。彼には聞所成の慧によって...). Pradhan lines 16-17.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "69",
+   "note": "2",
+   "quote": "(2) plavanneva muñcati を西蔵訳（mi gtong ba kho na）と Ms に従って plavan naiva muñcati に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 335,
+   "pradhan_line": 1,
+   "cited_ref": "anchor けっして(2)離さないし on PDF p.86",
+   "old": "plavanneva muñcati",
+   "new": "plavan naiva muñcati",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "The untrained swimmer never lets go (of the support). Pradhan's footnote 1 reports Ms. plavanneva; the book claims Ms. support for naiva (likely reading the ligature as plavannaiva).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "69",
+   "note": "3",
+   "quote": "(3) 以下西蔵訳には欠ける。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 335,
+   "pradhan_line": 6,
+   "cited_ref": "anchor 「[それを]因とする」という意味で(3)「所成」(maya) on PDF p.87",
+   "old": "hetau mayaṭvidhānāt / yadyathā'nnamayāḥ prāṇāḥ tṛṇamayyo gāvaḥ iti",
+   "new": "",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "The book only observes that the Tibetan lacks the passage from hetau mayaṭvidhānāt to the end of the sentence (the maya-suffix explanation with the examples annamayāḥ prāṇāḥ, tṛṇamayyo gāvaḥ); it still translates the Sanskrit and does not delete it. Recorded as a possible interpolation flag only.",
+   "audit": "added"
+  }
+ ]
+}

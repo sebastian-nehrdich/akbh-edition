@@ -1,0 +1,9 @@
+{"tag": "ch6_sakurabe_odani", "pages": [379, 385], "pages_read": [378, 379, 380, 381, 382, 383, 384, 385], "notes_seen": 7,
+ "items": [
+  {"jp_page": 383, "printed_page": "三六三", "note": "2",
+   "quote": "(2) -lokattarābhyaṃ は平川索引により -lokottarābhyāṃ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 374, "pradhan_line": null, "cited_ref": "AKBh, 374, 9 (section ref)",
+   "old": "laukikalokattarābhyāṃ dṛḍhīkṛtatvāt", "new": "laukikalokottarābhyāṃ dṛḍhīkṛtatvāt", "already": false,
+   "evidence": ["Hirakawa index", "misprint"], "stance": "emends",
+   "comment": "Note marker (2) on PDF p.379 (printed 359), in the bhāṣya translation of 58b (śaikṣastu laukikalokottarābhyāṃ dṛḍhīkṛtatvāt). Notes on p.383: (1) Fabao interpretation only; (3)-(7) belong to the Yaśomitra (AKVy 585,13) section and are not recorded. Notes for the next bhāṣya section (AKBh 374,18) start after p.385."}
+ ]}

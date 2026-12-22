@@ -1,0 +1,146 @@
+{
+  "chunk": "p428-430",
+  "proposals": [
+    {
+      "page": 428,
+      "pradhan": "atha mṛtaścāpi",
+      "proposed": "atha mṛtasyāpi",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.23b line 9 (row 6): 'atha mṛtasyāpi / mṛtasyāpy asty adhiṣṭhānam' clearly; no ca.",
+        "tib": "'on te shi ba la yod ce na / shi ba la yang yod: same oblique construction in question and answer.",
+        "xuanzang": "paraphrase (亦有令住至命終後), no help on the form",
+        "paramartha": "為死後亦成 / 已死願事成: no help on the form",
+        "yasomitra": "y34473 pratīka 'kiṃ jīvita evādhiṣṭhānam ityādi' only",
+        "pradhan_fn": "none",
+        "other": "The answer repeats the word as 'mṛtasyāpy asty adhiṣṭhānam', and the dissenting view has 'nāsti mṛtasyādhiṣṭhānam'. A nominative 'mṛtaḥ' does not fit 'jīvite eva adhiṣṭhānam anuvartate'."
+      },
+      "ms_ref": [{"side": "7.23b", "line": 9}],
+      "witnesses": {"MS": "atha mṛtasyāpi", "Tib": "shi ba la yod", "T1559": "為死後亦成", "Yaś": "kiṃ jīvita evādhiṣṭhānam ityādi"},
+      "rationale": "The question needs an oblique form parallel to the locative jīvite and to the answer's mṛtasyāpy asty adhiṣṭhānam. Pradhan's nominative mṛtaś cāpi does not construe. The MS reads mṛtasyāpi, and the Tibetan agrees in sense."
+    },
+    {
+      "page": 428,
+      "pradhan": "āryakāśyapena māṃsādīnāmadhiṣṭhānāt",
+      "proposed": "āryakāśyapena māṃsādīnām anadhiṣṭhānāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.23b line 10 (row 7): '...āryakāśyapena māṃsādīnām anadhiṣṭhānāt // apare tu na': the akṣaras 'nā ma na dhi ṣṭhā nā t' are clear (OCR also has '...nāganadhiṣṭhānāt').",
+        "tib": "'phags pa 'od srungs chen pos sha la sogs pa byin gyis ma brlabs pa'i phyir ro: 'because Mahākāśyapa did NOT empower flesh etc.' (both D4090 versions; the third version has brlabs pa med pa'i phyir)",
+        "xuanzang": "not translated at this place",
+        "paramartha": "聖大迦葉不願留皮肉等身分故: 'did not wish to preserve skin, flesh etc.' (negative)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence proves that nothing unstable (asthira) can be empowered: Kāśyapa empowered only the skeleton, not the flesh. The positive 'adhiṣṭhānāt' contradicts the preceding 'asthirasya tu bhāvasya nāsty adhiṣṭhānam'."
+      },
+      "ms_ref": [{"side": "7.23b", "line": 10}],
+      "witnesses": {"MS": "māṃsādīnām anadhiṣṭhānāt", "Tib": "sha la sogs pa byin gyis ma brlabs pa'i phyir", "T1559": "不願留皮肉等身分故"},
+      "rationale": "The argument says unstable things cannot be empowered, so the proof must be that Kāśyapa did not empower his flesh. Pradhan's text says he did, which is the opposite. The MS (an-adhiṣṭhānāt), the Tibetan (ma brlabs pa) and Paramārtha (不願) all have the negative."
+    },
+    {
+      "page": 428,
+      "pradhan": "tatkṛtaṃ ca svaparaśarīranirmāṇaṃ",
+      "proposed": "tatkṛtaṃ ca svaparaśarīrasaṃbaddhaṃ nirmāṇaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.24a line 6 (row 4 R): 'tatkṛtaṃ ca svaparaśarīranirmāṇaṃ navāyatanikaṃ': the MS agrees with Pradhan (no saṃbaddhaṃ).",
+        "tib": "de dag gis byas pa'i sprul pa rang dang gzhan gyi lus dang 'brel ba ni ... skye mched dgu pa yin te: 'brel ba = saṃbaddha (both D4090 versions)",
+        "xuanzang": "彼亦能為自他身化: 'for their own and others' bodies' (does not settle saṃbaddha)",
+        "paramartha": "或於自身化生、或於他身化生: does not settle saṃbaddha",
+        "yasomitra": "y34481 'devādikṛtaṃ ca svaparasambaddhaṃ nirmāṇaṃ navāyatanikaṃ' (gloss on tatkṛtaṃ ca); y34505 'svaparaśarīrasambaddhaṃ nirmāṇaṃ ... indriyaiḥ ... avinirbhāgenāvasthitaṃ'",
+        "pradhan_fn": "fn 3: Y. svaparasambaddhaṃ nirmāṇaṃ",
+        "other": "The term svaparaśarīrasaṃbaddha is used of nirmāṇa in the preceding bhāṣya (Yaś y34412, y34418). The reason given, indriyāvinirbhūtatvāt, only works for a creation that is attached to a body with sense faculties."
+      },
+      "ms_ref": [{"side": "7.24a", "line": 6}],
+      "witnesses": {"MS": "svaparaśarīranirmāṇaṃ", "Tib": "rang dang gzhan gyi lus dang 'brel ba", "T1558": "自他身化", "T1559": "於自身…於他身化生", "Yaś": "svaparasambaddhaṃ nirmāṇaṃ"},
+      "rationale": "A creation is counted as nine āyatanas because it is inseparable from the faculties of the body it is attached to. So the text needs 'attached to one's own or another's body', the technical term used just before. The Tibetan and Yaśomitra both have it. The MS's svaparaśarīranirmāṇaṃ is probably an eye-skip that left out saṃbaddhaṃ."
+    },
+    {
+      "page": 428,
+      "pradhan": "bhavatyaśabdarūpāyatanatvād",
+      "proposed": "bhavaty aśabdarūpyāyatanatvād",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.24a line 6 (row 4 R), end of line: 'bhavaty aśabdarūpyāyata-' (ya-phalā under pa visible; OCR also rūpyāyatana).",
+        "tib": "sgra med pa'i gzugs can gyi skye mched yin pa'i phyir: gzugs can = rūpin, 'material āyatanas'",
+        "xuanzang": "於十色處化九除聲: 'of the ten material bases, nine, sound excepted'",
+        "paramartha": "有色入，除聲故",
+        "yasomitra": "y34483 pratīka 'aśabdarūpyāyatanatvāt', glossed y34484 'yasmād aśabdāni cakṣurāyatanarūpāyatanādīni tatra santi'",
+        "pradhan_fn": "none",
+        "other": "The count nine = the ten rūpin āyatanas (5 faculties + 5 objects) minus sound. 'rūpāyatana' (the visible-form base alone) gives no count of nine."
+      },
+      "ms_ref": [{"side": "7.24a", "line": 6}],
+      "witnesses": {"MS": "aśabdarūpyāyatana-", "Tib": "sgra med pa'i gzugs can gyi skye mched", "T1558": "十色處…除聲", "T1559": "有色入，除聲", "Yaś": "aśabdarūpyāyatanatvāt"},
+      "rationale": "Nine āyatanas come from the material (rūpin) āyatanas without sound, not from the single rūpāyatana. The MS, Yaśomitra's pratīka and all the translations (gzugs can, 色處, 有色入) support rūpy-āyatana. If the missing ya is only a slip of our transcription, this belongs with the transcription suspects."
+    },
+    {
+      "page": 428,
+      "pradhan": "eṣā ca dvividhā",
+      "proposed": "eṣā ca | dvidharddhir (kārikā 53c begins here: dvidharddhir mantrauṣadhābhyāṃ ca karmajā ceti pañcadhā)",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.24a line 8 (row 5 R): 'kim eṣaiva dvividharddhir bhāvanāmayy upapattilābhikā ca / eṣā ca dvidhā(r)ddhi mantrau-': the MS has dvidhā, not dvividhā, here (dvividha only in the preceding question).",
+        "tib": "verse not in the aligned material",
+        "xuanzang": "verse 神境五修生，呪藥業成故 (five kinds: cultivation, birth, spell, drug, karma), no help on the wording",
+        "paramartha": "若略說，如意成有五種 (s14230), no help on the wording",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 429 fn 1: Ms. ṛddhimantrau",
+        "other": "Metre: 'ṛddhir mantrauṣadhābhyāṃ' has 7 syllables. 'dvidharddhir mantrauṣadhābhyāṃ' (dvidhā + ṛddhiḥ) has the needed 8. The verse counts the two kinds just discussed (dvidhā) plus mantra, auṣadha and karman = pañcadhā, so dvidhā belongs inside the kārikā."
+      },
+      "ms_ref": [{"side": "7.24a", "line": 8}],
+      "witnesses": {"MS": "eṣā ca dvidhā ṛddhi mantrau-", "T1558": "神境五修生，呪藥業成故"},
+      "rationale": "Pāda 53c is one syllable short unless it begins with dvidhā (dvidharddhir mantrauṣadhābhyāṃ). The sense also needs dvidhā in the verse, because 'two + spell + drug + karma' is what makes pañcadhā. The MS reads dvidhā. Pradhan's dvividhā is outside the verse and unmetrical if read into it."
+    },
+    {
+      "page": 430,
+      "pradhan": "sarvābhisaṃskāreṇa saha śrāvako'pi",
+      "proposed": "sarvābhisaṃskāreṇa mahāśrāvako 'pi",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.24b line 9 (row 6), right half: 'sarvābhisaṃskāreṇa mahāśrāvako 'pi dvisāhasraṃ lo-': ma-hā is clear.",
+        "tib": "nyan thos chen pos kyang mngon par 'du byed pa thams cad kyis (D4090); mngon par 'du byas na nyan thos chen pos (D4091): nyan thos chen po = mahāśrāvaka",
+        "xuanzang": "no corresponding sentence in the alignment",
+        "paramartha": "若大聲聞由天眼欲見，作大功用心: 大聲聞 = mahāśrāvaka",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'saha' has no construction here ('together with all effort' is not Sanskrit usage). It is a misreading of the akṣaras mahā."
+      },
+      "ms_ref": [{"side": "7.24b", "line": 9}],
+      "witnesses": {"MS": "mahāśrāvako 'pi", "Tib": "nyan thos chen pos kyang", "T1559": "大聲聞"},
+      "rationale": "Pradhan's saha does not construe. The MS reads mahāśrāvako 'pi, and both the Tibetan (nyan thos chen po) and Paramārtha (大聲聞) translate mahāśrāvaka. Only the great disciples see a dvisāhasra with full effort, so the qualifier carries sense."
+    },
+    {
+      "page": 430,
+      "pradhan": "taddṛśyo nāntarībhavaḥ",
+      "proposed": "taddṛśyo nāntarābhavaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 7.25b line 2 (row 2): 'taddṛśyo nāntarībhāvaḥ' (antarī-, with -bhāvaḥ); in the following bhāṣya it reads 'hy antarbhavo dṛśyate' (antarā- defective). So the MS does not support antarā- in the kārikā.",
+        "tib": "srid pa bar ma mi mthong ngo: antarābhava",
+        "xuanzang": "verse does not render this pāda distinctly",
+        "paramartha": "不能見中陰眾生色: 中陰 = antarābhava",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 2: Ms. °bhāvaḥ, G. nāntarābhavaḥ",
+        "other": "The bhāṣya glosses the pāda with 'abhijñācakṣuṣaiva hy antarābhavo dṛśyate', and antarābhava is the regular term in the Kośa. The metre is the same either way (ā/ī both heavy)."
+      },
+      "ms_ref": [{"side": "7.25b", "line": 2}],
+      "witnesses": {"MS": "nāntarībhāvaḥ", "Tib": "srid pa bar ma", "T1559": "中陰"},
+      "rationale": "antarībhava is not the Kośa's term. The bhāṣya's own gloss of this pāda uses antarābhavo, and G. reads nāntarābhavaḥ. The MS has antarī- and Pradhan follows it, so the change is uncertain: antarī- may be a scribal form of the compound."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 428, "base": "āryamahākaśyapādhiṣṭhānena", "probably": "āryamahākāśyapādhiṣṭhānena (MS 7.23b l.9 and Yaś y34474 have kāśyapa; the next sentence has āryakāśyapena)"},
+    {"page": 428, "base": "dvividhaddibhāvanāmayī", "probably": "dvividharddhir bhāvanāmayī (MS dvividharddhi)"},
+    {"page": 429, "base": "dūrasūkṣma vatānyapi", "probably": "dūrasūkṣmāvṛtāny api (Tib thag ring ba dang phra ba dang bsgribs pa; MS -vṛtānyapi). If Pradhan really printed 'vatāny', it is a misprint to correct."},
+    {"page": 430, "base": "bhagavānasaṃkhyeyān 1 lokadhātūn", "probably": "bhagavān asaṃkhyeyān lokadhātūn ('1' is the footnote number)"},
+    {"page": 429, "base": "tatsabhāgaṃ' nityaṃ", "probably": "tatsabhāgaṃ, nityaṃ (stray pencil mark)"}
+  ],
+  "notes": "All four MS sides (7.23b, 7.24a, 7.24b, 7.25b) are legible. The crop tool's line numbers match the dossier's line numbers, but each crop also shows the rows above and below, so read the middle row. Not proposed: (1) at s14205 both Tibetan versions have 'yid gzhan rnam par rig byed kun nas slong bar byed pas' = anyena vijñaptisamutthāpakena manasā, and Yaś y34469 glosses 'anyena vijñaptisamutthāpakena savitarkasavicārakeṇa cittena'. The MS (7.23b l.8-9, checked on the image) has only ''nyena manasā'. Yaś's word looks like a gloss, so I did not record it as an omission, but the editor may want to weigh the Tibetan. Pradhan fn 1 records Y. cittena for manasā. (2) In the verse at p.429, 'ato divyaṃ dṛg iṣyate' has a gender mismatch (expected divyā dṛk or divyadṛk). The MS (7.24b l.6) is unclear (Pradhan fn: Ms. dṛśiṣyate) and gives no support, so I left it out. (3) The MS reading divyaśrotrādikam ... upapattipratilabhyam asti agrees with Pradhan, while Yaś y34531 has pratilabdham. I left it out as not clearly better. The Tibetan alignment around s14210–s14213 and s14237–s14240 runs about one sentence off."
+}

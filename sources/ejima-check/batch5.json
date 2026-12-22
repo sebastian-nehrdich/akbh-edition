@@ -1,0 +1,240 @@
+[
+ {
+  "id": "h031-0148",
+  "page": 31,
+  "pradhan": "",
+  "reading": "syāt",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 31)",
+  "quote": "",
+  "others": [],
+  "n": 115
+ },
+ {
+  "id": "p031-033-02",
+  "page": 32,
+  "pradhan": "kathamidānīṃ niruttaraprāptyā prāptaviṣayaṃ trayamucyate",
+  "reading": "kathamidānīṃ nirantaraprāptyā prāptaviṣayaṃ trayamucyate",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 75, n. 9",
+  "quote": "(9)Ms:niruttara-.  T:ḥdab chags pa(r);Z(171b26, 27) and X(11c12, 13):無間.;cf. YM(84. 32, 33).",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 116
+ },
+ {
+  "id": "p031-033-03",
+  "page": 32,
+  "pradhan": "tadevaiṣāṃ niruttaratvaṃ yanmadhye nāsti kiṃcit",
+  "reading": "tadevaiṣāṃ nirantaratvaṃ yanmadhye nāsti kiṃcit",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 75, n. 9",
+  "quote": "(9)Ms:niruttara-.  T:ḥdab chags pa(r);Z(171b26, 27) and X(11c12, 13):無間.;cf. YM(84. 32, 33).",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 117
+ },
+ {
+  "id": "h033-0155",
+  "page": 33,
+  "pradhan": "yadā",
+  "reading": "yathā",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 75, n. 11",
+  "quote": "(11)Ms:yathā, PR:yadā.  T:dper na; Z(171c5):如. T and Z has “gaṅ gi tshe=kadā” or “若=kadā” in the three previous cases, but X(11c18-22) and the MV(see the next note) has “謂=kadā” in all the cases.",
+  "others": [],
+  "n": 118
+ },
+ {
+  "id": "h033-0157",
+  "page": 33,
+  "pradhan": "yadā vātāyanaraja” iti",
+  "reading": "yathā",
+  "in_text": false,
+  "src": "prior_alt",
+  "ref": "text (Pradhan p. 33)",
+  "quote": "",
+  "others": [],
+  "n": 119
+ },
+ {
+  "id": "p031-033-04",
+  "page": 33,
+  "pradhan": "tāvanto hi viṣayaparamāṇavaḥ",
+  "reading": "tāvanto viṣayaparamāṇavaḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 87",
+  "quote": "Ejima's text: tāvanto",
+  "others": [],
+  "n": 120
+ },
+ {
+  "id": "h033-0159",
+  "page": 33,
+  "pradhan": "śravaṇe ghoṣam",
+  "reading": "śravaṇe 'pi yojyam",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 87",
+  "quote": "Ejima's text: -śravaṇe 'pi yojyam/",
+  "others": [],
+  "n": 121
+ },
+ {
+  "id": "h033-0160",
+  "page": 33,
+  "pradhan": "amūrttitvad",
+  "reading": "amūrtivad",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 33)",
+  "quote": "",
+  "others": [],
+  "n": 122
+ },
+ {
+  "id": "p031-033-06",
+  "page": 33,
+  "pradhan": "acchacarmavicchāditāstu na vikīryante",
+  "reading": "acchacarmāvacchāditāstu na vikīryante",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 77, n. 2",
+  "quote": "(2)Ms:sic. It is noticed that there were two types of this compound, i.e. (a)“acchacarmāvacchāditās” and (b)“acchavarṇāvacchāditās”.",
+  "others": [],
+  "n": 123
+ },
+ {
+  "id": "h033-0163",
+  "page": 33,
+  "pradhan": "ghaṭābhyantareṇa",
+  "reading": "ghaṭābhyantare",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 77, n. 4",
+  "quote": "(4)Ms:ghaṭābhyantareṇa śalākāvat.. “śalākāvat” left out in T(P 54b5;D 50a7) and Z(171c26).",
+  "others": [],
+  "n": 124
+ },
+ {
+  "id": "h034-0164",
+  "page": 34,
+  "pradhan": "ya ete",
+  "reading": "yata ete",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 79, n. 1",
+  "quote": "Ms:ya ete ... eṣāṃ/. Z(172a26-27):由眼等是彼依故(約根説識.)(=yata (\"ete\" omitted ?) ... eṣām); X(12b27-28):彼謂(前説)眼等名依, 根是依故, (随根説識.)(=yata ete ... e-ṣām); T:gaṅ gi phyir de dag gi rten ni mig la sogs pa yin na/(=yata ... eṣām).",
+  "others": [],
+  "n": 125
+ },
+ {
+  "id": "p034-036-01",
+  "page": 34,
+  "pradhan": "ato'sādhāraṇatvāddhi vijñānaṃ tairnirucyate",
+  "reading": "ato'sādhāraṇatvācca vijñānaṃ tairnirucyate",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 79, n. 2",
+  "quote": "Ms:ato sādhāraṇatvād=[dh]i jñānaṃ. Read in accordance with G, cf. YM(87.18).",
+  "others": [
+   "Fukuhara 1973"
+  ],
+  "n": 126
+ },
+ {
+  "id": "p034-036-02",
+  "page": 34,
+  "pradhan": "vijñānaṃ tenaiva nirdiśyate na rūpādibhiḥ",
+  "reading": "vijñānaṃ taireva nirdiśyate na rūpādibhiḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 79, n. 3",
+  "quote": "Ms and PR:tenaiva. T:de dag kho nas(P:na); YM(87.21):taireva. \"tair\" coheres with the verse.",
+  "others": [],
+  "n": 127
+ },
+ {
+  "id": "h035-0168",
+  "page": 35,
+  "pradhan": "paśyato rūpāṇi trīṇyapi tadbhūmikāni",
+  "reading": "rūpāṇi paśyataḥ",
+  "in_text": false,
+  "src": "prior_alt",
+  "ref": "p. 79, n. 7",
+  "quote": "Ms:prathamadhyānabhūmīni paśyato rūpāṇy=api tat·bhūmi-kāni/. T:bsam gtan daṅ poḥi sa pa dag la lta nani gzugs rnams kyaṅ deḥi sa pa yin no/(the same with Ms). Z(172b 7):若見初定色, 則三種属初定. (surely literal); X(12c6-7):見初定色, (身属欲界), 三属初定. (explanaory). We now read as Z.",
+  "others": [],
+  "n": 128
+ },
+ {
+  "id": "p034-036-04",
+  "page": 35,
+  "pradhan": "evaṃ tṛtīya dhyānacakṣuṣā yojyam",
+  "reading": "evaṃ tṛtīyādidhyānacakṣuṣā yojyam",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 35)",
+  "quote": "",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 129
+ },
+ {
+  "id": "h036-0171",
+  "page": 36,
+  "pradhan": "kāyaviṣayavijñānāni",
+  "reading": "kāyasvaviṣayavijñānāni",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 80, n. 7",
+  "quote": "Ms: kāyaviṣayavijñānāni. T: lus daṅ raṅ gi yul daṅ rnam par śes pa rnams; Z(172c3): 身自塵及識; X(13a3): (鼻舌身三総皆自地. a simplified translation).",
+  "others": [],
+  "n": 130
+ },
+ {
+  "id": "p034-036-05",
+  "page": 36,
+  "pradhan": "ityutsargaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+  "reading": "utsargaviśeṣeṇa",
+  "in_text": false,
+  "src": "prior_alt",
+  "ref": "p. 81",
+  "quote": "Ejima's text: utsargaviśeṣeṇa kṛtvā punar viśeṣaṇārtham apavāda ārabhyate/",
+  "others": [],
+  "n": 131
+ },
+ {
+  "id": "h036-0173",
+  "page": 36,
+  "pradhan": "koṣasthāna etadākhyāyiṣyate",
+  "reading": "kośasthāna etadākhyāyiṣyate",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 36)",
+  "quote": "",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 132
+ },
+ {
+  "id": "h037-0175",
+  "page": 37,
+  "pradhan": "ye dharmā hetuprabhavā hetusteṣāṃ tathāgato hyavadat teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ// likhāpitamidaṃ śrīlāmāvākeneti",
+  "reading": "iti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 37)",
+  "quote": "",
+  "others": [],
+  "n": 133
+ }
+]

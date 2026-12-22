@@ -1,0 +1,15 @@
+{"tag": "ch4_funahashi", "pages": [407, 420], "pages_read": [407,408,409,410,411,412,413,414,415,416,417,418,419,420], "notes_seen": 16,
+ "items": [
+  {"jp_page": 411, "printed_page": "三九七", "note": "1",
+   "quote": "第七〔の綺語〕はそこ〔なる北洲〕において自らとしてもある。綺語(1)は現行としてもある。… 註(1) 平川索引のように a の否定語を削る。",
+   "target": "AKBh", "kind": "delete", "pradhan_page": 252, "pradhan_line": 22, "cited_ref": "梵文二五三頁一行 (marker placed beside it; passage is 252.22)",
+   "old": "asaṃbhinnapralāpaḥ saṃmukhībhāvato'pyasti", "new": "saṃbhinnapralāpaḥ saṃmukhībhāvato'pyasti", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Delete the negative a- of asaṃbhinnapralāpaḥ, following Hirakawa's index: the seventh path (saṃbhinnapralāpa) is present among the Uttarakurus also as actual (saṃmukhībhāvato 'pi). Pradhan fn. 13 reports MS. ...mapyatrāsaṃbhinna..., i.e. the a- arises from sandhi misdivision of svayam apy atra + saṃbhinna. Note text on PDF p.416."},
+  {"jp_page": 416, "printed_page": "四〇二", "note": "text",
+   "quote": "邪婬によっては妻に〔自分の外に〕敵対者がある者となり",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 254, "pradhan_line": 2, "cited_ref": "梵文二五四頁一行",
+   "old": "sa saṃpannadāraḥ", "new": "sa sapatnadāraḥ", "already": false,
+   "evidence": ["other: Pradhan's printed text (स सपत्नदारः) and D (fn. 2)"], "stance": "suggests",
+   "comment": "Not a correction of Pradhan by Funahashi: his translation (wife has a rival) agrees with Pradhan's printed sa sapatnadāraḥ. Our e-text reads 'saṃpannadāraḥ', a transcription error against Pradhan's print; fix the e-text. Possibly better as one word sasapatnadāraḥ."}
+ ]}

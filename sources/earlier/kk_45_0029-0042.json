@@ -1,0 +1,235 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  29,
+  42
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "notes_seen": 44,
+ "items": [
+  {
+   "jp_page": 29,
+   "printed_page": "48",
+   "note": "Skt 1 (業品第28頌)",
+   "quote": "kālyaṃ grāhyo 'nyato nīcaiḥ sthitenoktānuvādinā¹ / ... 1. A °vāditā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 213,
+   "pradhan_line": 11,
+   "cited_ref": "業品第28頌 Skt apparatus, A = Pradhan 1967",
+   "old": "sthitenoktānuvāditā",
+   "new": "sthitenoktānuvādinā",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book's kārikā reads -anuvādinā (instr. agreeing with sthitena); apparatus gives Pradhan's (A) -anuvāditā as variant."
+  },
+  {
+   "jp_page": 31,
+   "printed_page": "52",
+   "note": "Skt 1 (業品第32頌)",
+   "quote": "nirvāṇaṃ caiti¹ śaraṇaṃ yo yāti śaraṇatrayam // ... 1. A, Dt ceti",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 216,
+   "pradhan_line": 14,
+   "cited_ref": "業品第32頌 Skt apparatus, A = Pradhan 1967",
+   "old": "nirvāṇaṃ ceti śaraṇaṃ",
+   "new": "nirvāṇaṃ caiti śaraṇaṃ",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads caiti (ca + eti, 'and goes to') against Pradhan's ceti (also Dt = Abhidharmadīpa kārikā text)."
+  },
+  {
+   "jp_page": 32,
+   "printed_page": "54",
+   "note": "Skt 1 (業品第34頌)",
+   "quote": "mṛṣāvādaprasaṃgāc ca sarvaśikṣābhyatikrame¹ / ... 1. A, Dt °śikṣāvyatikrame",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 218,
+   "pradhan_line": 11,
+   "cited_ref": "業品第34頌 Skt apparatus, A = Pradhan 1967",
+   "old": "sarvaśikṣāvyatikrame",
+   "new": "sarvaśikṣābhyatikrame",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book's kārikā has -abhyatikrame; Pradhan and Dt -vyatikrame. Pradhan's own fn 2 cites G. ...vyatikrame."
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "57",
+   "note": "Skt 1 (業品第37頌)",
+   "quote": "asaṃvarasyākriyayā¹ lābho 'bhyupagamena vā / ... 1. A, Dt °varasya kriyayā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 222,
+   "pradhan_line": 8,
+   "cited_ref": "業品第37頌 Skt apparatus, A = Pradhan 1967",
+   "old": "asaṃvarasya kriyayā lābho",
+   "new": "asaṃvarasyākriyayā lābho",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "suggests",
+   "comment": "Book prints asaṃvarasyākriyayā where Pradhan has asaṃvarasya kriyayā; may intend a- privative or be a misprint (bhāṣya glosses vadhaprayogakriyayā, Tib bya ba). Recorded as printed."
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "57",
+   "note": "Skt 2 (業品第37頌)",
+   "quote": "śeṣāvijñaptilābhas tu kṣetrādānādarehanāt² // ... 2. A, Dt → °ādarehaṇāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 222,
+   "pradhan_line": 11,
+   "cited_ref": "業品第37頌 Skt apparatus, A = Pradhan 1967",
+   "old": "kṣetrādānādarehanāt",
+   "new": "kṣetrādānādarehanāt",
+   "already": true,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads -ādarehanāt (dental n) against Pradhan's printed -ādarehaṇāt (Devanagari क्षेत्रादानादरेहणात्). Our transcription already has -ehanāt, so it differs from Pradhan's print here."
+  },
+  {
+   "jp_page": 34,
+   "printed_page": "58",
+   "note": "Skt 1 (業品第38頌)",
+   "quote": "pratimokṣadamatyāgaḥ¹ śikṣānikṣepaṇāc cyuteḥ / ... 1. A, Dt prātimokṣa°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 222,
+   "pradhan_line": 17,
+   "cited_ref": "業品第38頌 Skt apparatus, A = Pradhan 1967",
+   "old": "prātimokṣadamatyāgaḥ",
+   "new": "pratimokṣadamatyāgaḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "suggests",
+   "comment": "Book's kārikā reads pratimokṣa- (short a) against Pradhan/Dt prātimokṣa-; possibly metrical or a misprint in the book."
+  },
+  {
+   "jp_page": 36,
+   "printed_page": "63",
+   "note": "Skt 1 (業品第43頌)",
+   "quote": "nṛṇām asaṃvaro hitvā ṣaṇḍhapaṇḍadvidhākṛtīn¹ / ... 1. A, Dt śaṇḍha°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 226,
+   "pradhan_line": 4,
+   "cited_ref": "業品第43頌 Skt apparatus, A = Pradhan 1967",
+   "old": "ṣaṇḍhapaṇḍadvidhākṛtīn",
+   "new": "ṣaṇḍhapaṇḍadvidhākṛtīn",
+   "already": true,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads ṣaṇḍha- and reports A (Pradhan) as śaṇḍha-. Our transcription already reads ṣaṇḍha (Pradhan has a footnote 1 at this word)."
+  },
+  {
+   "jp_page": 37,
+   "printed_page": "65",
+   "note": "Skt 3 (業品第45頌)",
+   "quote": "puṇyāpuṇyam aniñjyaṃ³ ca sukhavedyādi ca trayam // ... 3. A, Dt aniñjaṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 227,
+   "pradhan_line": 10,
+   "cited_ref": "業品第45頌 Skt apparatus, A = Pradhan 1967",
+   "old": "puṇyāpuṇyamaniñjaṃ ca",
+   "new": "puṇyāpuṇyamaniñjyaṃ ca",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads aniñjya against Pradhan/Dt aniñja. Notes 1 (Dt °kṣematarat) and 2 (Dt karmaṃ) concern Dt only."
+  },
+  {
+   "jp_page": 38,
+   "printed_page": "66",
+   "note": "Skt 1 (業品第46頌)",
+   "quote": "kāmadhātau śubhaṃ karma puṇyam āniñjyam¹ ūrdhvajam / ... 1. A, Dt āneñjam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 227,
+   "pradhan_line": 13,
+   "cited_ref": "業品第46頌 Skt apparatus, A = Pradhan 1967",
+   "old": "puṇyamāneñjamūrdhvajam",
+   "new": "puṇyamāniñjyamūrdhvajam",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads āniñjyam against Pradhan/Dt āneñjam (Pradhan's bhāṣya elsewhere has āniñja)."
+  },
+  {
+   "jp_page": 41,
+   "printed_page": "72",
+   "note": "Skt 1 (業品第52頌)",
+   "quote": "nānyavedyakṛd apy āryaḥ kāmāgre¹ vāsthiro 'pi na // ... 1. A, Dt kāme 'gre",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 231,
+   "pradhan_line": 5,
+   "cited_ref": "業品第52頌 Skt apparatus, A = Pradhan 1967",
+   "old": "kāme'gre vā'sthiro'pi na",
+   "new": "kāmāgre vā'sthiro'pi na",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads kāmāgre (compound) against Pradhan/Dt kāme 'gre. Pradhan has a footnote 4 here."
+  },
+  {
+   "jp_page": 42,
+   "printed_page": "74",
+   "note": "Skt 1 (業品第54頌)",
+   "quote": "tīvrakleśaprasādena mātṛghnena¹ ca yat kṛtam / ... 1. A, Dt sātatyena",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 231,
+   "pradhan_line": 21,
+   "cited_ref": "業品第54頌 Skt apparatus, A = Pradhan 1967",
+   "old": "tīvrakleśaprasādena sātatyena ca",
+   "new": "tīvrakleśaprasādena mātṛghnena ca",
+   "already": false,
+   "evidence": [
+    "other: kārikā edition collated from Pradhan (A), Gokhale (B), Wogihara AKVy (C), La Vallée Poussin fragment (D), Jaini Abhidharmadīpa (E)"
+   ],
+   "stance": "suggests",
+   "comment": "Book's kārikā prints mātṛghnena against Pradhan/Dt sātatyena (Pradhan has fn 11 here). Tib rgyun chags su and the book's own 大意 ('恒に為されている業') support sātatyena, so this looks doubtful; recorded as printed."
+  }
+ ]
+}

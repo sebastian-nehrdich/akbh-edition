@@ -1,0 +1,17 @@
+{"tag": "ch6_sakurabe_odani", "pages": [260, 266], "pages_read": [259, 260, 261, 262, 263, 264, 265, 266], "notes_seen": 13,
+ "items": [
+  {"jp_page": 263, "printed_page": "243", "note": "1",
+   "quote": "abhiyuktāvhāhi-mārgatvāt は平川索引（III）では abhiyukta-vāhi-mārgatvāt と訂正されているが、訂正しない方がよい。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 359, "pradhan_line": 1, "cited_ref": "AKBh 359, 1-2 (section AKBh 358ff.)",
+   "old": "na cirāt parinirvātyabhiyuktavāhimārgatvāt", "new": "na cirāt parinirvātyabhiyuktāvāhimārgatvāt", "already": false,
+   "evidence": ["Hirakawa index", "other: defends Pradhan's printed form"],
+   "stance": "doubts",
+   "comment": "The book rejects Hirakawa index's correction to abhiyukta-vāhi-mārgatvāt (which is what our transcription has) and keeps the reading it cites as 'abhiyuktāvhāhi-mārgatvāt' (as printed in the book, probably for abhiyuktāvāhi-, i.e. Pradhan's printed form). The note marker is on a page before my range, so it is not certain which of the two occurrences on p.359 (line 1-2 or line 3-4, Pradhan fn. 4 'Ms. °bhiyuktavāhi') is meant; I attached it to the first. The new value is a guess at the book's intended form; verify against Pradhan's print."},
+  {"jp_page": 263, "printed_page": "243", "note": "2",
+   "quote": "-nirvāṇād, 西蔵訳、真諦、AKVy は般涅槃 parinirvāṇād. 玄奘は涅槃。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 359, "pradhan_line": 5, "cited_ref": "",
+   "old": "saṃskṛtāsaṃskṛtālambanamārganirvāṇādityapare", "new": "saṃskṛtāsaṃskṛtālambanamārgaparinirvāṇādityapare", "already": false,
+   "evidence": ["Tib", "Paramārtha", "Yaśomitra"],
+   "stance": "suggests",
+   "comment": "The book reports that Tib, Paramārtha and the Vyākhyā have parinirvāṇād, against Xuanzang's 涅槃 (which matches Pradhan). It does not say 訂正 explicitly. The translation of the Vyākhyā lemma (p.260) has 般涅槃する."}
+ ]}

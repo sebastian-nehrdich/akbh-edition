@@ -1,0 +1,315 @@
+[
+ {
+  "n": 115,
+  "id": "h031-0148",
+  "verdict": "fix_ref",
+  "ejima_text": "evam atrāpi syāt//",
+  "pdf_page": 73,
+  "printed_page": "49",
+  "notes": [
+   {
+    "n": "2",
+    "text": "(2)Ms:yadi hi vijñānaṃ vijātītīṣyate/ na ca tatra kartṛkriyābhedaḥ/ evam=atrāpi syāt·/. T(P 52b2-3;D 48b3-4):ji ltar(yathā) rnam par śes pas śes so shes bya bar ḥdod la/ de la byed pa po daṅ bya baḥi bye brag kyaṅ med pa de bshin du ḥdi la yaṅ ruṅ bar ḥgyur ro/; Z(171a12-13):如(yathā)汝許識能識, 於中不立作者及事差別, 眼能見色亦尔.; X(11a22-23):如(yathā)共許識能了別, 然無了者了用不同, 見亦応尔. YM(82.13), SM(145b2) and PV(101b5) read “yadi ...”."
+   }
+  ],
+  "ref": "p. 49, n. 2; p. 63 (Corrigenda: PR 31.5 evam atrāpi/ → evam atrāpi syāt//, 49.2)",
+  "ms": "agrees",
+  "comment": "Pradhan's print ends at evam atrāpi; Ejima adds syāt with the Ms. Note 2 spans the whole sentence (quoting Ms ... syāt·); the explicit correction is in the Corrigenda."
+ },
+ {
+  "n": 116,
+  "id": "p031-033-02",
+  "verdict": "fix_ref",
+  "ejima_text": "katham idānīṃ nirantaraprāptyā prāptaviṣayaṃ trayam ucyate/",
+  "pdf_page": 75,
+  "printed_page": "51",
+  "notes": [
+   {
+    "n": "9",
+    "text": "(9)Ms:niruttara-. T:ḥdab chags pa(r);Z(171b26,27) and X(11c12,13):無間.;cf. YM(84.32,33)."
+   }
+  ],
+  "ref": "p. 51, n. 9; p. 63 (Corrigenda: PR 32.16 niruttaraprāptyā → nirantaraprāptyā, 51.9)",
+  "ms": "differs",
+  "comment": "Quote correct; cited page 75 is the PDF page, printed page is 51."
+ },
+ {
+  "n": 117,
+  "id": "p031-033-03",
+  "verdict": "fix_ref",
+  "ejima_text": "tad evaiṣāṃ nirantaratvaṃ yan madhye nāsti kiṃcit/",
+  "pdf_page": 75,
+  "printed_page": "51",
+  "notes": [
+   {
+    "n": "9",
+    "text": "(9)Ms:niruttara-. T:ḥdab chags pa(r);Z(171b26,27) and X(11c12,13):無間.;cf. YM(84.32,33)."
+   }
+  ],
+  "ref": "p. 51, n. 9; p. 63 (Corrigenda: PR 32.17 niruttaratvaṃ → nirantaratvaṃ, 51.10)",
+  "ms": "differs",
+  "comment": "Same note 9 marked a second time at line 10. Cited page 75 is the PDF page."
+ },
+ {
+  "n": 118,
+  "id": "h033-0155",
+  "verdict": "not_ejima",
+  "ejima_text": "kadācit spṛṣṭahetukaṃ spṛṣṭaṃ yadā cayavatāṃ cayaḥ/",
+  "pdf_page": 75,
+  "printed_page": "51",
+  "notes": [],
+  "ref": "",
+  "ms": "agrees",
+  "comment": "Misplaced credit: at this clause (the third 'yadā', cayavatāṃ cayaḥ) Ejima prints yadā like Pradhan. His yathā (n. 11) belongs to the fourth clause 'yathā vātāyanarajaḥ', i.e. entry h033-0157."
+ },
+ {
+  "n": 119,
+  "id": "h033-0157",
+  "verdict": "fix_ref",
+  "ejima_text": "kadācid aspṛṣṭahetukam aspṛṣṭaṃ yathā vātāyanarajaḥ/” iti//",
+  "pdf_page": 75,
+  "printed_page": "51",
+  "notes": [
+   {
+    "n": "11",
+    "text": "(11)Ms:yathā, PR:yadā. T:dper na; Z(171c5):如. T and Z has “gaṅ gi tshe=kadā” or “若=kadā” in the three previous cases, but X(11c18-22) and the MV(see the next note) has “謂=kadā” in all the cases."
+   }
+  ],
+  "ref": "p. 51, n. 11",
+  "ms": "agrees",
+  "comment": "This is where Ejima's yathā actually stands (Ms: yathā). Note marker (11 ) brackets 'yathā'; the note's 'gaṅ gi tshe=kadā' / '若=kadā' is printed so (presumably for yadā). He also reads vātāyana- for PR vātāyatana- (Corrigenda p. 63, PR 33.1, flagged PR)."
+ },
+ {
+  "n": 120,
+  "id": "p031-033-04",
+  "verdict": "fix_ref",
+  "ejima_text": "yāvanto hīndriyaparamāṇavas tāvanto viṣayaparamāṇavaḥ",
+  "pdf_page": 76,
+  "printed_page": "52",
+  "notes": [
+   {
+    "n": "7",
+    "text": "(7)PR puts here “hi” without any support by Ms."
+   }
+  ],
+  "ref": "p. 52, n. 7; p. 63 (Corrigenda: PR 33.11 tāvanto hi → tāvanto, 52.4 [sic, text is line 14])",
+  "ms": "agrees",
+  "comment": "'p. 87' is the PDF page of the Corrigenda (printed p. 63); the footnote is p. 52, n. 7."
+ },
+ {
+  "n": 121,
+  "id": "h033-0159",
+  "verdict": "fix_ref",
+  "ejima_text": "evaṃ śrotreṇa maśakameghādiśabdaśravaṇe 'pi yojyam/",
+  "pdf_page": 76,
+  "printed_page": "52",
+  "notes": [
+   {
+    "n": "10",
+    "text": "(10)Ms and PR:...-śabdaśravaṇe ghoṣaṃ. T: ...sgra thos pa la(P:—) yaṅ sbyar bar byaḥo/; Z(171c19- 20):即於聞時,耳亦如此,或聞蚊声,或聞雷声.; X(12a9-10):如是,耳根聴蚊雷 等所発種種小大音声,隨其所 応,小·大·等量."
+   }
+  ],
+  "ref": "p. 52, n. 10; p. 63 (Corrigenda: PR 33.14 -śravaṇe ghoṣam/ → -śravaṇe 'pi yojyam/, 52.20)",
+  "ms": "differs",
+  "comment": "Conjecture against Ms and PR (ghoṣaṃ) from T. 'p. 87' was the PDF page of the Corrigenda."
+ },
+ {
+  "n": 122,
+  "id": "h033-0160",
+  "verdict": "not_ejima",
+  "ejima_text": "manas tv amūrtivad eveti",
+  "pdf_page": 76,
+  "printed_page": "52",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "Pradhan's print (checked on the 1967 scan, p. 33 l. 14) reads मनस्त्वमूर्त्तिवदेवेति = amūrttivad; 'amūrttitvad' is an error of our transcription. Ejima differs only by gemination; no note, not in Corrigenda."
+ },
+ {
+  "n": 123,
+  "id": "p031-033-06",
+  "verdict": "not_ejima",
+  "ejima_text": "acchacarmāva[26a]cchāditās tu na vikīryante/",
+  "pdf_page": 77,
+  "printed_page": "53",
+  "notes": [
+   {
+    "n": "2",
+    "text": "(2)Ms:sic. It is noticed that there were two types of this compound, i.e. (a)“acchacarmāvacchāditās” and (b)“acchavarṇāvacchāditās”. The type (a)— X(12a13):清徹膜(Taisho:映?)覆(令無分散); SB(Taisho 29,374a5-6):清徹膜覆(令無分散);『阿毘曇毘婆沙論』(the another older version of MV『婆沙』) 8(Taisho 28,52a10):薄膜覆故(而不散壞). The type (b)— Z(171c23):青(sic, for 清?)色所覆是故(不散); T:kha dog daṅ bas bkab pas na; SM(165b5) and PV(109a4):kha dog daṅ bas bkag pas; MV『婆沙』13(Taisho 27,63a17):浄色覆持故(吹不散)."
+   }
+  ],
+  "ref": "p. 53, n. 2",
+  "ms": "agrees",
+  "comment": "Pradhan's print (1967 scan p. 33 l. 16) already reads अच्छचर्माव-[26a...]च्छादितास्तु = acchacarmāvacchāditās; our 'acchacarmavicchāditās' is a transcription error. Ejima = Ms = Pradhan. If kept as our own correction of the transcription, cite page 53 n. 2 only as support, not as Ejima's emendation."
+ },
+ {
+  "n": 124,
+  "id": "h033-0163",
+  "verdict": "fix_ref",
+  "ejima_text": "ghrāṇendriyaparamāṇavo ghaṭābhyantare śalākāvat/",
+  "pdf_page": 77,
+  "printed_page": "53",
+  "notes": [
+   {
+    "n": "4",
+    "text": "(4)Ms:ghaṭābhyantareṇa śalākāvat·. “śalākāvat” left out in T(P 54b5;D 50a7) and Z(171c26)."
+   }
+  ],
+  "ref": "p. 53, n. 4",
+  "ms": "differs",
+  "comment": "Quote correct; page 77 is the PDF page. Not listed in the Corrigenda."
+ },
+ {
+  "n": 125,
+  "id": "h034-0164",
+  "verdict": "fix_ref",
+  "ejima_text": "yata ete cakṣurādaya āśrayā eṣām",
+  "pdf_page": 79,
+  "printed_page": "55",
+  "notes": [
+   {
+    "n": "1",
+    "text": "(1)Ms:ya ete ... eṣāṃ/. Z(172a26-27):由眼等是彼依故(約根説識.)(=yata (“ete” omitted ?) ... eṣām); X(12b27-28):彼謂(前説)眼等名依,根是依故,(随根説識.)(=yata ete ... eṣām); T:gaṅ gi phyir de dag gi rten ni mig la sogs pa yin na/(=yata ... eṣām)."
+   }
+  ],
+  "ref": "p. 55, n. 1; p. 63 (Corrigenda: PR 34.21 ya ete → yata ete, 55.1)",
+  "ms": "differs",
+  "comment": "Page 79 is the PDF page."
+ },
+ {
+  "n": 126,
+  "id": "p034-036-01",
+  "verdict": "fix_ref",
+  "ejima_text": "ato 'sādhāraṇatvāc ca vijñānaṃ tair nirucyate//45//",
+  "pdf_page": 79,
+  "printed_page": "55",
+  "notes": [
+   {
+    "n": "2",
+    "text": "(2)Ms:ato sādhāraṇatvād=[dh]i jñānaṃ. Read in accordance with G, cf. YM(87.18)."
+   }
+  ],
+  "ref": "p. 55, n. 2",
+  "ms": "differs",
+  "comment": "Quote correct; page 79 is the PDF page. Not in the Corrigenda."
+ },
+ {
+  "n": 127,
+  "id": "p034-036-02",
+  "verdict": "fix_ref",
+  "ejima_text": "vijñānaṃ tair eva nirdiśyate na rūpādibhiḥ/",
+  "pdf_page": 79,
+  "printed_page": "55",
+  "notes": [
+   {
+    "n": "3",
+    "text": "(3)Ms and PR:tenaiva. T:de dag kho nas(P:na); YM(87.21):taireva. “tair” coheres with the verse."
+   }
+  ],
+  "ref": "p. 55, n. 3; p. 63 (Corrigenda: PR 34.25 tenaiva → tair eva, 55.6)",
+  "ms": "differs",
+  "comment": "Page 79 is the PDF page."
+ },
+ {
+  "n": 128,
+  "id": "h035-0168",
+  "verdict": "fix_ref",
+  "ejima_text": "prathamadhyānabhūmīni rūpāṇi paśyataḥ trīṇy api tadbhūmikāni/",
+  "pdf_page": 79,
+  "printed_page": "55",
+  "notes": [
+   {
+    "n": "7",
+    "text": "(7)Ms:prathamadhyānabhūmīni paśyato rūpāṇy=api tat·bhūmi-kāni/. T:bsam gtan daṅ poḥi sa pa dag la lta nani gzugs rnams kyaṅ deḥi sa pa yin no/(the same with Ms). Z(172b 7):若見初定色,則三種属初定.(surely literal); X(12c6-7):見初定色,(身属欲界),三属初定.(explanaory). We now read as Z."
+   }
+  ],
+  "ref": "p. 55, n. 7; p. 63 (Corrigenda, H: PR 35.5 paśyataḥ rūpāṇi trīṇy api → rūpāṇi paśyataḥ trīṇy api (H:paśyati rūpāṇy api), 55.13)",
+  "ms": "differs",
+  "comment": "Ejima transposes to 'rūpāṇi paśyataḥ' and keeps 'trīṇy api' (following Z). Page 79 is the PDF page."
+ },
+ {
+  "n": 129,
+  "id": "p034-036-04",
+  "verdict": "fix_ref",
+  "ejima_text": "evaṃ tṛtīyādidhyānacakṣuṣā yojyam//",
+  "pdf_page": 80,
+  "printed_page": "56",
+  "notes": [
+   {
+    "n": "2",
+    "text": "(2)Ms:tṛtīyadhyānacakṣuṣā. T:bsam gtan gsum pa la sogs paḥi mig gis; Z(172b17):由三定等眼. Cf. YM(88.4-5)."
+   }
+  ],
+  "ref": "p. 56, n. 2; p. 63 (Corrigenda, H: PR 35.14 tṛtīyadhyāna- → tṛtīyādidhyāna-, 56.4)",
+  "ms": "differs",
+  "comment": "Has a footnote, not only text. Corrigenda marks it 'H' (Hirakawa's correction adopted)."
+ },
+ {
+  "n": 130,
+  "id": "h036-0171",
+  "verdict": "fix_ref",
+  "ejima_text": "ghrāṇajihvākāyadhātūnāṃ kāyasvaviṣayavijñānāni svabhūmikāny eva/",
+  "pdf_page": 80,
+  "printed_page": "56",
+  "notes": [
+   {
+    "n": "7",
+    "text": "(7)Ms:kāyaviṣayavijñānāni. T:lus daṅ raṅ gi yul daṅ rnam par śes pa rnams; Z(172c3):身自塵及識; X(13a3):(鼻舌身三総皆自地. a simplified translation)."
+   }
+  ],
+  "ref": "p. 56, n. 7; p. 63 (Corrigenda: PR 36.9 kāyaviṣyavijñānāni → kāyasvaviṣayavijñānāni, 56.29)",
+  "ms": "differs",
+  "comment": "Page 80 is the PDF page."
+ },
+ {
+  "n": 131,
+  "id": "p034-036-05",
+  "verdict": "not_ejima",
+  "ejima_text": "ity utsargaviśeṣeṇa kṛtvā punar viśeṣaṇārtham apavāda ārabhyate/",
+  "pdf_page": 81,
+  "printed_page": "57",
+  "notes": [
+   {
+    "n": "1",
+    "text": "(1)As for “utsarga” and “apavāda”, cf. TGS, DSG q.v."
+   }
+  ],
+  "ref": "p. 57, n. 1",
+  "ms": "unknown",
+  "comment": "'ity' ends p. 56, 'utsargaviśeṣeṇa ...' begins p. 57: Ejima's text = Pradhan (ity utsargaviśeṣeṇa); the 'reading' only lacks ity because of the page break. Note 1 is a cf. note with no Ms report; our own Ms check (utsarga[m] aviśeṣeṇa) is not Ejima's."
+ },
+ {
+  "n": 132,
+  "id": "h036-0173",
+  "verdict": "fix_ref",
+  "ejima_text": "vistareṇa samāpattini[28b]rdeśe kośasthāna etad ākhyāyiṣyate//",
+  "pdf_page": 81,
+  "printed_page": "57",
+  "notes": [
+   {
+    "n": "3",
+    "text": "(3)Ms:koṣa-."
+   }
+  ],
+  "ref": "p. 57, n. 3; p. 63 (Corrigenda: PR 36.18 koṣathāna → kośasthāna, 56.10 [sic, for 57.10])",
+  "ms": "differs",
+  "comment": "Corrigenda gives Pradhan's print as 'koṣathāna'; our transcription has koṣasthāna. Spelling-level correction, but Ejima lists it as a correction."
+ },
+ {
+  "n": 133,
+  "id": "h037-0175",
+  "verdict": "not_ejima",
+  "ejima_text": "abhidharmakośabhāṣye dhātunirdeśo nāma prathamaṃ kośasthānaṃ samāptam iti//",
+  "pdf_page": 82,
+  "printed_page": "58",
+  "notes": [
+   {
+    "n": "10",
+    "text": "(10)Then follow a maṅgala symbol and the colophon by the scribe himself: ye dharmmā hetuprabhavā hetus=teṣān=tathāgato hy=avadat=(/) teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ// likhā[p]itam=idaṃ śrīlāmāvākeneti(//)"
+   }
+  ],
+  "ref": "p. 58, n. 10",
+  "ms": "agrees",
+  "comment": "Layout: Ejima moves the scribe's colophon (ye dharmā ... śrīlāmāvākeneti) from the text to note 10; not a textual emendation. Remove the credit (or cite n. 10 as presentation only)."
+ }
+]

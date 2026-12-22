@@ -1,0 +1,122 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  239,
+  252
+ ],
+ "pages_read": [
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252
+ ],
+ "notes_seen": 25,
+ "items": [
+  {
+   "jp_page": 241,
+   "printed_page": "470",
+   "note": "1",
+   "quote": "ardhārdhavṛddhir ūrdhvaṃ tu parīttābhebhya āśrayaḥ / dviguṇadviguṇo¹ hitvā 'nabhrakebhyas triyojanam // ... 1 D, E dviguṇadviguṇā, q. v., G p 344",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 172,
+   "pradhan_line": 13,
+   "cited_ref": "〔D〕p.172 (kārikā III.77)",
+   "old": "dviguṇadviguṇā hitvā",
+   "new": "dviguṇadviguṇo hitvā",
+   "already": false,
+   "evidence": [
+    "other: kārikā MSS/editions collated (B = Gokhale MS kārikā text)"
+   ],
+   "stance": "emends",
+   "comment": "Book's kārikā text reads masc. dviguṇadviguṇo (agreeing with āśrayaḥ); records Pradhan (D) and Shastri (E) as dviguṇadviguṇā. Pradhan has his own footnote 5 here."
+  },
+  {
+   "jp_page": 248,
+   "printed_page": "484",
+   "note": "2",
+   "quote": "arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ² pare // ... 2 D dviṃśatiguṇa°; B, C °vṛddhāyuṣaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 175,
+   "pradhan_line": 17,
+   "cited_ref": "〔D〕p.175 (kārikā III.84)",
+   "old": "arbudā dviṃśatiguṇaprativṛddhyāyuṣaḥ",
+   "new": "arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ",
+   "already": false,
+   "evidence": [
+    "misprint",
+    "other: all other editions collated"
+   ],
+   "stance": "emends",
+   "comment": "Only Pradhan (D) has dviṃśati°, evidently a misprint for viṃśati° (the bhāṣya explains with viṃśati). B, C read °vṛddhāyuṣaḥ, but the book keeps °vṛddhyāyuṣaḥ as Pradhan."
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "488",
+   "note": "1",
+   "quote": "lohāpśaśāvigochidrarajolikṣātadudbhavāḥ¹ / ... 1 B lohāpchaśāvi°; C °gocchidrarajolikṣā tadudbhavāḥ; D, E °gocchidrarajolikṣās tadudbhavāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "pradhan_line": 16,
+   "cited_ref": "〔D〕p.176 (kārikā III.86)",
+   "old": "lohāpśaśāvigocchidrarajolikṣāstadudbhavāḥ",
+   "new": "lohāpśaśāvigochidrarajolikṣātadudbhavāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā MSS/editions collated (B = Gokhale MS kārikā text)"
+   ],
+   "stance": "emends",
+   "comment": "Two differences from Pradhan (D) and Shastri (E): gochidra (single ch) for gocchidra, and likṣā-tadudbhavāḥ as compound (no visarga/s) for likṣās tadudbhavāḥ. Pradhan's footnote 12 records G. likṣātad°. The bhāṣya repetition 'likṣāstadudbhavā yūketyarthaḥ' is not addressed."
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "490",
+   "note": "1",
+   "quote": "dhanuḥ pañca śatāny¹ eṣāṃ krośo'raṇyaṃ² ca tan matam // 1 C, D, E pañcaśatāny 2 D raṇyaṃ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 177,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.176—177 (kārikā III.87)",
+   "old": "pañcaśatānyeṣāṃ",
+   "new": "pañca śatānyeṣāṃ",
+   "already": false,
+   "evidence": [
+    "other: editions collated (A, B)"
+   ],
+   "stance": "emends",
+   "comment": "Book divides pañca śatāny (500 [bows]) against C, D, E pañcaśatāny; the bhāṣya glosses dhanuṣāṃ pañca śatāni. Orthographic/word division only."
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "490",
+   "note": "2",
+   "quote": "dhanuḥ pañca śatāny¹ eṣāṃ krośo'raṇyaṃ² ca tan matam // ... 2 D raṇyaṃ",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 177,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.176—177 (kārikā III.87)",
+   "old": "krośo raṇyaṃ ca tanmatam",
+   "new": "krośo'raṇyaṃ ca tanmatam",
+   "already": false,
+   "evidence": [
+    "other: all other editions collated"
+   ],
+   "stance": "emends",
+   "comment": "Only Pradhan (D) reads raṇyaṃ; book reads krośo 'raṇyaṃ (avagraha, araṇya). Pradhan's bhāṣya 'grāmādi raṇyamiṣṭam' (same line 5) has the same problem but is not addressed by this kārikā study."
+  }
+ ]
+}

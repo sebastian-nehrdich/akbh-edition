@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [267, 273], "pages_read": [266, 267, 268, 269, 270, 271, 272, 273], "notes_seen": 20,
+ "items": [
+  {"jp_page": 270, "printed_page": "250", "note": "2",
+   "quote": "(2) sapta kṛtvaḥparamatvam は saptakṛtvaḥparamatvam に訂正。",
+   "target": "AKBh", "kind": "word-division",
+   "pradhan_page": 360, "pradhan_line": 5, "cited_ref": "AKBh, 359, 23 (section start)",
+   "old": "saptakṛtvaḥparamatvaṃ srotaāpannasyeti", "new": "saptakṛtvaḥparamatvaṃ srotaāpannasyeti", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note mark (2) is in the Bhāṣya translation on PDF p.268 (頂流の[生は]七たびを最高とする[と言う]). Pradhan prints sapta-/kṛtvaḥparamatvaṃ across lines 5-6, the book treats it as separated 'sapta kṛtvaḥ...'; our transcription already joins it. The identical note (6) on p.270 concerns the Vyākhyā and is not recorded."}
+ ]}

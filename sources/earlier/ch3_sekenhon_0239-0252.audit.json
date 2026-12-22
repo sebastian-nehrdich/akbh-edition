@@ -1,0 +1,355 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  239,
+  252
+ ],
+ "pages_read": [
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252
+ ],
+ "notes_seen": 15,
+ "items": [
+  {
+   "jp_page": 239,
+   "printed_page": "231",
+   "note": "1",
+   "quote": "また識を先とする五蘊なる名色が、彼彼の趣に生ずべし。分別(vibhaṅga)においてかくの如く説示せるが故なり。 / 註(1) 玄奘譯にはここに「展轉相續遍一期生」といふ句が挿入されてゐる。これは眞諦譯にもなく、稱友は引用もしてゐないし、また註釋文中においてこれに關説もしてゐない。けれどもこれは玄奘が勝手に附加したものではなくて、實に安慧・滿增の註釋文中に見出すことができるのである。即ちこの場合、玄奘は確かに飜譯に際して註釋を見てゐるのである。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 140,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "pañcaskandhakaṃ kṛtsnajanmānugatam",
+   "new": "pañcaskandhakam",
+   "already": false,
+   "evidence": [
+    "Paramārtha",
+    "Yaśomitra",
+    "other: Sthiramati/Pūrṇavardhana have the phrase"
+   ],
+   "stance": "doubts",
+   "comment": "The translation (made before Pradhan 1967) has no equivalent of kṛtsnajanmānugatam; note 1 treats Xuanzang's 展轉相續遍一期生 (= this phrase) as an addition absent from Paramārtha and Yaśomitra and drawn from Sthiramati/Pūrṇavardhana. Implicitly doubts the phrase in the Sanskrit. Note 1 itself does not judge the Sanskrit (no AKBh Sanskrit was available to the authors); it says Xuanzang took the phrase from the commentaries. Target uncertain.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 239,
+   "printed_page": "231",
+   "note": "text",
+   "quote": "分別(vibhaṅga)においてかくの如く説示せるが故なり。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 140,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "vibhaṅge mahānidānaparyāye caivaṃ nirdeśāt",
+   "new": "vibhaṅge caivaṃ nirdeśāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation has no equivalent of mahānidānaparyāye; Yaśomitra's lemma (p. 242 of the book) is also just 分別においてかくの如く説示せるが故なり. No note; may reflect the book's Sanskrit basis. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 239,
+   "printed_page": "231",
+   "note": "text",
+   "quote": "婆羅門(Brāhmaṇa)と牛主(Pāśupata)と般利伐羅多迦(Parivrājaka)等が、杖(daṇḍa)と烏鹿の皮(ajina)と持髻(jaṭā)と塗灰(bhasman)と三杖(tri-daṇḍa)と剃髪(mauṇḍya)等を執取することとなり。",
+   "target": "uncertain",
+   "kind": "transposition",
+   "pradhan_page": 140,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "daṇḍājinabhasmajaṭātridaṇḍa",
+   "new": "daṇḍājinajaṭābhasmatridaṇḍa",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation lists jaṭā before bhasman, matching Yaśomitra (諸の牛主の持髻と塗灰, p. 243). May be only a translation order. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 239,
+   "printed_page": "231",
+   "note": "text",
+   "quote": "實に我なきが故に我語取と言はる。「比丘等よ、我・我所とは、無聞なる愚夫異生は假設(prajñapti)に隨逐墮在(anupatita)せりといへども、ここに我或は我所はなし、」と説かれたるが如し。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 140,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "ātmavādopādānamityucyate, prajñaptimātrakasyopādānāt",
+   "new": "ātmavādopādānamityucyate",
+   "already": false,
+   "evidence": [
+    "other: translation omits the phrase"
+   ],
+   "stance": "suggests",
+   "comment": "The translation has no equivalent of prajñaptimātrakasyopādānāt. No note. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 239,
+   "printed_page": "231",
+   "note": "text",
+   "quote": "「比丘等よ、我・我所とは、無聞なる愚夫異生は假設(prajñapti)に隨逐墮在(anupatita)せりといへども、ここに我或は我所はなし、」",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 140,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "mātmā ātmeti bhikṣavo",
+   "new": "ātmā ātmīyam iti bhikṣavo",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 我・我所とは reads ātmā ātmīyam iti for Pradhan's mātmā ātmeti. No note. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 240,
+   "printed_page": "232",
+   "note": "13 (p. 245)",
+   "quote": "「かくの如くしてこの純なる(kevala)」といふは、我・我所を離れたるなり。 / 註(13) 「我所 (ātmīya : bdag-gi)」は梵文にはないけれども、西藏譯の稱友疏にも、西藏譯及び新舊の漢譯の倶舍論にもある。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 140,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "kevalasyetyātmīyarahitasya",
+   "new": "kevalasyetyātmātmīyarahitasya",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Bhāṣya translation (from Tib) reads 我・我所を離れたる = ātmātmīyarahitasya. Note 13 is attached to Yaśomitra's lemma (p. 244: 我〔・我所〕を離れたる) and concerns the Vyākhyā, whose Sanskrit lacks ātmīya; it states that Tib and both Chinese AKBh have 我所. Our AKBh has ātmīya but not ātma, so the only implied AKBh difference is the addition of ātma-, which rests on the translation, not on the note. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 249,
+   "printed_page": "241",
+   "note": "text",
+   "quote": "然るに凡そ解脱せざる彼〔の心〕なるものは、貪によりてかくの如くに害せられたる(upahata)も、その熏習(vāsanā)を轉滅(vyāvartayati)しつつある〔心〕は解脱す。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 141,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "tāṃ punarbhāvanāṃ vyāvartayato",
+   "new": "tāṃ punarvāsanāṃ vyāvartayato",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation adopts vāsanā (熏習), cf. Pradhan fn 5 (Y. one reading vāsanāṃ) and Yaśomitra as translated on p. 253 (熏習を〔即ち〕その麁重を轉滅). Note 4 (marker after 纏せられたる) is about Xuanzang/Paramārtha and its text is outside the range. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "242",
+   "note": "text",
+   "quote": "〔また〕見等は相互に相應せざるが故に、〔無明は〕見或は餘の煩惱とすべて相應せざることとなるべく、",
+   "target": "uncertain",
+   "kind": "punctuation",
+   "pradhan_page": 142,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "dṛṣṭyā ca na saṃprayujyeta / anyena vā kleśena",
+   "new": "dṛṣṭyā ca na saṃprayujyeta anyena vā kleśena",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation construes anyena vā kleśena with na saṃprayujyeta (見或は餘の煩惱と相應せざる), so the daṇḍa after saṃprayujyeta goes.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "242",
+   "note": "text",
+   "quote": "〔また〕見等は相互に相應せざるが故に",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "paraṃparāsaṃprayogāt",
+   "new": "parasparāsaṃprayogāt",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "相互に = paraspara-; Pradhan prints paraṃparā-. Possibly only a translation choice. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "242",
+   "note": "text",
+   "quote": "無明は別法なりと許すとき、その自性は何ぞ。諦と寶と業と果とを了知せざること(asaṃprakhyāna)なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "satyavanna karmaphalānāmasaṃprakhyānam",
+   "new": "satyaratnakarmaphalānāmasaṃprakhyānam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation reads satya-ratna-karma-phala (諦と寶と業と果); Pradhan's satyavanna is a corruption of satyaratna. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 250,
+   "printed_page": "242",
+   "note": "text",
+   "quote": "もし了知に非ざること、または了知の無きことならば、無明におけるが如く全く同様に過失あり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "saṃprakhyānābhāve'pi",
+   "new": "saṃprakhyānābhāvo vā",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 了知に非ざること、または了知の無きこと implies yan na saṃprakhyānaṃ saṃprakhyānābhāvo vā (parallel to yā na vidyā / vidyāyā abhāvaḥ at 140). Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "243",
+   "note": "text",
+   "quote": "一切の愛と一切の見と一切のマャターと我執(ātma-grāha)と我所執(mama-grāha)と我慢(asmi-māna)とにおいて現貪する(abhiniveśa)一切の隨眠(anuśaya)を斷じ遍知して(parijñāya)、影なくして涅槃す、",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "sarveṣāmahaṃkāramamakārāsmimānābhiniveśānuśayānāṃ",
+   "new": "sarveṣām ātmagrāhamamagrāhāsmimānābhiniveśānuśayānāṃ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit glosses in translation"
+   ],
+   "stance": "suggests",
+   "comment": "The translation glosses 我執 (ātma-grāha) and 我所執 (mama-grāha) where Pradhan has ahaṃkāra-mamakāra. It may only be a gloss. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "243",
+   "note": "text",
+   "quote": "一切の隨眠(anuśaya)を斷じ遍知して(parijñāya)、影なくして涅槃す、",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "prahāṇāt parijñānānnicchāyo",
+   "new": "prahāya parijñāya nicchāyo",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "suggests",
+   "comment": "Gloss (parijñāya) and 斷じ遍知して imply absolutives for Pradhan's prahāṇāt parijñānāt. prahāya is inferred, not printed. 涅槃す clearly renders nirvṛta. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 251,
+   "printed_page": "243",
+   "note": "text",
+   "quote": "影なくして涅槃す、",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 142,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "nicchāyo nivṛta",
+   "new": "nicchāyo nirvṛta",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "涅槃す = nirvṛta; Pradhan prints nivṛta.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 249,
+   "printed_page": "241",
+   "note": "text",
+   "quote": "もし無明が慧ならば、慧を實物 (dravya) とする二は〔互に〕相應せざるが故に、見は彼〔の無明〕と相應せざるべし。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 141,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "na dṛṣṭistayā yujyate saṃprāyokṣyata",
+   "new": "na dṛṣṭistayā saṃprāyokṣyata",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "doubts",
+   "comment": "Translation has only one verb (相應せざるべし = na saṃprāyokṣyata); Pradhan's yujyate looks like an intrusion (the printed line reads दृष्टिरित्या युज्यते). No note. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 249,
+   "printed_page": "241",
+   "note": "text",
+   "quote": "〔即ち〕經中に「貪 (rāga) によりて染汚せられたる (upakliṣṭa) 心 (citta) は解脱せず。無明によりて染汚せられたる慧は清淨ならず、」と説かれたり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 141,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "cittaṃ nāvamucyate avidyopakliṣṭā",
+   "new": "cittaṃ na vimucyate avidyopakliṣṭā",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 解脱せず = na vimucyate, as in the repeated quotation at 141,20-21 (rāgopakliṣṭaṃ cittaṃ na vimucyate) where both Pradhan and the book have the same wording. Pradhan's nāvamucyate is probably a misprint. No note. Note: the book (1955) predates Pradhan; its bhāṣya translation is made from the Tibetan (Peking/Derge folios in the margin), so this reading reflects Tib, not a Sanskrit MS.",
+   "audit": "added"
+  }
+ ],
+ "audit_comment": "Notes on these pages: p.239 n.2 (Xuanzang reading), p.244-245 nn.1-13 (n.1 Xuanzang insertion; nn.2-12 Chinese or Vyākhyā; n.13 Vyākhyā lemma), p.248 nn.1-2 (division; Vyākhyā). Markers 2)-6) on pp.249-251 have their note texts on p.257 (outside range): none corrects the AKBh Sanskrit (n.5 mayatā vs Poussin's Vyākhyā mayanā)."
+}

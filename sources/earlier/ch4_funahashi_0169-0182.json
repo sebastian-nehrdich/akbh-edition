@@ -1,0 +1,15 @@
+{"tag": "ch4_funahashi", "pages": [169, 182], "pages_read": [169,170,171,172,173,174,175,176,177,178,179,180,181,182], "notes_seen": 17,
+ "items": [
+  {"jp_page": 178, "printed_page": "一六六", "note": "1",
+   "quote": "註(1) 梵文は upaceṣyāmi〔積むであろう〕となっているが、諸訳を参照して、upavatsyāmi と訂正して読んだ。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 213, "pradhan_line": 13, "cited_ref": "梵文二一三頁一〇行 (section start)",
+   "old": "nityamaṣṭabhyāmupaceṣyāmīti", "new": "nityamaṣṭabhyāmupavatsyāmīti", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "emends",
+   "comment": "Note marker on 近住〔律儀〕に住するであろう (PDF p.176, printed 164) in the bhāṣya on k.4.28; evidence given as 諸訳. Our transcription has aṣṭabhyām where Pradhan prints aṣṭamyām."},
+  {"jp_page": 181, "printed_page": "一六九", "note": "1",
+   "quote": "註(1) 梵文には tūryaṁ (楽器) とあるが、チベット訳には phyi ma (粉末 cūrṇa) とあり、漢訳は二本とも「散」と訳して、チベット訳を支持している。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 214, "pradhan_line": null, "cited_ref": "",
+   "old": "pañcāṅgaṃ tūryaṃ", "new": "pañcāṅgaṃ cūrṇaṃ", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "doubts",
+   "comment": "Marker on 五支よりなる楽器 (PDF p.180). Translation keeps 楽器 (tūrya); the note only reports that Tib (phye ma) and both Chinese versions (散) point to cūrṇa."}
+ ]}

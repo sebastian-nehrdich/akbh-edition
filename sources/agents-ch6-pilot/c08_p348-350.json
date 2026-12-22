@@ -1,0 +1,155 @@
+{
+  "chunk": "c08_p348-350",
+  "proposals": [
+    {
+      "page": 348,
+      "pradhan": "apāyāṃstu pāpādānantaryyāṇyapi kuryāt",
+      "proposed": "apāyāṃstu yāyād ānantaryāṇyapi kuryāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 6.16b line 2: after '...samucchinatti /' I read 'apāyāṃstu yā yā dā nanta...' (two clear yā akṣaras, then dā), i.e. yāyād ānantaryāṇy... OCR 'ayāyāṃnṛ pāyā cānantarṣī...' is consistent (p/y confusion).",
+        "tib": "D4091 220a-19: ngan song dag tu yang 'gro la mtshams med pa dag kyang byed do; D4090-2 15a-17 likewise ngan song du yang 'gro la. 'gro = yāyāt (goes to the apāyas) and also commits ānantaryas: two verbs.",
+        "xuanzang": "Rewritten (若得忍時…不造無間，不墮惡趣); no direct help for the word.",
+        "paramartha": "有入惡道義，亦得起無間業: 'may enter the bad destinies and may also commit the ānantaryas', two predicates, supports yāyāt.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's text apāyān has no verb ('pāpād' 'from evil' leaves the accusative apāyān hanging); the parallel in the next sentence 'na punar apāyān yāti' confirms the verb yā-."
+      },
+      "rationale": "Pradhan's 'pāpād' leaves 'apāyāṃs' without a governing verb and makes no sense. The MS reads yāyād, which both the Tibetan ('gro la) and Paramārtha (有入惡道義) translate, and which matches 'na punar apāyān yāti' in the next sentence: the mūrdhalābhī who falls back can go to the apāyas and even commit ānantaryas, but does not cut the roots of good."
+    },
+    {
+      "page": 348,
+      "pradhan": "śrāvakagotrādvyāvartya buddhādibhavaḥ syāt pratyekabuddha ityarthaḥ",
+      "proposed": "śrāvakagotrādvyāvartya buddhād itaraḥ syāt pratyekabuddha ityarthaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 6.17a line 1: '...śrāvakagotrād vyāvartya buddhād itaraḥ syāt pratyekabuddha ity arthaḥ'; I read buddhā-di-ta-raḥ, no 'bhavaḥ'. OCR agrees: 'buddhāditaraḥ / syāt'.",
+        "tib": "D4090-2 15b-16: sangs rgyas las gzhan par 'gyur te rang sangs rgyas zhes bya ba'i tha tshig go; D4091 and D4095 the same (sangs rgyas las gzhan). = buddhād itaraḥ syāt.",
+        "xuanzang": "在佛乘外故說為餘 ('outside the Buddha-vehicle, hence called itara').",
+        "paramartha": "成異大正覺，謂成獨覺 'becomes other than a perfect Buddha, i.e. a pratyekabuddha'.",
+        "yasomitra": "Not quoted verbatim; y28441 'pratyekabuddhaḥ kṣāntim api śrāvakagotrād vivartya syāt' agrees with the sense.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses the kārikā word 'itaraḥ' (trīṇy apītaraḥ), so 'buddhād itaraḥ' is the expected gloss. 'buddhādibhavaḥ' ('becoming a Buddha etc.') contradicts the following 'pratyekabuddha ity arthaḥ'."
+      },
+      "rationale": "The sentence explains kārikā 'trīṇy apītaraḥ': the itara is one 'other than a Buddha', i.e. a pratyekabuddha. MS, Tibetan, Xuanzang and Paramārtha all have 'other than the Buddha'. Pradhan's 'buddhādibhavaḥ' is a misreading of the akṣaras."
+    },
+    {
+      "page": 348,
+      "pradhan": "caturthameva dhyānaṃ niśritya niñjya paṭusamādhitvātnirvedhabhāgīyānyārabhya",
+      "proposed": "caturthameva dhyānaṃ niśrityāniñjyapaṭusamādhitvān nirvedhabhāgīyānyārabhya",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.17a line 2 (right half): 'niśrityā ni ñjya paṭu samādhitvā n nirvedha...', with a long ā after niśritya (OCR 'iśrityā niṣva').",
+        "tib": "D4091 220b-21ff.: ting nge 'dzin mi g.yo ba dang gsal ba'i phyir ro 'because the samādhi is unshakeable (āniñjya) and clear (paṭu)'.",
+        "xuanzang": "第四靜慮是不傾動最極明利三摩地故: 'unshakeable' = āniñjya.",
+        "paramartha": "由明了不動三摩提故: 不動 = āniñjya.",
+        "yasomitra": "y28443 pratīka 'āniṃjyapaṭusamādhitvād iti', glossed y28444 'aṣṭāpakṣālamuktatvād āniṃjyaḥ samādhiḥ'.",
+        "pradhan_fn": "none",
+        "other": "'niñjya' is not a word. The fourth dhyāna is the āniñjya one, free of the eight apakṣālas."
+      },
+      "rationale": "The compound is āniñjya-paṭu-samādhitvāt, as Yaśomitra's pratīka, the MS and all three translations show. Pradhan's text (or our transcription of it) drops the ā and wrongly separates 'niñjya' from niśritya, which leaves a non-word. If Pradhan actually printed 'niśrityāniñjya', this is a transcription slip instead."
+    },
+    {
+      "page": 349,
+      "pradhan": "bījaviropaṇa 3 sasyābhivṛddhiphalotpattikramavat",
+      "proposed": "bījāvaropaṇasasyābhivṛddhiphalotpattikramavat",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.17a line 9: '...āryamārgaṃ / bījāvaropaṇasasyā...'; I read bī-jā-va-ro-pa-ṇa, clear long ā after j (OCR 'vījāyaropaṇa').",
+        "tib": "sa bon 'debs pa ('sowing the seed'); does not distinguish the preverb.",
+        "xuanzang": "下種 'sowing'; no help on the form.",
+        "paramartha": "下種; no help on the form.",
+        "yasomitra": "y28457 pratīka 'bījāvaropaṇetyādi', gloss 'bījāvaropaṇaṃ mokṣabhāgīyotpādanam'.",
+        "pradhan_fn": "fn 3: Y. बीजावरोपण.",
+        "other": "avaropaṇa ('planting, sowing') is the usual word in this simile."
+      },
+      "rationale": "Both the MS and Yaśomitra's pratīka have bījāvaropaṇa; Pradhan's bījaviropaṇa has no witness and was probably a misreading of the MS. The witnesses agree, so the text should read bījāvaropaṇa (and the footnote numeral belongs outside the compound)."
+    },
+    {
+      "page": 350,
+      "pradhan": "anāsravajñānārthaṃ niḥṣyandena",
+      "proposed": "anāsravatvajñāpanārthaṃ niḥṣyandena",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.17b line 9: 'anāsrava-tva-jñā-pa-nārthaṃ niṣyandena viśeṣaṇaṃ'. The pa of jñāpana is clear (OCR 'anāsravajñāpanārtha'); there is also a small akṣara between va and jñā, which I read as tva (less certain, the OCR skips it).",
+        "tib": "D4091 221a-32: zag pa med pa nyid du bstan pa'i phyir 'in order to show that it is anāsrava-ness'; D4090-2 16a-30: zag pa med pa nyid yin par shes par bya ba'i phyir 'in order to make known that it is anāsrava'. Both = -tva + jñāpana-/bstan pa (causative), not jñāna.",
+        "xuanzang": "為顯此忍是無漏故，舉後等流以為標別 'to show that this kṣānti is anāsrava'.",
+        "paramartha": "為顯此無流故，以等流果簡別 'to show it is anāsrava'.",
+        "yasomitra": "Not quoted. y28486-7 explains why the qualifier is needed: 'nirvedhabhāgīyair api dharmakṣamaṇam. ato niṣyandena viśeṣaṇam'.",
+        "pradhan_fn": "none",
+        "other": "The point is that the kārikā's 'dharmakṣānti' is qualified by its niṣyanda (dharmajñāna) to make known that it is pure. 'anāsravajñānārtham' ('for the sake of pure knowledge') says something else and repeats the next clause."
+      },
+      "rationale": "The qualification by the outflow (dharmajñāna) is there to show that the kṣānti is anāsrava, as the two Tibetan versions, Xuanzang and Paramārtha translate (显/bstan pa/shes par bya ba). The MS reads jñāpana. Pradhan's 'jñānārtham' is a misreading and gives the wrong sense. '-tva-' is supported by Tib. nyid and probably by the MS."
+    },
+    {
+      "page": 350,
+      "pradhan": "karmajñānārthaṃ kṣāntiḥ",
+      "proposed": "dharmajñānārthaṃ kṣāntiḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 6.17b line 9 (right half): '...viśeṣaṇaṃ dharmajñānārthaṃ kṣāntiḥ puṣpaphala...'; I read dha + rmma, not ka.",
+        "tib": "D4091 221a-33: chos shes par bya ba'i phyir bzod pa ni chos shes pa'i bzod pa ste = dharmajñānārthaṃ kṣāntiḥ.",
+        "xuanzang": "此能生法智，是法智因，得法智忍名.",
+        "paramartha": "此忍能得法智故，名法智忍.",
+        "yasomitra": "y28490 'dharmajñānārthaṃ kṣāntir dharmajñānakṣāntiḥ'.",
+        "pradhan_fn": "none",
+        "other": "The whole passage defines dharmajñānakṣānti; 'karmajñāna' is not a term here."
+      },
+      "rationale": "The analysis of dharmajñāna-kṣānti as 'kṣānti for the sake of dharmajñāna' (like a flower-tree or fruit-tree) needs dharma-, which the MS, Yaśomitra and every translation have. 'karma-' is a misprint (or possibly an OCR slip in our transcription for ध/क)."
+    },
+    {
+      "page": 350,
+      "pradhan": "na, taddharmatvāttadvirodhitvādadoṣaḥ",
+      "proposed": "na, taddharmatvāt / tadvirodhitvād adoṣaḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 6.18a line 1: 'na taddharmatvāt' then 'tadvirodhitvād adoṣaḥ'; the akṣaras between are unclear and I cannot confirm a daṇḍa (OCR 'sa taddharmatyābhudvirodhitvādadoṣaḥ').",
+        "tib": "D4090-2 16b-6/7/8: ma yin te/ de'i chos yin pa'i phyir ro// de dang 'gal ba yin pa'i phyir nyes pa med de/: an objection closed with 'phyir ro', then a separate reply.",
+        "xuanzang": "世第一法捨異生性，此義不然，彼此同名世間法故、性相違故。亦無有失 — objection and reply also separated (此義不然 … 亦無有失).",
+        "paramartha": "以世第一滅凡夫性，是義不然，同世間法故。此義無失，此彼相違故: objection and reply separate.",
+        "yasomitra": "y28513-14 'na. taddharmatvād iti' explained as objection (they too are pṛthagjana-dharmas), then y28519 'tadvirodhitvād adoṣaḥ' as the answer.",
+        "pradhan_fn": "fn 7 (Ms. tat) refers to this stretch but does not bear on the division.",
+        "other": "The structure is an objection and its rebuttal, followed by the simile śatruskandhārūḍhatadghātanavat, which illustrates the rebuttal."
+      },
+      "rationale": "Pradhan prints the objection and the answer as one run-on clause, as if 'na' negated the whole. It is two moves: an objector says 'no, because the agradharmas are themselves of that (pṛthagjana) nature', and the reply is 'no fault, because they are opposed to it', illustrated by the man riding on his enemy's shoulders. Yaśomitra and all three translations divide it this way."
+    },
+    {
+      "page": 348,
+      "pradhan": "tadbhūmikakarmakleśadūrīkaraṇāt",
+      "proposed": "tadgāmikarmakleśadūrīkaraṇāt",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 6.16b line 3 (start): after 'yāti' I read 'ta dbhū(?) mi ka karma...'. The second akṣara is a conjunct that looks more like dbhū than dgā, so the MS probably supports Pradhan's tadbhūmika. Not decisive.",
+        "tib": "D4091 220a-22 and D4090-2 15a-20: der 'gro ba'i las dang nyon mongs pa thag bsrings pa'i phyir: 'the karma and kleśa that lead there' = tadgāmi-.",
+        "xuanzang": "已遠趣彼業煩惱故 'the karma and kleśa that go there' = tadgāmi-.",
+        "paramartha": "由已遠離行惡道惑業故 'karma and kleśa that make one go to the bad destinies'.",
+        "yasomitra": "not commented here; elsewhere (y29135-8) Yaśomitra uses 'tadgāmikakarmānupacayāt … taṃ gacchatīti tadgāmi' of the apāyas.",
+        "pradhan_fn": "none",
+        "other": "Apāyas are destinies within the kāmadhātu, not a bhūmi, so 'tadbhūmika' is an odd qualifier. Saṅghabhadra (T1563) copies Xuanzang's 趣彼."
+      },
+      "rationale": "All three translations independently render 'karma and kleśa leading there' (tadgāmi-), which fits apāya-gati better than 'belonging to that plane'. Against this, my reading of the MS favours tadbhūmika, so the proposal stays uncertain. It is recorded because the translators' Sanskrit very likely read tadgāmi-."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 348, "base": "punarbudddhaḥ", "probably": "punarbuddhaḥ"},
+    {"page": 348, "base": "mū-rdhalābhī", "probably": "mūrdhalābhī"},
+    {"page": 348, "base": "punarapāyānyāti'", "probably": "punarapāyān yāti (stray pencil mark)"},
+    {"page": 348, "base": "paṭusamādhitvātnirvedhabhāgīyāny", "probably": "paṭusamādhitvān nirvedhabhāgīyāny"},
+    {"page": 349, "base": "parigrahāttu 4 kāyavākkarmāpi", "probably": "footnote numeral 4 repeated (should be 4 for parigrahāt, the earlier '4' after varṇayanti is a misplaced marker or the numbering is off)"},
+    {"page": 349, "base": "dattvaika śikṣāmapi", "probably": "dattvaikaśikṣāmapi"},
+    {"page": 349, "base": "prajñānirveda yorabhāvād", "probably": "prajñānirvedayor abhāvād"},
+    {"page": 350, "base": "dharmajñānakṣānteranantaramatraia", "probably": "dharmajñānakṣānter anantaram atraiva"},
+    {"page": 350, "base": "nānya-t", "probably": "nānyat"},
+    {"page": 350, "base": "prathamatodharmatattvajñānād", "probably": "prathamato dharmatattvajñānād"},
+    {"page": 350, "base": "anāsrava dharmajñānakṣāntir", "probably": "anāsravā dharmajñānakṣāntir (or anāsravadharmajñāna-; spacing slip)"}
+  ],
+  "notes": "MS sides 6.16a–6.18a are legible for this stretch and I checked the image at each place I proposed. Places I looked at and rejected: (1) p.348 'mṛdvadhimātrāyāṃ ca': Yaśomitra's gloss (y28427) has 'mṛdvyām adhimātrāyāṃ ca kṣāntau', but on 6.16b line 7 I read 'mṛdvādhimātrāyāṃ' with no m, so the compound stays. (2) p.349 'sarvasvalpaṃ hi': the MS (6.17a l.8) agrees with Pradhan. Tib 'thams cad pas shin tu myur ba' / Xuanzang 極速 may reflect a different wording, but nothing decisive. (3) p.350 'tadanvayād ūrdhvaṃ duḥkhālambanam': Yaśomitra's pratīka is 'tadanvayatvād' (y28542) and Tib reads 'gong ma'i sdug bsngal la sogs pa la dmigs pa' (= duḥkhādyālambanam?). But the MS (6.18a l.8) seems to agree with Pradhan (…nvayād ūrdhvaṃ duḥkhālambanam…), so I left it. Yaśomitra also has 'tathaivānugamād' against Pradhan's 'tathaivānugamanāt'. (4) p.350 'samyaktvaṃ nirvāṇamuktaṃ sūtre' (Y. nirvāṇam ity uktam): the MS has Pradhan's reading and Tib has mdo las, so it is merely different. (5) p.350 after 'dharmajñānārthaṃ kṣāntiḥ' both Tibetan versions add the result 'chos shes pa'i bzod pa' (= dharmajñānakṣāntiḥ, as in Yaś y28490), but the MS does not have it, so I did not propose an addition. (6) p.349 Y. 'parigrahaṇāt' vs 'parigrahāt': merely different. The automatic alignment is shifted by about one segment around s11895–s11899 and s11945–s11952 (kārikā vs. bhāṣya copies of D4090/D4091/D4095)."
+}

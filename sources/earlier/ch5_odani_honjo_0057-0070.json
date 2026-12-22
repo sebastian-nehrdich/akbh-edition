@@ -1,0 +1,398 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 60,
+ "items": [
+  {
+   "jp_page": 57,
+   "printed_page": "76",
+   "note": "1",
+   "quote": "sarvatrahetunā は sarvatragahetunā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 1,
+   "cited_ref": "本論 AKBh 287,19 (section d 遍行と随眠)",
+   "old": "na sarvatrahetunā heturiti",
+   "new": "na sarvatragahetunā heturiti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) in the bhāṣya translation (遍行因として因であるもの) on PDF p.56; note printed on p.57."
+  },
+  {
+   "jp_page": 57,
+   "printed_page": "76",
+   "note": "2",
+   "quote": "tṛtīyācaturthau は tṛtīyacaturthyau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 2,
+   "cited_ref": "本論 AKBh 287,19",
+   "old": "tṛtīyācaturthau yojye",
+   "new": "tṛtīyacaturthyau yojye",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker in the bhāṣya (第三句・第四句) on PDF p.56. Pradhan's print per Devanagari OCR may read tṛtīyācaturthyau; our e-text has tṛtīyācaturthau. Ms. tṛtīya (Pradhan fn.2)."
+  },
+  {
+   "jp_page": 60,
+   "printed_page": "82",
+   "note": "1",
+   "quote": "adṛṣṭabhūmikānāṃ をチベット訳、両漢訳に従って aṣṭabhūmikānāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 13,
+   "cited_ref": "本論 AKBh 288,3",
+   "old": "rūpārūpyāvacarāṇāmapyadṛṣṭabhūmikānāṃ",
+   "new": "rūpārūpyāvacarāṇāmapyaṣṭabhūmikānāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 八地 (p.57). Pradhan's print per the Devanagari OCR line already reads -apy aṣṭabhūmikānāṃ with fn.5 'D. maṣṭabhūmikānāṃ (?)'; our transcription has adṛṣṭa-."
+  },
+  {
+   "jp_page": 60,
+   "printed_page": "82",
+   "note": "2",
+   "quote": "sa evānvaya- をチベット訳、真諦訳によって sarva evānvaya- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 14,
+   "cited_ref": "本論 AKBh 288,3",
+   "old": "sa evānvayajñānapakṣyo",
+   "new": "sarva evānvayajñānapakṣyo",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "86",
+   "note": "1",
+   "quote": "〔 〕内を両漢訳によって補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 289,
+   "pradhan_line": 22,
+   "cited_ref": "本論 AKBh 289,9",
+   "old": "kuśalo'sau dharmacchandaḥ",
+   "new": "kuśalo'sau dharmacchandaḥ [nānuśayaḥ]",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "The translation adds 〔随眠ではない〕 after 善なる法欲 from both Chinese versions. The book gives no Sanskrit; [nānuśayaḥ] is only a retroversion placeholder. May be a translation supplement rather than a claim about the Sanskrit."
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "86",
+   "note": "3",
+   "quote": "文章不完全。チベット訳、両漢訳による。また文頭の ata をチベット訳により削除する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 290,
+   "pradhan_line": 3,
+   "cited_ref": "本論 AKBh 289,9",
+   "old": "rukṣānanuśayanavat / ata uktā ālambanato'nuśerate",
+   "new": "rukṣānanuśayanavat / uktā ālambanato'nuśerate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Book finds the sentence incomplete and translates after Tib and both Chinese (所縁によって随増する〔随眠〕を説き終えた); deletes initial ata after Tib."
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "86",
+   "note": "4",
+   "quote": "anuśareta は anuśeta に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 290,
+   "pradhan_line": 5,
+   "cited_ref": "本論 AKBh 289,9",
+   "old": "anuśareta iti varttate",
+   "new": "anuśeta iti varttate",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print per Devanagari OCR reads anuśerata; our e-text has anuśareta. Book reads singular anuśete (cf. following saṃprayogato'nuśete)."
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "86",
+   "note": "5",
+   "quote": "samprayuktas tasmin はチベット訳により samprayuktaḥ sa tasmin に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 290,
+   "pradhan_line": 5,
+   "cited_ref": "本論 AKBh 289,9",
+   "old": "saṃprayuktastasmin saṃprayogato'nuśete",
+   "new": "saṃprayuktaḥ sa tasmin saṃprayogato'nuśete",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "86",
+   "note": "6",
+   "quote": "MS. により、na を削除する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 290,
+   "pradhan_line": 7,
+   "cited_ref": "本論 AKBh 289,9",
+   "old": "nālambanataḥ na syurvisabhāgabhūmisarvatragā",
+   "new": "nālambanataḥ syurvisabhāgabhūmisarvatragā",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "The answer 'ある' (there are such anuśayas). Pradhan's print reads 'nālambanataḥ, na syād visabhāga-' (our e-text: syur); Pradhan fn.4 notes the Ms. seems to drop na."
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "88",
+   "note": "1",
+   "quote": "両漢訳による。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 290,
+   "pradhan_line": 11,
+   "cited_ref": "本論 AKBh 290,9",
+   "old": "kliṣṭānāṃ dharmāṇāṃ duḥkhavipākaḥ",
+   "new": "kliṣṭānāṃ [akuśalānāṃ] dharmāṇāṃ duḥkhavipākaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 染汚の〔不善なる〕諸法 supplied from both Chinese versions; no Sanskrit given, bracketed word is a retroversion placeholder."
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "88",
+   "note": "2",
+   "quote": "ataevoktaṃ（誤植）は ata evoktam に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 290,
+   "pradhan_line": 17,
+   "cited_ref": "本論 AKBh 290,9",
+   "old": "ataevoktaṃ bhagavatā",
+   "new": "ata evoktaṃ bhagavatā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "88",
+   "note": "6",
+   "quote": "Pradhan 本は śeṣās tv aśubhā anuśayā とするがチベット訳、両漢訳によって aśubhā を除く。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 291,
+   "pradhan_line": 2,
+   "cited_ref": "本論 AKBh 290,9",
+   "old": "śeṣāstvaśubhā anuśayāḥ kāmadhātāvakuśalāḥ",
+   "new": "śeṣāstvanuśayāḥ kāmadhātāvakuśalāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "90",
+   "note": "1",
+   "quote": "Pradhan は trīṇy akuśalamūlāni を AK の語とするが AKBh の語に訂正する。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 291,
+   "pradhan_line": 7,
+   "cited_ref": "本論 AKBh 291,3",
+   "old": "trīṇyakuśalamūlāni lobho'kuśalamūlaṃ",
+   "new": "trīṇyakuśalamūlāni lobho'kuśalamūlaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "No change of wording: Pradhan prints trīṇy akuśalamūlāni as a kārikā line; the book takes it as bhāṣya."
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "91",
+   "note": "6 (AKVy)",
+   "quote": "yady akuśalaṃ cākuśalasyâiva ca mūlam iṣṭam iti. はチベット訳と AKBh により yad dhy akuśalaṃ cākuśalasyâiva ca mūlam tad evâkuśala-mūlam iṣṭam iti. に訂正。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 291,
+   "pradhan_line": 8,
+   "cited_ref": "称友疏 AKVy 463,24",
+   "old": "yaccākuśalaṃ cākuśalasya ca mūlaṃ",
+   "new": "yaddhyakuśalaṃ cākuśalasyaiva ca mūlaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: AKVy lemma"
+   ],
+   "stance": "suggests",
+   "comment": "Correction of the AKVy lemma 'by Tib and AKBh'; implies the book reads the AKBh as yad dhy akuśalaṃ cākuśalasyaiva ca mūlaṃ tad evākuśalamūlam iṣṭam. Our e-text has yaccākuśalaṃ ... akuśalasya ca; Pradhan's print per OCR 'yadyatkuśalaṃ' with fn. on the marginal insertion. Not an explicit AKBh emendation."
+  },
+  {
+   "jp_page": 66,
+   "printed_page": "94",
+   "note": "1",
+   "quote": "trīṇy avyākṛtamūlāni は Pradhan 本では AKBh の語となっているが、AK の語である。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 291,
+   "pradhan_line": 10,
+   "cited_ref": "本論 AKBh 291,10",
+   "old": "kati na/ trīṇyavyākṛtamūlāni/ katamāni trīṇi",
+   "new": "kati na/ trīṇyavyākṛtamūlāni/ katamāni trīṇi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "No change of wording: Pradhan prints trīṇy avyākṛtamūlāni (kārikā 20c) as bhāṣya; the book takes it as kārikā."
+  },
+  {
+   "jp_page": 66,
+   "printed_page": "94",
+   "note": "2",
+   "quote": "vipākajā- は vipākajā に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 291,
+   "pradhan_line": 12,
+   "cited_ref": "本論 AKBh 291,10",
+   "old": "vipākajāapi sarvā",
+   "new": "vipākajā api sarvā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints vipākajā- with hyphen at line end; book separates vipākajā api."
+  },
+  {
+   "jp_page": 66,
+   "printed_page": "94",
+   "note": "3",
+   "quote": "māno mūlam | vividhasmṛtimūlāni は平川索引により māno mūlavaidharmyād | mūlāni に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 291,
+   "pradhan_line": 15,
+   "cited_ref": "本論 AKBh 291,10",
+   "old": "na māno/ mūlam/ vividhasmṛtimūlāni hi",
+   "new": "na māno mūlavaidharmyāt/ mūlāni hi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Lines 15-16. Translation: 〔世間一般の〕根と性質が相反するから。"
+  },
+  {
+   "jp_page": 70,
+   "printed_page": "102",
+   "note": "1",
+   "quote": "〔 〕内をチベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 292,
+   "pradhan_line": 8,
+   "cited_ref": "本論 AKBh 292,8",
+   "old": "yāni sūtre caturdaśāvyākṛtavastūni kiṃ",
+   "new": "yāni sūtre caturdaśāvyākṛtavastūni [uktāni] kiṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Marker on PDF p.66 bottom at 〔説かれているが〕, note printed on PDF p.70. No Sanskrit given; [uktāni] is a retroversion placeholder."
+  },
+  {
+   "jp_page": 70,
+   "printed_page": "102",
+   "note": "4",
+   "quote": "maranotpatti viśiṣṭā- は maranotpattiviśiṣṭā- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 292,
+   "pradhan_line": 12,
+   "cited_ref": "本論 AKBh 292,8 (AK V 22)",
+   "old": "maraṇotpatti viśiṣṭātmā'nyatādivat",
+   "new": "maraṇotpattiviśiṣṭātmā'nyatādivat",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā V 22cd; marker at ③勝 on PDF p.67. Compound maraṇotpattiviśiṣṭa-."
+  }
+ ]
+}

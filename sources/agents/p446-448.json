@@ -1,0 +1,164 @@
+{
+  "chunk": "p446-448",
+  "proposals": [
+    {
+      "page": 446,
+      "pradhan": "[kenāśrayeṇa kati dhyānā rūpyāḥ saṃmukhīkriyante /]",
+      "proposed": "kenāśrayeṇa kati dhyānārūpyāḥ saṃmukhīkriyante /",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.10b line 10 (right half): केनाश्रयेण कति ध्यानारूप्याः संमुखीक्रियन्ते — the question is written in the MS, with ध्यानारूप्याः as one word.",
+        "tib": "rten/lus gang gis bsam gtan dang gzugs med pa du zhig mngon (sum) du byed ce na: the question is translated; bsam gtan dang gzugs med pa = dhyānārūpyāḥ.",
+        "xuanzang": "此諸等至依何身起 (question present, paraphrased)",
+        "paramartha": "由何依止，有幾色定無色定可令現前 (question present, 'how many dhyānas and ārūpyas')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "dhyānārūpyāḥ is the regular dvandva throughout this section (s14745, s14757 dhyānārūpyāṇām); 'dhyānā' alone is not a form of neuter dhyāna."
+      },
+      "ms_ref": [{"side": "8.10b", "line": 10}],
+      "witnesses": {"MS": "kenāśrayeṇa kati dhyānārūpyāḥ saṃmukhīkriyante", "Tib": "bsam gtan dang gzugs med pa du zhig mngon du byed ce na", "T1558": "此諸等至依何身起", "T1559": "有幾色定無色定可令現前"},
+      "rationale": "The square brackets mark the question as supplied, but the MS has it, so it is transmitted text and the brackets should go. 'dhyānā rūpyāḥ' must be the dvandva dhyānārūpyāḥ (MS, Tib bsam gtan dang gzugs med pa, Paramārtha 色定無色定). The word split may be partly a transcription matter, but the bracketing is not."
+    },
+    {
+      "page": 446,
+      "pradhan": "svādhobhūmyāśrayā eva dhyānāśrayā eva dhyānārūpyāḥ",
+      "proposed": "svādhobhūmyāśrayā eva dhyānārūpyāḥ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.10b line 10 ends …स्वाधोभूम्याश्रया एव ध्या-, line 11 begins -नाश्रया एव ध्यानारूप्याः: the MS does have the extra words, but they repeat the end of the previous line right at the line break (dittography).",
+        "tib": "kārikā bsam gtan gzugs med rang dang ni / 'og sa'i rten can (D4091 'og ma'i lus nyid = āśrayā eva); nothing that matches a second 'dhyānāśrayā eva'.",
+        "xuanzang": "諸定依自下 … 諸等至起依自下身 (no 'based on dhyāna')",
+        "paramartha": "自下地，依止色無色 (no 'based on dhyāna')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Kārikā pāda c 'svādhobhūmyāśrayā eva' is 8 syllables, and the bhāṣya adds the subject 'dhyānārūpyāḥ'. 'dhyānāśrayā eva' ('based only on a dhyāna') is wrong in substance: the attainments arise on a Kāmadhātu basis too (adhaś ca yāvat kāmadhātau)."
+      },
+      "ms_ref": [{"side": "8.10b", "line": 10}, {"side": "8.10b", "line": 11}],
+      "witnesses": {"MS": "svādhobhūmyāśrayā eva dhyā|nāśrayā eva dhyānārūpyāḥ", "Tib": "bsam gtan gzugs med rang dang ni / 'og sa'i rten can", "T1558": "諸定依自下", "T1559": "自下地，依止色無色"},
+      "rationale": "The scribe wrote '…āśrayā eva dhyā-' at the end of line 10, then began line 11 by repeating '-nāśrayā eva dhyā-' before going on with '-nārūpyāḥ'. Pradhan prints this line-break dittography. No translation has a second 'based on dhyāna', and it contradicts the next sentence, where the attainments arise down to Kāmadhātu."
+    },
+    {
+      "page": 446,
+      "pradhan": "śeṣāṇi svasyāṃ bhūmāvadhaśceti",
+      "proposed": "evaṃ śeṣāṇi svasyāṃ bhūmāvadhaśceti",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.10b line 11 (middle): …कामधातौ । एवं शेषाणि स्वस्यां भूमाव… — एवं is clearly written.",
+        "tib": "de bzhin du lhag ma rnams kyang rang gi sa dang sa 'og mar (D4090, D4091); D4095 de bzhin du gzhan yang ngo: de bzhin du = evam.",
+        "xuanzang": "no direct rendering",
+        "paramartha": "如判有頂，所餘諸定… ('just as for Bhavāgra') = evam",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence applies the rule just given for Bhavāgra to the other attainments, which is what evam expresses."
+      },
+      "ms_ref": [{"side": "8.10b", "line": 11}],
+      "witnesses": {"MS": "evaṃ śeṣāṇi", "Tib": "de bzhin du lhag ma rnams kyang", "T1559": "如判有頂，所餘諸定"},
+      "rationale": "The MS reads evaṃ śeṣāṇi, and all Tibetan versions (de bzhin du) and Paramārtha (如判有頂) render the evam. Pradhan drops the word without a note."
+    },
+    {
+      "page": 446,
+      "pradhan": "tasmāttasya",
+      "proposed": "yasmāttasya",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.11a line 2: यस्मात्तस्य वृथाधरं — clearly ya-, not ta-.",
+        "tib": "'di ltar de la 'og dgos med (D4090): 'di ltar is the usual rendering of yasmāt introducing a reason.",
+        "xuanzang": "上地起下無所用故 (causal 故)",
+        "paramartha": "何以故？ 於此人，偈曰：非下 (a causal answer)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 3 (G. avaram) concerns adharam only",
+        "other": "The pāda answers the question 'kiṃ kāraṇam ūrdhvopapanno nādharāṃ samāpattiṃ saṃmukhīkaroti': it needs a causal 'yasmāt', not the consequential 'tasmāt'. Metre is the same either way (yasmāt tasya vṛthādharam)."
+      },
+      "ms_ref": [{"side": "8.11a", "line": 2}],
+      "witnesses": {"MS": "yasmāt tasya vṛthādharaṃ", "Tib": "'di ltar de la 'og dgos med", "T1558": "無所用故", "T1559": "何以故"},
+      "rationale": "After the question 'kiṃ kāraṇam …?', the kārikā gives the reason: 'because for him the lower is useless'. That needs yasmāt, which the MS clearly has. Pradhan's tasmāt ('therefore') does not fit the argument."
+    },
+    {
+      "page": 447,
+      "pradhan": "kuśalaṃ dhyānaṃ śubhakamanāsravaṃ ca",
+      "proposed": "kuśalaṃ dhyānaṃ śuddhakamanāsravaṃ ca",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.11a line 8: …ध्यानं शुद्धकमनास्रवं च (the ddha is partly blurred; OCR reads śuddhaka).",
+        "tib": "dge ba'i bsam gtan dag pa (pa) dang zag pa med pa: dag pa(pa) = śuddhaka.",
+        "xuanzang": "淨及無漏",
+        "paramartha": "謂清淨及無流",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'śubhaka' is not a word. The kuśala dhyānas are always classed as śuddhaka and anāsrava (cf. 'na śuddhakena' and 'śuddhakenāpi' below). The slip comes from 'śubham' in the kārikā just before."
+      },
+      "ms_ref": [{"side": "8.11a", "line": 8}],
+      "witnesses": {"MS": "śuddhakam anāsravaṃ ca", "Tib": "dag pa dang zag pa med pa", "T1558": "淨及無漏", "T1559": "清淨及無流"},
+      "rationale": "śubhaka is a non-word, influenced by śubham in the kārikā. The gloss divides kuśala dhyāna into śuddhaka and anāsrava, as the MS and all translations show. (It could be a slip of our transcription rather than Pradhan's; either way the text must read śuddhakam.)"
+    },
+    {
+      "page": 447,
+      "pradhan": "sarvānvayajñānapakṣayo na dharmajñānapakṣo",
+      "proposed": "sarvānvayajñānapakṣo na dharmajñānapakṣo",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.11a line 10 (right): सर्वान्वयज्ञानपक्षो न धर्मज्ञानपक्षो नाधोभूमिनि-",
+        "tib": "rjes su shes pa'i phyogs (dang mthun pa) thams cad … chos shes pa'i phyogs … ma yin",
+        "xuanzang": "緣類智品道，不緣法智品",
+        "paramartha": "一切類智種類是彼境界，非法智種類",
+        "yasomitra": "y35539 'darśyati sarvānvayajñānapakṣa iti'; y35542 'na dharmajñānapakṣaḥ'",
+        "pradhan_fn": "p. 447 fn 2: Y. °pakṣo",
+        "other": "This is parallel nom. sg. with 'na dharmajñānapakṣo' and 'nādhobhūminirodhaḥ'. '-pakṣayo' is not a possible form here."
+      },
+      "ms_ref": [{"side": "8.11a", "line": 10}],
+      "witnesses": {"MS": "sarvānvayajñānapakṣo", "Tib": "rjes su shes pa'i phyogs thams cad", "T1558": "類智品", "T1559": "一切類智種類", "Yaś": "sarvānvayajñānapakṣa iti"},
+      "rationale": "The anāsrava object is 'the whole anvayajñāna side, not the dharmajñāna side, not the cessation of lower levels', three parallel nominatives. The MS and Yaśomitra's pratīka both have -pakṣo/-pakṣaḥ, and Pradhan's own footnote gives Y. °pakṣo. '-pakṣayo' is ungrammatical."
+    },
+    {
+      "page": 447,
+      "pradhan": "trividhānāṃ dhyānānāṃ rūpyārūpyāṇām",
+      "proposed": "trividhānāṃ dhyānānām ārūpyāṇām",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.11a line 11 (end) and line 10-right crop: त्रिविधानां ध्यानानामारूप्याणां । अनास्रवेण…: there is no rūpyā-.",
+        "tib": "bsam gtan dang gzugs med pa rnam pa gsum po de/'di dag las = dhyāna and ārūpya",
+        "xuanzang": "味淨無漏三等至中 (no rūpya/ārūpya distinction)",
+        "paramartha": "此三種色定無色定中 (色定 = dhyāna, 無色定 = ārūpya)",
+        "yasomitra": "y35549 'dhyānārūpyāṇāṃ yo 'nāsravaḥ'",
+        "pradhan_fn": "p. 447 fn 3: Ms. rūpyāṇāṃ (i.e. Pradhan knew the MS lacks the extra member)",
+        "other": "Throughout the passage the pair is dhyāna/ārūpya (dhyānārūpyāḥ). A 'rūpya' class beside the dhyānas does not exist."
+      },
+      "ms_ref": [{"side": "8.11a", "line": 11}],
+      "witnesses": {"MS": "dhyānānām ārūpyāṇām", "Tib": "bsam gtan dang gzugs med pa rnam pa gsum po", "T1559": "三種色定無色定", "Yaś": "dhyānārūpyāṇām"},
+      "rationale": "The MS reads dhyānānām ārūpyāṇām ('of the threefold dhyānas and ārūpyas'), which the Tibetan, Paramārtha and Yaśomitra's gloss all support. Pradhan seems to have misdivided dhyānānām|ārūpyāṇām and then added 'rūpyā-' to make 'rūpyārūpyāṇām', a pair the Kośa does not use."
+    },
+    {
+      "page": 448,
+      "pradhan": "āsvādanāsaṃprayuktamapyanāgamyaṃ sāmantakaṃ cocyate dhyānāntaraṃ ca /",
+      "proposed": "āsvādanāsaṃprayuktamapyanāgamyam / sāmantakaṃ cocyate dhyānāntaraṃ ca /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.11b line 8: …युक्तमप्यनागम्यं । सामन्तकं चोच्यते ध्यानान्त- (a daṇḍa after anāgamyaṃ; the OCR reads //).",
+        "tib": "D4090: kha cig ni mi lcogs pa med pa ro myang ba dang mtshungs par ldan pa yang 'dod do // nyer bsdogs zhes kyang 'byung / bsam gtan khyad par can zhes kyang 'byung na: two separate sentences.",
+        "xuanzang": "有說：未至定亦有味相應… / 為無別義、為亦有殊",
+        "paramartha": "有餘師說，非至近分定亦與噉味相應。此中有說名近分定，有說名中間定。 (two sentences)",
+        "yasomitra": "y35608 pratīka ends 'āsvādanāsaṃprayuktam apy anāgamyam iti'",
+        "pradhan_fn": "none",
+        "other": "The opinion of the 'kecit' ends with anāgamyam. 'sāmantakaṃ cocyate dhyānāntaraṃ ca' starts a new point: scripture speaks of both sāmantaka and dhyānāntara. That is what 'kim idam ekārtham āhosvin nānārtham' asks about."
+      },
+      "ms_ref": [{"side": "8.11b", "line": 8}],
+      "witnesses": {"MS": "anāgamyaṃ | sāmantakaṃ cocyate", "Tib": "… 'dod do // nyer bsdogs zhes kyang 'byung / bsam gtan khyad par can zhes kyang 'byung na", "T1559": "…亦與噉味相應。此中有說名近分定，有說名中間定", "Yaś": "āsvādanāsaṃprayuktam apy anāgamyam iti"},
+      "rationale": "Without a stop, Pradhan's text makes 'anāgamyaṃ sāmantakaṃ' a phrase and links 'sāmantakaṃ cocyate dhyānāntaraṃ ca' to the view of the 'kecit'. The MS daṇḍa, the Tibetan and Paramārtha sentence division, and Yaśomitra's pratīka all end the view at anāgamyam. The next sentence then raises the scriptural terms sāmantaka and dhyānāntara, which the question 'ekārtham āhosvin nānārtham' is about."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 446, "base": "vṛthā'dharam //16//", "probably": "vṛthā'dharam //19// (kārikā numbering: next verse ends //20//)"},
+    {"page": 446, "base": "anāsravāśca sapta 1", "probably": "anāsravāśca sapta (stray footnote numeral; fn 2 Ms. °sravandhyānaṃ belongs to 'tṛtīyamanāsravaṃ dhyānaṃ')"},
+    {"page": 447, "base": "vītarāgatvānottaraṃ", "probably": "vītarāgatvānnottaraṃ"},
+    {"page": 448, "base": "tridhā\"", "probably": "tridhā"}
+  ],
+  "notes": "MS sides 8.10a–8.11b are clear and legible. Things I checked and did not propose: (1) s14738 'na caturthī samāpadyate': on the image (8.10b l.7) the MS may have चतुर्थीं with an anusvāra over the next akṣara (Tib bzhi pa la … mi 'jug = accusative), but caturthī with passive samāpadyate is defensible, so no proposal. (2) s14757 'tasya cābhyāsāt': Yaś glosses abhyāsāt as saṃnikṛṣṭatvāt, and Tib (nye ba) and Xuanzang (最隣近) take it as 'proximity' (= abhyāśa). Paramārtha (熟所悉) takes it as 'practice'. Yaśomitra himself spells the proximity word abhyāsa (y1262), so this is orthographic and I left it. (3) Pradhan's 'śliṣṭā' against Y. 'ākṛṣṭā' (fn 1): MS has śliṣṭā, and Paramārtha 密 supports it. No change. (4) s14794: all Tib versions (don tha dad) and Xuanzang (義亦有殊) have an explicit answer 'nānārtham' before 'sāmantakaṃ hi vairāgyamārgaḥ', but the MS does not, and the 'hi' clause can answer on its own. Possible translators' addition, so not proposed. (5) s14796: Tib D4090/D4095 'bsam gtan dang po kho na' and Yaś 'tad eva maulaṃ prathamaṃ dhyānaṃ' could point to 'prathamam' in 'dhyānam eva hi', but the MS has 'dhyānam eva hi'. Not proposed."
+}

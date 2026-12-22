@@ -1,0 +1,249 @@
+{
+ "chunk": "p404-406",
+ "proposals": [
+  {
+   "page": 405,
+   "pradhan": "ekālambanatvāditi saṃnikṛṣṭatvācca",
+   "proposed": "ekālambanatvād atisaṃnikṛṣṭatvāc ca",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 7.10b line 11: '...ekālambanatvād iti sa(ṃ)nikṛṣṭatvāc ca' as far as I can read (the akṣara before 'ti' has an i-mātrā, so the MS seems to share Pradhan's 'iti'); the corruption is then in the MS itself.",
+    "tib": "D4090-2 'ha cang nye ba'i phyir', D4091 'shin tu nye ba'i phyir' = 'because [they are] too close', i.e. ati-saṃnikṛṣṭa; no 'iti' rendered.",
+    "xuanzang": "相隣近故 (does not mark the intensive).",
+    "paramartha": "最近同時故 ('because they are closest, simultaneous'): superlative/intensive.",
+    "yasomitra": "y33028 'atisaṃnikṛṣṭatvāc ca.' (pratīka-like gloss, then explained with the eye not seeing collyrium on the eye, y33030).",
+    "pradhan_fn": "p. 405 fn. 1: 'Y. atisaṃnikṛṣṭatvāc ca'.",
+    "other": "Saṅghabhadra T1563 以俱有法極相近故 (極 = ati). 'iti' between the second and third of three coordinated reasons makes no sense; 'd ati' > 'd iti' is an easy misreading."
+   },
+   "ms_ref": [
+    {
+     "side": "7.10b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "ekālambanatvād iti saṃnikṛṣṭatvāc ca (apparently)",
+    "Tib": "ha cang nye ba'i phyir / shin tu nye ba'i phyir",
+    "T1558": "相隣近故",
+    "T1559": "最近同時故",
+    "Yaś": "atisaṃnikṛṣṭatvāc ca (y33028)"
+   },
+   "rationale": "The third reason why saṃvṛtijñāna does not take its own kalāpa as object is that its co-existent dharmas are 'too close' (like collyrium on the eye). Yaśomitra, both Tibetan versions, Paramārtha and Saṅghabhadra all have the intensive; Pradhan's 'iti' before the third reason is syntactically pointless and is a misreading of 'ati'."
+  },
+  {
+   "page": 405,
+   "pradhan": "rūpāvacaraṃ śrutamayam bhāvanāmayam",
+   "proposed": "rūpāvacaraṃ śrutamayaṃ na bhāvanāmayam",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at the images: 7.10b line 11 ends '...rūpāvacaraṃ śrutamayaṃ na' (final 'na' clear), and 7.11a line 2 (first text line of the side) begins 'bhāvanāmaya(ṃ) tasya vya(va)cchinna...'. The MS has 'na'.",
+    "tib": "D4090-2 'gzugs na spyod pa ni thos pa las byung ba yin no/ bsgom pa las byung ba ni ma yin te/'; D4091 same ('bsgoms pa las byung ba ni ma yin te').",
+    "xuanzang": "聞思所成非修所成，修所成慧地別緣故",
+    "paramartha": "若是色界智，但是聞慧非修慧。修慧緣別地為境故。",
+    "yasomitra": "y33032-33 'tasya vyavacchinnabhūmyālambanatvād iti. yasmād bhāvanāmayaṃ rūpāvacaraṃ saṃvṛtijñānaṃ vyavacchinnam eva bhūmim ālambate' – explains why the bhāvanāmaya one is excluded.",
+    "pradhan_fn": "none",
+    "other": "The following reason 'tasya vyavacchinnabhūmyālambanatvāt / anyathā hi yugapat sarvato vairāgyaṃ syāt' only makes sense as the ground for excluding bhāvanāmaya knowledge."
+   },
+   "ms_ref": [
+    {
+     "side": "7.10b",
+     "line": 11
+    },
+    {
+     "side": "7.11a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "śrutamayaṃ na | bhāvanāmayaṃ",
+    "Tib": "bsgom pa las byung ba ni ma yin te",
+    "T1558": "非修所成",
+    "T1559": "非修慧",
+    "Yaś": "yasmād bhāvanāmayaṃ ... vyavacchinnam eva bhūmim ālambate"
+   },
+   "rationale": "Without 'na' Pradhan's text says the rūpāvacara knowledge that knows all dharmas as anātman is also bhāvanāmaya, which the very next sentence (it has a delimited bhūmi as object, otherwise detachment from all would be simultaneous) refutes. The MS (across the folio change), the Tibetan, both Chinese versions and Yaśomitra's explanation all have the negation."
+  },
+  {
+   "page": 405,
+   "pradhan": "ūrdhvastu catuṣvekekavṛddhimān",
+   "proposed": "ūrdhvaṃ tu caturṣv ekaikavṛddhimān",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 7.11a line 6: 'taḥ / ūrddhaṃ(?) tu caturddhvekaikavṛddhimān //' – the akṣara before 'tu' seems to carry an anusvāra (OCR also reads 'uddhaṃ'), not a visarga/s; not fully certain.",
+    "tib": "D4090-2 'yan chad ni' (adverbial 'from there on'); D4091 'gong ma yi' (genitive, less clear).",
+    "xuanzang": "後四一一增 / 如次後後增 – adverbial 'afterwards'.",
+    "paramartha": "上，於四一一增 (上 adverbial).",
+    "yasomitra": "no pratīka of ūrdhva-; y33058 quotes only 'caturṣv'.",
+    "pradhan_fn": "p. 405 fn. 4: 'Ms. caturdhvekaika...' (concerns the next word).",
+    "other": "The bhāṣya glosses with the adverb 'ataḥ paraṃ caturṣu kṣaṇeṣu', i.e. kārikā ūrdhvam. Metre: 'dvitīye tribhir ūrdhvaṃ tu' is the 8-syllable pāda; adverbial ūrdhvam is the usual idiom (cf. Yaś y19490 'ūrdhvaṃ tu yo mārgāntaralābhaḥ')."
+   },
+   "ms_ref": [
+    {
+     "side": "7.11a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "ūrddhaṃ tu caturddhvekaikavṛddhimān (anusvāra apparently)",
+    "Tib": "yan chad ni / gong ma yi",
+    "T1558": "後四一一增",
+    "T1559": "上，於四一一增",
+    "Yaś": "not commented"
+   },
+   "rationale": "The bhāṣya's gloss 'ataḥ param' shows the kārikā word is the adverb ūrdhvam ('after that'), not a nominative ūrdhvaḥ agreeing with an unexpressed subject; the MS appears to read the anusvāra form and the translations render an adverb. ('catuṣvekeka' for caturṣv ekaika is listed separately as a transcription suspect.)"
+  },
+  {
+   "page": 406,
+   "pradhan": "kasmāddarśanamārge sabhāgajñānākārabhāvanaiva gotrāṇāmapratilabdhatvāt//",
+   "proposed": "kasmād darśanamārge sabhāgajñānākārabhāvanaiva? gotrāṇām apratilabdhatvāt//",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 7.11a line 11: '...sabhāgajñānākārabhāvanaiva | go-' (daṇḍa after bhāvanaiva), continuing 'trāṇām apratilabdhatvāt' on 7.11b line 1.",
+    "tib": "D4091 'ci'i phyir mthong ba'i lam la ... thob pa skye zhe na/ rigs rnams ma thob pa'i phyir ro' – question and answer separated.",
+    "xuanzang": "何緣見道唯同類修？先未曾得此種性故 (question + answer).",
+    "paramartha": "於見道中云何唯修同類智及行相？未通達餘性故。",
+    "yasomitra": "y33089-98: separate pratīkas 'sabhāgajñānākārabhāvanaiveti' and 'gotrāṇām apratilabdhatvād iti'.",
+    "pradhan_fn": "none",
+    "other": "Same pattern as 'kasmānna mārgānvayajñāne bhāvanāṃ gacchati?/' a few lines below, where Pradhan does mark the question."
+   },
+   "ms_ref": [
+    {
+     "side": "7.11a",
+     "line": 11
+    },
+    {
+     "side": "7.11b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "sabhāgajñānākārabhāvanaiva | gotrāṇām apratilabdhatvāt",
+    "Tib": "... zhe na/ rigs rnams ma thob pa'i phyir ro",
+    "T1558": "何緣見道唯同類修？先未曾得此種性故",
+    "T1559": "云何唯修同類智及行相？未通達餘性故",
+    "Yaś": "sabhāgajñānākārabhāvanaiveti ... gotrāṇām apratilabdhatvād iti"
+   },
+   "rationale": "Pradhan runs the question ('why only homogeneous knowledges and aspects in the darśanamārga?') and its answer ('because the gotras have not been obtained') into one sentence. The MS daṇḍa, all translations and Yaśomitra's separate pratīkas divide them."
+  },
+  {
+   "page": 406,
+   "pradhan": "ekāntena hi tadānutpattidharmakam",
+   "proposed": "ekāntena hi tad anutpattidharmakam",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 7.11b line 10: '...na kadācit / ekāntena hi [t/y]ad ā-nutpattidharmakaṃ' – the MS writes a long ā (-dānu-), i.e. it supports Pradhan's spelling; t/y of the first akṣara not certain (OCR 'yadā').",
+    "tib": "D4090-2 'gcig kho nar de ni mi skye ba'i chos can yin'; D4091 'de ni mi skye'i chos can yin' – 'de ni' = tad; nothing for 'at that time'.",
+    "xuanzang": "此世俗智是不生法，於一切時無容起故 (此 = tad).",
+    "paramartha": "偈曰：此無生為法。 (此 = tad).",
+    "yasomitra": "y33160 '... tad anutpattidharmakam iti varṇayaṃte'.",
+    "pradhan_fn": "p. 406 fn. 5: 'G. tadanutpatti...' (Gokhale's kārikā text).",
+    "other": "Metre is unaffected (8 syllables either way). The point of the kārikā is that this saṃvṛtijñāna never arises ('na kadācit ... ekāntena'), so a temporal 'tadā' is out of place."
+   },
+   "ms_ref": [
+    {
+     "side": "7.11b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "ekāntena hi tadānutpattidharmakaṃ (ā written)",
+    "Tib": "de ni mi skye ba'i chos can yin",
+    "T1558": "此世俗智是不生法",
+    "T1559": "此無生為法",
+    "Yaś": "tad anutpattidharmakam (y33160)"
+   },
+   "rationale": "The kārikā says the ābhisamayāntika knowledge is 'absolutely of a nature not to arise'; 'tadā' ('then') contradicts 'ekāntena' and 'na kadācit'. Gokhale's kārikā text, Yaśomitra, the Tibetan 'de ni' and both Chinese 此 all read the pronoun tad; the MS long ā is a common lengthening/misdivision."
+  },
+  {
+   "page": 406,
+   "pradhan": "śakyate prāptitaḥ/",
+   "proposed": "śakyate? prāptitaḥ/",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 7.12a line 3: '...saṃmukhīkartuṃ śakyate | prāptitaḥ | yasmāl labdhaṃ...' (daṇḍa after śakyate).",
+    "tib": "D4090-2 '... ji ltar na de rnyed pa yin/ thob pa'i sgo nas so/' – question, then answer.",
+    "xuanzang": "既不能起，得義何依？ 但由得故說名為得。",
+    "paramartha": "今時云何得？ 若不可令現前生，由至得故得。",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The next sentence 'yasmāl labdhaṃ tasmāl labdham ity apūrvaiṣā nirdeśajātiḥ' is the Sautrāntika's mockery of the answer 'prāptitaḥ', which therefore has to stand as a separate reply."
+   },
+   "ms_ref": [
+    {
+     "side": "7.12a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "śakyate | prāptitaḥ |",
+    "Tib": "ji ltar na de rnyed pa yin/ thob pa'i sgo nas so",
+    "T1558": "得義何依？ 但由得故",
+    "T1559": "今時云何得？ ... 由至得故得",
+    "Yaś": "not commented"
+   },
+   "rationale": "Without a break, 'prāptitaḥ' is construed inside the question ('how is it obtained if it cannot be made present through prāpti?'), whereas it is the Vaibhāṣika answer ('through prāpti') that the following 'yasmāl labdhaṃ tasmāl labdham' ridicules. MS daṇḍa and all translations separate it."
+  },
+  {
+   "page": 406,
+   "pradhan": "lābho yattatsaṃmukhībhāvasamarthā",
+   "proposed": "lābho yas tatsaṃmukhībhāvasamarthā",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 7.12a line 5: '...tasya lābho ya[s]t tatsaṃmukhībhāvasa...' – the conjunct after 'ya' seems to have an s-element (yas t-), but the reading is not secure; OCR has 'yatta'.",
+    "tib": "D4090-2 'de mngon sum du 'gyur bar nus pa'i rten rnyed pa gang yin pa de nyid rnyed pa yin te' – 'gang' is a relative referring to the gaining (lābha).",
+    "xuanzang": "得此起依故名得此 (no help on the pronoun).",
+    "paramartha": "如此修即是至得。若得能現前，彼依止相續 (no help).",
+    "yasomitra": "y33149-50 pratīka 'yas tatsaṃmukhībhāvasamarthāśrayalābha iti', glossed 'tasya saṃvṛtijñānasya saṃmukhībhāve samarthāśrayasya yo lābhaḥ'.",
+    "pradhan_fn": "none",
+    "other": "The relative agrees with the masculine predicate lābhaḥ: 'its gain is precisely that which is the gain of a basis capable of manifesting it'."
+   },
+   "ms_ref": [
+    {
+     "side": "7.12a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "yas tat° (probably; not certain)",
+    "Tib": "rten rnyed pa gang yin pa de nyid",
+    "Yaś": "yas tatsaṃmukhībhāvasamarthāśrayalābha iti (y33149), glossed yo lābhaḥ"
+   },
+   "rationale": "Yaśomitra's pratīka and gloss ('yo lābhaḥ') show a masculine relative agreeing with lābhaḥ, and the MS seems to agree; Pradhan's neuter 'yat' is at best a looser construction. Kept at 'possible' because 'yat' as a complementiser is not impossible and the MS conjunct is not fully clear."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 405,
+   "base": "ūrdhvastu catuṣvekekavṛddhimān // 16//",
+   "probably": "... caturṣv ekaikavṛddhimān //19// (kārikā numbering runs 17, 18, [19], 20)"
+  },
+  {
+   "page": 405,
+   "base": "ekaikajñānavṛddhi̱rasya",
+   "probably": "ekaikajñānavṛddhir asya (stray mark)"
+  },
+  {
+   "page": 405,
+   "base": "[atha kasyāmavasthāyāṃ",
+   "probably": "atha kasyām avasthāyāṃ (stray '[')"
+  },
+  {
+   "page": 406,
+   "base": "mārgasatyasya pūrva laukikena",
+   "probably": "mārgasatyasya pūrvaṃ laukikena (Yaś y33115 'pūrvaṃ')"
+  },
+  {
+   "page": 404,
+   "base": "traidhātu- kāmalā",
+   "probably": "traidhātukāmalā (line-break hyphen)"
+  }
+ ],
+ "notes": "Stretch is on sides 7.10a–7.12a, all legible (good negative). 7.11a line 1 and 7.12a lines 1–2 are OCR noise/loops; the first text lines are 7.11a line 2 and 7.12a line 3. Considered and rejected: 'abhisamayāntyākhyaṃ' (MS 7.11b l2 seems to read -ntyā- too; acceptable); Y.'s 'mārgasya' and 'tadā na' (fns 2–3 p. 406: word-order/lexical variants, not better); 'kāmāvītarāgo' (correct against Ms. kāmavītarāgo, cf. Tib 'ma bral ba'); 'viṣayaviṣayi-' vs Yaś 'viṣayiviṣaya-' (order only). Translation alignment is mostly good here; D4091/D4095 entries are other texts that quote the passage."
+}

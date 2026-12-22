@@ -1,0 +1,286 @@
+[
+ {
+  "id": "h012-0064",
+  "page": 12,
+  "pradhan": "anya",
+  "reading": "anyathā",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 12)",
+  "quote": "",
+  "others": [],
+  "n": 46
+ },
+ {
+  "id": "h013-0065",
+  "page": 13,
+  "pradhan": "ekacakṣuḥśrotrādhiṣṭhānaikanāsikāvilasaṃbhavāt",
+  "reading": "ekacakṣuḥśrotrādhiṣṭhānaikanāsikābilasaṃbhavān",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 13)",
+  "quote": "",
+  "others": [],
+  "n": 47
+ },
+ {
+  "id": "h013-0066",
+  "page": 13,
+  "pradhan": "bāhyam",
+  "reading": "bāhyaṃ vā",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 44, n. 1",
+  "quote": "(1)Ms:-ādhyātmikabāhyā audārikaṃ vā.",
+  "others": [],
+  "n": 48
+ },
+ {
+  "id": "h013-0067",
+  "page": 13,
+  "pradhan": "veti",
+  "reading": "vā/ iti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 13)",
+  "quote": "",
+  "others": [],
+  "n": 49
+ },
+ {
+  "id": "h013-0068",
+  "page": 13,
+  "pradhan": "amanāpaṃ",
+  "reading": "amanaāpam",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 13)",
+  "quote": "",
+  "others": [],
+  "n": 50
+ },
+ {
+  "id": "h013-0069",
+  "page": 13,
+  "pradhan": "manāpam",
+  "reading": "manaāpam",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 13)",
+  "quote": "",
+  "others": [],
+  "n": 51
+ },
+ {
+  "id": "h013-0070",
+  "page": 13,
+  "pradhan": "skandhakair",
+  "reading": "skandhair",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 45, n. 12",
+  "quote": "Ms:skandha..r=.",
+  "others": [],
+  "n": 52
+ },
+ {
+  "id": "h014-0071",
+  "page": 14,
+  "pradhan": "yadyābhidharmikaḥ",
+  "reading": "yadyābhidhārmikaḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 14)",
+  "quote": "",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 53
+ },
+ {
+  "id": "p013-015-02",
+  "page": 14,
+  "pradhan": "kiṃ punaḥ kāraṇaṃ caitasikā ekatra saṃskāraskandhanikṣiptā",
+  "reading": "kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhanikṣiptā",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 14)",
+  "quote": "",
+  "others": [],
+  "n": 54
+ },
+ {
+  "id": "h014-0073",
+  "page": 14,
+  "pradhan": "vedanāsvādagṛddho",
+  "reading": "vedanāgṛddho",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 47, n. 2",
+  "quote": "Ms: vedanāsvādagṛddho. T: tshor ba (not “tshor ba ro myaṅ ba (=vedanāsvāda)”) so as in the line 4) la shen ciṅ; YM(48. 23): vedanāgṛddho; SM(91a6) and PV(57a5): tshor ba la shen pa; Z(165c19): 貪著受 (not “受味”); X(5b15): 耽著受 (not “味受”).",
+  "others": [],
+  "n": 55
+ },
+ {
+  "id": "p013-015-03",
+  "page": 14,
+  "pradhan": "etacca tredhopapādayiṣyāmaḥ",
+  "reading": "etac ca tatraivopapādayiṣyāmaḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 47, n. 4",
+  "quote": "Ms: traidho-, PR: tredho-. T: de ñid du.",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 56
+ },
+ {
+  "id": "p013-015-05",
+  "page": 15,
+  "pradhan": "rūpaṃ hi sapratighatvātsaudārikam",
+  "reading": "rūpaṃ hi sapratighatvāt sarvaudārikam",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 15)",
+  "quote": "",
+  "others": [],
+  "n": 57
+ },
+ {
+  "id": "p013-015-06",
+  "page": 15,
+  "pradhan": "bhājanabhojanavyañjanakartṛbhoktṛbhūtā hi rūpādayaḥ skandhāḥ",
+  "reading": "bhājanabhojanavyañjanapaktṛbhoktṛbhūtā hi rūpādayaḥ skandhāḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 48, n. 7",
+  "quote": "Ms: -kartṛ-. T: byan po; Z(166a14) and X(5c11): 厨人. Now we read \"paktṛ\" instead of \"kartṛ\", as T, Z, X and one of the manuscripts of YM(50, note 1) suggest.",
+  "others": [],
+  "n": 58
+ },
+ {
+  "id": "p013-015-07",
+  "page": 15,
+  "pradhan": "yata ete audārikatare saṃkleśānukramahetū bhājanavyañjanabhūte",
+  "reading": "yata ete audārikatare saṃkleśānukramahetū bhojanavyañjanabhūte",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 48, n. 11",
+  "quote": "Ms: sic, PR: bhājana-.",
+  "others": [],
+  "n": 59
+ },
+ {
+  "id": "p016-018-01",
+  "page": 16,
+  "pradhan": "kiñcit tryadhvānadhvaviṣayam",
+  "reading": "kiñcid yāvat tryadhvānadhvaviṣayam",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 16)",
+  "quote": "",
+  "others": [],
+  "n": 60
+ },
+ {
+  "id": "h016-0081",
+  "page": 16,
+  "pradhan": "śarīre",
+  "reading": "charīre",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 16)",
+  "quote": "",
+  "others": [],
+  "n": 61
+ },
+ {
+  "id": "h016-0082",
+  "page": 16,
+  "pradhan": "vyavasthānaṃ",
+  "reading": "vyavasthānān",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 85",
+  "quote": "Ejima's text: vyavasthānān",
+  "others": [],
+  "n": 62
+ },
+ {
+  "id": "p016-018-08",
+  "page": 18,
+  "pradhan": "prajñāvimuktijñānadarśanaskandhānāṃ",
+  "reading": "prajñāvimuktivimuktijñānadarśanaskandhānāṃ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 85",
+  "quote": "Ejima's text: -vimuktivimuktijñānadarśana-",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 63
+ },
+ {
+  "id": "h018-0084",
+  "page": 18,
+  "pradhan": "catuḥskandhasvabhāvatvāt",
+  "reading": "catuḥskandhasvabhāvāt",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 51",
+  "quote": "Ejima's text: catuḥskandhasvabhāvān manodharmāyatanābhyām/",
+  "others": [],
+  "n": 64
+ },
+ {
+  "id": "p016-018-09",
+  "page": 18,
+  "pradhan": "saparivārāṇi tu śabdo manodharmāyatanaiḥ",
+  "reading": "saparivārāṇi tu śabdamanodharmāyatanaiḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 51, n. 11",
+  "quote": "Ejima's text: saparivārāṇi tu śabdamanodharmāyatanaiḥ/",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 65
+ },
+ {
+  "id": "p016-018-10",
+  "page": 18,
+  "pradhan": "cyuticittasādhāraṇabhūtāḥ",
+  "reading": "cyuticittam ādhārabhūtāḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 85",
+  "quote": "Ejima's text: yāvac cyuticittam ādhārabhūtāḥ",
+  "others": [],
+  "n": 66
+ },
+ {
+  "id": "h019-0090",
+  "page": 19,
+  "pradhan": "tittīlolūkādīnām",
+  "reading": "titilolūkādīnām",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 54",
+  "quote": "Ejima's text: tad yathā titilolūkādīnām/",
+  "others": [],
+  "n": 67
+ },
+ {
+  "id": "h019-0091",
+  "page": 19,
+  "pradhan": "kaḥ punaḥ",
+  "reading": "kutaḥ punaḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 54, n. 5",
+  "quote": "Ms:kaḥ punaḥ. T:yaṅ ji ltar na; Z(167b2) and X(7a28):云何. \"kathaṃ punaḥ\"?",
+  "others": [],
+  "n": 68
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "tag": "ch5_nasu2007",
+ "pages": [
+  8,
+  14
+ ],
+ "pages_read": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "notes_seen": 82,
+ "items": [
+  {
+   "jp_page": 12,
+   "printed_page": "53",
+   "note": "111",
+   "quote": "(111)A.,P.f.:atītam anāgataṃ← P.,Ś.:atītānāgataṃ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 297,
+   "pradhan_line": 20,
+   "cited_ref": "{2-3} その三 AKBh(Skt.): yac ca tat kāritram atītam anāgataṃ(111) pratyutpannaṃ cocyate",
+   "old": "kāritramatītānāgataṃ",
+   "new": "kāritram atītam anāgataṃ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra",
+    "other: A. (Akimoto's edition) and P.f. (Pradhan's footnote 7, 'Y. seems to be atītam anāgatam')"
+   ],
+   "stance": "emends",
+   "comment": "Nasu's AKBh text adopts atītam anāgataṃ (A. and Pradhan's footnote 7) against Pradhan's text and Shastri (Ś.) atītānāgataṃ. Notes 112 (tat kathaṃ, rejecting G. kiṃ vighnakṛt kathaṃ of Pradhan fn. 8) and 113 (anyad asti kāritram, rejecting P.f. anyat kāritram asti, Pradhan p. 298 fn. 1) keep Pradhan's reading, so not recorded. Second reader checked all 82 notes (60-141) on PDF pp. 8-14: all others concern Akimoto's translation, the Tibetan of TA/LA (D./Pe./A. variants), Yaśomitra (W./Ś./A., notes 115-118), or Saṃghabhadra (note 132). Nasu's Sanskrit for P. 298.1-3 otherwise agrees with Pradhan.",
+   "audit": "kept"
+  }
+ ]
+}

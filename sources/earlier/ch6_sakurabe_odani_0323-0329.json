@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [323, 329], "pages_read": [323, 324, 325, 326, 327, 328, 329], "notes_seen": 13,
+ "items": [
+  {"jp_page": 328, "printed_page": "308", "note": "2",
+   "quote": "vā pratipakṣatvāt は平川索引と西蔵訳により vāpratipakṣatvāt に訂正。法宣は「自地の有漏道は自地の煩悩が随増してあり。煩悩が有漏道を縁じてその中に安住して増上する」と言う。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 366, "pradhan_line": 11, "cited_ref": "AKBh, 366, 7 (section heading)",
+   "old": "svabhūmikasya vā pratipakṣatvāt", "new": "svabhūmikasya vāpratipakṣatvāt", "already": false,
+   "evidence": ["Hirakawa index", "Tib"], "stance": "emends",
+   "comment": "vā apratipakṣatvāt 'or because [the mundane path of its own stage] is not an antidote', answering the following kasmān na pratipakṣaḥ. Pradhan's print actually reads प्रतिपन्नत्वात् (and प्रतिपन्नः in the next sentence); our transcription already has pratipakṣa-, only the negation is missing."
+  }
+ ]}

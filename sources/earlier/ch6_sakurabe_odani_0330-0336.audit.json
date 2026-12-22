@@ -1,0 +1,120 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  330,
+  336
+ ],
+ "pages_read": [
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 333,
+   "printed_page": "三一三",
+   "note": "1",
+   "quote": "註(1) tasyām は AKVy に従って tasya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 367,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "tasyāṃ laukikyāṃ",
+   "new": "tasya laukikyāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) stands on PDF p.329 (printed 309) in the AKBh translation of 6.47ab (彼に世間的な（有漏の）離繋得はなくても); the note text is on p.333. Pradhan's own fn. 2 says Y. seems to read tasya. Notes 2-11 on this page concern the AKVy (Wogihara) text and are not recorded; note 7 only records that AKBh has bhavāgrārdha- while AKVy has bhavāgrād ardha- (no stance on AKBh; our transcription reads bhavāgrādhavimukto / bhavāgrādardha prakāra on p.367 against Pradhan's printed भवाग्रार्ध); note 10 only compares AKVy ārye with AKBh (224,22) āryam. Audit (second reader): re-read pp.329-336; notes 2-11 on p.333 are all keyed to the AKVy section (markers on pp.330-332) and concern Wogihara's Vyākhyā; note 6 (samanvayas -> asamanvayas per Tib) and note 9 (vā vairāgyam) are AKVy too. Note 2 on p.336 only reports that Xuanzang adds a sentence after 47cd, without proposing a Sanskrit change; not recorded.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 336,
+   "printed_page": "三一六",
+   "note": "1",
+   "quote": "註(1) anāgāmyena は平川索引により anāgamyena に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 367,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "vairāgyamanāgāmyena sarvataḥ",
+   "new": "vairāgyamanāgamyena sarvataḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 6.47cd; marker on p.334. Pradhan fn. 4: Ms. reads anāgamyena below but anāgāmyena also elsewhere; p.368 line 3 already has anāgamyena.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 336,
+   "printed_page": "三一六",
+   "note": "3",
+   "quote": "(3) anantaryamāgavat は anantaryamārgavat に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 367,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "kimasyā nantaryamāgavatsarve",
+   "new": "kimasyānantaryamārgavatsarve",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription splits kimasyā nantarya-; Pradhan prints किमस्यान्तर्यमार्गे- in the Devanagari OCR line, i.e. the misprint may be only in our transcription. Audit: new written without the spurious space of our transcription (kim asya ānantaryamārgavat sarve). Pradhan's fn. 1 reports Ms. looks like -vattve.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 336,
+   "printed_page": "三一六",
+   "note": "4",
+   "quote": "(4) -bhūmayaḥ. sarvakāmadhātu- は -bhūmayaḥ sarvāḥ. kāmadhātu- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 367,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "hyupapattibhūmayaḥ \" sarvakāmadhāturaṣṭau",
+   "new": "hyupapattibhūmayaḥ sarvāḥ kāmadhāturaṣṭau",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 〔有情の〕生まれる地はすべてで九つある。欲界と…八とである. Sentence boundary moved: punctuation after sarvāḥ instead of after bhūmayaḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 336,
+   "printed_page": "三一六",
+   "note": "5",
+   "quote": "(5) anyo は antyo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 368,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "dhyānasāmantakādapyanyo vimuktimārgo",
+   "new": "dhyānasāmantakādapyantyo vimuktimārgo",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.335 (最後の解脱道は近分定によっても起こる); cf. kārikā 48ab antyo muktimārgaḥ.",
+   "audit": "kept"
+  }
+ ]
+}

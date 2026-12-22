@@ -1,0 +1,296 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  463,
+  476
+ ],
+ "pages_read": [
+  463,
+  464,
+  465,
+  466,
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  473,
+  474,
+  475,
+  476,
+  477
+ ],
+ "notes_seen": 12,
+ "items": [
+  {
+   "jp_page": 466,
+   "printed_page": "四六四",
+   "note": "text",
+   "quote": "度洛叉の十〔倍〕は俱胝（koṭi）なり。俱胝の十〔倍〕は末陀（madhya）なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 181,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "daśātilakṣāḥ kauṭiḥ / daśa kauṭyo madhyaḥ",
+   "new": "daśātilakṣāḥ koṭiḥ / daśa koṭyo madhyaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Sanskrit form given in parentheses in the translation (made from the Tibetan before Pradhan 1967); Pradhan prints kauṭi.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 466,
+   "printed_page": "四六四",
+   "note": "text",
+   "quote": "大阿庾多の十〔倍〕は那庾多（nayuta）なり。那庾多の十〔倍〕は大那庾多（mahānayuta）なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 181,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "daśa mahāyutā niyutam / daśa niyutā mahāniyutam / daśa mahāniyutāḥ prayutam",
+   "new": "daśa mahāyutā nayutam / daśa nayutā mahānayutam / daśa mahānayutāḥ prayutam",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Gloss nayuta/mahānayuta against Pradhan's niyuta/mahāniyuta; possibly only the book's normalised form of the numeral name. Set to uncertain: nayuta is the common Buddhist form of the numeral and the book does not discuss Pradhan's niyuta.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 466,
+   "printed_page": "四六四",
+   "note": "text",
+   "quote": "大矜羯羅の十〔倍〕は頻跋羅（bimbara）なり。頻跋羅の十〔倍〕は大頻跋羅（mahābimbara）なり。大頻跋羅の十〔倍〕は阿芻婆（akṣobhya）なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 181,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "daśa mahākaṅkarā visvaraḥ / daśa visvarā mahāvisvaraḥ / daśa mahāvisvarā akṣobhyaḥ",
+   "new": "daśa mahākaṅkarā bimbaraḥ / daśa bimbarā mahābimbaraḥ / daśa mahābimbarā akṣobhyaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation",
+    "other: Xuanzang transcription 頻跋羅"
+   ],
+   "stance": "suggests",
+   "comment": "Book glosses bimbara (matching Xuanzang's 頻跋羅) where Pradhan prints visvara.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 467,
+   "printed_page": "四六五",
+   "note": "text",
+   "quote": "大婆喝那の十〔倍〕は地致婆(tiṭibha)なり。地致婆の十〔倍〕は大地致婆(mahātiṭibha)なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 181,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "daśa mahāvāhanāni titibhaḥ",
+   "new": "daśa mahāvāhanāni tiṭibhaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Book reads tiṭibha throughout. Pradhan's Devanagari prints ṭiṭibha; our transcription has titibhaḥ at the first occurrence but tiṭibhā/mahātiṭibhaḥ afterwards, so at least our first occurrence is inconsistent.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 467,
+   "printed_page": "四六五",
+   "note": "text",
+   "quote": "大跋羅攙の十〔倍〕は阿僧祇〔asaṃkhya 無數〕なり。中間において八を忘失せり（vismṛta）。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 181,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "aṣṭakaṃ madhyādvistṛtam",
+   "new": "aṣṭakaṃ madhyādvismṛtam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Book translates 'forgotten' (vismṛta), as Yaśomitra (explained in the 称友疏 on p.468: 八の處は忘れられた) and Pradhan's fn. 5 (Y. vismṛtam).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 474,
+   "printed_page": "四七二",
+   "note": "1",
+   "quote": "北京版にもデルゲ版にも、ここに否定の語がないが、玄奘譯の「如何不㆑許㆓願長時修㆒」及び眞諦譯の「如㆑此事云何不㆑應㆑有」から見て、否定の語を補つて譯した。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 182,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kimetadeva bhaviṣyati",
+   "new": "kimetadeva na bhaviṣyati",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation 〔答へて曰く、〕何ぞかくの如くならざるや (p.470, note 1). The note concerns the Tibetan; the book supplies a negation against both Tibetan editions, following the two Chinese versions. Pradhan's passage here is in square brackets (lacuna restored), so the implication for the Sanskrit is indirect; the exact Sanskrit wording of the negation is ours. Note 1 marker confirmed on the image of p.470 at 何ぞかくの如くならざるや.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 475,
+   "printed_page": "四七三",
+   "note": "text",
+   "quote": "滓穢(kitta)となれるが故に「濁」と言はる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 183,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kiṭabhūtatvāt",
+   "new": "kiṭṭabhūtatvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Book's gloss (printed kitta, i.e. kiṭṭa) agrees with Yaśomitra's kiṭṭa (Pradhan fn. 4) against Pradhan's kiṭa.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 476,
+   "printed_page": "四七四",
+   "note": "text",
+   "quote": "また彼等は過去の諸佛の敎誡（anuśāsana）を隨念しても法を演説す〔ることを得〕。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 183,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "pūrvabuddhānāṃ śāsanamanusmṛtyāpi",
+   "new": "pūrvabuddhānāmanuśāsanamanusmṛtyāpi",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Book's gloss anuśāsana agrees with Yaśomitra (Pradhan fn. 8: MS śāsanām..., Y. anuśāsanam). new corrected for sandhi (-ānām anuśāsanam).",
+   "audit": "corrected"
+  },
+  {
+   "already": false,
+   "cited_ref": "",
+   "audit": "added",
+   "jp_page": 468,
+   "printed_page": "四六六",
+   "note": "text",
+   "quote": "かくの如くなるときは、「三無數」といふことは、全く（sarvaśas）數ふる能はざるが故に〔無數といふ〕には非ず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 182,
+   "pradhan_line": 2,
+   "old": "natu naiva parisaṃkhyātuṃ",
+   "new": "na tu sarvaśaḥ parisaṃkhyātuṃ",
+   "evidence": [
+    "Tib",
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "The book (translated from the Tibetan, before Pradhan 1967) glosses 全く as sarvaśas where Pradhan has naiva. Only a gloss, no note; exact Sanskrit wording is ours."
+  },
+  {
+   "already": false,
+   "cited_ref": "",
+   "audit": "added",
+   "jp_page": 470,
+   "printed_page": "四六八",
+   "note": "text",
+   "quote": "〔難じて曰く、〕しからば、誰がこれを信ずるか。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 182,
+   "pradhan_line": 8,
+   "old": "[ idānīmetacchraddhāsyate / ]",
+   "new": "[ ka idānīmetacchraddhāsyate / ]",
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan's bracketed (restored) sentence lacks an interrogative; the book's translation 誰が implies kaḥ. Translation only, no note."
+  },
+  {
+   "already": true,
+   "cited_ref": "",
+   "audit": "added",
+   "jp_page": 472,
+   "printed_page": "四七〇",
+   "note": "text",
+   "quote": "正に畢竟じて滅すること（atyanta-nivṛtti）とのみ求む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 182,
+   "pradhan_line": 19,
+   "old": "duḥkhātyantanivṛttimeva",
+   "new": "duḥkhātyantanivṛttimeva",
+   "evidence": [
+    "metre",
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan's print (per our Devanagari OCR) has दुःखान्तनिवृत्तिमेव (duḥkhāntanivṛtti-, one syllable short for śārdūlavikrīḍita); the book's gloss atyanta-nivṛtti agrees with our transcription, which already reads duḥkhātyanta-."
+  },
+  {
+   "already": false,
+   "cited_ref": "",
+   "audit": "added",
+   "jp_page": 475,
+   "printed_page": "四七三",
+   "note": "text",
+   "quote": "〔身〕量と色と無病と力と智と念と精進と堅固とが壞するが故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 183,
+   "pradhan_line": 5,
+   "old": "pramāṇarūpārogyabalavṛddhismṛtivīryadhairyabhraṃsāt",
+   "new": "pramāṇarūpārogyabalabuddhismṛtivīryadhairyabhraṃsāt",
+   "evidence": [
+    "Tib",
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Book translates 智 (buddhi) where Pradhan prints vṛddhi. Translation only, no note."
+  },
+  {
+   "already": false,
+   "cited_ref": "",
+   "audit": "added",
+   "jp_page": 476,
+   "printed_page": "四七四",
+   "note": "text",
+   "quote": "と本事〔經 Pūrva-kathā〕に誦す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 183,
+   "pradhan_line": 10,
+   "old": "tathāhi pūrvayogaṃ paṭhanti",
+   "new": "tathāhi pūrvakathāṃ paṭhanti",
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Book glosses 本事〔經〕 as Pūrva-kathā where Pradhan reads pūrvayoga. Probably a reconstruction from Tib sngon gyi gtam rather than a deliberate emendation."
+  }
+ ]
+}

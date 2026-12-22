@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/favicon.png">
+<title>Abhidharmakośabhāṣya edition: what it contributes</title>
+<style>
+:root{--ink:#1a1a1a;--mute:#6b6b6b;--line:#e6e6e6;--acc:#972e3a;--new:#2f8a55;--both:#c98a2b;--old:#8a5cc2}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif}
+a{color:var(--acc)}
+.appbar{background:#fff;height:64px;display:flex;align-items:center;gap:14px;padding:8px max(4vw,16px);box-shadow:0 1px 3px -1px rgb(0 0 0/.1)}
+.appbar img{width:149px;height:auto;display:block}
+.appbar span{font-size:1.175rem;font-weight:500;padding-left:14px;border-left:1px solid var(--line);white-space:nowrap}
+main{max-width:1000px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+h1{font-weight:500;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 8px}
+h2{font-weight:500;font-size:20px;margin:44px 0 6px}
+.lede{color:#333;max-width:720px;margin:0 0 8px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px;max-width:720px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0 0}
+.tile{border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.tile .v{font-size:30px;font-weight:500;font-variant-numeric:tabular-nums;line-height:1.1}
+.tile .l{font-size:13.5px;color:var(--mute);margin-top:4px}
+.tile .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#333;margin:4px 0 12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.hb{display:grid;grid-template-columns:minmax(120px,190px) 1fr 56px;align-items:center;gap:4px 12px;font-size:14px}
+.hb .lab{color:#333;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hb .lab small{color:var(--mute)}
+.hb .num{font-variant-numeric:tabular-nums;color:#333;text-align:right}
+.bar{display:flex;gap:2px;height:22px;position:relative}
+.bar span{display:block;height:100%;min-width:2px}
+.bar span:first-child{border-radius:4px 0 0 4px}.bar span:last-child{border-radius:0 4px 4px 0}
+.bar span:only-child{border-radius:4px}
+.bar span:hover{filter:brightness(.88)}
+#tip{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px;box-shadow:0 2px 8px rgb(0 0 0/.08);display:none;z-index:9}
+#tip b{font-weight:600}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;color:var(--mute)}
+table{border-collapse:collapse;margin-top:8px;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:4px 10px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600}
+.foot{max-width:1000px;margin:0 auto;padding:28px max(4vw,16px) 40px;display:flex;gap:18px;border-top:1px solid var(--line);color:#424242;font-size:.9rem}
+.foot p{margin:0}
+</style>
+</head>
+<body>
+<div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"><span>MITRA Editions</span></div>
+<main>
+<p style="margin:0 0 18px;font-size:14px"><a href="index.html">← back to the edition</a></p>
+<h1>What this edition contributes</h1>
+<p class="lede">Every reading in the text that departs from Pradhan's edition (1967) is counted once. It is either new, first proposed by our agents, or was proposed before, in the works of earlier scholars listed below.</p>
+<div class="tiles" id="tiles"></div>
+
+<h2>Readings by chapter</h2>
+<p class="sub">Readings in the text that depart from Pradhan, per chapter.</p>
+<div class="legend"><span><i style="background:var(--new)"></i>new, first proposed by the agents</span><span><i style="background:var(--both)"></i>proposed by the agents and before by earlier scholars</span><span><i style="background:var(--old)"></i>from earlier scholars only</span></div>
+<div class="hb" id="chap"></div>
+<details><summary>Table</summary><table id="tchap"></table></details>
+
+<h2>Earlier scholarship</h2>
+<p class="sub">How many readings in the text each work proposed, whether or not someone else did too. The agents read every page of these works twice and recorded every correction they make to Pradhan's text.</p>
+<div class="hb" id="src"></div>
+<details><summary>Table</summary><table id="tsrc"></table></details>
+
+<h2>The new readings, by the agents' confidence</h2>
+<p class="sub">The agents rated each of their proposals. A reading is certain when the manuscript and the translations agree on it, probable when the evidence is strong but not complete, and possible when it is a conjecture.</p>
+<div class="hb" id="conf"></div>
+
+<h2 style="margin-top:44px">How the counts are made</h2>
+<p class="sub">Differences of sandhi, orthography and punctuation are not counted. Suggestions that an earlier scholar made but did not adopt are shown in the edition with a dotted underline and are counted separately above. Corrections to our transcription of Pradhan's print are not counted. The counts are computed from the edition's own data each time this page loads.</p>
+</main>
+<footer class="foot"><img src="img/dm-logo-1x1.png" alt="" width="44" height="44"><p><b>MITRA Editions</b>. A working edition of the Abhidharmakośabhāṣya. Not reviewed by an editor yet.</p></footer>
+<div id="tip"></div>
+<script>
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en');
+const C={new:'var(--new)',both:'var(--both)',earlier:'var(--old)'};
+const LAB={new:'new, first proposed by the agents',both:'agents, and proposed before',earlier:'earlier scholars only'};
+const tip=$('tip');
+document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.style.display='none';return}
+  tip.innerHTML=t.dataset.tip;tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=(e.clientY+14)+'px'});
+(async()=>{
+  const meta=await (await fetch('data/meta.json')).json().catch(()=>({}));
+  const rows=[],src={},conf={certain:0,probable:0,possible:0};let sugg=0;
+  for(let ch=1;ch<=9;ch++){
+    const d=await (await fetch(`data/ch${ch}.json`)).json();
+    const r={ch,name:d.name||'',new:0,both:0,earlier:0};
+    for(const it of d.items){
+      if(!it||typeof it!=='object')continue;
+      if(it.note&&typeof it.note==='object'){sugg++;continue}
+      const a=it.app;if(!a||typeof a!=='object'||it.corr!==undefined)continue;
+      const pr=a.prior||[];
+      const k=a.src==='prior'?'earlier':pr.length?'both':'new';r[k]++;
+      if(k==='new'&&conf[a.conf]!==undefined)conf[a.conf]++;
+      for(const c of new Set(pr.map(c=>c.cite))){const y=(pr.find(x=>x.cite===c)||{}).year;src[c]=src[c]||{n:0,y};src[c].n++}
+    }
+    rows.push(r);
+  }
+  const T={new:0,both:0,earlier:0};rows.forEach(r=>{for(const k in T)T[k]+=r[k]});
+  const all=T.new+T.both+T.earlier, pct=n=>Math.round(100*n/all)+'%';
+  $('tiles').innerHTML=[
+    [fmt(all),'readings in the text that depart from Pradhan'],
+    [fmt(T.new),`new, first proposed by the agents (${pct(T.new)})`,'new'],
+    [fmt(T.both),`proposed by the agents and before them by earlier scholars (${pct(T.both)})`,'both'],
+    [fmt(T.earlier),`from earlier scholars only (${pct(T.earlier)})`,'old'],
+    [fmt(sugg),'suggestions of earlier scholars, in the apparatus only'],
+  ].map(([v,l,c])=>`<div class="tile"><div class="v">${v}</div><div class="l">${c?`<span class="sw" style="background:var(--${c})"></span>`:''}${l}</div></div>`).join('');
+  const max=Math.max(...rows.map(r=>r.new+r.both+r.earlier));
+  $('chap').innerHTML=rows.map(r=>{const t=r.new+r.both+r.earlier;
+    return `<div class="lab">${r.ch} <small>${r.name}</small></div><div class="bar" style="width:${100*t/max}%">${['new','both','earlier'].map(k=>r[k]?`<span style="flex:${r[k]};background:${C[k]}" data-tip="<b>Chapter ${r.ch}</b><br>${LAB[k]}: ${r[k]}"></span>`:'').join('')}</div><div class="num">${t}</div>`}).join('');
+  $('tchap').innerHTML='<tr><th>Chapter</th><th>new</th><th>agents and earlier</th><th>earlier only</th><th>total</th></tr>'+rows.map(r=>`<tr><td>${r.ch} ${r.name}</td><td>${r.new}</td><td>${r.both}</td><td>${r.earlier}</td><td>${r.new+r.both+r.earlier}</td></tr>`).join('')+`<tr><td><b>All</b></td><td>${T.new}</td><td>${T.both}</td><td>${T.earlier}</td><td>${all}</td></tr>`;
+  const S=Object.entries(src).sort((a,b)=>b[1].n-a[1].n), smax=S[0]?S[0][1].n:1;
+  $('src').innerHTML=S.map(([c,v])=>`<div class="lab" title="${c}">${c}</div><div class="bar" style="width:${100*v.n/smax}%"><span style="flex:1;background:var(--old)" data-tip="<b>${c}</b><br>${v.n} readings in the text"></span></div><div class="num">${v.n}</div>`).join('');
+  $('tsrc').innerHTML='<tr><th>Work</th><th>readings</th></tr>'+S.map(([c,v])=>`<tr><td>${c}</td><td>${v.n}</td></tr>`).join('');
+  const cmax=Math.max(...Object.values(conf));
+  $('conf').innerHTML=Object.entries(conf).map(([k,v])=>`<div class="lab">${k}</div><div class="bar" style="width:${100*v/cmax}%"><span style="flex:1;background:var(--new)" data-tip="<b>${k}</b><br>${v} new readings"></span></div><div class="num">${v}</div>`).join('');
+})();
+</script>
+</body>
+</html>

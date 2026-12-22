@@ -1,0 +1,203 @@
+{
+  "chunk": "p440-442",
+  "proposals": [
+    {
+      "page": 440,
+      "pradhan": "dvitīyadhyānalābhātsamāhitabhūmibhiḥsaraṇe saṃpratyaya utpadyate",
+      "proposed": "dvitīyadhyānalābhāt samāhitabhūminiḥsaraṇe saṃpratyaya utpadyate",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.7a line 3 (checked): 'dvitīyadhyānalābhāt samāhitabhūminiḥsaraṇe saṃpratyaya utpadyate', clearly niḥsaraṇe.",
+        "tib": "mnyam par gzhag pa'i sa las nges par 'byung ba la yid ches pa skye: 'nges par 'byung ba' = niḥsaraṇa.",
+        "xuanzang": "於定地亦可離中有深信生: 'that even the concentrated stage can be left' = niḥsaraṇa.",
+        "paramartha": "於出離寂靜地中生起決信: 出離 = niḥsaraṇa.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'bhūmibhiḥsaraṇe' is not Sanskrit. bhi/ni is an easy confusion in Devanāgarī, so this may be a slip of our transcription rather than of Pradhan's print."
+      },
+      "ms_ref": [{"side": "8.7a", "line": 3}],
+      "witnesses": {"MS": "samāhitabhūminiḥsaraṇe", "Tib": "mnyam par gzhag pa'i sa las nges par 'byung ba la", "T1558": "於定地亦可離", "T1559": "於出離寂靜地中"},
+      "rationale": "'bhūmibhiḥsaraṇe' is a non-word. The MS and all three translations have niḥsaraṇa, 'escape from the concentrated stage(s)'. The confidence in that object is what the passage calls adhyātmasaṃprasāda."
+    },
+    {
+      "page": 440,
+      "pradhan": "so'dhyātmasaṃprasāda iti",
+      "proposed": "so 'trādhyātmasaṃprasāda iti",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.7a line 3 (checked): 'utpadyate | so 'trādhyātmasaṃprasāda iti | naiva hi'. The akṣara trā is clearly written between so and dhyātma (the OCR has 'rthā').",
+        "tib": "de ni 'dir nang rab tu dang ba zhes bya'o: 'dir = atra.",
+        "xuanzang": "名內等淨: no explicit 'here'.",
+        "paramartha": "此中說信根，為內澄淨: 此中 = atra.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "atra ('here', i.e. in the second dhyāna) restricts the claim: this kind of śraddhā is what the sūtra here calls adhyātmasaṃprasāda."
+      },
+      "ms_ref": [{"side": "8.7a", "line": 3}],
+      "witnesses": {"MS": "so 'trādhyātmasaṃprasāda iti", "Tib": "de ni 'dir nang rab tu dang ba zhes bya'o", "T1559": "此中說信根，為內澄淨"},
+      "rationale": "The MS reads atra, and both the Tibetan ('dir) and Paramārtha (此中) render it. Pradhan's text drops the word, probably by misreading 'so 'trā-' as 'so 'dhyā-'."
+    },
+    {
+      "page": 440,
+      "pradhan": "avasthāviśeṣo hi nāma cetasaścaitasiko bhavati",
+      "proposed": "avasthāviśeṣo 'pi hi nāma cetasaś caitasiko bhavati",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.7a line 5 (checked): 'avasthāviśeṣo hi nāma cetasaś caitasiko bhavati', without api.",
+        "tib": "sems kyi gnas skabs kyi bye brag kyang sems las byung ba yin no: kyang = api.",
+        "xuanzang": "心分位殊亦得名心所: 亦 = api.",
+        "paramartha": "心位差別。有時說為心法: no particle.",
+        "yasomitra": "y35314 'avasthāviśeṣo 'pi hi nāma cetasaś caitasiko bhavati' (quoted as the bhāṣya's words).",
+        "pradhan_fn": "fn 6: Y. adds api.",
+        "other": "The answer is concessive: 'even a particular state of the mind is called a mental factor'. api carries that sense."
+      },
+      "ms_ref": [{"side": "8.7a", "line": 5}],
+      "witnesses": {"MS": "avasthāviśeṣo hi nāma", "Tib": "gnas skabs kyi bye brag kyang", "T1558": "心分位殊亦得名心所", "Yaś": "avasthāviśeṣo 'pi hi nāma"},
+      "rationale": "Yaśomitra's pratīka, the Tibetan (kyang) and Xuanzang (亦) all have 'even (api) a particular state'. Without api, the reply does not read as a concession to the objection that a non-separate entity cannot be caitasika. The MS lacks the word, so this is a choice of reading against the MS."
+    },
+    {
+      "page": 440,
+      "pradhan": "uktaṃ hi bhagavatā aviparītakasūtre",
+      "proposed": "uktaṃ hi bhagavatā viparītakasūtre",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.7a line 9 (checked): 'uktaṃ hi bhagavatā | aviparītakasūtre'. A daṇḍa stands before a-, so it is not a sandhi artefact. The MS supports Pradhan.",
+        "tib": "rnam par sgyur ba'i mdo (D4090; var. rnam par 'gyur ba'i mdo): no negation.",
+        "xuanzang": "辯顛倒契經: 'sūtra explaining the inversions' = viparīta-, no negation.",
+        "paramartha": "毘波利多經: transliterates vi-parīta, with no a-.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 8: 'In both the Chinese translations it is viparītakasūtre.'",
+        "other": "Three independent translations, including Paramārtha's transliteration, lack the negative prefix."
+      },
+      "ms_ref": [{"side": "8.7a", "line": 9}],
+      "witnesses": {"MS": "aviparītakasūtre", "Tib": "rnam par sgyur ba'i mdo", "T1558": "辯顛倒契經", "T1559": "毘波利多經"},
+      "rationale": "The sūtra title is rendered without a negation by the Tibetan and by both Chinese versions; Paramārtha's transliteration 毘波利多 is decisive for vi- at the head of the word. The MS a- may be a scribal accretion. Since the MS clearly has it, the change is only possible."
+    },
+    {
+      "page": 442,
+      "pradhan": "sukhaṃ nāstyasya vijñānakāyābhāvāt",
+      "proposed": "sukhaṃ nāsty anyavijñānakāyābhāvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.8a line 3 (checked): 'manobhūmike | sukhaṃ nāsty anyavijñānakāyābhāvāt', clearly -stya-nya-.",
+        "tib": "rnam par shes pa'i tshogs gzhan med pa'i phyir bde ba med do: gzhan = anya.",
+        "xuanzang": "無餘識故: 餘 = anya.",
+        "paramartha": "餘識不有故: 餘 = anya.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "In the second dhyāna mental consciousness is present. What is absent are the other (sensory) vijñānakāyas with which bodily sukha is associated, so 'absence of the vijñānakāyas' without anya is wrong in doctrine."
+      },
+      "ms_ref": [{"side": "8.8a", "line": 3}],
+      "witnesses": {"MS": "nāsty anyavijñānakāyābhāvāt", "Tib": "rnam par shes pa'i tshogs gzhan med pa'i phyir", "T1558": "無餘識故", "T1559": "餘識不有故"},
+      "rationale": "Pradhan's 'asya' wrongly makes the whole set of vijñānakāyas absent. The MS and all three translations have anya: sukha is absent because the other (sensory) consciousnesses are absent, mental consciousness remaining."
+    },
+    {
+      "page": 442,
+      "pradhan": "kathaṃ cāvijñapti samutthāpayanti",
+      "proposed": "kathaṃ ca vijñaptiṃ samutthāpayanti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 8.8a lines 6–7 (checked): 'kathaṃ ca vijña-' at the end of line 6 (no ā-stroke after ca) and 'ptiṃ samutthāpayanti' at the start of line 7.",
+        "tib": "ji ltar na rnam par rig byed kun nas slong bar byed: rnam par rig byed = vijñapti, not rnam par rig byed ma yin pa.",
+        "xuanzang": "及起表業: 表 = vijñapti.",
+        "paramartha": "得起有教身口業: 有教 = vijñapti.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The answer speaks only of vijñapti: kārikā 'vijñaptyutthāpakaṃ ca yat', bhāṣya 'vijñaptisamutthāpakaṃ' and 'yāvad vijñapti(ṃ) samutthāpayanti'. Avijñapti does not need vitarka-vicāra, so the objection only makes sense for vijñapti."
+      },
+      "ms_ref": [{"side": "8.8a", "line": 6}, {"side": "8.8a", "line": 7}],
+      "witnesses": {"MS": "kathaṃ ca vijñaptiṃ samutthāpayanti", "Tib": "ji ltar na rnam par rig byed kun nas slong bar byed", "T1558": "及起表業", "T1559": "得起有教身口業"},
+      "rationale": "Pradhan's division yields 'avijñapti', which contradicts the objection (vijñapti needs vitarka-vicāra and first-dhyāna consciousness) and the answer that follows. The MS, all translations and the kārikā have vijñapti, here in the accusative vijñaptiṃ."
+    },
+    {
+      "page": 442,
+      "pradhan": "na ve keṣūpapannānāṃ",
+      "proposed": "na vai teṣūpapannānāṃ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.8a line 7 (checked): 'samutthāpayanti | na vai teṣūpapannānāṃ cakṣurvijñānādayo'.",
+        "tib": "de dag tu skyes pa rnams la: de dag tu = teṣu.",
+        "xuanzang": "非生彼地無眼識等: 彼地 = teṣu.",
+        "paramartha": "不說於彼受生眾生: 於彼 = teṣu.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'ve' and 'keṣu' make no sense here. This may be an OCR slip of our transcription (वै→वे, ते→के) rather than Pradhan's own misprint."
+      },
+      "ms_ref": [{"side": "8.8a", "line": 7}],
+      "witnesses": {"MS": "na vai teṣūpapannānāṃ", "Tib": "de dag tu skyes pa rnams la", "T1558": "非生彼地", "T1559": "於彼受生眾生"},
+      "rationale": "The base text is meaningless ('ve', 'keṣu'). The MS and all translations give 'na vai teṣūpapannānāṃ', 'for those born in them (the upper dhyānas)'. If the error is only in our transcription, this entry should move to transcription_suspects."
+    },
+    {
+      "page": 442,
+      "pradhan": "dhyāneṣu saṃmukhīkurvanti/ nirmāṇacittavadyena te paśyanti",
+      "proposed": "dhyāneṣu saṃmukhīkurvanti nirmāṇacittavat, yena te paśyanti",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.8a line 9 (checked): '…dhyāneṣu saṃmukhīkurvanti nirmāṇacittavad yena te paśyanti'. There seems to be a stroke after -kurvanti that could be a daṇḍa, but it is not clear. The MS punctuation is not decisive.",
+        "tib": "bsam gtan gnyis pa la sogs pa dag na ni sprul pa'i sems bzhin du … mngon sum du byed do: 'like the nirmāṇacitta' goes with 'make present', and 'gang gis … mthong ba' is a relative clause on the consciousness.",
+        "xuanzang": "生上起下如起化心，故能見聞觸及發表: 'arising [above] they produce the lower like producing the nirmāṇacitta; therefore they can see…'.",
+        "paramartha": "彼能令現前，譬如變化心，彼由此識能見聞觸: the simile goes with 令現前.",
+        "yasomitra": "y35365–67 'nirmāṇacittavad iti. yathādharabhūmikaṃ nirmāṇacittaṃ … nirmātāraḥ saṃmukhīkurvanti. tadvat.' The comparison is with saṃmukhīkaraṇa.",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's daṇḍa, 'nirmāṇacittavad yena te paśyanti…' is a relative clause without a main clause."
+      },
+      "ms_ref": [{"side": "8.8a", "line": 9}],
+      "witnesses": {"MS": "saṃmukhīkurvanti nirmāṇacittavad yena te paśyanti", "Tib": "sprul pa'i sems bzhin du … mngon sum du byed do", "T1558": "生上起下如起化心", "T1559": "彼能令現前，譬如變化心", "Yaś": "nirmāṇacittavad iti … saṃmukhīkurvanti. tadvat."},
+      "rationale": "The simile of the nirmāṇacitta qualifies the making present of a lower-stage consciousness. That is how Yaśomitra glosses it, and the Tibetan and both Chinese versions agree. The daṇḍa therefore belongs after nirmāṇacittavat. 'yena te paśyanti … samutthāpayanti' is a relative clause on that consciousness."
+    },
+    {
+      "page": 442,
+      "pradhan": "atadvāniti kimarthaṃ? samanvāgataḥ/ śuddhakena prayogato'pi",
+      "proposed": "atadvān iti kimartham? samanvāgataḥ śuddhakena prayogato 'pi",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 8.8b lines 3–4 (checked): '…atadvān iti kimarthaṃ' at the end of line 3; line 4: 'samanvāgataḥ | śuddhakena prayogato 'pi nirvedhabhāgīyaṃ'. The MS has a mark after samanvāgataḥ, so Pradhan follows the MS.",
+        "tib": "dag pa pa dang ldan pa ni sbyor ba las kyang nges par 'byed pa'i cha dang mthun pa'i dag pa pa 'thob: 'one endowed with the śuddhaka' = samanvāgataḥ śuddhakena, as one phrase.",
+        "xuanzang": "為遮已成更得少分: 'to exclude one already endowed getting a further part', with no break.",
+        "paramartha": "not clearly covering the phrase division",
+        "yasomitra": "y35386 'prayogato nirvedhabhāgīyam iti'. It does not settle the division.",
+        "pradhan_fn": "none",
+        "other": "The instrumental śuddhakena has no construction except with samanvāgataḥ ('endowed with'), as in 'asamanvāgatas tena' just above."
+      },
+      "ms_ref": [{"side": "8.8b", "line": 3}, {"side": "8.8b", "line": 4}],
+      "witnesses": {"MS": "samanvāgataḥ | śuddhakena", "Tib": "dag pa pa dang ldan pa ni sbyor ba las kyang", "T1558": "已成更得少分"},
+      "rationale": "'samanvāgataḥ śuddhakena' is one phrase, matching 'asamanvāgatas tena' in the preceding explanation. Pradhan's daṇḍa, taken over from the MS, leaves śuddhakena without a construction. The Tibetan renders the phrase as a unit."
+    },
+    {
+      "page": 442,
+      "pradhan": "parihāṇito vā hānabhāgīyam",
+      "proposed": "parihāṇito 'pi hānabhāgīyam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.8b line 4 (checked): 'pratilabhate | parihāṇito vā hānabhāgīyam | ata evocyate'. The MS has vā.",
+        "tib": "yongs su nyams pa las kyang nyams pa'i cha dang mthun pa 'thob bo: kyang = api, parallel to 'sbyor ba las kyang'.",
+        "xuanzang": "及由退得順退分定: 及 'and', which does not decide.",
+        "paramartha": "由退故得退分定: no particle.",
+        "yasomitra": "y35388 'parihāṇito 'pi hānabhāgīyam iti' (pratīka); y35391 'yasmāt parihīṇo 'pi hānabhāgīyaṃ labhate'.",
+        "pradhan_fn": "fn 5: Y. api.",
+        "other": "api is parallel to 'prayogato 'pi'. Both name ways of gaining śuddhaka other than vairāgya and upapatti, which is why 'atadvān' is specified."
+      },
+      "ms_ref": [{"side": "8.8b", "line": 4}],
+      "witnesses": {"MS": "parihāṇito vā", "Tib": "yongs su nyams pa las kyang", "Yaś": "parihāṇito 'pi hānabhāgīyam"},
+      "rationale": "Yaśomitra's pratīka and the Tibetan (kyang) read api, parallel to 'prayogato 'pi'. 'ata evocyate', which comes next, depends on the point that one 'also' gains hānabhāgīya by falling away. vā is not wrong, but it weakens the parallel, and the MS supports it, so the change is only possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 440, "base": "saṃtate-radhyātmasaṃprasādaḥ", "probably": "saṃtater adhyātmasaṃprasādaḥ (line-break hyphen)"},
+    {"page": 441, "base": "kiṃ pu-naḥ", "probably": "kiṃ punaḥ"},
+    {"page": 442, "base": "yāvadvijñapti samutthāpayanti", "probably": "yāvad vijñaptiṃ samutthāpayanti (MS 8.8a l.10 'vijñaptiṃ'; anusvāra likely lost in transcription)"},
+    {"page": 442, "base": "vītarā- gatvānna", "probably": "vītarāgatvān na"},
+    {"page": 441, "base": "nāsti' / bhagavatā' / dhyānaṃ'", "probably": "stray pencil marks, no text"}
+  ],
+  "notes": "MS sides 8.6a–8.8b are clear and readable. The OCR of 8.6a line 9 is a repetition loop. Not proposed: (1) p.440 'naiva tu pūrvācāryā evaṃ nirdiśanti sma yāvantaḥ prajñāntam'. The MS (8.6b l.11, checked) has 'yāvantaḥ prajñāntaṃ' as Pradhan prints it. The Tibetan 'ji snyed mngon pa' and Paramārtha's 不隨可知所有法 might reflect something like 'yāvantaḥ prajñāyante', but the evidence is too weak for a proposal, and the passage deserves a look by an editor. (2) Pradhan's parentheses around 'upakārakatvāditi cet' are unnecessary: the MS (8.6b l.10) has the words. Pradhan's 'upakārakataratvāt' against MS 'upakāratara-' and Yaś 'upakara-' is a matter of form, with no change in sense; Tib 'ches phan pa' confirms the comparative. (3) 'śraddhā prasādaḥ': Yaś (y35311) analyses it as the karmadhāraya 'śraddhāprasādaḥ'. This is only a question of word spacing. (4) In the kārikā p.442, 'upekṣā pravido' is the MS reading (8.8a l.1), against G.'s 'ca vido'. It is left as is. (5) 'nirvāta-' vs Yaś 'nivāta-' (p.441) are both good words."
+}

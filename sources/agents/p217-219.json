@@ -1,0 +1,127 @@
+{
+  "chunk": "p217-219",
+  "proposals": [
+    {
+      "page": 217,
+      "pradhan": "manuṣyā bhayavarjitāḥ",
+      "proposed": "manuṣyā bhayatarjitāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.22b line 3 (middle of the line): 'manuṣyā bhayavarjjitāḥ', i.e. the MS has v, like Pradhan.",
+        "tib": "'jigs pas skrag pa'i mi rnams = 'people terrified by fear' (s7783), not 'free from fear'",
+        "xuanzang": "眾人怖所逼 'people driven by fear'",
+        "paramartha": "怖畏所逼惱 'tormented by fear'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 217 fn 5: D. tarjitāḥ",
+        "other": "The verse says people go for refuge to mountains, groves and shrines because they are afraid. 'bhayavarjitāḥ' ('free from fear') makes no sense as the motive. The Pāli parallel of the verse (Dhp 188) reads bhayatajjitā."
+      },
+      "ms_ref": [{"side": "4.22b", "line": 3}],
+      "witnesses": {"MS": "bhayavarjjitāḥ", "Tib": "'jigs pas skrag pa'i mi rnams", "T1558": "眾人怖所逼", "T1559": "怖畏所逼惱"},
+      "rationale": "All three translations render 'threatened or driven by fear', which needs tarjitāḥ. The MS reading varjitāḥ, which Pradhan prints, says the opposite and is an easy t/v slip or a substitution of a familiar compound. The correction restores the verse's logic: people go for refuge because they are afraid."
+    },
+    {
+      "page": 217,
+      "pradhan": "ārāmānvṛkṣāṃścaityāṃśca",
+      "proposed": "ārāmāṃś caityavṛkṣāṃś ca",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.22b line 3: 'ārāmān vṛkṣāṃś caityāṃś ca', the same as Pradhan.",
+        "tib": "kun dga' dang ni mchod gnas kyi / ljon shing rnams = 'parks and the trees of shrines', i.e. caityavṛkṣān",
+        "xuanzang": "園苑及叢林，孤樹制多等 (lists trees and caityas separately; free verse rendering)",
+        "paramartha": "園苑樹支提 (ambiguous: 'trees, caityas' or 'caitya-trees')",
+        "yasomitra": "y19893-19894: pratīka 'caityavṛkṣāṃś ceti', gloss 'caityakalpitā vṛkṣāś caityavṛkṣāḥ'",
+        "pradhan_fn": "p. 217 fn 4: Y. D. caityavṛkṣāṃś ca",
+        "other": "Both readings scan as 8 syllables."
+      },
+      "ms_ref": [{"side": "4.22b", "line": 3}],
+      "witnesses": {"MS": "ārāmān vṛkṣāṃś caityāṃś ca", "Tib": "kun dga' dang ni mchod gnas kyi ljon shing", "T1558": "園苑及叢林，孤樹制多", "T1559": "園苑樹支提", "Yaś": "caityavṛkṣāṃś ceti"},
+      "rationale": "Yaśomitra's pratīka quotes caityavṛkṣān and explains the compound, so his bhāṣya had it. The Tibetan agrees. The MS has the common Udānavarga-type wording, so the change rests on Yaś and the Tibetan against the MS and is only possible."
+    },
+    {
+      "page": 218,
+      "pradhan": "na tvatra saṃtāne mayā brahmacaryaṃ na kartavyam",
+      "proposed": "na tv atra saṃtāne mayābrahmacaryaṃ na kartavyam",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.23a line 7: '...ntāne mayā' followed by a faded patch, then '...ryaṃ na kartavyam'. The script does not separate words, and mayā+abrahmacaryaṃ and mayā brahmacaryaṃ are written identically, so the MS cannot decide the division.",
+        "tib": "bdag gi rgyud 'di la mi tshangs par spyod par mi bya'o = 'I shall not practise non-brahmacarya with this person (saṃtāna)'",
+        "xuanzang": "言我皆當離非梵行 'I shall abstain from non-brahmacarya'",
+        "paramartha": "謂我今不應作婬欲 'I shall not engage in sexual intercourse'",
+        "yasomitra": "y19919: 'na tv asmāt saṃtānāgamyācarāt prativiramāmīty abhiprāyaḥ'",
+        "pradhan_fn": "none",
+        "other": "The vow being denied is abstention from abrahmacarya, the precept named just after: 'nābrahmacaryāt'."
+      },
+      "ms_ref": [{"side": "4.23a", "line": 7}],
+      "witnesses": {"MS": "mayā[faded]ryaṃ na kartavyam (undivided script)", "Tib": "mi tshangs par spyod par mi bya'o", "T1558": "我皆當離非梵行", "T1559": "我今不應作婬欲", "Yaś": "na tv asmāt saṃtānāgamyācarāt prativiramāmi"},
+      "rationale": "As Pradhan divides it, the upāsaka is made to say 'I must not practise brahmacarya (celibacy) with this person', which is absurd. The vow he does not take is 'I must not commit abrahmacarya', so the text is mayā + abrahmacaryaṃ. All translations and Yaśomitra show this."
+    },
+    {
+      "page": 218,
+      "pradhan": "kathaṃ kṛtātikramo'pyātmani māviṣkuryāditi",
+      "proposed": "kathaṃ kṛtātikramo'py ātmānam āviṣkuryād iti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.23b line 2 (right half): 'kṛtātikramo 'py ātmani māviṣkuryād iti', the same as Pradhan.",
+        "tib": "ji ltar na 'das par byas kyang bdag nyid 'chags par 'gyur snyam nas = 'thinking: how, even having transgressed, may he confess himself'",
+        "xuanzang": "云何令彼若犯戒時便自發露能防後犯 'so that, when he transgresses, he reveals it himself'",
+        "paramartha": "如實發露顯示自失 'reveals truthfully and shows his own fault'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The point is that the precept against lying makes a transgressor confess instead of denying ('nāham evam akārṣam'). A negative 'mā' reverses the argument."
+      },
+      "ms_ref": [{"side": "4.23b", "line": 2}],
+      "witnesses": {"MS": "ātmani māviṣkuryād", "Tib": "bdag nyid 'chags par 'gyur", "T1558": "便自發露", "T1559": "如實發露顯示自失"},
+      "rationale": "Read as ātmani mā āviṣkuryāt, the purpose clause says the transgressor should not reveal his offence. That contradicts the reasoning and all three translations, which have him confess. ātmānam āviṣkuryāt ('reveal himself, confess') is the closest restoration: the MS has only lost the ā of tmā and changed na to ni. An alternative is ātmanāviṣkuryāt ('reveal by himself'). In either case the 'mā' must go."
+    },
+    {
+      "page": 219,
+      "pradhan": "atyāsevitena durgatigamanābhidhānam / tatprasaṅge nābhīkṣṇamakuśala",
+      "proposed": "atyāsevitena durgatigamanābhidhānaṃ tatprasaṅgenābhīkṣṇam akuśala",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 4.24a lines 4-5: '...durgatigamanābhidhānaṃ | tatprasaṅgenābhīkṣṇam akuśalasaṃtati...'. The script is continuous, so the MS supports the letters but not a division.",
+        "tib": "ha cang kun du bsten pas ngan 'gror 'gro bar gsungs pa ni de'i zhar la mi dge ba'i rgyun yang dang yang du 'jug pas ... phyir ro: one sentence, de'i zhar la = tatprasaṅgena, with no negation",
+        "xuanzang": "然說數習墮惡趣者，顯數飲酒能令身中諸不善法相續轉故: one sentence, no negation",
+        "paramartha": "由愛習此數數惡行相續生故 (s7846): no negation",
+        "yasomitra": "y20006: 'atyāsevitena madyapānena durgatigamanābhidhānaṃ tatprasaṅgena madyapānaprasaṅgena abhīkṣṇam ajasram akuśalasaṃtatipravṛtteḥ'; y20013-14: 'ākṣepāt vṛttilābhād vā durgatigamanābhidhānam iti saṃbandhanīyaṃ'",
+        "pradhan_fn": "none",
+        "other": "The ablatives pravṛtteḥ, ākṣepāt and vṛttilābhāt give the reason for durgatigamanābhidhānam, so no daṇḍa can stand between them."
+      },
+      "ms_ref": [{"side": "4.24a", "line": 4}, {"side": "4.24a", "line": 5}],
+      "witnesses": {"MS": "durgatigamanābhidhānaṃ tatprasaṅgenābhīkṣṇam (continuous script)", "Tib": "de'i zhar la ... yang dang yang du", "T1558": "顯數飲酒能令身中諸不善法相續轉故", "Yaś": "tatprasaṅgena madyapānaprasaṅgena abhīkṣṇam"},
+      "rationale": "Pradhan's division 'tatprasaṅge nābhīkṣṇam' brings in a negation that reverses the sense ('not constantly'). His daṇḍa also cuts the reasons off from the statement they explain. Yaśomitra quotes 'tatprasaṅgena ... abhīkṣṇam' and tells the reader to construe the ablatives with durgatigamanābhidhānam, and the Tibetan and Xuanzang have one unnegated sentence."
+    },
+    {
+      "page": 219,
+      "pradhan": "surā anāsavaḥ",
+      "proposed": "surā annāsavaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Side 4.24a line 7 (whole-side view, part 2): the half-line after 'ko 'rthaḥ / surā' begins '...nnasāvaḥ / maireyaṃ dravyāsavaḥ'. This agrees with Pradhan's note MS annasāvaḥ (anna- with the āsava letters transposed).",
+        "tib": "'bru'i chang ni zas las sbyar ba'i btung ba'o = 'surā is a drink prepared from food (grain)'",
+        "xuanzang": "not in the aligned segments",
+        "paramartha": "酒謂飲酒 (no help)",
+        "yasomitra": "y20015-20016: 'annāsava iti. taṇḍulakṛtaḥ.'",
+        "pradhan_fn": "p. 219 fn 4: MS. annasāvaḥ",
+        "other": "It parallels 'maireyaṃ dravāsavaḥ'. 'anāsavaḥ' ('not a liquor') contradicts the definition."
+      },
+      "ms_ref": [{"side": "4.24a", "line": 7}],
+      "witnesses": {"MS": "(a)nnasāvaḥ", "Tib": "zas las sbyar ba'i btung ba", "Yaś": "annāsava iti. taṇḍulakṛtaḥ"},
+      "rationale": "Surā is defined as a liquor made from food (rice), as Yaśomitra's pratīka and gloss and the Tibetan show. The MS also has the double n. 'anāsavaḥ' is a non-reading. Pradhan's base text as transcribed may differ from what he printed: if he printed annāsavaḥ, this is a transcription slip."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 217, "base": "so'ṣṭādaśāveṇikānbuddharmānityapare", "probably": "so'ṣṭādaśāveṇikān buddhadharmān ity apare (MS 4.22b l.2 '...ddhadharmān'; Tib sangs rgyas kyi chos)"},
+    {"page": 218, "base": "nāhamevamahā rṣamiti", "probably": "nāham evam akārṣam iti (MS 4.23a l.10 / 4.23b l.2 'nāham evam akā|rṣam iti'; Tib bdag gis de lta bu ma byas so). If Pradhan really printed 'mahā rṣam', it is a misprint to correct."},
+    {"page": 218, "base": "kathaṃ bhadantaglāna upasthātavyaḥ", "probably": "kathaṃ bhadanta glāna upasthātavyaḥ"},
+    {"page": 218, "base": "\"prakṛtisāvadyaṃ madyamiti vinayadharāḥ", "probably": "prakṛtisāvadyaṃ madyam iti vinayadharāḥ (stray opening quotation mark; the quotation starts at 'kathaṃ bhadanta')"},
+    {"page": 219, "base": "[ya ime trayaḥ", "probably": "ya ime trayaḥ (stray bracket)"}
+  ],
+  "notes": "The MS (4.22a-4.24b) is legible for this stretch. Line 1 of 4.22b and 4.23b is an unrelated strip, and the OCR there is noise. On 4.24a line 2 the OCR loops ('mā bhūt' twice). The image shows 'madanīyamātrāṇi niyamāt' with an insertion mark above (Pradhan fn: MS mātrāṇi niyamanāt). Yaś y19966 has madanīyamātrāniyamāt. Pradhan's -aniyamanāt is acceptable, so I record no change. 'tadadhiṣṭhāt' (p. 218) is the MS reading (4.23a l.7/8 '...tadadhi|ṣṭhāt kāma-'). It is fine as an ablative adjective (tad-adhiṣṭha) agreeing with -aṅgāt. On p. 219 Pradhan's bracketed '[vartamānebhya eva skandhāyatanadhātubhyaḥ]' after 'āpyate' is in the MS (4.24a l.11), but the Tibetan (s7858) lacks it there, and the same phrase recurs a line later. It looks like a dittography or anticipatory gloss, and the bracket is justified. Pradhan's daṇḍa after 'labhyate' before 'sattvādhiṣṭhānapravṛttatvāt' (p. 219) cuts the reason off from 'vartamānebhya eva ... labhyate', and the Tibetan construes them together. The point is minor, so I have not recorded it. 'yo bhikṣūn pūjayati' (p. 217): Yaś has bhikṣuṃ, but the MS (4.22a l.10) has bhikṣūn, and I keep Pradhan. The Tibetan alignment for s7794-7801 and s7814-7824 mixes D4090 with D4091/D4095 (other texts); I used only the D4090 lines where they were marked."
+}

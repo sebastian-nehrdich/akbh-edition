@@ -1,0 +1,107 @@
+{
+  "chunk": "p142-144",
+  "proposals": [
+    {
+      "page": 142,
+      "pradhan": "dṛṣṭyādīnāṃ paraṃparāsaṃprayogāt",
+      "proposed": "dṛṣṭyādīnāṃ parasparāsaṃprayogāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.29a line 6 (right end): clearly परस्परासंप्रयो[गात्], i.e. parasparāsaṃprayo-, the last akṣaras lost at the damaged edge.",
+        "tib": "not in the aligned Tibetan segments (no help)",
+        "xuanzang": "no help (not covered by the aligned text)",
+        "paramartha": "no help",
+        "yasomitra": "y15668-y15671: kasmāt. parasparāsaṃprayogāt. na hi dṛṣṭir dṛṣṭyā saṃprayujyate. rāgo vā rāgeṇa.",
+        "pradhan_fn": "none",
+        "other": "The argument is that views (and other kleśas) are not associated with each other, so avidyā, if it were all kleśas, could not be associated with view; 'mutual' (paraspara) is required, not 'succession' (paraṃparā)."
+      },
+      "ms_ref": [{"side": "3.29a", "line": 6}],
+      "witnesses": {"MS": "parasparāsaṃprayo[gāt]", "Yaś": "parasparāsaṃprayogāt (y15669), glossed na hi dṛṣṭir dṛṣṭyā saṃprayujyate"},
+      "rationale": "Pradhan's paraṃparā- ('in succession') gives no sense: the point is that dṛṣṭi etc. are not associated with one another, as Yaśomitra's pratīka and gloss show. The MS reads parasparā- as well."
+    },
+    {
+      "page": 142,
+      "pradhan": "saṃprakhyānābhāve'pi tathaiva doṣo",
+      "proposed": "saṃprakhyānābhāvo vā tathaiva doṣo",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.29a line 8 ends ...संप्रख्यानाभावो (saṃprakhyānābhāvo) at the damaged right edge (one akṣara may be lost there, as at 'dharmānta[raṃ]' at the end of line 7); 3.29b line 1 begins तथैव दोषो. So the MS has the nominative -bhāvo, not -bhāve 'pi; a following vā would have stood in the lost edge.",
+        "tib": "gal te gsal ba ma yin pa zhig gam/ gsal ba med pa zhig yin na ... : 'if it is either something that is not saṃprakhyāna or the absence of saṃprakhyāna' — two alternatives joined by gam (= vā).",
+        "xuanzang": "為異了知、為此非有？二俱有過 — two alternatives ('other than knowing' or 'its non-existence'), both faulty.",
+        "paramartha": "為非了別、為了別無？若爾，二皆有失 — same two alternatives.",
+        "yasomitra": "y15687-y15689: yan na saṃprakhyānaṃ ... saṃprakhyānābhāvas tarhi — he treats the two as separate alternatives, the second as the nominative saṃprakhyānābhāvaḥ.",
+        "pradhan_fn": "p.142 fn 4: MS. asaṃprakhyāna... (placement uncertain)",
+        "other": "Construction: yadi yan na saṃprakhyānaṃ saṃprakhyānābhāvo vā, tathaiva doṣo yathāvidyāyām."
+      },
+      "ms_ref": [{"side": "3.29a", "line": 8}, {"side": "3.29b", "line": 1}],
+      "witnesses": {"MS": "saṃprakhyānābhāvo [edge lost] tathaiva doṣo", "Tib": "gsal ba ma yin pa zhig gam/ gsal ba med pa zhig yin na", "T1558": "為異了知、為此非有", "T1559": "為非了別、為了別無", "Yaś": "yan na saṃprakhyānaṃ ... saṃprakhyānābhāvas tarhi"},
+      "rationale": "The sentence offers two definitions of asaṃprakhyāna, 'what is not knowing' or 'the absence of knowing', both of which fall to the same objection; all three translations and Yaśomitra's commentary have the two alternatives in parallel. The MS reads the nominative saṃprakhyānābhāvo; Pradhan's locative with api breaks the parallel. vā is restored from the Tibetan gam and the Chinese 為…為 (the MS edge is lost at this point)."
+    },
+    {
+      "page": 142,
+      "pradhan": "parijñānānnicchāyo nivṛta",
+      "proposed": "parijñānānnicchāyo nirvṛta",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.29b line 5 (row 4 L) ends ...परिज्ञानान्निश्छायो नि, and line 6 (row 4 R) begins वृत इति; I see no clear repha on the vṛ, so the MS seems to read ni-vṛta like Pradhan (the repha may be lost, the akṣara is cramped at the start of the half-line).",
+        "tib": "grib ma med par mya ngan las 'das so — 'without shadow, he has attained nirvāṇa' (mya ngan las 'das = nirvṛta).",
+        "xuanzang": "無影寂滅 — 'shadowless, extinguished'.",
+        "paramartha": "無影般涅槃 — 'shadowless, parinirvṛta'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Sūtra formula nicchāyo nirvṛtaḥ (cf. Pāli nicchāto nibbuto); nivṛta 'covered/turned back' makes no sense here. nir/ni confusion is a common scribal slip."
+      },
+      "ms_ref": [{"side": "3.29b", "line": 5}, {"side": "3.29b", "line": 6}],
+      "witnesses": {"MS": "nicchāyo ni|vṛta iti (repha not visible)", "Tib": "grib ma med par mya ngan las 'das so", "T1558": "無影寂滅", "T1559": "無影般涅槃"},
+      "rationale": "The quoted sūtra ends with the liberated person being 'shadowless and extinguished'; Tibetan mya ngan las 'das, Xuanzang 寂滅 and Paramārtha 般涅槃 all render nirvṛta. nivṛta is a wrong lexeme, either a scribal loss of the repha or a misprint."
+    },
+    {
+      "page": 144,
+      "pradhan": "vijānāti no tu nīlaṃ manovijñānena",
+      "proposed": "vijānāti no tu nīlam iti manovijñānena",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.31a line 2 ends ...विजानाति । नो तु नी[...] at the damaged right edge; line 3 (row 3 L) begins मनोविज्ञानेन नीलं विजानाति नीलमिति च विजा-. The akṣaras after nī are lost at the edge, so the MS cannot decide between nīlaṃ and nīlam iti.",
+        "tib": "mig gi rnam par shes pas ni sngon po rnam par shes kyi sngon po'o zhes bya bar ni rnam par mi shes so — 'knows blue but does not know \"it is blue\"' (zhes bya bar = iti).",
+        "xuanzang": "如說眼識但能了青不了是青 — 'not knowing that it is blue'.",
+        "paramartha": "由眼識但識青，不能識此是青.",
+        "yasomitra": "Here only manovijñānena nīlaṃ vijānātīti / nīlam iti ca vijānātīti (y15862-y15864); the same sūtra is quoted at y3350: cakṣurvijñānasamaṃgī nīlaṃ vijānāti no tu (MS 'nohati') nīlam iti.",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 also: 但能了青不了是青. The contrast with the following nīlam iti ca vijānāti requires nīlam iti in the first member as well."
+      },
+      "ms_ref": [{"side": "3.31a", "line": 2}, {"side": "3.31a", "line": 3}],
+      "witnesses": {"MS": "no tu nī[edge lost]", "Tib": "sngon po'o zhes bya bar ni rnam par mi shes so", "T1558": "不了是青", "T1559": "不能識此是青", "Yaś": "nīlaṃ vijānāti no tu nīlam iti (y3350)"},
+      "rationale": "As printed, 'eye-consciousness knows blue but does not know blue' contradicts itself. The sūtra contrasts knowing the object blue with knowing it under the name 'blue' (the point of adhivacana); all translations and Yaśomitra's quotation of the same sūtra at y3350 have nīlam iti. The MS breaks off at the edge after nī-."
+    },
+    {
+      "page": 144,
+      "pradhan": "ubhābhyāṃsaṃprayogāt",
+      "proposed": "ubhābhyām asaṃprayogāt",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.31a line 10: ...स्पर्श उभाभ्यामसंप्रयोगात् — clearly ubhābhyām asaṃprayogāt.",
+        "tib": "gnyi ga dang mtshungs par mi ldan pa'i phyir — 'because not associated with both'.",
+        "xuanzang": "no direct rendering of the reason",
+        "paramartha": "與二不相應故 — 'because not associated with the two'.",
+        "yasomitra": "not commented at this word; y15884 defines naivavidyānāvidyā as kuśalasāsravā and anivṛtāvyākṛtā prajñā.",
+        "pradhan_fn": "none",
+        "other": "Contrast with the preceding vidyāvidyābhyāṃ saṃprayuktatvāt: the third kind of contact is the one associated with neither."
+      },
+      "ms_ref": [{"side": "3.31a", "line": 10}],
+      "witnesses": {"MS": "ubhābhyāmasaṃprayogāt", "Tib": "gnyi ga dang mtshungs par mi ldan pa'i phyir", "T1559": "與二不相應故"},
+      "rationale": "The 'neither vidyā nor avidyā' contact is so called because it is not associated with either; the printed ubhābhyāṃ saṃprayogāt says the opposite. The MS, the Tibetan and Paramārtha all have the negation."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 142, "base": "satyavanna karmaphalānāmasaṃprakhyānam", "probably": "satyaratnakarmaphalānāmasaṃprakhyānam (MS 3.29a l.8 clearly सत्यरत्नकर्म्मफलानाम्; Tib bden pa dang dkon mchog dang las dang 'bras bu; cf. Yaś y6570 satyaratnakarmaphalābhisaṃpratyaya). Pradhan has no footnote here, so he most likely printed satyaratna-; if he really printed satyavanna, it must be emended (certain)."},
+    {"page": 143, "base": "keciddhi sakṛṃnipātameva sparśaṃ", "probably": "keciddhi saṃnipātameva sparśaṃ (Tib 'dus pa nyid; MS sannipātam eva)"},
+    {"page": 143, "base": "ṣaṣṭho'dhivaca- nāhvaya //30//", "probably": "ṣaṣṭho'dhivacanāhvayaḥ //30//"},
+    {"page": 144, "base": "kaḥ puna śeṣaḥ", "probably": "kaḥ punaḥ śeṣaḥ (MS punaḥ)"}
+  ],
+  "notes": "Right edges of the 3.29a/b, 3.30a/b and 3.31a/b photographs are damaged, so the last akṣara(s) of many lines are lost (as Pradhan's footnotes also say); this affects the vā in proposal 2 and the nīlam iti in proposal 4. 3.30a line 1 OCR is a repetition loop (ignore). Considered and rejected: atibahuvistara prasāriṇī (Yaś atibahuvistaraprakāravisāriṇī and Tib rnam pa suggest prakāra, but the MS 3.30b l.9-10 reads atibahuvi[sta]|raprasāriṇī like Pradhan); the first sūtra quotation lacks dharmāṇāṃ in the MS OCR (3.30a l.9) but this is merely different; Y. sparśabhāvena vyavasthitāḥ vs Pradhan sparśabhāve vyavasthāpitā (MS = Pradhan, Tib rnam par gzhag). The Tibetan alignment for s5221 and s5229 is missing and some segments are shifted by one sentence."
+}

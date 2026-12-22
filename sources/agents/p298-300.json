@@ -1,0 +1,273 @@
+{
+ "chunk": "p298-300",
+ "proposals": [
+  {
+   "page": 298,
+   "pradhan": "sidhyatyajāta iti yo vinaṣṭaḥ iti veti",
+   "proposed": "sidhyatyajāta iti vā vinaṣṭa iti veti",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 5.17a line 3 (right half): after 'sidhyatyajāta iti' the MS has a ligature read as 'vā' (ba-shaped akṣara with ā-stroke), then 'vinaṣṭa iti veti'. There is no 'yo'. OCR 'bodhinaṣṭa' is this same 'vā vi-'.",
+    "tib": "D4090: ji ltar na ma skyes pa zhes bya ba'am / zhig pa zhes bya ba 'di 'grub = 'ajāta iti vā vinaṣṭa iti vā'. D4091: ma skyes pa'am zhig pa.",
+    "xuanzang": "如何可得成，未已生已滅: no relative pronoun.",
+    "paramartha": "此言云何成？謂此法未生、此法已滅: no relative pronoun.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "'yo vinaṣṭaḥ iti' cannot be construed: what is to be established is the two predicates 'ajāta' and 'vinaṣṭa', each followed by iti. The 'yo' probably comes from the definition 'yo vinaṣṭaḥ so 'tītaḥ' a few lines earlier."
+   },
+   "ms_ref": [
+    {
+     "side": "5.17a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "ajāta iti vā vinaṣṭa iti veti",
+    "Tib": "ma skyes pa zhes bya ba'am zhig pa zhes bya ba",
+    "T1558": "未已生已滅",
+    "T1559": "此法未生、此法已滅"
+   },
+   "rationale": "The question is how the two predications 'unarisen' and 'perished' can hold of a dharma that exists by its own nature. Pradhan's 'yo vinaṣṭaḥ iti' adds a relative pronoun that has no construction. The MS has 'vā' here, which gives the pair 'ajāta iti vā vinaṣṭa iti vā', exactly as the Tibetan renders it."
+  },
+  {
+   "page": 299,
+   "pradhan": "prāgabhāvo'sti paścādbhāva iti",
+   "proposed": "prāgabhāvo'sti paścādabhāva iti",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 5.17b line 2: 'prāgabhāvo 'sti paścādabhāva iti' (I see पश्चादभाव). OCR also has paścādabhāva.",
+    "tib": "phyis med pa yod do = 'there is a later non-existence'.",
+    "xuanzang": "有燈先無、有燈後無: 'later non-existence'.",
+    "paramartha": "先無有、燈後無.",
+    "yasomitra": "y25121: yathāsti dīpasya prāg abhāvo 'sti paścād abhāva iti vaktāro bhavaṃti.",
+    "pradhan_fn": "none",
+    "other": "The example illustrates 'asti' used of something non-existent (a nipāta), so both members must be abhāva. 'paścād bhāvaḥ' of the lamp would destroy the point. This may be a slip of our transcription rather than of Pradhan's print."
+   },
+   "ms_ref": [
+    {
+     "side": "5.17b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "paścādabhāva",
+    "Tib": "phyis med pa yod do",
+    "T1558": "有燈後無",
+    "T1559": "燈後無",
+    "Yaś": "paścād abhāva iti"
+   },
+   "rationale": "The example shows 'asti' used of a non-existent thing: 'there is the prior non-existence of the lamp, there is its later non-existence'. 'paścād bhāvaḥ' gives the opposite sense. The MS, Yaśomitra and all three translations have abhāva."
+  },
+  {
+   "page": 299,
+   "pradhan": "syānnoktaṃ syād bhūtvā na bhavatīti",
+   "proposed": "syānnoktaṃ syād abhūtvā bhavatīti",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 5.17b line 10: 'syān noktaṃ syād bhūtvā na bhavatīti': the MS, like Pradhan, seems to have 'na' before 'bhavatīti'. So the MS shares the corruption.",
+    "tib": "gal te ma 'ongs pa'i mig cig yod par gyur na ma byung ba las 'byung ngo zhes gsungs par mi 'gyur ro = 'it would not have been said: having not been, it comes to be' (abhūtvā bhavati).",
+    "xuanzang": "去來眼根若實有者，經不應說本無等言: 本無 = abhūtvā.",
+    "paramartha": "若未來眼根是有，則無此說，謂未有有等: 未有有 = abhūtvā bhavati.",
+    "yasomitra": "On the following objection, y25160-61: vartamāne 'dhvanīti vistaraḥ. vartamānabhāvenābhūtvā bhavatīty arthaḥ. The debate is about 'abhūtvā bhavati'.",
+    "pradhan_fn": "none at this place (fn 5 'Ms. drops na' belongs to nirudhyamānaṃ na kvacit, where the MS has no na)",
+    "other": "The sūtra just quoted says 'cakṣur abhūtvā bhavati bhūtvā ca prativigacchati'. A future eye that already existed contradicts the first clause, not 'bhūtvā na bhavati'. The objection that follows, 'varttamāne'dhvany abhūtvā bhavatīti cet', presupposes 'abhūtvā bhavati' here."
+   },
+   "ms_ref": [
+    {
+     "side": "5.17b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "syād bhūtvā na bhavatīti",
+    "Tib": "ma byung ba las 'byung ngo zhes",
+    "T1558": "本無等言",
+    "T1559": "未有有等"
+   },
+   "rationale": "If a future eye existed, the sūtra could not have said that it 'comes to be without having been'. It is the 'abhūtvā bhavati' clause that is at issue, as the next objection ('in the present time it comes to be without having been') shows. All three translations render abhūtvā bhavati. The MS shares Pradhan's reading, so this corrects a corruption in the transmitted text."
+  },
+  {
+   "page": 299,
+   "pradhan": "yadā tadālambanaṃ tathāsti",
+   "proposed": "yathā tadālambanaṃ tathāsti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 5.18a line 6: 'brūmaḥ / yathā tadālambanaṃ tathāsti /' (I see यथा तदालम्बनं तथास्ति). OCR also yathā.",
+    "tib": "de ji ltar na dmigs pa yin pa de ltar yod do = 'it exists in the way in which it is an object' (ji ltar ... de ltar = yathā ... tathā).",
+    "xuanzang": "我說彼有，如成所緣.",
+    "paramartha": "如成境界如此有.",
+    "yasomitra": "not commented directly (y25184-86 glosses abhūd bhaviṣyati ceti).",
+    "pradhan_fn": "none",
+    "other": "'yadā' has no correlative 'tadā'. The correlative is 'tathā', so the relative must be 'yathā'."
+   },
+   "ms_ref": [
+    {
+     "side": "5.18a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "yathā tadālambanaṃ tathāsti",
+    "Tib": "ji ltar na dmigs pa yin pa de ltar yod do",
+    "T1558": "如成所緣",
+    "T1559": "如成境界如此有"
+   },
+   "rationale": "The Sautrāntika answer is 'it exists in just the way in which it is an object', a yathā ... tathā correlation. Pradhan's 'yadā' has no correlative. The MS and all three translations have yathā."
+  },
+  {
+   "page": 299,
+   "pradhan": "kathaṃ tadālambanam abhūt bhaviṣyati ceti",
+   "proposed": "kathaṃ tadālambanam / abhūd bhaviṣyati ceti",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 5.18a line 6: after 'tadālambanam' there is a daṇḍa before 'abhū(t)'.",
+    "tib": "de'i ji ltar na dmigs pa yin zhe na / byung bar gyur pa dang / 'byung bar 'gyur ro zhes bya ba ste = question 'how is it an object?' followed by the answer 'as having been and as going to be'.",
+    "xuanzang": "如何成所緣？謂曾有、當有: question and answer.",
+    "paramartha": "云何成境界？已有當有: question and answer.",
+    "yasomitra": "y25184: abhūd bhaviṣyati ceti, cited as a separate pratīka.",
+    "pradhan_fn": "none",
+    "other": "Without the break, 'kathaṃ' would run into the answer."
+   },
+   "ms_ref": [
+    {
+     "side": "5.18a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "kathaṃ tadālambanam / abhūt",
+    "Tib": "ji ltar na dmigs pa yin zhe na / byung bar gyur pa dang 'byung bar 'gyur ro",
+    "T1558": "如何成所緣？謂曾有、當有",
+    "T1559": "云何成境界？已有當有",
+    "Yaś": "abhūd bhaviṣyati ceti"
+   },
+   "rationale": "'kathaṃ tadālambanam' is the opponent's follow-up question and 'abhūd bhaviṣyati ceti' is the answer ('as having been and as going to be'). Pradhan prints them as one sentence. The MS has a daṇḍa here, and all three translations and Yaśomitra's pratīka divide the passage this way."
+  },
+  {
+   "page": 300,
+   "pradhan": "trayodaśamapyāyatanaṃ syāt",
+   "proposed": "trayodaśamapyāyatanam ālambanaṃ syāt",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 5.18b line 4: 'syāt trayodaśamapyāyatanaṃ syāt / atha trayodaśam āyatanaṃ...': the MS seems to have no ālambanaṃ here, like Pradhan (the OCR of the stretch is garbled).",
+    "tib": "skye mched bcu gsum pa yang dmigs pa yin par 'gyur ro = 'the thirteenth āyatana too would be an object'.",
+    "xuanzang": "第十三處應是所緣 = 'the thirteenth āyatana would be an object'.",
+    "paramartha": "應立為第十三入以攝此境: 'a thirteenth āyatana would have to be set up to include this object'. This supports Pradhan's text or is a paraphrase.",
+    "yasomitra": "y25229: trayodaśam apy āyatanam ālaṃbanaṃ syād iti (pratīka); y25231: tad vijñānasyālaṃbanaṃ syāt.",
+    "pradhan_fn": "fn 6: Y. adds ālambanaṃ.",
+    "other": "The Vaibhāṣika's reductio is that a non-existent thing like a 13th āyatana would also be an object of consciousness. The next sentence ('...asya vijñānasya kim ālambanam') continues the topic of ālambana."
+   },
+   "ms_ref": [
+    {
+     "side": "5.18b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "trayodaśamapyāyatanaṃ syāt",
+    "Tib": "skye mched bcu gsum pa yang dmigs pa yin par 'gyur",
+    "T1558": "第十三處應是所緣",
+    "T1559": "應立為第十三入",
+    "Yaś": "trayodaśam apy āyatanam ālaṃbanaṃ syād iti"
+   },
+   "rationale": "If the non-existent can be an object, then the thirteenth āyatana too would be an object. That is the reductio, and Yaśomitra's pratīka, the Tibetan and Xuanzang all have 'ālambanam'. The MS and Paramārtha seem to lack it, so the shorter text may be old. The fuller reading still gives the sharper argument."
+  },
+  {
+   "page": 300,
+   "pradhan": "yāvatā tasya viśeṣastasyābhūtvābhāvasiddhiḥ",
+   "proposed": "yo vā tasya viśeṣastasyābhūtvābhāvasiddhiḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 5.18b line 6: 'naikatvāt / yo vā tasya viśeṣas tasyābhūtvābhāvasiddhiḥ' (I see यो वा). OCR also yovā.",
+    "tib": "yang na de'i bye brag gang yin pa de ma byung ba las 'byung bar 'grub ste = 'or else, whatever distinction it has, that has the establishment of coming to be without having been' (gang yin pa de = yo ... tasya; yang na = vā).",
+    "xuanzang": "若有少分體差別者，本無今有其理自成: 'if there is some distinction...'. A relative or conditional clause, not 'yāvatā'.",
+    "paramartha": "復次是未來境差別，未有有則成.",
+    "yasomitra": "y25268-69: yo vā tasya viśeṣaḥ. yo vā tasyānāgatasya paścād viśeṣo vartamānāvasthāyāṃ bhavati ...; y25272-73: tasyābhūtvābhāvasiddhiḥ. tasya viśeṣasya ...",
+    "pradhan_fn": "none",
+    "other": "'yāvatā' ('since, inasmuch as') leaves 'tasya viśeṣaḥ' without a construction and gives the correlative 'tasya' no antecedent. 'yo vā ... tasya' is a regular correlative pair."
+   },
+   "ms_ref": [
+    {
+     "side": "5.18b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "yo vā tasya viśeṣas",
+    "Tib": "yang na de'i bye brag gang yin pa de",
+    "T1558": "若有少分體差別者",
+    "T1559": "是未來境差別",
+    "Yaś": "yo vā tasya viśeṣaḥ"
+   },
+   "rationale": "The sentence is a relative–correlative: 'or whatever distinction it [the sound] has, for that, coming to be without having been is established'. Pradhan's 'yāvatā' destroys the relative clause and gives 'tasya' no antecedent. The MS, Yaśomitra's pratīka and the Tibetan (yang na ... gang yin pa de) all have 'yo vā'."
+  },
+  {
+   "page": 300,
+   "pradhan": "kalpamavoditaḥ sāyaṃ viśeṣāya paraiṣyati / sāyamavoditaḥ kalpaṃ viśeṣāya",
+   "proposed": "kalyamavoditaḥ sāyaṃ viśeṣāya paraiṣyati / sāyamavoditaḥ kalyaṃ viśeṣāya",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 5.19a line 2: 'yāvat sa mayā kalyam avoditaḥ sā-'. The akṣara after ka looks like the conjunct lya (OCR kalya). Line 3: 'sāyam avodita(ḥ) kalya(ṃ) viśeṣāya pareṣyati', where OCR reads kālya. In this script p and y are easily confused, so the image alone is not decisive, but it is compatible with lya in both places.",
+    "tib": "de ngas nang gtams na nub khyad par du 'gro / nub gtams na nang khyad par du 'gro = 'instructed by me in the morning, he goes to distinction in the evening; instructed in the evening, in the morning'.",
+    "xuanzang": "我旦教汝令暮獲勝，我暮教汝令旦獲勝: 旦 'morning' and 暮 'evening'.",
+    "paramartha": "若我朝教汝，暮至證勝得。若暮教汝，朝至證勝得: 朝 'morning'.",
+    "yasomitra": "not commented (y25297-98 cites only the sac ca sato part).",
+    "pradhan_fn": "fn 11 Ms. °vodita, fn 12 Ms. kalpa (second occurrence).",
+    "other": "kalya/kalyam = 'at dawn, in the morning' is the counterpart of sāyam 'in the evening'. kalpa 'aeon' makes no sense in the morning/evening antithesis."
+   },
+   "ms_ref": [
+    {
+     "side": "5.19a",
+     "line": 2
+    },
+    {
+     "side": "5.19a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "kalyam avoditaḥ ... sāyam avodita kalya(ṃ) (p/y uncertain)",
+    "Tib": "nang gtams na nub ... nub gtams na nang",
+    "T1558": "我旦教汝令暮獲勝，我暮教汝令旦獲勝",
+    "T1559": "朝教汝，暮至 ... 暮教汝，朝至"
+   },
+   "rationale": "The quoted saying contrasts morning and evening: instructed in the morning he reaches distinction by evening, instructed in the evening by morning. That requires kalyam/kalyaṃ 'in the morning' opposite sāyam, not kalpa 'aeon'. All three translations render 'morning', and the MS script (p/y) can be read lya."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 300,
+   "base": "etadeva nāmalambanam",
+   "probably": "etadeva nāmālambanam"
+  },
+  {
+   "page": 300,
+   "base": "santamevārstīti",
+   "probably": "santamevāstīti"
+  },
+  {
+   "page": 300,
+   "base": "anuttaraṃ cānurattarata",
+   "probably": "anuttaraṃ cānuttarata"
+  },
+  {
+   "page": 300,
+   "base": "phalotpatti varṇayanti",
+   "probably": "phalotpattiṃ varṇayanti (cf. fn 16 Ms. kālotpattiṃ)"
+  },
+  {
+   "page": 299,
+   "base": "kaścaiva māha",
+   "probably": "kaścaivamāha (kaścaivam āha; split by the anchor)"
+  }
+ ],
+ "notes": "Sides 5.16b–5.19a are legible. p. 300 'etat bhikṣur mama śrāvako': the MS (5.19a l. 2) also seems to read etat, but Tib 'tshur shog' and both Chinese versions (善來) suggest an imperative (ehi or etu). I did not propose it because the MS does not clearly support a change, but the editor may want to consider etu. p. 299 'tathā buddhyā gṛhyate': the MS clearly reads buddhyā (5.18a l. 9). Tib (sangs rgyas rnams kyis mkhyen) and Paramārtha (諸佛如來見彼亦爾) translate as if buddhaiḥ, but Xuanzang and Yaśomitra (y25192) support the general 'is grasped by the mind', so I made no proposal. p. 300 'nāma eva' (Y. nāmaiva) is MS hiatus spelling and is not recorded. Alignment: for s10377-s10399 the dossier also gives D4091 lines, which run parallel to D4090; I used D4090."
+}

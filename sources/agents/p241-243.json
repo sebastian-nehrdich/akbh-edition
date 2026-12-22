@@ -1,0 +1,431 @@
+{
+ "chunk": "p241-243",
+ "proposals": [
+  {
+   "page": 241,
+   "pradhan": "dharmapāṭhakaprāmāṇyāt / duṣṭanigrahārthaṃ yathā brāhmaṇā āhuḥ",
+   "proposed": "dharmapāṭhakaprāmāṇyād duṣṭanigrahārthaṃ / yathā brāhmaṇā āhuḥ",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.41a line 9 (right half): '...prāmāṇyād duṣṭanigrahārthaṃ yathā brāhmaṇā āhuḥ'; prāmāṇyād is written in sandhi with duṣṭa- (ddu ligature), no daṇḍa between them; after -ārthaṃ only a small gap before yathā.",
+    "tib": "rgyal pos chos 'don pa tshad mar byas nas mi bsgrungs pa chad pas bcad pa'i phyir 'phrog pa lta bu dang / 'di lta ste bram ze rnams na re ... : punishing the wicked is the king's purpose; the brahmin example begins a new clause.",
+    "xuanzang": "諸王等依世法律奪惡人財 : 'robbing the wicked' belongs to the kings.",
+    "paramartha": "如諸王由隨法文句量，為罰惡人故奪其物。又如婆羅門言 : 為罰惡人 goes with the kings, 又如婆羅門 starts the next example.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The kings take property 'for the punishment of the wicked' on the authority of the dharma-reciters; the brahmins' claim is a separate example, not undertaken duṣṭanigrahārtham."
+   },
+   "ms_ref": [
+    {
+     "side": "4.41a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "prāmāṇyād duṣṭanigrahārthaṃ yathā brāhmaṇā",
+    "Tib": "chos 'don pa tshad mar byas nas mi bsgrungs pa chad pas bcad pa'i phyir ... lta bu dang / 'di lta ste bram ze",
+    "T1558": "諸王等依世法律奪惡人財",
+    "T1559": "為罰惡人故奪其物。又如婆羅門言"
+   },
+   "rationale": "Pradhan's daṇḍa after prāmāṇyāt attaches duṣṭanigrahārthaṃ to the brahmins' example, where it makes no sense. All three translations make the punishment of the wicked the kings' motive, and the MS writes prāmāṇyād duṣṭa- in sandhi. The daṇḍa belongs after duṣṭanigrahārthaṃ."
+  },
+  {
+   "page": 241,
+   "pradhan": "ātmasukṛtaparitrāṇāya vā",
+   "proposed": "ātmasuhṛtparitrāṇāya vā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.41a line 9 (left): 'ātmasuhṛtparitrāṇāya vā', the akṣara after su is h with ṛ-hook (same shape as suhṛt on 4.41b line 2), not k; OCR 'muhūrta' also has h.",
+    "tib": "bdag gam mdza' bo yongs su bskyab pa'i phyir : 'to protect oneself or a friend' (mdza' bo = suhṛd).",
+    "xuanzang": "為救拔自身親友",
+    "paramartha": "為救濟自身及自眷屬",
+    "yasomitra": "y21278 (on the speech offences, 'pūrvavat' = this passage): ātmasuhṛtparitrāṇārthaṃ vā",
+    "pradhan_fn": "none",
+    "other": "Pradhan himself prints ātmasuhṛtparitrāṇāya a few lines later for kāmamithyācāra."
+   },
+   "ms_ref": [
+    {
+     "side": "4.41a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "ātmasuhṛtparitrāṇāya vā",
+    "Tib": "bdag gam mdza' bo yongs su bskyab pa'i phyir",
+    "T1558": "救拔自身親友",
+    "T1559": "救濟自身及自眷屬",
+    "Yaś": "ātmasuhṛtparitrāṇārthaṃ vā"
+   },
+   "rationale": "sukṛta ('good deed') gives no sense; the motive is protecting oneself or a friend. MS, Tibetan, both Chinese versions, Yaśomitra and Pradhan's own parallel two sentences later all have suhṛt."
+  },
+  {
+   "page": 241,
+   "pradhan": "dveṣajaṃ yadvairanipīḍanārtham",
+   "proposed": "dveṣajaṃ yad vairaniryātanārtham",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.41a line 9: 'dveṣajaṃ yad vairaniryātanārthaṃ' (nir + yā clearly, OCR 'vairanirvātanārthaṃ'); the parallel on 4.41b line 3 is also plainly vairaniryātanārthaṃ.",
+    "tib": "khon las nges par 'byung bar bya ba'i phyir : 'in order to get out of / settle an enmity' = vairaniryātana, not 'oppress'.",
+    "xuanzang": "為除怨",
+    "paramartha": "如為報怨 'to requite an enmity' = vairaniryātana",
+    "yasomitra": "y21279 dveṣajāḥ vairaniryātanārthaṃ (the speech offences 'pūrvavat', i.e. as here)",
+    "pradhan_fn": "none",
+    "other": "vairaniryātana 'revenge' is the stock term; the same emendation applies at the parallel for kāmamithyācāra (next proposal) and to p. 240 prāṇātipāta (outside this chunk, MS 4.41a line 2 'vairaniryatinārtham')."
+   },
+   "ms_ref": [
+    {
+     "side": "4.41a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "yad vairaniryātanārthaṃ",
+    "Tib": "khon las nges par 'byung bar bya ba'i phyir",
+    "T1558": "為除怨",
+    "T1559": "為報怨",
+    "Yaś": "vairaniryātanārthaṃ"
+   },
+   "rationale": "The hate-born theft is for taking revenge (vairaniryātana). MS, Yaśomitra's 'pūrvavat' gloss, the Tibetan and Paramārtha's 報怨 all point to niryātana; nipīḍana has no witness."
+  },
+  {
+   "page": 241,
+   "pradhan": "na caiṣāmaparasvasaṃjñā bhavati",
+   "proposed": "na caiṣāṃ na parasvasaṃjñā bhavati",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.41b line 2 (start): 'ti | na caiṣāṃ na parasvasaṃjñā bhavati | yac ca'; ṣāṃ carries an anusvāra and is followed by a separate na before para-.",
+    "tib": "de dag la bdag dang gzhan gyi 'du shes mi 'byung ba ni ma yin no : double negation 'it is not that the notion of (self and) other does not arise in them'.",
+    "xuanzang": "然彼取時有他物想 : 'yet when they take it they have the notion of another's property' (positive statement = double negation).",
+    "paramartha": "於彼無非他財想 (reflects a single negation like Pradhan's, or a loose rendering)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The point is that despite their claim 'svam ādatte' the brahmins still know the goods belong to others, so the act is real adattādāna arising from moha."
+   },
+   "ms_ref": [
+    {
+     "side": "4.41b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "na caiṣāṃ na parasvasaṃjñā bhavati",
+    "Tib": "bdag dang gzhan gyi 'du shes mi 'byung ba ni ma yin no",
+    "T1558": "然彼取時有他物想",
+    "T1559": "於彼無非他財想"
+   },
+   "rationale": "The MS has the double negation na caiṣāṃ na parasvasaṃjñā, which Pradhan seems to have read as caiṣām aparasva-. The Tibetan double negative and Xuanzang's positive 有他物想 render the MS reading. The sense is close, but the MS wording is attested and Pradhan's is not."
+  },
+  {
+   "page": 241,
+   "pradhan": "dveṣajo vairanipīḍanārtham",
+   "proposed": "dveṣajo vairaniryātanārtham",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.41b line 3 (start): 'dveṣajo vairaniryātanārthaṃ' clearly written.",
+    "tib": "khon las nges par 'byung bar bya ba'i phyir",
+    "xuanzang": "為除怨",
+    "paramartha": "如為報怨",
+    "yasomitra": "y21279 dveṣajāḥ vairaniryātanārthaṃ",
+    "pradhan_fn": "none",
+    "other": "Same as the theft parallel above."
+   },
+   "ms_ref": [
+    {
+     "side": "4.41b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "vairaniryātanārthaṃ",
+    "Tib": "khon las nges par 'byung bar bya ba'i phyir",
+    "T1558": "為除怨",
+    "T1559": "為報怨",
+    "Yaś": "vairaniryātanārthaṃ"
+   },
+   "rationale": "As in the preceding theft clause, the MS clearly reads vairaniryātana 'revenge', supported by Yaśomitra, the Tibetan and Paramārtha. Pradhan's nipīḍana is unsupported."
+  },
+  {
+   "page": 242,
+   "pradhan": "adhimātrabhūto hi tāṃ niṣṭhāpayati",
+   "proposed": "adhimātramūḍho hi tāṃ niṣṭhāpayati",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.42a line 6: 'mohena | adhimātramūḍho hi tāṃ niṣṭhāpayati'; the akṣara after tra is mū (u-hook) followed by ḍho; OCR also 'mātramūḍho'.",
+    "tib": "cher rmongs par gyur na (de) mthar phyin par byed do : 'having become extremely deluded, one completes it' (rmongs pa = mūḍha).",
+    "xuanzang": "由上品癡現前成故 (ambiguous between the two)",
+    "paramartha": "若人起最重品癡，能成就邪見 : personal subject, as with mūḍhaḥ.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": ""
+   },
+   "ms_ref": [
+    {
+     "side": "4.42a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "adhimātramūḍho hi",
+    "Tib": "cher rmongs par gyur na",
+    "T1558": "由上品癡現前",
+    "T1559": "若人起最重品癡"
+   },
+   "rationale": "The MS reads adhimātramūḍho, 'one who is extremely deluded completes it', and the Tibetan rmongs (= mūḍha) and Paramārtha's personal subject agree. Pradhan's adhimātrabhūto looks like a misreading of mū as bhū."
+  },
+  {
+   "page": 242,
+   "pradhan": "yaḥ paraṃ maraṇānniyamayya",
+   "proposed": "yaḥ paraṃ maraṇāya niyamayya",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.42b line 4: 'yaḥ paraṃ maraṇāya(/-va) niyamayya'; a full separate akṣara (ya/va) stands between ṇā and ni, with no n-conjunct, so the MS does not have maraṇān niyamayya.",
+    "tib": "gang zhig gis pha rol po 'chi bar nges par byas nas : 'having determined the other for death' (terminative = dative); D4091 gzhan gsad pa'i phyir nges par byas la.",
+    "xuanzang": "有起加行定欲殺他",
+    "paramartha": "若人起定心，為殺彼人",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "An ablative maraṇāt gives no construction with niyamayya 'having determined, destined'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.42b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "maraṇāya niyamayya (ya written like va)",
+    "Tib": "'chi bar nges par byas nas",
+    "T1558": "定欲殺他",
+    "T1559": "起定心，為殺彼人"
+   },
+   "rationale": "One 'destines (niyamayya) another for death': the dative maraṇāya is required, and the MS has a separate akṣara ya (or va) after ṇā where Pradhan reads the sandhi -n n-. The Tibetan terminative 'chi bar agrees."
+  },
+  {
+   "page": 242,
+   "pradhan": "samantena pūrvaṃ vā mriyate",
+   "proposed": "samaṃ tena pūrvaṃ vā mriyate",
+   "type": "misdivision",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 4.42b line 4: 'samantena pūrvaṃ' written with the class nasal, as the MS does for samaṃ tena too, so the MS does not decide the division.",
+    "tib": "de dang mgo mnyam du 'am sngar shi na : 'dies together with him or before'",
+    "xuanzang": "與所殺生俱死或前死",
+    "paramartha": "或與彼同時死、或在彼前死",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The kārikā answers 'samaṃ prāk ca mṛtasya'; samantena 'entirely' gives no sense here."
+   },
+   "ms_ref": [
+    {
+     "side": "4.42b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "samantena",
+    "Tib": "de dang mgo mnyam du",
+    "T1558": "與所殺生俱死",
+    "T1559": "與彼同時死"
+   },
+   "rationale": "The question is whether someone who dies at the same time as (samaṃ tena) or before his victim has the main karmapatha, as the kārikā's samaṃ prāk ca shows and all translations render. Printed as one word, samantena reads as 'completely'. This may be only Pradhan's nasal orthography, but the division should be samaṃ tena."
+  },
+  {
+   "page": 243,
+   "pradhan": "tasya prayoktṛtvāt karmapathena yogo na yuktaḥ",
+   "proposed": "tasyāprayoktṛtvāt karmapathena yogo na yuktaḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.42b line 9 ends 'utpannas ta-', line 10 begins 'syāprayoktṛtvāt |': the first akṣara of line 10 is syā with the ā-stroke, i.e. tasyāprayoktṛtvāt.",
+    "tib": "de ni sbyor ba po ma yin pa'i phyir las kyi lam dang ldan par rig pa ma yin no : 'because it is not the agent of the preparatory act'.",
+    "xuanzang": "此曾未起殺生加行，成殺業道理不應然",
+    "paramartha": "此依止不行殺事故，是故無與業道相應義",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The new āśraya did not perform the prayoga; that is exactly why it cannot be connected with the karmapatha. 'Because it is the agent' inverts the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "4.42b",
+     "line": 9
+    },
+    {
+     "side": "4.42b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "tasyāprayoktṛtvāt",
+    "Tib": "sbyor ba po ma yin pa'i phyir",
+    "T1558": "此曾未起殺生加行",
+    "T1559": "此依止不行殺事故"
+   },
+   "rationale": "The argument requires a negative: the newly arisen body is not the one that performed the prayoga, so it has no connection with the karmapatha. The MS has tasyāprayoktṛtvāt, and the Tibetan and both Chinese versions translate the negation."
+  },
+  {
+   "page": 243,
+   "pradhan": "tamabhipātayati",
+   "proposed": "tam atipātayati",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.43a line 7: 'vartate | tam a?ipātayati | yathā'; the akṣara before pā is ambiguous on the image. The OCR reads 'abhi' here, but on the same side it renders every MS ti of prāṇātipāta as 'bhi' (prāṇābhiyāte line 7, cf. prāṇābhiyātaḥ 4.43b line 6), so its 'bhi' is better evidence for ti than for bhi.",
+    "tib": "de gcod par byed do : gcod = the verb of srog gcod pa (prāṇātipāta), i.e. atipātayati.",
+    "xuanzang": "若有令斷 (no help on the prefix)",
+    "paramartha": "若人斷此風 (no help on the prefix)",
+    "yasomitra": "y21364 tam api pātayatīti, glossed taṃ prāṇaṃ vināśayati : his text had (a)ti/api pātayati, not abhipātayati.",
+    "pradhan_fn": "p. 243 fn 2: Y. api pātayati, D. atipātayati.",
+    "other": "The sentence explains the word prāṇ-ātipāta, so the verb should be ati-pātayati."
+   },
+   "ms_ref": [
+    {
+     "side": "4.43a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "tam a(ti?)pātayati, ambiguous",
+    "Tib": "de gcod par byed do",
+    "Yaś": "tam api pātayati"
+   },
+   "rationale": "The definition explains prāṇātipāta: prāṇa is the breath-wind, and killing 'makes it fall away' (atipātayati). Yaśomitra's api pātayati and D's atipātayati both rule out abhi-, and the Tibetan uses the same verb as for srog gcod pa."
+  },
+  {
+   "page": 243,
+   "pradhan": "jīvitendriyaṃ vā prāṇāstannirodhayati",
+   "proposed": "jīvitendriyaṃ vā prāṇas tan nirodhayati",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 4.43a line 8 ends 'jīvitendriyaṃ vā prāṇa-' (ṇa without ā-stroke), line 9 begins 'stan nirodhayati', i.e. prāṇas tan.",
+    "tib": "yang na srog gi dbang po srog yin te / de 'gag par byed do (number not marked)",
+    "xuanzang": "或復生者即是命根 (no help on number)",
+    "paramartha": "no help",
+    "yasomitra": "y21372 jīvitendriyaṃ vā prāṇa iti (singular prāṇaḥ)",
+    "pradhan_fn": "none",
+    "other": "Parallel with the preceding prāṇo nāma vāyuḥ (singular); the alternative definition identifies prāṇa with the single faculty jīvitendriya."
+   },
+   "ms_ref": [
+    {
+     "side": "4.43a",
+     "line": 8
+    },
+    {
+     "side": "4.43a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "prāṇas tan nirodhayati",
+    "Tib": "srog gi dbang po srog yin te",
+    "Yaś": "jīvitendriyaṃ vā prāṇa iti"
+   },
+   "rationale": "The MS and Yaśomitra's pratīka both have the singular prāṇaḥ, matching the parallel prāṇo nāma vāyuḥ and the single jīvitendriya. The plural prāṇāḥ is idiomatic Sanskrit for 'life', so Pradhan's form is not impossible, only unattested."
+  },
+  {
+   "page": 243,
+   "pradhan": "yathā'gnisaṃyogāddāha iti nirgranthāḥ",
+   "proposed": "yathāgnisaṃsparśād dāha iti nirgranthāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.43b line 2 (start): 'kartur adharmo yathāgnisaṃ[spa][rśā]d dāha iti nirgranthāḥ'; the two akṣaras after saṃ are consistent with sparśā, not yogā (OCR 'saṃsparśād').",
+    "tib": "me dang reg pa las tshig par 'gyur ba bzhin : reg pa = sparśa",
+    "xuanzang": "猶如觸火 (觸 = sparśa)",
+    "paramartha": "譬如不以知為先觸火亦被燒",
+    "yasomitra": "y21389 asaṃcintyakṛtād api prāṇipātāt kartur adharmo yathāgnisaṃsparśād abuddhipūrvād asaṃciṃtyakṛtād dāha iti",
+    "pradhan_fn": "none",
+    "other": "Yaśomitra continues with parastrīdarśanasaṃsparśana and 'pareṇāgniṃ sparśayataḥ', all on the sparśa image."
+   },
+   "ms_ref": [
+    {
+     "side": "4.43b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "yathāgnisaṃsparśād dāha",
+    "Tib": "me dang reg pa las",
+    "T1558": "觸火",
+    "T1559": "觸火",
+    "Yaś": "yathāgnisaṃsparśād ... dāha iti"
+   },
+   "rationale": "Yaśomitra's pratīka, the MS and all three translations (reg pa, 觸) attest saṃsparśa, 'touching fire'. Pradhan's saṃyoga has no witness, and the Jaina argument depends on accidental contact by touch, which the sequel takes up with sparśayataḥ."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 241,
+   "base": "kuśalāḥ kathamityāhakuśalāḥ",
+   "probably": "kuśalāḥ katham ity āha / kuśalāḥ"
+  },
+  {
+   "page": 241,
+   "base": "alobhadveṣamohajāḥ // 66 //",
+   "probably": "alobhadveṣamohajāḥ // 69 // (kārikā 4.69; the next numbers are 70, 71, 72)"
+  },
+  {
+   "page": 241,
+   "base": "ātmasuhṛtpari trāṇāya",
+   "probably": "ātmasuhṛtparitrāṇāya"
+  },
+  {
+   "page": 241,
+   "base": "hināsti",
+   "probably": "hinasti (metrically and grammatically required; the MS image is not clear enough to show the vowel)"
+  },
+  {
+   "page": 241,
+   "base": "ye cāhu “rudūkhala",
+   "probably": "ye cāhur “udūkhala"
+  },
+  {
+   "page": 241,
+   "base": "sarvadhanāpahārepañcānṛtānyāhurapātakānī\"ti",
+   "probably": "sarvadhanāpahāre pañcānṛtāny āhur apātakānīti"
+  },
+  {
+   "page": 242,
+   "base": "avijñaptica",
+   "probably": "avijñaptiś ca"
+  },
+  {
+   "page": 242,
+   "base": "ke punaḥ śeṣāḥ !",
+   "probably": "ke punaḥ śeṣāḥ /"
+  },
+  {
+   "page": 242,
+   "base": "mohena vā ya ete",
+   "probably": "mohena vā / ya ete"
+  },
+  {
+   "page": 243,
+   "base": "sarve kartṛ vadanvitāḥ",
+   "probably": "sarve kartṛvad anvitāḥ"
+  },
+  {
+   "page": 243,
+   "base": "saṃjñā ya paraṃ",
+   "probably": "saṃjñāya paraṃ (Yaś y21346 saṃjñāya paricchidya)"
+  },
+  {
+   "page": 243,
+   "base": "tatra praharati +",
+   "probably": "tatra praharati /"
+  },
+  {
+   "page": 243,
+   "base": "karoti 'prāṇātipātāvadyena",
+   "probably": "karoti prāṇātipātāvadyena"
+  }
+ ],
+ "notes": "All MS sides for this stretch (4.41a–4.43b) are on the good negative and legible. Places considered and not proposed: brāhmaṇānāṃ (MS adds tu) daurbalyād; tṛtīyakarmavācane (Y. tṛtīye karmavācane, same sense); cāvijñaptir (Y. vā); kiṃ punas tatkāraṇam (MS perhaps 'tatra kāraṇam', Tib de la rgyu, same sense); the 'syāt ... spṛśyate' question (optative spṛśyeta possible, but Yaś's 'spṛśyata iti' is ambiguous); 'yo 'stu so 'stv iti' (Tib construes it as the content of the niścaya before the strike, but the MS order agrees with Pradhan and his construal is acceptable). The vairaniryātana correction also applies on p. 240 (prāṇātipāta, MS 4.41a line 2), outside this chunk. The Tibetan for s8586–8588 has extra material (gang dang gang na 'di dag rnyed pa de dang der 'gro bar bya ste / de lta bas na ba lang dang 'jig rten las rgyal bar 'gyur ro) that is not in the MS."
+}

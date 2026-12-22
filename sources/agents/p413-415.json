@@ -1,0 +1,133 @@
+{
+  "chunk": "p413-415",
+  "proposals": [
+    {
+      "page": 414,
+      "pradhan": "kathaṃ na jñānameva vaiśāradyam",
+      "proposed": "kathaṃ jñānameva vaiśāradyam",
+      "type": "addition",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.16a line 10 (right half): ka-thaṃ-jñā-na-me-va-vai-śā-ra-dyaṃ, no 'na' between kathaṃ and jñānam.",
+        "tib": "D4090: ji ltar na mkhyen pa nyid mi 'jigs pa yin zhe na, 'how is knowledge itself fearlessness?', no negation.",
+        "xuanzang": "如何於智立無畏名 'how is the name fearlessness given to knowledge?', no negation.",
+        "paramartha": "云何說智慧為無畏 'how is wisdom said to be fearlessness?', no negation.",
+        "yasomitra": "y33770 tat kathaṃ jñānam eva vaiśāradyaṃ, followed by y33771 jñānakṛtaṃ tu vaiśāradyaṃ yujyate na jñānam eveti.",
+        "pradhan_fn": "none",
+        "other": "The argument objects to the Vaibhāṣika identification of the vaiśāradyas with knowledges (they had just been equated with powers/knowledges). The conclusion 'na jñānam eva' requires the question 'how can it be knowledge itself?'. With 'na', the question asks the opposite."
+      },
+      "ms_ref": [{"side": "7.16a", "line": 10}],
+      "witnesses": {"MS": "kathaṃ jñānameva vaiśāradyam", "Tib": "ji ltar na mkhyen pa nyid mi 'jigs pa yin", "T1558": "如何於智立無畏名", "T1559": "云何說智慧為無畏", "Yaś": "tat kathaṃ jñānam eva vaiśāradyaṃ (y33770)"},
+      "rationale": "Every witness (MS, Yaśomitra's pratīka, Tibetan, both Chinese) has the question without 'na'. The passage argues that fearlessness is produced by knowledge, not knowledge itself, so the question must be 'how is knowledge itself fearlessness?'. Pradhan's 'na' inverts the sense."
+    },
+    {
+      "page": 414,
+      "pradhan": "jñānakṛtaṃ vaiśāradyaṃ yujyate",
+      "proposed": "jñānakṛtaṃ tu vaiśāradyaṃ yujyate",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.16b line 2 (left part): jñā-na-kṛ-taṃ-tu-vai-śā-ra-dyaṃ, 'tu' clearly written.",
+        "tib": "shes pas byas pa ni mi 'jigs par rung gi shes pa nyid ni ma yin no: the adversative 'gi' fits 'tu ... na' but does not render tu explicitly.",
+        "xuanzang": "理實無畏是智所成，不應說言體即是智: '理實' marks the contrast, compatible with tu.",
+        "paramartha": "此無疑是智慧所成故，於智說無畏非智: no explicit particle.",
+        "yasomitra": "y33763 jñānakṛtaṃ tu vaiśāradyaṃ. y33771 jñānakṛtaṃ tu vaiśāradyaṃ yujyate na jñānam eveti.",
+        "pradhan_fn": "none",
+        "other": "The sentence states the author's own position against the identification just questioned. An adversative particle is expected."
+      },
+      "ms_ref": [{"side": "7.16b", "line": 2}],
+      "witnesses": {"MS": "jñānakṛtaṃ tu vaiśāradyaṃ yujyate", "Tib": "shes pas byas pa ni mi 'jigs par rung gi", "T1558": "理實無畏是智所成", "Yaś": "jñānakṛtaṃ tu vaiśāradyaṃ yujyate na jñānam eveti (y33771)"},
+      "rationale": "The MS and Yaśomitra's pratīka (twice) both read 'tu'. It marks the author's corrective answer to the question 'how is knowledge itself fearlessness?'. Pradhan's text drops it without any support."
+    },
+    {
+      "page": 415,
+      "pradhan": "aparitrāṇaparitrāṇataḥ atulyakaruṇāyanācca",
+      "proposed": "aparitrāṇaparitrāṇataḥ atulyatulyakaruṇāyanācca",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 7.17a line 4: a-pa-ri-trā-ṇa-pa-ri-trā-ṇa-taḥ / a-tu-lya-ka-ru-ṇā-ya-mā-nā-c-ca. The MS has 'tulya' only once (karuṇāyamānāc ca, as in Pradhan fn 4).",
+        "tib": "D4090: mi 'dra ba dang 'dra bar thugs rje mdzad pa'i phyir 'because of compassionating unequally and equally'. D4091: mtshungs pa dang mi mtshungs pa las thugs rje mdzad pa. D4095 likewise mi 'dra ba dang 'dra bar.",
+        "xuanzang": "八由哀愍，平等不等哀愍異故: equal vs unequal compassion.",
+        "paramartha": "八悲差別，由不同同悲故: unequal vs equal compassion.",
+        "yasomitra": "y33889 atulyatulyakaruṇāyanāt. y33890 karuṇayātulyaṃ karuṇāyate ... y33892 mahākaruṇayā tu tulyaṃ sarvasattvasamakaruṇāyanāt.",
+        "pradhan_fn": "p. 415 fn 4: Ms. °karuṇāyāmānācca.",
+        "other": "All eight differences in this list are stated as pairs (karuṇā vs mahākaruṇā): adveṣa/amoha, eka/tri, eka/tri-dhātu, caturdhyāna/caturthadhyāna, śrāvakādi/buddha, kāma/bhavāgra, aparitrāṇa/paritrāṇa. The eighth must likewise be atulya/tulya."
+      },
+      "ms_ref": [{"side": "7.17a", "line": 4}],
+      "witnesses": {"MS": "atulyakaruṇāyamānāc ca", "Tib": "mi 'dra ba dang 'dra bar thugs rje mdzad pa'i phyir", "T1558": "平等不等哀愍異", "T1559": "由不同同悲", "Yaś": "atulyatulyakaruṇāyanāt (y33889)"},
+      "rationale": "The eighth difference contrasts the unequal compassion of karuṇā with the equal compassion of mahākaruṇā. Yaśomitra's pratīka and gloss, all Tibetan versions and both Chinese translations have both terms. 'atulyatulya' > 'atulya' is a simple haplography already present in the MS."
+    },
+    {
+      "page": 415,
+      "pradhan": "ālambanena traidhātukālambanāt",
+      "proposed": "ālambanena traidhātukasattvālambanatvāt",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 7.16b line 10 (middle): ā-la-mba-ne-na trai-dhā-tu-kā-la-mba-nā-t / sa-ma-tve-na. No 'sattva', no '-tva-'. Pradhan follows the MS.",
+        "tib": "D4090 and D4091: khams gsum pa'i sems can la dmigs pa'i phyir ('because it takes beings of the three realms as object'). D4095: khams gsum la dmigs pa'i phyir (no sems can).",
+        "xuanzang": "謂此總以三界有情為所緣故: 'beings (有情) of the three realms'.",
+        "paramartha": "通緣三界眾生為境故: 'beings (眾生) of the three realms'.",
+        "yasomitra": "y33857 ālambanena traidhātukasattvālaṃbanatvāt. y33858 yasmāt traidhātukopapannān sattvān ālambate na ca kāmadhātūpapannān eva karuṇāvat.",
+        "pradhan_fn": "Y. traidhātukasattvālambanatvāt (fn 2 of p. 415; the footnote number is lost in our transcription).",
+        "other": "The preceding sentence says mahākaruṇā must be saṃvṛtijñāna, else it would not be 'sarvasattvālambanā'. The object of compassion is beings, not the three realms as such. But in the parallel at s13880 (ekatridhātvālambanatvāt) the MS and Pradhan also lack 'sattva', though the Tibetan adds sems can there too, so the Tibetan may simply be explicative."
+      },
+      "ms_ref": [{"side": "7.16b", "line": 10}],
+      "witnesses": {"MS": "traidhātukālambanāt", "Tib": "khams gsum pa'i sems can la dmigs pa'i phyir", "T1558": "以三界有情為所緣", "T1559": "通緣三界眾生為境", "Yaś": "traidhātukasattvālaṃbanatvāt (y33857)"},
+      "rationale": "Yaśomitra's pratīka has 'sattva', and two of the three Tibetan versions and both Chinese translations render 'beings of the three realms'. Compassion takes beings as its object. The MS omission may be a simple eye-skip. Kept at 'possible' because the MS lacks it and the parallel phrase in the next list (ekatridhātvālambanatvāt) is also without 'sattva'."
+    },
+    {
+      "page": 415,
+      "pradhan": "sarva puṇyajñānasaṃbhārasamudāgamataḥ",
+      "proposed": "pūrvapuṇyajñānasaṃbhārasamudāgamataḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 7.17a line 6 (right half): sa-rva-pu-ṇya-jñā-na-saṃ-bhā-ra-sa-mu-dā-ga-ma-taḥ. MS reads sarva, as Pradhan.",
+        "tib": "D4090 and D4095: sngon gyi bsod nams dang ye shes kyi tshogs kyis yang dag par 'grub pa = pūrva. D4091: bsod nams dang ye shes kyi tshogs thams cad kyis = sarva.",
+        "xuanzang": "一由資糧等圓滿故: neither word rendered.",
+        "paramartha": "由昔行福德智慧資糧同圓滿故: 昔 'formerly' = pūrva.",
+        "yasomitra": "y33893 pūrvapuṇyajñānasaṃbhārasamudāgamata iti. y33894 pūrveṣu janmasu puṇyasaṃbhāreṇa ... jñānasaṃbhāreṇa ca samudāgamataḥ.",
+        "pradhan_fn": "p. 415 fn 5: Y. pūrva.",
+        "other": "A few lines below, in the list of the four hetusaṃpads, 'sarvapuṇyajñānasaṃbhārābhyāso' (MS and Tib thams cad) is secure. The MS 'sarva' here may be an assimilation to that phrase."
+      },
+      "ms_ref": [{"side": "7.17a", "line": 6}],
+      "witnesses": {"MS": "sarvapuṇyajñānasaṃbhārasamudāgamataḥ", "Tib": "sngon gyi bsod nams dang ye shes kyi tshogs (D4090); tshogs thams cad (D4091)", "T1559": "由昔行福德智慧資糧", "Yaś": "pūrvapuṇyajñānasaṃbhārasamudāgamata iti (y33893)"},
+      "rationale": "Yaśomitra's pratīka, glossed 'in former births', the main Tibetan translation and Paramārtha all point to 'pūrva'. The point is that all Buddhas are equal through the accumulations made in earlier lives. The MS 'sarva' is probably a scribal assimilation to the later 'sarvapuṇyajñānasaṃbhārābhyāsa'. But it is supported by one Tibetan version, so the case is only possible."
+    },
+    {
+      "page": 415,
+      "pradhan": "tīvrapremagauravaṃ cotpādayituṃ",
+      "proposed": "tīvraprema gauravaṃ cotpādayituṃ",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 7.17a line 11 (left): ma-nti-ke tī-vra-pre-mā-gau-ra-vaṃ co-tpā-da-yi-tuṃ. The MS has an ā after pre-ma, which separates prema(-) from gauravaṃ (tīvrapremā gauravaṃ ca).",
+        "tib": "D4090: dga' ba dang gus pa chen po skyed par nus te: 'love and great respect', two coordinated objects. D3897: dga' ba dang gus pa drag po.",
+        "xuanzang": "深生愛敬: 'love and respect'. No help on the division.",
+        "paramartha": "最極愛念尊重之心: no help on the division.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "In Pradhan's compound 'tīvrapremagauravaṃ ca' the 'ca' has nothing to connect. With 'tīvraprema gauravaṃ ca' (prema as neuter acc. of preman), ca joins two objects, as the Tibetan 'dga' ba dang gus pa' shows."
+      },
+      "ms_ref": [{"side": "7.17a", "line": 11}],
+      "witnesses": {"MS": "tīvrapremā gauravaṃ cotpādayituṃ", "Tib": "dga' ba dang gus pa chen po skyed par nus", "T1558": "深生愛敬"},
+      "rationale": "Pradhan prints one compound followed by a 'ca' that coordinates nothing. The MS separates the words (premā, probably for prema), and the Tibetan renders two coordinated objects. 'tīvraprema gauravaṃ ca' gives the expected construction 'intense love and respect'. The exact form of the first word (prema vs a slip for premāṇaṃ) is uncertain."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 413, "base": "yadaśānāṃ prākṛtahastināṃ", "probably": "yaddaśānāṃ prākṛtahastināṃ (MS 7.16a l.1 yaddaśānāṃ; Yaś y33705 yad daśānāṃ)"},
+    {"page": 413, "base": "daśāttaravṛddhyārdhanārāyaṇaṃ", "probably": "daśottaravṛddhyārdhanārāyaṇaṃ (MS 7.16a l.2 daśottara; Yaś y33712)"},
+    {"page": 413, "base": "yathā tu bahutara tathā", "probably": "yathā tu bahutaraṃ tathā (MS 7.16a l.3 bahutaraṃ; Yaś y33716)"},
+    {"page": 413, "base": "nāgagranthiśaṅkalā śaṅkusaṃdhayaśca", "probably": "nāgagranthiśaṅkalāśaṅkusaṃdhayaśca (one dvandva ending in saṃdhayaḥ; Yaś y33696-99)"},
+    {"page": 413, "base": "buddhapratyekabu-ddhacakravartinaḥ", "probably": "buddhapratyekabuddhacakravartinaḥ"},
+    {"page": 414, "base": "śuśrūṣamāṇā 3 śuśrūmāṇobhayeṣvānandī", "probably": "śuśrūṣamāṇāśuśrūṣamāṇobhayeṣvānandī (Pradhan fn 3 says the Ms. drops ṣa, so Pradhan restored it)"},
+    {"page": 414, "base": "nirbha-yo", "probably": "nirbhayo"},
+    {"page": 415, "base": "ekatra--duḥkhatākāratvāt", "probably": "ekatriduḥkhatākāratvāt (MS 7.16b l.11/7.17a l.3; Yaś y33872)"},
+    {"page": 415, "base": "kāmadhātu bhavāgravairāgyalabhyatvāt", "probably": "kāmadhātubhavāgravairāgyalabhyatvāt"},
+    {"page": 415, "base": "sarvatrajñāna sarvathājñānam", "probably": "sarvatrajñānaṃ sarvathājñānam"},
+    {"page": 415, "base": "apāya- trayasaṃsāra", "probably": "apāyatrayasaṃsāra"}
+  ],
+  "notes": "MS sides 7.15b, 7.16a, 7.16b and 7.17a cover the stretch and are legible. The footnote numbers on p. 415 are shifted in our transcription: fn 2 (Y. traidhātukasattvālambanatvāt) belongs to traidhātukālambanāt, and fn 3 (Y. omits dhātu) belongs to kāmadhātu-bhavāgra-. The bracketed sentence '[karuṇāmahākaruṇayoḥ kiṃ nānākaraṇam ?]' is in the MS (7.16b l.11, OCR 'karuṇāmahākaruṇayoḥ / kiṃ nānākaruṇām'), so Pradhan's brackets marking it as supplied appear unnecessary. The 'kiṃ punaḥ sarve buddhāḥ ...' sentence (opening bracket) is also in the MS (7.17a l.4). Considered and rejected: cānūra vs Yaś cāṇūra (name spelling, not an emendation). The shorter list prākṛtagandhahastimahānagnapraskandināṃ for the half-Nārāyaṇa view is supported by Yaś y33713 and D4091 against D4090/Xuanzang's six. sarvatragāminī pratipajjñānaṃ balam (MS likewise) is acceptable. ānandī is supported by Yaś y33816/y33825. Pradhan's 'sarvapuṇya-' in the four hetusaṃpads is supported by MS/Tib/Chinese against Y. 'guṇa'."
+}

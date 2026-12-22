@@ -1,0 +1,294 @@
+{
+ "tag": "ch9_murakami1993b",
+ "pages": [
+  1,
+  7
+ ],
+ "pages_read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "notes_seen": 0,
+ "items": [
+  {
+   "jp_page": 3,
+   "printed_page": "102",
+   "note": "text (note 51 nearby)",
+   "quote": "そのように一切知者(sarva-vid)を認めるがよい。一度に一切を知るからではない(na sakṛt sarvasya vedanāt, 非由頓遍知)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 467,
+   "pradhan_line": 19,
+   "cited_ref": "467^20",
+   "old": "sarvavideṣṭavyo 'sakṛtsarvasya",
+   "new": "sarvavideṣṭavyo na sakṛtsarvasya",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "The translation quotes 'na sakṛt sarvasya vedanāt' with Xuanzang's 非由頓遍知, against Pradhan's metrical conjecture 'sakṛt (avagraha). Pradhan fn 7: Ms. na sakṛtsarvasya, but there will be metrical defect.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 4,
+   "printed_page": "104",
+   "note": "57",
+   "quote": "人格主体は〔四〕諦に含まれていないから(57)〔見によって断ぜられるものではない〕。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 13,
+   "cited_ref": "468^16",
+   "old": "pudgalasya sattveṣvantarbhāvāt 4",
+   "new": "pudgalasya satyeṣvanantarbhāvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Translation '〔四〕諦に含まれていない' = satyeṣv anantarbhāvāt, the reading Pradhan fn 4 reports from Y. Pradhan prints sattveṣvantarbhāvāt. Note 57 (text outside this range) probably gives the source.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "105",
+   "note": "60",
+   "quote": "また「パールグナ経」(Phālguna-sūtra, 頗勒具那経。『雑阿含』巻一五(三七二))にも〔次のように〕説かれている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 22,
+   "cited_ref": "468^22",
+   "old": "phalgu 6 sūtre coktam",
+   "new": "phālgunasūtre coktam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints phalgu sūtre (fn 6: Y. seems to be phālguna). The book names the sūtra Phālguna-sūtra (SĀ 372, S 12.12).",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "105",
+   "note": "60",
+   "quote": "〈パールグナよ。〔彼が〕受け取る(upādatte)とは〔私は〕言わない〉(『雑阿含』巻一五(三七二)、S. 12. 12. 7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 22,
+   "cited_ref": "468^22",
+   "old": "iti phalgu 7 na vadāmīti",
+   "new": "iti phālguna na vadāmīti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Vocative 'パールグナよ' = phālguna (Pradhan fn 7: Y. phālguna). The book also quotes upādatte, Pradhan has upādatta iti (sandhi only, not recorded).",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "105",
+   "note": "61",
+   "quote": "受け取るいかなる者も無いし、また捨て去る者(nikṣeptṛ)(61)も無い。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 23,
+   "cited_ref": "468^22",
+   "old": "nāpi nikṣiptā 8",
+   "new": "nāpi nikṣeptā",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Book's form nikṣeptṛ (agent noun) = nikṣeptā, Pradhan's own suggestion in fn 8 (Is it nikṣeptā? Y. also nikṣiptā); his text and our transcription have nikṣiptā. Note 61 outside this range.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "105",
+   "note": "62",
+   "quote": "また貴殿が、まず祭官、ないし病人を何に関して比喩となすのか(62)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 23,
+   "cited_ref": "468^22",
+   "old": "kaṃ ca tāvadbrūvānyājñikaṃ",
+   "new": "kaṃ ca tāvadbhavānyājñikaṃ",
+   "already": false,
+   "evidence": [
+    "other: translation 貴殿が"
+   ],
+   "stance": "suggests",
+   "comment": "The translation has 貴殿が = bhavān. Pradhan's Devanagari appears to read तावद्भावान्, our transcription has brūvān, so this may partly be a transcription error in our e-text. Note 62 (outside range) may also concern the following adhimucyate (469.1; Pradhan fn 1 Ms. °dūyādhimucyate), which the translation renders as 比喩となす; not recorded separately.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "105",
+   "note": "63",
+   "quote": "もし心と心の作用(心所)とに(citta-caittān)(63)〔関して比喩となす〕というならば",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 1,
+   "cited_ref": "469",
+   "old": "atha cittacaittāḥ",
+   "new": "atha cittacaittān",
+   "already": false,
+   "evidence": [
+    "other: construction with dṛṣṭāntaṃ karoti, parallel to pudgalaṃ yadi"
+   ],
+   "stance": "suggests",
+   "comment": "The book quotes the accusative citta-caittān against Pradhan's nominative cittacaittāḥ, parallel to the preceding accusative pudgalaṃ. Note 63 (outside this range) presumably explains; marked suggests until the note is checked.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "106",
+   "note": "64",
+   "quote": "なぜならサーンクヤ(数論)の(sāṃkhyeya)転変説(pariṇāma-vāda)(64)は否定されたからである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 3,
+   "cited_ref": "469^5",
+   "old": "sāṃkhyīyaḥ pariṇāmavādaḥ",
+   "new": "sāṃkhyeyaḥ pariṇāmavādaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book's form sāṃkhyeya = Pradhan fn 3 (Y. sāṃkhyeyaḥ); Pradhan prints sāṃkhyīyaḥ.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 5,
+   "printed_page": "107",
+   "note": "text",
+   "quote": "またこの問題(grantha, 結)はもう古人たちによって解かれた。なぜなら、上座ナーガセーナ(Nāgasena, 龍軍)のところにミリンダ王(Milinda rājan, 畢鄰陀王)がやって来て言う。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 12,
+   "cited_ref": "469^13",
+   "old": "kaliṅge na rājñopasaṃkramyoktaḥ",
+   "new": "milindena rājñopasaṃkramyoktaḥ",
+   "already": false,
+   "evidence": [
+    "other: identification with the Milindapañha (note 68)"
+   ],
+   "stance": "suggests",
+   "comment": "The translation gives the king as 'Milinda rājan' where Pradhan prints kaliṅge na rā[jñā] (= kaliṅgena rājñā). Note 68 (PDF p.19, outside this range) only says the Nāgasena-Milinda dialogue is the theme of the Milindapañha, though this passage is not found there; it does not explicitly emend the Sanskrit. 'new' is our reconstruction of what the translation implies, so this may be identification rather than emendation. Second reader: kept as uncertain; the translation renders the king as Milinda (ミリンダ王, 畢鄰陀王) against Pradhan's kaliṅgena rājñā. Note 68 is outside this range.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "110",
+   "note": "74",
+   "quote": "「我が有るか無いか」と、ヴァトサ〔姓〕の者によって(Vātsyena)(74)問われると、問う者の意向を予想して(āśayâpekṣayā)〔仏は〕説かれなかった。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 18,
+   "cited_ref": "470^19",
+   "old": "pṛṣṭo vāstyeva nāvadat",
+   "new": "pṛṣṭo vātsyena nāvadat",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "MS",
+    "other: Gokhale",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book adopts Vātsyena (Pradhan fn 10: Ms. vāstyena, G. vātsyena, Xuanzang 筏蹉 = vātsyena; Pradhan follows Paramārtha with vāstyeva). Note 74 outside this range.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "111",
+   "note": "text (note 78 nearby)",
+   "quote": "たとえば、〈ウクティカ遊行者(Uktika, 温底迦)はこのように(evaṃ)(78)、〔この〕四〔条〕を問うてから再び問う。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 471,
+   "pradhan_line": 5,
+   "cited_ref": "471",
+   "old": "tathāhi muktikaḥ",
+   "new": "tathā hyuktikaḥ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Pradhan's own note",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Book names the wanderer Uktika (温底迦) = MS uktikaḥ (Pradhan fn 2). Pradhan prints 'tathāpi muktikaḥ', our transcription 'tathāhi muktikaḥ'; 'たとえば' supports tathā hi.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "111",
+   "note": "78",
+   "quote": "ウクティカ遊行者(Uktika, 温底迦)はこのように(evaṃ)(78)、〔この〕四〔条〕を問うてから再び問う。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 5,
+   "cited_ref": "471",
+   "old": "parivrājaka eva catuṣkaṃ",
+   "new": "parivrājaka evaṃ catuṣkaṃ",
+   "already": false,
+   "evidence": [
+    "other: note 78 (outside range)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads evaṃ (このように) for Pradhan's eva; note 78 attached to the word.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "111",
+   "note": "text",
+   "quote": "阿難上座は言う。「ウクティカよ。汝は最初に世尊に問うた同じその問いだけを、今この言いまわし(pariyāya, 異門)によって問うのか」",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 471,
+   "pradhan_line": 6,
+   "cited_ref": "471",
+   "old": "yameva tvaṃ muktika",
+   "new": "yameva tvamuktika",
+   "already": false,
+   "evidence": [
+    "MS",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Vocative ウクティカよ = uktika: Pradhan's 'tvaṃ muktika' re-divided as 'tvam uktika' (cf. MS uktikaḥ, fn 2).",
+   "audit": "added"
+  }
+ ]
+}

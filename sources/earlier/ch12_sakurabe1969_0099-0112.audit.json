@@ -1,0 +1,154 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  99,
+  112
+ ],
+ "pages_read": [
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 102,
+   "printed_page": "200",
+   "note": "1",
+   "quote": "（1）このあとに新訳は「以行相麁外門転故」という句を置く。チベット訳にもそれに相当する句があり、安慧疏（Sthi 238-4-3）にも見出される。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 22,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "vitarkavicārābhyāṃ saṃprayuktāḥ/",
+   "new": "vitarkavicārābhyāṃ saṃprayuktāḥ [+ reason clause corresponding to Xuanzang 以行相麁外門転故, Tib]/",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib",
+    "other: Sthiramati's commentary"
+   ],
+   "stance": "doubts",
+   "comment": "Note marker (1) is on PDF p.101 after 「これら（五識界）は常に尋・伺と相応する。」 (= nityamete vitarkavicārābhyāṃ saṃprayuktāḥ); the note itself is printed on p.102. Book only observes that Xuanzang and the Tibetan (and Sthiramati) have an extra reason clause ('because their aspect is coarse and they operate towards the outside') absent from the Sanskrit; no Sanskrit wording proposed and not adopted in the translation. Audit: verified on image (printed p.200); no Sanskrit wording proposed, kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "206",
+   "note": "1",
+   "quote": "（1）原文は奇妙にも andhatvāt（暗いから）となっているが、諸訳や称友疏は明らかに acchatvāt に一致している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 24,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "maṇiprabhāvadandhatvāt",
+   "new": "maṇiprabhāvadacchatvāt",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker is in the translation on p.104 (根は…截ることもない。宝珠の光のように透明であるから), translated as acchatvāt. Pradhan fn.14 on p.24 gives Y. ...dacchatvāt. The parallel on p.25 line 2 already reads acchatvān maṇiprabhāvat. Audit: verified on image (printed p.206). Note: the Devanagari OCR of Pradhan's printed line 23 shows मणिप्रभावदच्छत्वात् with fn.14 'Y. ...dacchatvāt', so the print may already read acchatvāt and our e-text's andhatvāt may be a transcription error; the book says Pradhan reads andhatvāt.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 106,
+   "printed_page": "209",
+   "note": "2",
+   "quote": "（2）称友疏に icchātas とあるに依る。原文は īhātas であり、意味に大きな相違はないが、旧訳・チベット訳などから推される原語も icchātas らしく思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 25,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "īhātaḥ pravṛtteḥ",
+   "new": "icchātaḥ pravṛtteḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.105 at 〔発しようとする〕意図があってはじめて起こるものだからである. Pradhan fn.4 on p.25: Y. icchāt(aḥ). Audit: verified on image (printed p.209); marker (2) on printed p.207 at 意図があってはじめて起こるものだからである.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 108,
+   "printed_page": "213",
+   "note": "text",
+   "quote": "彼同分の眼は、カシュミーラの人々によれば、四種である。色を見ないですでに滅したのと、現に滅するのと、やがて滅するであろうのと、および〔未来に留まって〕ついに生起することのない性質をもつものと、である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 28,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "yad dṛṣṭvā rūpāṇi",
+   "new": "yad adṛṣṭvā rūpāṇi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Adopted in the translation without a note: 色を見ないで = adṛṣṭvā. Pradhan prints यद् दृष्ट्वा, which contradicts the definition of tatsabhāga (cf. the parallel for rūpa on the same page: yāny adṛṣṭāny eva niruddhāni). Treat as reading implied by the translation.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "197",
+   "note": "text",
+   "quote": "〔もしそれでも色界に鼻・舌根が生ずるというならば、同様にして〕男根も亦どうして生じないことがあろうか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 21,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "kiṃ na nivarttate",
+   "new": "kiṃ na nirvartate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 生じない ('why is it not produced') presupposes nirvartate, the reading Pradhan fn.5 reports from Y. (निर्वर्त्तते), not Pradhan's nivarttate ('cease'). No note in the book; implied reading only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "216",
+   "note": "1",
+   "quote": "(1) ここに挙げる二つの理由の中、前者は凡夫性・身語業・非第六生なる五識というすべてに適用され、後者は凡夫性に対してのみ適用される（Yaś p. 78, ll. 27-35. Wogihara ed. および荻原和訳が 'anālambakatvāc ca' の一句を論の本文と見ているのは誤まりで、ここの ca は先の satyeṣv avipratipatteḥ とこの anālambakatvāt とを結ぶものである。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 29,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "satyeṣva vipratipatterduḥkhe",
+   "new": "satyeṣv avipratipatter duḥkhe",
+   "already": false,
+   "evidence": [
+    "other: book quotes the bhāṣya phrase as satyeṣv avipratipatteḥ"
+   ],
+   "stance": "emends",
+   "comment": "Only the word division is at stake: Pradhan prints सत्येष्व विप्रतिपत्ते (fn.9 MS. satyeṣv api vipra-), our e-text 'satyeṣva vipratipatter'; the book quotes and translates 〔四〕諦に対して誤った了解をなすのでないから = satyeṣv avipratipatteḥ. The main point of the note (anālambakatvāc ca is not bhāṣya text) concerns Wogihara's edition of the Vyākhyā and is not recorded.",
+   "audit": "added"
+  }
+ ]
+}

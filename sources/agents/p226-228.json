@@ -1,0 +1,186 @@
+{
+  "chunk": "p226-228",
+  "proposals": [
+    {
+      "page": 226,
+      "pradhan": "tasmādeva manuṣyāṇāmeva saṃvaraḥ",
+      "proposed": "tasmād devamanuṣyāṇām eva saṃvaraḥ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.30b line 2 checked: continuous 'tasmādevamanuṣyāṇāmeva saṃvaraḥ //'. The MS does not divide the words, so it fits either reading.",
+        "tib": "de lta bas na sdom pa ni lha dang mi rnams kho na la yod do: 'therefore the saṃvara exists only among gods and humans'",
+        "xuanzang": "是故律儀唯人天有",
+        "paramartha": "是故唯於人天道有護 (s8097, same sentence)",
+        "yasomitra": "not commented directly (y20519-22 discuss the gods' and humans' saṃvaras)",
+        "pradhan_fn": "none",
+        "other": "This sums up s8080-81 (saṃvaro 'py evaṃ devānāṃ ca ... gatidvaye saṃvaraḥ). With 'tasmād eva manuṣyāṇām eva' the gods would be excluded, which contradicts the kārikā just given."
+      },
+      "ms_ref": [{"side": "4.30b", "line": 2}],
+      "witnesses": {"MS": "tasmādevamanuṣyāṇāmeva saṃvaraḥ", "Tib": "lha dang mi rnams kho na la", "T1558": "唯人天有", "T1559": "唯於人天道有護"},
+      "rationale": "The conclusion is that the saṃvara exists in two gatis: gods and humans (kārikā 43). Pradhan's division 'tasmād eva manuṣyāṇām eva' leaves out the gods, which contradicts the kārikā. All three translations read deva-manuṣya. The MS string 'tasmādevamanuṣyāṇām' should be divided tasmād devamanuṣyāṇām."
+    },
+    {
+      "page": 226,
+      "pradhan": "pakṣasya bhāvanādabhyudgamyāṣṭāṅgasa",
+      "proposed": "pakṣasya bhavanād abhyudgamyāṣṭāṅgasa",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.30a line 8 (right part) checked: appears to read 'bhāvanād', with an ā-stroke after bh. The MS seems to agree with Pradhan, so this is a scribal lengthening.",
+        "tib": "gnas nas byung nas: 'having come out of the abode'",
+        "xuanzang": "每從宮出: 'comes out from the palace'",
+        "paramartha": "從龍宮出",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The ablative needs 'bhavana' (dwelling or palace). 'bhāvanā' (meditation) gives no sense with abhyudgamya."
+      },
+      "ms_ref": [{"side": "4.30a", "line": 8}],
+      "witnesses": {"MS": "bhāvanād (apparently)", "Tib": "gnas nas byung nas", "T1558": "從宮出", "T1559": "從龍宮出"},
+      "rationale": "The nāga leaves its dwelling to keep the fast. All translations have 'from the palace or abode'. 'bhāvanād' ('from meditation') does not fit abhyudgamya, so read bhavanād. The MS ā is a common scribal lengthening."
+    },
+    {
+      "page": 226,
+      "pradhan": "sasyamapyatimātraṃ kakvamapīti",
+      "proposed": "sasyam apy atimātraṃ kakṣam apīti",
+      "type": "misprint",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.30a line 8 (left part) checked: 'mātraṃ ka[kṣa/kka]mapīti'. The second akṣara is a k-based conjunct with a lower hook, so it could be kṣa or kka. It is not clearly kva. Pradhan's footnote: 'MS. looks like kkaka'.",
+        "tib": "'bru yang ... mi skye / rtswa yang ... mi skye: 'neither grain nor grass grows'",
+        "xuanzang": "不能滋生嘉苗穢草: 'neither good sprouts nor weeds'",
+        "paramartha": "苗嘉不生穢草亦不生",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.226 fn 3: MS. looks like kkaka... Is it kkattūṇa?",
+        "other": "The simile pairs sasya (crop = saṃvara) with weeds or grass (= asaṃvara). Sanskrit kakṣa means 'dry grass, brushwood'. kṣa and kva or kka are easily confused in this script."
+      },
+      "ms_ref": [{"side": "4.30a", "line": 8}],
+      "witnesses": {"MS": "kak?am (kṣa or kka)", "Tib": "rtswa", "T1558": "穢草", "T1559": "穢草"},
+      "rationale": "'kakvam' is not a word. Tibetan and both Chinese versions need a word for weeds or grass as the counterpart of sasya. 'kakṣam' gives that sense and fits the MS ductus. The reading still depends on a hard-to-read akṣara."
+    },
+    {
+      "page": 227,
+      "pradhan": "duḥkhaparitrāṇāt / tatkālamatyantaṃ ca akṣemamakuśalaṃ",
+      "proposed": "duḥkhaparitrāṇāt tatkālam atyantaṃ ca / akṣemam akuśalaṃ",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.30b line 10 checked: '...prāpakaṃ ca duḥkhaparitrāṇāt tatkālamatyantaṃ ca | akṣemamakuśalaṃ...'. There is no daṇḍa after paritrāṇāt and a daṇḍa after 'ca'.",
+        "tib": "dus re zhig dang gtan du sdug bsngal las yongs su skyob pa'i phyir dge ba yin te: 'temporarily and finally' qualifies the protection from suffering",
+        "xuanzang": "暫永二時濟眾苦故",
+        "paramartha": "暫永二時能救濟苦故",
+        "yasomitra": "y20523-28: 'tatkālam atyaṃtaṃ ceti. yad iṣṭavipākaṃ tat tatkālaṃ duḥkhaparitrāṇāt kṣemaṃ. yan nirvāṇaprāpakaṃ tad atyaṃtaṃ duḥkhaparitrāṇāt kṣemaṃ'",
+        "pradhan_fn": "none",
+        "other": "Pradhan's daṇḍa makes 'tatkālam atyantaṃ ca' start the definition of akṣema, where it makes no sense."
+      },
+      "ms_ref": [{"side": "4.30b", "line": 10}],
+      "witnesses": {"MS": "duḥkhaparitrāṇāt tatkālamatyantaṃ ca / akṣemam", "Tib": "dus re zhig dang gtan du sdug bsngal las yongs su skyob pa'i phyir", "T1558": "暫永二時濟眾苦故", "T1559": "暫永二時能救濟苦故", "Yaś": "tatkālam atyaṃtaṃ ceti"},
+      "rationale": "'tatkālam atyantaṃ ca' qualifies duḥkhaparitrāṇāt: iṣṭavipāka protects for the time being, and nirvāṇaprāpaka protects finally. Yaśomitra says so explicitly, and every translation agrees. The MS punctuates after 'ca'. Pradhan's daṇḍa attaches the phrase to the definition of akṣema."
+    },
+    {
+      "page": 227,
+      "pradhan": "idamatrāryā' iñjitamityāhurityevamādi\"",
+      "proposed": "idamatrāryā iñjitamityāhu\"rityevamādi",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 4.31a lines 2-3 checked: '...vicāritamidamatrāryā iñjitamityāhurityevamādi / samādh-'. The MS has no quotation marks.",
+        "tib": "'di la rnam par brtags pa dang rnam par dpyad pa gang yin pa 'di ni 'dir 'phags pa rnams kyis g.yo ba'o zhes gsungs so zhes bya ba de lta bu la sogs pa: the sūtra words end at g.yo ba'o, and 'de lta bu la sogs pa' (= ity evamādi) is the author's",
+        "xuanzang": "聖說此中有尋伺等名為動故 (paraphrase)",
+        "paramartha": "於中是覺是觀，所餘諸行，諸聖說名動，廣說如經",
+        "yasomitra": "y20531-37: ādiśabdena dvitīya uktaṃ ... (he supplies the 2nd and 3rd dhyāna formulas, so 'ity evamādi' is Vasubandhu's abbreviation)",
+        "pradhan_fn": "p.227 fn 4: Y. puts ityevamādi after vicāritam",
+        "other": "Vasubandhu's 'ity evamādi' abbreviates the parallel formulas for the 2nd and 3rd dhyāna. It is not part of the sūtra quotation."
+      },
+      "ms_ref": [{"side": "4.31a", "line": 2}, {"side": "4.31a", "line": 3}],
+      "witnesses": {"MS": "idamatrāryā iñjitamityāhurityevamādi", "Tib": "g.yo ba'o zhes gsungs so zhes bya ba de lta bu la sogs pa", "Yaś": "ādiśabdena dvitīya uktaṃ"},
+      "rationale": "The sūtra words end with 'āhuḥ'. 'ity evamādi' is the commentator's abbreviation pointing to the parallel formulas for the 2nd and 3rd dhyānas, which Yaśomitra then supplies. The closing quotation mark belongs before 'ity evamādi'."
+    },
+    {
+      "page": 227,
+      "pradhan": "kāmāvacaraṃ hi vipākaṃ prati kampate",
+      "proposed": "kāmāvacaraṃ hi karma vipākaṃ prati kampate",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 4.31a lines 6-7 checked: line 6 ends 'kāmāvacaraṃ hi ka', and line 7 begins with an akṣara read as 'rma', then 'vipākaṃ prati kampate'. The MS has karma.",
+        "tib": "'dod pa na spyod pa'i las (dge ba) ni rnam par smin pa'i phyir g.yo ba'o (all three Tibetan witnesses have 'las')",
+        "xuanzang": "謂欲界中餘趣處業 (業)",
+        "paramartha": "若欲界業，約果報有動義",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The kārikā has 'karma vipākaṃ prati neñjati', and the explanation repeats its subject karma. In the next segment, 'rūpārūpyāvacaraṃ tu karma' has the same construction."
+      },
+      "ms_ref": [{"side": "4.31a", "line": 6}, {"side": "4.31a", "line": 7}],
+      "witnesses": {"MS": "kāmāvacaraṃ hi karma vipākaṃ", "Tib": "'dod pa na spyod pa'i las", "T1558": "欲界...業", "T1559": "欲界業"},
+      "rationale": "'kāmāvacaraṃ' needs a noun, and the kārikā and the contrasting sentence (rūpārūpyāvacaraṃ tu karma) both have karma. The MS has the word across the line break, and every translation renders it. Pradhan probably lost it at the MS line break."
+    },
+    {
+      "page": 227,
+      "pradhan": "pramāṇabalavarṇakarmānyabhūmika sukhabhogādi saṃvartanīyaṃ",
+      "proposed": "pramāṇabalavarṇasukhabhogādisaṃvartanīyaṃ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.31a line 9 checked: the MS has 'pramāṇabalavarṇakarmānyabhūmikasukhabhogādisaṃvartanīyaṃ karma'. Pradhan follows it.",
+        "tib": "bong tshod dang stobs dang kha dog dang bde ba dang longs spyod la sogs par 'gyur ba'i las: nothing for karmānyabhūmika",
+        "xuanzang": "外內財位形量色力樂等: nothing corresponding",
+        "paramartha": "量力色樂欲塵等: nothing corresponding",
+        "yasomitra": "y20544-46 'bhogādi saṃvartanīyam iti. bhogo dravyasaṃpat. ādiśabdena saurūpya...': no trace",
+        "pradhan_fn": "p.227 fn 11: D. omits karmānyabhūmikaṃ",
+        "other": "'karmānyabhūmika' is the phrase of the next sentence ('rūpārūpyāvacaraṃ tu karmānyabhūmikam anyasyāṃ bhūmau', on the MS line below). Inside a list of results (size, strength, colour, pleasure, enjoyment) it makes no sense."
+      },
+      "ms_ref": [{"side": "4.31a", "line": 9}],
+      "witnesses": {"MS": "pramāṇabalavarṇakarmānyabhūmikasukhabhogādi", "Tib": "bong tshod dang stobs dang kha dog dang bde ba dang longs spyod la sogs pa", "T1558": "形量色力樂等", "T1559": "量力色樂欲塵等"},
+      "rationale": "The words break the dvandva of the results of karma and give no sense there. No translation and no part of Yaśomitra's gloss reflects them. They are an anticipation of 'karmānyabhūmikam' in the next sentence and should be removed."
+    },
+    {
+      "page": 227,
+      "pradhan": "vipacyate' tadeva kadācidanyapratyayavaśān",
+      "proposed": "vipacyeta tadeva kadācidanyapratyayavaśān",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.31a line 9 checked: appears to read 'deveṣu vipacyate / tadeva'. The vowel placement is not fully certain.",
+        "tib": "lha dag gi nang du rnam par smin par 'gyur ba gang yin pa (neutral)",
+        "xuanzang": "於天等中此業應熟 (應: 'would or should ripen')",
+        "paramartha": "於天上應熟",
+        "yasomitra": "y20547-48: 'tad eveti vistaraḥ. yat tad deveṣu vipacyeta'",
+        "pradhan_fn": "p.227 fn 12: D. vipacyeta",
+        "other": "The point is that karma which would ripen among the gods sometimes ripens among humans. The indicative states as fact what is only its normal destination."
+      },
+      "ms_ref": [{"side": "4.31a", "line": 9}],
+      "witnesses": {"MS": "vipacyate (apparently)", "T1558": "應熟", "T1559": "應熟", "Yaś": "yat tad deveṣu vipacyeta"},
+      "rationale": "Yaśomitra's restatement and both Chinese versions have the potential sense ('would ripen among the gods'). The indicative makes the sentence contradict itself: karma that ripens among the gods ripens among humans. The MS seems to have the indicative, so the optative is an emendation."
+    },
+    {
+      "page": 228,
+      "pradhan": "yataścoktaṃ sūtre",
+      "proposed": "yataścoktaṃ śāstre",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 4.31b line 10 and 4.32a line 1 plus top margin checked. 4.31b ends at 'pākastrayāṇāṃ'. 4.32a line 1 is faded ('...yataśco...'), and the marginal insertion above it is illegible in the photograph.",
+        "tib": "D4090: ji ltar las gsum po ... yod dam zhe na / yod de; D4091 'di ltar ... zhes pa la: neither names a sūtra or śāstra",
+        "xuanzang": "又本論說 (= śāstra)",
+        "paramartha": "於經中由說此文 (= sūtra)",
+        "yasomitra": "not commented (y20600-03 explains apūrvacarama only)",
+        "pradhan_fn": "p.228 fn 2: three letters on the top margin after yataśco not clear; either 'ktaṃ sūtre' (Paramārtha) or 'ktaṃ śāstre' (Xuanzang)",
+        "other": "Saṅghabhadra (T1563) also has 本論說. The quoted 'syāt ...? syāt' question-and-answer is Abhidharma (Jñānaprasthāna) style, like the quotation just before it introduced with 'śāstre hi paṭhitam' (s8169)."
+      },
+      "ms_ref": [{"side": "4.32a", "line": 1}],
+      "witnesses": {"MS": "illegible (marginal insertion)", "T1558": "本論說", "T1559": "於經中"},
+      "rationale": "Pradhan's 'sūtre' is his own choice for an illegible marginal insertion. The quotation is an Abhidharma 'syāt' question, and it parallels the śāstra quotation two sentences earlier. Xuanzang and Saṅghabhadra both say 本論. 'śāstre' is the likelier supplement."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 226, "base": "[yattarhi", "probably": "yattarhi"},
+    {"page": 226, "base": "devānāmurdhvaṃ", "probably": "devānāmūrdhvaṃ"},
+    {"page": 227, "base": "kāmarūpadhātupapannānāmapyasti", "probably": "kāmarūpadhātūpapannānāmapyasti"},
+    {"page": 227, "base": "āniñjasūtre +", "probably": "āniñjasūtre"},
+    {"page": 227, "base": "tadbhū miṣu yataḥ karmavipākaṃ prati neñjati", "probably": "tadbhūmiṣu yataḥ karma vipākaṃ prati neñjati (Yaś y20543 'tadbhūmiṣu yataḥ karma vipākaṃ prati neṃjatīti'; karma is the subject)"},
+    {"page": 227, "base": "cānya' ॰devanikāye", "probably": "cānyadevanikāye"},
+    {"page": 227, "base": "[kiṃ punaḥ kāraṇaṃ señjitamevānyatrāniñjamuktam /]", "probably": "kiṃ punaḥ kāraṇaṃ señjitamevānyatrāniñjamuktam / (no brackets; the MS 4.31a l.5-6 has the sentence, and so do Tib D4090 and Yaś y20542)"}
+  ],
+  "notes": "Sides 4.29b-4.31b are legible. 4.32a is faded and stained, and its top-margin insertion (Pradhan p.228 fn 2) cannot be read. Considered but not proposed: (1) s8128 'samādhau sāpakṣālatāṃ'. Tib (ting nge 'dzin skyon dang bcas pa) and Yaś y20542 (samādhisapakṣālatayā) point to a compound 'samādhisāpakṣālatāṃ'. The MS ends line 3 with 'samādh-' plus an unclear vowel (Pradhan: samādho), so this is left open. (2) s8164 'dhyānāntaraṃ vā kasyacit karmaṇaḥ' (MS 4.31b l.9 has -ntaraṃ). Yaś paraphrases with the locative, but the nominative ('or the dhyānāntara would not be the vipāka of any karma') makes good sense, so it is kept. (3) s8081 'saṃvaro hi' against Tib 'yang': no change needed. The Tibetan in s8094 omits the Uttarakurus from the 'saline field' list, but the MS has them, so the base is kept."
+}

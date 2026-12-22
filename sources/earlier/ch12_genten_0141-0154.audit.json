@@ -1,0 +1,236 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  141,
+  154
+ ],
+ "pages_read": [
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154
+ ],
+ "notes_seen": 27,
+ "items": [
+  {
+   "jp_page": 142,
+   "printed_page": "一三八",
+   "note": "1",
+   "quote": "「次々に (pāraṁparyeṇa)」の語は原文に見えないが、称友疏に見える。両漢訳ともに「伝」と訳している。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 2,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "tadapi tatsaṃbhārabhāvād",
+   "new": "tadapi pāraṃparyeṇa tatsaṃbhārabhāvād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "The translation (PDF p. 139) supplies 〔次々に〕 in brackets before 'その資糧となる'. The note only states the word is missing in the Sanskrit and present in Yaś and (as 伝) in both Chinese versions; exact position of the insertion is our guess. Audit: verified on image (pāraṁparyeṇa); translation adopts it in brackets.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "一三八",
+   "note": "3",
+   "quote": "原文…pratyabhimukho dharma ity abhidharmaḥ. をチベット訳によって… pratyabhimukha ity abhidharmaḥ. と修正して読む。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 2,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "pratyabhimukho dharma ityabhidharmaḥ",
+   "new": "pratyabhimukha ityabhidharmaḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Deletes dharma (and adjusts sandhi) following the Tibetan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 147,
+   "printed_page": "一四五",
+   "note": "7",
+   "quote": "原文 satyā を他の諸本によって śakyā と改めて読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 4,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "nahi te satyāatītaṃ",
+   "new": "nahi te śakyā atītaṃ",
+   "already": false,
+   "evidence": [
+    "other: 他の諸本 (other versions)"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has 'satyāatītaṃ'; Pradhan's print looks like saktā (Devanagari OCR सक्ता); Pradhan fn. 6: Y. samarthā. Audit: image confirms 'satyā ... śakyā'; note 7 mark is at できないからである (PDF p.148), i.e. Pradhan 4.14.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 148,
+   "printed_page": "一四四",
+   "note": "1",
+   "quote": "このあとに原文は kiṁ kāraṇam. の句を置いているが、三訳共にそれは無く、不用と見られるので省く。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 3,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "dharmāḥ/ kiṃ kāraṇam/ nahi teṣvāsravā",
+   "new": "dharmāḥ/ nahi teṣvāsravā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note mark is after 'ityetadākāśādi trividhamasaṃskṛtaṃ mārgasatyaṃ cānāsravā dharmāḥ' (translation PDF p. 146); the following reason clause is kept. Audit: note printed on PDF p.148, its mark (1) on PDF p.146 after 無漏の法である.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 150,
+   "printed_page": "一四六",
+   "note": "1",
+   "quote": "原文には dugdhendhanavat とあり、新訳も同様（「如乳如薪」）である。しかしチベット訳と旧訳とには indhana に当る語が無い。ここは過去分詞の形でなくては適切な例とはしがたいから、indhana は除くが至当であろう。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 5,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "dugdhendhanavat",
+   "new": "dugdhavat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Against Xuanzang (如乳如薪). Pradhan fn. 1: Y. one of the reading is dugdhavat. Translation adopts only 乳 (dugdha).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "一四九",
+   "note": "3",
+   "quote": "原文 lakṣyate は諸訳や称友疏によって lujyate と改める。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "lakṣyata iti lokaḥ",
+   "new": "lujyata iti lokaḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation PDF p. 152: 壊れる (lujyate). Pradhan fn. 6: Y. lupyata.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "一四九",
+   "note": "4",
+   "quote": "「対治を有するから」の句はただ両漢訳に存するのであるが、この箇所に当然あるべき句であると考えられる。「壊れるから」というのみでは無漏の有為法をもそこに含むことになるからである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 5,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "lakṣyata iti lokaḥ",
+   "new": "lujyate sapratipakṣatvāc ceti lokaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation (PDF p. 152) reads 壊れる(lujyate)から、そして対治を有するから、世間(loka)である. The Sanskrit wording 'sapratipakṣatvāt' is our reconstruction; the book gives no Sanskrit form. Overlaps with the lujyate item (note 3).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 152,
+   "printed_page": "一四八",
+   "note": "text",
+   "quote": "それらは苦であり、集であり、世間であり、見処であり、有である。（一・八cd）……見(dṛṣṭi)がその中にとどまる(tiṣṭhati)から見処(dṛṣṭisthāna)である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 15,
+   "cited_ref": "一・八cd",
+   "old": "dṛṣṭisyānaṃ bhavaśca",
+   "new": "dṛṣṭisthānaṃ bhavaśca",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints दृष्टिस्यानं in kārikā 1.8cd (line 15) and दृष्टिस्यानम् in the bhāṣya (line 17); the book's translation gives dṛṣṭisthāna. Our e-text keeps the misprint in the kārikā (the bhāṣya is already corrected, see next item).",
+   "audit": "added"
+  },
+  {
+   "jp_page": 152,
+   "printed_page": "一四八",
+   "note": "text",
+   "quote": "見(dṛṣṭi)がその中にとどまる(tiṣṭhati)から見処(dṛṣṭisthāna)である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "tiṣṭhatyanuśayanāditi dṛṣṭisthānam",
+   "new": "tiṣṭhatyanuśayanāditi dṛṣṭisthānam",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads दृष्टिस्यानम्; our transcription already has dṛṣṭisthānam.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "一四九",
+   "note": "text",
+   "quote": "色とはただ五根、五境（artha=viṣaya）、および無表である。（一・九ab）",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 20,
+   "cited_ref": "一・九ab",
+   "old": "rūpaṃ pañcendriyāṇyarthāḥ",
+   "new": "rūpaṃ pañcendriyāṇyarthāḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads पञ्चेन्द्रियाण्यर्याः (misprint for arthāḥ); the book's translation has artha; our transcription already reads arthāḥ. Implicit, minor.",
+   "audit": "added"
+  }
+ ]
+}

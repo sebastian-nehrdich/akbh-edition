@@ -1,0 +1,132 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  393,
+  406
+ ],
+ "pages_read": [
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "jp_page": 398,
+   "printed_page": "三八四",
+   "note": "1",
+   "quote": "(1) 梵文は kuśalānāṁ karmaṇāṁ であるが、諸訳を参考して、これを kuśalānāṁ dharmāṇāṁ と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 248,
+   "pradhan_line": 12,
+   "cited_ref": "梵文二四八頁一二行 (section heading)",
+   "old": "sarve ete kuśalānāṃ 6 karmaṇāṃ",
+   "new": "sarve ete kuśalānāṃ dharmāṇāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) on PDF p. 384, in the AKBh translation of section 8 (これら十不善業道は、すべてみな諸の善法の現起と矛盾する). Note text printed on p. 398 with the other section-8 notes. 諸訳 = the translations (Tib/Chinese). Our transcription carries Pradhan's footnote number 6 (Y. sarva ete 'kuśalānāṃ) inside old. Missed by the first reader and by the 379-392 chunk because the note text falls in this range.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "三八四",
+   "note": "2",
+   "quote": "(2) 梵文は yairakuśalamūlaiḥ kuśalāni samucchinnāni であるが、チベット訳・漢訳に拠ってこれを yāni kuśalamūlāni samucchidyamānāni と訂正して読んだ。梵文に乱れがあるようである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 249,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "yairakuśalamūlaiḥ kuśalāni sa-mucchinnāni",
+   "new": "yāni kuśalamūlāni samucchidyamānāni",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Marker in the AKBh translation on PDF p. 386 (諸の善根が断ぜられるとき、最後に捨するところの諸〔の善根〕), quotation of the śāstra on aṇusahagatāni kuśalamūlāni. Our transcription has a hyphen from Pradhan's folio marker (sa-[48a]mucchinnāni). Missed by the first reader.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "三八四",
+   "note": "3",
+   "quote": "(3) 梵文は abhyutthānena であるが、平川索引の如く、『称友疏』四一二頁三一行の同文に拠って、avyutthānena と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 249,
+   "pradhan_line": 18,
+   "cited_ref": "『称友疏』四一二頁三一行",
+   "old": "darśanamārgavadabhyutthānena cchinattītyeke",
+   "new": "darśanamārgavadavyutthānena cchinattītyeke",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker in the AKBh translation on PDF p. 387 (見道の如くに〔途中で〕退出しないで断ずる). The cited Vyākhyā page (Wogihara 412.31) is the source of the correction, not its target. Missed by the first reader.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "三八四",
+   "note": "9",
+   "quote": "(9) 梵文は sarvayā であるが、『倶舎論』の本文のプラダン本には sarvathā とあり、シャーストリ本には sarvayā とある。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 249,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "evaṃ tu varṇayanti / sarvathā navaprakārāṇyapi",
+   "new": "evaṃ tu varṇayanti / sarvayā navaprakārāṇyapi",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Note belongs to the translation of Yaśomitra's Vyākhyā (lemma sarvayā, glossed as 'by all [kinds of] wrong view'). It reports that Pradhan's AKBh reads sarvathā while Shastri's edition reads sarvayā, matching the Vyākhyā lemma. It does not explicitly emend the AKBh. Quote diacritics checked on image. Note 9 belongs to the Vyākhyā translation (notes 5-13 of section 8 are on the Vyākhyā, which starts at PDF p. 390 with note 5); sarvathā is the kārikā word (4.79) printed on its own line 9.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "三八四",
+   "note": "13",
+   "quote": "(13) 梵文『倶舎論』では二つ目の yo 欠。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 251,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "dṛṣṭiśīlavipanna iti",
+   "new": "yo dṛṣṭiśīlavipanna iti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "doubts",
+   "comment": "Note to the Vyākhyā lemma 'yo dṛṣṭivipanno yo dṛṣṭiśīlavipannaḥ'; the book only observes that the AKBh lacks the second yo (Pradhan 250.23 fn. 8: 'Y. adds yo'). The passage runs across the page break 250/251 (evaṃ yo dṛṣṭivipanno / dṛṣṭiśīlavipanna iti). It records a difference and does not emend. Checked on image p. 399.",
+   "audit": "kept"
+  }
+ ]
+}

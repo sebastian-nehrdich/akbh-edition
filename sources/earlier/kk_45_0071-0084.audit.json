@@ -1,0 +1,335 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  71,
+  84
+ ],
+ "pages_read": [
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84
+ ],
+ "notes_seen": 54,
+ "items": [
+  {
+   "jp_page": 71,
+   "printed_page": "132",
+   "note": "Skt 1",
+   "quote": "ekaikaṃ puṇyaśatajam asaṃkhyeyatrayāntajāḥ¹ / ... 1. A, Dī °āntyajāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 266,
+   "pradhan_line": 18,
+   "cited_ref": "業品第110頌 (通333); apparatus A (Pradhan)",
+   "old": "asaṃkhyeyatrayāntyajāḥ",
+   "new": "asaṃkhyeyatrayāntajāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.110c. Book reads °āntajāḥ against A (Pradhan) and Dī °āntyajāḥ; Pradhan's own fn. 7 gives G. ...ntajāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 73,
+   "printed_page": "136",
+   "note": "2",
+   "quote": "梵文は avīta-rāgaḥ āryaḥ pṛthag-jano vā vīta-rāgaḥ, 西藏譯・玄奘譯は「未離欲貪の者（聖者・異生），或いは離欲貪の異生」となっている。この場合，梵文の āryaḥ は不要である。次の3の場合には āryaḥ はない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 268,
+   "pradhan_line": 21,
+   "cited_ref": "業品第114頌 大意 1, 註2",
+   "old": "yadavītarāgaḥ āryaḥ pṛthagjano vā vītarāgaścaitye",
+   "new": "yadavītarāgaḥ pṛthagjano vā vītarāgaścaitye",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Bhāṣya on 4.114 (first of the four cases). Book judges āryaḥ superfluous, following Tib and Xuanzang ('an avītarāga [ārya or pṛthagjana], or a vītarāga pṛthagjana') and the parallel wording of case 3 on p.269 (yadavītarāgaḥ pṛthagjano vā vītarāgaḥ), which lacks āryaḥ. Stance changed to 'emends': the note states flatly 'この場合，梵文の āryaḥ は不要である' (no 'か'/'であろう').",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "138",
+   "note": "Skt 1",
+   "quote": "varṇādisampadā vastu surūpatvaṃ yaśasvitā¹ / ... 1. A yaśasvi vā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 269,
+   "pradhan_line": 22,
+   "cited_ref": "業品第116頌 (通339); apparatus A (Pradhan)",
+   "old": "surūpatvaṃ yaśasvi vā",
+   "new": "surūpatvaṃ yaśasvitā",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.116b. Book reads yaśasvitā (parallel with priyatā, °aṅgatā) against A yaśasvi vā. Our transcription follows A.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "139",
+   "note": "Skt 1",
+   "quote": "agryaṃ¹ muktasya muktāya bodhisattvasya cāṣṭamam // ... 1. A, Dī agraṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 270,
+   "pradhan_line": 13,
+   "cited_ref": "業品第117頌 (通340); apparatus A (Pradhan)",
+   "old": "agraṃ muktasya muktāya",
+   "new": "agryaṃ muktasya muktāya",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.117c. Book reads agryaṃ against A and Dī agraṃ. The bhāṣya repeats agram (agramiti vartate, p.270), which the book does not touch.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 75,
+   "printed_page": "140",
+   "note": "Skt 1",
+   "quote": "mātāpitṛglānadhārmakathikebhyo¹ 'ntyajanmane / ... 1. A mātṛ° ; Dī mātṛpitṛglānadharma°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 1,
+   "cited_ref": "業品第118頌 (通341); apparatus A (Pradhan)",
+   "old": "mātṛpitṛglānadhārmikebhyo'ntyajanmane",
+   "new": "mātāpitṛglānadhārmakathikebhyo'ntyajanmane",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.118a. Book reads mātā° against A mātṛ°. Our transcription also reads dhārmikebhyo where Pradhan's print (and the book) has dhārmakathikebhyo; the bhāṣya below (dhārmikaścaturvidhe, our text) likewise has dhārmakathikaś in Pradhan's print. Only mātā° is the book's emendation; dhārmakathika° corrects our transcription to Pradhan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 75,
+   "printed_page": "140",
+   "note": "Skt 2",
+   "quote": "bodhisattvāya cāmeyā anāryebhyo 'pi dakṣiṇāḥ² // ... 2. A, Dī dakṣiṇā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 2,
+   "cited_ref": "業品第118頌 (通341); apparatus A (Pradhan)",
+   "old": "anāryebhyo'pi dakṣiṇā //118//",
+   "new": "anāryebhyo'pi dakṣiṇāḥ //118//",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.118d. Book reads plural dakṣiṇāḥ (agreeing with ameyāḥ) against A and Dī dakṣiṇā; Pradhan's own fn. 1 gives G. dakṣiṇāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "142",
+   "note": "Skt 1",
+   "quote": "saṃcetanasamāptibhyāṃ niḥkaukṛtyavipakṣataḥ¹ / ... 1. A, Dī niṣkaukṛtya°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 18,
+   "cited_ref": "業品第120頌 (通343); apparatus A (Pradhan)",
+   "old": "samāptibhyāṃ niṣkaukṛtyavipakṣataḥ/",
+   "new": "samāptibhyāṃ niḥkaukṛtyavipakṣataḥ/",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.120b. Orthographic (visarga before k): book niḥkaukṛtya° against A, Dī niṣkaukṛtya°; Pradhan's own fn. 6 gives G. niḥkaukṛtya. The bhāṣya repeats niṣkaukṛtyavipakṣataḥ (p.271 end, p.272 l.1), not treated by the book.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "142",
+   "note": "Skt 2",
+   "quote": "parivāravipākāc² ca karmopacitam ucyate // ... 2. A, Dī parivārād vipākāc",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 19,
+   "cited_ref": "業品第120頌 (通343); apparatus A (Pradhan)",
+   "old": "parivārādvipākācca karmopacitamucyate",
+   "new": "parivāravipākācca karmopacitamucyate",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.120c. Book reads the compound parivāravipākāc against A, Dī parivārād vipākāc; Pradhan's own fn. 7 gives G. parivāravipākācca.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 77,
+   "printed_page": "145",
+   "note": "Skt 1",
+   "quote": "dauḥśīlyataddhetvahataṃ tadvipakṣasamāśritam¹ / ... 1. A, Dī °śamāśritam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 273,
+   "pradhan_line": 14,
+   "cited_ref": "業品第123頌 (通346); apparatus A (Pradhan)",
+   "old": "tadvipakṣaśamāśritam/",
+   "new": "tadvipakṣasamāśritam/",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.123b. Book reads °samāśritam (vipakṣa-samāśrita) against A, Dī °śamāśritam; Pradhan's own fn. 3 gives G. ...samāśritam, and the bhāṣya glosses dauḥśīlyavipakṣāśritaṃ ... samāśritaṃ ca.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 78,
+   "printed_page": "146",
+   "note": "text",
+   "quote": "svargāya śīlaṃ prādhānyād visaṃyogāya bhāvanā /",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 274,
+   "pradhan_line": 5,
+   "cited_ref": "業品第124頌 (通347); kārikā text (no apparatus)",
+   "old": "śīlaṃ prādhānyāt visaṃyogāya",
+   "new": "śīlaṃ prādhānyād visaṃyogāya",
+   "already": false,
+   "evidence": [
+    "other: sandhi; silent normalization in the book's kārikā text"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.124a. Book prints prādhānyād (regular sandhi) where Pradhan prints prādhānyāt before visaṃyogāya; no apparatus entry. Orthographic only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 78,
+   "printed_page": "147",
+   "note": "Skt 1",
+   "quote": "dharmadānaṃ yathābhūtaṃ sūtrādyakliṣṭadeśanā¹ / ... 1. A yathābhūtasūtrādya° / Dī yathābhūtasūtrādyā°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 274,
+   "pradhan_line": 14,
+   "cited_ref": "業品第125頌 (通348); apparatus A (Pradhan)",
+   "old": "dharmadānaṃ yathābhūtasūtrādyakliṣṭadeśanā",
+   "new": "dharmadānaṃ yathābhūtaṃ sūtrādyakliṣṭadeśanā",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 4.125a. Book separates yathābhūtaṃ (adverb, cf. bhāṣya sūtrādīnāṃ yathābhūtam akliṣṭadeśanā) against A's compound yathābhūtasūtrādya°; Pradhan's own fn. 6 gives G. yathābhūtaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 81,
+   "printed_page": "152",
+   "note": "Skt 1",
+   "quote": "ṣaḍ rāgabhedāḥ¹ saptoktā bhavarāgo dvidhātujaḥ / ... 1. A, Dt rāgabhedāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 15,
+   "cited_ref": "随眠品第2頌 (通352); apparatus A (Pradhan)",
+   "old": "ṣaḍrāgabhedātsaptoktāḥ",
+   "new": "ṣaḍ rāgabhedāḥ saptoktāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Wogihara Vyākhyā/C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.2a. Book reads rāgabhedāḥ ('the six, with rāga divided, are taught as seven') against A, Dī rāgabhedāt; Pradhan's own fn. 7 gives G. bhedāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 81,
+   "printed_page": "153",
+   "note": "5",
+   "quote": "pradhan 本・shastri 本ともに samāsena ṣaḍ katame. ṣaḍ rāgaḥ pratighas tathā………〔イタリックは頌〕となっているが，眞諦譯は「若略説有　偈曰　六　釋曰　何者爲六　偈曰　謂如欲瞋 ……」となっている。従って，これは眞諦譯にあわせて，samāsena ṣaḍ katame ṣaḍ rāgaḥ pratighas tathā……とする方がよい。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 277,
+   "pradhan_line": 10,
+   "cited_ref": "随眠品第1頌 註5 (note continued on p.153 under 「前々頁より」)",
+   "old": "samāsena ṣaṭ / katame ṣaḍrāgaḥ",
+   "new": "samāsena ṣaṭ / katame ṣaṭ / rāgaḥ",
+   "already": false,
+   "evidence": [
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 5.1a boundary + insertion. Image (p.153, note 5): the book quotes Pradhan/Shastri as 'samāsena ṣaḍ katame. [ṣaḍ rāgaḥ pratighas tathā]K' (two ṣaḍ, kārikā from the second) and proposes 'samāsena [ṣaḍ]K katame ṣaḍ [rāgaḥ pratighas tathā]K' (italics on the first ṣaḍ and on rāgaḥ…), i.e. the first ṣaḍ is the kārikā word, 'katame ṣaḍ' is prose (= Paramārtha 釋曰 何者爲六), kārikā resumes with rāgaḥ. Relative to our transcription (samāsena ṣaṭ / katame ṣaḍrāgaḥ) this adds a prose ṣaṭ after katame and moves the kārikā boundary. Note: Pradhan's printed Devanagari (p.277 l.10-11, OCR) appears to read 'samāsena ṣaṭ / katame ṣaṭ ? / ṣaḍrāgaḥ', so our transcription may have dropped a ṣaṭ that Pradhan has; the book's report of Pradhan disagrees with that. Check the print.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 82,
+   "printed_page": "155",
+   "note": "Skt 2",
+   "quote": "rūpadhātau tathārūpya² ity aṣṭānavatir³ matāḥ // ... 2. A, Dī °rūpye",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 280,
+   "pradhan_line": 19,
+   "cited_ref": "随眠品第5頌 (通355); apparatus A (Pradhan)",
+   "old": "rūpadhātau tathārūpye ekatriṃśad",
+   "new": "rūpadhātau tathārūpya ekatriṃśad",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions, sandhi"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.5c. Book reads tathārūpya ity (sandhi of ārūpye + iti in the continuous kārikā) against A, Dī °rūpye. In Pradhan the kārikā is split by prose (tathārūpye / ekatriṃśadanuśayā bhavanti / ityaṣṭānavatir), so this is a sandhi difference only; new shows the pausal-free form as in the book's kārikā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "139",
+   "note": "text (大意 5)",
+   "quote": "5. 先祖の家法に習って施す「習先施 (datta-pūrvaṃ me pitṛbhiś ca pitāmahaiś ceti dānam)」。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 270,
+   "pradhan_line": 20,
+   "cited_ref": "業品第117頌 大意 (eight gifts, no. 5)",
+   "old": "dattapūrvaṃ me dānaṃ pitṛbhiśca",
+   "new": "dattapūrvaṃ me pitṛbhiśca",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Reading adopted silently in the summary of the bhāṣya on 4.117: the fifth gift is quoted as one item 'dattapūrvaṃ me pitṛbhiś ca pitāmahaiś ceti dānam', without Pradhan's 'dānaṃ' after 'dattapūrvaṃ me' (which would split it into two gifts and make nine). Pradhan's own fn. 9 on this page: 'MS. This dānaṃ seems to be extra.' Low-weight item (no note in the book).",
+   "audit": "added"
+  }
+ ]
+}

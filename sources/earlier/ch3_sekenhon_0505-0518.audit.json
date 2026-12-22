@@ -1,0 +1,188 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  505,
+  518
+ ],
+ "pages_read": [
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518
+ ],
+ "notes_seen": 3,
+ "items": [
+  {
+   "jp_page": 505,
+   "printed_page": "五〇三",
+   "note": "text",
+   "quote": "またそれ故にこそ、經中に、「彼において遍ねく身の廳重（sthairya）を除くをもつて、苦根滅す、」と説かれたり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "kṛtsnakāyakrauryāpagamāt",
+   "new": "kṛtsnakāyasthairyāpagamāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation glosses 身の麁重 with sthairya, the reading Pradhan fn 9 reports for Y. (MS krauryā; N notes MSS kāyakāya). The note apparatus for this section starts on PDF p. 519 (outside this range); any note there may give the argument. Audit: verified on image p.505 (身の麁重 (sthairya)).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 505,
+   "printed_page": "五〇三",
+   "note": "text",
+   "quote": "而して其は、輕安（prasrabdhi）と相應するによりて依身を軟滑ならしむるが故に（mṛdu-karaṇāt）、水と等し。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "prasrabdhiyogenāśrayamṛdūkaraṇād",
+   "new": "prasrabdhiyogenāśrayamṛdukaraṇād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Book quotes mṛdu-karaṇāt (short u) against Pradhan's mṛdūkaraṇāt; Pradhan fn 7 reports Y. mṛdu. Audit: the image reads prasrabdhi (as Pradhan), not praśrabdhi as the OCR had it, so only mṛdu- is a difference. Possibly only a citation form.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 506,
+   "printed_page": "五〇四",
+   "note": "text",
+   "quote": "第四にはなし、不動なる（aniñjana）が故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "caturthe'styaniñjanāt",
+   "new": "caturthe'styāniñjanāt",
+   "already": false,
+   "evidence": [
+    "other: form quoted in the translation of the kārikā"
+   ],
+   "stance": "suggests",
+   "comment": "REMOVED: the image reads (aniñjana) with short a, as Pradhan's kārikā (aniñjanāt); the long ā was an OCR error. No difference.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 506,
+   "printed_page": "五〇四",
+   "note": "text",
+   "quote": "世尊によりて、「第四靜慮は内災を離れたるが故に不動（ānejya）なり、」と説かれたり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "rahitatvādāneñjamuktaṃ",
+   "new": "rahitatvādānejyamuktaṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book adopts ānejya, Pradhan's āneñjam (fn 12: Y. ānejyam). Yaśomitra (translated on p. 517 of the PDF) derives ānejya from √ej and mentions the variant āniñjya. Audit: verified on image p.506 (不動 (ānejya)).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 507,
+   "printed_page": "五〇五",
+   "note": "text",
+   "quote": "それに應じて、諸の器〔世間〕も亦同様なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 191,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "tathā bhājanānāmapāmiti",
+   "new": "tathā bhājanānāmapīti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Translation renders 'tathā bhājanānām api' (も亦同様) and has nothing for Pradhan's apām; Yaśomitra's gloss (PDF p. 518, 諸の器〔世間〕も亦同様である) suggests the same reading. Inferred from the translation, with no explicit note in this range. Audit: target set to uncertain, since it rests only on the absence of 'water' in the translation.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 506,
+   "printed_page": "五〇四",
+   "note": "text",
+   "quote": "其處〔なる第四靜慮〕に、それぞれ如何なる有情が生じ或は死するも、彼は天宮と共に生じまた死す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 191,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tatrāpyayaṃ 1 sattva",
+   "new": "tatra yo yaḥ sattva",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "MS"
+   ],
+   "stance": "suggests",
+   "comment": "それぞれ如何なる有情 ... 彼は renders a distributive relative 'yo yaḥ sattva ... sa', not Pradhan's 'tatrāpy ayaṃ sattva' (fn 1: MS ...pyayaḥ, i.e. the MS has -yaḥ, which fits yo yaḥ). Inferred from the translation, with no note in this range; the note apparatus begins after p.518.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 507,
+   "printed_page": "五〇五",
+   "note": "text",
+   "quote": "またかくの如く説くときは、施設論（Prajñapti-bhāṣya）に、遍淨（Śubha-kṛtsna）天の壽量は六十四劫なり、とあるが善く通ぜらる。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 191,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "evaṃ ca prajñaptibhāṣyaṃ",
+   "new": "evaṃ ca kṛtvā prajñaptibhāṣyaṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "またかくの如く説くときは matches Yaśomitra's lemma evaṃ ca kṛtvā (Pradhan fn 4, printed after 'bhavanti'; Yaśomitra's comment on PDF p.518 uses the same phrase 'またかくの如く説くとき'). Inferred from the translation only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 507,
+   "printed_page": "五〇五",
+   "note": "text",
+   "quote": "…とあるが善く通ぜらる。\n阿毘達磨俱舍論中、「世間の説示（loka-nirdeśa）」と名づくる第三俱舍處終り。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 191,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "[\"ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hyavadat / teṣāṃ ca yo nirodha, evaṃvādī mahāśramaṇa\" // iti / ] ",
+   "new": "",
+   "already": false,
+   "evidence": [
+    "other: omitted in the translation"
+   ],
+   "stance": "doubts",
+   "comment": "The translation passes straight from the Prajñaptibhāṣya quotation to the colophon and does not render Pradhan's bracketed ye dharmā verse (nor the scribal 'śrīlāmāvākyasya yadatra puṇyam'), i.e. it treats them as not part of the AKBh. Silent omission, no note in range.",
+   "audit": "added"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"tag": "kk_45", "pages": [1, 14], "pages_read": [1,2,3,4,5,6,7,8,9,10,11,12,13,14], "notes_seen": 4,
+ "items": [
+  {"jp_page": 14, "printed_page": "19", "note": "Skt 1",
+   "quote": "karmajaṃ lokavaicitryaṃ cetanā tatkṛtaṃ ca tat / cetanā mānasaṃ karma tajje¹ vākkāyakarmaṇī // — 1. A tajjaṃ",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 192, "pradhan_line": 17, "cited_ref": "A (Pradhan) tajjaṃ",
+   "old": "tajjaṃ vākkāyakarmaṇī", "new": "tajje vākkāyakarmaṇī", "already": false,
+   "evidence": ["other: kārikā text of the book (sources Gokhale/Wogihara/Jaini; source not named in the note)"],
+   "stance": "emends",
+   "comment": "Kārikā 4.1d. The book prints tajje (dual, agreeing with vākkāyakarmaṇī) and records Pradhan's tajjaṃ as a variant. Pages 1-13 are front matter (preface, introduction, abbreviations, conventions) with no text-critical remarks on the AKBh; p.14 Tib and Chinese notes concern the translations only."}
+ ]}

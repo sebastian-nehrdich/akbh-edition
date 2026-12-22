@@ -1,0 +1,285 @@
+{
+ "tag": "ch9_murakami1993b",
+ "pages": [
+  8,
+  14
+ ],
+ "pages_read": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "notes_seen": 43,
+ "items": [
+  {
+   "jp_page": 8,
+   "printed_page": "112",
+   "note": "84",
+   "quote": "〔大〕師が全知であることが破られたのである。(84)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 15,
+   "cited_ref": "471^19 (section marker)",
+   "old": "sarvajñatvaṃ śāsturutpāditaṃ",
+   "new": "sarvajñatvaṃ śāsturutsāditaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation 破られた ('destroyed') presupposes utsāditam, not Pradhan's utpāditam; note 84 (in the notes section, outside this range) presumably gives the source."
+  },
+  {
+   "jp_page": 8,
+   "printed_page": "113",
+   "note": "88",
+   "quote": "もし人格主体が無いならば、この誰が輪廻するのか。なぜなら輪廻そのものが(88)輪廻するとは、正しくないからである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 22,
+   "cited_ref": "471^24",
+   "old": "nahi saṃsāra 11 eṣa saṃsaratīti",
+   "new": "nahi saṃsāra eva saṃsaratīti",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "輪廻そのもの may reflect eva for eṣa (Pradhan fn 12: 'It may be read eva also'); 11 in our e-text is Pradhan's footnote numeral. Inferred from translation only; check note 88."
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "93",
+   "quote": "そこで彼らに(93)有身見(sat-kāya-dṛṣṭi, 存在するものの集合に我を見る見解、身心の要素に我を見る見解)があるであろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 8,
+   "cited_ref": "472^7",
+   "old": "saiṣā syātsatkāyadṛṣṭiḥ",
+   "new": "saiṣāṃ syātsatkāyadṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "彼らに = eṣām: follows Y. saiṣāṃ (Pradhan fn 2); note 93 marked here."
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "94",
+   "quote": "このように彼らがより堅固な我〔愛〕・我所愛に執らわれた束縛をもっていると(94)、解脱はより遠くなるであろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 9,
+   "cited_ref": "472^7",
+   "old": "ātmīyasneha parisādita",
+   "new": "ātmīyasnehaparigāhita",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "執らわれた ('seized') renders Y.'s °parigāhita° (Pradhan fn 3) rather than parisādita; also compound joined. Note 94 marked here; exact form to be confirmed from note 94."
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "114",
+   "note": "text",
+   "quote": "それゆえにこれ〔この教えにおいて生じた見解の腫瘍(dṛṣṭy-arbuda, 見瘡疱)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 11,
+   "cited_ref": "472^7",
+   "old": "dṛṣṭacyarvudam",
+   "new": "dṛṣṭyarbudam",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book cites dṛṣṭy-arbuda; our e-text 'dṛṣṭacyarvudam' is garbled (Pradhan prints dṛṣṭyarvudam / arbuda). Correction of our transcription rather than an explicit emendation by the book."
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "118",
+   "note": "text",
+   "quote": "そして他の場所に生ずること(deśântara-utpatti)が行く(gati)という。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 20,
+   "cited_ref": "473^15",
+   "old": "deśāntaropattirgatirita",
+   "new": "deśāntarotpattirgatiriti",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book cites deśântara-utpatti; our e-text drops t and has gatirita for gatiriti (Pradhan's print: देशान्तरोत्पत्तिर्गतिरिति). Transcription error in our text."
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "107",
+   "quote": "灯火とは諸の焔の連続態(相続)について比喩的に言われる(upacaryate)。それ(灯火)が諸の他の場所に生じている(行く)と、それぞれの(107)場所に行くと言われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 5,
+   "cited_ref": "474^9",
+   "old": "taṃ deśaṃ 2 gacchatītyucyate",
+   "new": "taṃ taṃ deśaṃ gacchatītyucyate",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "それぞれの = taṃ taṃ, cf. Pradhan fn 2 'Ms. °mānastantadeśaṃ'. Note 107 marked here. '2' in our e-text is Pradhan's footnote numeral."
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "108",
+   "quote": "このように識も諸の心の連続態(相続)について比喩的に言われる。それ〔識〕が諸の他の対象に生じていると、それぞれの(108)対象を認識する、と言われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "474^9",
+   "old": "taṃ 3 viṣayaṃ vijānātītyucyate",
+   "new": "taṃ taṃ viṣayaṃ vijānātītyucyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "それぞれの = taṃ taṃ, Y. reading (Pradhan fn 3). Note 108 marked here."
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "120",
+   "note": "109",
+   "quote": "またたとえば色が有る(成る)、生ずる、留まるという(109)場合に、有る(成る)こと(bhāva, 有)とは別な意味ではないように",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "474^9",
+   "old": "yathā cābhijāyate tiṣṭhati rūpamityatra",
+   "new": "yathā ca bhavati jāyate tiṣṭhati rūpamityatra",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation 有る(成る)、生ずる、留まる follows Y. 'yathā vā bhavati jāyate tiṣṭhati rūpam' (Pradhan fn 4) against Pradhan's abhijāyate. Note 109 marked here."
+  },
+  {
+   "jp_page": 12,
+   "printed_page": "121",
+   "note": "112",
+   "quote": "次にまた順ぐりに、女に関する心から多くの種類の心が生ずると、およそそれよりもより多くの、より明らかな、或いはより近い(112)その〔心〕だけが生ずる。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 16,
+   "cited_ref": "474^9 / 474^24",
+   "old": "bahutaramāsannataraṃ vā",
+   "new": "bahutaraṃ paṭutaramāsannataraṃ vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "より明らかな = paṭutaram, which Y. seems to add (Pradhan fn 11). Note 112 marked here."
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "122",
+   "note": "118",
+   "quote": "それから意が移動するから、我に移動があるという不都合な結果になる。或いは〔我が〕消滅(118)〔するという結果になる〕。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 5,
+   "cited_ref": "475",
+   "old": "virāgasya vā",
+   "new": "vināśasya vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "消滅 renders Y. vināśasya (Pradhan fn 3) instead of virāgasya. Note 118 marked here."
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "122",
+   "quote": "〔論者が〕我があると、その〔潜勢力と心との〕両者が可能となる(122)、ともしいうならば、〔答える〕。それは言葉だけである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 10,
+   "cited_ref": "475^9",
+   "old": "tayoḥ saṃyoga iti cet",
+   "new": "tayoḥ saṃbhava iti cet",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "可能となる renders saṃbhava (Y., Pradhan fn 13) instead of saṃyoga. Note 122 marked here."
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "123",
+   "quote": "〔これら両者は〕凝げるものであることと離れるものであることという過失があるからである(pratighāti-yutatva-doṣāt)(123)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "475^9",
+   "old": "pratighātiyutadoṣāt",
+   "new": "pratighātiyutatvadoṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book's Sanskrit pratighāti-yutatva-doṣāt = Y. °yutatva (Pradhan fn 14). Note 123 marked here."
+  },
+  {
+   "jp_page": 13,
+   "printed_page": "123",
+   "note": "text",
+   "quote": "それら(潜勢力と心と)は、〔壁の〕絵や〔盆の中の〕棗の実などのように容れ支えられるもの(ādhārya)ではないし、それ(我)も〔絵を描く〕壁や〔棗を入れる〕盆などのように容れ支えるもの(ādhāra, 基体)であるのも正しくはない",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "475^9",
+   "old": "citravadarādivadādhārye'nāpi",
+   "new": "citrabadarādivadādhāryāḥ nāpi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Translation ('are not ādhārya, nor is it ādhāra') implies 'na hi te citrabadarādivad ādhāryāḥ, nāpi sa ...'; Pradhan's ādhārye'nāpi is unintelligible. Inferred from translation; no note."
+  }
+ ]
+}

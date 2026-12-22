@@ -1,0 +1,70 @@
+{
+  "chunk": "p449-451",
+  "proposals": [
+    {
+      "page": 449,
+      "pradhan": "ānimittaḥ samākāraiḥ",
+      "proposed": "ānimittaḥ śamākāraiḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 8.12a line 10 (row 7, right half): 'tatrānimittaḥ ?amākāraiḥ / nirodhasatyākāraiḥ'. The sibilant after the visarga has the same shape as the ś of śūnyatā- earlier in the line, so I read śamākāraiḥ; the OCR gives 'samākāraiḥ', and s/ś are not always kept apart in this hand.",
+        "tib": "kārikā 'mtshan med zhi ba'i rnam pa dang' (D4090-2:76a-21): zhi ba = śama/śānta, i.e. 'the animitta [samādhi] has the aspects of peace'.",
+        "xuanzang": "Prose paraphrase only: 無相三摩地，謂緣滅諦四種行相相應等持. It has no word for sama-/śama-, but it identifies the aspects as the four nirodha aspects.",
+        "paramartha": "kārikā 無相應靜相: 靜相 = śānta-/śama-ākāra.",
+        "yasomitra": "not commented (tools/yas.py finds neither 'śamākār' nor a relevant 'samākār').",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses with nirodhasatyākāraiḥ: the four aspects of the cessation truth are nirodha, śānta, praṇīta, niḥsaraṇa, so 'peace' aspects (śama) is the fitting name. 'samākāraiḥ' ('equal aspects' / 'with aspects') makes no sense here."
+      },
+      "ms_ref": [{"side": "8.12a", "line": 10}],
+      "witnesses": {"MS": "śamākāraiḥ (sibilant looks like ś)", "Tib": "zhi ba'i rnam pa", "T1558": "緣滅諦四種行相", "T1559": "靜相"},
+      "rationale": "The kārikā describes the ānimitta samādhi as joined with the aspects of the truth of cessation, which the bhāṣya glosses as nirodhasatyākāraiḥ. Tibetan zhi ba'i rnam pa and Paramārtha's 靜相 both render śama-/śānta-ākāra. 'samākāraiḥ' gives no sense. If Pradhan printed śamākāraiḥ, this is only an OCR slip in our base text (स for श)."
+    },
+    {
+      "page": 450,
+      "pradhan": "ālambeta aśaikṣaṃ",
+      "proposed": "ālambete 'śaikṣaṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 8.12b line 11 (row 8): 'punaḥ / ālambete 'śaikṣaṃ dvau śūnyataś cāpy anityataḥ', clearly -te.",
+        "tib": "gnyis ni ... mi slob pa la dmigs pa yin: the subject is two (gnyis), so the verb form is not shown.",
+        "xuanzang": "verse 重二緣無學: two [samādhis] take the aśaikṣa as object. The number is not marked.",
+        "paramartha": "二定緣無學: two samādhis.",
+        "yasomitra": "not quoted. The bhāṣya gloss right after it has 'dvāv aparasamādhī ālambete' (dual).",
+        "pradhan_fn": "p.450 fn 1: Ms. ālambete'śaikṣaṃ",
+        "other": "The subject is 'dvau' (the two other samādhis), so the verb must be the 3rd dual ātmanepada ālambete, as the gloss repeats. 'ālambeta' (3sg optative) does not agree and leaves a hiatus. Both readings scan as eight syllables."
+      },
+      "ms_ref": [{"side": "8.12b", "line": 11}],
+      "witnesses": {"MS": "ālambete 'śaikṣaṃ", "Tib": "gnyis ni ... dmigs pa yin", "T1558": "二緣無學", "T1559": "二定緣無學", "Yaś": "(not quoted)"},
+      "rationale": "The verse's subject is dvau, and the bhāṣya paraphrases it with the dual ālambete. The MS and Pradhan's own footnote give ālambete 'śaikṣaṃ. Pradhan's 'ālambeta', a singular optative, is a wrong form, unless our transcription has dropped the e."
+    },
+    {
+      "page": 451,
+      "pradhan": "sukhavihārāyāparihīṇordhvopapannaparinirvṛtānāṃ",
+      "proposed": "sukhavihārāya, parihīṇordhvopapannaparinirvṛtānāṃ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 8.13b line 2 (row 2, start): 'rāyasukhavihārāya parihīṇordhvopapannaparivṛtānāṃ tadabhāvāt'. I see no long ā between -vihārāya and pari- (the OCR also reads 'rāya pari'). The MS drops ni in parinirvṛta (Pradhan fn 2).",
+        "tib": "D4090-2:77a-36: yongs su nyams pa dang / gong du skyes pa dang / yongs su mya ngan las 'das pa rnams la de med pa'i phyir: 'for those who have fallen away (parihīṇa), ...'. There is no negation.",
+        "xuanzang": "謂或退墮、或上受生、或般涅槃便不住故: 退墮 = parihīṇa, not aparihīṇa.",
+        "paramartha": "或退墮、或生上地、或入涅槃.",
+        "yasomitra": "y35790-y35792: 'parihīṇānāṃ prathamadhyānāt. ūrdhvopapannānāṃ dvitīyādiṣu. parinirvṛtānāṃ ca.'",
+        "pradhan_fn": "p.451 fn 2: Ms. drops ni, Y adds ca.",
+        "other": "Argument: the bhāṣya says the meditation does not necessarily lead to a pleasant abiding in the next life, because those who fall away, those reborn higher, and those who reach parinirvāṇa lack it. Only 'parihīṇa' fits that argument."
+      },
+      "ms_ref": [{"side": "8.13b", "line": 2}],
+      "witnesses": {"MS": "vihārāya parihīṇordhvopapannaparivṛtānāṃ", "Tib": "yongs su nyams pa", "T1558": "退墮", "T1559": "退墮", "Yaś": "parihīṇānāṃ prathamadhyānāt"},
+      "rationale": "Pradhan's sandhi -vihārāyāparihīṇa- can only be read as -vihārāya aparihīṇa-, 'those who have not fallen away'. That reverses the argument: falling away is exactly what cancels the future pleasant abiding. Tibetan, both Chinese versions and Yaśomitra all have parihīṇa, and the MS has vihārāya pari-. Read saṃparāyasukhavihārāya, parihīṇordhvopapannaparinirvṛtānāṃ tadabhāvāt."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 449, "base": "śūnyatāsamādhirdvadyākāraḥ", "probably": "śūnyatāsamādhir dvyākāraḥ (MS 8.12b l.2 OCR 'samādhirvyākāraḥ'; Tib rnam pa gnyis)"},
+    {"page": 449, "base": "samādhipraṇihito daśākāraḥ", "probably": "samādhir apraṇihito daśākāraḥ (MS 8.12b l.3, image checked: samādhir apraṇihito). If Pradhan really printed samādhipraṇihito, it is a misprint that reverses the sense."},
+    {"page": 451, "base": "yo dhyāne 'sāsravakṣayabhāvanā", "probably": "yo dhyāne sāsravakṣayabhāvanā (= sa āsravakṣaya-; the avagraha is a stray mark. The bhāṣya continues 'sa āsravakṣayāya samādhibhāvanā')"},
+    {"page": 449, "base": "samādhirā~nimittaścaturākāraḥ", "probably": "samādhir ānimittaś caturākāraḥ (stray '~')"},
+    {"page": 450, "base": "ālambeta aśaikṣaṃ 1 dvau", "probably": "the footnote digit '1' is in the running text"}
+  ],
+  "notes": "Sides 8.12a–8.13b are legible. Pradhan already drops the MS's dittography 'prathamaṃ dhyāna' before parato 'dvayaḥ' (p.449 fn 1; MS 8.12a l.8 confirms 'ca prathamaṃ dhyāna parato 'dvayaḥ'). Not proposed: MS 'punar ucyante'(?) for 'punaś cocyante' (8.12b l.9–10, unclear and immaterial); MS kutrotpadyate (sg.) against Pradhan's correct plural; 'śūnyatānātmaśūnyataḥ' against MS 'śūnyatātmataḥ śūnyataḥ' (Pradhan's reading is metrical and fits Tib stong nyid bdag med stong nyid). Yaś's 'asaṃkhyeyākṣayam' (Pradhan p.450 fn 3) against Pradhan/MS 'asaṃkhyayā kṣayam': both scan, and the MS (8.13a l.2, image) has 'śāntato 'saṃkhyayā kṣayam', so it is kept. Yaś's 'anyonyo 'pi' against 'anyāny api' (p.451 fn 1): not adopted; the MS (8.13a l.10) supports anyāny api. Pradhan's kārikā boundaries can't be checked in the transcription because the bold type is lost; 'sāsravāḥ' at the end of p.450 belongs to kārikā 26c (sāsravā nṛṣv akopyasya), as Paramārtha's 偈曰：有流 confirms."
+}

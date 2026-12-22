@@ -1,0 +1,21 @@
+{"tag": "ch12_sakurabe1969", "pages": [99, 112], "pages_read": [99,100,101,102,103,104,105,106,107,108,109,110,111,112], "notes_seen": 12,
+ "items": [
+  {"jp_page": 102, "printed_page": "200", "note": "1",
+   "quote": "（1）このあとに新訳は「以行相麁外門転故」という句を置く。チベット訳にもそれに相当する句があり、安慧疏（Sthi 238-4-3）にも見出される。",
+   "target": "uncertain", "kind": "insert", "pradhan_page": 22, "pradhan_line": 4, "cited_ref": "",
+   "old": "vitarkavicārābhyāṃ saṃprayuktāḥ/", "new": "vitarkavicārābhyāṃ saṃprayuktāḥ [+ reason clause corresponding to Xuanzang 以行相麁外門転故, Tib]/", "already": false,
+   "evidence": ["Xuanzang", "Tib", "other: Sthiramati's commentary"], "stance": "doubts",
+   "comment": "Note marker (1) is on PDF p.101 after 「これら（五識界）は常に尋・伺と相応する。」 (= nityamete vitarkavicārābhyāṃ saṃprayuktāḥ); the note itself is printed on p.102. Book only observes that Xuanzang and the Tibetan (and Sthiramati) have an extra reason clause ('because their aspect is coarse and they operate towards the outside') absent from the Sanskrit; no Sanskrit wording proposed and not adopted in the translation."},
+  {"jp_page": 105, "printed_page": "206", "note": "1",
+   "quote": "（1）原文は奇妙にも andhatvāt（暗いから）となっているが、諸訳や称友疏は明らかに acchatvāt に一致している。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 24, "pradhan_line": 23, "cited_ref": "",
+   "old": "maṇiprabhāvadandhatvāt", "new": "maṇiprabhāvadacchatvāt", "already": false,
+   "evidence": ["Xuanzang", "Paramārtha", "Tib", "Yaśomitra"], "stance": "emends",
+   "comment": "Marker is in the translation on p.104 (根は…截ることもない。宝珠の光のように透明であるから), translated as acchatvāt. Pradhan fn.14 on p.24 gives Y. ...dacchatvāt. The parallel on p.25 line 2 already reads acchatvān maṇiprabhāvat."},
+  {"jp_page": 106, "printed_page": "209", "note": "2",
+   "quote": "（2）称友疏に icchātas とあるに依る。原文は īhātas であり、意味に大きな相違はないが、旧訳・チベット訳などから推される原語も icchātas らしく思われる。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 25, "pradhan_line": 19, "cited_ref": "",
+   "old": "īhātaḥ pravṛtteḥ", "new": "icchātaḥ pravṛtteḥ", "already": false,
+   "evidence": ["Yaśomitra", "Paramārtha", "Tib"], "stance": "emends",
+   "comment": "Marker on p.105 at 〔発しようとする〕意図があってはじめて起こるものだからである. Pradhan fn.4 on p.25: Y. icchāt(aḥ)."}
+ ]}

@@ -1,0 +1,419 @@
+{
+ "chunk": "p058-060",
+ "proposals": [
+  {
+   "page": 59,
+   "pradhan": "apratīśatā abhayamavaśavartitā āhrīkyaṃ",
+   "proposed": "apratīśatā abhayavaśavartitā āhrīkyaṃ",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 2.18a line 11: MS reads apratīśatā abhayamavaśavarttitā (with the extra -ma-), i.e. Pradhan follows the MS.",
+    "tib": "'jigs pas dbang mi sgyur ba nyid = abhaya-vaśa-vartitā (not being under the sway of fear), one compound",
+    "xuanzang": "無所忌難、無所隨屬: free paraphrase, no help for the form",
+    "paramartha": "於他無自在心、無敬畏心、無隨屬他心: paraphrase",
+    "yasomitra": "y7005 pratīka 'apratīśatā abhayavaśavartiteti'; y7012-13 'bhayena vaśe vartituṃ śīlam asyeti bhayavaśavartī. na bhayavaśavartī abhayavaśavartī tadbhāvo 'bhayavaśavartitā'",
+    "pradhan_fn": "p.59 fn9: Y. abhayavaśavartitā",
+    "other": "The list agauravatā apratīśatā abhayavaśavartitā is a row of a-privative abstracts; its converse in the definition of hrī (p.60) is sagauravatā sapratīśatā sabhayavaśavartitā. 'abhayam avaśavartitā' gives no construable sense."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "abhayamavaśavarttitā",
+    "Tib": "'jigs pas dbang mi sgyur ba nyid",
+    "T1558": "無所忌難、無所隨屬",
+    "Yaś": "abhayavaśavartiteti (y7005, y7013)"
+   },
+   "rationale": "The MS reading followed by Pradhan, abhayam avaśavartitā, is an intrusive -m- that splits the compound abhaya-vaśavartitā ('not being subject to fear'). Yaśomitra quotes and analyses the compound, and the Tibetan renders it as one term. Pradhan's own footnote already gives Y.'s reading."
+  },
+  {
+   "page": 60,
+   "pradhan": "sagauravatā sapratīśatā na bhayavaśavartitā hrīḥ",
+   "proposed": "sagauravatā sapratīśatā sabhayavaśavartitā hrīḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 2.18b line 9: MS has sapratīśatā bhayavaśavarttitā hrīḥ, with no 'na' (the sa- is probably lost by haplography after -śatā).",
+    "tib": "'jigs pas dbang sgyur ba dang bcas pa nyid ni ngo tsha shes pa = sa-bhayavaśavartitā",
+    "xuanzang": "有敬有崇、有所忌難、有所隨屬說名為慚: 有所隨屬 = sa-vaśavartitā, positive",
+    "paramartha": "有尊重、有自在、有敬畏、有隨屬名有羞: positive",
+    "yasomitra": "y7103 'yathoktā hrīḥ sagauravatā sapratīśatā sabhayavaśavartitety uktā'",
+    "pradhan_fn": "p.60 fn1 (Y. abhayavaśavarttitā) seems to be attached here, but Y. actually has sabhayavaśavartitā at y7103",
+    "other": "hrī is defined by inverting the definition of āhrīkya (viparyayeṇa, s2155): agauravatā apratīśatā abhayavaśavartitā becomes sagauravatā sapratīśatā sabhayavaśavartitā."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "sapratīśatā bhayavaśavarttitā",
+    "Tib": "'jigs pas dbang sgyur ba dang bcas pa nyid",
+    "T1558": "有所隨屬",
+    "T1559": "有敬畏、有隨屬",
+    "Yaś": "sabhayavaśavartitā (y7103)"
+   },
+   "rationale": "Pradhan's 'na bhayavaśavartitā' says that hrī is *not* being subject to fear, which is the definition of its opposite āhrīkya. The passage is explicitly the converse of the āhrīkya definition. Yaśomitra (y7103) and the Tibetan give sabhayavaśavartitā, and the MS has the positive bhayavaśavartitā with no negation."
+  },
+  {
+   "page": 60,
+   "pradhan": "avadyeṣvabhayadarśitā'patrāpyam",
+   "proposed": "avadyeṣu bhayadarśitāpatrāpyam",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 2.18b line 9: MS has avadyeṣv abhayadarśitā'patrāpyaṃ, the same error as Pradhan.",
+    "tib": "kha na ma tho ba dag la 'jigs par lta ba nyid ni khrel yod pa yin no = bhayadarśitā",
+    "xuanzang": "於罪見怖說名為愧 (seeing fear)",
+    "paramartha": "於非讚見有怖名有慚 (seeing fear)",
+    "yasomitra": "y7063-64 '... bhayadarśitā apatrāpyam iti. bhayadarśitānimittam apatrāpyam ity arthaḥ'",
+    "pradhan_fn": "none",
+    "other": "Converse of the kārikā definition of anapatrāpya, avadye bhayādarśitvam (= abhayadarśitā, s2142)."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "avadyeṣv abhayadarśitā'patrāpyaṃ",
+    "Tib": "'jigs par lta ba nyid",
+    "T1558": "見怖",
+    "T1559": "見有怖",
+    "Yaś": "bhayadarśitā apatrāpyam (y7063)"
+   },
+   "rationale": "Apatrāpya is the converse of anapatrāpya. Anapatrāpya is not seeing fear in what is blameworthy, so apatrāpya has to be bhayadarśitā. With 'abhayadarśitā' Pradhan, following an MS slip (-ṣv a- for -ṣu), defines apatrāpya exactly as its opposite. Yaśomitra, the Tibetan and both Chinese versions all read 'seeing fear'."
+  },
+  {
+   "page": 60,
+   "pradhan": "gauravaṃ hi nāma sapratīśatā",
+   "proposed": "yathoktā hrīḥ / gauravaṃ hi nāma sapratīśatā",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 2.19a line 5: MS clearly reads gurutvaṃ hrīḥ / yathoktā hrīḥ gauravaṃ hi nāma sapratīśatā.",
+    "tib": "D4090: gus nyid ngo tsha shes/ gus pa ni ngo tsha shes pa ji skad bshad pa yin no// gzhan dag na re gus pa zhes bya ba ni bkur ba dang bcas pa nyid ... = gauravaṃ yathoktā hrīḥ, then the apare view",
+    "xuanzang": "verse only; the bhāṣya is reworked, no help",
+    "paramartha": "釋曰：如前說，以重為羞 = yathoktā hrīḥ",
+    "yasomitra": "y7101-05 'gurutvaṃ hrīr iti. yathoktā hrīḥ sagauravatā sapratīśatā sabhayavaśavartitety uktā. yā hrīḥ. tad gauravam' (comments on the words yathoktā hrīḥ)",
+    "pradhan_fn": "none",
+    "other": "Parallel structure with prema śraddhā: Vasubandhu first gives his own explanation (gaurava is hrī as defined above), then the apare view (gauravaṃ hi nāma ... ato na gauravam eva hrīr ity apare)."
+   },
+   "ms_ref": [
+    {
+     "side": "2.19a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "gurutvaṃ hrīḥ / yathoktā hrīḥ gauravaṃ hi nāma",
+    "Tib": "gus pa ni ngo tsha shes pa ji skad bshad pa yin no",
+    "T1559": "如前說，以重為羞",
+    "Yaś": "yathoktā hrīḥ ... (y7103)"
+   },
+   "rationale": "Without 'yathoktā hrīḥ' the bhāṣya gives no explanation of the kārikā's identification gurutvaṃ hrīḥ, and only the dissenting view of the apare is left. The MS, the Tibetan, Paramārtha and Yaśomitra's gloss all have the phrase. Pradhan seems to have dropped it."
+  },
+  {
+   "page": 60,
+   "pradhan": "tvastyasau kadācidalajjā",
+   "proposed": "tvastyasau kācidalajjā",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18b line 6: MS reads tv asty asau kācid alajjā yā ā-; kā + ci + d, there is no akṣara dā (the OCR's 'tvanyasau koṭidanajñā' is noise).",
+    "tib": "'on kyang mi 'dzem pa kha cig bdag la ltos nas kyang 'jug pa yod pa = kācid alajjā ('some lack of shame'), not 'sometimes'",
+    "xuanzang": "然有無恥，觀自時勝: no 'sometimes'",
+    "paramartha": "何者有非恥類？: 'a kind of non-shame', which supports kācid",
+    "yasomitra": "y7056-58 paryāyena vṛttim anayor darśayati. kasyacid dhi ... kasyacit ...: not decisive",
+    "pradhan_fn": "none",
+    "other": "The parallel sentence in s2154 begins asti yā ...: it speaks of two kinds of alajjā, not of two occasions."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "tvastyasau kācidalajjā",
+    "Tib": "mi 'dzem pa kha cig",
+    "T1559": "有非恥類"
+   },
+   "rationale": "The reply distinguishes two kinds of lack of shame (one that arises with regard to oneself, one with regard to others), not two times. The MS has kācid, and the Tibetan kha cig and Paramārtha's 類 agree. Pradhan's kadācid is unsupported."
+  },
+  {
+   "page": 59,
+   "pradhan": "ahamasmin brahmā īśvaraḥ",
+   "proposed": "ahamasmin brahmā mahābrahmā īśvaraḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18a line 9: MS reads aham asmin brahmā īśvaraḥ, without mahābrahmā (Pradhan follows the MS).",
+    "tib": "kho bo ni tshangs pa'o/ tshangs pa chen po'o/ dbang phyug go/ ... = brahmā mahābrahmā īśvaraḥ",
+    "xuanzang": "我於此梵眾是大梵，自在... (大梵 may render either word; supports MS asmin)",
+    "paramartha": "我是大梵自在...",
+    "yasomitra": "y6983-84 'aham asmi brahmeti vistaraḥ. brahmety uktvā mahābrahmeti vacanaṃ brahmāntarebhya ātmano viśiṣṭatvapradarśanārtham' (comments on mahābrahmā after brahmā)",
+    "pradhan_fn": "p.59 fn5 Y. D. ahamasmi; fn6 Y. D. add mahābrahmā",
+    "other": "The canonical boast (Kevaddha-type) runs brahmā mahābrahmā ...; the omission in the MS is an easy eye-skip brahmā > mahābrahmā."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "ahamasmin brahmā īśvaraḥ",
+    "Tib": "tshangs pa'o/ tshangs pa chen po'o/ dbang phyug go",
+    "T1558": "是大梵，自在",
+    "Yaś": "brahmety uktvā mahābrahmeti vacanam (y6984)"
+   },
+   "rationale": "Yaśomitra explicitly explains why mahābrahmā is said after brahmā, so his bhāṣya had it, and the Tibetan has both titles. The MS omission is a typical saut du même au même. (MS asmin rather than Y.'s asmi is supported by Xuanzang's 於此, so I leave it alone.)"
+  },
+  {
+   "page": 59,
+   "pradhan": "pitṛbhūto bhūtānāmi”ti",
+   "proposed": "pitṛbhūto bhāvānāmi”ti",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 2.18a lines 9-10: MS reads pitṛbhūto bhū|tānām iti (as Pradhan).",
+    "tib": "dngos po rnams kyi pha lta bu = bhāvānām (dngos po = bhāva, not 'byung po)",
+    "xuanzang": "是一切父: no help",
+    "paramartha": "一切所有我為本因: 'all that exists', closer to bhāva but not decisive",
+    "yasomitra": "y6987-89 'piteva pitṛbhūtaḥ. keṣāṃ. bhāvānām'",
+    "pradhan_fn": "p.59 fn7: Y. D. bhāvānām iti",
+    "other": "The Pali formula has pitā bhūtabhabyānaṃ, so bhūtānām could also be a canonical-sounding normalisation."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 9
+    },
+    {
+     "side": "2.18a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "bhūtānām",
+    "Tib": "dngos po rnams kyi",
+    "T1559": "一切所有",
+    "Yaś": "keṣāṃ. bhāvānām (y6989)"
+   },
+   "rationale": "Yaśomitra and the Tibetan agree on bhāvānām against the single MS. The repetition pitṛbhūto bhūtānām may come from the preceding -bhūto. The sense is close either way, hence only possible."
+  },
+  {
+   "page": 60,
+   "pradhan": "akliṣṭaṃ śraddhā śāstṛguruguṇā-nviteṣu",
+   "proposed": "akliṣṭaṃ śraddhā yathā śāstṛguruguṇānviteṣu",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18b line 10: MS reads akliṣṭaṃ śraddhā yathā śāstṛguruguṇā- (continued on 2.19a line 2: -nviteṣu).",
+    "tib": "D4090: nyon mongs pa can ma yin pa ni dad pa ste/ dper na ston pa dang bla ma dang yon tan can rnams la ... (dper na = yathā)",
+    "xuanzang": "無染謂信，如愛師長等 (如 = yathā)",
+    "paramartha": "如於自師尊長及有德人處 (如)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The parallel clause just before reads kliṣṭaṃ tṛṣṇā yathā putradārādiṣu."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "śraddhā yathā śāstṛguruguṇā-",
+    "Tib": "dper na ston pa dang bla ma",
+    "T1558": "如愛師長等",
+    "T1559": "如於自師尊長"
+   },
+   "rationale": "The two kinds of prema are given in parallel, each with an example introduced by yathā. The MS and all three translations have yathā in the second clause too. The locative śāstṛ...ṣu with no yathā reads as a restriction (śraddhā is only toward teachers), not as an example."
+  },
+  {
+   "page": 59,
+   "pradhan": "prathame dhyāne yat kiṃcidakuśalam / pratighaḥ",
+   "proposed": "prathame dhyāne yat kiṃcidakuśalaṃ pratighaḥ",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 2.18a line 3: MS writes yatkiṃcidakuśalaṃ pratighaḥ continuously, with no daṇḍa.",
+    "tib": "gang yang cung zad mi dge ba 'di lta ste ... khro ba la sogs pa dang khong khro ba dang ngo tsha med pa dang khrel med pa dag thams cad du med de: the list explains 'whatever is akuśala' and shares its predicate",
+    "xuanzang": "唯不善者，謂瞋煩惱，除諂、誑、憍所餘忿等及無慚愧 (the list specifies the akuśala)",
+    "paramartha": "無諸惡隨一，譬如瞋離諂醉誑，謂嫌等及無慚無羞悉無",
+    "yasomitra": "y6939-43 comments on śāṭhyamadamāyā varjyā, no help with the boundary",
+    "pradhan_fn": "none",
+    "other": "As Pradhan punctuates it, 'pratighaḥ ... āhrīkyānapatrāpye ca /' has no predicate."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "yatkiṃcidakuśalaṃ pratighaḥ",
+    "Tib": "gang yang cung zad mi dge ba 'di lta ste",
+    "T1558": "唯不善者，謂瞋煩惱"
+   },
+   "rationale": "pratighaḥ ... āhrīkyānapatrāpye ca lists what 'whatever is akuśala' covers, and is the subject of the same nāsti. Pradhan's daṇḍa cuts off the list as a verbless sentence. The MS and the Tibetan ('di lta ste) join the two."
+  },
+  {
+   "page": 59,
+   "pradhan": "tantravihitaṃ nānākāraṇaṃ vakṣyate",
+   "proposed": "tantravihitaṃ nānākaraṇaṃ vakṣyate",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18a line 10: here the MS appears to read nānākāraṇaṃ (with ā), against its own karaṇa in the next lines.",
+    "tib": "tha dad du bya ba = nānākaraṇa (making-different), not 'various causes' (rgyu sna tshogs)",
+    "xuanzang": "差別 / 別相",
+    "paramartha": "異相",
+    "yasomitra": "y7070 'anayor nānākaraṇapradarśanārtham'; y7107 'tayor nānākaraṇam' (also y1253)",
+    "pradhan_fn": "p.60 fn3, fn4: MS ...karaṇam / karaṇam",
+    "other": "nānākaraṇa 'difference' is the standard Abhidharma/BHS term (Pali nānākaraṇa); nānākāraṇa ('various reasons') does not fit 'what is the difference between X and Y'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "nānākāraṇaṃ",
+    "Tib": "tha dad du bya ba",
+    "T1558": "差別",
+    "Yaś": "nānākaraṇa (y7070, y7107)"
+   },
+   "rationale": "The question is what distinguishes two dharmas, and the term for that is nānākaraṇa. The MS mostly has nānākaraṇam (Pradhan's footnotes report it), Yaśomitra uses nānākaraṇa for the same section, and the Tibetan tha dad du bya ba is its standard rendering. Pradhan's nānākāraṇa ('various causes') is the wrong lexeme."
+  },
+  {
+   "page": 59,
+   "pradhan": "āhrīkyasyāṃnapatrāpyasya ca kiṃ nānākāraṇam",
+   "proposed": "āhrīkyasyānapatrāpyasya ca kiṃ nānākaraṇam",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18a line 11 (start): MS reads nānākaraṇam (no ā).",
+    "tib": "tha dad du bya ba = nānākaraṇa (making-different), not 'various causes' (rgyu sna tshogs)",
+    "xuanzang": "差別 / 別相",
+    "paramartha": "異相",
+    "yasomitra": "y7070 'anayor nānākaraṇapradarśanārtham'; y7107 'tayor nānākaraṇam' (also y1253)",
+    "pradhan_fn": "p.60 fn3, fn4: MS ...karaṇam / karaṇam",
+    "other": "nānākaraṇa 'difference' is the standard Abhidharma/BHS term (Pali nānākaraṇa); nānākāraṇa ('various reasons') does not fit 'what is the difference between X and Y'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "nānākaraṇam",
+    "Tib": "tha dad du bya ba",
+    "T1558": "差別",
+    "Yaś": "nānākaraṇa (y7070, y7107)"
+   },
+   "rationale": "The question is what distinguishes two dharmas, and the term for that is nānākaraṇa. The MS mostly has nānākaraṇam (Pradhan's footnotes report it), Yaśomitra uses nānākaraṇa for the same section, and the Tibetan tha dad du bya ba is its standard rendering. Pradhan's nānākāraṇa ('various causes') is the wrong lexeme."
+  },
+  {
+   "page": 60,
+   "pradhan": "premṇo gauravasya ca kiṃ nānākāraṇam",
+   "proposed": "premṇo gauravasya ca kiṃ nānākaraṇam",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.18b line 10: MS reads nānākaraṇam (no ā); Pradhan's fn3 confirms.",
+    "tib": "tha dad du bya ba = nānākaraṇa (making-different), not 'various causes' (rgyu sna tshogs)",
+    "xuanzang": "差別 / 別相",
+    "paramartha": "異相",
+    "yasomitra": "y7070 'anayor nānākaraṇapradarśanārtham'; y7107 'tayor nānākaraṇam' (also y1253)",
+    "pradhan_fn": "p.60 fn3, fn4: MS ...karaṇam / karaṇam",
+    "other": "nānākaraṇa 'difference' is the standard Abhidharma/BHS term (Pali nānākaraṇa); nānākāraṇa ('various reasons') does not fit 'what is the difference between X and Y'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.18b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "nānākaraṇam",
+    "Tib": "tha dad du bya ba",
+    "T1558": "差別",
+    "Yaś": "nānākaraṇa (y7070, y7107)"
+   },
+   "rationale": "The question is what distinguishes two dharmas, and the term for that is nānākaraṇa. The MS mostly has nānākaraṇam (Pradhan's footnotes report it), Yaśomitra uses nānākaraṇa for the same section, and the Tibetan tha dad du bya ba is its standard rendering. Pradhan's nānākāraṇa ('various causes') is the wrong lexeme."
+  },
+  {
+   "page": 60,
+   "pradhan": "vitarkavicārayoḥ kiṃ nānākāraṇam",
+   "proposed": "vitarkavicārayoḥ kiṃ nānākaraṇam",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 2.19a line 10: MS reads nānākaraṇam (no ā); Pradhan's fn4 confirms.",
+    "tib": "tha dad du bya ba = nānākaraṇa (making-different), not 'various causes' (rgyu sna tshogs)",
+    "xuanzang": "差別 / 別相",
+    "paramartha": "異相",
+    "yasomitra": "y7070 'anayor nānākaraṇapradarśanārtham'; y7107 'tayor nānākaraṇam' (also y1253)",
+    "pradhan_fn": "p.60 fn3, fn4: MS ...karaṇam / karaṇam",
+    "other": "nānākaraṇa 'difference' is the standard Abhidharma/BHS term (Pali nānākaraṇa); nānākāraṇa ('various reasons') does not fit 'what is the difference between X and Y'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.19a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "nānākaraṇam",
+    "Tib": "tha dad du bya ba",
+    "T1558": "差別",
+    "Yaś": "nānākaraṇa (y7070, y7107)"
+   },
+   "rationale": "The question is what distinguishes two dharmas, and the term for that is nānākaraṇa. The MS mostly has nānākaraṇam (Pradhan's footnotes report it), Yaśomitra uses nānākaraṇa for the same section, and the Tibetan tha dad du bya ba is its standard rendering. Pradhan's nānākāraṇa ('various causes') is the wrong lexeme."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 58,
+   "base": "kaukṛtyenaikaviṃśatiḥ // 26 //",
+   "probably": "kaukṛtyenaikaviṃśatiḥ // 29 // (verse number; २९ misread as २६, since the next verses are numbered 30, 31)"
+  },
+  {
+   "page": 58,
+   "base": "nivṛtāvyākṛtam /10",
+   "probably": "nivṛtāvyākṛtam / (stray footnote numeral)"
+  },
+  {
+   "page": 59,
+   "base": "nirudhyante” iti /4",
+   "probably": "nirudhyante” iti / (stray footnote numeral)"
+  },
+  {
+   "page": 59,
+   "base": "āhrīkyasyāṃnapatrāpyasya",
+   "probably": "āhrīkyasyānapatrāpyasya"
+  },
+  {
+   "page": 59,
+   "base": "parṣadyabhvajitā",
+   "probably": "parṣadyaśvajitā (Aśvajit; Yaś y6980 'śvajitā, Tib rta thul). If Pradhan actually printed भ्व, treat as a certain misprint correction"
+  },
+  {
+   "page": 60,
+   "base": "// 32//",
+   "probably": "// 32 //"
+  }
+ ],
+ "notes": "All MS sides for this stretch (2.17a-2.19a) are legible and were checked on the images where it mattered. Pradhan p.58 begins 'na mayā sādhu kṛtaṃ', but the MS (2.17a l4) and Yaśomitra (y6860, y6872) both have 'na sādhu mayā kṛtaṃ'. This is word order only, not recorded as a proposal, but Pradhan's order has no witness. The Tibetan in s2112 adds that the Bahirdeśakas also hold daurmanasya to be avyākṛta like saumanasya, and Saṅghabhadra (T1563) has the same. MS 2.17b l10, Xuanzang and Paramārtha lack it, so I did not propose it. I did not record parṣatsambandhatvāt (MS) vs Y./D. -sambandhāt: both are acceptable. Footnote numbering in the OCR'd footnotes (p.60 fn1 'Y. abhayavaśavarttitā') seems to attach to the 'na bhayavaśavartitā' place, but Y. actually reads sabhayavaśavartitā there (y7103). The four nānākaraṇa entries are one issue, recorded once per occurrence so each can be located."
+}

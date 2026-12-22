@@ -1,0 +1,101 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  176,
+  182
+ ],
+ "pages_read": [
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "jp_page": 177,
+   "printed_page": "157",
+   "note": "2",
+   "quote": "ārya-mārga は ārya-mārgam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 349,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "tṛtīye āryamārgam",
+   "new": "tṛtīye āryamārgam",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note to translation of 第三〔生〕において聖道を (AKBh 349,7-8, k. 24 commentary). Our transcription (and the Devanagari OCR of Pradhan) already read āryamārgam; the book's copy of Pradhan evidently had āryamārga. Note (2) is attached on printed p.156 (PDF 176) to 聖道を; the note itself is printed on p.157 (PDF 177).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 182,
+   "printed_page": "162",
+   "note": "2",
+   "quote": "karmajñāna- は dharmajñāna- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 350,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh, 349, 19 (section heading; passage at 350,5)",
+   "old": "karmajñānārthaṃ kṣāntiḥ",
+   "new": "dharmajñānārthaṃ kṣāntiḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note (2) attached to 法智 in 〔法智忍とは〕法智〔を得るの〕を目指す忍である (printed p.158, PDF 178); note printed on p.162 (PDF 182). Our transcription reads karmajñānārthaṃ, as the book quotes; the Devanagari OCR of Pradhan gives kramajñānārthaṃ (probably OCR noise).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 182,
+   "printed_page": "162",
+   "note": "1",
+   "quote": "西蔵訳、両漢訳によって補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 350,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "viśeṣaṇam/ karmajñānārthaṃ",
+   "new": "viśeṣaṇam/ dharmajñānakṣāntir dharmajñānārthaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Note (1) is attached to the bracketed 〔法智忍とは〕 (printed p.158, PDF 178), supplied 'from the Tibetan and both Chinese translations'. The book gives no Sanskrit; it may only justify a translator's supplement rather than claim a missing word in the Sanskrit, hence target uncertain. Inserted wording reconstructed by us. Combine with note (2) karmajñāna -> dharmajñāna.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "157",
+   "note": "5",
+   "quote": "AKBh, viropana ; AKVy, avaropana.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 349,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "bījaviropaṇa",
+   "new": "bījaviropaṇa",
+   "already": true,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "audit": "removed",
+   "comment": "REMOVED: the note only reports that AKBh reads viropaṇa and Yaśomitra avaropaṇa (cf. Pradhan's own fn. 3 'Y. bījāvaropaṇa'); the book takes no position against Pradhan's text and translates the AKBh reading."
+  }
+ ]
+}

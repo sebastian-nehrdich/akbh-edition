@@ -1,0 +1,248 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  253,
+  266
+ ],
+ "pages_read": [
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 253,
+   "printed_page": "494",
+   "note": "1",
+   "quote": "trayo muhūrtāhorātramāsā¹ dvādaśamāsakaḥ / ... 1 D, E muhūrttā⁰",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 177,
+   "pradhan_line": 14,
+   "cited_ref": "〔D〕pp.177—178 (kārikā III.89a)",
+   "old": "trayo muhūrttāhorātramāsāḥ",
+   "new": "trayo muhūrtāhorātramāsāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the study (A/B) against D=Pradhan, E"
+   ],
+   "stance": "emends",
+   "comment": "Orthographic only: book prints muhūrta (single t) against Pradhan's muhūrtta (gemination after r).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 254,
+   "printed_page": "496",
+   "note": "1",
+   "quote": "saṃvartakalpo¹ narakāsaṃbhavād² bhājanakṣayaḥ / ... 1 D, E saṃvarttakalpo",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 178,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.178—179 (kārikā III.90a)",
+   "old": "tatra tāvat saṃvarttakalpo narakāsaṃbhavāt",
+   "new": "tatra tāvat saṃvartakalpo narakāsaṃbhavāt",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the study against D, E"
+   ],
+   "stance": "emends",
+   "comment": "Orthographic only: saṃvarta- for Pradhan's saṃvartta- in the kārikā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 254,
+   "printed_page": "496",
+   "note": "2",
+   "quote": "narakāsaṃbhavād² bhājanakṣayaḥ ... 2 A nārakā°, m. c.; D, E °saṃbhavāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 178,
+   "pradhan_line": 4,
+   "cited_ref": "〔D〕pp.178—179 (kārikā III.90a)",
+   "old": "narakāsaṃbhavāt bhājanakṣayaḥ",
+   "new": "narakāsaṃbhavād bhājanakṣayaḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the study against D, E"
+   ],
+   "stance": "emends",
+   "comment": "Sandhi only (-t before bh- in Pradhan's kārikā). The note also records edition A reading nārakā° metri causa, which the book does not adopt in pāda a.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 254,
+   "printed_page": "496",
+   "note": "4",
+   "quote": "vivartakalpaḥ prāgvāyor³ yāvan nārakasaṃbhavaḥ⁴ // ... 4 D, E narakasaṃbhavaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 179,
+   "pradhan_line": 9,
+   "cited_ref": "〔D〕pp.178—179 (kārikā III.90d)",
+   "old": "prāgvāyoryāvannaraka saṃbhavaḥ",
+   "new": "prāgvāyoryāvannārakasaṃbhavaḥ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Book reads nāraka- (Pradhan's fn. 5 on p.179: 'G. nāraka...'); Pradhan has naraka. Our transcription has a stray space 'naraka saṃbhavaḥ'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 255,
+   "printed_page": "498",
+   "note": "1",
+   "quote": "antaḥkalpo 'mitād¹ yāvad daśavarṣāyuṣas tataḥ / ... 1 D, E 'mitāt yāvad",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 179,
+   "pradhan_line": 23,
+   "cited_ref": "〔D〕pp.179—180 (kārikā III.91a)",
+   "old": "antaḥkalpo'mitāt yāvad",
+   "new": "antaḥkalpo'mitād yāvad",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the study against D, E"
+   ],
+   "stance": "emends",
+   "comment": "Sandhi only (-t before y-).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 258,
+   "printed_page": "504",
+   "note": "1",
+   "quote": "buddhatvam apakarṣe tu¹ śatād yāvat tadudbhavaḥ / ... 1 D hi",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 182,
+   "pradhan_line": 21,
+   "cited_ref": "〔D〕pp.182—183 (kārikā III.94a)",
+   "old": "apakarṣe hi śatādyāvattadudbhavaḥ",
+   "new": "apakarṣe tu śatādyāvattadudbhavaḥ",
+   "already": false,
+   "evidence": [
+    "Pradhan's own note",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book reads tu against Pradhan's hi; Pradhan's fn. 7 on p.182 says 'G. Y. tu in place of hi' (MS: āhosvid apakarṣā hi).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 261,
+   "printed_page": "510",
+   "note": "text",
+   "quote": "prāg āsan rūpivat sattvā rasarāgāt tataḥ śanaiḥ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "pradhan_line": 18,
+   "cited_ref": "〔D〕p.186 (kārikā III.97c)",
+   "old": "prāgāsannūpivat sattvāḥ",
+   "new": "prāgāsanrūpivat sattvāḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "No apparatus note: the book silently reads rūpivat; Pradhan prints प्रागासन्नूपिवत् (misprint for prāg āsan rūpivat, cf. the gloss rūpāvacarā iva).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 264,
+   "printed_page": "516",
+   "note": "1",
+   "quote": "saṃvartanyaḥ punas tisro¹ bhavanty agnyambuvāyubhiḥ / ... 1 D tistro",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 189,
+   "pradhan_line": 1,
+   "cited_ref": "〔D〕pp.188—190 (kārikā III.100a)",
+   "old": "punastisro bhavantyagnyambuvāyubhiḥ",
+   "new": "punastisro bhavantyagnyambuvāyubhiḥ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Image confirms the apparatus '1 D tistro': the book records Pradhan as printing tistro (misprint). Our transcription (and the Devanagari OCR of Pradhan) already read tisro.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 264,
+   "printed_page": "516",
+   "note": "text",
+   "quote": "saṃvartanyaḥ punas tisro¹ bhavanty agnyambuvāyubhiḥ /",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 189,
+   "pradhan_line": 1,
+   "cited_ref": "〔D〕pp.188—190 (kārikā III.100a)",
+   "old": "saṃvarttannyyaḥ punastisro",
+   "new": "saṃvartanyaḥ punastisro",
+   "already": false,
+   "evidence": [
+    "other: silent difference"
+   ],
+   "stance": "emends",
+   "comment": "No apparatus note in the book. Our transcription 'saṃvarttannyyaḥ' is garbled; Pradhan's print appears to read saṃvarttanyaḥ (double tt, as in his saṃvarttakalpo, which the book noted elsewhere: notes on 89/90). Book prints saṃvartanyaḥ. Mostly an e-text correction.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 264,
+   "printed_page": "516",
+   "note": "text",
+   "quote": "dhyānatrayaṃ dvitīyādi śīrṣaṃ tāsāṃ yathākramam //",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "pradhan_line": 10,
+   "cited_ref": "〔D〕pp.188—190 (kārikā III.100c)",
+   "old": "dvitīyādi śīrṣa tāsāṃ",
+   "new": "dvitīyādi śīrṣaṃ tāsāṃ",
+   "already": false,
+   "evidence": [
+    "other: silent difference"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print has शीर्षं; only our transcription drops the anusvāra. No note in the book.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 260,
+   "printed_page": "508",
+   "note": "text",
+   "quote": "pratyudyānasvayaṃyānakalahāstrajito 'vadhāḥ //",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 185,
+   "pradhan_line": 23,
+   "cited_ref": "〔D〕pp.184—186 (kārikā III.96c)",
+   "old": "pratyudyānasvayaṃyāna kalahāstrajitaḥ",
+   "new": "pratyudyānasvayaṃyānakalahāstrajitaḥ",
+   "already": false,
+   "evidence": [
+    "other: silent difference in the study's kārikā text"
+   ],
+   "stance": "emends",
+   "comment": "No note. The book prints the dvandva compound as one word; Pradhan (and our transcription) separate 'svayaṃyāna kalahāstrajitaḥ'. Trivial word-division only.",
+   "audit": "added"
+  }
+ ]
+}

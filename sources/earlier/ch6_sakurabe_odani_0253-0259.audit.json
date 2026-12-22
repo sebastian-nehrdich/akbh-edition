@@ -1,0 +1,40 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  253,
+  259
+ ],
+ "pages_read": [
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260
+ ],
+ "notes_seen": 3,
+ "items": [
+  {
+   "jp_page": 253,
+   "printed_page": "233",
+   "note": "2",
+   "quote": "註(2) samkulanāt は平川索引により samkalanāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 358,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 358, 18 (section heading for the following passage); note marker on 断を合算するからである",
+   "old": "prahāṇādityucyate prahāṇasaṃkulanāt",
+   "new": "prahāṇādityucyate prahāṇasaṃkalanāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Bhāṣya on 6.36d (anāgāmin). Pradhan's own footnote 3 reports Y. °saṃkalanāt; Yaśomitra glosses it (有身見などの断を一つのものとして立てる). Pradhan's Devanagari prints prahāṇāsaṃkulanāt. Audit: re-read from image; note 2 on PDF p.253 (printed 233), refers to the AKBh 6.36d bhāṣya. Not recorded: p.256 note 1 (parinirvrti- -> parinirvṛti-) sits in the 称友疏 section (AKVy 558,1) and corrects Wogihara's Vyākhyā; Yaśomitra's evam utpanne 'sya proposal (pp.254-255) is the commentator's, not the book's, and is already Pradhan fn. 4. Note texts for markers (1)-(5) on pp.256-257 and (6)-(7) on pp.258-259 are printed after p.260, outside this range.",
+   "audit": "kept"
+  }
+ ]
+}

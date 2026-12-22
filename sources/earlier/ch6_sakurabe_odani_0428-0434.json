@@ -1,0 +1,124 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  428,
+  434
+ ],
+ "pages_read": [
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 429,
+   "printed_page": "409",
+   "note": "1",
+   "quote": "aṣṭa kṣānti- は aṣṭakṣānti- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 380,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "aṣṭa kṣāntisaptajñānasthāḥ",
+   "new": "aṣṭakṣāntisaptajñānasthāḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note list of section 9 printed on p.429-430; marker (1) sits in the 世親釈 translation on p.423 (忍〔をもって見道に在る者〕八と智…七). Compound aṣṭakṣānti-saptajñāna-sthāḥ."
+  },
+  {
+   "jp_page": 430,
+   "printed_page": "410",
+   "note": "2",
+   "quote": "paṇḍitāḥ は西蔵訳（bsdams na）漢訳（玄、合成、真、合数）AKVy, 595, 21, Shastri 本により piṇḍitāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 380,
+   "pradhan_line": 20,
+   "cited_ref": "AKVy, 595, 21",
+   "old": "āśrayataḥ paṇḍitāḥ",
+   "new": "āśrayataḥ piṇḍitāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) in 世親釈 translation p.423 at 合計 (indriyagotramārgavairāgyāśrayataḥ piṇḍitāḥ). The Devanagari OCR of Pradhan's page shows पिण्डिताः, but the book reports paṇḍitāḥ, as our transcription has; check the print."
+  },
+  {
+   "jp_page": 433,
+   "printed_page": "413",
+   "note": "2",
+   "quote": "dṛṣṭiprāptasya kāya- は両漢訳によって dṛṣṭiprāptasyākāya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 381,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "phalendriyato dṛṣṭiprāptasya kāyasākṣiṇo'nāgāminaḥ",
+   "new": "phalendriyato dṛṣṭiprāptasyākāyasākṣiṇo'nāgāminaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on p.431 at 見至であり身証でない不還の〔円満〕は〔不還〕果と〔利〕根と. Pradhan lines 9-10. Devanagari OCR of the print shows प्राप्तस्याकाय, so our transcription may have lost the a-."
+  },
+  {
+   "jp_page": 434,
+   "printed_page": "414",
+   "note": "3",
+   "quote": "samāpattiś は samāpattitaś に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 381,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "dvābhyām indriyataḥ samāpattitaśca",
+   "new": "dvābhyām indriyataḥ samāpattitaśca",
+   "already": true,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) on p.432 at 根よりしておよび等至よりしてである (aśaikṣaparipūrṇatvaṃ dvābhyām indriyataḥ samāpattitaśca). Our transcription already reads samāpattitaśca. Note: p.381 line 11 'samāpattīndriyaśca' in our transcription is a different place (no marker there)."
+  },
+  {
+   "jp_page": 434,
+   "printed_page": "414",
+   "note": "4",
+   "quote": "ubhayabhāgavimuktasya は ubhayatobhāgavimuktasya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 381,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "samayavimuktasyobhayabhāgavimuktasya",
+   "new": "samayavimuktasyobhayatobhāgavimuktasya",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (4) on p.432 at 時解脱であって俱分解脱である者. The following asamayavimuktasyobhayatobhāga- (l.16-17) already reads ubhayato in our transcription (Pradhan print उभयभाग- there too per OCR)."
+  }
+ ]
+}

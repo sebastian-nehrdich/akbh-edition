@@ -1,0 +1,241 @@
+{
+  "chunk": "c13_p363-365",
+  "proposals": [
+    {
+      "page": 363,
+      "pradhan": "cāsvādanāsaṃprayuktasamādhidūrīkaraṇādaparihīṇārtham",
+      "proposed": "cāsvādanāsaṃprayuktasamādhidūrīkaraṇādaparihāṇyartham",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 6.27b line 6 (row 4R): the MS reads °karaṇād aparihīṇārthaṃ (long ī after h is visible), i.e. it supports Pradhan here.",
+        "tib": "yongs su mi nyams par bya ba'i phyir 'in order not to fall away' (purpose noun, not a participle); fits aparihāṇi-/aparihāṇa-artham better than aparihīṇa-.",
+        "xuanzang": "為遮退 'to prevent falling back': abstract noun.",
+        "paramartha": "為不更退故: same.",
+        "yasomitra": "y29728 kathaṃ punaḥ kleśabhīrutayā aparihāṇyarthaṃ vyavakirantīty āha; y29729 pratīka āsvādanāsaṃprayuktasamādhidūrīkaraṇāt aparihāṇyartham iti.",
+        "pradhan_fn": "p.363 fn 1: Y. aparihāṇyartham.",
+        "other": "In s12344 the MS itself has aparihāṇārtham (see next proposal), so the MS is inconsistent. -artham compounds take an action noun (aparihāṇi/aparihāṇa); aparihīṇa- is a participle and makes an awkward purpose compound."
+      },
+      "rationale": "The purpose compound needs an action noun, 'for the sake of not falling away', which all translations render and which Yaśomitra quotes as aparihāṇyartham twice, once in a pratīka. The MS reading aparihīṇārtham is probably a scribal assimilation to parihīṇa. I adopt Yaśomitra's form. aparihāṇārtham, as the MS has a few lines later, would serve equally well."
+    },
+    {
+      "page": 363,
+      "pradhan": "mṛdvindriyāḥ kleśabhīrutvāccāparihīṇārtham",
+      "proposed": "mṛdvindriyāḥ kleśabhīrutvāccāparihāṇārtham",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.27b line 7 (row 5L): kleśabhīrutvāccāparihāṇārthaṃ. The akṣara after pari is hā (no ī sign), and the OCR's 'phāṇā' agrees.",
+        "tib": "D4090-2 nyon mongs pas 'jigs pa'i yang phyir te / yongs su mi nyams par bya ba'i phyir ro: 'in order not to fall away'.",
+        "xuanzang": "亦為遮防起煩惱退 (merged with the next clause): abstract 'prevent falling'.",
+        "paramartha": "求不更退故: abstract.",
+        "yasomitra": "Not separately commented. For the parallel clause Yaśomitra reads aparihāṇyartham (y29728–29729).",
+        "pradhan_fn": "none",
+        "other": "Same argument as for s12342: -artham wants a verbal noun."
+      },
+      "rationale": "Here the MS has the noun form aparihāṇārtham and Pradhan prints aparihīṇārtham, apparently levelled to the earlier clause. Witnesses and grammar favour the action noun, so the MS reading should be restored."
+    },
+    {
+      "page": 363,
+      "pradhan": "apratilabdhapūrvā savijñānakāṃ kāyaśānti pratilabhate",
+      "proposed": "apratilabdhapūrvāṃ savijñānakāṃ kāyaśāntiṃ pratilabhate",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.28a lines 4–5: pratilabdhapūrvāṃ savijñānakāṃ kā | yaśāntiṃ pratilabhate. Both anusvāras are clearly written.",
+        "tib": "rnam par shes pa dang bcas pa'i lus zhi ba sngon ma thob pa thob par 'gyur: 'obtains the not-previously-obtained calm of the body with consciousness', so object of thob.",
+        "xuanzang": "得先未得有識身寂靜: object of 得.",
+        "paramartha": "not covered in the alignment",
+        "yasomitra": "y29756 savijñānakāyaśāṃtipratilaṃbha- (object of pratilambha).",
+        "pradhan_fn": "none",
+        "other": "apratilabdhapūrvā (nom.) and kāyaśānti (stem form) cannot agree with savijñānakāṃ (acc.) as object of pratilabhate."
+      },
+      "rationale": "The phrase is the accusative object of pratilabhate. Pradhan's (or our transcription's) apratilabdhapūrvā and kāyaśānti lack the accusative ending that savijñānakāṃ shows and that the MS writes. If the scan shows ṃ on both words, this is only a transcription slip."
+    },
+    {
+      "page": 363,
+      "pradhan": "anāsravāstisraḥ śaikṣāstatphalaṃ ca",
+      "proposed": "anāsravāstisraḥ śikṣāstatphalaṃ ca",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.28a line 9 (row 6R). The vowel sign on the akṣara after tisraḥ seems to arch over from the left like an i-mātrā, so I read śikṣās, but the image is not fully clear. The OCR read 'śai'.",
+        "tib": "zag pa med pa'i slob pa gsum dang de'i 'bras bu: slob pa can mean either, but 'three ... and their fruit' means the three trainings.",
+        "xuanzang": "謂諸無漏三學及果，依彼差別立有學故: 三學 = three śikṣās, not the śaikṣas.",
+        "paramartha": "有三種無流學及無流學果: three trainings and their fruit.",
+        "yasomitra": "y29794 pratīka: tisraḥ śikṣās tatphalaṃ ceti; y29795 adhiśīlam adhicittam adhiprajñam iti tisraḥ śikṣāḥ; y29798 śikṣāviśeṣeṇa tatphalaviśeṣeṇa ca.",
+        "pradhan_fn": "none",
+        "other": "The next sentence, tadviśeṣeṇa hi śaikṣāṇāṃ vyavasthānam, says the śaikṣas are classified by the trainings. 'The three śaikṣas' makes no sense: there are 18 or 7 of them."
+      },
+      "rationale": "The 'reason' (kāraṇa) for classifying the learners is the three trainings and their fruit, not 'three learners'. Yaśomitra's pratīka and both Chinese translations have śikṣāḥ, and the next sentence presupposes it."
+    },
+    {
+      "page": 363,
+      "pradhan": "nirodhasamāpattiśca naivaśaikṣānāśikṣā phalam",
+      "proposed": "nirodhasamāpattiśca naiva śaikṣā na śikṣāphalam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.28a line 10: naiva śaikṣā na śi[kṣā]phalaṃ. I see na followed by śi with the i-mātrā, not nā + śi. The OCR's 'napri' agrees.",
+        "tib": "'gog pa'i snyoms par 'jug pa ni slob pa yang ma yin la slob pa'i 'bras bu yang ma yin te: 'neither a learner's (dharma) nor the fruit of training'.",
+        "xuanzang": "滅定非學亦非學果: 'neither training nor the fruit of training'.",
+        "paramartha": "滅心定非有學非無學果亦爾. This differs ('neither śaikṣa nor aśaikṣa fruit') and may reflect a reading like Pradhan's or a misunderstanding.",
+        "yasomitra": "y29801 nirodhasamāpattiś ca na śaikṣā aprahāṇamārgasvābhāvyāt; y29802 na śikṣā phalam avisaṃyogaphalasvābhāvyāt.",
+        "pradhan_fn": "none",
+        "other": "The argument picks up the preceding 'tisraḥ śikṣās tatphalaṃ ca': nirodhasamāpatti is neither a (training) dharma nor its fruit (visaṃyoga). 'nāśikṣā' (non-training) gives no sense."
+      },
+      "rationale": "Pradhan's nāśikṣā phalam joins na + śikṣā wrongly as nāśikṣā ('non-training') and separates the compound śikṣāphalam. The MS, Tibetan, Xuanzang and Yaśomitra's gloss all have 'na śikṣāphalam', which answers the preceding definition of the reason ('the trainings and their fruit')."
+    },
+    {
+      "page": 364,
+      "pradhan": "bhavāgrāṣṭaprakāraprahāṇādarhattvapratipannako bhavanti",
+      "proposed": "bhavāgrāṣṭaprakāraprahāṇādarhattvapratipannako bhavati",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.28b line 9 (right half). The image is grainy, but the OCR reads bhavati and I see no akṣara n before ti.",
+        "tib": "dgra bcom pa nyid la zhugs pa yin no (singular).",
+        "xuanzang": "應知轉名阿羅漢向 (singular subject 即不還者).",
+        "paramartha": "此人成阿羅漢向: singular.",
+        "yasomitra": "y29886 tasmāt tataḥ pareṇārhattvaphalapratipannako bhavati.",
+        "pradhan_fn": "none",
+        "other": "Subject sa khalv ayam anāgāmī ... pratipannako is singular."
+      },
+      "rationale": "A plural verb with a singular subject and predicate is ungrammatical. The MS, Yaśomitra's paraphrase and all translations have the singular. This may be a misprint in Pradhan or a slip in our transcription."
+    },
+    {
+      "page": 364,
+      "pradhan": "vajropamaḥ samādhirityucyeta",
+      "proposed": "vajropamaḥ samādhirityucyate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.28b line 10 (right end): the line ends samādhi[r i]tyucyate. The final akṣara looks like te (e-mark on t), not ya with e + ta. The OCR read 'samādhirabhyucyate'.",
+        "tib": "rdo rje lta bu'i ting nge 'dzin zhes bya'o (plain indicative).",
+        "xuanzang": "亦說名為金剛喻定 (indicative).",
+        "paramartha": "說名金剛 (indicative).",
+        "yasomitra": "y29891 kasmāt sarvānuśayabhedīty ucyata ity āha (indicative ucyate).",
+        "pradhan_fn": "none",
+        "other": "Definitional statements in the Bhāṣya use ucyate. An optative here would suggest a hypothetical, which the argument does not have."
+      },
+      "rationale": "The bhāṣya defines the ninth ānantaryamārga as the vajropama samādhi, a plain statement. The optative ucyeta has no function. The MS, the translations and Yaśomitra's restatement point to ucyate."
+    },
+    {
+      "page": 364,
+      "pradhan": "sarvāstu bhettuṃ samarthaḥ",
+      "proposed": "sarvāṃstu bhettuṃ samarthaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.29a line 2: sarvāṃstu bhettuṃ samarthaḥ. An anusvāra dot stands over rvā.",
+        "tib": "thams cad 'joms par nus pa yin no (object of 'joms).",
+        "xuanzang": "實有能破一切功能: object.",
+        "paramartha": "能破一切惑: object.",
+        "yasomitra": "y29892 pratīka: sarvāṃs tu bhettuṃ samartha iti.",
+        "pradhan_fn": "fn 9 (Y. sarvāṃ) refers to the preceding sarvān bhinatti.",
+        "other": "sarvān (anuśayān) is the accusative object of bhettum. sarvās (nom. pl.) cannot be construed."
+      },
+      "rationale": "The object of bhettuṃ must be accusative plural masculine (sarvān anuśayān), in sandhi sarvāṃs tu. The MS and Yaśomitra's pratīka both have it. Pradhan's sarvās tu is a slip, either his or our transcription's."
+    },
+    {
+      "page": 364,
+      "pradhan": "anāgāmyasaṃgṛhītā bhāvāgrikaduḥkhasamudāyālambanair",
+      "proposed": "anāgamyasaṃgṛhītā bhāvāgrikaduḥkhasamudayālambanair",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.29a line 3. The MS writes anāgāmyasaṃgṛhītā (long ā, a scribal error the MS shares with Pradhan) but °duḥkhasamudayālambanair, with short a after d and no ā.",
+        "tib": "Not aligned for this segment. At s12408 and s12413 Tib has mi lcogs pa med pa = anāgamya.",
+        "xuanzang": "未至攝 (s12408/s12413) = anāgamya.",
+        "paramartha": "非至定所攝 = anāgamya.",
+        "yasomitra": "y29894 pratīka anāgamyasaṃgṛhītā iti vistaraḥ; y29917 bhāvāgrikaduḥkhasamudayālaṃbanair ityevamādivacanāt.",
+        "pradhan_fn": "p.364 fn 11: Y. anāgamyasaṃgṛhītā.",
+        "other": "Pradhan himself prints yathā'nāgamyasaṃgṛhītā and anāgamyasaṃgṛhītā on p.365. anāgāmya ('relating to a non-returner') is the wrong lexeme for the preparatory stage of the first dhyāna. samudāya 'aggregate' is wrong for samudaya, the second truth, which is paired with duḥkha (and duḥkhasamudayānvayajñāna follows)."
+      },
+      "rationale": "Two wrong lexemes in one phrase. The vajropamas are classed by the bhūmi they rest on, the first being anāgamya (the preparatory stage), which is how the Chinese render it and how Yaśomitra and Pradhan on the next page read it. Their object is the duḥkha and samudaya of bhavāgra, as the following °duḥkhasamudayānvayajñānākāraiḥ and the MS show."
+    },
+    {
+      "page": 365,
+      "pradhan": "yathāsaṃkhyamaṣṭāviṃśatiścaturviṃśativiṃśatiśca",
+      "proposed": "yathāsaṃkhyamaṣṭāviṃśatiścaturviṃśatirviṃśatiśca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.29a line 6: yathāsaṃkhyam aṣṭāviṃśatiś caturviṃśatiś ca bhavanti. The MS omits the third number entirely (as Pradhan's fn 2 says).",
+        "tib": "nyi shu rtsa brgyad dang nyi shu rtsa bzhi dang nyi shu: three separate numbers.",
+        "xuanzang": "空處二十八，識處二十四，無所有處二十.",
+        "paramartha": "二十八、二十四、二十 (garbled punctuation in the text).",
+        "yasomitra": "y29937–29939 aṣṭāviṃśatiḥ / caturviṃśatiḥ / viṃśatiḥ.",
+        "pradhan_fn": "p.365 fn 2: Ms. seems to drop one viṃśati.",
+        "other": "Each number needs its own nominative ending, as in the parallel catvāriṃśat dvātriṃśaccaturviṃśatiśca a few lines below. Pradhan's supplement left caturviṃśati in stem form."
+      },
+      "rationale": "Pradhan rightly restores the missing 'twenty' but joins it to caturviṃśati as a bare stem. The three numbers are coordinated nominatives (28, 24, 20), so caturviṃśatir must have its ending."
+    },
+    {
+      "page": 365,
+      "pradhan": "ata eva sa paramārthakaraṇārthatvāt sarvasarāgapūjārhattvāccārhanniti",
+      "proposed": "ata eva sa parārthakaraṇārhatvāt sarvasarāgapūjārhattvāccārhanniti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.29b line 7 (row 5L). The image is unclear. I can make out ata eva sa pa… then …rtha(?)karaṇā… and an akṣara before tvā that could be rha. I cannot confirm or exclude mā. The OCR 'paramāvyandaraṇālambāt' is unreliable.",
+        "tib": "D4090-2 de ni gzhan gyi don byed par 'os pa'i phyir dang / 'dod chags dang bcas pa thams cad kyis mchod par 'os pa'i phyir dgra bcom pa yin no: 'because he is worthy to do the good of others (parārthakaraṇārha) and worthy of the worship of all who have passion'.",
+        "xuanzang": "即此唯應作他事故、諸有染者所應供故: 應作他事 = parārtha-karaṇa-arha.",
+        "paramartha": "為作他利益事相應，故名阿羅漢: 他利益 = parārtha.",
+        "yasomitra": "y30077–30080 ata eva sa iti. svārthaparisamāpteḥ. sa parārthakaraṇārhattvād arhan. parārthakaraṇayogyatvād ity arthaḥ.",
+        "pradhan_fn": "p.365 fn 4: Y. parārthaṃ.",
+        "other": "The point is a nirukti of arhat from √arh 'be worthy': both causes must contain arha. 'ata eva' (his own goal being complete, as Yaśomitra explains) leads naturally to fitness for others' benefit, not to 'having the highest goal as purpose'."
+      },
+      "rationale": "Arhat is etymologised twice from arh-: worthy to act for others and worthy of the worship of all who still have passion. Tibetan, both Chinese versions and Yaśomitra's pratīka have parārtha… arha. Pradhan's paramārtha… artha loses the etymology and the logic of ata eva."
+    },
+    {
+      "page": 365,
+      "pradhan": "āśayataḥ / sthitādhvagavat'prāptyanuṣaṅgataśca śikṣātrayasya",
+      "proposed": "āśayataḥ sthitādhvagavat / prāptyanuṣaṅgataśca śikṣātrayasya",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.30a line 1 (right end): āśayataḥsthitādhvagavat | prā… The MS has no daṇḍa after āśayataḥ and a daṇḍa after °gavat, before prāpty°.",
+        "tib": "bsam pa'i sgo nas te / lam du 'gro ba gnas pa bzhin no / thob pa dang rjes su 'brel ba'i yang phyir ro: the simile closes the first reason, and the second reason is introduced with yang (ca).",
+        "xuanzang": "學意未滿故，如行者暫息，或學法得常隨逐故: the simile belongs to the first reason.",
+        "paramartha": "由意欲故是有學，譬如行人蹔息，學至得不相離故: same.",
+        "yasomitra": "y30128–30133 āśayata iti chandataḥ. sthitādhvagavat. … saṃsthito 'py adhvaga ity ucyate gamanāśasyāparityāgāt. tadvat. Then separately y30134 prāptyanuṣaṃgataś ca.",
+        "pradhan_fn": "none",
+        "other": "A traveller resting is still a traveller because he has not given up the intention (āśaya) to go. The simile illustrates āśayataḥ, not the anuṣaṅga of prāptis."
+      },
+      "rationale": "Pradhan's daṇḍa splits āśayataḥ from its illustrating simile and attaches the simile to the second reason. The MS punctuation, all three translations and Yaśomitra's gloss show the construal 'by intention, like a traveller at rest; and by the continued accompaniment of the prāptis of the three trainings'."
+    },
+    {
+      "page": 365,
+      "pradhan": "sarvasarāgapūjārhattvāccārhanniti siddhaṃ bhavatyanye sapta pūrvoktāḥ pudgalāḥ śaikṣā iti",
+      "proposed": "sarvasarāgapūjārhattvāccārhanniti / siddhaṃ bhavatyanye sapta pūrvoktāḥ pudgalāḥ śaikṣā iti",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 6.29b line 8: …rhann iti siddhaṃ bhavaty anye… I see no daṇḍa between iti and siddhaṃ (a crack runs nearby), so the MS gives no help.",
+        "tib": "D4090-2 … dgra bcom pa yin no / gang zag sngar bshad pa gzhan bdun ni slob pa dag yin no zhes bya bar grub po: sentence break after arhat, and grub po governs only 'the other seven are śaikṣas'.",
+        "xuanzang": "依此義立阿羅漢名。義准已成: break after the arhat etymology.",
+        "paramartha": "故名阿羅漢。是故此義自成，謂所說七人名有學: break after arhat. 'established' governs the seven śaikṣas.",
+        "yasomitra": "y30083–30087 siddhaṃ bhavatīti (separate pratīka). kiṃ siddhaṃ bhavatīty āha. anye sapta pūrvoktāḥ pudgalāḥ śaikṣā iti … etadanye āryāḥ śaikṣā iti siddhaṃ.",
+        "pradhan_fn": "none",
+        "other": "Without the break the text can be misread as 'it is established that he is an arhat'."
+      },
+      "rationale": "The iti closes the etymology of arhat. What 'siddhaṃ bhavati' introduces is the consequence that the other seven are śaikṣas, as Yaśomitra explicitly asks and answers. A daṇḍa after arhanniti gives the construal all witnesses share."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 363, "base": "yadetadvacyavakīrṇabhāvitaṃ", "probably": "yadetadvyavakīrṇabhāvitaṃ"},
+    {"page": 363, "base": "'śraddhā-dīndriyādhikyāt", "probably": "śraddhādīndriyādhikyāt"},
+    {"page": 363, "base": "evaṃ tu bhavitavyam +", "probably": "evaṃ tu bhavitavyam / (stray mark)"},
+    {"page": 363, "base": "apratilabdhapūrvā savijñānakāṃ kāyaśānti", "probably": "apratilabdhapūrvāṃ savijñānakāṃ kāyaśāntiṃ (if Pradhan printed the anusvāras; also listed as a proposal)"},
+    {"page": 364, "base": "rūpadhātau sakalābandhano", "probably": "rūpadhātau sakalabandhano"},
+    {"page": 364, "base": "catuḥṣaṣṭānyaṣṭau ⟦s12386⟧ śatāni,4", "probably": "catuḥṣaṣṭānyaṣṭau śatāni (footnote numeral 4 and comma)"},
+    {"page": 364, "base": "ityabhisamasya 5 sarve", "probably": "ityabhisamasya sarve (footnote numeral)"},
+    {"page": 364, "base": "sarvāstu bhettuṃ", "probably": "sarvāṃstu bhettuṃ (possibly a dropped anusvāra; also listed as a proposal)"},
+    {"page": 364, "base": "arhattvapratipannako bhavanti", "probably": "arhattvapratipannako bhavati (possibly a transcription slip; also listed as a proposal)"},
+    {"page": 365, "base": "caturthadhyāna saṃ- gṛhītāḥ", "probably": "caturthadhyānasaṃgṛhītāḥ (line-break hyphen)"},
+    {"page": 365, "base": "nāpaśikṣate' sa śaikṣa", "probably": "nāpaśikṣate sa śaikṣa"},
+    {"page": 365, "base": "sthitādhvagavat'prāptyanuṣaṅgataśca", "probably": "sthitādhvagavat prāptyanuṣaṅgataśca (stray mark; see punctuation proposal)"}
+  ],
+  "notes": "MS sides 6.27b–6.30a are legible (not the damaged B017 negative). Places I checked in the images: 6.27b l.6–7, 6.28a l.4–5, 9–10, 6.28b l.9–10, 6.29a l.2–3, 6.29a l.6, 6.29b l.7–8, 6.30a l.1. 6.29b l.7 (paramārtha/parārtha) is poorly legible. 6.28a l.9 (śaikṣās/śikṣās) is not fully clear. The MS has anāgāmya° for anāgamya° at s12402 and drops one viṃśati at s12409 (Pradhan fn 2). In both places the MS is wrong, and Pradhan restored the number but in stem form. Considered but not proposed: Y.'s dvānavatīni and pañcaviṃśatiśatāni (fn 1–2 p.364), where Pradhan's MS-based dvānavatāni pañcaviṃśatiḥ śatāni is acceptable; Y.'s 'yo hy adhare dhyāne' (fn 4), where the MS appears to lack hi; Y.'s omission of punaḥ (fn 8). Alignment: the Tibetan D4091 lines are partly displaced by one segment around s12358–12360 and s12423–12426. Paramārtha's s12374 (非有學非無學果) diverges from the other witnesses. Saṅghabhadra s12382–12389 counts by a different scheme and is not usable for the numbers."
+}

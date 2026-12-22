@@ -1,0 +1,205 @@
+{
+  "chunk": "c21_p387-389",
+  "proposals": [
+    {
+      "page": 387,
+      "pradhan": "kiṃ punarete sāsravānāsravā ekāntenāvetyaprasādāḥ",
+      "proposed": "kiṃ punarete sāsravā anāsravāḥ? ekāntenāvetyaprasādāḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.44a line 10, image checked: sāsravānāsravā ekāntenāvetyaprasādāḥ | nirmalāḥ | (no stop after sāsravānāsravā; the MS does not punctuate the question either)",
+        "tib": "ci 'di dag zag pa dang bcas pa dag cig gam zag pa med pa dag cig yin zhe na / shes nas dad pa rnams ni gcig tu / dri ma med pa yin: the question ends with zhe na, and 'the avetyaprasādas are exclusively...' starts the answer",
+        "xuanzang": "如是四種唯是無漏 (gives the answer only; no help on the boundary)",
+        "paramartha": "此二為有流、為無流？ 一切正解淨信一向，偈曰：皆無流: question closed before 一向 (= ekāntena), which belongs with the answer",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "ekāntena ... nirmalāḥ is the answer (bhāṣya ekāntena + kārikā nirmalāḥ). Run together, the text reads as one question."
+      },
+      "rationale": "The base runs the question (are these impure or pure?) into the answer 'the avetyaprasādas are exclusively stainless'. Tibetan and Paramārtha both end the question before ekāntena. A question mark after anāsravāḥ restores the question-and-answer structure."
+    },
+    {
+      "page": 387,
+      "pradhan": "yathābhūtasatyānyavabudhya saṃpratyayo'vetyaprasādaḥ",
+      "proposed": "yathābhūtaṃ satyānyavabudhya saṃpratyayo'vetyaprasādaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.44a line 10, image checked: yathābhūtaṃ satyāny avabudhya (anusvāra after -bhū-ta clearly visible); OCR agrees",
+        "tib": "bden pa rnams yang dag pa ji lta ba bzhin rtogs nas yid ches pa: 'having understood the truths as they really are', adverbial yathābhūtam, not a compound 'true truths'",
+        "xuanzang": "如實覺知四聖諦理: 如實 is adverbial",
+        "paramartha": "如實覺了四諦已: adverbial",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "yathābhūtam avabudhya is the standard idiom. A compound yathābhūtasatyāni is odd and finds no support."
+      },
+      "rationale": "All three translations take yathābhūta adverbially with avabudhya, and the manuscript visibly has yathābhūtaṃ. The compound in the base is probably a misprint or an editorial slip for the adverb."
+    },
+    {
+      "page": 387,
+      "pradhan": "'vaidyabhaiṣajyopasthāpakabhūtatvāt",
+      "proposed": "vaidyabhaiṣajyopasthāyakabhūtatvāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.44b line 1, image checked: vaidyabhaiṣajyopasthā?akabhūtatvāt. The akṣara after -sthā- looks more like pa than ya, but p and y are close in this hand. OCR 'vaidyabhaivasthāpasthāpaka'. So the MS probably agrees with Pradhan.",
+        "tib": "sman pa dang sman dang nad g.yog lta bur gyur pa'i phyir ro: nad g.yog = sick-nurse, attendant (upasthāyaka)",
+        "xuanzang": "猶如良醫及如良藥、看病者故: 看病者 = nurse, attendant",
+        "paramartha": "似醫師方藥安養病人三類故: 安養病人 = one who looks after the sick",
+        "yasomitra": "y31831 pratīka 'vaidyabhaiṣajyopasthāyakabhūtatvād iti'. y31835 'copasthāyakabhūtaḥ saṃgho nirvāṇārogyaprāptaye parasparopasthānāt'. y31850 'vaiyabhaiṣajyopasthāyakārogyānukramataḥ'.",
+        "pradhan_fn": "none",
+        "other": "The triad doctor, medicine, nurse is the stock simile for Buddha, Dharma, Saṅgha. upasthāpaka ('one who causes to stand, presents') gives no sense here."
+      },
+      "rationale": "The Saṅgha is likened to the nurse who attends the sick (upasthāyaka, from upa-sthā 'to wait on'), as Yaśomitra's pratīka and gloss (parasparopasthānāt) and all three translations show. The causative agent noun upasthāpaka is a p/y confusion, probably already in the MS."
+    },
+    {
+      "page": 387,
+      "pradhan": "cittaprasādakṛtaśca śīlaprasāda ityucyate caturtha uktaḥ",
+      "proposed": "cittaprasādakṛtaśca śīlaprasāda ityante caturtha uktaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.44b line 1, image checked but the hand is hard to read here: after śīlaprasāda there is a group ending in -nte that the OCR reads 'ityucyate'. Pradhan's fn 7 reports Ms. '...cyante' (as OCR'd), so the MS has a form in -nte, not ucyate.",
+        "tib": "sems rab tu dang bas byas pa'i tshul khrims kyang rab tu dang ba yin pas tha mar bzhi pa bshad de: tha mar = 'at the end, last' = ante. D4091: de bas na tha mar bzhi par bshad pa'am",
+        "xuanzang": "由心淨故發淨尸羅，是故尸羅說為第四 (no word for 'at the end'; no counter-evidence)",
+        "paramartha": "是心淨信所作名戒淨信 (abridged)",
+        "yasomitra": "y31844 'ante trayāṇāṃ prasādānāṃ caturtha uktaḥ śīlaprasādaḥ'. y31849 'kim ante śīlaprasāda uktaḥ'. y31853 'ante caturtha ukta ity adhikṛtam': Y. reads ante and carries it over (adhikṛta) to the next two reasons.",
+        "pradhan_fn": "fn 7: Ms. (u)cyante",
+        "other": "With ityucyate the sentence has two finite predicates ('is called ... is stated as the fourth'). With ity ante it reads: 'and because śīlaprasāda is produced by mental clarity, it is stated at the end as the fourth'."
+      },
+      "rationale": "Yaśomitra's gloss quotes ante caturtha uktaḥ three times and treats ante as the governing word for the alternative reasons that follow. The Tibetan has tha mar 'at the end'. The MS reading in -nte (Pradhan fn 7) is the corrupted remnant of ity ante, which Pradhan normalised to ityucyate."
+    },
+    {
+      "page": 388,
+      "pradhan": "sāṅgaḥ;",
+      "proposed": "sāṅgam;",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.44b line 10, image checked: muktiḥ | sāṅga(ḥ) | saiva…. The sign after ṅga looks like visarga, so the MS probably agrees with Pradhan.",
+        "tib": "yan lag ni de yin: 'that is the limb', i.e. sā aṅgam",
+        "xuanzang": "有為解脫名無學支 (paraphrase)",
+        "paramartha": "偈曰：此分 = sā aṅgam",
+        "yasomitra": "not quoted as such; y31876 'aṅgānāṃ saṃskṛtatvād iti' explains why the saṃskṛtā vimukti is the aṅga",
+        "pradhan_fn": "none",
+        "other": "Kārikā 6.76a 'sāṅgaṃ saiva vimuktī dve' (8 syllables). aṅga is neuter, so sā + aṅgam > sāṅgam. A masculine aṅgaḥ is not the expected form."
+      },
+      "rationale": "The kārikā says that the conditioned liberation is the limb (aṅgam, neuter) of the aśaikṣa, as the bhāṣya paraphrase aśaikṣāṅgam uktā and the Tibetan and Paramārtha show. sāṅgaḥ is probably a mistaken correction of a visarga-like sign in the MS. The fix is still uncertain because the MS seems to have the visarga."
+    },
+    {
+      "page": 388,
+      "pradhan": "saivāsaṃskṛtā vimuktiraśaikṣāṅgayuktā, aṅgānāṃ saṃskṛtatvāt",
+      "proposed": "saiva saṃskṛtā vimuktiraśaikṣāṅgayuktā, aṅgānāṃ saṃskṛtatvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.44b line 10, image checked: the MS seems to read saivā(?)saṃskṛtā like the OCR. The akṣara after sai- has an ā-stroke. So the MS probably shares the error (sai-va saṃ- > saivāsaṃ-).",
+        "tib": "D4091: rnam par grol ba 'dus byas de ni mi slob pa'i yan lag yin par bshad. D4090: rnam par grol ba 'dus byas de ni mi slob pa'i yan lag tu bshad. D4095: 'dus byas pa'i mos pa de nyid. All have 'dus byas = saṃskṛtā.",
+        "xuanzang": "有為解脫名無學支，以立支名依有為故",
+        "paramartha": "此有為解脫，說名無學分，諸分有為故",
+        "yasomitra": "y31876-78 'aṅgānāṃ saṃskṛtatvād iti. yathā samyagdṛṣṭyādīni saṃskṛtāni tathā vimuktir api saṃskṛtaiva gṛhyate nāsaṃskṛtā'",
+        "pradhan_fn": "none",
+        "other": "The reason given in the same sentence, aṅgānāṃ saṃskṛtatvāt, makes sense only if the liberation counted as a limb is the conditioned one. The next sentence (saiva saṃskṛtā vimuktir dve vimuktī) also continues with saṃskṛtā."
+      },
+      "rationale": "The base makes the unconditioned liberation the aśaikṣa's limb and then justifies this by the limbs being conditioned, which contradicts itself. All translations and Yaśomitra have the conditioned liberation (adhimokṣa) as the limb. Read saiva saṃskṛtā."
+    },
+    {
+      "page": 388,
+      "pradhan": "vimuktiraśaikṣāṅgayuktā,",
+      "proposed": "vimuktiraśaikṣāṅgamuktā,",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.44b line 10, image checked: …vimuktiraśaikṣāṅga?uktā. The akṣara before -ktā is y or m (they are close in this hand); OCR reads yuktā.",
+        "tib": "mi slob pa'i yan lag yin par bshad / yan lag tu bshad: 'is said to be the limb' = aṅgam uktā",
+        "xuanzang": "名無學支 'is called the aśaikṣa limb'",
+        "paramartha": "說名無學分 'is said to be the aśaikṣa limb'",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya explains kārikā sāṅgam ('it is the limb'), so the paraphrase must say that it is called the limb (aṅgam uktā). It cannot say that it is 'endowed with' the limbs (aṅgayuktā)."
+      },
+      "rationale": "The bhāṣya glosses the kārikā's sā aṅgam: the conditioned liberation 'is declared to be the aśaikṣa's limb'. All three translations render uktā ('said, called'). aṅgayuktā arises from the common m/y confusion and gives the wrong sense."
+    },
+    {
+      "page": 388,
+      "pradhan": "iha bhikṣavo rāgāccittaṃ viraktaṃ bhavati",
+      "proposed": "iha bhikṣo rāgāccittaṃ viraktaṃ bhavati",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.45a line 2, image checked: bhi-kṣa- followed by a stroke and an o-sign. The OCR reads 'bhikṣavo', but what it takes for -va- may be the first half of the o-sign. Not decidable from the photo.",
+        "tib": "'di na dge slong 'dod chags las sems 'dod chags dang bral zhing: 'here a monk's mind', singular, no vocative",
+        "xuanzang": "謂心從貪離染解脫 (no monk mentioned)",
+        "paramartha": "此中有比丘，於欲心離欲及解脫: 'here there is a monk', singular, not an address",
+        "yasomitra": "y31904 'tatra iha bhikṣo rāgāc cittaṃ viraktaṃ bhavati vimuktam' = bhikṣoḥ (gen.) with visarga dropped before r",
+        "pradhan_fn": "none",
+        "other": "The sūtra is addressed to the Vyāghrabodhyāyanas (vocative already given), not to monks. The pattern is 'iha bhikṣoḥ … cittam' (Pali parallel: idha … bhikkhu …)."
+      },
+      "rationale": "A vocative plural bhikṣavaḥ does not fit a discourse addressed to the Vyāghrabodhyāyanas. Yaśomitra's citation has bhikṣo (= bhikṣoḥ before r), and both the Tibetan and Paramārtha have a singular monk who is not addressed. Read bhikṣo(ḥ), 'here the mind of a monk …'."
+    },
+    {
+      "page": 388,
+      "pradhan": "paripūrṇasya cānugrahāya cchando vīryami”ti vistaraḥ",
+      "proposed": "paripūrṇasya cānugrahāya yaśchando vīryami”ti vistaraḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.45a line 3, image checked: …anugrahāya [cch/śch]ando vīryam iti vistaraḥ. Only one ya is visible before the conjunct, so the MS lacks yaḥ (perhaps by haplography after -grahāya).",
+        "tib": "yongs su rdzogs pa rjes su 'dzin par byed pa 'dun pa dang brtson 'grus gang yin pa zhes rgyas par: gang yin pa = yaḥ",
+        "xuanzang": "已滿為攝修欲勤等 (paraphrase; no help)",
+        "paramartha": "為攝持是欲及精進等: 是 may reflect the relative/correlative",
+        "yasomitra": "y31897 'yāvad yaś chando vīryam iti vistaraḥ'. y31911 'yaś chando vīryam iti vistareṇa pradhānam uktam'.",
+        "pradhan_fn": "p. 388 fn 4: Y. yaśchando",
+        "other": "The sūtra defines vimuktipariśuddhipradhāna as 'the zeal and effort which (yaḥ) is for completing … or supporting …'. Pradhan's -ya cchando looks like a remnant of -ya yaś chando."
+      },
+      "rationale": "The definition needs the relative pronoun: pradhāna is 'whatever zeal and effort' is applied to complete or support the liberation-aggregate. Yaśomitra quotes yaś chando twice, and the Tibetan has gang yin pa. The MS (and Pradhan) lost yaḥ after -grahāya by haplography."
+    },
+    {
+      "page": 388,
+      "pradhan": "samyagjñānaṃ tu samyagdṛṣṭiḥ / vyatiriktaṃ katamat ?",
+      "proposed": "samyagjñānaṃ tu samyagdṛṣṭivyatiriktaṃ katamat ?",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.45a lines 5-6, image checked: samyagjñānaṃ tu samyagdṛṣṭiḥ at the end of row 4 R (visarga visible; the following stroke is the margin rule, not clearly a daṇḍa), vyatiriktaṃ katamat at the start of row 5 L. So the MS supports Pradhan's division or a stem form -dṛṣṭiḥ for -dṛṣṭer.",
+        "tib": "D4090: yang dag pa'i lta ba las ma gtogs pa yang dag pa'i shes pa gang zhig yin zhe na. D4091: yang dag pa'i lta ba la ma gtogs pa'i yang dag pa'i ye shes gang zhe na: 'what is right knowledge, distinct from right view?', a single question",
+        "xuanzang": "正智體者如前覺說 (answer only)",
+        "paramartha": "正解脫知見，異於正見，此是何類？ a single question: 'right knowledge, distinct from right view, what is it?'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sūtra list of ten aśaikṣa limbs has samyagdṛṣṭi and samyagjñāna separately. The point of the question is how the tenth limb differs from the first. With Pradhan's daṇḍa the text asserts 'right knowledge is right view', which the answer (jñānaṃ bodhir yathoditā = kṣaya- and anutpādajñāna) contradicts."
+      },
+      "rationale": "The Tibetan and Paramārtha both read one question: which right knowledge, distinct from right view, is meant? Pradhan's daṇḍa turns the first half into an identity statement that the text then refutes. Read samyagdṛṣṭivyatiriktam (or samyagdṛṣṭer vyatiriktam) as one sentence. The MS's -ṣṭiḥ is a scribal slip."
+    },
+    {
+      "page": 389,
+      "pradhan": "yena vastu nirvidyate' virajyate'pi tena vastunā?",
+      "proposed": "yena vastunā nirvidyate virajyate'pi tena vastunā?",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.45b line 6, image checked: yena vastu | [string hole] nirvidyate virajyate 'pi tena vastunā. 'vastu' stands at the end of row 6 L before the string hole, so -nā may have been dropped at the line break. The MS agrees with Pradhan.",
+        "tib": "dngos po gang gis yid 'byung bar 'gyur ba'i dngos po des 'dod chags dang bral bar yang 'gyur ram: instrumental in both halves (dngos po gang gis ... dngos po des) = yena vastunā ... tena vastunā",
+        "xuanzang": "若事能厭必能離耶 (paraphrase)",
+        "paramartha": "若由此類心起厭惡，為由此類心得離欲不: 由此類 ... 由此類, parallel instrumentals",
+        "yasomitra": "y31956-60 catuṣkoṭika: syān nirvidyate na virajyate ...: the person is the subject of both verbs",
+        "pradhan_fn": "none",
+        "other": "The following tetralemma (nirvidyate duḥkhasamudayakṣāntijñānaiḥ …) has the practitioner as subject of nirvidyate, so vastu cannot be its nominative subject. yena must agree with a noun in the same case as the correlative tena vastunā."
+      },
+      "rationale": "The question is parallel: 'Is one also detached with regard to the object with regard to which one is disgusted?' The correlative tena vastunā and both translations require yena vastunā. The nominative vastu leaves yena without a noun and nirvidyate without a sensible subject. The MS loss of -nā at the string hole is an easy slip."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 387, "base": "dharmavetyaprasādalābhaḥ", "probably": "dharmāvetyaprasādalābhaḥ (MS dharmāvetya-; Pradhan fn 1 gives Y. dharme'vetya-, cf. y31819 'dharme 'vetyaprasādalābha')"},
+    {"page": 387, "base": "nirmalā /", "probably": "nirmalāḥ / (MS nirmalāḥ with visarga clearly visible, 6.44a l.10; kārikā agrees with masc. pl. avetyaprasādāḥ)"},
+    {"page": 387, "base": "ukta\"maṣṭābhiraṅgai samanvāgataḥ", "probably": "uktam \"aṣṭābhir aṅgaiḥ samanvāgataḥ (MS -aṅgaiḥ)"},
+    {"page": 387, "base": "deśika mārgasārthikayānavadvā", "probably": "deśikamārgasārthikayānavadvā (one compound; Pradhan fn 9 Y. daiśika-)"},
+    {"page": 387, "base": "su- pratipanno'sya", "probably": "supratipanno'sya"},
+    {"page": 388, "base": "kleśahānamadhimuktastu saṃskṛtā", "probably": "kleśahānam adhimuktis tu saṃskṛtā (MS adhimuktistu, 6.44b l.9; Tib. mos pa; a dropped i-mātrā)"},
+    {"page": 388, "base": "ceto vi-muktiḥ", "probably": "cetovimuktiḥ"},
+    {"page": 388, "base": "jāyamānasaśaikṣaṃ", "probably": "jāyamānam aśaikṣaṃ (MS jāyamānam aśaikṣaṃ, 6.45a l.9; Tib. mi slob sems ni skye 'gyur ba)"},
+    {"page": 389, "base": "[laukikaṃ ku-to vimucyate?/", "probably": "laukikaṃ kuto vimucyate? (stray bracket and hyphen; the other square brackets around s13119-s13122 and s13138-9 also look like pencil marks)"},
+    {"page": 389, "base": "nirvidyate'", "probably": "nirvidyate (stray apostrophe)"}
+  ],
+  "notes": "MS sides 6.44a-6.45b are legible but in a hooked East-Indian hand where p/y/m and v/c are hard to tell apart. Several readings above (upasthāpaka, aṅgayuktā/aṅgam uktā, bhikṣavo/bhikṣo) could not be settled from the photo. In three places the MS seems to share Pradhan's error (saivāsaṃskṛtā, -dṛṣṭiḥ vyatiriktaṃ, yena vastu), so those emendations rest on the translations, Yaśomitra and the argument. Considered and rejected: tathaiṣām ānupūrvīm (MS ānupūrvyam, Y. ānupūrvam; a verbless accusative is odd, but none of the variants is clearly better); yathā ca vs Y. yathā tu (fn 4); laukikaṃ ca vs Y. laukikaṃ vā (p. 389 fn 1; Xuanzang and Paramārtha take the two as separate categories, but ca can join them); paripūrṇasya ca vs Y. vā (fn 3); aśaikṣādhimokṣaḥ vs Y. omitting aśaikṣa (fn 2; Tib. has mi slob pa'i); catuṣkoṭikam vs Y. -kaḥ. Optional: p. 389 'yattarhi notpadyamānaṃ laukikaṃ ca, tadapi vimucyate' could be punctuated as an objection ('… laukikaṃ ca? tad api vimucyate; yat tu niyatam utpattau tad evoktam'), as D4090 (ji lta bu zhe na) and Paramārtha take it. The sense hardly changes, so it is not proposed. The translation alignment is about one sentence off around s13069-s13071 (D4091 merges the three reasons) and s13076-s13079."
+}

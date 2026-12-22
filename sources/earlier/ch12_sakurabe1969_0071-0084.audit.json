@@ -1,0 +1,280 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  71,
+  84
+ ],
+ "pages_read": [
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84
+ ],
+ "notes_seen": 44,
+ "items": [
+  {
+   "jp_page": 71,
+   "printed_page": "138",
+   "note": "1",
+   "quote": "「次々に（pāraṃparyeṇa）」の語は原文に見えないが、称友疏に見える。両漢訳ともに「伝」と訳している。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 2,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "tadapi tatsaṃbhārabhāvādabhidharma",
+   "new": "tadapi pāraṃparyeṇa tatsaṃbhārabhāvādabhidharma",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "The translation (PDF p. 70) supplies 〔次々に〕 in brackets; the note says the word is not in the Sanskrit but in Yaśomitra and both Chinese versions (伝). Not an explicit emendation; exact position of the word is my guess.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "138",
+   "note": "3",
+   "quote": "原文…pratyabhimukho dharma ity abhidharmaḥ. をチベット訳によって… pratyabhimukha ity abhidharmaḥ. と修正して読む。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 2,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "pratyabhimukho dharma ityabhidharmaḥ",
+   "new": "pratyabhimukha ityabhidharmaḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Deletes dharma (and reads pratyabhimukha) following the Tibetan. Note on PDF p. 71 refers to the translation on p. 70. Quote checked on image.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "144",
+   "note": "1",
+   "quote": "このあとに原文は kiṁ kāraṇam. の句を置いているが、三訳共にそれは無く、不用と見られるので省く。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 3,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "cānāsravā dharmāḥ/ kiṃ kāraṇam/ nahi",
+   "new": "cānāsravā dharmāḥ/ nahi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker is on PDF p. 73 after 無漏の法である (AKBh ad 1.5c).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 74,
+   "printed_page": "145",
+   "note": "7",
+   "quote": "原文 satyā を他の諸本によって śakyā と改めて読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 4,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "nahi te satyāatītaṃ",
+   "new": "nahi te śakyā atītaṃ",
+   "already": false,
+   "evidence": [
+    "other: 他の諸本 (other versions)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print per our OCR may read saktā; our transcription has satyā. Pradhan fn. 6: Y. samarthā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 75,
+   "printed_page": "146",
+   "note": "1",
+   "quote": "原文には dugdhendhanavat とあり、新訳も同様（「如乳如薪」）である。しかしチベット訳と旧訳とには indhana に当る語が無い。ここは過去分詞の形でなくては適切な例とはしがたいから、indhana は除くが至当であろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "dugdhendhanavat",
+   "new": "dugdhavat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Book follows Tib and Paramārtha against Xuanzang. Pradhan fn. 1: Y. one of the reading is dugdhavat.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "149",
+   "note": "3",
+   "quote": "原文 lakṣyate は諸訳や称友疏によって lujyate と改める。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "lakṣyata iti lokaḥ",
+   "new": "lujyata iti lokaḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 6: Y. lupyata.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 76,
+   "printed_page": "149",
+   "note": "4",
+   "quote": "「対治を有するから」の句はただ両漢訳に存するのであるが、この箇所に当然あるべき句であると考えられる。「壊れるから」というののみでは無漏の有為法をもそこに含むことになるからである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 5,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "lakṣyata iti lokaḥ",
+   "new": "lujyata iti sapratipakṣatvāc ca lokaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "The translation adopts 「そして対治を有するから」 from both Chinese versions; the book gives no Sanskrit, so the inserted wording sapratipakṣatvāc ca is my reconstruction. new also includes the lujyata correction of note 3.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 81,
+   "printed_page": "158",
+   "note": "7",
+   "quote": "原文（pipāsā pānābhilāṣakṛt を脱漏している）も両漢訳もチベット訳も、冷たさ・饑じさ・渇きについて全く同様の表現をとっているので",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 7,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "jighatsā bhojanābhilāṣakṛt / kāraṇe",
+   "new": "jighatsā bhojanābhilāṣakṛt / pipāsā pānābhilāṣakṛt / kāraṇe",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note says Sanskrit has dropped the phrase; the translation (PDF p. 78) includes 渇きとは飲料を欲せしめるもの. Quote corrected from the image (pānā-, 饑じさ).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 80,
+   "printed_page": "157",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。Mvy 1882, 1883 には śāta, viśāta となっている。いずれにしても古典サンスクリットの普通の語彙の中には見えないものである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "sātaṃ visātaṃ abhraṃ",
+   "new": "sātaṃ viṣātaṃ abhraṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note marker on PDF p. 77 (正・不正 in the list of 1.10a). Sakurabe reports Pradhan's form as sāta, visāta and suggests 'correctly viṣāta?'; only the second word is affected (Mvy has śāta, viśāta, not adopted). Same word occurs three times on Pradhan p. 6; one item per occurrence.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 80,
+   "printed_page": "157",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。Mvy 1882, 1883 には śāta, viśāta となっている。いずれにしても古典サンスクリットの普通の語彙の中には見えないものである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "visātaṃ viṣamasthānam",
+   "new": "viṣātaṃ viṣamasthānam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note marker on PDF p. 77 (正・不正 in the list of 1.10a). Sakurabe reports Pradhan's form as sāta, visāta and suggests 'correctly viṣāta?'; only the second word is affected (Mvy has śāta, viśāta, not adopted). Same word occurs three times on Pradhan p. 6; one item per occurrence.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 80,
+   "printed_page": "157",
+   "note": "2",
+   "quote": "「正・不正」と訳した語は原文に見える形では sāta, visāta（正しくは viṣāta か）である。Mvy 1882, 1883 には śāta, viśāta となっている。いずれにしても古典サンスクリットの普通の語彙の中には見えないものである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 6,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "dīrghādi visātāntam",
+   "new": "dīrghādi viṣātāntam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note marker on PDF p. 77 (正・不正 in the list of 1.10a). Sakurabe reports Pradhan's form as sāta, visāta and suggests 'correctly viṣāta?'; only the second word is affected (Mvy has śāta, viśāta, not adopted). Same word occurs three times on Pradhan p. 6; one item per occurrence.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 79,
+   "printed_page": "155",
+   "note": "text",
+   "quote": "も亦の語によって、乱れない〔すなわち、先の心と同じ性質の〕心をもつ者や無心でない者の上にも亦、と〔いう意味であることが〕知られる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 8,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "apiśabdenāvikṣiptasucittasyāpīti",
+   "new": "apiśabdenāvikṣiptasacittakasyāpīti",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation 無心でない者 (= sacittaka, the counterpart of acittaka) presupposes sacittaka for Pradhan's printed sucittaka (his fn. 2 at this word). Our transcription also drops -ka- (Pradhan prints avikṣiptasucittakasyāpīti). Implicit adopted reading only.",
+   "audit": "added"
+  }
+ ]
+}

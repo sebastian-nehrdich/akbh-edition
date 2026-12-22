@@ -1,0 +1,117 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  400,
+  406
+ ],
+ "pages_read": [
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 404,
+   "printed_page": "384",
+   "note": "2",
+   "quote": "kampata は AKBh により kampyata に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 376,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 375, 25 (section)",
+   "old": "tasmāttu 2 kampata",
+   "new": "tasmāttu kampyata",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on p399 (printed 379) in the 世親釈 translation at 動揺〔退転〕する. The note says 'AKBh により', apparently a slip for AKVy: Pradhan fn. 3 records Y. kampyata. Pradhan fn. 2: Y. adopts tasmān na; the book keeps tasmāt tu here."
+  },
+  {
+   "jp_page": 404,
+   "printed_page": "384",
+   "note": "3",
+   "quote": "eva は AKVy により eṣa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 376,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "ityeva viśeṣo",
+   "new": "ityeṣa viśeṣo",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) on p399 at この区別. Pradhan prints इत्येवं; our transcription has ityeva."
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "385",
+   "note": "5",
+   "quote": "bhautikaḥ は gautikaḥ に訂正。 SĀ1091, 本庄 A, Chap. 6 [64], 本庄 D, p. 42.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 376,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "āyuṣmānbhautikaḥ",
+   "new": "āyuṣmāngautikaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Marker (5) on p399 at 長老ガウティカ. Pradhan fn. 4: Y. adopts gaulikaḥ (Mss bhautikaḥ); the book reads gautikaḥ (the monk Godhika), citing SĀ 1091 and Honjō."
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "385",
+   "note": "9",
+   "quote": "paripūrṇotpattir は西蔵訳により paripūrṇakāraṇotpattir に訂正。平川索引は paripūrṇakāraṇasya utpattir と訂正している。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 376,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "[paripūrṇotpattirevamiti cet",
+   "new": "[paripūrṇakāraṇotpattirevamiti cet",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (9) on p401. Hirakawa index alternatively: paripūrṇakāraṇasya utpattir."
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "385",
+   "note": "10",
+   "quote": "kasya vā paripūrṇakāraṇasya は kasya vāparipūrṇakāraṇasya に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 376,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "kasya vā 'paripūrṇakāraṇasyotpattiḥ",
+   "new": "kasya vāparipūrṇakāraṇasyotpattiḥ",
+   "already": true,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (10) on p401. Pradhan's print already has avagraha (वा ऽपरिपूर्ण), so the negated reading aparipūrṇa is already in our text; the book only removes the space/avagraha."
+  }
+ ]
+}

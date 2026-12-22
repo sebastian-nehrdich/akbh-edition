@@ -1,0 +1,130 @@
+{
+  "chunk": "p410-412",
+  "proposals": [
+    {
+      "page": 410,
+      "pradhan": "pratipakṣavinirdhāvane sāsravasya tu",
+      "proposed": "pratipakṣavinirdhāvabhāvane sāsravasya tu",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.14b line 7 (row 5 R): kārikā reads 'pratipakṣavinirdhāvabhāvane sāsra-' (clearly '-dhāva-bhāvane'); the bhāṣya repetition on line 9 has 'pratipakṣavinirdhāvanabhāvane'.",
+        "tib": "D4090 kārikā: 'gnyen po dang ni thag bsring ba'i / 'thob pa zag dang bcas pa'i yin' — 'thob pa (= bhāvane) stands in the second pāda, as in the MS.",
+        "xuanzang": "依諸有漏法，立治修遣修 — 修 present, word order free; no metrical help.",
+        "paramartha": "對治治淨修，有流諸法修 — renders 'bhāvane'.",
+        "yasomitra": "no pratīka of the kārikā; bhāṣya glossed as 'pratipakṣavinirdhāvanabhāvane' (y33444, y33447, y33453).",
+        "pradhan_fn": "none at this word (fn 10 'Ms. vinirddhāvabhāvanā' is on the prose list just before).",
+        "other": "Metre: Pradhan's half-verse 'pratipakṣavinirdhāvane sāsravasya tu' has 14 syllables; with the MS 'pratipakṣavinirdhāva | bhāvane sāsravasya tu' it is 8+8, parallel to pāda b 'śubhasaṃskṛtabhāvane'."
+      },
+      "ms_ref": [{"side": "7.14b", "line": 7}],
+      "witnesses": {"MS": "pratipakṣavinirdhāvabhāvane sāsra-", "Tib": "gnyen po dang ni thag bsring ba'i / 'thob pa zag dang bcas pa'i yin", "T1558": "立治修遣修", "T1559": "對治治淨修"},
+      "rationale": "Pradhan's kārikā half-verse is two syllables short and lacks the noun 'bhāvane' that pairs with 'pratilambhaniṣevākhye śubhasaṃskṛtabhāvane'. The MS has 'pratipakṣavinirdhāvabhāvane', which gives two correct 8-syllable pādas, and the Tibetan has 'thob pa in the corresponding place."
+    },
+    {
+      "page": 410,
+      "pradhan": "yat kiṃcillabhyate tatsarvaṃ bhāvyate /",
+      "proposed": "yat kiṃcillabhyate tatsarvaṃ bhāvyate ?",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "7.14b line 3 (image checked, legible only in outline): 'yatkiṃcillabhyate tatsarvaṃ bhāvyate / yadapūrvaṃ labhyate tadbhāvyate /' — MS has no interrogative marker, as usual.",
+        "tib": "D4090 'gang ci rnyed pa de thams cad 'thob bam zhe na/ smras pa/' — a question with 'zhe na', followed by the answer; D4091 likewise '...skye'am zhe na/ smras pa ma yin te/'.",
+        "xuanzang": "not aligned here.",
+        "paramartha": "隨有所得，皆是所修不？ — a question.",
+        "yasomitra": "y33388 'yat kiṃcil labhyata iti vistaraḥ' (no help on the punctuation).",
+        "pradhan_fn": "none",
+        "other": "The next sentence 'yad apūrvaṃ labhyate tad bhāvyate, labdhapūrvaṃ na bhāvyate' (kārikā) is the restrictive answer; read as a statement, Pradhan's sentence contradicts it."
+      },
+      "ms_ref": [{"side": "7.14b", "line": 3}],
+      "witnesses": {"MS": "yatkiṃcillabhyate tatsarvaṃ bhāvyate /", "Tib": "gang ci rnyed pa de thams cad 'thob bam zhe na", "T1559": "隨有所得，皆是所修不？"},
+      "rationale": "As punctuated by Pradhan the sentence asserts that everything obtained is cultivated, which the very next words deny. Tibetan and Paramārtha both take it as a question ('is everything that is obtained cultivated?'), answered by 'yad apūrvaṃ labhyate…'. A question mark gives the right construal."
+    },
+    {
+      "page": 411,
+      "pradhan": "indriyāṇāṃ pūrvī kāyasyottarā",
+      "proposed": "indriyāṇāṃ pūrvā kāyasyottarā",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.14b line 11: the akṣara after 'pū' looks like 'rvī' (a tall ī-stroke), so the MS probably has 'pūrvī', which Pradhan followed; OCR gives 'pūrvā'.",
+        "tib": "D4090 'snga ma ni dbang po rnams kyi yin la' — 'the former' (no help on the form).",
+        "xuanzang": "防護諸根、觀察身故 — sense only.",
+        "paramartha": "守修是六根修 — sense only.",
+        "yasomitra": "y33454 pratīka 'indriyāṇāṃ pūrveti' = pūrvā + iti.",
+        "pradhan_fn": "p. 411 fn 1: 'Y. pūrvā'.",
+        "other": "Refers to the fem. 'saṃvarabhāvanā'; the feminine of pūrva is pūrvā, paired with 'uttarā'. 'pūrvī' is not a valid form."
+      },
+      "ms_ref": [{"side": "7.14b", "line": 11}],
+      "witnesses": {"MS": "pūrvī (probably)", "Tib": "snga ma", "Yaś": "indriyāṇāṃ pūrveti"},
+      "rationale": "'pūrvī' is not a Sanskrit feminine of pūrva; the pair 'pūrvā … uttarā' refers to the two feminine bhāvanās just named. Yaśomitra's pratīka (and Pradhan's own fn) has pūrvā."
+    },
+    {
+      "page": 411,
+      "pradhan": "santyasminkāye kle-śā",
+      "proposed": "santyasminkāye keśā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked: 7.14b line 11 ends '…tathā santyasminkāye ke-' (the last akṣara looks like a single ka with e-mātrā; a conjunct kla is not clear), continued on 7.15a line 2 '-śā iti vistaraḥ'.",
+        "tib": "D4090 'de bzhin du lus 'di la skra yang yod ces bya ba rgyas par' — skra = hair (keśāḥ); D4091 'sgra', a scribal slip for skra.",
+        "xuanzang": "only 謂於六根善防善護，乃至廣說 — does not render the second quotation.",
+        "paramartha": "於身中有如此物，謂髮齒爪毛等 — 髮 = hair.",
+        "yasomitra": "not quoted; y33461 explains vibhāvanā as 'kāyālambanasya kleśasya nirdhāvanaṃ' (about the purpose, not the quoted words).",
+        "pradhan_fn": "none",
+        "other": "The quotation is the standard sūtra list of body parts 'santy asmin kāye keśā romāṇi nakhā dantāḥ…' (cf. Yaś y2369 'keśā romāṇīti vistaraḥ' for the same formula), which illustrates vibhāvana of the body."
+      },
+      "ms_ref": [{"side": "7.14b", "line": 11}, {"side": "7.15a", "line": 2}],
+      "witnesses": {"MS": "ke-śā (probably)", "Tib": "lus 'di la skra yang yod", "T1559": "於身中有如此物，謂髮齒爪毛等"},
+      "rationale": "The illustration of 'vibhāvana' of the body is the sūtra list of the body's impure parts, which begins 'keśāḥ' (hair). Both Tibetan (skra) and Paramārtha (髮) translate 'hair'. 'kleśāḥ' makes no sense in 'there are in this body …, and so on'."
+    },
+    {
+      "page": 412,
+      "pradhan": "pūrvanivāsānusmṛtijñānabalaṃ ca saṃvṛtijñānam",
+      "proposed": "pūrvanivāsānusmṛtijñānabalaṃ cyutyupapattijñānabalaṃ ca saṃvṛtijñānam",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 7.15a lines 10–11: '…saṃvṛtijñānaṃ dvayoḥ / pūrvanivāsānusmṛtijñānaba-' (line 10 end) '-laṃ cyutyupapattijñānabalaṃ ca saṃvṛtijñānaṃ ṣaḍdaśa vā kṣaye' (line 11 start). The OCR 'lābhyutthapayanti jñānavala ca' garbles '-laṃ cyutyupapattijñānabalaṃ ca'.",
+        "tib": "D4090 'sngon gyi gnas rjes su dran pa mkhyen pa'i stobs dang / shi 'pho ba dang / skye ba mkhyen pa'i stobs ni kun rdzob shes pa yin no' — both powers named (D4091, D4095 the same).",
+        "xuanzang": "八宿住隨念智力，九死生智力，如是二力皆俗智性 — both powers.",
+        "paramartha": "宿住念智力及死生智力，但是世俗智 — both powers.",
+        "yasomitra": "not commented here; list of powers y33502–y33503 has pūrvanivāsānusmṛtijñānabalaṃ, cyutyupapattijñānabalaṃ.",
+        "pradhan_fn": "none",
+        "other": "The kārikā says 'saṃvṛtijñānaṃ dvayoḥ' (for two powers); Pradhan's gloss names only one, followed by a stray 'ca'. Probably an eye-skip from jñānabalaṃ to jñānabalaṃ."
+      },
+      "ms_ref": [{"side": "7.15a", "line": 10}, {"side": "7.15a", "line": 11}],
+      "witnesses": {"MS": "pūrvanivāsānusmṛtijñānabalaṃ cyutyupapattijñānabalaṃ ca saṃvṛtijñānaṃ", "Tib": "sngon gyi gnas rjes su dran pa mkhyen pa'i stobs dang / shi 'pho ba dang / skye ba mkhyen pa'i stobs", "T1558": "宿住隨念智力，九死生智力", "T1559": "宿住念智力及死生智力"},
+      "rationale": "The kārikā assigns saṃvṛtijñāna to two powers, and the bhāṣya must name both. Pradhan names only the eighth power and leaves a dangling 'ca'. The MS, all three Tibetan versions and both Chinese translations have the ninth power, cyutyupapattijñānabala."
+    },
+    {
+      "page": 412,
+      "pradhan": "tadetaddaśavidhaṃ jñānamanyasya",
+      "proposed": "tadeva daśavidhaṃ jñānamanyasya",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "7.15b line 4: image checked but blurred at this point; OCR 'tadetajjaśaridhraṃ' points to 'tadetaddaśavidhaṃ', i.e. the MS seems to agree with Pradhan.",
+        "tib": "D4090 'shes pa rnam pa bcu po 'di nyid gzhan gyi ni stobs zhes mi bya'i' and D4095 'de nyid' — 'nyid' renders eva; D4091 'de dag' without nyid.",
+        "xuanzang": "何故名力？ — paraphrase, no help.",
+        "paramartha": "此十種智力，於餘人不說名力 — no help.",
+        "yasomitra": "y33659 pratīka 'tad eva daśavidhajñānam anyasya balaṃ nocyata iti', glossed 'anyasyāpy etad asti na tu balaṃ' (y33660).",
+        "pradhan_fn": "p. 412 fn 4: 'Y. tadeva daśavidhaṃ'.",
+        "other": "The point is that the same knowledge, which others also have, is not called 'power' in them; eva carries that point."
+      },
+      "ms_ref": [{"side": "7.15b", "line": 4}],
+      "witnesses": {"MS": "tadetaddaśavidhaṃ (OCR; image unclear)", "Tib": "shes pa rnam pa bcu po 'di nyid", "Yaś": "tad eva daśavidhajñānam anyasya balaṃ nocyata iti"},
+      "rationale": "Yaśomitra's pratīka reads 'tad eva', and Tibetan D4090/D4095 'nyid' supports an eva ('this very tenfold knowledge is not called a power in another'), which is what Yaśomitra's gloss argues. The MS seems to have 'tad etad', so this is only a possible improvement."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 410, "base": "yadapūrva labhyate", "probably": "yadapūrvaṃ labhyate"},
+    {"page": 411, "base": "pratipakṣanirdhāva bhāvanāntarbhūte", "probably": "pratipakṣanirdhāvabhāvanāntarbhūte (one word; Y. and possibly MS 7.15a l.2 have -nirdhāvana-)"},
+    {"page": 411, "base": "matavikalpā'rtho", "probably": "matavikalpārtho"},
+    {"page": 411, "base": "evamindriyaparāparajñāna balaṃ", "probably": "evamindriyaparāparajñānabalaṃ"},
+    {"page": 412, "base": "ṣaṭ daśa vā kṣaye //26//", "probably": "ṣaṭ daśa vā kṣaye //29// (verses 28 and 30 frame it; '29' misread)"},
+    {"page": 412, "base": "prāṅinavisacyutotpādabaladhyāneṣu", "probably": "prāṅnivāsacyutotpādabalaṃ dhyāneṣu (metre 8+8 needs balaṃ)"},
+    {"page": 412, "base": "nirodhajñāna-mevāsravakṣayajñānam", "probably": "nirodhajñānamevāsravakṣayajñānam"},
+    {"page": 412, "base": "vartate' tasmādvalam", "probably": "vartate tasmādbalam"}
+  ],
+  "notes": "MS sides 7.14a–7.15b are legible (good negative). The OCR is noisy on 7.15a/7.15b (about 20% letter error), so every MS reading cited above was checked on the image. 'tatra cādhaśca' (p.410) and 'pratilambhaniṣevākhye' are metrically right as printed, and the MS variant 'niṣevaṇākhye' (fn 11) is unmetrical. In 'sarvakuśaladharmapratyudgamanādādhirājyaprāptau', Yaś (y33381–82) reads pratyudgamanāt / ādhirājye prāptau; Pradhan's sandhi already gives the same sense, so it is not recorded. The kārikā verse-structure of 30 (between 'śeṣitam sarvabhūmiṣu' and 'balam avyāhataṃ yataḥ') does not scan as printed, but the witnesses do not settle it. The Tibetan alignment is off by one segment around s13772–s13773 and s13803–s13809 (D4095 lines displaced)."
+}

@@ -1,0 +1,208 @@
+{
+  "chunk": "p043-045",
+  "proposals": [
+    {
+      "page": 43,
+      "pradhan": "tadāyurvipākaṃ bhavati/ yeṣāṃ punarayamabhiprāyo vipākoccheṣaṃ vipacyata iti, ta āhuḥ— pūrvajātikṛtasya karmaṇo vipākoccheṣam sa bhāvanābalenākṛṣya pratisaṃvedayata\" iti/",
+      "proposed": "tadāyurvipākaṃ bhavati\"/ yeṣāṃ punarayamabhiprāyo vipākoccheṣaṃ vipacyata iti, ta āhuḥ— \"pūrvajātikṛtasya karmaṇo vipākoccheṣaṃ sa bhāvanābalenākṛṣya pratisaṃvedayata\" iti/",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.5b line 6 (right half) checked: '...tadāyurvipākaṃ bhavati / yeṣāṃ', continuing on line 7 '...pratisaṃvedayata iti'. The MS has no quotation marks, so it does not decide the boundary.",
+        "tib": "D4090 57a5 closes the śāstra quotation after the first part: 'de'i longs spyod kyi rnam par smin pa gang yin pa de'i tshe'i rnam par smin par 'gyur ro zhes 'byung ngo'. It then gives the other view separately as 'gang dag ... snyam du sems pa de dag na re ni ... zhes zer ro'.",
+        "xuanzang": "如本論說 introduces the quotation. 時彼能感富異熟業，則皆轉招壽異熟果 ends it, and 復有欲令... 彼說... follows as a separate opinion.",
+        "paramartha": "於阿毘達磨藏中說 introduces the quotation. 復有餘師執... 彼說... follows as a separate opinion.",
+        "yasomitra": "y5351-5352 comments on 'vipākoccheṣaṃ vipacyata iti' as a separate view (akālamaraṇena ... bhāvanābalena vipākoccheṣam ākṛṣya pratisaṃvedayate). He does not treat it as part of the śāstra definition.",
+        "pradhan_fn": "none",
+        "other": "The śāstra (Jñānaprasthāna) passage defines sthāpana and then utsarjana. Pradhan closes the quotation after 'pratisaṃvedayata iti'. That puts the opinion of 'some' (yeṣāṃ ... ta āhuḥ) inside the śāstra quotation and leaves the śāstra's own continuation 'kathamāyuḥsaṃskārānutsṛjati ... tathā bhavati' outside it."
+      },
+      "ms_ref": [{"side": "2.5b", "line": 6}, {"side": "2.5b", "line": 7}],
+      "witnesses": {"MS": "...tadāyurvipākaṃ bhavati / yeṣāṃ punar... pratisaṃvedayata iti", "Tib": "...rnam par smin par 'gyur ro zhes 'byung ngo/ gang dag ... de dag na re ... zhes zer ro", "T1558": "...則皆轉招壽異熟果。復有欲令...", "T1559": "...轉生壽命。復有餘師執...", "Yaś": "vipākoccheṣaṃ vipacyata iti (y5351)"},
+      "rationale": "The quotation from the śāstra ends with 'tasya yat bhogavipākaṃ tadāyurvipākaṃ bhavati'. Tibetan marks this end with 'zhes 'byung ngo', and both Chinese versions introduce what follows as another master's opinion. The 'yeṣāṃ punar ... ta āhuḥ' sentence is that opinion and has its own quotation ending in 'iti'. The utsarjana passage ('kathamāyuḥsaṃskārānutsṛjati...') belongs with the śāstra quotation, and its punctuation should be made consistent with this."
+    },
+    {
+      "page": 43,
+      "pradhan": "pātraṃ vā cīvaraṃ vā anyatamānyatamaṃ vā śramaṇakaṃ jīvitapariṣkāraṃ",
+      "proposed": "pātraṃ vā cīvaraṃ vā anyatamānyatamaṃ vā śrāmaṇakaṃ jīvitapariṣkāraṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.5b line 5 checked: '...anyatamānyatamaṃ vā śrāmaṇakaṃ jīvita[pariṣkāraṃ]'. A clear ā-stroke follows śra.",
+        "tib": "dge sbyong gi 'tsho ba'i yo byad: 'requisite of a śramaṇa'. The genitive relation fits the vṛddhi derivative śrāmaṇaka.",
+        "xuanzang": "以諸命緣衣鉢等物 (does not render the word separately)",
+        "paramartha": "隨一沙門命資糧 ('a śramaṇa's life-requisite')",
+        "yasomitra": "not commented (only jīvitapariṣkāram, y5335)",
+        "pradhan_fn": "none",
+        "other": "The adjective 'belonging to a śramaṇa' is śrāmaṇaka (vṛddhi taddhita). śramaṇaka would be a diminutive noun. This may be a slip in our transcription of Pradhan rather than his print."
+      },
+      "ms_ref": [{"side": "2.5b", "line": 5}],
+      "witnesses": {"MS": "śrāmaṇakaṃ", "Tib": "dge sbyong gi 'tsho ba'i yo byad", "T1559": "沙門命資糧"},
+      "rationale": "The MS reads śrāmaṇakaṃ, which is the correct adjectival derivative ('a śramaṇa's requisite'). Pradhan's śramaṇakaṃ is not the expected form here. This is probably a misprint, or a slip in our transcription."
+    },
+    {
+      "page": 43,
+      "pradhan": "tathaiva dānaṃ dattvā praṇidhāya prāntakoṭikaṃ caturthaṃ dhyānaṃ samāpadyate/ yanme āyurvipākaṃ",
+      "proposed": "tathaiva dānaṃ dattvā praṇidhāya prāntakoṭikaṃ caturthaṃ dhyānaṃ samāpadyate/ sa tasmād vyutthāya cittam utpādayati vācaṃ ca bhāṣate yanme āyurvipākaṃ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 2.5b line 8 and 2.6a line 2 checked. The MS also lacks the phrase: '...dhyānaṃ samāpadyate / yanme āyurvipākaṃ tadbhogavipākaṃ bhavatviti / [2.6a] tasya tathā bhavati //'.",
+        "tib": "Has it: 'de de las langs nas bdag gi tshe'i rnam par smin pa gang yin pa de longs spyod kyi rnam par smin par gyur cig snyam du sems skyed par byed cing tshig tu yang smra bar byed de' (= sa tasmād vyutthāya ... cittam utpādayati vācaṃ ca bhāṣate).",
+        "xuanzang": "Has it: 從定起已心念口言：諸我能感壽異熟業，願皆轉招富異熟果.",
+        "paramartha": "Has it: 從此定起，作如是心、說如是言.",
+        "yasomitra": "not commented for the utsarjana passage. For sthāpana he comments 'cittam utpādayati vācaṃ ca bhāṣata iti' (y5345), saying both are needed (naikakāraṇasādhyaṃ hi kāryam).",
+        "pradhan_fn": "none",
+        "other": "Without a verb of thinking or speaking, 'yan me ... bhavatv iti' has no governing verb. 'tathaiva' may be an abbreviation by the author, which the translators expanded."
+      },
+      "ms_ref": [{"side": "2.5b", "line": 8}],
+      "witnesses": {"MS": "samāpadyate / yanme āyurvipākaṃ (phrase absent)", "Tib": "de de las langs nas ... sems skyed par byed cing tshig tu yang smra bar byed de", "T1558": "從定起已心念口言", "T1559": "從此定起，作如是心、說如是言", "Yaś": "cittam utpādayati vācaṃ ca bhāṣata iti (y5345, for the sthāpana passage)"},
+      "rationale": "All three translations repeat 'sa tasmād vyutthāya cittam utpādayati vācaṃ ca bhāṣate' in the utsarjana definition. Without it, the wish 'yan me ...' hangs without a verb. Yaśomitra stresses that both citta and vāc are required. The Sanskrit MS lacks the phrase, so this may be an early omission or an authorial abbreviation covered by 'tathaiva'. Hence only possible."
+    },
+    {
+      "page": 43,
+      "pradhan": "saṃmukhīkarotyāyuṣo'nukūlāni vairodhikāni ca/",
+      "proposed": "saṃmukhīkarotyāyuṣo'nukūlāni vairodhikāni vā/",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.6a line 2 (right half) checked: '...āyuṣo'nukūlāni vairodhikāni vā / evamā...'.",
+        "tib": "tshe dang mthun pa 'am 'gal ba dag ('either favourable to life or adverse'): disjunctive 'am.",
+        "xuanzang": "而彼大種或順壽行或違壽行，由此因緣或留壽行或捨壽行: disjunctive 或...或.",
+        "paramartha": "能隨順壽命，或相違四大: disjunctive 或.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none at this place (fn 9 'Y. ca' belongs to 'śāsanasthityarthaṃ vā', cf. Yaś y5369)",
+        "other": "The next sentence, 'evam āyuḥsaṃskārān sthāpayaty evam utsṛjati', distributes the two kinds of elements over the two operations. He produces either favourable or adverse great elements, not both together."
+      },
+      "ms_ref": [{"side": "2.6a", "line": 2}],
+      "witnesses": {"MS": "vairodhikāni vā", "Tib": "mthun pa 'am 'gal ba", "T1558": "或順壽行或違壽行", "T1559": "或相違四大"},
+      "rationale": "The MS reads vā, and all three translations render a disjunction. Ghoṣaka's point is that the arhat produces elements favourable to life when prolonging it and adverse ones when giving it up, as the following 'evaṃ ... sthāpayaty evam utsṛjati' shows. 'ca' wrongly makes the arhat produce both at once."
+    },
+    {
+      "page": 44,
+      "pradhan": "rogābhibhūtaṃ cātmabhāvam",
+      "proposed": "rogādibhūtaṃ cātmabhāvam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.6a line 8 checked: 'rogābhibhūtaṃ cātmabhāvaṃ yathā[ktaṃ]'. The MS agrees with Pradhan.",
+        "tib": "lus nad la sogs pa lta bur mthong ba ('see the body as being like disease etc.'): la sogs pa = ādi, lta bur = -bhūta. This supports rogādibhūta.",
+        "xuanzang": "或為病等苦逼自身: 病等 = rogādi, while 苦逼 is closer to abhibhūta. Mixed.",
+        "paramartha": "自身疾苦所逼 ('oppressed by illness'). Supports abhibhūta.",
+        "yasomitra": "y5372-5373 has the pratīka 'rogādibhūtaṃ cātmabhāvam iti' with the gloss 'rogagaṇḍaśalyādibhūtaṃ triduḥkhatāyogāt'.",
+        "pradhan_fn": "p.44 fn 1: 'Y. one reading is रोगादिभूतं'",
+        "other": "The gloss uses the stock series roga/gaṇḍa/śalya (seeing the body 'as a disease, a boil, a dart'). It needs the -ādibhūta form."
+      },
+      "ms_ref": [{"side": "2.6a", "line": 8}],
+      "witnesses": {"MS": "rogābhibhūtaṃ", "Tib": "nad la sogs pa lta bur", "T1558": "病等苦逼", "T1559": "疾苦所逼", "Yaś": "rogādibhūtaṃ cātmabhāvam iti; rogagaṇḍaśalyādibhūtaṃ"},
+      "rationale": "Yaśomitra's pratīka and his gloss (roga-gaṇḍa-śalya-ādi-bhūta) presuppose rogādibhūtam. The Tibetan independently renders ādi and bhūta. rogābhibhūta is an easy banalization, but Paramārtha and the MS have it, so the case is not decisive."
+    },
+    {
+      "page": 44,
+      "pradhan": "athaitadāyuḥsaṃskārāṇāṃ sthāpanārthamutsarjanaṃ vā kva kasya vā veditavyam",
+      "proposed": "athaitadāyuḥsaṃskārāṇāṃ sthāpanamutsarjanaṃ vā kva kasya vā veditavyam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.6a line 10 checked (enlarged crop 0.15-0.45): 'athaitadāyuḥsaṃskārāṇāṃ sthāpanamutsarjanaṃ vā kva kasya vā veditavyam'. There is no -ārtha-.",
+        "tib": "tshe'i 'du byed dag 'jog pa 'am/ gtong ba de: two coordinate nouns, 'the fixing or the giving up'. No 'for the sake of'.",
+        "xuanzang": "誰能如是留捨壽行: 留 and 捨 coordinate.",
+        "paramartha": "此引壽行命住及棄捨: coordinate nouns.",
+        "yasomitra": "y5374: 'kva kasya ceti' only.",
+        "pradhan_fn": "none",
+        "other": "'etad ... sthāpanam utsarjanaṃ vā' is a neuter noun pair agreeing with etad. 'sthāpanārtham' ('for the purpose of fixing') breaks the coordination with 'utsarjanaṃ vā' and leaves etad without a head noun."
+      },
+      "ms_ref": [{"side": "2.6a", "line": 10}],
+      "witnesses": {"MS": "sthāpanamutsarjanaṃ vā", "Tib": "'jog pa 'am gtong ba", "T1558": "留捨壽行", "T1559": "引壽行命住及棄捨"},
+      "rationale": "The question asks where and in whom 'this fixing or giving up' of the life-forces occurs. The MS has sthāpanam, coordinate with utsarjanam, and all translations render two coordinate actions. Pradhan's 'sthāpanārtham' is a misreading or misprint that makes the sentence ungrammatical."
+    },
+    {
+      "page": 44,
+      "pradhan": "jīvitavaśitvajñāpanārthamadhiṣṭhitāḥ/ traimāsyameva nordhvam/ vineyakāryābhāvāt/",
+      "proposed": "jīvitavaśitvajñāpanārthamadhiṣṭhitāḥ traimāsyameva, nordhvaṃ vineyakāryābhāvāt/",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.6b line 8 checked: '[adhi]ṣṭhitāḥ / traimāsyameva nordhvaṃ vineyakāryābhāvāt //'. There is no daṇḍa between nordhvaṃ and vineya-, though the MS does have one after adhiṣṭhitāḥ.",
+        "tib": "tshe la mnga' ba nyid du bstan pa'i phyir ni zla ba gsum kho na byin gyis brlabs te/ phyin chad ni gdul ba'i don med pa'i phyir ma yin no ('...he adhiṣṭhita-ed for three months only; not beyond, because there was nothing to do for disciples'). traimāsyam is construed with adhiṣṭhitāḥ, and nordhvam with the reason.",
+        "xuanzang": "唯留三月不增減者，越此更無所化事故: 'not beyond' is joined to the reason.",
+        "paramartha": "云何但三月不過？受化弟子利益事畢竟故",
+        "yasomitra": "y5406-5409: 'traimāsyam eva nordhvam iti ... atra kālādhvanor atyantasaṃyoge dvitīyā bhavati. nordhvaṃ traimāsyād vineyakāryābhāvāt'. The accusative of duration needs a verb (adhiṣṭhitāḥ), and nordhvam is joined to the reason.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's daṇḍas leave 'traimāsyam eva nordhvam' as a verbless fragment and separate the reason from what it explains."
+      },
+      "ms_ref": [{"side": "2.6b", "line": 8}],
+      "witnesses": {"MS": "ṣṭhitāḥ / traimāsyameva nordhvaṃ vineyakāryābhāvāt //", "Tib": "zla ba gsum kho na byin gyis brlabs te/ phyin chad ni gdul ba'i don med pa'i phyir ma yin no", "T1558": "唯留三月不增減者，越此更無所化事故", "Yaś": "nordhvaṃ traimāsyād vineyakāryābhāvāt"},
+      "rationale": "Yaśomitra explains traimāsyam as an accusative of duration, which must depend on adhiṣṭhitāḥ. He also joins 'nordhvam' to the reason 'vineyakāryābhāvāt', and the Tibetan agrees on both points. Pradhan's daṇḍa after nordhvam cuts the reason off from the claim it supports."
+    },
+    {
+      "page": 45,
+      "pradhan": "sūtraṃ kathaṃ nīyate “trīṇi kāryāṇi/",
+      "proposed": "sūtraṃ kathaṃ nīyate “trīṇi karmāṇi/",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.7a line 5 checked: 'sūtraṃ kathaṃ nīyate / trīṇi kāryāṇi /'. The ligature looks like rya with an ā-stroke before it (kā-ryā-ṇi). So the MS itself has the error, probably a scribal confusion of rmmā / ryā.",
+        "tib": "las ni gsum ste ('there are three karmas').",
+        "xuanzang": "有三種業",
+        "paramartha": "有業於喜受好，有業於憂受好，有業於捨受好 (karma)",
+        "yasomitra": "not commented as a pratīka. y5461 'daurmanasyavedanīyaṃ karma'.",
+        "pradhan_fn": "none",
+        "other": "The sūtra immediately lists 'saumanasyavedanīyaṃ karma daurmanasyavedanīyaṃ karma upekṣāvedanīyaṃ karma'. The heading must be 'trīṇi karmāṇi'."
+      },
+      "ms_ref": [{"side": "2.7a", "line": 5}],
+      "witnesses": {"MS": "trīṇi kāryāṇi", "Tib": "las ni gsum", "T1558": "有三種業", "T1559": "有業...", "Yaś": "daurmanasyavedanīyaṃ karma (y5461)"},
+      "rationale": "The three items enumerated are karmas, and the Tibetan and both Chinese versions have 'three karmas'. 'kāryāṇi' is a scribal error in the MS (ry for rmm) that Pradhan reproduced."
+    },
+    {
+      "page": 45,
+      "pradhan": "na daurmanasyasya + sarvathā'samudācārāditi",
+      "proposed": "na daurmanasyasya sarvathāpyasamudācārāditi",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.7b line 5 checked: '...kāvakāśo na daurmanasyasya sarvathāpyasamudācārāditi nāstyevaṃ...'. 'thāpya' is clearly written.",
+        "tib": "rnam pa thams cad du yang kun du mi 'byung bas ('since it does not occur in any way at all'). 'yang' = api.",
+        "xuanzang": "憂一切種無容有故",
+        "paramartha": "餘一切種不行起故",
+        "yasomitra": "y5497: 'sarvathāpy asamudācārāt samāpattyavasthāyām apy asamāpattyavasthāyām api'.",
+        "pradhan_fn": "none",
+        "other": "Pradhan prints an avagraha in place of the MS's api. Our transcription's '+' is a stray mark."
+      },
+      "ms_ref": [{"side": "2.7b", "line": 5}],
+      "witnesses": {"MS": "sarvathāpyasamudācārād", "Tib": "rnam pa thams cad du yang", "Yaś": "sarvathāpy asamudācārāt (y5497)"},
+      "rationale": "The MS, Yaśomitra's pratīka and the Tibetan 'yang' all have 'sarvathāpy'. Yaśomitra's gloss spells out the force of api (in and out of samāpatti). Pradhan's 'sarvathā'samudācārāt' drops the particle, which is a small loss of sense rather than an error of grammar."
+    },
+    {
+      "page": 45,
+      "pradhan": "gatametad// idaṃ nu vaktavyam/",
+      "proposed": "gatametad// idaṃ tu vaktavyam/",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.7b line 9 checked (right half): '...gatametadidaṃ tu vakta[vyam]'. The akṣara is tu.",
+        "tib": "'di brjod par bya ste ('this must [now] be stated'). It does not render the particle.",
+        "xuanzang": "goes straight to the question 二十二根中幾有異熟... (no help)",
+        "paramartha": "所餘應說 ('what remains must be stated'). It implies a transition ('but now').",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'idaṃ tu vaktavyam' is the usual transitional formula ('but this must now be stated'). 'nu' (an interrogative particle) does not fit a statement. This may be a slip in our transcription (न/त) rather than Pradhan's print."
+      },
+      "ms_ref": [{"side": "2.7b", "line": 9}],
+      "witnesses": {"MS": "idaṃ tu vaktavyam", "Tib": "'di brjod par bya ste", "T1559": "所餘應說"},
+      "rationale": "The MS reads tu, which gives the normal transitional phrase introducing the next question (katīndriyāṇi savipākāni). The interrogative 'nu' makes no sense in a declarative 'this must be stated'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 43, "base": "ābhyantarakaścāsamucchinna kuśalamūlo", "probably": "ābhyantarakaścāsamucchinnakuśalamūlo"},
+    {"page": 43, "base": "praśnāntaramupajāyate+ [kimarthamāyuḥsaṃskārān", "probably": "praśnāntaramupajāyate/ kimarthamāyuḥsaṃskārān"},
+    {"page": 43, "base": "ta-sya tathā bhavati", "probably": "tasya tathā bhavati"},
+    {"page": 44, "base": "yairvā nikāya sabhāgasthitista", "probably": "yairvā nikāyasabhāgasthitista"},
+    {"page": 45, "base": "airyāpathikaśailapasthānikanairmāṇikāni", "probably": "airyāpathikaśailpasthānikanairmāṇikāni"},
+    {"page": 45, "base": "kuśalakliṣṭānyavipākaḥ/,", "probably": "kuśalakliṣṭānyavipākaḥ/"},
+    {"page": 45, "base": "daurmasyena saṃprayuktaṃ", "probably": "daurmanasyena saṃprayuktaṃ"},
+    {"page": 45, "base": "yadi tarhi daumanasyaṃ vi-pākaḥ", "probably": "yadi tarhi daurmanasyaṃ vipākaḥ"},
+    {"page": 45, "base": "[saumanasyopekṣāvedanīye", "probably": "saumanasyopekṣāvedanīye (stray brackets also at '[saumanasyamapyevaṃ', '[saumanasyamapyevam +', '[saumanasyamapyeṣām', 'na vipāka iti/]')"},
+    {"page": 45, "base": "utpādyate 2 ca", "probably": "utpādyate ca (footnote digits 2, 3, 4, 5 left in the text)"}
+  ],
+  "notes": "All MS sides for this stretch (2.5a-2.7b) are legible. The relevant lines were checked on the images. The verse at p.44 ('tuṣṭa āyuḥkṣayāt bhavati', MS 'āyuḥkṣayāta bhavati') has a nine-syllable pāda. The Tibetan (tshe zad pa la) and Xuanzang (壽盡時) suggest a locative, but no witness offers a metrical reading, so no proposal is made. 'tasmānna tajjīvitendriyaṃ vipākaṃ' (MS also vipākaṃ) is odd beside the usual predicate 'vipākaḥ', but it is left as is. Tibetan in s1617 reads 'yid mi bde ba' where the Sanskrit 'saumanasyam' is required; this is a Tibetan error, not evidence. The alignment of the translations is reliable throughout this stretch."
+}

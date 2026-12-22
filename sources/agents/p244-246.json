@@ -1,0 +1,241 @@
+{
+  "chunk": "p244-246",
+  "proposals": [
+    {
+      "page": 244,
+      "pradhan": "kāryataścāprasaṅgastadasaṃbandhāt",
+      "proposed": "kārayataścāprasaṅgastadasaṃbandhāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 4.43b line 3 (end): after '...svāśrayadāhavat |' the MS writes kā-ra-ya-ta-śca, continued on line 4 (start) 'prasaṅgas tadasaṃbandhāt'. The MS has kārayataś, not kāryataś (OCR 'kārayaty').",
+        "tib": "byed du 'jug pa la yang thal bar mi 'gyur te: 'nor does it follow for one who makes [another] do it', i.e. kārayataḥ.",
+        "xuanzang": "又遣他殺，殺罪應無: 'one who sends another to kill' = kārayataḥ.",
+        "paramartha": "not covered at this sentence (the next one has 譬如教他觸火, 'like making another touch fire').",
+        "yasomitra": "y21418 kārayataś ca pareṇa vadhādi adharmasyāprasaṃgaḥ.",
+        "pradhan_fn": "none",
+        "other": "The parallel that follows, pareṇāgniṃ sparśayataḥ ('one who makes another touch fire'), needs a causative agent. kāryataḥ ('from the effect') gives no sense."
+      },
+      "ms_ref": [{"side": "4.43b", "line": 3}, {"side": "4.43b", "line": 4}],
+      "witnesses": {"MS": "kārayataśca | prasaṅgas", "Tib": "byed du 'jug pa la yang", "T1558": "遣他殺", "Yaś": "kārayataś ca pareṇa vadhādi"},
+      "rationale": "The objection is that the Nirgrantha view would also clear someone who has another person kill, just as making someone else touch fire does not burn the one who causes it. That needs the causative participle kārayataḥ, which the MS, Yaśomitra's pratīka, the Tibetan and Xuanzang all have. Pradhan's kāryataḥ is a misreading."
+    },
+    {
+      "page": 244,
+      "pradhan": "akṛte sarvabuddhaśaikṣyebhyaḥ",
+      "proposed": "akṛte sarvabuddhaśiṣyebhyaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 4.43b line 11 (start; 'sarva' ends line 10): bu-ddha-śi-ṣye-bhyaḥ, with an i-mātrā before ś and an e-mark before the ṣy conjunct. I see no ai-mark, so not śaikṣ-. The OCR reads 'śikṣebhyaḥ'.",
+        "tib": "sangs rgyas kyi slob ma thams cad las so: slob ma = śiṣya, 'disciple'.",
+        "xuanzang": "普於佛弟子得偷盜罪: 佛弟子 = buddhaśiṣya.",
+        "paramartha": "從一切佛弟子得罪: 一切佛弟子 = sarvabuddhaśiṣya.",
+        "yasomitra": "not commented (y21434-35 gloss parivartaka and kṛte karmaṇi only)",
+        "pradhan_fn": "none at this word",
+        "other": "Before the kamma is done, a dead monk's property belongs to the whole Saṅgha, arhats included, not only to śaikṣas (learners). 'śaikṣya' is not even the normal form of that technical term (śaikṣa)."
+      },
+      "ms_ref": [{"side": "4.43b", "line": 10}, {"side": "4.43b", "line": 11}],
+      "witnesses": {"MS": "sarva|buddhaśiṣyebhyaḥ (śi- clear, -ṣye- likely)", "Tib": "sangs rgyas kyi slob ma thams cad", "T1558": "佛弟子", "T1559": "一切佛弟子"},
+      "rationale": "All three translations give 'all disciples of the Buddha', and the MS reads śi-, not śai-. 'śaikṣya' is a doubtful form, and a restriction to learners makes no sense for property that belongs to the whole Saṅgha. Read buddhaśiṣyebhyaḥ."
+    },
+    {
+      "page": 244,
+      "pradhan": "yadyanyaḥ parastrīsaṃjñayā'nyāmabhigacchet",
+      "proposed": "yadyanyaparastrīsaṃjñayā'nyāmabhigacchet",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 4.44a line 2 (end): 'yady anya' with no visarga, continued on line 3: 'parastri(ya)saṃjñayā 'nyām abhigacchet'. Pradhan's fn 10 likewise reports 'MS. yadyanya'.",
+        "tib": "gal te gzhan gyi chung ma yin pa'i 'du shes kyis gzhan zhig gi gan du song na: 'if, thinking she is another man's wife, he goes to another [woman]'. There is no second male agent.",
+        "xuanzang": "若於此他婦作餘他婦想: 'taking this other man's wife for another other man's wife', which matches anyaparastrī-.",
+        "paramartha": "若作他婦想，往餘他婦所",
+        "yasomitra": "y21443 ihānyasmiṃ vastuni prayogo 'bhipreto 'nyac ca vastu paribhuktam: the case is one of two different women.",
+        "pradhan_fn": "10. MS. yadyanya",
+        "other": "The preceding case (yadi svasaṃjñī parastriyaṃ yāyāt) has the same agent throughout, so a nominative anyaḥ ('another man') has no function."
+      },
+      "ms_ref": [{"side": "4.44a", "line": 2}, {"side": "4.44a", "line": 3}],
+      "witnesses": {"MS": "yadyanya | parastri(ya)saṃjñayā'nyām", "Tib": "gzhan gyi chung ma yin pa'i 'du shes kyis gzhan zhig gi gan du", "T1558": "於此他婦作餘他婦想", "Yaś": "anyasmiṃ vastuni prayogo ... anyac ca vastu paribhuktam"},
+      "rationale": "The case under discussion is a man who intends one other man's wife but goes to another woman. The MS's anya- belongs in the compound anyaparastrīsaṃjñayā ('with the idea of a different woman who is another man's wife'). Pradhan's nominative anyaḥ adds a second agent that no witness has."
+    },
+    {
+      "page": 244,
+      "pradhan": "tasyāpi saniyamā svabhāryaiva tu sā na gamyā",
+      "proposed": "tasyāpi saniyamā svabhāryeva tu sā na gamyā",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 4.44a line 6: '...mā svabhā-ryai/ye-va tu sā na gamyā'. The vowel sign before v is unclear and could be read as either e or ai, so the MS does not decide.",
+        "tib": "des ni rang gi chung ma nges pa dang bcas pa bzhin du bgrod par bya ba ma yin pa yang yin no: 'for him too she is not to be approached, LIKE his own wife who has taken a vow'. bzhin du = iva.",
+        "xuanzang": "於自妻妾受齋戒時尚不應行，況出家者 (an a fortiori comparison with one's own vowed wife)",
+        "paramartha": "若自婦有戒尚不可行，何況比丘尼 (the same comparison)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The nun is not literally the king's wife, so eva ('she is indeed his own wife') gives a false statement. A comparison is required."
+      },
+      "ms_ref": [{"side": "4.44a", "line": 6}],
+      "witnesses": {"MS": "svabhāryaiva/svabhāryeva (vowel ambiguous)", "Tib": "rang gi chung ma nges pa dang bcas pa bzhin du", "T1558": "於自妻妾受齋戒時尚不應行", "T1559": "若自婦有戒尚不可行"},
+      "rationale": "All three translations compare the nun to one's own wife under a vow. They do not identify her with that wife. svabhāryeva (iva) gives that sense. Pradhan's svabhāryaiva (eva) does not, and the MS cannot tell e from ai here."
+    },
+    {
+      "page": 245,
+      "pradhan": "paścimaḥ sahāvijñaptyā' yatra cārthābhijño bhavati",
+      "proposed": "paścimaḥ sahāvijñaptyā yatra vārthābhijño bhavati",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 4.44a line 10: '...paścimaḥ sahāvijñaptyā | yatra (c/v)ārthābhijño bhavati'. The akṣara is unclear. The OCR reads cā, and c and v are easily confused in this hand.",
+        "tib": "tha ma rnam par rig byed ma yin pa dang bcas pa'o/ yang na gang las don go bar 'gyur ba ste: yang na = 'or'.",
+        "xuanzang": "與最後字俱生表聲及無表業成此業道。或隨何時所誑解義，表無表業成此業道: 或 = 'or'.",
+        "paramartha": "最後字共無教成業道。或隨處，彼人已解義: 或 = 'or'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The two clauses give alternative answers to 'which syllable is the karmapatha': the last one, or the one at which the hearer understands."
+      },
+      "ms_ref": [{"side": "4.44a", "line": 10}],
+      "witnesses": {"MS": "yatra cā-/vā- (unclear)", "Tib": "yang na gang las", "T1558": "或隨何時", "T1559": "或隨處"},
+      "rationale": "All three translations present the second clause as an alternative ('or the one at which...'). Pradhan's ca makes it an extra condition. vā and ca look alike in this script, so the MS does not stand in the way of vā."
+    },
+    {
+      "page": 245,
+      "pradhan": "kathaṃ cābhijñātuṃ samartho'pyutpannabhāva utpanne śrotravijñāne",
+      "proposed": "kathaṃ cābhijñātuṃ samarthaḥ/ vyutpannabhāva utpanne śrotravijñāne",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 4.44b line 3: 'kathaṃ cābhijñātuṃ samartho vyutpannabhāva utpanne śrotravijñāne'. The conjunct after samartho is vyu (with the u-sign), not an avagraha + pyu (OCR 'samartho nyatyanna-').",
+        "tib": "ji ltar na mngon par go bar nus pa yin zhe na/ skad byang ba dang rna ba'i rnam par shes pa skyes pa'o: a question, then the answer 'one trained in the language (skad byang ba = vyutpanna), once the ear-consciousness has arisen'.",
+        "xuanzang": "善言義者無迷亂緣，耳識已生名為能解: 善言義者 = vyutpanna.",
+        "paramartha": "云何成能解？ 解語人在於耳識，此人為能解: question and answer, 解語人 = vyutpanna.",
+        "yasomitra": "not commented (y21450-52 discuss abhijñātuṃ samarthaḥ in general)",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'samartho 'py utpannabhāva' (= api + utpannabhāva) gives no sense, and it hides the question-and-answer structure."
+      },
+      "ms_ref": [{"side": "4.44b", "line": 3}],
+      "witnesses": {"MS": "samartho vyutpannabhāva utpanne śrotravijñāne", "Tib": "ji ltar na ... nus pa yin zhe na/ skad byang ba dang rna ba'i rnam par shes pa skyes pa'o", "T1558": "善言義者 ... 耳識已生名為能解", "T1559": "云何成能解？ 解語人在於耳識"},
+      "rationale": "The sentence is a question ('how is he able to understand?') with an answer: a hearer who is vyutpanna (trained in the language), once ear-consciousness has arisen. The MS clearly writes vyutpanna-. The Tibetan and both Chinese versions render vyutpanna and treat the passage as question and answer. Pradhan's 'samartho 'pyutpanna-' is a misdivision."
+    },
+    {
+      "page": 245,
+      "pradhan": "sneho vā yena vā ālayo vā",
+      "proposed": "sneho vā prema vā ālayo vā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 4.45a line 3: '...rāgo vā sneho vā prema vā ālayo vā niyantir...'. The e-sign plus the pr conjunct before m is visible (OCR 'ptema').",
+        "tib": "'dun pa'am/ 'dod chags sam 'dod pa'am dga' ba'am/ chags pa'am/ 'chums pa'am/ lhag par chags pa: seven terms. dga' ba = prema.",
+        "xuanzang": "起欲起貪、起親起愛、起阿賴耶、起尼延底、起耽著: seven terms. 愛 = prema, between 親 (sneha) and 阿賴耶 (ālaya).",
+        "paramartha": "欲起、愛起、喜起、著起、結起貪 (a list of similar terms)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 has the same seven-term list as Xuanzang. 'yena vā' is not a member of a list of nouns and cannot be construed."
+      },
+      "ms_ref": [{"side": "4.45a", "line": 3}],
+      "witnesses": {"MS": "sneho vā prema vā ālayo vā", "Tib": "'dod pa'am dga' ba'am chags pa'am", "T1558": "起親起愛、起阿賴耶", "T1559": "愛起、喜起"},
+      "rationale": "The sūtra lists seven kinds of attachment: chanda, rāga, sneha, prema, ālaya, niyanti, adhyavasāna. Xuanzang and the Tibetan have a seventh term (愛 / dga' ba) between sneha and ālaya, and the MS writes prema there. Pradhan's 'yena vā' is a misreading of prema (p/y)."
+    },
+    {
+      "page": 245,
+      "pradhan": "niyatiradhyavasānaṃ vā",
+      "proposed": "niyantiradhyavasānaṃ vā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 4.45a line 3: 'ālayo vā niyantir adhyavasānaṃ vā'. A nasal conjunct (nti) is visible, matching the OCR 'niyantir'.",
+        "tib": "'chums pa'am (the attachment term between chags pa and lhag par chags pa)",
+        "xuanzang": "起尼延底: a transliteration, ni-yan-ti = niyanti, with the nasal.",
+        "paramartha": "結起 (no help with the form)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 also transliterates 尼延底. In this sequence of attachment terms, niyati ('fate, destiny') is out of place."
+      },
+      "ms_ref": [{"side": "4.45a", "line": 3}],
+      "witnesses": {"MS": "niyantir", "Tib": "'chums pa", "T1558": "尼延底", "T1559": "結"},
+      "rationale": "The MS reads niyantir, and Xuanzang and Saṅghabhadra transliterate the word with the nasal (尼延底). niyati ('destiny') does not belong in a list of attachment terms, so Pradhan's form is a misreading."
+    },
+    {
+      "page": 245,
+      "pradhan": "sūtraṃ tāvajjñāpakamanyārthatvāt",
+      "proposed": "sūtraṃ tāvadajñāpakamanyārthatvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 4.45a line 7 (end) 'sūtraṃ tāva-', continued on line 8 (start): 'd ajñāpakam anyārthatvāt'. The MS writes da-jñā-pa-ka, with an a-ajñāpaka after tāvad (OCR 'tāvadaṣṭāyakam').",
+        "tib": "re zhig mdo 'di don gzhan yin pa'i phyir/ khungs ma yin te: 'the sūtra is NOT a proof, since it has a different purpose'.",
+        "xuanzang": "此證不成，且經非證，經義別故: 經非證 'the sūtra is not a proof'.",
+        "paramartha": "此經非證，有別義故",
+        "yasomitra": "y21478-80 sūtraṃ tāvad iti vistaraḥ. anyārthatvād iti. yasmāt sūtrasyānya evārthaḥ (Vasubandhu's own rejection, introduced by ācārya āha).",
+        "pradhan_fn": "none",
+        "other": "This is Vasubandhu's reply to the Vaibhāṣika's 'kim atra jñāpakam? sūtraṃ yuktiś ca'. He goes on to reject the yukti too (tasmād yuktir apy eṣā yuktir na bhavati), so the sūtra must first be declared a-jñāpaka."
+      },
+      "ms_ref": [{"side": "4.45a", "line": 7}, {"side": "4.45a", "line": 8}],
+      "witnesses": {"MS": "tāva|d ajñāpakam anyārthatvāt", "Tib": "khungs ma yin te", "T1558": "經非證", "T1559": "此經非證", "Yaś": "anyārthatvād iti"},
+      "rationale": "Pradhan's 'tāvaj jñāpakam' says the sūtra IS a proof 'because it has another purpose', which contradicts itself. The MS has tāvad ajñāpakam, and the Tibetan and both Chinese versions say the sūtra is not a proof. The privative a- was lost when the words were divided."
+    },
+    {
+      "page": 246,
+      "pradhan": "parataścākharitam",
+      "proposed": "parataścāgamitam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 4.45b line 2 (end) '...yacchrotreṇa pa-' and line 3 (start) '-rataś cā?ritaṃ'. The akṣara after cā is a doubtful kha/ga with a following ri/mi. Pradhan's fn 6 says the MS may be read śvākharitaṃ or śvākhanitaṃ, i.e. the MS is unclear or corrupt here.",
+        "tib": "rna bas thos pa dang/ pha rol las 'ongs pa gang yin pa de ni thos pa'o: pha rol las 'ongs pa = parata āgamitam, the same Tibetan phrase used a few lines earlier for 'yat parata āgamitaṃ tac chrutam'.",
+        "xuanzang": "從他傳聞名為所聞",
+        "paramartha": "從他傳得說名聞",
+        "yasomitra": "y21521 yac chrotreṇa śrutaṃ parataś cāgamitam iti ubhayam apy abhīṣṭaṃ.",
+        "pradhan_fn": "6. MS. It may be read as śvākharitaṃ or śvākhanitaṃ. Y. śvāgamitaṃ.",
+        "other": "Internal parallel on the same page: 'yat parata āgamitaṃ tac chrutam'. *ākharita is not a Sanskrit word."
+      },
+      "ms_ref": [{"side": "4.45b", "line": 2}, {"side": "4.45b", "line": 3}],
+      "witnesses": {"MS": "pa|rataś cā?ritaṃ (kha/ga unclear)", "Tib": "pha rol las 'ongs pa", "T1558": "從他傳聞", "T1559": "從他傳得", "Yaś": "parataś cāgamitam"},
+      "rationale": "Pradhan prints a non-word. Yaśomitra quotes parataś cāgamitam, and the Tibetan uses the same expression it used for parata āgamitam a few lines above, as do both Chinese versions. The MS letters are unclear and compatible with a miswritten āgamitam."
+    },
+    {
+      "page": 246,
+      "pradhan": "pratyātmapratisaṃveditamadhigataṃ cotpannam / prasaṅgena śāstraṃ pravartayatām",
+      "proposed": "pratyātmapratisaṃveditamadhigataṃ ca / utpannaṃ prasaṅgena / śāstraṃ pravartayatām",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 4.45b line 3: '...pratisaṃveditam adhigataṃ cotpannaṃ | prasaṅgena śāstraṃ pravartayatāṃ'. The letters agree with Pradhan, and the daṇḍa stands after cotpannaṃ. The proposal changes only the word division and punctuation.",
+        "tib": "bdag nyid kyis so sor yang dag par rig pa dang rtogs pa gang yin pa de ni rnam par shes pa'o zhes zer ro/ ... bstan bcos la 'jug par bya ste: the definition of vijñāta has only pratisaṃvedita + adhigata. Nothing renders utpanna.",
+        "xuanzang": "自內所受及自所證名為所知。... 且止傍言，應申正論: the definition has two members, then 'let us stop this side-discussion and resume the main treatise'.",
+        "paramartha": "對自身所受所得說名知。勿廣論此，更釋此論: again two members, then 'enough of this'.",
+        "yasomitra": "y21522-23 pratyātmaṃ pratisaṃveditaṃ sukhādy asamāhitena cittena. adhigataṃ tu samāhitena: glosses only the two members, not utpanna.",
+        "pradhan_fn": "7. Y. pratyātmaṃ",
+        "other": "The utpanna phrase best fits the remark that closes the digression ('this has come up incidentally'). It has no role in the definition of vijñāta."
+      },
+      "ms_ref": [{"side": "4.45b", "line": 3}],
+      "witnesses": {"MS": "adhigataṃ cotpannaṃ | prasaṅgena śāstraṃ pravartayatāṃ", "Tib": "rig pa dang rtogs pa ... / bstan bcos la 'jug par bya ste", "T1558": "自內所受及自所證 ... 且止傍言，應申正論", "T1559": "所受所得 ... 勿廣論此", "Yaś": "pratisaṃveditaṃ ... adhigataṃ tu samāhitena"},
+      "rationale": "No translation and no gloss in Yaśomitra has a third member 'utpanna' in the definition of vijñāta. All three translations do have a closing remark about the digression. Dividing 'adhigataṃ ca / utpannaṃ prasaṅgena' makes the definition two-membered and gives a closing formula ('[this] arose by way of digression; let [him] continue the treatise'). The exact wording of the formula remains uncertain."
+    },
+    {
+      "page": 246,
+      "pradhan": "tatraiva ca yat vivakṣi-taṃ' tat pāruṣyam",
+      "proposed": "tatraiva ca yatra vivakṣitaṃ tat pāruṣyam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 4.45b line 11 (end): 'tatraiva ca ya(t/tra) vivakṣi-', continued on 4.46a line 1: '-taṃ | tat pāruṣyaṃ'. The akṣara after ya could be read as t or tra. The OCR gives 'yat'.",
+        "tib": "gang la smra bar 'dod pa de nyid la smra ba gang yin pa de ni tshig rtsub po yin no: 'spoken to the very one to whom one intended to speak'. gang la ... de nyid la = yatra ... tatraiva.",
+        "xuanzang": "謂本期心所欲罵者，解所說義業道方成 ('the one whom one originally meant to abuse')",
+        "paramartha": "是所欲說處、是所欲說語即說 (所欲說處 = 'the place/person where one intended to speak')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "tatraiva needs a correlative relative of place or person (yatra). The parallel for adattādāna on p. 244 has 'yatraiva ca ... abhiprāyeṇa'."
+      },
+      "ms_ref": [{"side": "4.45b", "line": 11}, {"side": "4.46a", "line": 1}],
+      "witnesses": {"MS": "ya(t/tra) vivakṣi|taṃ", "Tib": "gang la smra bar 'dod pa de nyid la", "T1558": "本期心所欲罵者", "T1559": "所欲說處"},
+      "rationale": "The condition is that the harsh speech reaches exactly the person at whom it was aimed, so tatraiva needs yatra. The Tibetan (gang la ... de nyid la) and Paramārtha (所欲說處) confirm the locative construction. Pradhan's 'yat vivakṣitam' leaves tatraiva without a correlative."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 245, "base": "sahāvijñaptyā' yatra", "probably": "sahāvijñaptyā yatra (stray pencil mark)"},
+    {"page": 245, "base": "yadyabhijñātārthe' manovijñāna", "probably": "yadyabhijñātārthe manovijñāna (stray mark)"},
+    {"page": 246, "base": "vivakṣi-taṃ'", "probably": "vivakṣitaṃ"},
+    {"page": 246, "base": "manaḥpradoṣeṇa 'poṣadhanidarśanaṃ", "probably": "manaḥpradoṣeṇa poṣadhanidarśanaṃ"},
+    {"page": 245, "base": "vijñāte' vijñātavāditā", "probably": "vijñāte 'vijñātavāditā (avagraha misplaced, sense unaffected)"}
+  ],
+  "notes": "All MS sides for this stretch (4.43b-4.46a) are legible. p.244 [bhikṣuṇīṃ gacchataḥ kasyāntikāt kāmamithyācāraḥ/]: Pradhan brackets this sentence as if supplied, but the MS has it (image checked, 4.44a line 4 end 'bhikṣuṇīṃ gaccha-' and line 5 'taḥ kasyāntikāt kāmamithyācāraḥ'). Tib, Xuanzang and Paramārtha also have the question, so the brackets should go. p.244 paradāradarśane: Yaś. reads parastrīdarśanasaṃsparśana, and the MS akṣara after paradāra (4.43b line 2) is unclear (d- or sp- + rśa). Not proposed. p.245 māhakīmātaḥ: Paramārtha 摩羅枳母 and Yaś. mālakīmātar suggest Mālakī-. The MS (4.44b line 11) could be read ha or la but is not decisive, so not proposed. p.246 kārikā 76d 'kliṣṭaṃ bhinnapralāpitā': the MS has saṃbhinnapralāpitā (fn 10). Pradhan's text is metrical (8 syllables), so it is left alone. p.244 'mātaraṃ duhitaraṃ vā': the MS also lacks vā after mātaraṃ (4.43b line 11), so not proposed. The Tibetan alignment around s8669 inserts a vaidya clause from s8665. Alignment is otherwise fine."
+}

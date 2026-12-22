@@ -1,0 +1,157 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  393,
+  406
+ ],
+ "pages_read": [
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 401,
+   "printed_page": "399",
+   "note": "1",
+   "quote": "原文には vaṭa とのみある。これは榕樹そのものを示す語であり、従って nyagrodha と同義語である。しかしここでは「榕樹の種子」を意味するに違い無い。新訳「細種」、旧訳「貝多核中人」、チベット訳「pata 樹の種子」。原文に或いは bīja の語が脱しているか。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 98,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "tadyathā vaṭanikāyāḥ krameṇa",
+   "new": "tadyathā vaṭabījanikāyāḥ krameṇa",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "The book only says that bīja may have dropped out after vaṭa (all three translations have 'seed'); the exact position of the insertion (vaṭabīja-nikāyāḥ) is our reconstruction. Note marker (1) is on PDF p. 396 (printed 392).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 401,
+   "printed_page": "399",
+   "note": "2",
+   "quote": "新訳のみが「無少受無間生多」のあとに「或復(無)従多無間生少」と続けている。安慧疏に「受という一つのものの無間に二つのものが、或いは二つものの無間に一つが生起することは無いであろう」(Sthi 43-2-4) と述べられ、称友疏も「心所がより少く、またより多く、生起することは認められないであろう」(Yaś p. 233, l. 13) というから、ここの本文は新訳のように在るべきであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 98,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "nahi kadācidvahutarā vedanotpadyate",
+   "new": "nahi kadācidvahutarā alpatarā vā vedanotpadyate",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Yaśomitra",
+    "other: Sthiramati"
+   ],
+   "stance": "suggests",
+   "comment": "Marker (2) on PDF p. 395 after 「〔先の想より多くの〕想が〔後に生起することはない〕」 i.e. nahi kadācid bahutarā vedanotpadyate saṃjñādayo vā. The book says the text should also state 'or fewer from more' as in Xuanzang (或復無從多無間生少) but gives no Sanskrit; 'alpatarā vā' is our reconstruction of the wording.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 401,
+   "printed_page": "399",
+   "note": "4",
+   "quote": "原文 tadetanna vartsyate の意を諸訳に拠ってこのように理解する。新訳「彼説非善」、旧訳「今不弘比執」、チベット訳「このようには説かれない」。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 98,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "tadetanna vatsyate",
+   "new": "tadetanna vartsyate",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's print (वर्त्स्यते)"
+   ],
+   "stance": "suggests",
+   "comment": "Not an emendation of Pradhan: the book quotes the text as 'tadetanna vartsyate' (marker (4) on PDF p. 395, 「これは正しいとはされないであろう」), which is what Pradhan prints (p. 98 line 24 वर्त्स्यते). Our e-text has 'vatsyate', a transcription error; the item corrects our transcription to Pradhan/the book.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "403",
+   "note": "3",
+   "quote": "両漢訳に見える。原文・チベット訳に欠くのは脱漏と見るべきである。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 102,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "evaṃ pradhāne'pi yathāyogaṃ vācyam",
+   "new": "evaṃ puruṣe pradhāne'pi yathāyogaṃ vācyam",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note says something found in both Chinese translations is missing in the Sanskrit and Tibetan by omission. The marker (3) is not printed anywhere in the text (PDF pp. 403, 404, 406, 405; between marker (2) at p. 102.11 and marker (4) at p. 102.16). The only translated element in that stretch with no Sanskrit counterpart is the bracketed 〔プルシャや〕 in 「同様に〔プルシャや〕プラダーナについても」 (Xuanzang 我及自性), so we tentatively attach the note there; the assignment and the Sanskrit form 'puruṣe' are our conjecture. Second reader: confirmed on the images that marker (3) is printed nowhere on PDF pp. 403-406; Xuanzang 我勝性等 / Paramārtha 我及自性 support puruṣa as the missing element. Kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "403",
+   "note": "4",
+   "quote": "「および士用果」の句は原文に欠けるが、三訳共に存し、安慧疏 (Sthi 47-5-6) にも見えるから、原文の脱漏と見るべきである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 102,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "svaṃ svaṃ vipākaphalaṃ cānubhavanta",
+   "new": "svaṃ svaṃ vipākaphalaṃ puruṣakāraphalaṃ cānubhavanta",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "other: Sthiramati"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads 異熟果〔および士用果〕. The Sanskrit form of the insertion is ours; the existing 'ca' after vipākaphalaṃ supports a lost second member.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 405,
+   "printed_page": "403",
+   "note": "1",
+   "quote": "新訳とチベット訳とは「因と縁とによって」、旧訳は「六因と四縁とによって」とある。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 101,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "āha tu pratyayebhyo bhāvā upajāyante",
+   "new": "āha tu hetupratyayebhyo bhāvā upajāyante",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Marker (1) on PDF p. 404 after 「もろもろの〔因により〕縁によって生ずる」. The translation supplies 〔因により〕 in brackets and the note reports that Xuanzang and Tib have 'by causes and conditions' (Paramārtha 'six causes and four conditions'); the book does not say the Sanskrit is defective, so the Sanskrit form hetupratyayebhyaḥ is our reconstruction of what Tib/Xuanzang presuppose.",
+   "audit": "added"
+  }
+ ],
+ "audit_remarks": "Second reader checked notes 1-6 on PDF p. 401 (notes 3 心品, 5 願智, 6 prabhāvita = interpretation only, no item) and notes 1-4 on PDF p. 405 (note 2 puruṣakāra = interpretation). Top of PDF p. 394 continues note (1) of PDF p. 391, recorded in chunk 0379-0392."
+}

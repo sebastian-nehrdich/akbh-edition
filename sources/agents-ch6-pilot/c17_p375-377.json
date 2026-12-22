@@ -1,0 +1,225 @@
+{
+  "chunk": "c17_p375-377",
+  "proposals": [
+    {
+      "page": 375,
+      "pradhan": "katamaśca kleśo naivamasti viśeṣaḥ /",
+      "proposed": "katamaśca kleśo naivam / asti viśeṣaḥ /",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.36a l.2-3 (OCR): 'kleśe / naiva masti | viśeṣaḥ' (line break after masti), no daṇḍa visible in OCR; not decisive",
+        "tib": "de lta ma yin pa'i nyon mongs pa gang zhig yin zhe na/ khyad par yod de/ : objection ends with 'naivam', reply 'asti viśeṣaḥ' is a separate sentence",
+        "xuanzang": "諸煩惱中誰不如是？ (question ends there; the following explains the difference)",
+        "paramartha": "若爾，何惑不然？ 有差別。 : two sentences",
+        "yasomitra": "y30786 pratīka 'katamaś ca kleśo naivaṃ.' ends at naivaṃ; gloss y30787 explains the objection",
+        "pradhan_fn": "none",
+        "other": "Objection 'which kleśa is not thus [vitathālambana]?'; answer 'there is a difference', then ātmadṛṣṭir hi ..."
+      },
+      "rationale": "Pradhan runs objection and answer together as one sentence ('which kleśa is not thus there is a difference'). All three translations and Yaśomitra's pratīka end the question at naivam, with asti viśeṣaḥ as the opponent's reply."
+    },
+    {
+      "page": 375,
+      "pradhan": "asti ca tacchatādimātraṃ yatra",
+      "proposed": "asti ca tacchubhādimātraṃ yatra",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.36a l.6: looked at the image, reads tacchubhādimātraṃ (OCR also 'tacchubhādimātraṃ')",
+        "tib": "sdug pa la sogs pa tsam de ni yod kyi : sdug pa = śubha",
+        "xuanzang": "paraphrase, no help",
+        "paramartha": "彼有微淨等境 : 淨 = śubha",
+        "yasomitra": "y30805 'manaāpaṃ keśadaṃtaśubhādilakṣaṇaṃ vastu' (śubha as the object of rāga)",
+        "pradhan_fn": "none",
+        "other": "śata 'hundred' makes no sense; śubha is the standard object of rāga (with aśubha for pratigha)"
+      },
+      "rationale": "'śatādimātra' is meaningless here; the bhāvanāheya passions have a real object such as the beautiful (śubha) etc. MS, Tibetan, Paramārtha and Yaśomitra's gloss all point to śubhādi. Possibly a slip of the transcription rather than Pradhan, but the printed text as we have it must be corrected."
+    },
+    {
+      "page": 375,
+      "pradhan": "śaikṣasya cāpramādakaraṇīye'pramādakaraṇīyaṃ vadāmī",
+      "proposed": "śaikṣasya cāpramāde 'pramādakaraṇīyaṃ vadāmī",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.36b l.1: looked at the image: 'śaikṣasya cāpramāde 'pramādakaraṇīyaṃ vadāmītyuktaṃ nārha-' ; no first karaṇīye",
+        "tib": "slob pa la bag yod pa la bag yod par bya'o zhes dang smra'o : 'for the śaikṣa, with regard to apramāda (bag yod pa la), apramāda is to be done' = apramāde 'pramādakaraṇīyaṃ",
+        "xuanzang": "我說有學應不放逸 : condensed, no help on the extra word",
+        "paramartha": "於無放逸中，我說必有無放逸事 : 於無放逸中 = apramāde",
+        "yasomitra": "y30840 pratīka 'śaikṣasya cāpramāda iti'; y30841 gloss 'śaikṣasyāpramādanimittam apramādakarma pravedayāmi' : glosses a locative apramāde",
+        "pradhan_fn": "none",
+        "other": "'apramādakaraṇīye apramādakaraṇīyaṃ' is a dittography"
+      },
+      "rationale": "Pradhan's 'apramādakaraṇīye 'pramādakaraṇīyaṃ' is a dittography of karaṇīya. The MS, Tibetan (bag yod pa la), Paramārtha (於無放逸中) and Yaśomitra's pratīka and gloss all have only the locative apramāde."
+    },
+    {
+      "page": 375,
+      "pradhan": "tato'haṃ na kenacit paryāyeṇa parihāṇaṃ vadāmī\"ti",
+      "proposed": "tato'haṃ na kenacit paryāyeṇa parihāṇiṃ vadāmī\"ti",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.36b l.4: looked at the image: 'paryāyeṇa parihāṇiṃ vadāmīti coktaṃ'",
+        "tib": "no help (yongs su nyams par 'gyur bar)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y30862 'tato 'syāhaṃ na kenacit paryāyeṇa parihāṇiṃ vadāmi'",
+        "pradhan_fn": "none",
+        "other": "the same sūtra quoted on p. 377 in Pradhan: 'tato'haṃ na kenacit paryāyeṇa parihāṇiṃ vadāmī''ti'; the preceding clause of the sūtra also has parihāṇiṃ"
+      },
+      "rationale": "The noun used throughout the passage and in the identical quotation on p. 377 is parihāṇi. MS and Yaśomitra read parihāṇiṃ here, so Pradhan's parihāṇaṃ is probably a slip."
+    },
+    {
+      "page": 375,
+      "pradhan": "vimuktirakopyā/ dṛṣṭadhrmasukhavihāretyastu / kaścit lābhasatkāra",
+      "proposed": "vimuktirakopyā / dṛṣṭadharmasukhavihārebhyastu kaścit lābhasatkāra",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.36b l.10: looked at the image: 'dṛṣṭadharmasukhavihārebhyastu kaści[l] lābha...'; no daṇḍa between -stu and kaścit",
+        "tib": "mthong ba'i chos la bde bar gnas pa dag las ni la la ni ... yongs su nyams par 'gyur te : ablative 'from the dṛṣṭadharmasukhavihāras some fall away', one sentence",
+        "xuanzang": "然由利等擾亂過失，有於所得現法樂住退去自在 : one sentence",
+        "paramartha": "從現世安樂住，阿羅漢有退 : ablative, one sentence",
+        "yasomitra": "y31098 'dṛṣṭadharmasukhavihārebhyas tu kaścil lābhasatkāravyākṣepadoṣāt parihīyate vaśitvabhraṃśāt'",
+        "pradhan_fn": "none",
+        "other": "'vihāretyastu' is not a word; the ablative is required by parihīyate"
+      },
+      "rationale": "'dṛṣṭadhrmasukhavihāretyastu' is a non-word, and the daṇḍa after it cuts off the ablative from its verb kaścit ... parihīyate. MS, Yaśomitra (who quotes the sentence verbatim) and all translations have dṛṣṭadharmasukhavihārebhyas tu kaścit ... as one sentence. ('dhrma' is probably a transcription slip.)"
+    },
+    {
+      "page": 376,
+      "pradhan": "tasmāttu kampata ityeva viśeṣo lakṣyate",
+      "proposed": "tasmāttu kampata ityeṣa viśeṣo lakṣyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.37a l.6: looked at the image; after 'kampata' I read 'ityeṣa viśe-' (OCR 'i tye ṣa vi śe ṣo')",
+        "tib": "'di ni khyad par yin par mngon no : 'di = eṣa",
+        "xuanzang": "是不退等三種差別 : 是 = eṣa",
+        "paramartha": "如此應知三人差別",
+        "yasomitra": "y30943 pratīka 'eṣa viśeṣo lakṣyata iti'",
+        "pradhan_fn": "fn 2/3 concern tasmāttu/kampyata, not this word",
+        "other": "'ity eva viśeṣo' gives no good sense; the demonstrative sums up the difference just stated"
+      },
+      "rationale": "The sentence concludes 'this is the distinction that is observed'. MS, Yaśomitra's pratīka and the Tibetan ('di) have eṣa. Pradhan's eva is a ṣ/v confusion."
+    },
+    {
+      "page": 376,
+      "pradhan": "āyuṣmānbhautikaḥ",
+      "proposed": "āyuṣmān gautikaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.37a l.6-7: looked at the image: line 7 begins with a conjunct like 'ṅgau-/ggau-' followed by 'tikaḥ śaikṣībhūtaḥ' (OCR 'ttautikaḥ'); I do not see bha",
+        "tib": "tshe dang ldan pa gnag tshogs can : a name, rendering Godhika/Gautika (go- 'cattle'), not bhautika",
+        "xuanzang": "喬底迦 = Gautika/Godhika",
+        "paramartha": "淨命瞿提柯 = Godhika/Gautika",
+        "yasomitra": "y30945, y30946 'āyuṣmān gautikaḥ'",
+        "pradhan_fn": "fn 4: Y. adopts gautikaḥ and gives in note bhautikaḥ Mss",
+        "other": "The monk who killed himself and reached arhatship at death is Godhika (Pāli Godhika). bhautika is not a name"
+      },
+      "rationale": "The story is that of Godhika/Gautika, whose name all the translations transliterate with a velar (喬底迦, 瞿提柯; Tib. gnag tshogs can). Yaśomitra reads gautikaḥ, and on the image the MS seems to have a ga-conjunct, not bha. Pradhan's bhautikaḥ is a misreading."
+    },
+    {
+      "page": 376,
+      "pradhan": "kiṃ tarhi / sākṣā-tkartavyaṃ mṛdvindriyasaṃgṛhītaṃ cārhattvamutpādayitavyamiti /",
+      "proposed": "kiṃ tarhi / sākṣātkartavyam / mṛdvindriyasaṃgṛhītaṃ cārhattvamutpādayitavyamiti /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.37a l.11 / 6.37b l.1: OCR too noisy to show punctuation; not checked for a daṇḍa",
+        "tib": "mngon sum du bya ba yin no/_/_dbang po rtul pos bsdus pa'i dgra bcom pa nyid bskyed par bya ba yin no zhe na/ : two separate sentences",
+        "xuanzang": "但說名應證。又說鈍根所攝應果名為應起，為顯何義？ : 'only called to be realized' ends; new sentence 'and [if it is] said ...'",
+        "paramartha": "云何文必定可證？ 鈍根所攝阿羅漢果必應更生，此經文欲證何義？",
+        "yasomitra": "y30980 'sākṣātkartavyam iti.' then y30982-3 'abhyupetyāpi brūmaḥ. mṛdvindriyasaṃgṛhītaṃ cotpādayitavyam iti' : a new, concessive point",
+        "pradhan_fn": "none",
+        "other": "Without the stop the text says arhatship is 'to be realized [and] included in the weak faculties', which is not the argument"
+      },
+      "rationale": "'kiṃ tarhi / sākṣātkartavyam' answers the preceding statement; the next clause is a new, concessive point (granting that weak-faculty arhatship is 'to be produced', what does that show?). Yaśomitra and all three translations divide here."
+    },
+    {
+      "page": 376,
+      "pradhan": "śakyamityadapi śakyam",
+      "proposed": "śakyamityanyadapi śakyam",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.37b l.1: looked at the image, the passage is dense and the akṣaras hard to separate; OCR 'śakyamityadapiśakyam'; Pradhan fn 7 reports Ms. °tyadaṃpi. So the MS seems to lack any as well",
+        "tib": "gzhan yang nus so : 'something else (gzhan) is also possible'",
+        "xuanzang": "則餘利根最應能起 : 餘 = anyat",
+        "paramartha": "若爾，於餘果亦可以此為證 : 餘 = anya",
+        "yasomitra": "y30987 'anyad api śakyaṃ yat tīkṣṇendriyasaṃgṛhītam arhattvaṃ'",
+        "pradhan_fn": "fn 7: Ms. °tyadaṃpi",
+        "other": "parallel next sentence: 'anyat sutarām arhati'"
+      },
+      "rationale": "'ity adapi' is not Sanskrit. The argument needs 'something else [sharp-faculty arhatship] is also possible', which is the wording of the following parallel sentence (anyat sutarām arhati), of Yaśomitra's gloss and of all the translations. The archetype (or Pradhan's MS) apparently lost the akṣara nya."
+    },
+    {
+      "page": 376,
+      "pradhan": "atha notpannaḥ, / ⟦s12765⟧ kathaṃ kṣīṇāsravo bhavati / ⟦s12766⟧ atyantamanayoddhatāyāṃ tadbījadharmatāyāmakṣīṇāsravo vā punaḥ",
+      "proposed": "atha notpannaḥ, kathaṃ kṣīṇāsravo bhavati atyantamanapoddhṛtāyāṃ tadbījadharmatāyām / akṣīṇāsravo vā punaḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.37b l.9: looked at the image: same word order as Pradhan, '...kṣīṇāsravo bhavati / atyantamanayoddhṛtāyāṃ tadbīja...' (reading 'anayoddhṛtā-', with ddhṛ)",
+        "tib": "'on te ma skyes te de'i sa bon gyi chos nyid gtan du rtsa nas ma bton na ni ji ltar zag pa zad pa yin/ zag pa ma zad na yang ji ltar dgra bcom pa nyid yin : the 'seed not uprooted' clause goes with 'how is he kṣīṇāsrava'",
+        "xuanzang": "若阿羅漢此道未生，未能永拔煩惱種故，應非漏盡。 : same construal",
+        "paramartha": "若此對治未生，云何諸流得盡？由未永拔除惑種子，更生為法。若流未盡，云何稱阿羅漢？",
+        "yasomitra": "y31019-21 'atha notpanna iti pratipakṣaḥ. tadbījadharmatāyām iti kleśabījasvabhāva ity arthaḥ. tasyām anapoddhṛtāyām anunmūlitāyāṃ kathaṃ kṣīṇāsravo bhavatīti.' then y31024 separately 'akṣīṇāsravo vā katham arhan bhavatīti'",
+        "pradhan_fn": "fn 8: Y. adopts anapoddhṛtāyāṃ, Mss anayoddh°",
+        "other": "Second element: anayoddhatāyāṃ is a non-word; read anapoddhṛtāyāṃ ('not extracted') with Y; Tib rtsa nas ma bton, Xz 未能永拔"
+      },
+      "rationale": "The locative absolute 'when the seed-nature is not completely extracted' gives the reason why one in whom the antidote has not arisen cannot be kṣīṇāsrava. Pradhan's daṇḍa attaches it to the next question, 'or how is a non-kṣīṇāsrava an arhat?', which makes no sense with the locative. Yaśomitra and all translations construe it with the first question. Also anayoddhatāyāṃ is to be read anapoddhṛtāyāṃ (Y; Tib rtsa nas ma bton; the MS's anayo- is a p/y slip)."
+    },
+    {
+      "page": 377,
+      "pradhan": "yāvattu cāro na supratibaddhastāvadevaṃ",
+      "proposed": "yāvattu cāro na supratividdhastāvadevaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.38a l.3: looked at the image, clearly 'supratividdhastāva-' (प्रतिविद्ध)",
+        "tib": "ji srid du spyod pa legs par ma rtogs pa de srid du : rtogs pa = pratividdha 'penetrated, understood'",
+        "xuanzang": "然彼乃至於行住時未善通達 : 通達 = prativedha",
+        "paramartha": "no clear help",
+        "yasomitra": "y31045 pratīka 'yāvat tu cāro na supratividdha iti'",
+        "pradhan_fn": "none",
+        "other": "supratividdha is the stock term (prativedha); 'well bound' does not fit"
+      },
+      "rationale": "The point is that as long as the conduct is not thoroughly penetrated (supratividdha), a śaikṣa who practises thus can still have kleśas arise. MS, Yaśomitra's pratīka, Tibetan (legs par ma rtogs) and Xuanzang (未善通達) all have pratividdha. Pradhan's supratibaddha is a misreading."
+    },
+    {
+      "page": 376,
+      "pradhan": "“dīrgharātra",
+      "proposed": "“dīrgharātraṃ",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.38a l.1: looked at the image: 'dīrgharātra vivekanimnaṃ' with no anusvāra on -tra (MS often drops anusvāra)",
+        "tib": "not in the aligned segments (s12770/71 alignment covers only the first half); no help",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y31030 pratīka 'dīrgharātram iti vistaraḥ'; y31037 sūtra 'dīrgharātraṃ vivekanimnaṃ cittaṃ'; y31051 'dīrgharātraṃ vivekanimnaṃ'",
+        "pradhan_fn": "p. 376 fn 10: Y. dīrgharātraṃ",
+        "other": "dīrgharātram is the stock adverbial accusative ('for a long time'); the compound dīrgharātravivekanimna is not idiomatic"
+      },
+      "rationale": "Pradhan prints a compound dīrgharātra-vivekanimnaṃ, following the MS's missing anusvāra. The sūtra phrase is dīrgharātraṃ vivekanimnaṃ cittaṃ ('for a long time the mind inclines to seclusion'), as Yaśomitra quotes it three times."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 375, "base": "[kathamidaṃ gamyate", "probably": "kathamidaṃ gamyate (stray bracket)"},
+    {"page": 375, "base": "prahīṇam\"tyuktam", "probably": "prahīṇami\"tyuktam"},
+    {"page": 375, "base": "dṛṣṭadhamesukhavihāramātrādeva", "probably": "dṛṣṭadharmasukhavihāramātrādeva"},
+    {"page": 375, "base": "sā tu vicāryā+", "probably": "sā tu vicāryā /"},
+    {"page": 375, "base": "kimarhattvamāhosviddhacyānānīti", "probably": "kimarhattvamāhosviddhyānānīti"},
+    {"page": 375, "base": "dṛṣṭadhrmasukhavihāretyastu", "probably": "dṛṣṭadharmasukhavihārebhyastu (also listed as proposal, since the -tyastu might be Pradhan's)"},
+    {"page": 375, "base": "arhatvādapi", "probably": "arhattvādapi"},
+    {"page": 376, "base": "samādhisumukhībhāvaḥ", "probably": "samādhisaṃmukhībhāvaḥ (Y y30998; MS OCR samukhī-; if Pradhan really printed sumukhī it is a misprint)"},
+    {"page": 376, "base": "tribhiḥ sthāneḥ", "probably": "tribhiḥ sthānaiḥ (MS OCR sthānaiḥ)"},
+    {"page": 376, "base": "sākṣā-tkartavyaṃ", "probably": "sākṣātkartavyaṃ (line-break hyphen)"},
+    {"page": 376, "base": "tadbījadharmatāyāmakṣīṇāsravo", "probably": "with the commas ', /' after āpannāḥ and notpannaḥ being stray marks"},
+    {"page": 377, "base": "madhyā cānyasya tu tridhā //56//", "probably": "//59// (kārikā follows //58//; Devanāgarī ९ read as ६, as in the p. 376 footnote '६. Ms. ॰स्येवं')"},
+    {"page": 377, "base": "vivekanimnaṃ cittaṃ bhavati yāvannirvāṇaprāgbhārami''ti", "probably": "doubled quote marks are transcription"}
+  ],
+  "notes": "MS sides 6.36a-6.38b are legible (good plate); I checked the images for every MS reading cited. Not proposed: Y's variants adhyāropayanti, anupravṛttā, antagrāhādayaḥ, utpattiḥ for upapattiḥ, omission of kleśa/api, āryaprajñayā, tasmān na kampyata (fn 2-3, p. 376): Y's 'tasmān na' contradicts Tib/Xz/Pm (all positive 'he is moved from it'), so Pradhan's tasmāt tu kampata stands. 'na tvātmādileśo'pi' vs Y 'sti' is left as is (Tib kyang = api). 'asyānyatamānyatamasmāt' (p. 377, MS also doubled) vs Y 'anyatamasmāt' not proposed. Alignment: s12711 Tib covers s12713 too; s12764 Tib covers s12766; s12770 Tib does not cover the dīrgharātraṃ quotation."
+}

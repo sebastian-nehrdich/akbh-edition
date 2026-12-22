@@ -1,0 +1,45 @@
+{
+  "chunk": "p479-479",
+  "proposals": [
+    {
+      "page": 479,
+      "pradhan": "ye dharmahetuprabhavā hetuṃ",
+      "proposed": "ye dharmā hetuprabhavā hetuṃ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.17b line 6 (left): ये धर्म्मा हेतुप्रभवा, with long ā after dharmma (OCR 'dharmāhetu').",
+        "tib": "not covered (the Tibetan ends with its own colophon).",
+        "xuanzang": "not covered",
+        "paramartha": "not covered",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none relevant",
+        "other": "This is the standard pratītyasamutpāda verse: ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hy avadat. 'dharmahetuprabhavāḥ' leaves ye without a noun."
+      },
+      "ms_ref": [{"side": "9.17b", "line": 6}],
+      "witnesses": {"MS": "ye dharmmā hetuprabhavā"},
+      "rationale": "The MS has dharmā as a separate word, which is the fixed form of the ye dharmā formula. Pradhan's compound dharmahetuprabhavā leaves the relative ye without a noun. It is a misprint or a slip of the transcription."
+    },
+    {
+      "page": 479,
+      "pradhan": "devadharmo'yaṃ",
+      "proposed": "deyadharmo'yaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.17b line 6 (right end): देय, deya, followed on line 7 by र्म्मोयं (OCR 'daitya…dharmoyam').",
+        "tib": "not covered",
+        "xuanzang": "not covered",
+        "paramartha": "not covered",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'deyadharmo 'yaṃ … yad atra puṇyam …' is the standard donor formula of Buddhist manuscript colophons. 'devadharma' gives no sense here."
+      },
+      "ms_ref": [{"side": "9.17b", "line": 6}, {"side": "9.17b", "line": 7}],
+      "witnesses": {"MS": "deya|dharmmo 'yaṃ"},
+      "rationale": "The scribal colophon uses the fixed donor formula deyadharmo 'yaṃ ('this is the pious gift of …'), and the MS reads deya. Pradhan's devadharmo is a misreading or misprint. This is the scribe's colophon, not the Bhāṣya."
+    }
+  ],
+  "transcription_suspects": [],
+  "notes": "The only page is the colophon: the Bhāṣya ends on 478, and everything after 'pudgalakośam abhidharmakośabhāṣyaṃ samāptam iti' is the scribe's colophon on MS 9.17b lines 5–7, which is legible. Pradhan fn. 2 (Ms. -yāṇaḥ after pravaramahā-): the MS has महायाणः, probably a corruption of mahāyānayāyinaḥ. I left this unemended because the colophon is not part of the Bhāṣya. 'yadatra puṇyamityādi' is confirmed by the image (यदत्रपुण्यमित्यादि). No Tibetan or Chinese parallels apart from the Tibetan translators' colophon."
+}

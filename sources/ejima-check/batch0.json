@@ -1,0 +1,289 @@
+[
+ {
+  "id": "h001-0001",
+  "page": 1,
+  "pradhan": "",
+  "reading": "ācāryavasubandhuviracitam\nabhidharmakośabhāṣyam",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 1)",
+  "quote": "",
+  "others": [],
+  "n": 0
+ },
+ {
+  "id": "p001-003-03",
+  "page": 2,
+  "pradhan": "sa cāśrayo'syetyabhidharmakośam//2//",
+  "reading": "sa vāśrayo'syetyabhidharmakośam//2//",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 26, n. 12",
+  "quote": "Ms:cā-, G:vā-.",
+  "others": [],
+  "n": 1
+ },
+ {
+  "id": "h004-0007",
+  "page": 4,
+  "pradhan": "satyā",
+  "reading": "samarthā",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 29, n. 8",
+  "quote": "Ms: satyā. YM(17.32): samarthā(ḥ). Another possible reading is “śakyā(ḥ)”.",
+  "others": [],
+  "n": 2
+ },
+ {
+  "id": "p004-006-02",
+  "page": 4,
+  "pradhan": "yāni rūpāṇi śabdagandharasaspraṣṭavyāni cātyayante",
+  "reading": "yāni rūpāntarāṇi śabdagandharasaspraṣṭavyāni cātyayante",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 29, n. 5",
+  "quote": "Ms: rūpāṇi. T: gzugs gshan pa rnams; Z(162b27): 余色; X(1c28): 余色. YM(17.27): rūpāntarāṇi; SM(38b5): gzugs las(sic) gshan rnams. PV(24b7) as well seems to read “rūpāntarāṇi”.",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 3
+ },
+ {
+  "id": "h004-0009",
+  "page": 4,
+  "pradhan": "nahi te satyāatītaṃ",
+  "reading": "samarthā",
+  "in_text": false,
+  "src": "prior_alt",
+  "ref": "text (Pradhan p. 4)",
+  "quote": "",
+  "others": [],
+  "n": 4
+ },
+ {
+  "id": "h004-0011",
+  "page": 4,
+  "pradhan": "santi te yeṣām",
+  "reading": "santi yeṣām",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 4)",
+  "quote": "",
+  "others": [],
+  "n": 5
+ },
+ {
+  "id": "h004-0012",
+  "page": 4,
+  "pradhan": "kṛtāḥ",
+  "reading": "kṛtā iti saṃskṛtāḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 30",
+  "quote": "Ejima's text: sametya saṃbhūya pratyayaiḥ kṛtā iti saṃskṛtāḥ/",
+  "others": [],
+  "n": 6
+ },
+ {
+  "id": "h005-0013",
+  "page": 5,
+  "pradhan": "avirodho dugdhendhanavat",
+  "reading": "avirodho dugdhavat",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 30, n. 4",
+  "quote": "(4)Ms:dugdhendhanavat·. TP(30b4):ḥo ma bshin no(=dugdhavat); TD(29a3):ḥo ma daṅ śiṅ(sic, not “śiṅ bu”) bshin no; Z(162c11):譬如独陀(=dugdhavat); X(2a12-13):如乳如薪(=dugdheddhavat, dugdhadagdhavat. Or, dugdhendhanavat?). YM(20. 17):dugdhavat; SM(41b1-2) and PV(26b3):ḥo ma bshin no(=dugdhavat).",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 7
+ },
+ {
+  "id": "h005-0014",
+  "page": 5,
+  "pradhan": "saṃgṛhītāni",
+  "reading": "saṃgṛhītānīti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 5)",
+  "quote": "",
+  "others": [],
+  "n": 8
+ },
+ {
+  "id": "h005-0015",
+  "page": 5,
+  "pradhan": "vaibhāṣikāḥ",
+  "reading": "vaibhāṣikā iti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 30, n. 11",
+  "quote": "(11)Ms:vibhāṣikāḥ/ ity=ete.",
+  "others": [],
+  "n": 9
+ },
+ {
+  "id": "h005-0016",
+  "page": 5,
+  "pradhan": "ityete",
+  "reading": "ete",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 30, n. 11",
+  "quote": "(11)Ms:vibhāṣikāḥ/ ity=ete.",
+  "others": [],
+  "n": 10
+ },
+ {
+  "id": "p004-006-05",
+  "page": 5,
+  "pradhan": "lakṣyata iti lokaḥ",
+  "reading": "lujyata iti lokaḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 5)",
+  "quote": "",
+  "others": [
+   "Sakurabe 1969",
+   "Hirakawa 1973"
+  ],
+  "n": 11
+ },
+ {
+  "id": "p004-006-05",
+  "page": 5,
+  "pradhan": "lakṣyata iti lokaḥ",
+  "reading": "lūjyata",
+  "in_text": false,
+  "src": "prior_alt",
+  "ref": "p. 31, n. 4",
+  "quote": "Ms:lakṣyata iti.",
+  "others": [],
+  "n": 12
+ },
+ {
+  "id": "h005-0022",
+  "page": 5,
+  "pradhan": "bhavaḥ",
+  "reading": "bhava iti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 31, n. 5",
+  "quote": "Ms:bhavaḥ/ ity=.",
+  "others": [],
+  "n": 13
+ },
+ {
+  "id": "h006-0023",
+  "page": 6,
+  "pradhan": "",
+  "reading": "athavā",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 6)",
+  "quote": "",
+  "others": [],
+  "n": 14
+ },
+ {
+  "id": "p004-006-07",
+  "page": 6,
+  "pradhan": "evaṃ kṛtvā prakaraṇagrantho'pyanuvṛtto bhavati",
+  "reading": "evaṃ ca kṛtvā prakaraṇagrantho 'py anuvṛtto bhavati",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 32, n. 2",
+  "quote": "Ms: sic, PR: evaṃ.",
+  "others": [],
+  "n": 15
+ },
+ {
+  "id": "h006-0027",
+  "page": 6,
+  "pradhan": "visātāntam",
+  "reading": "viśātāntam",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 32",
+  "quote": "Ejima's text: saṃsthānam aṣṭavidham dīrghādi viśātāntam /",
+  "others": [],
+  "n": 16
+ },
+ {
+  "id": "h006-0029",
+  "page": 6,
+  "pradhan": "visātaṃ",
+  "reading": "viśātaṃ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 32",
+  "quote": "Ejima's text: unnataṃ avanataṃ sātaṃ viśātaṃ",
+  "others": [],
+  "n": 17
+ },
+ {
+  "id": "h006-0030",
+  "page": 6,
+  "pradhan": "cchāyā ātapa",
+  "reading": "chāyātapa",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 6)",
+  "quote": "",
+  "others": [],
+  "n": 18
+ },
+ {
+  "id": "p007-009-01",
+  "page": 7,
+  "pradhan": "jighatsā bhojanābhilāṣakṛt / kāraṇe kāryopacārāt",
+  "reading": "jighatsā bhojanābhilāṣakṛt / pipāsā pānābhilāṣakṛt / kāraṇe kāryopacārāt",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 7)",
+  "quote": "",
+  "others": [
+   "Sakurabe 1969"
+  ],
+  "n": 19
+ },
+ {
+  "id": "h007-0033",
+  "page": 7,
+  "pradhan": "ślakṣṇatvādinā",
+  "reading": "ślakṣṇatvādineti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 34, n. 15",
+  "quote": "(15) Ms:... ślakṣṇatvādinā, \"iti\" added. Cf. MV『婆沙』127(do., 665a28-29): 有余師言, “極多縁五, 謂四大種滑等随一”. ; 13(do., 65a7-10).",
+  "others": [],
+  "n": 20
+ },
+ {
+  "id": "h007-0034",
+  "page": 7,
+  "pradhan": "dravyasvalakṣaṇamityadoṣaḥ",
+  "reading": "dravyasvalakṣaṇaṃ pratītyadoṣaḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 35, n. 3",
+  "quote": "Ms: na dravyasvalakṣaṇam=ity=. Cf. YM(28.13); Z(163c2): (...対入別相...)非対物別相.",
+  "others": [],
+  "n": 21
+ },
+ {
+  "id": "p007-009-03",
+  "page": 8,
+  "pradhan": "apiśabdenāvikṣiptasucittasyāpīti vijñāyate",
+  "reading": "apiśabdenāvikṣiptasacittakasyāpīti vijñāyate",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 35, n. 6",
+  "quote": "Ms: apiśabdenāvikṣipta-〈syā〉sucittasyāpi .... T: yaṅ śes bya baḥi sgras ni ma g’yeṅs pa sems daṅ sems daṅ bcas paḥi yaṅ yin no śes bya bar mṅon no/. Z(163c8-9): 顕非乱心及有心(sacittaka)故言“耶(api)”; X(3a19): “等(api)”言顕示不乱有心(sacittaka). YM(29.14-15): ...-sacittakasyāpīti vijñāyate.",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 22
+ }
+]

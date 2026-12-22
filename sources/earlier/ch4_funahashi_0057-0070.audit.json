@@ -1,0 +1,133 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 65,
+   "printed_page": "49",
+   "note": "2",
+   "quote": "チベット訳『倶舎論』でも、梵文『称友疏』でも、このようになっているが、梵文『倶舎論』だけは「動いているときにも」の次に「眠っているときにも」が入っている。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 196,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "carato vā svapato vā tiṣṭhato vā jāgrato vā",
+   "new": "carato vā tiṣṭhato vā svapato vā jāgrato vā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (2) stands in the AKBh translation on PDF p.56 (printed 40), whose order (moving, standing, sleeping, waking) follows Tib AKBh and the Sanskrit Vyākhyā; the note says only the Sanskrit AKBh puts 'sleeping' after 'moving'. Adopted in the translation, hence 'emends' (no explicit correction wording).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "49",
+   "note": "3",
+   "quote": "荻原本『称友疏』は梵文を訂正しており、シャーストリ本はそれによっているが、訂正しない方がよい。 [cf. n. 17 (p.50): 註(3)を見よ。即ち -vijñāpteḥ を -vijñaptiḥ とし、-patha upayujyate を -patho yujyate とする。]",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 196,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "nahyājñāpanavijñaptiḥ maulaḥ karmapatho yujyate",
+   "new": "nahyājñāpanavijñapteḥ maulaḥ karmapatha upayujyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Wogihara",
+    "Shastri"
+   ],
+   "stance": "doubts",
+   "comment": "Marker (3) stands in the AKBh translation (p.56) at the ājñāpanavijñapti sentence, but the note concerns Wogihara's edition of the Vyākhyā, which corrected the lemma -vijñapteḥ ... -patha upayujyate to -vijñaptiḥ ... -patho yujyate (= Pradhan's AKBh text); Funahashi says it is better not to correct. Pradhan's footnotes 8 and 10 record Y. ...vijñapteḥ and Y. upayujyate. Whether Funahashi implies the AKBh should also read -vijñapteḥ/upayujyate is unclear; 'new' gives the Vyākhyā reading. Note (17) (p.50, on the Vyākhyā passage on PDF p.63) confirms that the dispute concerns Wogihara's emendation of the Vyākhyā's lemma; Funahashi keeps the Vyākhyā MS reading. Pradhan's AKBh (and our transcription) reads -vijñaptiḥ ... yujyate.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "49",
+   "note": "4",
+   "quote": "梵文 svabhāva-vi- を、平川索引のように、『称友疏』に引用するところによって、svabhāvāvi- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 196,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "svabhāvaviśeṣāditi",
+   "new": "svabhāvāviśeṣāditi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation (p.56): 其の自性に区別がないからである.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "49",
+   "note": "5",
+   "quote": "梵文は naśyeta であるが、平川索引はこれを na paśyeta と訂正している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 196,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "avijñaptirūpaṃ naśyeta",
+   "new": "avijñaptirūpaṃ na paśyeta",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation (p.57) follows the correction: 無表色を無視するならば.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "49",
+   "note": "7",
+   "quote": "梵文 vā bha- をチベット訳によって vābha- と訂正する。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 197,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "na vā bhavantī",
+   "new": "na vābhavantī",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "i.e. na vā abhavantī setur bhavitum arhati; translation (p.57): 現に存在しないもの〔である遠離〕が堤塘であるということは相応わしくない.",
+   "audit": "kept"
+  }
+ ],
+ "audit_notes": "Second reader: notes (1)-(18) on PDF pp.65-66 checked on images. (1),(6),(12),(13),(14) interpretation/references; (8)-(11),(15),(16),(17),(18) concern Yaśomitra's Vyākhyā translation (PDF pp.57-64: (18) pūrvavat -> pūrvam is a Vyākhyā correction, marker on p.63 in the 称友疏 section), not recorded. Markers in the Sautrāntika section (PDF pp.67-70, notes (1)-(17) of 第三項) have their notes after p.70 and belong to the next chunk."
+}

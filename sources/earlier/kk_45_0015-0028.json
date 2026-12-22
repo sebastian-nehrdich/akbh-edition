@@ -1,0 +1,306 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  15,
+  28
+ ],
+ "pages_read": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "notes_seen": 47,
+ "items": [
+  {
+   "jp_page": 16,
+   "printed_page": "22",
+   "note": "text",
+   "quote": "[Skt] na kasyacid ahetoḥ syād dhetuḥ syāc ca vināśakaḥ / (業品第3頌, no apparatus note)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 193,
+   "pradhan_line": 16,
+   "cited_ref": "業品第3頌 a",
+   "old": "na kasyaciddhetoḥ syāt",
+   "new": "na kasyacid ahetoḥ syād",
+   "already": false,
+   "evidence": [
+    "metre",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Silent difference: the book's kārikā text reads 'kasyacid ahetoḥ' with no note. Pradhan prints न कस्यचिद्धेतोः स्यात् (7 syllables, hypometric; his fn.4: MS ...दिद्धेतोः). The book's reading restores the 8-syllable pāda."
+  },
+  {
+   "jp_page": 18,
+   "printed_page": "26",
+   "note": "1",
+   "quote": "[Skt] naiṣyandikī¹ ca sattvākhyā niṣyandopāttabhūtajā / ... 1. A naiḥṣyandikī",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 200,
+   "pradhan_line": 4,
+   "cited_ref": "業品第6頌 a; A (Pradhan) naiḥṣyandikī",
+   "old": "naiḥṣyandikī ca sattvākhyā",
+   "new": "naiṣyandikī ca sattvākhyā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.2: G. नैष्यन्दिकी. Pradhan's Devanagari print appears as नैःष्यन्दिनी in the OCR; our transcription has naiḥṣyandikī."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "28",
+   "note": "1",
+   "quote": "[Skt] kāme 'pi nivṛtā nāsti samutthānam asad yataḥ / paramārthaśubho mokṣaḥ svato mūlahryapatrapā¹ // 1. A mūlahryapatrapāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 202,
+   "pradhan_line": 9,
+   "cited_ref": "業品第8頌 d; A mūlahryapatrapāḥ",
+   "old": "svato mūlahya patrapāḥ",
+   "new": "svato mūlahryapatrapā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book drops the final visarga (A: mūlahryapatrapāḥ). Pradhan fn.2: G. ...त्रपा. Our transcription additionally reads 'mūlahya patrapāḥ' (missing r, wrong space), a transcription error against Pradhan's print as cited by the book."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "32",
+   "note": "1",
+   "quote": "[Skt] pravartake śubhādau hi syāt tridhāpy anuvartakam / tulyaṃ muneḥ śubhaṃ vārthaṃ¹ nobhayaṃ tu vipākajam // 1. A yāvat",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 204,
+   "pradhan_line": 17,
+   "cited_ref": "業品第12頌 c; A yāvat",
+   "old": "śubhaṃ yāvat",
+   "new": "śubhaṃ vārthaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints 'śubhaṃ yāvat' (with his fn.3: G. vā'rthaṃ). The book adopts Gokhale's 'vārthaṃ' (= vā arthaṃ)."
+  },
+  {
+   "jp_page": 23,
+   "printed_page": "36",
+   "note": "1",
+   "quote": "[Skt] śīlaṃ sucaritaṃ karma saṃvaraś cocyate punaḥ / ādye vijñaptyavijñaptī prātimokṣaḥ kriyāpathaḥ¹ // 1. A prātimokṣakriyā°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 207,
+   "pradhan_line": 16,
+   "cited_ref": "業品第16頌 d; A prātimokṣakriyā°",
+   "old": "prātimokṣakriyāpathaḥ",
+   "new": "prātimokṣaḥ kriyāpathaḥ",
+   "already": false,
+   "evidence": [
+    "other: book's collation of B/C/E against A",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book separates prātimokṣaḥ (nom.) from kriyāpathaḥ; the bhāṣya treats 'prātimokṣa' and 'karmapatha' as two names. Pradhan has the compound prātimokṣakriyāpathaḥ."
+  },
+  {
+   "jp_page": 23,
+   "printed_page": "37",
+   "note": "1",
+   "quote": "[Skt] prātimokṣānvitā cāṣṭau¹ dhyānajena tadanvitāḥ / 1. A aṣṭau",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 207,
+   "pradhan_line": 22,
+   "cited_ref": "業品第17頌 a; A aṣṭau",
+   "old": "prātimokṣānvitā aṣṭau",
+   "new": "prātimokṣānvitā cāṣṭau",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note",
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.5: G. चाष्टौ. Without ca the pāda has 7 syllables."
+  },
+  {
+   "jp_page": 23,
+   "printed_page": "37",
+   "note": "text",
+   "quote": "[Skt] prātimokṣānvitā cāṣṭau dhyānajena tadanvitāḥ / (no apparatus note on tadanvitāḥ)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 208,
+   "pradhan_line": 3,
+   "cited_ref": "業品第17頌 b",
+   "old": "dhyānajena tadanvitaḥ",
+   "new": "dhyānajena tadanvitāḥ",
+   "already": false,
+   "evidence": [
+    "other: book's kārikā text, silent"
+   ],
+   "stance": "suggests",
+   "comment": "Silent difference: book prints plural tadanvitāḥ, Pradhan singular तदन्वितः. No note in the book."
+  },
+  {
+   "jp_page": 24,
+   "printed_page": "39",
+   "note": "1",
+   "quote": "[Skt] prātimokṣasthito nityam ātyāgāt¹ vartamānayā / 1. A atyāgād",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 209,
+   "pradhan_line": 6,
+   "cited_ref": "業品第19頌 b; A atyāgād",
+   "old": "nityamatyāgā dvartamānayā",
+   "new": "nityam ātyāgād vartamānayā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints नित्यमत्यागा द्वर्तमानया (fn.2: G. ...मात्यागा; the MS has both atyāgāt and ātyāgāt). Book adopts ātyāgāt (printed 'ātyāgāt vartamānayā'); also correct the word division of our transcription."
+  },
+  {
+   "jp_page": 25,
+   "printed_page": "41",
+   "note": "1",
+   "quote": "[Skt] samāhitāryamārgasthau tau yuktau vartamānayā / madhyasthasyāsti ced ādau madhyayor dvandvikālayā¹ // 1. A madhyayā ūrdhvaṃ dvikālayā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 210,
+   "pradhan_line": 9,
+   "cited_ref": "業品第21頌 d; A madhyayā ūrdhvaṃ dvikālayā",
+   "old": "ūrdhvaṃ dvikālayā",
+   "new": "dvandvikālayā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book's pāda d reads 'ādau madhyayor dvandvikālayā' against Pradhan 'ādau madhyayā [line 5, 'cedādau madhyayā'] ... ūrdhvaṃ dvikālayā' (line 9). So also madhyayā -> madhyayor at line 5. Pradhan fn.3: G. मध्ययोर्द्वन्द्विकालया."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "43",
+   "note": "1",
+   "quote": "[Skt] vijñaptyā tu yutāḥ¹ sarve kurvantām avyayānvitāḥ² / 1. A punaḥ 2. A kurvanto madhyayā°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 210,
+   "pradhan_line": 19,
+   "cited_ref": "業品第23頌 a; A punaḥ",
+   "old": "vijñaptyā tu punaḥ sarve",
+   "new": "vijñaptyā tu yutāḥ sarve",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.8: G. युताः."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "43",
+   "note": "2",
+   "quote": "[Skt] vijñaptyā tu yutāḥ¹ sarve kurvantām avyayānvitāḥ² / 2. A kurvanto madhyayā°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 210,
+   "pradhan_line": 19,
+   "cited_ref": "業品第23頌 b; A kurvanto madhyayā°",
+   "old": "kurvanto madhyayānvitāḥ",
+   "new": "kurvantām avyayānvitāḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.9: G. कुर्वन्तामध्ययान्विताः. The book prints 'kurvantām avyayānvitāḥ' (sic, as in the image)."
+  },
+  {
+   "jp_page": 28,
+   "printed_page": "46",
+   "note": "1",
+   "quote": "[Skt] dhyānajo dhyānabhūmyaiva labhyate 'nāsravas tayā / āryayā prātimokṣākhyaḥ paravijñāpanādibhiḥ¹ // 1. A paravijña°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 212,
+   "pradhan_line": 1,
+   "cited_ref": "業品第26頌 d; A paravijña°",
+   "old": "paravijñapanādibhiḥ",
+   "new": "paravijñāpanādibhiḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn.1: MS drops प; G. ..ज्ञापना.."
+  },
+  {
+   "jp_page": 28,
+   "printed_page": "47",
+   "note": "1",
+   "quote": "[Skt] yāvajjīvaṃ samādānam ahorātraṃ ca saṃvṛteḥ / nāsaṃvaro 'sty ahorātraṃ na kilaivaṃ sa¹ gṛhyate² // 1. A om. 2. A pragṛhyate",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 213,
+   "pradhan_line": 1,
+   "cited_ref": "業品第27頌 d; A om. (sa)",
+   "old": "na kilaivaṃ pragṛhyate",
+   "new": "na kilaivaṃ sa gṛhyate",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Note 1: Pradhan omits sa. Same stretch as note 2 (pragṛhyate -> gṛhyate). Pradhan fn.1: G. स गृह्यते."
+  },
+  {
+   "jp_page": 28,
+   "printed_page": "47",
+   "note": "2",
+   "quote": "[Skt] ... na kilaivaṃ sa¹ gṛhyate² // 2. A pragṛhyate",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 213,
+   "pradhan_line": 1,
+   "cited_ref": "業品第27頌 d; A pragṛhyate",
+   "old": "na kilaivaṃ pragṛhyate",
+   "new": "na kilaivaṃ sa gṛhyate",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B), recorded in Pradhan's own footnote",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Note 2: pragṛhyate -> gṛhyate (together with note 1, insertion of sa). Pradhan fn.1: G. स गृह्यते."
+  }
+ ]
+}

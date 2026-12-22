@@ -1,0 +1,205 @@
+{
+  "chunk": "p121-123",
+  "proposals": [
+    {
+      "page": 121,
+      "pradhan": "bāhyameva cetanaṃ śukraśoṇitaṃ",
+      "proposed": "bāhyam evācetanaṃ śukraśoṇitaṃ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.11a line 3 (row 3, left half): clearly bāhyamevācetanaṃ śukraśoṇitaṃ (OCR also vā hya me vā ce ta naṃ).",
+        "tib": "phyi'i khu chu dang khrag la sogs pa sems pa med pa (D4090 117a), sems med pa (D4091): 'without mind' = acetana.",
+        "xuanzang": "以外非情精血等緣為勝依性: 非情 = acetana.",
+        "paramartha": "有外色無意，赤白為勝因: 無意 = acetana.",
+        "yasomitra": "y13961-13963: bāhyaṃ śuklaśoṇitaṃ pradhānakāraṇam iti cet. na. acetanatvāt. Yaśomitra's refutation turns on its being insentient.",
+        "pradhan_fn": "none",
+        "other": "The argument is that external, insentient semen and blood cannot be the principal cause of a being's upapattibhava. A 'sentient' (cetana) semen makes no sense."
+      },
+      "ms_ref": [{"side": "3.11a", "line": 3}],
+      "witnesses": {"MS": "bāhyamevācetanaṃ", "Tib": "sems pa med pa", "T1558": "外非情精血", "T1559": "外色無意", "Yaś": "acetanatvāt (y13963)"},
+      "rationale": "Pradhan divides bāhyam eva cetanaṃ, which says the opposite of the argument. The MS writes bāhyamevācetanaṃ. Yaśomitra's acetanatvāt and all three translations ('without mind') show that the word is acetanam."
+    },
+    {
+      "page": 121,
+      "pradhan": "yatra cāndhakāṇa eva prādurbhāva",
+      "proposed": "yatra cākāśa eva prādurbhāva",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.11a line 3 (right part): ya tra cā, then a sign like an avagraha, then kā and an akṣara that could be read ṇa or śa, then e va. So probably cā'kāśa eva (avagraha marking the ā+ā sandhi). Nothing that could be read ndha. Pradhan seems to have taken the avagraha-like sign for ndha and the final akṣara for ṇa.",
+        "tib": "gang du rdzus te skye ba rnams nam mkha' kho na la 'byung ba (D4090 117a): 'where apparitional beings arise in the sky alone' = ākāśa eva.",
+        "xuanzang": "由化生者空中欻生: 空中 = in space.",
+        "paramartha": "若化生眾生，於空中受生: 空中.",
+        "yasomitra": "y13964 upapādukānāṃ ca tadabhāvāt (paraphrase only, does not quote the word).",
+        "pradhan_fn": "none",
+        "other": "cāndhakāṇa is not a Sanskrit word. The point is that apparitional beings arise in empty space with no external material cause, so nothing can be posited as the principal cause."
+      },
+      "ms_ref": [{"side": "3.11a", "line": 3}],
+      "witnesses": {"MS": "cā'kā[śa/ṇa] eva", "Tib": "nam mkha' kho na la", "T1558": "空中欻生", "T1559": "於空中受生"},
+      "rationale": "Pradhan's cāndhakāṇa is a non-word. All three translations have 'in the sky/space only', and the MS fits cā'kāśa eva (ca ākāśa eva). This also gives the needed sense: in empty space there is no semen or blood that could serve as the second cause."
+    },
+    {
+      "page": 121,
+      "pradhan": "jānanta bhavanto",
+      "proposed": "jānanti bhavanto",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.11a line 11 (row 8): kathaṃ nīyate / jānanti bhavānto (i-mātrā clearly on nti). The OCR agrees (jā na nti). Pradhan fn 6 records bhavānto.",
+        "tib": "khyod kyi dri za nye bar gnas pa gang yin pa ... shes sam: 'do you know ...?', a finite verb.",
+        "xuanzang": "汝今知不？",
+        "paramartha": "汝等能知不？",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 6: MS. bhavānto (Pradhan read the MS at this point but gives no variant for jānanta).",
+        "other": "The question needs a finite verb: 3rd plural jānanti with honorific bhavantaḥ ('do you, sirs, know ...'). jānanta is not a correct form: the participle would be jānanto by sandhi, and an imperative would be jānantu."
+      },
+      "ms_ref": [{"side": "3.11a", "line": 11}],
+      "witnesses": {"MS": "jānanti bhavānto", "Tib": "... shes sam", "T1558": "汝今知不", "T1559": "汝等能知不"},
+      "rationale": "jānanta bhavanto is not grammatical. The MS has jānanti, a 3rd plural with honorific bhavantaḥ, which matches the question form in the Tibetan and both Chinese versions. This may be a slip in Pradhan or in our transcription. Either way, the text should read jānanti."
+    },
+    {
+      "page": 122,
+      "pradhan": "nirvāyādevaṃ tṛtīyaḥ",
+      "proposed": "nirvāyād evaṃ tṛtīya iti",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.11b line 7 (row 7): ...nirvāyādevaṃ tṛtīya iti na caivam antarā... The akṣara after tṛtīya is the initial i, followed by ti. The OCR agrees (tṛ tī ya i ti / na cai va).",
+        "tib": "... de lta bu ni gsum pa'o zhes gsungs la/ (D4090 117b), gsum pa'o zhes gsungs pas (D4091): zhes gsungs closes the quotation.",
+        "xuanzang": "三善士亦爾。 (no marker)",
+        "paramartha": "第三人亦爾。 (no marker)",
+        "yasomitra": "not commented at this point",
+        "pradhan_fn": "none",
+        "other": "The three similes come from the Satpuruṣagati-sūtra, quoted from 'sapta satpuruṣagatayaḥ'. The next sentence (na caivam antarā nāma devāḥ ...) is Vasubandhu's own conclusion."
+      },
+      "ms_ref": [{"side": "3.11b", "line": 7}],
+      "witnesses": {"MS": "tṛtīya iti", "Tib": "gsum pa'o zhes gsungs la", "T1558": "三善士亦爾", "T1559": "第三人亦爾"},
+      "rationale": "The MS has iti after tṛtīya, and the Tibetan zhes gsungs confirms it: it closes the sūtra quotation of the three similes before Vasubandhu's conclusion. Pradhan drops the iti, so the quotation has no end marker."
+    },
+    {
+      "page": 122,
+      "pradhan": "ityetasyāyurdānagāthāyām",
+      "proposed": "ity etasyām uddānagāthāyām",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.12a line 10 (start of row 6 right): syā mu ddā na gā thā yāṃ. The second akṣara looks like mu, not yu, and the third is ddā with a conjunct, not rdā. The OCR misreads it as yu ryā. Read as etasyām uddānagāthāyām.",
+        "tib": "zhes gsungs pa'i sdom gyi tshigs su bcad pa 'di las kyang mi 'byung ngo: sdom gyi tshigs su bcad pa = uddānagāthā.",
+        "xuanzang": "如嗢拕南伽他中說: 嗢拕南 is a transcription of uddāna.",
+        "paramartha": "not rendered at this point (the alignment skips it).",
+        "yasomitra": "y14111-14129 explains the verse as a summary (vargo bhavati samudito = baddha) of the sūtra series, which is what an uddāna is.",
+        "pradhan_fn": "none",
+        "other": "āyurdāna ('gift of life') makes no sense here. The verse dhyānaiś catasro daśikāḥ ... is a mnemonic summary verse (uddāna) of the sūtra groups."
+      },
+      "ms_ref": [{"side": "3.12a", "line": 10}],
+      "witnesses": {"MS": "etasyām uddānagāthāyāṃ", "Tib": "sdom gyi tshigs su bcad pa", "T1558": "嗢拕南伽他"},
+      "rationale": "āyurdānagāthā is a misreading of etasyām uddānagāthāyām (mu read as yu, ddā as rdā). Xuanzang transcribes uddāna and the Tibetan translates it as sdom. The verse is plainly an uddāna summarising the sūtra groups."
+    },
+    {
+      "page": 123,
+      "pradhan": "svaśarīreṇāvīcau",
+      "proposed": "svaśarīreṇaivāvīcau",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.12a line 12 (row 8, right end): dūṣī māraḥ svaśarīreṇaivāvīcau mahānarake. ṇai is written with the double prefixed e-stroke. The OCR agrees.",
+        "tib": "rang gi lus kho nas mnar med pa'i dmyal ba chen por lhung ngo: kho nas = eva.",
+        "xuanzang": "現身顛墜無間地獄 (現身, 'in his present body', does not show eva explicitly).",
+        "paramartha": "由現身入大阿毘指獄 (likewise).",
+        "yasomitra": "y14239: tatkṣaṇa eva ca svaśarīreṇaivāvīcau mahānarake prapatita iti. y14240: svaśarīreṇaiveti vacanān nāsty antarābhava ity abhiprāyaḥ.",
+        "pradhan_fn": "none",
+        "other": "The opponent's objection rests on the word eva ('with his own body itself'). Yaśomitra quotes it as the point of the objection."
+      },
+      "ms_ref": [{"side": "3.12a", "line": 12}],
+      "witnesses": {"MS": "svaśarīreṇaivāvīcau", "Tib": "rang gi lus kho nas", "T1558": "現身", "T1559": "由現身", "Yaś": "svaśarīreṇaivāvīcau ... svaśarīreṇaiveti vacanāt"},
+      "rationale": "The MS, the Tibetan kho nas and Yaśomitra's quotation and pratīka all have eva. The objection against the antarābhava depends on that word ('with his very body'), so Pradhan's text has lost it."
+    },
+    {
+      "page": 123,
+      "pradhan": "na ca brūma upapanno",
+      "proposed": "na tu brūma upapanno",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.12b line 10 (row 7, right end): ...tvāt / na tu brūma upapanno. The akṣara after na is t with a u-hook, not ca. The OCR also gives tu.",
+        "tib": "... skye ba yin gyi skyes pa yin no zhes ni mi smra'o: the adversative gyi ('but we do not say he has been born').",
+        "xuanzang": "經言無間生那落迦，不言爾時即是生有 (contrastive).",
+        "paramartha": "是故不說為生有.",
+        "yasomitra": "y14262: na tu brūma upapanno bhavatīti (pratīka), y14263: na tūpapadyata ity etat padam upapannārtham iti brūmaḥ.",
+        "pradhan_fn": "none",
+        "other": "The sentence contrasts with the preceding one: he 'is being born' (upapadyamāna) through the antarābhava, but we do not say he has been born."
+      },
+      "ms_ref": [{"side": "3.12b", "line": 10}],
+      "witnesses": {"MS": "na tu brūma", "Tib": "... yin gyi ... zhes ni mi smra'o", "T1558": "不言", "Yaś": "na tu brūma upapanno bhavatīti"},
+      "rationale": "The MS and Yaśomitra's pratīka (repeated in his gloss) read na tu. The adversative is what the argument needs: the being is upapadyamāna, but not upapanna. Pradhan's na ca joins the sentence to the preceding one instead of contrasting with it."
+    },
+    {
+      "page": 123,
+      "pradhan": "upanītatayā jarāturaḥ",
+      "proposed": "upanītavayā jarāturaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.12b line 11 (row 8): upanīta?yā jarāturaḥ. The akṣara after nīta differs in shape from the preceding ta and is not clearly ta. It could be va, but I cannot read it with certainty. The OCR gives ta ta yā.",
+        "tib": "bram ze na tshod khyer zin: 'your age has been carried off' = upanīta-vayāḥ.",
+        "xuanzang": "再生汝今過盛位 (位 = stage of life, vayas).",
+        "paramartha": "已度四位至衰耄 (位 = vayas).",
+        "yasomitra": "y14265-14268: upanītavayā iti vistaraḥ. mṛtyusamīpam upanītaṃ vayo yena so 'yam upanītavayāḥ.",
+        "pradhan_fn": "fn 5: Y. उपनीतवया.",
+        "other": "This is the verse known in Pali as Dhp 237: upanītavayo ca dānisi, sampayātosi yamassa santike ... The bahuvrīhi upanītavayāḥ agrees with dvija. Pradhan's instrumental upanītatayā ('through being brought') has no construction."
+      },
+      "ms_ref": [{"side": "3.12b", "line": 11}],
+      "witnesses": {"MS": "upanīta?yā (ta or va, unclear)", "Tib": "na tshod khyer zin", "T1558": "過盛位", "T1559": "已度四位", "Yaś": "upanītavayā ... upanītaṃ vayo yena"},
+      "rationale": "Yaśomitra quotes upanītavayā and analyses the compound. The Tibetan and both Chinese versions render vayas. The Pali parallel confirms it. Pradhan's upanītatayā confuses va and ta and gives no construction."
+    },
+    {
+      "page": 123,
+      "pradhan": "mamāntikaṃ dvija",
+      "proposed": "yamāntikaṃ dvija",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.12b line 11 (row 8): saṃprāpto hi, then an akṣara whose open shape looks like ya rather than the closed ma, then mā nti kaṃ dvija. So probably yamāntikaṃ. The OCR reads ma nā sti kaṃ.",
+        "tib": "gshin rje'i drung du phyin: 'has gone into the presence of Yama'.",
+        "xuanzang": "至衰將近琰魔王: 琰魔 = Yama.",
+        "paramartha": "二生汝今近閻魔: 閻魔 = Yama.",
+        "yasomitra": "not commented (y14267 mṛtyusamīpam paraphrases the sense 'near death').",
+        "pradhan_fn": "none",
+        "other": "The Pali parallel Dhp 237 has sampayātosi yamassa santike. With mama the brahmin would be approaching the speaker, which makes no sense."
+      },
+      "ms_ref": [{"side": "3.12b", "line": 11}],
+      "witnesses": {"MS": "yamāntikaṃ (first akṣara probably ya)", "Tib": "gshin rje'i drung du", "T1558": "近琰魔王", "T1559": "近閻魔"},
+      "rationale": "All three translations and the Pali parallel have Yama. ma and ya are easily confused in this script, and the MS seems to have ya. Pradhan's mamāntikam ('near me') makes no sense in the verse."
+    },
+    {
+      "page": 123,
+      "pradhan": "upapattideśasaṃprāptiprati gamanādhiṣṭhānādi-ti",
+      "proposed": "upapattideśasaṃprāptiṃ prati gamanāviṣṭhānād iti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.12b line 12 (row 9, right end): ...upapattideśasaṃprāptiṃ prati gamanāviṣṭhānād (anusvāra dot over pti, then v (not dh) before ṣṭhā), continued on 3.13a line 2: ti / ayam atrābhiprāyo ...",
+        "tib": "skye ba'i yul du phyin par bya ba'i phyir dang 'gro ba la bgegs byed pa med pa'i phyir: '... because there is no hindrance to going', i.e. the going does not stop.",
+        "xuanzang": "或彼中有為至所生亦無暫停，行無礙故: 'does not stop even for a moment'.",
+        "paramartha": "為至生處行無礙故.",
+        "yasomitra": "y14282-14283: gamanaviṣṭhānād iti. gamanavirāmāt. (The pratīka has -viṣṭhāna, not -adhiṣṭhāna. In the sense the translations require it is gamana-aviṣṭhāna, 'non-stopping of the going'.)",
+        "pradhan_fn": "fn 6: Y. omits prati.",
+        "other": "The second explanation of the verse: even in the antarābhava he has no abode, because his going toward reaching the place of birth does not stop. adhiṣṭhāna ('basis, support') gives the opposite of the intended sense."
+      },
+      "ms_ref": [{"side": "3.12b", "line": 12}, {"side": "3.13a", "line": 2}],
+      "witnesses": {"MS": "saṃprāptiṃ prati gamanāviṣṭhānād iti", "Tib": "'gro ba la bgegs byed pa med pa'i phyir", "T1558": "亦無暫停，行無礙故", "T1559": "行無礙故", "Yaś": "gamanaviṣṭhānād iti"},
+      "rationale": "Pradhan's saṃprāptiprati is not a word, and gamanādhiṣṭhānāt ('because of the basis of going') does not explain why there is no abode. The MS has saṃprāptiṃ prati and gamanāviṣṭhānāt, with v not dh. Yaśomitra's pratīka also has -viṣṭhāna. The translations ('no stopping, no hindrance to going') confirm the sense 'because the going towards the birthplace does not stop'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 122, "base": "āyurupahatyatya", "probably": "āyurupahatya (MS āyurupahatya per OCR; Yaś y14092 vāyur upahatyeti)"},
+    {"page": 122, "base": "āyupramāṇāntare vā devasamīpāntare", "probably": "āyuḥpramāṇāntare (MS and Yaś y14063; Pradhan has āyuḥpramāṇāntare at s4528)"},
+    {"page": 123, "base": "antarābhāvānāmpyanyonyaṃ", "probably": "antarābhavānām apy anyonyaṃ"},
+    {"page": 122, "base": "kurmo' yacchāstā", "probably": "kurmo yac chāstā (stray mark)"},
+    {"page": 122, "base": "anye punarāhuḥ +", "probably": "anye punar āhuḥ (stray mark)"},
+    {"page": 122, "base": "parinirvāṇāt /;", "probably": "parinirvāṇāt / (stray mark)"},
+    {"page": 121, "base": "bimbāccādarśā-cceti", "probably": "bimbāc cādarśāc ceti"}
+  ],
+  "notes": "The MS sides 3.10b to 3.13a are clear and legible. OCR errors are frequent (ma/ya, ta/va, ca/tu), so every reading used above was checked on the image. Considered but not proposed: (1) p.121 'yathā maraṇasyopapattibhavaḥ'. The MS has maraṇasya. Yaś y13944 has maraṇabhavasya in a gloss, not a pratīka, and the Tibetan has 'chi ba'i srid pa, so maraṇabhavasya is possible but not necessary. (2) p.121 'asāmyaṃ dṛṣṭāntasya/ pratibimbasya ca// dvayodayāt'. The Tibetan (gzugs brnyan ni gnyis las 'byung phyir) and Xuanzang (又所現像由二生) attach pratibimbasya ca to dvayodayāt. But Yaś y13948 reads 'tasmād asāmyaṃ dṛṣṭāntasya pratibiṃbasya ceti' as one unit, and the MS also has its daṇḍa after ca, so Pradhan is left as he is. (3) p.123 'abhimukhatvāt'. The MS (3.12b l.10) seems to have an extra akṣara before -tyabhimukhatvāt, perhaps atyabhimukhatvāt or a damaged upapattyabhimukhatvāt. The Tibetan skye ba la mngon du phyogs pa'i phyir points to upapattyabhimukhatvāt, but the image is not clear enough to propose it. (4) p.123 maraṇāntaraṃ: Pradhan fn 4 says the MS has maraṇānantara, but the image (3.12b l.10) looks like maraṇāntaraṃ narake, as Pradhan prints. (5) p.122 sakalikā vs śakalikā (Y. and Pradhan himself later) is treated as a sibilant variant. The Tibetan alignment of D4091/D4095 (commentaries) is mixed into the D4090 lines and is sometimes off by a sentence."
+}

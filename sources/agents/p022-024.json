@@ -1,0 +1,64 @@
+{
+  "chunk": "p022-024",
+  "proposals": [
+    {
+      "page": 24,
+      "pradhan": "na cāpi cchindanti / maṇiprabhāvadandhatvāt //",
+      "proposed": "na cāpi cchindanti / maṇiprabhāvad acchatvāt //",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, side 1.19a line 7 (right end of row 5): 'na cāpi chindanti maṇiprabhāva' followed by two akṣaras plus 'tvāt' (a ya/da-like sign, then a conjunct that reads like ccha/cva; the OCR gives 'davatvāt'). There is clearly no 'ndha' conjunct. The MS is compatible with -vad acchatvāt and not with -vad andhatvāt. The same reason comes back on 1.19a line 9 (p. 25): 'nendriyāṇy acchatvān maṇiprabhāvat'.",
+        "tib": "nor bu'i 'od bzhin du dang ba'i phyir ro (D4090 44a-27): 'because they are clear (dang ba = accha), like the light of a jewel'.",
+        "xuanzang": "以淨妙故如珠寶光: 'because they are pure and subtle, like the light of a jewel'.",
+        "paramartha": "如寶光清淨故: 'because they are clear, like the light of a jewel'.",
+        "yasomitra": "y3562 'na cāpi chindanti maṇiprabhāvad acchatvāt'; y3563 'yathā maṇiprabhā na chinatti acchatvāt'; y3569 (on burning) 'maṇiprabhāvad acchatvāt'.",
+        "pradhan_fn": "p. 24 fn 14: 'Y. ... ddacchatvāt'.",
+        "other": "The point is that the transparent sense-matter (rūpaprasāda) cannot cut, just as a jewel's light cannot. 'Blindness' (andhatva) makes no sense as a property of the indriyas here. The parallel argument for burning and weighing on p. 25 uses acchatvāt."
+      },
+      "ms_ref": [{"side": "1.19a", "line": 7}],
+      "witnesses": {
+        "MS": "maṇiprabhāva[d a]cchatvāt (not -andhatvāt)",
+        "Tib": "nor bu'i 'od bzhin du dang ba'i phyir",
+        "T1558": "以淨妙故如珠寶光",
+        "T1559": "如寶光清淨故",
+        "Yaś": "maṇiprabhāvad acchatvāt (y3562)"
+      },
+      "rationale": "'andhatvāt' (because of blindness) gives no sense as the reason why the sense faculties do not cut. All the witnesses give 'clearness, transparency': Yaśomitra's pratīka, the Tibetan dang ba, Xuanzang's 淨妙 and Paramārtha's 清淨. The MS image is compatible with acchatvāt and has no ndha. The text should read maṇiprabhāvad acchatvāt."
+    },
+    {
+      "page": 24,
+      "pradhan": "teṣāṃ spraṣṭavyatvāt",
+      "proposed": "teṣāṃ ca spraṣṭavyatvāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, side 1.18b line 2 (right half): 'sūtre teṣāṃ spraṣṭavyatvāt' with no 'ca'. The MS agrees with Pradhan.",
+        "tib": "de dag kyang reg bya yin pa'i phyir ro (D4090 43b-15): 'kyang' marks this as an additional reason ('and because they are tangible').",
+        "xuanzang": "此四大種唯觸攝故: a separate reason, with no explicit connective.",
+        "paramartha": "此四大唯是觸故: no connective.",
+        "yasomitra": "y3437 pratīka 'teṣāṃ ca spraṣṭavyatvād iti'; y3438 'teṣāṃ ca khakkhaṭatvādīnāṃ spraṣṭavyatvāt'.",
+        "pradhan_fn": "p. 24 fn 2: 'Y. adds ca'.",
+        "other": "Two reasons are given against Buddhadeva: (1) the sūtra fixes the elements as four and defines them by hardness etc., and (2) they are tangibles, whereas the ten āyatanas are perceived by different organs. The second reason is coordinate with the first, so ca is expected."
+      },
+      "ms_ref": [{"side": "1.18b", "line": 2}],
+      "witnesses": {
+        "MS": "teṣāṃ spraṣṭavyatvāt (no ca)",
+        "Tib": "de dag kyang reg bya yin pa'i phyir",
+        "T1558": "此四大種唯觸攝故",
+        "T1559": "此四大唯是觸故",
+        "Yaś": "teṣāṃ ca spraṣṭavyatvād iti (y3437)"
+      },
+      "rationale": "This is the second of two independent reasons against Buddhadeva's view, coordinate with the 'catuṣṭva...avadhāraṇāt' reason. Yaśomitra's pratīka has 'teṣāṃ ca', and the Tibetan 'kyang' supports it. The MS lacks ca, and the omission of a single ca is an easy slip. Pradhan himself records Y.'s ca."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 22, "base": "sarvaścāsaṃ prayukto", "probably": "sarvaścāsaṃprayukto"},
+    {"page": 22, "base": "avitarkā avicārā asaṃ prayuktāḥ", "probably": "avitarkā avicārā asaṃprayuktāḥ"},
+    {"page": 22, "base": "avicārā asaṃ prayogitvāt", "probably": "avicārā asaṃprayogitvāt"},
+    {"page": 23, "base": "anyonyānuvidhānāt ‡,", "probably": "anyonyānuvidhānāt ,"},
+    {"page": 24, "base": "[yattarhi sūtre uktaṃ", "probably": "yattarhi sūtre uktaṃ (stray bracket; also the closing ',/]')"},
+    {"page": 24, "base": "bāhyaṃ dhātu catuṣṭayam", "probably": "bāhyaṃ dhātucatuṣṭayam"}
+  ],
+  "notes": "All MS sides for this stretch (1.17a–1.19a) are legible. Points I checked and did not propose: (a) p. 24 'maulasattvadravyasaṃdarśanārtham'. Yaś's pratīka has mūlasattvadravya- (y3465), but the MS (1.18b l7, image checked) reads maula-, and both give the same sense, so I recorded nothing. (b) p. 24 'cittānvayāc cittaniśrita'. Yaś omits cittānvayāt, and Tib/Xuanzang have no equivalent, but the MS (1.18b l8, image) has it, so I kept Pradhan. (c) p. 24 'sarāgacittādi'. Yaś reads sarāgādicitta (y3513), and the MS (1.18b l8) reads sarāgaścittādi. Neither is clearly better. (d) p. 22 s799 'sarvaś cāsaṃprayukto dharmadhātur dhyānāntare ca vicāraḥ' has no predicate of its own: it shares 'avitarkā avicārāḥ' with the preceding sentence (the Tibetan word order shows this). A comma instead of the daṇḍa after 'avicārāḥ' would be cleaner, but the sense is not misconstrued. (e) p. 23 'asaṃprayuktako' against Yaś 'asaṃyukto' (fn 2) is not a real problem. The alignment of the translations is good in this stretch. D4091 (the Abhidharmakośa(-kārikā)-related text) sometimes appears beside D4090: for example, it lists sgra among the upātta dhātus at s845, which D4090 does not."
+}

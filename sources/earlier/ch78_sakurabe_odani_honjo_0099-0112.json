@@ -1,0 +1,587 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  99,
+  112
+ ],
+ "pages_read": [
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes_seen": 114,
+ "items": [
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "2",
+   "quote": "(2) daśa は daśa vā に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 421,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "ṣaḍ daśa jñānānīti",
+   "new": "ṣaḍ daśa vā jñānānīti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker in 本論 translation of 43c commentary (六智あるいは十智), text on PDF p.97; note text on p.101."
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "3",
+   "quote": "(3) rūpatirthyābhi- は平川索引により rūpatīrthyābhi- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "rūpatirthyābhiniṣpādyatvāt",
+   "new": "rūpatīrthyābhiniṣpādyatvāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's own fn: Y. ◦tīrthyā◦."
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "4",
+   "quote": "(4) -āntaraṃ maraṇa- は平川索引により -āntarasmaraṇa- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 422,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "anupūrvāvasthāntara maraṇābhiniṣpatteḥ",
+   "new": "anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints avasthāntara maraṇā- (our transcription lacks the anusvāra the book quotes)."
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "5",
+   "quote": "(5) -manovijñāno は -manovijñānasya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "samanantaraniruddhamanovijñāno nimittamudgṛhya",
+   "new": "samanantaraniruddhamanovijñānasya nimittamudgṛhya",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "6",
+   "quote": "(6) -kṣaṇaṃ maraṇe は -kṣaṇasmaraṇe に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "bhavasyaikakṣaṇaṃ maraṇe'pi",
+   "new": "bhavasyaikakṣaṇasmaraṇe'pi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "9",
+   "quote": "(9) trīpyupa- は平川索引により trīṇy upa- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 22,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "tṛtīyā trīpyupasthānāni",
+   "new": "tṛtīyā trīṇyupasthānāni",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 44b."
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "11",
+   "quote": "(11) ādyaṃ smṛty- は ādyaṃ smṛtyupasthānaṃ kāyasmṛty- に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 423,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "ādyaṃ smṛtyupasthānamityarthaḥ",
+   "new": "ādyaṃ smṛtyupasthānaṃ kāyasmṛtyupasthānamityarthaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Book supplies kāyasmṛtyupasthānaṃ after ādyaṃ smṛtyupasthānaṃ."
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "175",
+   "note": "13",
+   "quote": "(13) -jñānaiva はチベット訳（'di ltar）により -jñānaivaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 423,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 421,3 (section a 本論)",
+   "old": "cyutopapādajñānenaiva jānāti",
+   "new": "cyutopapādajñānenaivaṃ jānāti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 103,
+   "printed_page": "179",
+   "note": "2",
+   "quote": "(2) ki punar は kiṃ punar に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 423,14 (section b 本論)",
+   "old": "kiṃ punarete abhijñe",
+   "new": "kiṃ punarete abhijñe",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print apparently has ki punar; our transcription already reads kiṃ. Marker on PDF p.102."
+  },
+  {
+   "jp_page": 103,
+   "printed_page": "179",
+   "note": "3",
+   "quote": "(3) nocyete はチベット訳、真諦訳により neṣyete に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh, 423,14 (section b 本論)",
+   "old": "abhijñe śaikṣyasya nocyete",
+   "new": "abhijñe śaikṣyasya neṣyete",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "First nocyete only (marker at 「有学の〔明〕」とは認められないのか, matching kārikā iṣṭe śaikṣasya); the second (śaikṣyau vidye nocyete) is kept."
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "182",
+   "note": "4",
+   "quote": "(4) anuśāsanaṃ prātihāryam は anuśāsanaprātihāryam に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 424,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 424,7 (section c 本論)",
+   "old": "anuśāsanaṃ prātihāryamagryam",
+   "new": "anuśāsanaprātihāryamagryam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "182",
+   "note": "5",
+   "quote": "(5) vidyayā vikriyete は vidyayāpi kriyete に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 424,7 (section c 本論)",
+   "old": "vidyayā vikriyete",
+   "new": "vidyayāpi kriyete",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "182",
+   "note": "6",
+   "quote": "(6) anyathā はチベット訳（gshan gyi[s]）により anyayā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 425,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 424,7 (section c 本論)",
+   "old": "śāsanam anyathā śakyaṃ",
+   "new": "śāsanam anyayā śakyaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints anyathā at end of p.424 line 18; our transcription has it at the start of p.425."
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "182",
+   "note": "7",
+   "quote": "(7) kartumavyabhicāritvāt. pradhānamāvarjanamātraṃ はチベット訳により kartum. avyabhicāritvāt etat pradhānam. āvarjanamātraṃ に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 425,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 424,7 (section c 本論)",
+   "old": "kartumavyabhicāritvāt / pradhānamāvarjanamātraṃ",
+   "new": "kartum / avyabhicāritvāt etat pradhānam / āvarjanamātraṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Inserts etat and moves the sentence boundaries: avyabhicāritvāt etat pradhānam."
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "182",
+   "note": "8",
+   "quote": "(8) ity evāvaśyam はチベット訳により idam evāgryam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 425,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 424,7 (section c 本論)",
+   "old": "upāyopadeśādityevāvaśyam",
+   "new": "upāyopadeśād idam evāgryam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "191",
+   "note": "2",
+   "quote": "(2) Gokhale 本本頌の読みを尊重すると※〜※は以下のようになる。 gamanaṃ nirmāṇaṃ ca tataḥ (48ab) tatra gatis tridhā / śarīravāhinī ādhimokṣikī manojavā ca / tatra gatiḥ śāstur manojavā (48bc) … Pradhan 本と Gokhale 本との頌の形のいずれがよいかは決定し難い。玄奘訳は前者に近く、真諦訳とチベット訳、Vinītabhadra 撮要 (Ngu,288a8ff.)、シャマタデーヴァ註は後者に近い。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 425,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "manojavā ca tatra gatiḥ / śāsturmanojavā",
+   "new": "manojavā ca / tatra gatiḥ śāsturmanojavā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition",
+    "Paramārtha",
+    "Tib",
+    "other: Vinītabhadra, Śamathadeva"
+   ],
+   "stance": "doubts",
+   "comment": "Kārikā boundary: Gokhale reads 48bc as 'gatiḥ śāstur manojavā' (tatra gatiḥ belongs to the kārikā, not to the bhāṣya); also 48ab ends with tataḥ and tatra is bhāṣya. Book leaves undecided (Xuanzang closer to Pradhan). Note continues on p.110."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "4",
+   "quote": "(4) dvyāyātanaṃ は dvyāyatanaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 426,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "dvacāyātanaṃ nirmiṇotītyapare",
+   "new": "dvyāyatanaṃ nirmiṇotītyapare",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints dvyāyātanaṃ; our transcription has OCR error dvacāyātanaṃ."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "5",
+   "quote": "(5) cartudaśa は caturdaśa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 426,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "tāni punaścaturdaśa",
+   "new": "tāni punaścaturdaśa",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker at それら十四能変化心は; our transcription already reads caturdaśa."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "6",
+   "quote": "(6) nirmāṇacitam は nimāṇacittam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 427,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "nirmāṇacittamutpadyate",
+   "new": "nirmāṇacittamutpadyate",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book's 'nimāṇacittam' is itself a misprint for nirmāṇacittam; our transcription already reads nirmāṇacittam."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "7",
+   "quote": "(7) antaraṃ は平川索引およびチベット訳と AKVy により anantaraṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 427,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "śuddhakāddhyānādantaraṃ",
+   "new": "śuddhakāddhyānādanantaraṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "9",
+   "quote": "(9) saha nirmitāḥ は平川索引により sarvanirmitāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 427,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "bhāṣante saha nirmitāḥ",
+   "new": "bhāṣante sarvanirmitāḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Verse quoted in bhāṣya."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "11",
+   "quote": "(11) manasā はチベット訳、真諦訳、AKVy により vijñaptisamutthāpakena manasā に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 428,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "'nyena manasā vācaṃ",
+   "new": "'nyena vijñaptisamutthāpakena manasā vācaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "12",
+   "quote": "(12) ki は kiṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "kiṃ jīvita evādhiṣṭhāna",
+   "new": "kiṃ jīvita evādhiṣṭhāna",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads kiṃ."
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "14",
+   "quote": "(14) adhiṣṭhānāt は平川索引により anadhiṣṭhānāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "māṃsādīnāmadhiṣṭhānāt",
+   "new": "māṃsādīnāmanadhiṣṭhānāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "192",
+   "note": "15",
+   "quote": "(15) -ṛddhibhāvanāmayī は Shastri 本により -ṛddhir bhāvanāmayī に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh, 425,2 (section d 本論)",
+   "old": "dvividhaddibhāvanāmayī",
+   "new": "dvividharddhir bhāvanāmayī",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has OCR damage (dvividhaddi-); Pradhan prints dvividharddhibhāvanāmayī."
+  },
+  {
+   "jp_page": 111,
+   "printed_page": "194",
+   "note": "2",
+   "quote": "(2) saha śrāvako は平川索引により mahāśrāvako に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 429,4 (section e 本論)",
+   "old": "sarvābhisaṃskāreṇa saha śrāvako'pi",
+   "new": "sarvābhisaṃskāreṇa mahāśrāvako'pi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.111 (大声聞); note text printed on PDF p.113."
+  },
+  {
+   "jp_page": 111,
+   "printed_page": "194",
+   "note": "3",
+   "quote": "(3) upapattipratilabhyam は upapattipratilabdham に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 429,4 (section e 本論)",
+   "old": "catuṣṭayamupapattipratilabhyamasti",
+   "new": "catuṣṭayamupapattipratilabdhamasti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.111; note text on p.113."
+  },
+  {
+   "jp_page": 111,
+   "printed_page": "194",
+   "note": "4",
+   "quote": "(4) antarībhavaḥ は平川索引により antarābhavaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 429,4 (section e 本論)",
+   "old": "taddṛśyo nāntarībhavaḥ",
+   "new": "taddṛśyo nāntarābhavaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 55d. Marker on p.111; note text on p.113."
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "196",
+   "note": "5",
+   "quote": "(5) -prātilambhikam は平川索引により -pratilambhikam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 431,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 429,4 (section e 本論)",
+   "old": "nāstyupapattiprātilambhikam",
+   "new": "nāstyupapattipratilambhikam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.112 (生得のものがない); note text on p.113."
+  }
+ ]
+}

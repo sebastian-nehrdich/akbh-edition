@@ -1,0 +1,202 @@
+{
+  "chunk": "p157-159",
+  "proposals": [
+    {
+      "page": 157,
+      "pradhan": "vastrāṇāmābharaṇānāṃ ca manojñaḥ śabdo niścarati",
+      "proposed": "vastrāṇām ābharaṇānāṃ cāmanojñaḥ śabdo niścarati",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.42a line 6 (row 4 R), start of the line: (ābha)raṇānāṃ cāmanojñaḥ śabdo niścarati, with clear ā-sign on ca (चामनोज्ञ), i.e. ca + amanojñaḥ. The OCR also reads 'cā ma no'.",
+        "tib": "gos rnams dang rgyan rnams las sgra yid du mi 'ong ba 'byung bar 'gyur = amanojñaḥ śabdaḥ",
+        "xuanzang": "衣服嚴具出非愛聲 (an unpleasant sound comes out)",
+        "paramartha": "衣服及莊嚴具出不可愛聲 (an unpleasant sound)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra 衣服嚴具絕可意聲 (the pleasant sound ceases) also implies that a pleasant sound is the normal state. These are omens of a god's death, so the sound has to be unpleasant."
+      },
+      "ms_ref": [{"side": "3.42a", "line": 6}],
+      "witnesses": {"MS": "cāmanojñaḥ", "Tib": "sgra yid du mi 'ong ba", "T1558": "出非愛聲", "T1559": "出不可愛聲"},
+      "rationale": "The five minor omens of a dying god are signs of decline. Tibetan, Xuanzang and Paramārtha all have an unpleasant sound, and the MS writes cāmanojñaḥ (= ca amanojñaḥ). Pradhan divided this as ca manojñaḥ and so reversed the sense."
+    },
+    {
+      "page": 157,
+      "pradhan": "samyaṅmithyātvaniyatā āryānānantaryakāriṇaḥ",
+      "proposed": "samyaṅmithyātvaniyatā āryānantaryakāriṇaḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.42b line 1: ...niyatā āryānantaryakāriṇaḥ with a single nā (र्यानन्तर्यकारिणः). The OCR also has only one 'ma/na' syllable ('bhyāmantaryakāriṇaḥ').",
+        "tib": "'phags dang mtshams med byed pa rnams = āryā ānantaryakāriṇaś ca",
+        "xuanzang": "聖造無間",
+        "paramartha": "聖人無間作",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "Metre: pāda d of 44 must have 8 syllables: ā-ryā-nan-tar-ya-kā-ri-ṇaḥ. āryānānantarya- has 9 and is not a sandhi form of āryāḥ + ānantarya-."
+      },
+      "ms_ref": [{"side": "3.42b", "line": 1}],
+      "witnesses": {"MS": "āryānantaryakāriṇaḥ", "Tib": "'phags dang mtshams med byed pa", "T1558": "聖造無間", "T1559": "聖人無間作"},
+      "rationale": "āryāḥ + ānantaryakāriṇaḥ gives āryānantaryakāriṇaḥ. The extra nā is a non-word and breaks the metre, and the MS does not have it. This may be a slip of our transcription rather than a misprint in Pradhan; check the printed page."
+    },
+    {
+      "page": 158,
+      "pradhan": "yanmahālagno'pi vajreṇa bhettumaśaktaḥ",
+      "proposed": "yan mahānagno 'pi vajreṇa bhettum aśaktaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.43a line 2, near the end: yanmahā?gno'pi vajreṇa bhettumaśakya(ḥ), with the ḥ at the start of line 3. The akṣara after mahā is ambiguous between la and na in this hand, and the OCR reads 'la'.",
+        "tib": "'di ltar (gang) tshan po che chen po'i rdo rjes kyang gzhig par mi nus par sra'o. tshan po che = nagna (strongman/wrestler)",
+        "xuanzang": "假設有一大諾健那，以金剛輪奮威懸擊 (大諾健那 = mahānagna)",
+        "paramartha": "若大諾那力人，以金剛杵懸擊擲之 (大諾那 = mahānagna)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "mahānagna 'great strongman' is the stock figure for the strongest human. *mahālagna 'great attached one' makes no sense here."
+      },
+      "ms_ref": [{"side": "3.43a", "line": 2}],
+      "witnesses": {"MS": "mahālagno or mahānagno (la/na unclear)", "Tib": "tshan po che chen po", "T1558": "大諾健那", "T1559": "大諾那力人"},
+      "rationale": "All three translations transliterate or translate nagna ('strongman'): 諾健那, 諾那, tshan po che. lagna gives no sense, and l/n confusion is trivial. The MS ends the clause with aśakyaḥ, not aśaktaḥ, but that is no better and is not proposed."
+    },
+    {
+      "page": 158,
+      "pradhan": "pakvakṣīrī śarībhāvayogena",
+      "proposed": "pakvakṣīraśarībhāvayogena",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.43a line 9: pakvakṣīrīśarībhāvayogena, written continuously with kṣīrī. So Pradhan follows the MS letters but splits off kṣīrī as a separate word.",
+        "tib": "'o ma bskol ba spris ma chags pa'i tshul du = like the forming of the skin on boiled milk (one compound expression)",
+        "xuanzang": "如熟乳停上凝成膜",
+        "paramartha": "如熟乳上生膏",
+        "yasomitra": "y16934: pakvakṣīraśarībhāvayogena pakvakṣīraśarībhāvanyāyena; y16935: yathā pakvasya kṣīrasya śarī",
+        "pradhan_fn": "p.158 fn5: Y. kṣīra",
+        "other": "A free-standing 'kṣīrī' has no construction in the sentence. The fem. -ī belongs to śarī (Yaś: strīliṅganirdeśaḥ), not to kṣīra."
+      },
+      "ms_ref": [{"side": "3.43a", "line": 9}],
+      "witnesses": {"MS": "pakvakṣīrīśarībhāvayogena", "Tib": "'o ma bskol ba spris ma chags pa'i tshul du", "T1558": "如熟乳停上凝成膜", "T1559": "如熟乳上生膏", "Yaś": "pakvakṣīraśarībhāvayogena"},
+      "rationale": "This is one compound: 'in the manner of skin (śarī) forming on boiled milk'. Yaśomitra quotes it as pakvakṣīraśarī- and glosses it 'pakvasya kṣīrasya śarī'. The MS's kṣīrī is an anticipation of śarī, and Pradhan's word break leaves a meaningless kṣīrī."
+    },
+    {
+      "page": 159,
+      "pradhan": "śeṣāḥ sumeruparicāyāvasthitāḥ",
+      "proposed": "śeṣāḥ sumeruṃ parivāryāvasthitāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.43b line 4 (row 3 R). The side is badly scratched. After śeṣāḥ I can make out ...(pari)vārya...sthitāḥ, with a vā where Pradhan has cā, but the word cannot be read securely. The OCR ('...yadivāpākasthitā') also has vā.",
+        "tib": "lhag ma rnams ni ri rab bskor te gnas pa'o (bskor te = parivārya, 'having surrounded')",
+        "xuanzang": "餘八周匝繞妙高山",
+        "paramartha": "所餘山繞須彌婁住",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "*paricāya is not a word that fits here. parivārya + avasthitāḥ ('stand surrounding Sumeru') is the natural phrase. Compare Yaś y3651 parivāryāvasthānena."
+      },
+      "ms_ref": [{"side": "3.43b", "line": 4}],
+      "witnesses": {"MS": "…vārya…sthitāḥ (partly legible)", "Tib": "ri rab bskor te gnas", "T1558": "周匝繞妙高山", "T1559": "繞須彌婁住"},
+      "rationale": "All the translations say the other mountains stand around Sumeru, and parivārya is the expected gerund. paricāya is a non-word that comes from reading v as c and dropping the r (and the anusvāra of sumeruṃ). The MS image seems to have vā."
+    },
+    {
+      "page": 159,
+      "pradhan": "yo bāhyaḥ parvate nimindharagiriḥ",
+      "proposed": "yo bāhyaḥ parvato nimindharagiriḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.43b line 5 (row 4 L), end: ...ptasya yo bāhyaḥ parva(t?) . The last akṣara is blurred by scratches (te or taḥ). The OCR's 'bāhyaviṣayate' is noise.",
+        "tib": "ri bdun gyi ra bas bskor ba de'i phyi rim gang yin pa de ni ri mu khyud 'dzin no = 'the outer one ... is the mountain Nimindhara'",
+        "xuanzang": "no help (paraphrase)",
+        "paramartha": "最外山城名尼旻陀羅 (the outermost mountain-wall is called Nimindhara)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Relative clause: yo bāhyaḥ parvataḥ (sa) nimindharagiriḥ. The locative parvate has no construction."
+      },
+      "ms_ref": [{"side": "3.43b", "line": 5}],
+      "witnesses": {"MS": "parvate/parvataḥ (unclear)", "Tib": "phyi rim gang yin pa de ni ri mu khyud 'dzin", "T1559": "最外山城名尼旻陀羅"},
+      "rationale": "The sentence identifies the outermost of the seven mountains as Nimindhara, so the noun has to be nominative and agree with yo bāhyaḥ. The locative parvate is ungrammatical and is probably a misprint or a misreading of parvataḥ/parvato."
+    },
+    {
+      "page": 159,
+      "pradhan": "aśvakarṇo vinitako nimindharagiriḥ",
+      "proposed": "aśvakarṇo vinatako nimindharagiriḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image, 3.43b line 2, end of the line: aśvakarṇo vinitako. The MS seems to have vinitako (i-mātrā on na), so Pradhan follows the MS.",
+        "tib": "not in the aligned segments",
+        "xuanzang": "kārikā not shown in the dossier for this pāda",
+        "paramartha": "毘那多柯 (vi-na-ta-ka, with -na-, not -ni-)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.159 fn1: G. vinatako",
+        "other": "The mountain's name is Vinataka ('the bent one', from vi-nata), which is how the cosmological lists give it. Paramārtha's transcription has na."
+      },
+      "ms_ref": [{"side": "3.43b", "line": 2}],
+      "witnesses": {"MS": "vinitako", "T1559": "毘那多柯"},
+      "rationale": "Paramārtha's 毘那多柯 and the reading Pradhan himself reports from G. point to Vinataka. vinitaka is probably a scribal i/a confusion. The metre is the same either way."
+    },
+    {
+      "page": 159,
+      "pradhan": "[kaścātra doṣaḥ/]",
+      "proposed": "kaścātra doṣaḥ/",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.44a line 5 (row 4 R, beginning): dharmāntaraprādurbhāva iti / kaścātra doṣaḥ / sa eva hi dharmī na saṃvidyate. The sentence is clearly written in the MS.",
+        "tib": "'di la nyes pa ci zhig yod ce na",
+        "xuanzang": "如是轉變何理相違？",
+        "paramartha": "若爾，有何失？",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "Pradhan's square brackets mark text supplied by the editor."
+      },
+      "ms_ref": [{"side": "3.44a", "line": 5}],
+      "witnesses": {"MS": "kaścātra doṣaḥ", "Tib": "'di la nyes pa ci zhig yod ce na", "T1558": "何理相違", "T1559": "有何失"},
+      "rationale": "Pradhan brackets the question as if it were an editorial supplement. The MS has it, and all the translations confirm it, so the brackets should go and the words should stand as transmitted text."
+    },
+    {
+      "page": 159,
+      "pradhan": "[kimatrāyuktam/]",
+      "proposed": "kimatrāyuktam/",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.44a line 7 (row 5 R, end): ...pariṇāmaḥ / evam apy ayuktam kim atrāyuktam /. The question is in the MS (the OCR reads 'kimatāyuktam').",
+        "tib": "'di la mi rigs pa ci zhig yod ce na",
+        "xuanzang": "非理者何？",
+        "paramartha": "云何非道理？",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "Same situation as [kaścātra doṣaḥ] just before."
+      },
+      "ms_ref": [{"side": "3.44a", "line": 7}],
+      "witnesses": {"MS": "kimatrāyuktam", "Tib": "'di la mi rigs pa ci zhig yod", "T1558": "非理者何", "T1559": "云何非道理"},
+      "rationale": "Pradhan brackets this as supplied text, but the MS has it, so it is transmitted text and the brackets should be removed."
+    },
+    {
+      "page": 159,
+      "pradhan": "apūrvaiṣā vāyo yuktiḥ",
+      "proposed": "apūrvaiṣā vāco yuktiḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 3.44a line 8 (row 6 L): ...tatheti / apūrvaiṣā vāco yukti(ḥ). The akṣara after vā is ca/ba with o-mātrā, not ya. The OCR reads 'bādho'.",
+        "tib": "zhes bya ba'i tshig gi lugs 'di ni sngon ma byung ba yin no (tshig gi lugs = vāco yuktiḥ)",
+        "xuanzang": "如是言義曾所未聞",
+        "paramartha": "先未曾有。此言說道理",
+        "yasomitra": "y16991: apūrvaiṣā vāco yuktir iti, glossed svavacanaviruddhā (and the same phrase at y25091 f.)",
+        "pradhan_fn": "none",
+        "other": "vāyo (voc./gen. of vāyu 'wind') makes no sense in a remark about a self-contradictory statement."
+      },
+      "ms_ref": [{"side": "3.44a", "line": 8}],
+      "witnesses": {"MS": "vāco", "Tib": "tshig gi lugs", "T1558": "言義", "T1559": "言說道理", "Yaś": "apūrvaiṣā vāco yuktiḥ"},
+      "rationale": "This is the stock jibe 'a novel way of speaking', and Yaśomitra quotes it with vāco. Every translation has 'speech', and the MS has vāco. vāyo is a ca/ya slip, possibly in our transcription of Pradhan rather than in the print."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 157, "base": "niśitaśastrasaṃpātasyardhināḍī", "probably": "niśitaśastrasaṃpātaspardhinā… (fn2 'MS may be read sraddhiṃ' presupposes Pradhan printed spardhinā)"},
+    {"page": 157, "base": "lakṣaṣoḍaśakoddhedham", "probably": "lakṣaṣoḍaśakodvedham (Yaś y16924 udvedham; dv/ddh OCR confusion)"},
+    {"page": 159, "base": "sapta haimāḥ sa āyasaḥ//46//", "probably": "sapta haimāḥ sa āyasaḥ //49// (48 precedes; ६/९ confusion)"},
+    {"page": 157, "base": "trayo rāśayaḥ 4", "probably": "trayo rāśayaḥ (stray digit, also in 'parinirvāṇadharmāṇa iti 4')"}
+  ],
+  "notes": "MS sides: 3.42a and 3.44a are good. 3.42b is fair. 3.43a is fair. 3.43b is a scratched negative, mostly hard to read, and its last line (where [atha kathaṃ teṣāṃ saṃbhavaḥ] and 'tasyeha prabhānurāgeṇa vaidūryamayaṃ nabho dṛśyata iti' should be) is cut off or illegible, so I could not check whether Pradhan's bracketed 'atha kathaṃ teṣāṃ saṃbhavaḥ' is in the MS. On 3.44a, dossier line 1 is a spurious segment; the first written row is line 2. Places considered and left alone: (1) 'atiprāyaṃ gatena' (fn1 MS praya). The MS image shows nātiprayaṃ gatena, and Tib drag tu 'khrugs par gyur pa (= *atiprakopaṃ gata-?) suggests the word may be corrupt, but I have no secure fix. (2) 'spardhinā ḍī tīvrābhir', where the MS seems to have -nāḍītīvrābhir. (3) 'capalātmanā'pi', where the Tib g.yo ba'i bdag nyid can yang blo could reflect capalātmikāpi buddhiḥ, but the MS agrees with Pradhan. (4) 'ūrdhve'dho', where the MS looks like ūrddh(v)edho; unclear. (5) 'bhettumaśaktaḥ', where the MS has aśakyaḥ, which is not better. (6) In s5838, Tib/Paramārtha say the sky is beryl-coloured (kha dog), so 'vaidūryavarṇaṃ nabhaḥ' is conceivable, but the MS cannot be read there. (7) 'īśādhāraḥ' vs G. īṣādharaḥ (Tib gshol mda' 'dzin), which is orthographic/variant only. Pradhan spells it īśādhara on p.161. (8) 'asamavadhānena' (MS) vs Yaś asamādhānena: the meaning is the same. The Tibetan alignment for s5803 is off by one (kha cig na re belongs to the first explanation)."
+}

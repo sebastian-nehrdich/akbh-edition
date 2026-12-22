@@ -1,0 +1,279 @@
+{
+  "chunk": "p124-126",
+  "proposals": [
+    {
+      "page": 124,
+      "pradhan": "dharmasūtravibhāṣyaṃ kathaṃ nīyate",
+      "proposed": "dharmasubhūtibhāṣyaṃ kathaṃ nīyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.13b line 6: the word is partly faded but reads dharmasu[bhū]tibhāṣyaṃ kathaṃ nīyate vāraṇatvam upaga-; the akṣaras -ti bhā- and kathaṃ are clear, so there is no -sūtravi- here.",
+        "tib": "'o na chos ldan rab 'byor gyis ... ces bshad pa 'di ji ltar drang: Chos ldan rab 'byor is the personal name Dharmasubhūti, the author of the verse.",
+        "xuanzang": "法善現說復云何通: 法善現 = Dharma-subhūti, the speaker.",
+        "paramartha": "大德達磨須部吼底說偈，云何會釋: a transcription of Dharmasubhūti.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The verse that follows is a kāvya stanza, and the reply (nahy etat sūtraṃ na vinayo nābhidharmaḥ, kāvyam etat) treats it as a poet's verse, not as a sūtra with a vibhāṣā."
+      },
+      "ms_ref": [{"side": "3.13b", "line": 6}],
+      "witnesses": {"MS": "dharmasubhūtibhāṣyaṃ kathaṃ nīyate", "Tib": "chos ldan rab 'byor gyis ... bshad pa", "T1558": "法善現說", "T1559": "大德達磨須部吼底說偈"},
+      "rationale": "Pradhan's dharmasūtravibhāṣyaṃ makes no sense: no sūtra or vibhāṣā is quoted, only a poet's stanza. The MS and all three translations name the poet Dharmasubhūti, so the text should read dharmasubhūtibhāṣyaṃ, 'what Dharmasubhūti said'."
+    },
+    {
+      "page": 124,
+      "pradhan": "vāraṇa tvamupagamya",
+      "proposed": "vāraṇatvam upagamya",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.13b line 6: vāraṇatvamupaga- in continuous script. This is consistent with either division, but nothing suggests a vocative.",
+        "tib": "glang chen dkar po mche ba drug ldan pa ... zhal bzhes nas: 'having taken on [the form of] a white six-tusked elephant'.",
+        "xuanzang": "白象相端嚴，具六牙四足: the white elephant's form.",
+        "paramartha": "變身作白象: 'transformed his body into a white elephant' = vāraṇatvam upagamya.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Metre (rathoddhatā, – ˘ – ˘ ˘ ˘ – ˘ – ˘ x): vāraṇatvam upagamya pāṇḍaraṃ scans whichever way it is divided. The accusatives pāṇḍaraṃ ṣaḍviṣāṇaruciraṃ catuṣkramam agree with an implied rūpam or with -tvam. The bodhisattva is the subject, and a vocative 'O elephant' has no place."
+      },
+      "ms_ref": [{"side": "3.13b", "line": 6}],
+      "witnesses": {"MS": "vāraṇatvamupaga-", "Tib": "glang chen dkar po ... zhal bzhes nas", "T1559": "變身作白象"},
+      "rationale": "Printed as 'vāraṇa tvam', the line reads as a vocative plus the pronoun, which makes no sense in the stanza. The translations show the abstract vāraṇatvam, 'elephant-hood', as the object of upagamya: the bodhisattva entered the womb having assumed the form of a white elephant. If the space is only a slip of our transcription, this belongs under transcription_suspects."
+    },
+    {
+      "page": 124,
+      "pradhan": "athavā netavyameva",
+      "proposed": "athavāvaśyaṃ netavyam eva",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.13b line 10: (ga)cchanti / athavāvaśyaṃ netavyam eva / yathāsya mātā svapne...: avaśyaṃ is clearly written, with its anusvāra.",
+        "tib": "'on te gdon mi za bar drang bar bya'o zhe na: gdon mi za bar = avaśyam.",
+        "xuanzang": "若必須通 ('if it must be explained'): 必 = avaśyam.",
+        "paramartha": "若言必須會釋: 必須 = avaśyam.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This answers the preceding naitad avaśyaṃ netavyam ('this need not be explained'). The alternative answer repeats the phrase: 'or, if it must be explained...'."
+      },
+      "ms_ref": [{"side": "3.13b", "line": 10}],
+      "witnesses": {"MS": "athavāvaśyaṃ netavyam eva", "Tib": "'on te gdon mi za bar drang bar bya'o", "T1558": "若必須通", "T1559": "若言必須會釋"},
+      "rationale": "The second answer takes up the first one (naitad avaśyaṃ netavyam) and concedes the opposite: 'or else it certainly must be explained'. The MS and all three translations have avaśyam. Pradhan dropped it."
+    },
+    {
+      "page": 125,
+      "pradhan": "jātyarthamacchatvāt",
+      "proposed": "'tyartham acchatvāt",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.14a lines 7–8: line 7 ends na dṛśyate / jā (or a similar akṣara) and line 8 begins tyartha (visarga-like sign) acchatvāt. The MS seems to have the jā- that Pradhan printed, so the MS does not support the emendation.",
+        "tib": "shin tu dang ba'i phyir skyes nas thob pa'i mig gis ni mi mthong ngo: 'because it is extremely clear (shin tu dang ba = atyartham accha)'.",
+        "xuanzang": "not aligned here",
+        "paramartha": "以最細故 'because it is extremely subtle': 最 = atyartham.",
+        "yasomitra": "not commented (y14393–4 only says upapattipratilambhika divine sight is not suviśuddha)",
+        "pradhan_fn": "none",
+        "other": "jātyartham ('for the sake of birth/kind') gives no sense as a reason why the antarābhava cannot be seen with the birth-acquired eye. atyartham acchatvāt ('because it is exceedingly transparent') is exactly what Tib and Paramārtha render."
+      },
+      "ms_ref": [{"side": "3.14a", "line": 7}, {"side": "3.14a", "line": 8}],
+      "witnesses": {"MS": "jā-/tyarthaḥ acchatvāt (?)", "Tib": "shin tu dang ba'i phyir", "T1559": "以最細故"},
+      "rationale": "Pradhan's jātyartham cannot be construed as a reason. Both translations read 'because it is extremely transparent/subtle', i.e. atyartham acchatvāt. The MS apparently has a corrupt jā- here, so this is a conjecture based on the translations."
+    },
+    {
+      "page": 125,
+      "pradhan": "pūrvamapāsyetyapare",
+      "proposed": "pūrvaṃ pūrvam apāsyety apare",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.14a line 9: nārakāntarābhavikāḥ pūrvaṃ pūrvam apāsyety apare / karmarddhivegavān: the repetition is clearly written.",
+        "tib": "D4091 gong ma gong ma bor nas so zhes zer ro ('setting aside each higher one'). D4090 has gong ma ma gtogs pa'o.",
+        "xuanzang": "見四三二一，謂自下除上: each lower class sees progressively fewer, i.e. it excludes each of the classes above it.",
+        "paramartha": "除前，除前得見 (repeated 除前 = pūrvaṃ pūrvam).",
+        "yasomitra": "y14400: manuṣyapretatiryaṅnārakāntarābhavikāḥ pūrvaṃpūrvam apāsya, explained in y14402–4 as each excluding all the preceding gatis.",
+        "pradhan_fn": "none",
+        "other": "The sense is distributive: a human sees all except devas, a preta all except devas and humans, etc. A single pūrvam would mean only the one immediately preceding class is excluded."
+      },
+      "ms_ref": [{"side": "3.14a", "line": 9}],
+      "witnesses": {"MS": "pūrvaṃ pūrvam apāsya", "Tib": "gong ma gong ma bor nas", "T1558": "見四三二一，自下除上", "T1559": "除前，除前", "Yaś": "pūrvaṃpūrvam apāsya"},
+      "rationale": "The view is distributive: each lower class of intermediate being fails to see all the higher classes. That requires the iterative pūrvaṃ pūrvam, which the MS, Yaśomitra's pratīka, Tib (D4091) and Paramārtha all have. Pradhan's single pūrvam is a haplography."
+    },
+    {
+      "page": 126,
+      "pradhan": "kuto vā tadā tebhyo gatā iti",
+      "proposed": "kuto vā tadā te 'bhyāgatā iti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.14b lines 9–10: line 9 ends kuto vā ta(dā), line 10 begins tebhyāgatā iti / vaktavyaṃ. The vowel sign after bh is -ā, not -o.",
+        "tib": "de dag ga las 'ongs pa brjod par bya'o: 'it must be said whence they came' ('ongs pa = āgata).",
+        "xuanzang": "為說從何方頓來至此: 'from where did they come here all at once' (來 = abhyāgata).",
+        "paramartha": "復從何方來 'and whence do they come?'",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The question is about the intermediate beings' arrival at the heap of meat. 'Whence (kutaḥ) gone from them (tebhyaḥ)' is incoherent: kutaḥ and tebhyaḥ compete for the same ablative slot."
+      },
+      "ms_ref": [{"side": "3.14b", "line": 9}, {"side": "3.14b", "line": 10}],
+      "witnesses": {"MS": "kuto vā ta(dā) tebhyāgatā", "Tib": "de dag ga las 'ongs pa", "T1558": "從何方頓來至此", "T1559": "從何方來"},
+      "rationale": "The objection asks either whether the intermediate beings were waiting there, or whence they came (abhyāgatāḥ) at that time. Pradhan's tebhyo gatā gives a double ablative and the wrong verb. The MS has te 'bhyāgatā (written tebhyāgatā), and all translations render 'came'."
+    },
+    {
+      "page": 126,
+      "pradhan": "gandharasābhigṛddhānāmalpāyuṣāṃ jantūnāmanto nāsti",
+      "proposed": "gandharasābhigṛddhānām alpāyuṣāṃ kṣudrajantūnām anto nāsti",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.14b line 10: gandharasābhigṛddhānām alpāyuṣāṃ kṣudrajantunām anto nāsti / te taṃ gandhaṃ ghrātvā: kṣudra- is written before jantu-.",
+        "tib": "dri dang ro la mngon par chags pa'i skye bo phra mo tshe thung ngu rnams: skye bo phra mo = kṣudrajantu ('tiny creatures').",
+        "xuanzang": "有雜類生數無邊際 ('creatures of various kinds'): does not render kṣudra exactly.",
+        "paramartha": "微細眾生 ('minute beings') = kṣudrajantu.",
+        "yasomitra": "y14434: te kṣudrajantavas taṃ gandhaṃ ghrātvā ... (his gloss of the bhāṣya's te takes up kṣudrajantavaḥ)",
+        "pradhan_fn": "none",
+        "other": "The point is that tiny, short-lived creatures are innumerable and are reborn as worms. 'Small' is what makes the explanation work."
+      },
+      "ms_ref": [{"side": "3.14b", "line": 10}],
+      "witnesses": {"MS": "kṣudrajantunām", "Tib": "skye bo phra mo", "T1559": "微細眾生", "Yaś": "te kṣudrajantavas"},
+      "rationale": "The MS, Tib, Paramārtha and Yaśomitra's gloss all have 'tiny creatures' (kṣudrajantu). Pradhan omits kṣudra-."
+    },
+    {
+      "page": 126,
+      "pradhan": "tathāhi cakravarttisaṃvartanīye karmaṇi",
+      "proposed": "tathā hi saty api cakravarttisaṃvartanīye karmaṇi",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.15a line 2: labhante nānyatra / tathā hi saty api cakravarti-saṃvartanīye karmaṇi aśīti...: saty api is clearly written.",
+        "tib": "'khor los sgyur ba'i las yod du zin kyang: 'even though there is karma [leading to] a cakravartin' = saty api.",
+        "xuanzang": "如有能招轉輪王業，要至人壽八萬歲時: 有 'there being'.",
+        "paramartha": "已有宿業能感轉輪王報 ('though there already is former karma...').",
+        "yasomitra": "y14449: yasmād vidyamānāny api cakravartisaṃvartanīyāni karmāṇi vipākābhinirvṛttau kadācid eva vṛttiṃ labhante (vidyamānāny api glosses saty api).",
+        "pradhan_fn": "none",
+        "other": "Without saty api the locative karmaṇi has no participle and the concessive point is lost: even when the karma exists, cakravartins arise only in an age of 80,000-year lifespans."
+      },
+      "ms_ref": [{"side": "3.15a", "line": 2}],
+      "witnesses": {"MS": "tathā hi saty api cakravarti-", "Tib": "'khor los sgyur ba'i las yod du zin kyang", "T1558": "如有能招轉輪王業", "Yaś": "vidyamānāny api ... karmāṇi"},
+      "rationale": "The locative absolute needs saty api: 'even though the karma leading to cakravartin-hood exists, cakravartins are born only...'. The MS has it, Tib renders it (yod du zin kyang), and Yaśomitra glosses it (vidyamānāny api)."
+    },
+    {
+      "page": 126,
+      "pradhan": "saṃbhaveṣitvātsaṃdhāvagatvā",
+      "proposed": "saṃbhaveṣitvād āśv eva gatvā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.15a line 6 (end): saṃbhave(ṣi)tvād āśv eva gatvā, then line 7 saṃdhiṃ badhnātīti. After -tvā I read dā + a conjunct with e-mātrā (śve) + va + ga; the OCR's 'dārthāva' is a misreading of the same akṣaras. There is no saṃdhā-.",
+        "tib": "srid pa tshol ba yin pa'i phyir myur ba kho nas song ste nying mtshams sbyor bas na: 'because it seeks existence, it goes quickly (myur ba kho nas = āśv eva) and links up'.",
+        "xuanzang": "樂求生有故非久住，速往結生: 速往 = āśu gatvā.",
+        "paramartha": "疾行結生: 疾行 = āśu gatvā.",
+        "yasomitra": "y14451: saṃbhavaiṣitvād upapattyabhilāṣitvāt (glosses only the first word)",
+        "pradhan_fn": "none",
+        "other": "saṃdhāvagatvā is not a word. The argument that the stay is short (alpaṃ kālam) needs 'quickly'."
+      },
+      "ms_ref": [{"side": "3.15a", "line": 6}],
+      "witnesses": {"MS": "-tvād āśv eva gatvā", "Tib": "myur ba kho nas song ste", "T1558": "速往結生", "T1559": "疾行結生", "Yaś": "saṃbhavaiṣitvāt"},
+      "rationale": "The Vaibhāṣikas say the stay is short because the intermediate being, seeking birth, goes quickly and links up. All three translations render 'quickly going', and the MS reads āśv eva gatvā. Pradhan's saṃdhāvagatvā is a misreading that anticipates the following saṃdhiṃ."
+    },
+    {
+      "page": 126,
+      "pradhan": "yathātvasamagrāḥ pratyayā bhavanti",
+      "proposed": "yadā tv asamagrāḥ pratyayā bhavanti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.15a line 7: ...badhnātīti / yathā tv asamagrāḥ pratyayā bhavanti / niya-. The MS seems to have yathā (the akṣara looks like thā, as in tathā hi on line 2), so it agrees with Pradhan.",
+        "tib": "gang gi tshe rkyen tshogs pa yang ma yin la ... de'i tshe las rnams kho nas rkyen dag tshogs pa 'dren par byed do: gang gi tshe ... de'i tshe = yadā ... tadā.",
+        "xuanzang": "其有生緣未即和合，若定此處此類應生，業力即令此緣和合: conditional/temporal.",
+        "paramartha": "若因緣聚集未具，若其於此道中必應受生，是時宿業自和合眾緣: 若 ... 是時 = yadā ... tadā.",
+        "yasomitra": "y14452 karmāṇy eva pratyayānāṃ sāmagrīm āvahantīti (pratīka of the main clause only)",
+        "pradhan_fn": "none",
+        "other": "The main clause begins tadā karmāṇy eva pratyayānāṃ sāmagrīm āvahanti. tadā needs a yadā clause; yathā gives no construction. This is the yathā/yadā confusion common in the MS."
+      },
+      "ms_ref": [{"side": "3.15a", "line": 7}],
+      "witnesses": {"MS": "yathā tv asamagrāḥ", "Tib": "gang gi tshe ... de'i tshe", "T1559": "若 ... 是時"},
+      "rationale": "The sentence is correlative: 'when the conditions are incomplete, and it is certain that it must be born in that place and species, then karma itself brings the conditions together'. The tadā of the main clause and the Tibetan gang gi tshe ... de'i tshe require yadā. Pradhan's yathā, which the MS also seems to have, is a scribal slip."
+    },
+    {
+      "page": 126,
+      "pradhan": "tasyāṃ jātau jāyate sadṛśyāmityapare",
+      "proposed": "tasyāṃ jātau jāyate / sadṛśyām ity apare",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.15a line 9: ...deśe tasyāṃ jātau jāyate / sadṛśyam ity apare // tadyathā: a daṇḍa appears to stand after jāyate.",
+        "tib": "'on te ma nges na ni de las gzhan pa'i yul du skye ba der skye bar 'gyur ro zhes zer ro / gzhan dag na re de 'dra bar skye bar 'gyur te: the clause ending in jāyate closes the Vaibhāṣika view, and 'others' (apare) give only the sadṛśa view.",
+        "xuanzang": "若非定託此和合緣，便即寄生餘處餘類，有說轉受相似類生: 有說 ('some say') introduces only the 'similar species' view.",
+        "paramartha": "若不定生此處，於餘處此道中皆得受生。餘師說：若於此眾生類中不得生，則於餘相似類眾生中受生: two separate views.",
+        "yasomitra": "not commented here; y14453 explains the Vaibhāṣika karmādhipatya point",
+        "pradhan_fn": "fn 4 MS sadṛśya",
+        "other": "'Born elsewhere in the same species' (Vaibhāṣika) and 'born in a similar species' (apare) are alternatives. The examples that follow (gavaya for cow, jackal for dog, ...) illustrate only the second."
+      },
+      "ms_ref": [{"side": "3.15a", "line": 9}],
+      "witnesses": {"MS": "jāyate / sadṛśyam ity apare", "Tib": "... skye bar 'gyur ro zhes zer ro / gzhan dag na re de 'dra bar ...", "T1558": "便即寄生餘處餘類，有說轉受相似類生", "T1559": "於餘處此道中皆得受生。餘師說：…於餘相似類眾生中受生"},
+      "rationale": "As printed, the whole sentence becomes the view of 'others', so tasyāṃ jātau and sadṛśyām contradict each other in one clause. The daṇḍa after jāyate (MS) separates the Vaibhāṣika view, 'elsewhere, in the same species', from the other masters' view, 'in a similar species', as all three translations do."
+    },
+    {
+      "page": 126,
+      "pradhan": "śakyamutpattumekakāmākṣepāditi",
+      "proposed": "śakyam utpattum ekakarmākṣepād iti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.15b line 2 (end) to line 3: śakyam utpattum ekakarmā / kṣepād iti. I read a repha over kmā (ekakarmā). The OCR's 'kāyā' is wrong.",
+        "tib": "'phen pa gcig pa'i phyir ('because of a single projection'): las is not expressed.",
+        "xuanzang": "一業引故 = ekakarmākṣepāt.",
+        "paramartha": "一業所引故 = ekakarmākṣepāt.",
+        "yasomitra": "y14454: ekakarmākṣepād iti, glossed (y14455–6) as yenaiva karmaṇā gavādinikāyasabhāga ākṣipyate tenaiva karmaṇā tadantarābhava ākṣipyate.",
+        "pradhan_fn": "fn 6: Y. ekakarmā...",
+        "other": "This is the doctrine of 3.13ab (ekākṣepād asāv aiṣyatpūrvakālabhavākṛtiḥ, Yaś y14312: tenaivaikena karmaṇākṣipyate). 'One desire' (ekakāma) has no doctrinal sense here."
+      },
+      "ms_ref": [{"side": "3.15b", "line": 2}, {"side": "3.15b", "line": 3}],
+      "witnesses": {"MS": "ekakarmākṣepād iti", "Tib": "'phen pa gcig pa'i phyir", "T1558": "一業引故", "T1559": "一業所引故", "Yaś": "ekakarmākṣepād iti"},
+      "rationale": "The objection rests on the intermediate being and the following existence being projected by one and the same karma. Yaśomitra's pratīka, the MS and both Chinese translations read ekakarmākṣepāt. Pradhan's ekakāmākṣepāt is a misprint or misreading."
+    },
+    {
+      "page": 126,
+      "pradhan": "pauṃsno rāga utpadyate pitari",
+      "proposed": "pauṃsno rāga utpadyate mātari / striyāḥ satyāḥ straiṇo rāga utpadyate pitari",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.15b lines 5–6: puṃsaḥ sataḥ pauṃsno rāga utpadyate mātari / striyāḥ satyāḥ straiṇo (end of line 5) / rāga utpadyate pitari / viparyayāt pratighaḥ (line 6). The OCR line 5 ends 'mātari / vipāṭanatyānte'po' and line 6 begins 'rāgajaṃ utpadyate'pitari'.",
+        "tib": "phor gyur pa zhig yin na ni ma la pho'i 'dod chags 'byung ngo / mor 'gyur ba zhig yin na ni pha la mo'i 'dod chags 'byung ngo (D4091; D4090 the same: pho zhig yin na ni des ma la pho'i 'dod chags skye'o / mo zhig yin na ni pha la mo'i 'dod chags skye'o).",
+        "xuanzang": "若男緣母起於男欲、若女緣父起於女欲，翻此緣二俱起瞋心.",
+        "paramartha": "若應成男，於母則起男人欲心；若應成女，於父則起女人欲心，到此心起瞋.",
+        "yasomitra": "y14471–2: puṃsaḥ sataḥ ... pauṃsno rāga utpadyate mātari bhāryāyām iva. striyā ayaṃ straiṇo rāga utpadyate pitari bhartarīva; y14474–5 explain viparyayāt pratighaḥ for both.",
+        "pradhan_fn": "fn 7 Y. pitroḥ (concerns mātāpitroḥ only)",
+        "other": "Saṅghabhadra T1563: 若當為男，於母起愛、於父起恚，女則相違. Pradhan's eye skipped from the first utpadyate to the second (saut du même au même), which leaves a male lusting after the father."
+      },
+      "ms_ref": [{"side": "3.15b", "line": 5}, {"side": "3.15b", "line": 6}],
+      "witnesses": {"MS": "pauṃsno rāga utpadyate mātari / striyāḥ satyāḥ straiṇo rāga utpadyate pitari", "Tib": "ma la pho'i 'dod chags ... pha la mo'i 'dod chags", "T1558": "若男緣母起於男欲、若女緣父起於女欲", "T1559": "於母則起男人欲心 … 於父則起女人欲心", "Yaś": "pauṃsno rāga utpadyate mātari ... straiṇo rāga utpadyate pitari"},
+      "rationale": "Pradhan's text has the male-to-be feel male desire for the father, which is doctrinally absurd. It results from an eye-skip between two occurrences of rāga utpadyate. The MS, Yaśomitra, both Tibetan versions, both Chinese translations and Saṅghabhadra all give the full pair: male desire for the mother, female desire for the father."
+    },
+    {
+      "page": 126,
+      "pradhan": "utkeṭukaḥ",
+      "proposed": "utkuṭukaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.15b line 11: pṛṣṭhābhimukha utke(ḍ/ṭ)ukaḥ saṃbhavaty atha strī. The vowel of the second akṣara looks like -e-, so the MS probably has Pradhan's form.",
+        "tib": "tsog tsog por ('squatting')",
+        "xuanzang": "蹲坐 'squatting'",
+        "paramartha": "蹲坐",
+        "yasomitra": "y14480: pṛṣṭhābhimukha utkuṭuka iti (pratīka)",
+        "pradhan_fn": "fn 8: Y. utkuṭukaḥ",
+        "other": "utkuṭuka is the normal (B)HS word for 'squatting' (Pali ukkuṭika). An *utkeṭuka is not otherwise known to me."
+      },
+      "ms_ref": [{"side": "3.15b", "line": 11}],
+      "witnesses": {"MS": "utkeḍukaḥ / utkeṭukaḥ (?)", "Tib": "tsog tsog por", "T1558": "蹲坐", "T1559": "蹲坐", "Yaś": "utkuṭuka iti"},
+      "rationale": "Yaśomitra's pratīka quotes the bhāṣya with the standard word utkuṭuka 'squatting'. Pradhan's utkeṭuka follows the MS, but it looks like a scribal deformation. This is a weak case, since the MS form may be a regional variant."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 125, "base": "maheśakhyaḥ", "probably": "maheśākhyaḥ"},
+    {"page": 126, "base": "garbhasthānasaṃ prāpte", "probably": "garbhasthānasaṃprāpte"},
+    {"page": 126, "base": "saṃmukhībhūtaṃ bhavatyanunayasahagataṃ vā pratighasahagataṃ veti /", "probably": "closing quotation mark after veti (the Prajñapti quotation opened with “ is never closed)"},
+    {"page": 124, "base": "naitadavaśyanetavyam", "probably": "naitadavaśyaṃnetavyam"},
+    {"page": 124, "base": "vāraṇa tvamupagamya", "probably": "vāraṇatvamupagamya (if the space is a transcription slip, see proposal)"}
+  ],
+  "notes": "All MS sides for this stretch (3.13a–3.15b) are good photographs and legible. I checked every proposal on the images. (1) p.124 'praṇidhānavaśād yāvantam eva pariveṣṭitā nirdagdhā': the MS also has yāvantameva (3.13b l.11). Tib 'de nyid kyis dkris nas bsregs pa'i bar du' suggests yāvat tenaiva or yāvat tam eva. I did not propose a change, because the string can be divided yāvat tam eva without emendation. (2) p.124 kāvya stanza, pāda d 'prajānann ṛṣir āśramaṃ yathā': as printed it does not scan as rathoddhatā (10 syllables). The MS at 3.13b l.7 has something like -prajānandayirāśramaṃ. This is probably corrupt, but I found no sure fix. (3) p.124 'koṭīśataś ... avabhāsitaḥ': the MS (3.13a l.11, 3.13b l.2) agrees with Pradhan. Yaśomitra's pratīka has the neuter koṭīśataṃ ... avabhāsitam, but masculine śata is tolerable, so I did not record it. (4) p.125 'yāvad upapattisāmagrīṃ na labhate nahi': a daṇḍa after labhate would help, since Tib ends the clause there (bar du'o). The MS 3.14b l.7 is not clear on this. (5) p.126 'tatraiva punaścyutvā jāyante': Tib (shi 'phos shing shi 'phos nas), Xuanzang (數死數生) and Paramārtha (死墮，死墮更生) all suggest repeated dying, perhaps 'punaḥ punaś cyutvā'. The MS (3.15a l.5) agrees with Pradhan, so I did not record it. (6) Pradhan fn 4 (p.125): the MS reads yenāsau (śakyo) without na, and Pradhan's added na is correct. (7) The alignment for s4646–s4648 is shifted by about one sentence in Tib and Xuanzang."
+}

@@ -1,0 +1,148 @@
+{
+  "chunk": "p407-409",
+  "proposals": [
+    {
+      "page": 407,
+      "pradhan": "tadākāravacanādālambanasya tadeva satyamityuktaṃ bhavati",
+      "proposed": "tadākāravacanād ālambanam asya tad eva satyam ity uktaṃ bhavati",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.12b line 1 (looked): tadākāravacanād ālambanam asya tad eva satyam ity uktaṃ bhavati; the akṣaras -lambanamasya- are clear (OCR 'ālambanasaṃpa' is a misreading).",
+        "tib": "de'i rnam pa can yin no zhes smos pas 'di'i dmigs pa yang bden pa de nyid yin no: 'di'i dmigs pa = ālambanam asya (nominative subject + genitive of the jñāna).",
+        "xuanzang": "即以此行相緣此諦為境 (paraphrase: the knowledge takes this truth as object); supports 'its object is that truth'.",
+        "paramartha": "由說與對觀同行相，則已說此智與彼所緣同諦: 'this knowledge' + its object.",
+        "yasomitra": "y33181 pratīka 'ālambanam asya tad eveti', gloss y33182 'tasyākārasya tadālambanatvāt'.",
+        "pradhan_fn": "none",
+        "other": "With 'ālambanasya' the sentence has no subject for 'tad eva satyam'; the point is that the saṃvṛtijñāna's object (ālambanam) is the same truth."
+      },
+      "ms_ref": [{"side": "7.12b", "line": 1}],
+      "witnesses": {"MS": "ālambanamasya tadeva satyam", "Tib": "'di'i dmigs pa yang bden pa de nyid", "T1558": "緣此諦為境", "T1559": "此智與彼所緣同諦", "Yaś": "ālambanam asya tad eveti (y33181)"},
+      "rationale": "Pradhan's 'ālambanasya' merges 'ālambanam asya' into a genitive that leaves 'tad eva satyam' without a subject. The MS, Yaśomitra's pratīka and the Tibetan ('di'i dmigs pa) all read 'ālambanam asya': 'its object is that very truth'."
+    },
+    {
+      "page": 407,
+      "pradhan": "purāgatāni ṣaṭ bhāvyante",
+      "proposed": "anāgatāni ṣaṭ bhāvyante",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.12b line 3 start (looked; line 2 ends -mārgānvayajñāne): the MS seems to have the same corrupt word, ?(pu/ṣu)-rāgatāni, so Pradhan follows the MS here.",
+        "tib": "ma 'ongs pa drug 'thob ste (D4090-2:53a-29), 'ma 'ongs pa drug gi ni thob pa skye'o' (D4091): 'six future [knowledges]'.",
+        "xuanzang": "未離欲者未來修六，謂法及類苦集滅道: 未來 = anāgata.",
+        "paramartha": "有二智現在修，有六智未來修: 未來修 = anāgatāni bhāvyante.",
+        "yasomitra": "y33192 pratīka 'anāgatāni ṣaḍ iti', gloss 'dharmajñānādīni'.",
+        "pradhan_fn": "none",
+        "other": "The whole section contrasts pratyutpanna (two present knowledges, just stated: 'dve jñāne pratyutpanne') with anāgata knowledges cultivated by acquisition; 'purāgatāni' ('come before') makes no sense here."
+      },
+      "ms_ref": [{"side": "7.12b", "line": 3}],
+      "witnesses": {"MS": "?rāgatāni (same corruption as Pradhan)", "Tib": "ma 'ongs pa drug", "T1558": "未來修六", "T1559": "六智未來修", "Yaś": "anāgatāni ṣaḍ iti (y33192)"},
+      "rationale": "After 'two knowledges are present', the text must say which six are cultivated as future (anāgata). Yaśomitra's pratīka, the Tibetan and both Chinese versions all give 'future'. The MS (and so Pradhan) has a corruption of anāgatāni."
+    },
+    {
+      "page": 408,
+      "pradhan": "sarāgabhāvanā mārge tadūrdhvaṃ saptabhāvanā",
+      "proposed": "sarāgabhāvanāmārge tadūrdhvaṃ saptabhāvanā",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.12b lines 4-5 (looked): sarāga | bhāvanāmārge written continuously (scriptio continua, no help on the division as such).",
+        "tib": "de yi gong ma chags bcas kyi / bsgom pa'i lam la bdun 'thob: 'in the bhāvanāmārga of one with passion, above that, seven'; bsgom pa'i lam = bhāvanāmārga as one compound.",
+        "xuanzang": "no direct help (paraphrase).",
+        "paramartha": "有欲修道中，從此上七修: 修道中 = bhāvanāmārge.",
+        "yasomitra": "y33254 quotes the verse as 'sarāgabhāvanāmārge tadūrdhvasaptabhāvaneti'.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya glosses with 'bhāvanāmārge yāvan na vītarāgo bhavati'; 'sarāgabhāvanā' is not a unit, the compound is sarāga-bhāvanāmārga."
+      },
+      "ms_ref": [{"side": "7.12b", "line": 4}, {"side": "7.12b", "line": 5}],
+      "witnesses": {"MS": "sarāgabhāvanāmārgi (continuous)", "Tib": "chags bcas kyi bsgom pa'i lam la", "T1559": "有欲修道中", "Yaś": "sarāgabhāvanāmārge (y33254)"},
+      "rationale": "Pradhan's spacing makes 'sarāgabhāvanā' a separate word and leaves 'mārge' hanging. Yaśomitra's quotation, the Tibetan and Paramārtha read the locative compound 'sarāgabhāvanāmārge', which the bhāṣya's own gloss (bhāvanāmārge yāvan na vītarāgo bhavati) presupposes. (The space may be only a typographical one in the printed edition.)"
+    },
+    {
+      "page": 408,
+      "pradhan": "tatra jayajñānaṃ saptamaṃ veditavyam",
+      "proposed": "tatra kṣayajñānaṃ saptamaṃ veditavyam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.13a line 4 (looked): baddhatvāt / tatra kṣayajñānaṃ sapta[maṃ] veditavyaṃ; the akṣara before -yajñānaṃ is kṣa (OCR also 'kṣayajñānaṃ').",
+        "tib": "der ni zad pa shes pa bdun pa yin par rig par bya'o: zad pa shes pa = kṣayajñāna.",
+        "xuanzang": "not covered in the aligned text.",
+        "paramartha": "此中應知，盡智為第七: 盡智 = kṣayajñāna.",
+        "yasomitra": "y33223 pratīka 'tatra kṣayajñānaṃ saptamam iti', gloss y33224 'ānantaryamārgasthitatvāt kṣayajñānaṃ tatra bhāvyate'.",
+        "pradhan_fn": "none",
+        "other": "There is no 'jayajñāna' among the ten knowledges; in the akopyaprativedha the seventh knowledge replacing saṃvṛtijñāna is kṣayajñāna (the person is an arhat)."
+      },
+      "ms_ref": [{"side": "7.13a", "line": 4}],
+      "witnesses": {"MS": "kṣayajñānaṃ", "Tib": "zad pa shes pa", "T1559": "盡智", "Yaś": "tatra kṣayajñānaṃ saptamam iti (y33223)"},
+      "rationale": "'jayajñāna' is not one of the ten jñānas; it is a misreading influenced by 'jaya' in the kārikā. The MS, Yaśomitra's pratīka, the Tibetan and Paramārtha all have kṣayajñāna as the seventh knowledge."
+    },
+    {
+      "page": 409,
+      "pradhan": "abhijñāvyavakīrṇabhāvitānantaryavimuktimārgeṣu tvaṣṭau nava vā",
+      "proposed": "abhijñāvyavakīrṇabhāvitānantaryamārgeṣu tv aṣṭau nava vā",
+      "type": "addition",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.14a line 2 (looked; 'abhi-' at the end of 7.13b line 12): jñāvyavakīrṇabhāvitānantaryamārgeṣv aṣṭau nava vā, without vimukti-.",
+        "tib": "mngon par shes pa dang spel mar bsgom pa'i bar chad med pa'i lam rnams la ni brgyad dam dgu 'thob: only bar chad med pa'i lam (ānantaryamārga).",
+        "xuanzang": "無學修通五無間道…未來所修鈍八利九; the vimuktimārgas are treated separately: 解脫加行…鈍九利十.",
+        "paramartha": "五通慧雜修定無間道中，或修八智、或修九智: only 無間道.",
+        "yasomitra": "y33274-76: 'aṣṭau nava ceti. samayavimuktasyāṣṭau akopyadharmaṇo nava paracittajñānaṃ hitvā. tasyānantaryamārgeṣu pratiṣedhāt': the eight/nine are explained by the exclusion of paracittajñāna, which holds only for ānantaryamārgas.",
+        "pradhan_fn": "fn 3 'Y. ca' concerns vā, not this word.",
+        "other": "The preceding sentence already gives nine or ten for the prayoga-, vimukti- and viśeṣa-mārgas of the aśaikṣa; including vimuktimārgas here would contradict it."
+      },
+      "ms_ref": [{"side": "7.14a", "line": 2}],
+      "witnesses": {"MS": "°bhāvitānantaryamārgeṣv aṣṭau nava vā", "Tib": "bar chad med pa'i lam rnams la ni brgyad dam dgu", "T1558": "五無間道…鈍八利九", "T1559": "無間道中，或修八智、或修九智", "Yaś": "tasyānantaryamārgeṣu pratiṣedhāt (y33276)"},
+      "rationale": "Eight or nine (paracittajñāna excluded) applies only to the ānantaryamārgas, where paracittajñāna is forbidden. The vimuktimārgas were given nine or ten in the previous sentence. 'vimukti' is absent from the MS and from all the translations, and it contradicts Yaśomitra's explanation."
+    },
+    {
+      "page": 409,
+      "pradhan": "vimuktimārgaḥ akopyaprativedho'ṣṭau",
+      "proposed": "vimuktimārgā akopyaprativedho 'ṣṭau",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.13b line 11 (looked): °bhāviteṣv (the ṣba of Pradhan's fn 2) vimuktimārgā[ḥ] akopyaprativedho 'ṣṭau; long ā in -mārgā- is visible.",
+        "tib": "sa bdun las 'dod chags dang bral ba dang mngon par shes pa dang spel mar bsgom pa dag gis rnam par grol ba'i lam rnams: plural rnams.",
+        "xuanzang": "no help.",
+        "paramartha": "離欲七地五通慧有學雜修定中，一切解脫道: 一切 = plural.",
+        "yasomitra": "y33256 'saptabhūmivairāgyābhijñāvyavakīrṇabhāviteṣu vimuktimārgāḥ śeṣāḥ'.",
+        "pradhan_fn": "fn 2 'Ms. looks like ṣba' (on -ṣu).",
+        "other": "Seven vairāgyas, five abhijñās and the vyavakīrṇabhāvanā each have their own vimuktimārga(s); with the locative plural 'bhāviteṣu' the subject must be plural, as in the parallel 'aṣṭau vimuktimārgāḥ' and 'sarve … prayogaviśeṣamārgāḥ'."
+      },
+      "ms_ref": [{"side": "7.13b", "line": 11}],
+      "witnesses": {"MS": "vimuktimārgā(ḥ)", "Tib": "rnam par grol ba'i lam rnams", "T1559": "一切解脫道", "Yaś": "vimuktimārgāḥ śeṣāḥ (y33256)"},
+      "rationale": "The vimuktimārgas of the seven vairāgyas, the abhijñās and the vyavakīrṇabhāvanā are many, and the list continues with plurals. The MS, Yaśomitra's paraphrase, the Tibetan (rnams) and Paramārtha (一切) have the plural. Pradhan's singular is wrong."
+    },
+    {
+      "page": 409,
+      "pradhan": "kicidanāgate bhāvyate",
+      "proposed": "kiṃcid anāgataṃ bhāvyate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.14a line 2 right (looked): kiṃcid anāgataṃ bhāvyate (anusvāra dot after -gata, no e-mātrā).",
+        "tib": "ma 'ongs pa cung zad kyang mi 'thob bo: 'nothing future is acquired'; ma 'ongs pa is the object.",
+        "xuanzang": "無記性故不名為修 (no help on the form).",
+        "paramartha": "二通慧解脫道中，由無記故，無未來修.",
+        "yasomitra": "y33281 'na cāvyākṛtasya dharmasyānāgatabhāvanāsti'.",
+        "pradhan_fn": "none",
+        "other": "The fixed phrase in this section is 'X anāgataṃ bhāvyate' (e.g. 'saṃvṛtijñānam anāgataṃ bhāvyate' in the next sentence); a locative 'anāgate' has no function with 'kiṃcid'."
+      },
+      "ms_ref": [{"side": "7.14a", "line": 2}],
+      "witnesses": {"MS": "kiṃcidanāgataṃ bhāvyate", "Tib": "ma 'ongs pa cung zad kyang mi 'thob", "T1559": "無未來修", "Yaś": "anāgatabhāvanā (y33281)"},
+      "rationale": "'kiṃcid' needs a nominative neuter 'anāgataṃ' ('nothing future is cultivated'), as in the standard formula of this section and in the MS. 'anāgate' is a misprint or a misreading. ('kicid' for 'kiṃcid' is listed as a transcription suspect.)"
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 407, "base": "eva tu necchanti vaibhāṣikāḥ", "probably": "evaṃ tu necchanti vaibhāṣikāḥ (MS 7.12a l.6 'evaṃ tu', looked; Yaś y33157 'evaṃ necchaṃti')"},
+    {"page": 407, "base": "ānāgamyabhūmikaścedbhavati'", "probably": "anāgamyabhūmikaś ced bhavati (stray pencil mark)"},
+    {"page": 407, "base": "kāmarūpāvacārāṇi", "probably": "kāmarūpāvacarāṇi"},
+    {"page": 408, "base": "prayogāntaryavimuktiviśeṣamārgeṣu", "probably": "prayogānantaryavimuktiviśeṣamārgeṣu (MS 7.12b l.6, looked; Yaś y33203); if Pradhan printed it, a misprint to correct"},
+    {"page": 408, "base": "caturṇāmanvajñānānāṃ", "probably": "caturṇām anvayajñānānāṃ (MS 7.13a l.3, looked; Tib rjes su shes pa bzhi); if Pradhan printed it, a misprint to correct"},
+    {"page": 409, "base": "prayogavimuktaviśeṣamārgeṣu", "probably": "prayogavimuktiviśeṣamārgeṣu (MS 7.13b l.12 'vimukti', looked; Yaś y33270); if Pradhan printed it, a misprint to correct"},
+    {"page": 409, "base": "kicidanāgate", "probably": "kiṃcid (see proposal on anāgataṃ)"}
+  ],
+  "notes": "All five MS sides (7.12a–7.14a) are legible; the OCR is noisy (e.g. 'purāgatāni' on 7.12b l.3 seems to be really in the MS, so Pradhan follows the MS there). Considered and not proposed: 'gotre hi labdhe' (Yaś 'gotre 'bhilabdhe', Pradhan fn 2; not better); 'akopyaprativedho 'ṣṭau' (nominative is awkward, Tib has genitive, but the MS reads the same and the sense is clear); Pradhan fn 4/5 (Yaś 'prayogābhijñātrayo…') where Yaś's own vigraha y33289 confirms Pradhan's compound. Tibetan alignment at s13697–s13703 is partly shifted by one sentence."
+}

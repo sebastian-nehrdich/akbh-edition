@@ -1,0 +1,179 @@
+{
+ "tag": "ch9_murakami1993b",
+ "pages": [
+  22,
+  23
+ ],
+ "pages_read": [
+  22,
+  23
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "131",
+   "quote": "-citta-pravasaḥ (p. 477¹⁸). Read -citta-prasavaḥ (=1st ed. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 16,
+   "cited_ref": "p. 477¹⁸",
+   "old": "uttarottaracittapravasaḥ",
+   "new": "uttarottaracittaprasavaḥ",
+   "already": false,
+   "evidence": [
+    "other: Pradhan 1st ed.",
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Book's line count differs from ours (our printed line 16). The Devanagari print in our OCR layer already reads prasavaḥ; only our IAST has pravasaḥ (2nd-ed. reading per the note).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "132",
+   "quote": "'ntaraṃ (p. 477¹⁹). Read 'nantaraṃ (=1st ed. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 17,
+   "cited_ref": "p. 477¹⁹",
+   "old": "yo'ntaraṃ phalotpādana",
+   "new": "yo'nantaraṃ phalotpādana",
+   "already": false,
+   "evidence": [
+    "other: Pradhan 1st ed.",
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print reads yo'nantaraṃ; our IAST has yo'ntaraṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "133",
+   "quote": "so 'nta-pariṇāma-viśiṣṭatvāt (p. 477¹⁹). Read so 'nya-pariṇāma-viśiṣṭatvāt (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 17,
+   "cited_ref": "p. 477¹⁹",
+   "old": "so'ntapariṇāmaviśiṣṭatvāt",
+   "new": "so'nyapariṇāmaviśiṣṭatvāt",
+   "already": false,
+   "evidence": [
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (per our Devanagari OCR) reads so'ntyapariṇāma-; our IAST has so'nta-. Book reads anya- 'different'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "134",
+   "quote": "trividha-karma-pūrvakatve (p. 477²⁰). Read vividha-karma-pūrvakatve (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 18,
+   "cited_ref": "p. 477²⁰",
+   "old": "trividhakarmapūrvakatve'pi",
+   "new": "vividhakarmapūrvakatve'pi",
+   "already": false,
+   "evidence": [
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "135",
+   "quote": "yat-kṛtaṃ (p. 477²¹). Read tat-kṛtaṃ (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 19,
+   "cited_ref": "p. 477²¹",
+   "old": "vā yatkṛtaṃ sāmarthyaṃ",
+   "new": "vā tatkṛtaṃ sāmarthyaṃ",
+   "already": false,
+   "evidence": [
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print already reads तत्कृतं; our IAST has yatkṛtaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "137",
+   "quote": "vikārântaram (p. 478⁶). Read vipākântaram (=Tib. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 478,
+   "pradhan_line": 6,
+   "cited_ref": "p. 478⁶",
+   "old": "punarvikārāntaramutpadyate",
+   "new": "punarvipākāntaramutpadyate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "138",
+   "quote": "abhinivartayanti (p. 478¹¹). Read abhinirvartayanti (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 478,
+   "pradhan_line": 10,
+   "cited_ref": "p. 478¹¹",
+   "old": "phalamabhinivartayantīti",
+   "new": "phalamabhinirvartayantīti",
+   "already": false,
+   "evidence": [
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print already reads अभिनिर्वर्तयन्तीति; our IAST lacks the r.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 22,
+   "printed_page": "140",
+   "note": "139",
+   "quote": "sva-sāmarthya-visarpaṇa (p. 478²³). Read -visarpiṇa[ḥ] (=Y. p. 722¹⁶ =E). ここに著者（Vasubandhu, 世親）は『倶舎論』を傷口に喩え、諸の読者を猛毒に喩えている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 478,
+   "pradhan_line": 22,
+   "cited_ref": "p. 478²³",
+   "old": "svasāmarthyavisarpaṇa iti",
+   "new": "svasāmarthyavisarpiṇa iti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note",
+    "other: E (English translation)"
+   ],
+   "stance": "emends",
+   "comment": "Book reads -visarpiṇa[ḥ]; before iti the visarga drops by sandhi, so new = visarpiṇa iti. Pradhan's own footnote 8 gives G. Y. °sarpiṇaḥ. Pradhan print reads °visarpaṇe; our IAST has °visarpaṇa. Y. p. 722 is cited as support only.",
+   "audit": "corrected"
+  }
+ ]
+}

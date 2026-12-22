@@ -1,0 +1,132 @@
+{
+  "chunk": "p055-057",
+  "proposals": [
+    {
+      "page": 55,
+      "pradhan": "cetasa ārakṣeti nikāyāntarītāḥ sūtre paṭhanti",
+      "proposed": "cetasa ārakṣeti nikāyāntarīyāḥ sūtre paṭhanti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 2.14b: line 6 ends 'nikāyā', line 7 begins clearly 'ntarīyāḥ sūtre paṭhanti'.",
+        "tib": "sde ba gzhan dag gi mdo las: 'in the sūtra of other schools', i.e. nikāyāntarīyāḥ.",
+        "xuanzang": "餘部經中: 'in the sūtras of other schools'.",
+        "paramartha": "於餘部經中說.",
+        "yasomitra": "not commented here; Yaś uses nikāyāntarīya- elsewhere (y2713, y10729).",
+        "pradhan_fn": "none",
+        "other": "nikāyāntarītāḥ is not a word; nikāyāntarīya 'belonging to another school' is the standard Bhāṣya term. Could be a slip of our transcription rather than of Pradhan."
+      },
+      "ms_ref": [{"side": "2.14b", "line": 6}, {"side": "2.14b", "line": 7}],
+      "witnesses": {"MS": "nikāyā|ntarīyāḥ", "Tib": "sde ba gzhan dag", "T1558": "餘部", "T1559": "餘部"},
+      "rationale": "Pradhan's nikāyāntarītāḥ is a non-word. The MS clearly reads nikāyāntarīyāḥ, the normal term for 'adherents of another school', which the translations also render."
+    },
+    {
+      "page": 56,
+      "pradhan": "dharmāṇāmabhāvanā'pramāda vipakṣo",
+      "proposed": "dharmāṇām abhāvanā bhāvanāvipakṣo",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 2.15b line 2 (right half): 'dharmāṇām abhāvanā 'pramādavipakṣo dharmaḥ'. The MS agrees with Pradhan.",
+        "tib": "bsgom pa'i mi mthun pa'i phyogs kyi chos so = bhāvanāvipakṣo dharmaḥ (the D4091 copy too: bsgom pa'i mi mthun pa'i phyogs).",
+        "xuanzang": "是修諸善所對治法: 'the dharma opposed to cultivating the good' = bhāvanā-vipakṣa.",
+        "paramartha": "此是修習善法對治: opposed to cultivation (bhāvanā).",
+        "yasomitra": "y6681-6683: pratīka 'bhāvanāvipakṣo dharma iti', explained 'bhāvanāyā abhāvamātrapratipattir mā bhūd iti bhāvanāvipakṣa ity āha. evaṃ kauśīdyādiṣv api vyākhyeyam'.",
+        "pradhan_fn": "p.56 fn2: Y. adds bhāvanā; fn3: D. bhāvanāvipakṣabhūto.",
+        "other": "The point, made explicit by Yaśomitra, is that pramāda is not the mere absence (abhāva) of bhāvanā but a positive dharma opposed to bhāvanā. 'apramādavipakṣa' could be a scribal assimilation to the following vīryavipakṣaḥ and śraddhāvipakṣaḥ."
+      },
+      "ms_ref": [{"side": "2.15b", "line": 2}],
+      "witnesses": {"MS": "abhāvanā 'pramādavipakṣo dharmaḥ", "Tib": "bsgom pa'i mi mthun pa'i phyogs kyi chos", "T1558": "是修諸善所對治法", "T1559": "此是修習善法對治", "Yaś": "bhāvanāvipakṣo dharma iti"},
+      "rationale": "Yaśomitra's pratīka and his comment, the Tibetan and both Chinese versions all read 'opposed to bhāvanā'. Yaśomitra explains that the wording is chosen so that pramāda is not taken as the mere absence of bhāvanā, which assumes bhāvanāvipakṣaḥ. The MS reading apramādavipakṣaḥ is a reasonable alternative, but it is isolated and probably assimilated to the parallel definitions."
+    },
+    {
+      "page": 56,
+      "pradhan": "nanu cābhidharme daśa kleśamahābhūmikāḥ paṭhyante -",
+      "proposed": "nanu cābhidharme daśa kleśamahābhūmikāḥ paṭhyante / na cātra styānaṃ paṭhyate /",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 2.15b line 7: '...mahābhūmikāḥ paṭhyante / na cātra styānaṃ paṭhyate / āśraddhyaṃ kauśīdyaṃ muṣitasmṛtitā...'. The words are clearly written.",
+        "tib": "The aligned segments (66a-4/5, 66a-7) do not show the clause. Segment 66a-6, which falls exactly here, is not displayed in the dossier, so the Tibetan cannot be judged.",
+        "xuanzang": "豈不根本阿毘達磨中說有十種大煩惱地法，又於彼論不說惛沈。何者十？: 'and that treatise does not mention styāna'.",
+        "paramartha": "於阿毘達磨藏中不說十法為惑大地耶？彼中亦不說無安。: 'nor does it mention styāna (無安) there'.",
+        "yasomitra": "y6692 'na cātra styānaṃ paṭhyate ity abhidharme'; y6736-6738 'yat tūktaṃ na cātra styānaṃ paṭhyata iti. tān pratibravīti. styānaṃ punar iṣyata iti vistaraḥ'.",
+        "pradhan_fn": "none",
+        "other": "The reply 'styānaṃ punar iṣyate ... tasyāpāṭhe kasyāparādhaḥ' (p.56) answers exactly this objection. Without it, the reply has nothing to respond to."
+      },
+      "ms_ref": [{"side": "2.15b", "line": 7}],
+      "witnesses": {"MS": "paṭhyante / na cātra styānaṃ paṭhyate / āśraddhyaṃ", "T1558": "又於彼論不說惛沈", "T1559": "彼中亦不說無安", "Yaś": "na cātra styānaṃ paṭhyate"},
+      "rationale": "The MS, both Chinese translations and Yaśomitra, who quotes the clause twice and says the later passage replies to it, all have 'na cātra styānaṃ paṭhyate'. Vasubandhu's later reply ('styāna is held to accompany all kleśas, so whose fault is its omission?') presupposes it. Pradhan dropped the clause."
+    },
+    {
+      "page": 56,
+      "pradhan": "prāptijño devānāṃ priyo na tviṣṭajñaḥ",
+      "proposed": "prāptijño devānāṃ priyo na tv iṣṭijñaḥ",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 2.15b line 9 (right half): 'prāptijño devānāṃ priyo na tviṣṭijñaḥ', with the i-vowel sign clearly on ṣṭi.",
+        "tib": "'dod pa shes pa ni ma yin no: 'does not know the intention (iṣṭi)'; the following question is 'di la 'dod pa gang yin.",
+        "xuanzang": "不閑意旨 / 意旨者何: 'intention'.",
+        "paramartha": "不知術 / 此中何者為術.",
+        "yasomitra": "y6693 pratīka 'prāptijño devānāṃ priyo na tv iṣṭijña iti'; gloss 'na tv ācāryāṇām iṣṭim icchāṃ jānīte'.",
+        "pradhan_fn": "none",
+        "other": "The next sentence asks 'kā punar atreṣṭiḥ', taking up iṣṭi. The contrast is prāpti-jña / iṣṭi-jña."
+      },
+      "ms_ref": [{"side": "2.15b", "line": 9}],
+      "witnesses": {"MS": "na tviṣṭijñaḥ", "Tib": "'dod pa shes pa ni ma yin", "T1558": "不閑意旨", "T1559": "不知術", "Yaś": "na tv iṣṭijña iti"},
+      "rationale": "The word play contrasts knowing the letter (prāpti) with knowing the intention (iṣṭi), and the next question 'kā punar atreṣṭiḥ' takes up iṣṭi. The MS and Yaśomitra's pratīka both read iṣṭijñaḥ. Pradhan's iṣṭajñaḥ breaks the parallel and the link to the next sentence."
+    },
+    {
+      "page": 56,
+      "pradhan": "tṛtīyā muṣitasmṛtyādayaḥ",
+      "proposed": "tṛtīyā smṛtyādayaḥ",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 2.16a line 2: 'tṛtīyā muṣitasmṛtyādayaḥ pañca kliṣṭā yathoktāḥ'. The MS agrees with Pradhan.",
+        "tib": "gsum pa ni dran pa la sogs pa nyon mongs pa can lnga ji skad bshad pa rnams so = smṛtyādayaḥ pañca kliṣṭāḥ (no brjed ngas).",
+        "xuanzang": "第三句，謂如前說念等五法: smṛti etc.",
+        "paramartha": "第三句謂念等五法: smṛti etc.",
+        "yasomitra": "y6722 pratīka 'tṛtīyā smṛtyādaya iti', glossed 'ye muṣitasmṛtyādayaḥ pañca yathoktāḥ. ete hi mahābhūmikāḥ kleśamahābhūmikāś ca'. In his variant tetralemma, y6733: 'tṛtīyā smṛtyādayaś catvāraḥ'.",
+        "pradhan_fn": "p.56 fn5: Y. omits muṣita.",
+        "other": "The third koṭi contains mahābhūmikas that are also kleśamahābhūmikas: smṛti, samādhi, prajñā, manaskāra and adhimokṣa in their defiled form. 'smṛtyādayaḥ ... kliṣṭāḥ' says exactly this, while 'muṣitasmṛti' already means defiled smṛti, which makes kliṣṭāḥ redundant."
+      },
+      "ms_ref": [{"side": "2.16a", "line": 2}],
+      "witnesses": {"MS": "muṣitasmṛtyādayaḥ pañca kliṣṭā", "Tib": "dran pa la sogs pa nyon mongs pa can lnga", "T1558": "念等五法", "T1559": "念等五法", "Yaś": "tṛtīyā smṛtyādaya iti"},
+      "rationale": "Yaśomitra's pratīka and all three translations have 'smṛti etc.', and with kliṣṭāḥ that gives the precise sense of the third koṭi. The MS's muṣita- may be a gloss drawn in from the preceding argument. Because the MS supports Pradhan and Yaśomitra glosses with muṣitasmṛtyādayaḥ, the case is only possible."
+    },
+    {
+      "page": 57,
+      "pradhan": "aśu-bhālambanaścālobho'śubha iti",
+      "proposed": "aśubhālambanaścālobho'śubheti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 2.17a line 2: '...bhālambanaś cālobho 'śubheti loke 'pi ca dṛṣṭaḥ'. The MS reads aśubheti (= aśubhā iti).",
+        "tib": "mi sdug pa zhes bya ba: gender not shown.",
+        "xuanzang": "緣不淨無貪說為不淨: gender not shown.",
+        "paramartha": "說名不淨觀 ('contemplation of the impure'): agrees in sense with aśubhā [bhāvanā].",
+        "yasomitra": "y6833-6835: 'aśubhālambanaḥ alobhaḥ aśubhety ucyate. bhāvanāsaṃbaddhatvāt strīliṃganirdeśaḥ. aśubhā bhāvaneti.' Yaśomitra explicitly comments on the feminine.",
+        "pradhan_fn": "p.57 fn9: MS. ...śubheti.",
+        "other": "aśubhā is the usual name of the meditation (aśubhā bhāvanā), cf. Kośa VI."
+      },
+      "ms_ref": [{"side": "2.17a", "line": 2}],
+      "witnesses": {"MS": "'śubheti", "T1559": "不淨觀", "Yaś": "aśubhety ucyate ... strīliṃganirdeśaḥ"},
+      "rationale": "The MS reads aśubheti, and Yaśomitra comments on the feminine gender of the word ('feminine because it is connected with bhāvanā'), so his text had aśubhā. Pradhan's masculine aśubha iti normalises to agree with alobhaḥ and loses the reading the commentator explains."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 55, "base": "ime daśa dharmā kuśale", "probably": "ime daśa dharmāḥ kuśale"},
+    {"page": 55, "base": "bodhyaṅgānu Kūlyāt", "probably": "bodhyaṅgānukūlyāt"},
+    {"page": 55, "base": "7pratighaḥ", "probably": "pratighaḥ (footnote siglum 7)"},
+    {"page": 55, "base": "kathamidānīmetadyokṣyate+", "probably": "kathamidānīmetadyokṣyate"},
+    {"page": 56, "base": "kauśīdyamā śraddhyaṃ", "probably": "kauśīdyamāśraddhyaṃ"},
+    {"page": 56, "base": "nāmāvidyā'jñānamasaṃ prakhyānam", "probably": "nāmāvidyā'jñānamasaṃprakhyānam"},
+    {"page": 56, "base": "ye mahā- bhūmikāḥ", "probably": "ye mahābhūmikāḥ"},
+    {"page": 57, "base": "krodhopanāhaśāṭhye rṣyāpradāsaṃrakṣamatsarāḥ", "probably": "krodhopanāhaśāṭhyerṣyāpradāsamrakṣamatsarāḥ"},
+    {"page": 57, "base": "parīttakle-śabhūmikāḥ", "probably": "parīttakleśabhūmikāḥ"},
+    {"page": 57, "base": "bhūmireśāṃ", "probably": "bhūmireṣāṃ"}
+  ],
+  "notes": "Sides 2.14a–2.17b are legible; the passages used here were checked on the images. The Tibetan alignment skips segment D4090 66a-6 exactly where the MS and both Chinese versions have 'na cātra styānaṃ paṭhyate', so the Tibetan evidence for that omission could not be checked. Not proposed: MS 'yā smai teṣv avahitatā' (p.55, fn4; unclear, probably corrupt); MS 'atrāpyevaṃ' for 'anyatrāpyevaṃ' (Tib gzhan la lar supports Pradhan); MS 'samādhyanuguṇatvāc ca' for '-tvāt tu' (Tib mod kyi supports tu); D omission of 'akuśalam' on p.57 (the MS has it, and Pradhan's text is acceptable)."
+}

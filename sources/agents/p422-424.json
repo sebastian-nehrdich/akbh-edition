@@ -1,0 +1,310 @@
+{
+ "chunk": "p422-424",
+ "proposals": [
+  {
+   "page": 422,
+   "pradhan": "anupūrvāvasthāntara maraṇābhiniṣpatteḥ",
+   "proposed": "anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 7.20b line 9 (row 6 L) checked: ...avasthāntarasmaraṇābhiniṣpatteḥ / sthānagotrā..., with the conjunct sma before raṇā; OCR likewise 'smaraṇābhiniṣpatteḥ'.",
+    "tib": "mthar gyis sngon gyi gnas gzhan rjes su dran pas mngon par 'grub pa'i phyir: 'dran pa' = smaraṇa (recollection), not 'chi ba (death).",
+    "xuanzang": "漸次憶念分位差別方得成故: 憶念 = smaraṇa.",
+    "paramartha": "憶持位差別次第所生故: 憶持 = smaraṇa.",
+    "yasomitra": "y34257 pratīka: 'pūrvenivāsānusmṛtir api nāsty anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ'; y34258 gloss 'anupūrvam ātmano 'vasthāntarāṇi smaranto niṣpādayanti'.",
+    "pradhan_fn": "none at this word",
+    "other": "The procedure described just below (s14054–56) is recollecting the earlier states one by one back to the intermediate state; 'death' makes no sense here. The space in the base text may mean the 's' was lost in our transcription of Pradhan; if Pradhan printed 'smaraṇā', move this to transcription suspects."
+   },
+   "ms_ref": [
+    {
+     "side": "7.20b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "avasthāntarasmaraṇābhiniṣpatteḥ",
+    "Tib": "gnas gzhan rjes su dran pas mngon par 'grub pa'i phyir",
+    "T1558": "漸次憶念分位差別方得成故",
+    "T1559": "憶持位差別次第所生故",
+    "Yaś": "anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ (y34257)"
+   },
+   "rationale": "The superknowledge of former lives is produced by recollecting (smaraṇa) successive states, not by 'death' (maraṇa). MS, Yaśomitra's pratīka, the Tibetan and both Chinese versions all read or render smaraṇa."
+  },
+  {
+   "page": 422,
+   "pradhan": "pūrvanivāsasmṛtirapyanupūrvāvasthāntara",
+   "proposed": "pūrvanivāsasmṛtir api nāsty anupūrvāvasthāntara",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 7.20b lines 8–9 checked: line 8 ends '...tvāt pūrvanivāsasmṛti', line 9 begins 'r apy anupūrvā...': the MS has no nāsti (agrees with Pradhan).",
+    "tib": "sngon gyi gnas rjes su dran pa yang med de ...: 'yang med' = api nāsti.",
+    "xuanzang": "summarises all three reasons and closes with 依無色地無如是能; no word-level help.",
+    "paramartha": "宿住念通慧...亦不以無色定地為依止: explicit negation in this clause.",
+    "yasomitra": "y34257 pratīka: 'pūrvenivāsānusmṛtir api nāsty anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ'.",
+    "pradhan_fn": "fn 3: Y. pūrvanivāsānu° (Pradhan notes Yaśomitra's form of the compound here, not the nāsti).",
+    "other": "Parallel with the preceding sentence 'cetaḥparyāyābhijñāpi nāsti rūpatīrthyābhiniṣpādyatvāt'."
+   },
+   "ms_ref": [
+    {
+     "side": "7.20b",
+     "line": 8
+    },
+    {
+     "side": "7.20b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "pūrvanivāsasmṛtir apy anupūrvā° (no nāsti)",
+    "Tib": "sngon gyi gnas rjes su dran pa yang med de",
+    "T1559": "亦不以無色定地為依止",
+    "Yaś": "pūrvenivāsānusmṛtir api nāsty (y34257)"
+   },
+   "rationale": "Yaśomitra's pratīka and the Tibetan have nāsti, which makes this sentence match the one before it. The MS and Pradhan leave it out, which is a tolerable ellipsis after 'api'. So the addition is likely but not required."
+  },
+  {
+   "page": 422,
+   "pradhan": "samanantaraniruddhamanovijñāno nimittamudgṛhya",
+   "proposed": "samanantaraniruddhamanovijñānān nimittamudgṛhya",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 7.20b line 12 checked: '...niruddhamanovijñā[na/no]nnimittamud...': the conjunct nni is clearly written, which points to ablative -ān + nimittam. The vowel sign on the preceding na is not clear. OCR: 'manovijñāno nnimitta'.",
+    "tib": "yid kyi rnam par shes pa 'gags ma thag pa'i mtshan ma bzung nas: 'having taken the sign of the just-ceased mental consciousness'. The vijñāna is where the sign is taken from, not an attribute of the practitioner.",
+    "xuanzang": "先自審察次前滅心: first examines the just-ceased mind (the object).",
+    "paramartha": "從前次第觀察滅自識相已: observes the sign of one's ceased consciousness.",
+    "yasomitra": "y34296: 'samanaṃtaraniruddhān manovijñānāt parakīyān nimittam udgṛhyeti' (an ablative construction, adapted to the other-person case).",
+    "pradhan_fn": "fn 5: Ms. nimittamutgṛhya (spelling only).",
+    "other": "With nominative -vijñāno the compound becomes a bahuvrīhi of the practitioner, 'one whose mental consciousness has just ceased', which is nonsense for someone in meditation."
+   },
+   "ms_ref": [
+    {
+     "side": "7.20b",
+     "line": 12
+    }
+   ],
+   "witnesses": {
+    "MS": "°manovijñā(n)ānnimittam (nni conjunct)",
+    "Tib": "yid kyi rnam par shes pa 'gags ma thag pa'i mtshan ma bzung nas",
+    "T1558": "先自審察次前滅心",
+    "T1559": "從前次第觀察滅自識相已",
+    "Yaś": "samanaṃtaraniruddhān manovijñānāt ... nimittam udgṛhya (y34296)"
+   },
+   "rationale": "The sign is taken from the mental consciousness that has just ceased. The ablative 'manovijñānān nimittam' is what Yaśomitra's paraphrase and the Tibetan construe, and the MS's nni conjunct supports it. Pradhan's nominative 'manovijñāno' makes the meditator someone 'whose mental consciousness has ceased'."
+  },
+  {
+   "page": 422,
+   "pradhan": "tato'ntarābhavasyaikakṣaṇaṃ maraṇe'pi niṣpanno bhavati",
+   "proposed": "tato'ntarābhavasyaikakṣaṇasmaraṇe'pi niṣpanno bhavati",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 7.21a line 2 (first full row) checked: 'tato 'ntarābhavasyaikakṣaṇasmaraṇe 'pi niṣpanno bhava[ti]', with sma clearly written; OCR '...ekakṣaṇa smaraṇe 'pi'.",
+    "tib": "de nas srid pa bar ma'i skad cig ma gcig dran na yang grub pa yin no: 'dran na' = smaraṇe.",
+    "xuanzang": "乃至能憶知中有前一念: 憶知 = smaraṇa.",
+    "paramartha": "次由憶持中陰一剎那故，此通已成: 憶持.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The meditator does not die; he succeeds once he recollects even one moment of the intermediate state. As at 'avasthāntarasmaraṇā' above, the 's' may have been lost in our transcription; if Pradhan has the right reading, treat this as a transcription suspect."
+   },
+   "ms_ref": [
+    {
+     "side": "7.21a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "ekakṣaṇasmaraṇe 'pi",
+    "Tib": "skad cig ma gcig dran na yang grub pa",
+    "T1558": "乃至能憶知中有前一念",
+    "T1559": "由憶持中陰一剎那故"
+   },
+   "rationale": "The superknowledge is achieved 'even on recollecting a single moment of the intermediate existence' (ekakṣaṇasmaraṇe). Pradhan's 'ekakṣaṇaṃ maraṇe' (death) gives no sense. The MS, the Tibetan and both Chinese versions all have 'recollection'."
+  },
+  {
+   "page": 422,
+   "pradhan": "tāṃ bhūmiṃ tayā gacchati / nirmiṇoti vā adharāṃ nottarām",
+   "proposed": "tāṃ bhūmiṃ tayā gacchati nirmiṇoti vā, adharāṃ, nottarām",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 7.21a lines 5–6 checked: 'gacchati' falls at the end of row 4, with a mark after it that the OCR reads as //. Line 6 'nirmiṇoti vā [s?]adharāṃ nottarām'; the sign before dharāṃ is unclear (avagraha or sva). MS punctuation carries little weight here.",
+    "tib": "rdzu 'phrul gyi mngon par shes pa gang yin pa des sa de'am 'og mar 'gro ba'am sprul par byed kyi gong du ni ma yin no: 'goes or creates in that level or a lower one, not higher'. Both verbs govern both levels.",
+    "xuanzang": "於自下地行化自在，於上不然: going (行) and creating (化) both in own and lower levels.",
+    "paramartha": "由此得行此地及化生等諸物，或於下地非於上地.",
+    "yasomitra": "not commented at word level",
+    "pradhan_fn": "fn 8: Ms. yat bhūmikā (spelling only)",
+    "other": "The kārikā 'svādhobhūviṣayāḥ' covers both going and creating. The next sentence (divyaśrotra: svabhūmikam eva ... adharabhūmikaṃ vā nordhvabhūmikam) has the same three-part pattern."
+   },
+   "ms_ref": [
+    {
+     "side": "7.21a",
+     "line": 5
+    },
+    {
+     "side": "7.21a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "tayā gacchat(i) [mark] nirmiṇoti vā ?dharāṃ nottarām",
+    "Tib": "sa de'am 'og mar 'gro ba'am sprul par byed kyi gong du ni ma yin no",
+    "T1558": "於自下地行化自在，於上不然",
+    "T1559": "得行此地及化生等諸物，或於下地非於上地"
+   },
+   "rationale": "Pradhan's daṇḍa after gacchati makes 'adharāṃ nottarām' apply only to nirmiṇoti. All translations take 'goes or creates' together, with 'that level or a lower one, not a higher one' governing both. The sentence should be run on."
+  },
+  {
+   "page": 423,
+   "pradhan": "kathaṃ tarhi \"cyutopapādajñānenaiva jānāti amī bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatāḥ\" ityevamādi",
+   "proposed": "kathaṃ tarhi cyutopapādajñānenaiva jānāti \"amī bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatāḥ\" ityevamādi",
+   "type": "quotation boundary",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "7.21b line 2 (OCR '...ka thaṃ ta rhi sta to ya thā ba jrā ne nai va jā nā ti / a nī bha va nta...'). The MS has no quotation marks, so its evidence is only that the wording is the same; image not needed for punctuation.",
+    "tib": "'chi 'pho dang skye ba shes pas 'di ltar sems can 'di dag ni lus kyi nyes par spyad pa dang ldan no zhes bya ba de lta bu la sogs par shes she na: the quoted words are 'sems can 'di dag ni ... ldan no'; 'shes' (jānāti) stands outside the zhes-quotation.",
+    "xuanzang": "何緣說死生智知有情類由現身中成身語意諸惡行等: the 'knows' belongs to the frame.",
+    "paramartha": "死生通慧云何能知如此？如經言：是彼眾生與身邪行相應...: the sūtra quotation begins with 'these beings'.",
+    "yasomitra": "y34318: 'kathaṃ tarhi cyutyupapādajñānenāmī bata bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā ity evamādi'.",
+    "pradhan_fn": "fn 2–4 (Y. cyutyupapāda; Y. omits jānāti; Y. adds bata) concern wording, not the boundary.",
+    "other": "'amī bata bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatāḥ ...' is the canonical divyacakṣus formula. 'cyutopapādajñānenaiva jānāti' is Vasubandhu's frame of the objection."
+   },
+   "ms_ref": [
+    {
+     "side": "7.21b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "Tib": "'chi 'pho dang skye ba shes pas 'di ltar 'sems can 'di dag ni ... ldan no' zhes ... shes",
+    "T1559": "如經言：是彼眾生與身邪行相應",
+    "Yaś": "cyutyupapādajñānenāmī bata bhavantaḥ sattvāḥ ... ity evamādi (y34318)"
+   },
+   "rationale": "The words quoted from the sūtra are only 'amī bhavantaḥ sattvāḥ ... samanvāgatāḥ'. The opponent's claim that one knows this by the knowledge of death and rebirth is his own framing, which is why the answer is 'na tat tena jānāti'. The opening quotation mark belongs before 'amī'."
+  },
+  {
+   "page": 424,
+   "pradhan": "kiṃ punarete abhijñe śaikṣyasya nocyete",
+   "proposed": "kiṃ punarete abhijñe śaikṣyasya neṣyete",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 7.22a line 3 checked (right part): '...kiṃ punar ete 'bhijñe śaikṣasya neṣyete yataḥ śaikṣyau vidye...'. The verb after śaikṣasya is ne + ṣya-conjunct + te, not nocyete; OCR 'nevyete'.",
+    "tib": "mngon par shes pa 'di dag slob pa'i yin par mi 'dod dam zhe na: 'mi 'dod' = neṣyete. Only the following question uses 'mi bya' (nocyete).",
+    "xuanzang": "paraphrases the answer only (有學身中有愚闇故，雖有前二不立為明); no help.",
+    "paramartha": "若爾，云何不許此二通慧名有學？: 不許 = na iṣyete.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The kārikā answer begins 'iṣṭe śaikṣasya, nokte tu vidye'. This answers both parts: the two are accepted (iṣṭe) for the trainee, but are not called vidyā (nokte). So the first question must be about acceptance (neṣyete), the second about naming (nocyete)."
+   },
+   "ms_ref": [
+    {
+     "side": "7.22a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "śaikṣasya neṣyete",
+    "Tib": "slob pa'i yin par mi 'dod dam",
+    "T1559": "云何不許此二通慧名有學",
+    "Yaś": "not commented"
+   },
+   "rationale": "Pradhan repeats 'nocyete' in both questions, so the kārikā's 'iṣṭe' has nothing to answer. The MS reads neṣyete, the Tibetan and Paramārtha render 'are not accepted', and the kārikā's answer 'iṣṭe ... nokte tu' presupposes exactly this pair of questions."
+  },
+  {
+   "page": 424,
+   "pradhan": "ṛddhyādeśane hi vidyayā vikriyete",
+   "proposed": "ṛddhyādeśane hi vidyayāpi kriyete",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 7.22a line 10 checked: '...deśane hi vidyayāpi kriyete / asti hi ...', with 'pi' clearly written after vidyayā; OCR 'vidyayāpikriyete'.",
+    "tib": "rdzu 'phrul dang kun brjod pa dag ni rig sngags kyis kyang byed de: 'kyis kyang byed' = vidyayāpi kriyete.",
+    "xuanzang": "謂前二導呪術亦能，不但由通故非決定: 亦 = api.",
+    "paramartha": "如意成導、記心導，由明可作: 'can be done by a spell'.",
+    "yasomitra": "not commented (y34399–34401 gloss avyabhicāritvāt only)",
+    "pradhan_fn": "fn 6: Ms. deśene (Pradhan records only that).",
+    "other": "The argument is that the first two marvels are not unfailing because they can also be done by spells (Gāndhārī, Īkṣaṇikā). 'vikriyete' ('are altered') gives no sense."
+   },
+   "ms_ref": [
+    {
+     "side": "7.22a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vidyayāpi kriyete",
+    "Tib": "rig sngags kyis kyang byed de",
+    "T1558": "呪術亦能",
+    "T1559": "由明可作",
+    "Yaś": "not commented"
+   },
+   "rationale": "Pradhan read the MS's 'pi' as 'vi' and joined it to the verb. The MS has 'vidyayāpi kriyete', and the Tibetan (kyang) and Xuanzang (亦) render the 'api': the marvels of magic power and mind-reading are performed by spells too, so they are not unfailing."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 422,
+   "base": "rūpatirthyābhiniṣpādyatvāt",
+   "probably": "rūpatīrthyābhiniṣpādyatvāt"
+  },
+  {
+   "page": 422,
+   "base": "yāvatsaṃ dhicittam",
+   "probably": "yāvatsaṃdhicittam"
+  },
+  {
+   "page": 422,
+   "base": "laghatvaśabdālokamanasikaraṇaṃ",
+   "probably": "laghutvaśabdālokamanasikaraṇaṃ"
+  },
+  {
+   "page": 422,
+   "base": "ṛddhayabhijñā",
+   "probably": "ṛddhyabhijñā"
+  },
+  {
+   "page": 422,
+   "base": "trīpyupasthānāni",
+   "probably": "trīṇyupasthānāni"
+  },
+  {
+   "page": 423,
+   "base": "cittacaittālambana-tvāt",
+   "probably": "cittacaittālambanatvāt"
+  },
+  {
+   "page": 423,
+   "base": "ādyaṃ śrotrāddhicakṣuṣi // //",
+   "probably": "ādyaṃ śrotrarddhicakṣuṣī //44//"
+  },
+  {
+   "page": 423,
+   "base": "nivartta-nāt",
+   "probably": "nivartanāt"
+  },
+  {
+   "page": 423,
+   "base": "yathākramam /9 āsāṃ",
+   "probably": "yathākramam / āsāṃ (footnote digit 9)"
+  },
+  {
+   "page": 424,
+   "base": "tatsaṃtānamudbhūvāt",
+   "probably": "tatsaṃtānasamudbhavāt"
+  },
+  {
+   "page": 424,
+   "base": "naiva tu te śaikṣyo nāśaikṣyau",
+   "probably": "naiva tu te śaikṣyau nāśaikṣyau"
+  },
+  {
+   "page": 424,
+   "base": "hiteṣṭaphalayojanāt 5 //47//",
+   "probably": "hiteṣṭaphalayojanāt //47// (footnote digit 5)"
+  }
+ ],
+ "notes": "MS sides 7.20b, 7.21a, 7.21b and 7.22a are legible; I checked the relevant lines on the images. On 7.21a, dossier line 1 is a short top-margin line, so the first full text row is line 2. On 7.22a, line 1 is a marginal insertion (…māvidya / na hi sāvidya…). Two places (avasthāntara maraṇā°, ekakṣaṇaṃ maraṇe) show smaraṇa → maraṇa. Check against the printed Pradhan whether he misprinted these or our OCR dropped the 's'. Places looked at and not proposed: 'kīdṛśe 'pi me kāye' (Yaś paraphrases with īdṛśe; the MS image is unclear but seems to agree with Pradhan); 'tatsamanantaraprātilomyena' (Y. tatprātilomyena, but the MS has tatsamanantara°); 'amī bata bhavantaḥ' (Y. adds bata, the MS lacks it, the Tibetan does not show it); 'pūrvāparānta' vs Yaś 'pūrvāntāparānta' (the MS agrees with Pradhan); 'asti hi ca gāndhārī' (the MS sign after hi is unclear, ca or ra). The Tibetan D4091/D4095 entries are other recensions or commentaries mixed into the alignment; I relied on D4090-2 where they differ."
+}

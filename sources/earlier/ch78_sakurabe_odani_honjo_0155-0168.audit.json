@@ -1,0 +1,573 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 107,
+ "items": [
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "4",
+   "quote": "bhūmīḥ/ は平川索引により / bhūmīḥ に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 446,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 445,1 section",
+   "old": "bhūmīḥ/ aṣṭāviti",
+   "new": "/ bhūmīr aṣṭāviti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Gloss division in the explanation of k.18: 'dvidheti sāsravānāsravā / bhūmīr aṣṭāv iti' (translation: 「二種の」とは、有漏と無漏との、である。「八地を」とは...). Pradhan/our text puts the daṇḍa after bhūmīḥ (445,18-446,1).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "1",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 445,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "kiṃ tarhi / caturdhā",
+   "new": "kiṃ tarhi [iti cet] / caturdhā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Tib supplement in the translation: 「ではどうであるか〔といえば〕①」. The book gives no Sanskrit; '[iti cet]' is only our retroversion placeholder for the supplied 'if asked' (Tib zhe na?). Pradhan 445,2.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "3",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 445,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "tadevaikamiti",
+   "new": "tadevaikam [utpadyate] iti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「その同じ一つが〔生起する〕、と」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "6",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tasmādākiṃcanyāyatanam / evaṃ punaḥ",
+   "new": "tasmādākiṃcanyāyatanam [samāpadyate] / evaṃ punaḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「それから無所有処に〔入る〕」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "7",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "tasmādanāsravamākiṃcanyāyatanam",
+   "new": "tasmādanāsravamākiṃcanyāyatanam [samāpadyate]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「そこから無漏の無所有処に〔入り〕」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 156,
+   "printed_page": "284",
+   "note": "8",
+   "quote": "チベット訳には「等至に入るとき」はある。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "evaṃ punaḥ pratilomam / tadā",
+   "new": "evaṃ punaḥ pratilomam [samāpadyate] / tadā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「さらに、逆に〔上地から下地へ〕、同様に〔...諸地の等至に入るとき〕」; the note says the Tibetan has 'when entering the samāpatti'. No Sanskrit given.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "286",
+   "note": "1",
+   "quote": "この本頌の a 句と b 句の間に dhyānāśrayā eva という注釈の語が挿入されているが、チベット訳にも両漢訳にもないので削除する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 446,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 446,11 section (k.19cd)",
+   "old": "svādhobhūmyāśrayā eva dhyānāśrayā eva dhyānārūpyāḥ",
+   "new": "svādhobhūmyāśrayā eva dhyānārūpyāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 19cd: the commentarial words dhyānāśrayā eva inserted between pādas are deleted.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "286",
+   "note": "3",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "śeṣāṇi svasyāṃ bhūmāvadhaśceti",
+   "new": "[evaṃ] śeṣāṇi svasyāṃ bhūmāvadhaśceti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「〔同様に、〕その他の〔諸等至〕は」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "286",
+   "note": "6",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "bhūmāvadhaśceti / kiṃ",
+   "new": "bhūmāvadhaśca [saṃmukhīkriyante] iti / kiṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「下〔地の身〕において〔現起する〕」. [audit: note printed on p.286, not 287]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "286",
+   "note": "7",
+   "quote": "tasmāt はチベット訳により yasmāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 446,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "tasmāttasya vṛthā'dharam",
+   "new": "yasmāttasya vṛthā'dharam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "k.19d introduced by kiṃ kāraṇam ... ; translation 「そのゆえは、かれにとって下〔地の等至〕は無用である からである」. [audit: note printed on p.286, not 287]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "286",
+   "note": "8",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 446,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "bhavāgre tūpapannasyānāsravā",
+   "new": "bhavāgre tūpapannasyāryasyānāsravā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「有頂に生まれた〔聖〕者には」. [audit: note printed on p.286, not 287]",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 158,
+   "printed_page": "289",
+   "note": "3",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 447,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "svordhvabhūmyālambanatvāt",
+   "new": "svordhvabhūmyālambanatvāt",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「〔この定は〕自〔地〕③と上地とを所縁とする」: the bracketed 〔地〕 is supplied from Tib, but the Sanskrit compound svordhvabhūmi- already implies it, so no Sanskrit change follows. Kept as uncertain; previous placeholder '[Tib supplement]' removed.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 158,
+   "printed_page": "289",
+   "note": "4",
+   "quote": "-pakṣyo は -pakṣo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 447,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "sarvānvayajñānapakṣayo na",
+   "new": "sarvānvayajñānapakṣo na",
+   "already": false,
+   "evidence": [
+    "other: no source stated (cf. Pradhan fn. 2: Y. °pakṣo)"
+   ],
+   "stance": "emends",
+   "comment": "Book quotes Pradhan as -pakṣyo; our transcription reads -pakṣayo (printed पक्षयोः).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 160,
+   "printed_page": "292",
+   "note": "1",
+   "quote": "dhyānānāṃ rūpyārūpyāṇāṃ は写本とチベット訳を参考に dhyānārūpyāṇāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 447,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 447,10 section",
+   "old": "dhyānānāṃ rūpyārūpyāṇām",
+   "new": "dhyānārūpyāṇām",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "eṣāṃ ca punas trividhānāṃ dhyānārūpyāṇām; Pradhan fn. 3 Ms. rūpyāṇāṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 160,
+   "printed_page": "292",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 447,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "kleśāḥ, na śuddhakena",
+   "new": "kleśāḥ, na śuddhakena [prahīyante]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「浄〔等至〕によっては〔断ぜられ〕ない」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "297",
+   "note": "1",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 448,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "sāmantakaṃ cocyate dhyānāntaraṃ ca",
+   "new": "sāmantakaṃ cocyate dhyānāntaraṃ ca [ucyate]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「また中間静慮が〔説かれている〕が」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "297",
+   "note": "2",
+   "quote": "チベット訳と両漢訳により nānārtham を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 448,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "nānārtham ? sāmantakaṃ hi",
+   "new": "nānārtham ? nānārtham / sāmantakaṃ hi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Answer 「別義である」 supplied before sāmantakaṃ hi vairāgyamārgaḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "297",
+   "note": "3",
+   "quote": "dhyānam はチベット訳と AKVy により prathamadhyānam に訂正。玄奘は「唯中靜慮有伺無尋。故彼勝初未及第二」と訳し、真諦は「與二定異故。由勝初定故。於初定中不立。於第二定等中。亦非所立」と訳して、中間定を初静慮に属さないものとする。しかし AKVy では明らかに根本初静慮そのものとされている。AKBh に prathamadhyānam とせずに単に dhyānam とあることや両漢訳からすれば、AKVy とは異なって中間定を初静慮と第二静慮の中間とする伝承があったのであろうか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 448,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "dhyānameva hi vitarkāsaṃprayuktaṃ",
+   "new": "prathamadhyānameva hi vitarkāsaṃprayuktaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "The book emends with Tib and AKVy but notes that the plain dhyānam and both Chinese translations may reflect a different tradition.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 163,
+   "printed_page": "299",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 449,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "avitarko'vicāra iti",
+   "new": "avitarko'vicāraḥ [samādhiḥ] iti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「無尋無伺〔三昧〕とである」; the passage starts at the end of printed p.448.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "1",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 449,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "śūnyatāsamādhirapraṇihita ānimittaśca",
+   "new": "śūnyatāsamādhirapraṇihitaḥ [samādhir] ānimittaśca",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「空三昧と無願〔三昧〕①と」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 449,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "ānimittaśca/ tatra",
+   "new": "ānimittaśca [samādhiḥ]/ tatra",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「無相〔三昧〕②とである」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "4",
+   "quote": "samākāraiḥ は平川索引により śamākāraiḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 449,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "ānimittaḥ samākāraiḥ",
+   "new": "ānimittaḥ śamākāraiḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 24a; translation 「寂静（滅諦）の諸行相と」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "6",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 449,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "tadālambanaḥ samādhirā~nimittaḥ",
+   "new": "tadālambanaḥ samādhirā~nimittaḥ [samādhiḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「無相〔三昧〕⑥である」; Tib supplement concerns 三昧 only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "8",
+   "quote": "-lakṣaṇanimittāni は平川索引により -lakṣaṇāni nimittāni に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 449,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "trisaṃskṛtalakṣaṇanimittāni",
+   "new": "trisaṃskṛtalakṣaṇāni nimittāni",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Ten nimittas: five objects, woman, man, three saṃskṛtalakṣaṇas.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "302",
+   "note": "9",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 449,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "anātmaśūnyatākārābhyāṃ saṃprayuktaḥ",
+   "new": "anātmaśūnyatākārābhyāṃ saṃprayuktaḥ [samādhiḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「非我と空との行相と相応する〔三昧〕⑨が」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "308",
+   "note": "1",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 450,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "apraṇihitāpraṇihito'pyaśaikṣamapraṇihitamanityākāreṇa",
+   "new": "apraṇihitāpraṇihito'pyaśaikṣamapraṇihitamanityākāreṇa [ālambate]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「非常の行相によって...〔縁ずる〕①」.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "308",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 451,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "manuṣyeṣveva na deveṣu",
+   "new": "manuṣyeṣveva [utpadyante] na deveṣu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Supplement in the Japanese translation marked as taken from the Tibetan; no Sanskrit given by the book, bracketed Sanskrit is our retroversion placeholder. Translation 「ただ人〔界〕においてのみ〔起こり〕②」.",
+   "audit": "kept"
+  }
+ ]
+}

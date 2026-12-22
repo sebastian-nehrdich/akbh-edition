@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [57, 63], "pages_read": [57, 58, 59, 60, 61, 62, 63, 64], "notes_seen": 11,
+ "items": [
+  {"jp_page": 57, "printed_page": "37", "note": "5",
+   "quote": "それが楽と見られているときは繋縛をもたらす。(5)〔有貪の者らは〕それに味着するから。 / 註(5) 西蔵訳、両漢訳により補う。",
+   "target": "AKBh", "kind": "insert", "pradhan_page": 331, "pradhan_line": 15, "cited_ref": "AKBh, 331 (translation section)",
+   "old": "bandhāya kalpate tadāsvādanāt", "new": "bandhāya kalpate sarāgāṇāṃ tadāsvādanāt", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "suggests",
+   "comment": "The book supplies the subject 'those with passion' (有貪の者ら) in the translation from Tib and both Chinese versions; it gives no Sanskrit form. 'sarāgāṇāṃ' in new is our reconstruction, not the book's wording."},
+  {"jp_page": 58, "printed_page": "38", "note": "8",
+   "quote": "〔また〕同様に、〔欲望の対象をひたすらに楽であると見る者にも想の顛倒があり、三界に〕生まれ出ることを〔ひたすら楽であると見る者にも想の顛倒がある、というのが経の意趣である〕(8)。 / 註(8) 〔 〕内は西蔵訳、両漢訳を参考にして補った。",
+   "target": "uncertain", "kind": "insert", "pradhan_page": 331, "pradhan_line": 22, "cited_ref": "",
+   "old": "viparyāsaḥ/ evamupapattim/", "new": "viparyāsaḥ/ evaṃ kāmaguṇān upapattiṃ ca ekāntasukhāṃ paśyato viparyāsaḥ/", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "suggests",
+   "comment": "Pradhan's elliptic 'evam upapattim' is filled out in the translation from Tib and both Chinese versions (incl. the kāmaguṇa clause). Possibly only an explanatory completion of an ellipsis, not a claim that the Sanskrit lacks words; the Sanskrit in new is our reconstruction."}
+ ]}

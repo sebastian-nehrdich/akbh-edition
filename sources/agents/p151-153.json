@@ -1,0 +1,145 @@
+{
+  "chunk": "p151-153",
+  "proposals": [
+    {
+      "page": 151,
+      "pradhan": "sa eva kleśa upatiṣṭhate pūrvavikṣāt",
+      "proposed": "sa eva kleśa upatiṣṭhate pūrvāvedhāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.37b line 2 (right half): after upatiṣṭhate and a daṇḍa the MS clearly has pūrvāvedhāt (written pūrvvāvedhāt); OCR 'pūrvāvedhat'.",
+        "tib": "D4090 139b-19: sngon 'phangs pa'i phyir ro = pūrvāvedhāt/pūrvākṣepāt ('because of the earlier projection').",
+        "xuanzang": "由數起或近現行引發力故 ('by the force of what was projected/induced') – supports āvedha (引發).",
+        "paramartha": "由先疾利故 – renders a 'pūrva-' ablative; does not decide the noun.",
+        "yasomitra": "y16474 pratīka: 'pūrvāvedhāt pūrvākṣepāt. pūrvābhyāsād ity arthaḥ'; y16477 'parigrahāvedhāt ākṣepāt'.",
+        "pradhan_fn": "none",
+        "other": "pūrvavikṣāt is not a Sanskrit word."
+      },
+      "ms_ref": [{"side": "3.37b", "line": 2}],
+      "witnesses": {"MS": "pūrvvāvedhāt", "Tib": "sngon 'phangs pa'i phyir", "T1558": "引發力故", "T1559": "由先疾利故", "Yaś": "pūrvāvedhāt pūrvākṣepāt (y16474)"},
+      "rationale": "Pradhan's pūrvavikṣāt is a non-word. MS, Yaśomitra's pratīka and the Tibetan ('phangs pa = āvedha/ākṣepa) all give pūrvāvedhāt: the kleśa habitually practised arises at death because of the earlier projection."
+    },
+    {
+      "page": 151,
+      "pradhan": "yena pratisaṃdhibandhaḥ pratividyata ityābhidhārmikāḥ",
+      "proposed": "yena pratisaṃdhibandhaḥ pratiṣidhyata ityābhidhārmikāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.37a line 8 (last line of the side): pratisaṃdhibandhaḥ prativi-dhya-ta ity ābhidhārmikāḥ – the akṣara after prati is clearly vi, followed by dhya, i.e. MS 'pratividhyata' (not Pradhan's 'pratividyata'). vi for ṣi is a common scribal confusion.",
+        "tib": "D4091 143b-28: gang gis nying mtshams sbyor ba 'ching bar dgag pa'i nyon mongs pa ni med do; D4090 139b-14 nying mtshams sbyor bar dgag par bya ba'i nyon mongs pa – dgag pa = pratiṣedha ('excluded/prohibited').",
+        "xuanzang": "諸煩惱中無一煩惱於結生位無潤功能 – 'no kleśa lacks the function of moistening at rebirth', i.e. none is excluded.",
+        "paramartha": "於三界無有一惑由此眾生不結生 – 'there is no kleśa with which beings do not take rebirth'.",
+        "yasomitra": "y16467: 'āhrīkyādibhis tv anyakleśasaṃprayuktaiḥ pratisaṃdhibaṃdho na pratiṣidhyate' – Yaś's gloss reuses the bhāṣya's verb pratiṣidhyate.",
+        "pradhan_fn": "none",
+        "other": "pratividyata (prati-vid, 'is known/found against') gives no sense; the argument is that no kleśa is ruled out from making the rebirth-link."
+      },
+      "ms_ref": [{"side": "3.37a", "line": 8}],
+      "witnesses": {"MS": "pratividhyata", "Tib": "dgag pa'i / dgag par bya ba'i", "T1558": "無一煩惱…無潤功能", "T1559": "無有一惑由此眾生不結生", "Yaś": "pratisaṃdhibaṃdho na pratiṣidhyate (y16467)"},
+      "rationale": "Pradhan's pratividyata makes no sense here. The Tibetan dgag pa and Yaśomitra's paraphrase both point to pratiṣidhyate: 'there is no kleśa by which the rebirth-bond is excluded'. The MS reads pratividhyata, which is best explained as a ṣi/vi miswriting of pratiṣidhyata; Pradhan's form looks like a normalisation of that corruption."
+    },
+    {
+      "page": 151,
+      "pradhan": "karmocyate / santyoṣadhayaḥ phalapākāntā",
+      "proposed": "karmocyate / yathā ca santyoṣadhayaḥ phalapākāntā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.37a line 3: after karmocyate and a daṇḍa the MS has ya-thā-ca-sa-ntyo-ṣa-dha-yaḥ (OCR 'yathā ca satyo badhayaḥ').",
+        "tib": "D4091 143b-5 / D4090 139a-24: dper na 'bru dang sman dag 'bras bu smin pa mthar phyin pa… de bzhin du las rnams kyang – dper na = yathā.",
+        "xuanzang": "如諸草藥果熟為後邊 – 如 = yathā.",
+        "paramartha": "又如稻蕉等以果熟位為邊 – 又如 = yathā ca.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Every other simile in this passage has the same form yathā ca … evaṃ … (yathā ca vṛkṣāḥ…, yathā ca tuṣāvanaddhāḥ…, yathā ca puṣpaṃ…); the evaṃ of this sentence needs a correlative yathā."
+      },
+      "ms_ref": [{"side": "3.37a", "line": 3}],
+      "witnesses": {"MS": "yathā ca santyoṣadhayaḥ", "Tib": "dper na", "T1558": "如", "T1559": "又如"},
+      "rationale": "The sentence has evaṃ karmāṇi … without its correlative. The MS and all three translations have yathā (ca), matching the pattern of the neighbouring similes; Pradhan dropped it."
+    },
+    {
+      "page": 152,
+      "pradhan": "svayamabhijñāyābhisaṃbadhyākhyāto'",
+      "proposed": "svayamabhijñāyābhisaṃbudhyākhyāto",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.37b line 9 (start): jñāyābhisaṃbudhyākhyāto ya- ; the akṣara after saṃ carries a u-sign (bu), not ba (OCR 'abhisaṃbalyākhyāto').",
+        "tib": "D4090 139b-33: bcom ldan 'das nyid kyis mngon par mkhyen cing mngon par rdzogs par sangs rgyas nas = svayam abhijñāya abhisaṃbudhya.",
+        "xuanzang": "世尊自悟一法正覺正說 – 正覺 = abhisaṃbudhya.",
+        "paramartha": "世尊自通自知，為他正說 – 'knew it himself' (abhijñāya … abhisaṃbudhya).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "abhisaṃbadhya ('having connected') makes no sense in the stock formula svayam abhijñāyābhisaṃbudhyākhyātaḥ. It may also be a slip of our transcription of Pradhan rather than of Pradhan himself."
+      },
+      "ms_ref": [{"side": "3.37b", "line": 9}],
+      "witnesses": {"MS": "abhisaṃbudhyākhyāto", "Tib": "mngon par rdzogs par sangs rgyas nas", "T1558": "正覺", "T1559": "自通自知"},
+      "rationale": "The sūtra formula is svayam abhijñāyābhisaṃbudhya ākhyātaḥ, 'having directly known and fully awakened to it himself'. abhisaṃbadhya is a misprint (or transcription slip); the MS and all translations have the verb 'to awaken'."
+    },
+    {
+      "page": 152,
+      "pradhan": "kuta evānyānyaviṣatvāt",
+      "proposed": "kuta evānyāny aviṣayatvāt",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 3.38a line 8 (right end) to line 9: nānugṛhṇāti / kuta evānyānyaviṣaya | tvāt – the MS has the syllable ya (OCR 'evānyānyaniṣayatvāh').",
+        "tib": "D4090 140a-36: yul ma yin pa'i phyir gzhan dang gzhan dag la lta smos kyang ci dgos – yul ma yin pa'i phyir = aviṣayatvāt, gzhan dag = anyāni.",
+        "xuanzang": "not covered by the aligned segment",
+        "paramartha": "not covered by the aligned segment",
+        "yasomitra": "y16526-16528: 'kuta evānyānīndriyāṇi śrotrādīny anugrahīṣyati. aviṣayatvāt. aviṣayo hi śrotrādīnāṃ rūpāyatanaṃ.'",
+        "pradhan_fn": "none",
+        "other": "viṣatvāt ('poison-ness') is nonsense here; Pradhan's spelling run-together also hides the division anyāni + aviṣayatvāt."
+      },
+      "ms_ref": [{"side": "3.38a", "line": 8}, {"side": "3.38a", "line": 9}],
+      "witnesses": {"MS": "evānyānyaviṣayatvāt", "Tib": "yul ma yin pa'i phyir gzhan dang gzhan dag la lta smos kyang ci dgos", "Yaś": "kuta evānyānīndriyāṇi … aviṣayatvāt (y16526-7)"},
+      "rationale": "The visible form cannot benefit its own organ, much less the other organs (anyāni), because it is not their object (aviṣayatvāt). Pradhan's text has lost the syllable ya; MS, Tibetan and Yaśomitra all read aviṣayatvāt. Should our transcription prove to be wrong here, this becomes a transcription suspect."
+    },
+    {
+      "page": 153,
+      "pradhan": "“avyābādhamātmabhāvamabhinirvartya savyābādhe loke upapadyata”",
+      "proposed": "“savyābādhamātmabhāvamabhinirvartya savyābādhe loke upapadyata”",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 3.38b line 8 (right half): after abhinirvṛttiḥ the quotation begins with sa-vyā-bā-dha… (OCR 'savyādhimātrālābhāvam'); the initial sa- is present. The side is a poor negative, but the reading of the first akṣaras is clear enough.",
+        "tib": "D4090 140b-27: gnod pa dang bcas pa'i lus mngon par grub nas gnod pa dang bcas pa'i 'jig rten du skye bar 'gyur ro – both members gnod pa dang bcas pa = savyābādha.",
+        "xuanzang": "有壞自體起，有壞世間生 – 有壞 in both members.",
+        "paramartha": "對起有礙害自體，生有礙害世間 – 有礙害 in both members.",
+        "yasomitra": "y16558-9: 'savyābādham iti saduḥkhaṃ. savyābādham abhinirvartyeti.'",
+        "pradhan_fn": "none",
+        "other": "The sūtra contrasts nothing here: an afflicted body (intermediate existence) is produced and then birth in an afflicted world; avyābādha would make the sentence self-contradictory."
+      },
+      "ms_ref": [{"side": "3.38b", "line": 8}],
+      "witnesses": {"MS": "savyābādham…", "Tib": "gnod pa dang bcas pa'i lus", "T1558": "有壞自體", "T1559": "有礙害自體", "Yaś": "savyābādham abhinirvartya (y16559)"},
+      "rationale": "All witnesses read savyābādham ('afflicted') for the body that is produced, parallel to savyābādhe loke. Pradhan's avyābādham inverts the sense of the quoted sūtra and loses the point that abhinirvṛtti is a body produced before birth."
+    },
+    {
+      "page": 153,
+      "pradhan": "“tathāsti pudgalo yasyābhinirvṛttisaṃyojanaṃ",
+      "proposed": "tathā “asti pudgalo yasyābhinirvṛttisaṃyojanaṃ",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.38b line 9: the MS reads tathāsti pudgalo…, as Pradhan; it has no quotation marks, so it cannot decide the boundary.",
+        "tib": "D4090 140b-29: de bzhin du mdo las/ gang gis mngon par 'grub pa'i kun du sbyor ba ni spangs la … gang zag kyang yod do zhes bya ba mu bzhi gsungs pa'i phyir – de bzhin du ('likewise') stands outside the quotation, before mdo las.",
+        "xuanzang": "又經說：有補特伽羅已斷起結 – 又 ('further') outside the quotation.",
+        "paramartha": "復有別經言：有眾生對有結已盡 – 復 outside the quotation.",
+        "yasomitra": "y16564 quotes the sūtra as 'asti pudgalo yasyābhinirvṛttisaṃyojanaṃ prahīṇaṃ…' without tathā.",
+        "pradhan_fn": "none",
+        "other": "tathā links this second scriptural proof to the preceding sūtrapadāt argument; it is the author's word, not the sūtra's."
+      },
+      "ms_ref": [{"side": "3.38b", "line": 9}],
+      "witnesses": {"MS": "tathāsti pudgalo", "Tib": "de bzhin du mdo las", "T1558": "又經說：有補特伽羅", "T1559": "復有別經言：有眾生", "Yaś": "asti pudgalo yasyābhinirvṛttisaṃyojanaṃ (y16564)"},
+      "rationale": "tathā introduces the second proof that abhinirvṛtti means the intermediate existence; the sūtra itself begins with asti pudgalaḥ, as Yaśomitra's full citation shows. The opening quotation mark should follow tathā."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 151, "base": "antarabhavādayaḥ kuśalakliṣṭāvyākṛtāḥ", "probably": "antarābhavādayaḥ kuśalakliṣṭāvyākṛtāḥ"},
+    {"page": 152, "base": "svākṣamuktānanugrahāt // 36 //", "probably": "svākṣamuktānanugrahāt // 39 // (verse number; 38 and 40 frame it)"},
+    {"page": 152, "base": "[cchāyātapajvālāprabhāsu", "probably": "chāyātapajvālāprabhāsu (stray '[' pencil mark)"},
+    {"page": 152, "base": "snānābhyaṅgavaditi / [", "probably": "snānābhyaṅgavaditi / (stray '[')"}
+  ],
+  "notes": "MS sides 3.36b–3.39a cover the stretch and are legible (3.37b and 3.38b are 'alt' photographs, grainy but readable). Considered and not recorded: MS yastu yatrābhīkṣṇaṃ bhāvita (3.37b l.2) for Pradhan's carita – Yaśomitra (y16472) has caritaḥ, so Pradhan stands; Yaś's yāpanāṃ cāharanti (fn. 10, p.152) and abhyavahāra- (fn. 11) are Yaś's paraphrase and not clearly bhāṣya readings; Yaś's prathamā koṭir dvidhātuvītarāgasyānāgāminaḥ lacks ūrdhvasrotasaḥ, but the MS (3.38b l.9) appears to have it, so Pradhan is kept. The abhisaṃbadhya and aviṣatvāt items could be slips of our OCR of Pradhan rather than misprints of the 1967 edition; check against the printed page."
+}

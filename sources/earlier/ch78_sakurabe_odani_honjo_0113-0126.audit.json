@@ -1,0 +1,255 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  113,
+  126
+ ],
+ "pages_read": [
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126
+ ],
+ "notes_seen": 75,
+ "items": [
+  {
+   "jp_page": 113,
+   "printed_page": "198 (markers on 195-196)",
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "audit": "added",
+   "note": "2",
+   "quote": "saha śrāvako は平川索引により mahāśrāvako に訂正。",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 429,4 (section)",
+   "old": "saha śrāvako'pi",
+   "new": "mahāśrāvako'pi",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Marker (2) on printed p.195 (PDF 111) at 大声聞も天眼をもって二千世界を見る, inside the 本論 section; note printed on p.198 (PDF 113)."
+  },
+  {
+   "jp_page": 113,
+   "printed_page": "198 (markers on 195-196)",
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "audit": "added",
+   "note": "3",
+   "quote": "upapattipratilabhyam は upapattipratilabdham に訂正。",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 429,4 (section)",
+   "old": "catuṣṭayamupapattipratilabhyamasti",
+   "new": "catuṣṭayamupapattipratilabdhamasti",
+   "evidence": [
+    "other: no source stated"
+   ],
+   "comment": "Marker (3) on printed p.195 at 天耳等の四〔智〕も〔その中のあるものは〕生得である (bhāṣya on 55c)."
+  },
+  {
+   "jp_page": 113,
+   "printed_page": "198 (markers on 195-196)",
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "audit": "added",
+   "note": "4",
+   "quote": "antarībhavaḥ は平川索引により antarābhavaḥ に訂正。",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 429,4 (section)",
+   "old": "taddṛśyo nāntarībhavaḥ",
+   "new": "taddṛśyo nāntarābhavaḥ",
+   "evidence": [
+    "Hirakawa index",
+    "Pradhan's own note"
+   ],
+   "comment": "Kārikā VII.55d. Marker (4) on printed p.195 at それによって中有は見得べきでない. Pradhan fn. 2: Ms. °bhāvaḥ, G. nāntarābhavaḥ."
+  },
+  {
+   "jp_page": 113,
+   "printed_page": "198 (markers on 195-196)",
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "audit": "added",
+   "note": "5",
+   "quote": "-prātilambhikam は平川索引により -pratilambhikam に訂正。",
+   "kind": "replace",
+   "pradhan_page": 431,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 429,4 (section)",
+   "old": "nāstyupapattiprātilambhikam",
+   "new": "nāstyupapattipratilambhikam",
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "comment": "Marker (5) on printed p.196 (PDF 112) at 生得のものがない (bhāṣya on 56d). Notes 6-20 on this page belong to the AKVy part (note 16 manuṣyāṇām -> mānuṣyāṇām corrects AKVy by AKBh; note 18 only compares AKBh upapattiprātilambhikam with AKVy upapattika-lābhikam), not recorded."
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "203 (marker on 201)",
+   "note": "1",
+   "quote": "asya svabhāvānām はチベット訳と両漢訳、AKVy により anyasvabhāvānām に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 432,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 432,1",
+   "old": "asya svabhāvānāṃ",
+   "new": "anyasvabhāvānāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on printed p.201 (PDF 114) after 〔智〕以外を自性とする; note printed on p.203 (PDF 115).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "203 (marker on 201)",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 432,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 432,1",
+   "old": "svabhāvānāṃ tu kartavya",
+   "new": "svabhāvānāṃ tu nirdeśaḥ kartavya",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) stands after 〔諸徳〕の〔解説が〕 (PDF 114, printed p.201). The note does not print the supplied Sanskrit; nirdeśaḥ (from the preceding kṛto nirdeśaḥ) is inferred, so target set to uncertain. Overlaps note 1 (asya svabhāvānāṃ -> anyasvabhāvānāṃ).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 117,
+   "printed_page": "207 (marker on 205)",
+   "note": "2",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 433,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 432,16",
+   "old": "dhyānānyuktānītyapare",
+   "new": "dhyānānyuktānītyapare āhuḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker after 他の人々は〔言う〕 (Sanskrit ...ityapare). Only the verb 'say' is supplied from the Tibetan; possibly no Sanskrit difference intended, so uncertain. The Sanskrit form is my guess.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "212 (marker on 208)",
+   "note": "2",
+   "quote": "saṃyuktaṃ は saṃprayuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 433,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 433,7",
+   "old": "vicāraprītisukhasaṃyuktaṃ",
+   "new": "vicāraprītisukhasaṃprayuktaṃ",
+   "already": false,
+   "evidence": [
+    "other: no source stated"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 伺・喜・楽と相応する善の一境性.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "212 (marker on 209)",
+   "note": "3",
+   "quote": "チベット訳により補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 433,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh, 433,7",
+   "old": "vicāraprītivarjitaṃ tṛtīyaṃ",
+   "new": "vicāraprītivarjitaṃ sukhavat tṛtīyaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker after 第三〔静慮〕は伺と喜とを離れ〔楽を有す〕る; the supplied word is not printed, sukhavat inferred from the parallel 'prītisukhavat dvitīyaṃ'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 121,
+   "printed_page": "215 (marker on 214)",
+   "note": "1",
+   "quote": "catuskandhāḥ は平川索引により catuḥskandhāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 433,21",
+   "old": "catuskandhāḥ anuparivarti",
+   "new": "catuḥskandhāḥ anuparivarti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2c. Marker on printed p.214 (PDF 121), note on p.215. The same misspelling recurs at 434 line 11 (yaduktaṃ \"catuskandhā\" iti); that one is corrected in note 1 of section (2) 無色の義, printed on PDF 128 (next chunk).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 121,
+   "printed_page": "215 (marker on 214)",
+   "note": "3",
+   "quote": "vimucyate, チベット訳では rnam par 'byed pa。写本では vipacyate。AKVy では viveka の語義解釈に用いられる vivicyate が rnam par 'byed par byed pa と訳されており vimucyate は vivicyate とすべきであろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 433,21",
+   "old": "mārgeṇādhastādvimucyate",
+   "new": "mārgeṇādhastādvivicyate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "MS",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan fn. 3: Ms. vipacyate (likely a corruption of vivicyate). The Japanese translation itself still renders 解き放たれる.",
+   "audit": "kept"
+  }
+ ]
+}

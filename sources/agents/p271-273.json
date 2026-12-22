@@ -1,0 +1,244 @@
+{
+  "chunk": "p271-273",
+  "proposals": [
+    {
+      "page": 271,
+      "pradhan": "mātṛpitṛglānadhārmikebhyo'ntyajanmane",
+      "proposed": "mātṛpitṛglānadharmakathikebhyo'ntyajanmane",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.64a line 2 (right half): clearly …glānadharmakathikebhyo'ntyajanmane (dha rma ka thi ke bhyo); the opening akṣaras read mātāpitṛ-.",
+        "tib": "The bhāṣya on this verse (s9569) has chos smra ba = dharmakathika; the verse line itself is not in the aligned Tibetan.",
+        "xuanzang": "s9569 法師 (dharma-teacher), i.e. dharmakathika",
+        "paramartha": "s9568 說法人 'person who preaches the Dharma' = dharmakathika",
+        "yasomitra": "not commented on this word (y23122-23 only discuss the four fields)",
+        "pradhan_fn": "none",
+        "other": "Metre: with dharmakathike- the pāda pair ab has 16 syllables (mā-tṛ-pi-tṛ-glā-na-dha-rma-ka-thi-ke-bhyo-'ntya-ja-nma-ne), as the anuṣṭubh needs; with dhārmike- it has only 14."
+      },
+      "ms_ref": [{"side": "4.64a", "line": 2}],
+      "witnesses": {"MS": "…glānadharmakathikebhyo'ntyajanmane", "Tib": "chos smra ba (in the bhāṣya)", "T1558": "法師", "T1559": "說法人"},
+      "rationale": "The fourth recipient of the kārikā is the preacher of the Dharma (dharmakathika), as the MS, all the translations and the bhāṣya's own discussion of him as kalyāṇamitra show. Pradhan's dhārmika- is a different word and leaves the verse two syllables short."
+    },
+    {
+      "page": 271,
+      "pradhan": "dhārmikaścaturvidhe kṣetraviśeṣe",
+      "proposed": "dharmakathikaścaturvidhe kṣetraviśeṣe",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.64a line 4: dharmakathikaś caturvidhe kṣetraviśeṣe katama- (OCR 'dhānakithikaś' is a misread of dharmakathikaś).",
+        "tib": "s9569 chos smra ba zhing gi khyad par rnam pa bzhi po'i phyogs gang du gtogs = dharmakathika",
+        "xuanzang": "s9569 法師四田中，是何田所攝",
+        "paramartha": "s9568 說法人，於四種勝田中，安立在何田",
+        "yasomitra": "y23122-24 caturvidhe kṣetraviśeṣa iti … katamasmin pakṣa iti (does not quote the subject noun)",
+        "pradhan_fn": "none",
+        "other": "Resumes the kārikā term, which is dharmakathika (see the preceding proposal)."
+      },
+      "ms_ref": [{"side": "4.64a", "line": 4}],
+      "witnesses": {"MS": "dharmakathikaś caturvidhe", "Tib": "chos smra ba", "T1558": "法師", "T1559": "說法人"},
+      "rationale": "The bhāṣya asks to which of the four fields the dharmakathika of the verse belongs; the MS has dharmakathikaḥ, and the Tibetan and both Chinese versions render 'preacher of the Dharma', not 'righteous man'."
+    },
+    {
+      "page": 271,
+      "pradhan": "dharmakāyasyātinivartayitā",
+      "proposed": "dharmakāyasyābhinirvartayitā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 4.64a line 7: -kāyasyābhinivarttayitā (the akṣara after syā looks like bhi, though bhi/ti are close in this script; no clear repha on va).",
+        "tib": "s9571 chos kyi sku zag pa med pa mngon par sgrub par byed pa = abhi-nir-√vṛt caus. ('who brings about')",
+        "xuanzang": "s9571 令有情生起無漏法身 'causes beings to produce the pure Dharma-body'",
+        "paramartha": "s9571 能生起無流法身",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "abhinirvartayati is the standard verb for producing a result/body (cf. Yaś y29103 bhavam abhinirvartayati); ati-/abhi-ni-vartayati 'turn back' gives no sense."
+      },
+      "ms_ref": [{"side": "4.64a", "line": 7}],
+      "witnesses": {"MS": "abhinivarttayitā", "Tib": "mngon par sgrub par byed pa", "T1558": "生起", "T1559": "生起"},
+      "rationale": "The kalyāṇamitra 'produces' the pure dharmakāya in others; all translations render abhinir-√vṛt (Tib. mngon par sgrub). The MS has abhinivartayitā with the usual loss of the repha; the -ti- of our base is either Pradhan's misprint or a transcription slip, but either way the correct form is abhinirvartayitā."
+    },
+    {
+      "page": 271,
+      "pradhan": "kathaṃ samāpattitaḥ",
+      "proposed": "kathaṃ samāptitaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image, 4.64b line 10: kathaṃ samāpattitaḥ (sa-mā-pa-tti-taḥ); so the MS agrees with Pradhan here.",
+        "tib": "s9598 rdzogs pas ji lta bu = samāptitaḥ (same word as the kārikā's rdzogs pa)",
+        "xuanzang": "s9598 由圓滿故者 (= kārikā 圓滿)",
+        "paramartha": "s9598 云何由圓滿",
+        "yasomitra": "no pratīka of this word; y23170-72 paraphrase uses samāpte / asamāpte",
+        "pradhan_fn": "fn 8 to the kārikā: 'MS looks like …samāpti'",
+        "other": "The pratīka questions resume the kārikā words one by one (saṃcetanataḥ, …, niṣkaukṛtyavipakṣataḥ, parivārataḥ, vipākataḥ); the kārikā has samāpti-, and the answer explains it with samāpte/asamāpte."
+      },
+      "ms_ref": [{"side": "4.64b", "line": 10}],
+      "witnesses": {"MS": "samāpattitaḥ", "Tib": "rdzogs pas", "T1558": "圓滿", "T1559": "圓滿"},
+      "rationale": "The question picks up the kārikā's samāpti ('completion'), and the answer speaks of the act being samāpta or asamāpta; samāpatti ('attainment', a meditative term) is a different lexeme. The MS reading samāpattitaḥ looks like a scribal slip that Pradhan kept."
+    },
+    {
+      "page": 272,
+      "pradhan": "vi-pākadāna niyataṃ bhavati",
+      "proposed": "vipākadāne niyataṃ bhavati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 4.65a line 1: (vi)pākadānaniyataṃ bhavati, without an e-mātrā, i.e. written as one compound.",
+        "tib": "s9607 rnam par smin pa 'byin par nges pa = 'fixed in giving the result' (ambiguous between locative and compound)",
+        "xuanzang": "s9606 謂定與異熟",
+        "paramartha": "s9607 此業已定，能與果報",
+        "yasomitra": "y23154 vipākadāne niyatam iti; y23173 evaṃ yāvad vipākadāne niyatam iti",
+        "pradhan_fn": "fn 1: Y. … dāne",
+        "other": "As printed, the bare stem vipākadāna stands as a separate word, which is not grammatical."
+      },
+      "ms_ref": [{"side": "4.65a", "line": 1}],
+      "witnesses": {"MS": "vipākadānaniyataṃ", "Tib": "rnam par smin pa 'byin par nges pa", "T1558": "定與異熟", "Yaś": "vipākadāne niyatam"},
+      "rationale": "Pradhan prints the stem vipākadāna as a separate word, which is not grammatical. Yaśomitra quotes this pratīka twice as vipākadāne niyatam. The MS's compound vipākadānaniyataṃ would also be acceptable, but Pradhan's two-word text needs the locative."
+    },
+    {
+      "page": 272,
+      "pradhan": "tyāgādeva yadupapadyate",
+      "proposed": "tyāgādeva yadutpadyate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image, 4.65a line 2: tyāgād eva yad utpadyate (OCR 'cayadutpadyate'); the matching paribhogād yad utpadyate follows on the same line.",
+        "tib": "s9612 btang ba kho na las byung ba … longs spyod pa las byung ba: the same verb (byung ba) in both members",
+        "xuanzang": "s9612 only 一捨、二受 (no help)",
+        "paramartha": "s9612 若由捨物此福業生 … 若由受用所施物此福業生: the same verb 生 in both",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The two definitions are parallel: tyāgād eva yad utpadyate / deyadharmaparibhogād yad utpadyate."
+      },
+      "ms_ref": [{"side": "4.65a", "line": 2}],
+      "witnesses": {"MS": "yad utpadyate", "Tib": "byung ba", "T1559": "生"},
+      "rationale": "The MS has utpadyate in both halves of the parallel definition, and the translations use the same verb twice. Pradhan's upapadyate in the first half is probably a slip; it can mean 'comes about', but it breaks the parallel, which no witness supports."
+    },
+    {
+      "page": 272,
+      "pradhan": "yadi svakṣetre dānakriyābījamiṣṭaphalaṃ",
+      "proposed": "yadi sukṣetre dānakriyābījamiṣṭaphalaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 4.65b line 2: yadi s(u/va)kṣetre: the ligature could be su or sva in this script; the sense requires su.",
+        "tib": "s9631 zhing bzang po la = sukṣetre ('in a good field')",
+        "xuanzang": "s9631 若於善田",
+        "paramartha": "s9631 若於善田",
+        "yasomitra": "y23210 sukṣetre hīṣṭaphalaṃ, kukṣetre tu viparītam",
+        "pradhan_fn": "none",
+        "other": "The opposition is sukṣetra/kukṣetra (the kārikā has kukṣetre)."
+      },
+      "ms_ref": [{"side": "4.65b", "line": 2}],
+      "witnesses": {"MS": "s(u/va)kṣetre", "Tib": "zhing bzang po la", "T1558": "善田", "T1559": "善田", "Yaś": "sukṣetre"},
+      "rationale": "The objection contrasts a good field (sukṣetra) with a bad one (kukṣetra); 'one's own field' (svakṣetra) makes no sense here. All translations and Yaśomitra have 'good field'. If Pradhan himself printed sukṣetre, this is a slip of our transcription (su/sva are close in Devanāgarī as well)."
+    },
+    {
+      "page": 272,
+      "pradhan": "tatkṣetre tarhyaniṣṭaphalaṃ bhaviṣyati",
+      "proposed": "tat kukṣetre tarhyaniṣṭaphalaṃ bhaviṣyati",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.65b line 2 (end): bhavati tat(aḥ) kukṣetre tarhy ani-: there is a further akṣara (ku) before kṣetre, which the OCR reads as 'ska'.",
+        "tib": "s9631 zhing ngan pa la = kukṣetre",
+        "xuanzang": "s9631 若於惡田",
+        "paramartha": "s9631 若於惡田",
+        "yasomitra": "y23208 pratīka: kukṣetre tarhy aniṣṭaphalaṃ bhaviṣyatīti",
+        "pradhan_fn": "fn 11: Y. kukṣetre",
+        "other": "The kārikā answer starts kukṣetre 'pīṣṭaphalatā."
+      },
+      "ms_ref": [{"side": "4.65b", "line": 2}],
+      "witnesses": {"MS": "tat(aḥ) kukṣetre", "Tib": "zhing ngan pa la", "T1558": "惡田", "T1559": "惡田", "Yaś": "kukṣetre tarhy aniṣṭaphalaṃ bhaviṣyati"},
+      "rationale": "The objection says that in a bad field the gift should give an undesired fruit, and the kārikā answers 'even in a bad field…'. Yaśomitra quotes kukṣetre tarhy… word for word, all translations agree, and the MS shows ku- before kṣetre. Pradhan's tatkṣetre dropped ku."
+    },
+    {
+      "page": 272,
+      "pradhan": "dānabījasyeṣṭameva phalaṃ",
+      "proposed": "dānabījasyeṣṭameva phalaṃ nirvartate nāniṣṭam/ kṣetradoṣāt tu tadbījam alpaphalaṃ vā",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the images, 4.65b line 5 (right): …dānabījasyeṣṭam eva phalaṃ nirvarttate / nāniṣṭaṃ / kṣe-; line 6 (left): -tradoṣāt tu tadbījam alpaphalaṃ vā bhavaty aphalaṃ vā / gataṃ.",
+        "tib": "s9634 'bras bu yang yid du 'ong ba kho na 'grub kyi yid du mi 'ong ba ni ma yin no = iṣṭam eva phalaṃ nirvartate nāniṣṭam",
+        "xuanzang": "s9634 但招愛果不招非愛。然由田過，令所殖種或生果少或果全無 = nāniṣṭam; kṣetradoṣāt tu tadbījam alpaphalaṃ vā bhavaty aphalaṃ vā",
+        "paramartha": "s9634 唯可愛果報生，非不可愛 (covers the first half)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra s9634 唯愛果生不招非愛."
+      },
+      "ms_ref": [{"side": "4.65b", "line": 5}, {"side": "4.65b", "line": 6}],
+      "witnesses": {"MS": "iṣṭam eva phalaṃ nirvartate nāniṣṭaṃ kṣetradoṣāt tu tadbījam alpaphalaṃ vā bhavaty aphalaṃ vā", "Tib": "yid du 'ong ba kho na 'grub kyi yid du mi 'ong ba ni ma yin", "T1558": "但招愛果不招非愛。然由田過…或生果少或果全無", "T1559": "唯可愛果報生，非不可愛"},
+      "rationale": "Pradhan's 'the gift-seed's desired fruit only … is or is fruitless' is nonsense: the eye skipped from phalaṃ to alpaphalaṃ. The MS and Xuanzang both have the full text: the fruit is only desired, never undesired, and because of the field's fault the seed gives little or no fruit."
+    },
+    {
+      "page": 273,
+      "pradhan": "yathoktena dauḥśīlyena/ hetunā'pyanupahataṃ bhavati/",
+      "proposed": "yathoktena/ dauḥśīlyahetunā'pyanupahataṃ bhavati/",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.66a line 1 (end) – line 2 (start): …bhavati yatho-|-ktena / dauḥśīlyahetunāpy anupahataṃ bhavati / lobhādibhiḥ…",
+        "tib": "s9655 re zhig 'chal pa'i tshul khrims kyis 'phen ma byung ba ni ji skad du bshad pas … ; s9656 'chal pa'i tshul khrims kyi rgyus 'phen ma byung ba = dauḥśīlyahetunā",
+        "xuanzang": "s9656 二者不為彼因所壞，彼因謂貪等煩惱隨煩惱 ('its cause' = the cause of dauḥśīlya)",
+        "paramartha": "s9655 does not render the phrase literally",
+        "yasomitra": "y23239 pratīka dauḥśīlyena yathokteneti (ends with yathoktena); y23243 na tair dauḥśīlyahetubhiḥ …",
+        "pradhan_fn": "fn 4: MS drops na. Y. dauḥśīlyena yathoktena",
+        "other": "The kārikā compound dauḥśīlya-taddhetv-ahatam names two things: dauḥśīlya and its cause (taddhetu = dauḥśīlyahetu)."
+      },
+      "ms_ref": [{"side": "4.66a", "line": 1}, {"side": "4.66a", "line": 2}],
+      "witnesses": {"MS": "yathoktena / dauḥśīlyahetunāpy anupahataṃ", "Tib": "'chal pa'i tshul khrims kyi rgyus", "T1558": "彼因", "Yaś": "dauḥśīlyena yathokteneti; dauḥśīlyahetubhiḥ"},
+      "rationale": "The MS reads the compound dauḥśīlyahetunā, which glosses the kārikā's taddhetu-. Pradhan took the MS's dauḥśīlya- as a defective dauḥśīlyena (his fn 4 'MS drops na'), which created a meaningless repeated dauḥśīlyena and a bare hetunā. Yaśomitra's pratīka ends with yathoktena, and the Tibetan and Xuanzang have 'the cause of bad conduct'."
+    },
+    {
+      "page": 273,
+      "pradhan": "samāśritaṃ ca bhavati/ nopapattiviśeṣāśritam",
+      "proposed": "śamāśritaṃ ca bhavati/ nopapattiviśeṣāśritam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.66a line 2 (end): …saṃniśritatvāt / śamāśritaṃ ca bhavati",
+        "tib": "s9659 zhi ba la brten pa ni … mya ngan las 'das par yongs su bsngos pa'i phyir = śamāśritam",
+        "xuanzang": "s9659 四者依滅，謂依涅槃迴向涅槃",
+        "paramartha": "s9659 此戒依止寂滅起",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "fn 3 (to the kārikā): G. … samāśritam",
+        "other": "Pradhan's own kārikā reads tadvipakṣaśamāśritam; the gloss 'turned towards nirvāṇa' explains śama."
+      },
+      "ms_ref": [{"side": "4.66a", "line": 2}],
+      "witnesses": {"MS": "śamāśritaṃ", "Tib": "zhi ba la brten pa", "T1558": "依滅", "T1559": "依止寂滅"},
+      "rationale": "The fourth quality is 'resting on śama (nirvāṇa)', as the reason given (nirvāṇapariṇāmitatvāt), the MS and all the translations show. 'samāśrita' gives no fourth quality, and it contradicts Pradhan's own kārikā text (…śamāśritam)."
+    },
+    {
+      "page": 273,
+      "pradhan": "bhayaśīlaṃ yadā jīvikāślokadaṇḍadurgatibhayāt pālyate",
+      "proposed": "bhayaśīlaṃ yad ajīvikāślokadaṇḍadurgatibhayāt pālyate",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 4.66a line 6 (right): yad ajīvikāślokadaṇḍadurgatibhayāt pālyate, with no ā-stroke after da.",
+        "tib": "s9664 'tsho ba med pa dang / mi snyan pa dang / chad pa dang / ngan 'gro 'jigs nas bsrung ba = ajīvikā-aśloka-daṇḍa-durgati-bhaya",
+        "xuanzang": "s9663 謂怖不活、惡名、治罰、惡趣畏故 (不活 = ajīvikā)",
+        "paramartha": "s9664 由無資糧憂惱重罰惡道怖畏 (無資糧 = ajīvikā)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The following definitions are introduced with yad (āśāstiśīlaṃ yad…, bodhyaṅgānulomaṃ śīlaṃ yan…). ajīvikābhaya and aślokabhaya are standard members of the five fears."
+      },
+      "ms_ref": [{"side": "4.66a", "line": 6}],
+      "witnesses": {"MS": "yad ajīvikāśloka…", "Tib": "'tsho ba med pa", "T1558": "不活", "T1559": "無資糧"},
+      "rationale": "The fear is of a lack of livelihood (ajīvikā), not of livelihood, as all three translations show. The relative yad matches the parallel definitions that follow. Pradhan's yadā jīvikā- gives the wrong sense."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 271, "base": "katamasmin pakṣe dikṣeptavyaḥ", "probably": "katamasmin pakṣe nikṣeptavyaḥ"},
+    {"page": 271, "base": "karmamṛdvadhimātratā //116//", "probably": "karmamṛdvadhimātratā //119//"},
+    {"page": 271, "base": "tatkarma. guru saṃpadyate", "probably": "tatkarma guru saṃpadyate"},
+    {"page": 271, "base": "kathaṃ saṃcenataḥ", "probably": "kathaṃ saṃcetanataḥ"},
+    {"page": 271, "base": "karmaṇāṃ tu guru laghutvaṃ", "probably": "karmaṇāṃ tu gurulaghutvaṃ"},
+    {"page": 272, "base": "'maitryādyapramāṇasamyagdṛṣṭibhāvanāyāṃ", "probably": "maitryādyapramāṇasamyagdṛṣṭibhāvanāyāṃ (stray pencil mark)"},
+    {"page": 273, "base": "bhavati' sāmantakairviśuddhaṃ' vitarkairanupahataṃ'smṛtyā'nuparigṛhītaṃ'", "probably": "bhavati sāmantakairviśuddhaṃ vitarkairanupahataṃ smṛtyānuparigṛhītaṃ (stray marks)"},
+    {"page": 273, "base": "yacca tadvirama ṇam", "probably": "yacca tadviramaṇam"}
+  ],
+  "notes": "All MS places are on sides 4.64a–4.66a, which are legible. On p. 272 the square brackets around 'caitye sarāgasya … bhaviṣyati /]' are either Pradhan's own or pencil marks; the MS (4.65a lines 1–10, 4.65b line 2) has the whole passage. Kept as Pradhan has them, against other witnesses: 'na kariṣyāmīti' (s9582): the MS clearly has 'ca na kariṣyāmīti' (4.64b line 3), although Xuanzang/Paramārtha/Tib render it positively. 'nimbameva tiktam': the MS has nimbam eva (4.65b line 4); Yaśomitra paraphrases nimbaphalam eva. 'vipākanaiyamyenāvasthānāt': the MS agrees with Pradhan; Yaś has the compound vipākanaiyamyāvasthānāt. 'tathābhyatīte': the MS has abhyatīte; Yaś hy atīte. Both make sense. fn 2 p. 271 (loke mahākalyāṇamitram after Xuanzang 諸世間大善友): not checked as a proposal, because the Chinese '世間' may belong to the following avidyāndhāyāṃ prajāyām (so Paramārtha). If the transcription 'atinivartayitā' turns out to be Pradhan's 'abhinivartayitā', the proposal still stands (missing r). Line refs for 4.66a line 1/2 and 4.65b line 5/6 cover places that run across a line break."
+}

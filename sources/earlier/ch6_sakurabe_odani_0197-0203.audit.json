@@ -1,0 +1,60 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  197,
+  203
+ ],
+ "pages_read": [
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203
+ ],
+ "notes_seen": 9,
+ "items": [
+  {
+   "jp_page": 200,
+   "printed_page": "180",
+   "note": "1",
+   "quote": "anantarya- は平川索引（Ⅲ）により ānantarya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 352,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 352, 11 (section ref); kārikā VI.28ab",
+   "old": "kṣāntijñānānyanantaryamuktimārgā",
+   "new": "kṣāntijñānānyānantaryamuktimārgā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā VI.28a. Pradhan's fn. 3 gives Ms. kṣāntijñānānyantarya. Pradhan's print (per Devanagari OCR) reads -muktamārgā, our transcription -muktimārgā; the note concerns only anantarya-. Audit: confirmed from image p.200 note 1 (attached to 無間 in kārikā 28ab on p.197).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 200,
+   "printed_page": "180",
+   "note": "2",
+   "quote": "anantaryamārgāḥ は平川索引により ānantaryamārgāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 352,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 352, 11 (section ref)",
+   "old": "anantaryamārgāḥ kṣāntayaḥ",
+   "new": "ānantaryamārgāḥ kṣāntayaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's fn. 4 already reports Ms. ānantaryamārgāḥ. Audit: confirmed from image p.200 note 2 (attached to 無間道 on p.197). The Devanagari OCR of Pradhan's line 13 shows आनन्तर्यमार्गाः4, so the book's correction may target Pradhan's fn./a misprint not visible in OCR; our transcription reads anantaryamārgāḥ.",
+   "audit": "kept"
+  }
+ ]
+}

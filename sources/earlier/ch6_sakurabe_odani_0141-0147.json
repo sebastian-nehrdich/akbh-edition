@@ -1,0 +1,161 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  141,
+  147
+ ],
+ "pages_read": [
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "1",
+   "quote": "adhimātrasya は西蔵訳、Shastri 本、AKVy により adhimātrasatya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 344,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh, 344, 8 (section ref)",
+   "old": "adhimātrasya kṣamaṇād",
+   "new": "adhimātrasatyakṣamaṇād",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note text on p.146; callout (1) on p.139 in the 世親釈 translation (最もすぐれて諦を認得). Notes 1-7 of this block concern the AKBh section (AKBh 344,8ff.); notes 8-17 concern the 称友疏 section and are not recorded."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "2",
+   "quote": "smṛtyupasthānena は西蔵訳、平川索引により dharmasmṛtyupasthānena に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 344,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "//18// smṛtyupasthānenaiva",
+   "new": "//18// dharmasmṛtyupasthānenaiva",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Callout (2) on p.139 at 法念住によるのみであって, the gloss right after k.18d."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "3",
+   "quote": "-pratipakṣādyekaika- は Shastri 本、AKVy により -pratipakṣādīnām ekaika- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 344,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "rūpārūpyapratipakṣādyekaika",
+   "new": "rūpārūpyapratipakṣādīnām ekaika",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads प्रतिपन्नाद्येकैक (misprint); our transcription already has pratipakṣādy-."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "4",
+   "quote": "-satyālambana- は西蔵訳、Shastri 本により -satyākārālambana- に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 344,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "satyālambanāpahlāsena",
+   "new": "satyākārālambanāpahlāsena",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 一々の諦の行相および[一々の諦なる]所縁を. Pradhan prints -apahāsena; our transcription has -apahlāsena (the book does not comment on this)."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "5",
+   "quote": "kābāvacaram は Shastri 本、AKVy により kāmāvacaram に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 344,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "kāvāvacarameva",
+   "new": "kāmāvacarameva",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "The book cites Pradhan's reading as kābāvacaram. Our transcription has kāvāvacarameva."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "6",
+   "quote": "manasi karoty は manasikaroty に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 344,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "manasi karotyeṣā",
+   "new": "manasikarotyeṣā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Word division only."
+  },
+  {
+   "jp_page": 146,
+   "printed_page": "一二六",
+   "note": "7",
+   "quote": "tadadhimātra は西蔵訳により tadadhimātrā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 344,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "tadadhimātreti",
+   "new": "tadadhimātreti",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "The book reads the sandhi tadadhimātreti as tadadhimātrā iti (feminine, agreeing with kṣānti) rather than tadadhimātra iti. The sandhi form is the same either way, so the surface text does not change."
+  }
+ ]
+}

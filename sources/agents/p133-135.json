@@ -1,0 +1,417 @@
+{
+ "chunk": "p133-135",
+ "proposals": [
+  {
+   "page": 133,
+   "pradhan": "sāṃbandhikaśca yathā prakaraṇeṣu",
+   "proposed": "sāṃbandhikaśca yathā prakaraṇeṣu / kathaṃ prakaraṇeṣu",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.21a line 3 checked: 'yathā prakaraṇeṣu / kathaṃ prakaraṇeṣu / pratītyasamutpādaḥ katamaḥ' clearly written.",
+    "tib": "D4090 125b: 'rab tu byed pa dag las ji skad 'byung ba bzhin no/ rab tu byed pa dag las ji skad du 'byung zhe na/ rten cing 'brel bar 'byung ba gang zhe na' = renders the question kathaṃ prakaraṇeṣu.",
+    "xuanzang": "復有說者，剎那、連縛如《品類足》，俱遍有為: condensed, no help.",
+    "paramartha": "如《分別道理論》說: condensed, no help.",
+    "yasomitra": "y14782-14784: 'kṣaṇikaḥ sāṃbandhikaś ca yathā prakaraṇeṣu iti. kathaṃ. prakaraṇeṣu pratītyasamutpādaḥ katamaḥ' – follows the bhāṣya's question.",
+    "pradhan_fn": "none",
+    "other": "Question-and-quotation pattern is usual in the Bhāṣya; Pradhan's text skips from the claim straight into the quotation."
+   },
+   "ms_ref": [
+    {
+     "side": "3.21a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "yathā prakaraṇeṣu / kathaṃ prakaraṇeṣu / pratītya...",
+    "Tib": "rab tu byed pa dag las ji skad du 'byung zhe na",
+    "Yaś": "kathaṃ. prakaraṇeṣu pratītyasamutpādaḥ katamaḥ"
+   },
+   "rationale": "The MS, the Tibetan and Yaśomitra all have the question 'kathaṃ prakaraṇeṣu' before the Prakaraṇa quotation. Pradhan dropped it, probably by eye-skip from prakaraṇeṣu to prakaraṇeṣu."
+  },
+  {
+   "page": 133,
+   "pradhan": "teṣāṃ dharmāṇāmutsarjanaṃ jātiḥ",
+   "proposed": "teṣāṃ dharmāṇām unmajjanaṃ jātiḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.21a line 2 checked: after 'dharmāṇām' a ligature group ending in '-rjjanaṃ' (OCR 'satsarjanaṃ'); it seems to agree with Pradhan's utsarjanaṃ, but the akṣaras are cramped and not certain.",
+    "tib": "'las de rnams skye ba ni skye ba'o' – skye ba = arising; neutral between the two words but does not suggest 'release'.",
+    "xuanzang": "如是諸法起即名生 – 起 'arising'.",
+    "paramartha": "如此等法起名生 – 起 'arising'.",
+    "yasomitra": "y14776: 'unmajjanam utpādaḥ paripāko jareti' – Yaś. read unmajjanam ('emergence'), glossed utpādaḥ.",
+    "pradhan_fn": "p.133 fn 3: Y. unmajjanamutpādaḥ.",
+    "other": "utsarjana means 'letting go, emission', not a definition of birth; unmajjana 'surfacing' is the apt counterpart of the following paripāka and bhaṅga."
+   },
+   "ms_ref": [
+    {
+     "side": "3.21a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "dharmāṇām u(t)sarjjanaṃ (apparently)",
+    "Tib": "skye ba",
+    "T1558": "起",
+    "T1559": "起",
+    "Yaś": "unmajjanam utpādaḥ"
+   },
+   "rationale": "Jāti in the momentary dependent origination is the arising of the dharmas; utsarjana ('emission, abandonment') does not mean that, while Yaśomitra's unmajjana ('emergence'), glossed by utpāda, does, and all translations render 'arising'. The MS seems to support Pradhan, so the change rests on Yaśomitra and the sense."
+  },
+  {
+   "page": 133,
+   "pradhan": "abhiprāyikaḥ sūtre",
+   "proposed": "ābhiprāyikaḥ sūtre",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.21a line 9 (end) checked: 'iti // ābhi-' with long ā; continues on line 10 'prāyikaḥ sūtre'.",
+    "tib": "'dgongs pa can' – no help for the form.",
+    "xuanzang": "因別意趣 – no help.",
+    "paramartha": "有別意故 – no help.",
+    "yasomitra": "y14795-14796: 'ābhiprāyika iti. abhiprāye bhava ābhiprāyikaḥ' – taddhita with vṛddhi.",
+    "pradhan_fn": "none",
+    "other": "Parallel taddhitas in the passage: lākṣaṇika, kṣaṇika, prākarṣika, sāṃbandhika, āvasthika, all with vṛddhi."
+   },
+   "ms_ref": [
+    {
+     "side": "3.21a",
+     "line": 9
+    },
+    {
+     "side": "3.21a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "ābhiprāyikaḥ",
+    "Yaś": "ābhiprāyika (abhiprāye bhava)"
+   },
+   "rationale": "The secondary derivative from abhiprāya requires vṛddhi (ābhiprāyika), as Yaśomitra explains and the MS writes; it pairs with lākṣaṇika. 'abhiprāyikaḥ' may be a misprint or a slip of the transcription."
+  },
+  {
+   "page": 133,
+   "pradhan": "lākṣaṇiko'bhidharmaḥ",
+   "proposed": "lākṣaṇiko'bhidharme",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.21a line 10 checked: 'lākṣaṇiko 'bhidharmaḥ' with visarga, i.e. the MS agrees with Pradhan.",
+    "tib": "D4090 125b: 'mdo las gsungs pa ni dgongs pa can yin no/ chos mngon pa las ni mtshan nyid pa yin te' – chos mngon pa las = in the Abhidharma, locative parallel to mdo las.",
+    "xuanzang": "素怛纜言因別意趣，阿毘達磨依法相說 – parallel 'sūtra … abhidharma', ambiguous.",
+    "paramartha": "於經有別意故說十二，於阿毘達磨約法相說 – 於 … 於, locative for both.",
+    "yasomitra": "y14798: 'lākṣaṇiko 'bhidharme lakṣaṇapradhānatvāt'.",
+    "pradhan_fn": "p.133 fn 7: Y. …bhidharme.",
+    "other": "The subject of both predicates is the pratītyasamutpāda (masc.): 'in the sūtra it is ābhiprāyika, in the Abhidharma lākṣaṇika'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.21a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "lākṣaṇiko 'bhidharmaḥ",
+    "Tib": "chos mngon pa las ni mtshan nyid pa",
+    "T1558": "阿毘達磨依法相說",
+    "T1559": "於阿毘達磨約法相說",
+    "Yaś": "lākṣaṇiko 'bhidharme"
+   },
+   "rationale": "The sentence characterises the pratītyasamutpāda in two places, sūtre … abhidharme; the nominative abhidharmaḥ breaks the parallel and makes the Abhidharma itself 'lākṣaṇika'. Yaśomitra, the Tibetan and Paramārtha have the locative. The MS has the nominative, so this stays possible."
+  },
+  {
+   "page": 133,
+   "pradhan": "kiṃsvididaṃ ke santaḥ",
+   "proposed": "kiṃsvididaṃ kathaṃsvididaṃ ke santaḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.21b line 2 checked: 'kiṃsvid idaṃ ke santaḥ ke bhaviṣyāma iti' – MS also lacks the phrase (eye-skip idaṃ…idaṃ likely).",
+    "tib": "D4090 126a: ''di ltar ci zhig yin/ 'di ji ltar yin/ yod pa ni ci zhig yin/ 'gyur ba ni ci zhig yin' – four questions, the second = kathaṃ svid idam.",
+    "xuanzang": "何等是我？此我云何？我誰所有？我當有誰？ – four questions, 此我云何 = kathaṃ svid idam.",
+    "paramartha": "此何法？此法云何？今何我？當來何我？ – four questions, 此法云何 = kathaṃ svid idam.",
+    "yasomitra": "y14817-14821: 'kiṃ svid idam iti … kathaṃ svid idam iti. kena prakāreṇa kayā yuktyeti' – comments on both.",
+    "pradhan_fn": "p.133 fn 12: Y. adds kathaṃ svididaṃ.",
+    "other": "The pūrvānta doubts likewise have kiṃ … ko … kathaṃ; the canonical madhyānta doubt has kiṃ svid idaṃ, kathaṃ svid idaṃ."
+   },
+   "ms_ref": [
+    {
+     "side": "3.21b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "kiṃsvid idaṃ ke santaḥ",
+    "Tib": "ci zhig yin/ 'di ji ltar yin/",
+    "T1558": "何等是我？此我云何？",
+    "T1559": "此何法？此法云何？",
+    "Yaś": "kathaṃ svid idam iti"
+   },
+   "rationale": "All three translations and Yaśomitra have the second question 'kathaṃ svid idam'; the MS (and so Pradhan) lost it by saut du même au même from idaṃ to idaṃ."
+  },
+  {
+   "page": 134,
+   "pradhan": "punaraparātmakaṃ hi yatnaṃ",
+   "proposed": "punarapārthakaṃ hi yatnaṃ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Images 3.22a line 3 (end) and line 4 (start) checked: line 3 ends 'punar apa…' (OCR 'punaraparā'), line 4 begins with a ligature + 'kaṃ hi yatnaṃ' (OCR 'lekaṃ'); the ligature looks like -rtha-, not -tma-, but it is not clear whether 'apārthakaṃ' or 'aparārthakaṃ' is written.",
+    "tib": "D4090 126b: 'yang don med pa'i 'bad pa ma byas so' – don med pa = apārthaka/nirarthaka 'purposeless'.",
+    "xuanzang": "說便無用 – 'saying it would be useless'.",
+    "paramartha": "若復廣說，此言無用 – 'useless'.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none",
+    "other": "'aparātmaka' ('having another self/nature') gives no sense with yatna."
+   },
+   "ms_ref": [
+    {
+     "side": "3.22a",
+     "line": 3
+    },
+    {
+     "side": "3.22a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "punarapa…|…rthakaṃ hi yatnaṃ (unclear)",
+    "Tib": "don med pa'i 'bad pa",
+    "T1558": "無用",
+    "T1559": "無用"
+   },
+   "rationale": "The point is that spelling out the causes and fruits of the two outer periods would be a useless effort; all translations say 'purposeless/useless'. 'aparātmakaṃ' is not meaningful, and the MS ligature looks like -rthakaṃ, so read apārthakaṃ."
+  },
+  {
+   "page": 134,
+   "pradhan": "yatnaṃ mā kāryamiti",
+   "proposed": "yatnaṃ mā kārṣamiti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.22a line 4 checked: 'hi yatnaṃ mā kā(r)ṣam iti' – I see 'mā kā' followed by an r-ṣa ligature (OCR 'mā bhārṣa niti'), not -rya-.",
+    "tib": "'ma byas so' / D4091 'mi bya'o' – negative of 'do'; past form fits the aorist.",
+    "xuanzang": "no direct rendering.",
+    "paramartha": "no direct rendering.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none",
+    "other": "mā with the gerundive kāryam is ungrammatical; mā + aorist injunctive (kārṣam, 1 sg.) is the regular prohibitive/negative-purpose construction ('lest I make…')."
+   },
+   "ms_ref": [
+    {
+     "side": "3.22a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "mā kārṣam iti",
+    "Tib": "ma byas so"
+   },
+   "rationale": "Prohibitive mā takes the aorist injunctive, not a gerundive; the MS writes kārṣam, and 'punar apārthakaṃ hi yatnaṃ mā kārṣam iti' ('so as not to make a useless effort again') is regular Sanskrit."
+  },
+  {
+   "page": 135,
+   "pradhan": "karmavastusaṃskārebhyo",
+   "proposed": "karmaṇo vastu saṃskārebhyo",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.22a line 10 checked: 'saṃskārāḥ ° karmma vastu saṃskārebhyo vijñānaṃ' – the MS has karma, not karmaṇo, but writes it as a separate heading.",
+    "tib": "D4090 126b: 'las las gzhi ste/ 'du byed rnams las rnam par shes pa' – las las = karmaṇaḥ (ablative).",
+    "xuanzang": "從業生事謂行生識 – 'from karma arises vastu'.",
+    "paramartha": "從業果類生者，謂從行識生 – ablative.",
+    "yasomitra": "not quoted; y14875 'tataḥ kriyāyāḥ' glosses the kārikā as ablative.",
+    "pradhan_fn": "p.134 fn 7: MS. vastū (place uncertain).",
+    "other": "Every other heading in the paragraph has the ablative: kleśāt kleśo, kleśāt karma, vastuno vastu, vastunaḥ kleśo."
+   },
+   "ms_ref": [
+    {
+     "side": "3.22a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "karmma vastu saṃskārebhyo",
+    "Tib": "las las gzhi ste",
+    "T1558": "從業生事",
+    "T1559": "從業果類生"
+   },
+   "rationale": "The paragraph glosses the kārikā in a fixed pattern 'from X arises Y', with the source always in the ablative; 'karmavastu' as a compound gives the wrong construal. Read karmaṇo vastu, separated from saṃskārebhyo; the MS 'karma' is probably a slip, so this stays possible."
+  },
+  {
+   "page": 135,
+   "pradhan": "vastuno vastuvijñānānnāmarūpaṃ",
+   "proposed": "vastuno vastu vijñānānnāmarūpaṃ",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.22a lines 10-11: line 10 ends 'vastuno', line 11 begins 'vastu vijñānān nāmarūpaṃ'; word division is not shown in the MS.",
+    "tib": "'gzhi las gzhi ste/ rnam par shes pa las ming dang gzugs' – heading 'vastu from vastu' then 'from vijñāna nāmarūpa'.",
+    "xuanzang": "從事生事謂從識支生於名色 – same.",
+    "paramartha": "從類類生者，謂從識名色生 – same.",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none",
+    "other": "'vastuvijñāna' is not a term here; the heading 'vastuno vastu' is followed by the example 'vijñānān nāmarūpam'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.22a",
+     "line": 10
+    },
+    {
+     "side": "3.22a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "vastuno | vastu vijñānān nāmarūpaṃ",
+    "Tib": "gzhi las gzhi ste/ rnam par shes pa las",
+    "T1558": "從事生事謂從識",
+    "T1559": "從類類生者，謂從識"
+   },
+   "rationale": "As in the neighbouring clauses, 'vastuno vastu' is the heading and 'vijñānān nāmarūpam … jāteś ca jarāmaraṇam' the examples; joining vastu with vijñānāt gives a non-existent compound. If Pradhan printed a space here, this is only a slip of the transcription."
+  },
+  {
+   "page": 135,
+   "pradhan": "vedanāvaśācca jarāmaraṇavastunaḥ",
+   "proposed": "vedanāvasānācca jarāmaraṇavastunaḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.22b line 2 checked: clearly 'vedanāvaśāc ca jarāmaraṇavastunaḥ', i.e. the MS agrees with Pradhan.",
+    "tib": "D4090 127a: 'rga shi ni tshor ba la thug pa'i gzhi las' / D4091 'rga shi'i tshor ba la thug pa'i gzhi las' – 'from the vastu jarāmaraṇa, which ends in vedanā' (thug pa = avasāna/paryanta).",
+    "xuanzang": "no close rendering.",
+    "paramartha": "由老死類以受為邊故 – 'because the vastu old-age-and-death has vedanā as its limit'.",
+    "yasomitra": "y14891-14893: 'jarāmaraṇaṃ caturaṃgasvabhāvaṃ vastv iti vyākhyātaṃ. vastunaś ceha kleśa utpadyamāno dṛṣṭo vedanāpratyayā tṛṣṇeti' – jarāmaraṇa is the four aṅgas nāmarūpa…vedanā; does not quote the word.",
+    "pradhan_fn": "none",
+    "other": "Earlier (III.24) jarāmaraṇam ā vidaḥ: jarāmaraṇa covers the future-life states up to vedanā, which is why kleśa can arise from it."
+   },
+   "ms_ref": [
+    {
+     "side": "3.22b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "vedanāvaśāc ca",
+    "Tib": "tshor ba la thug pa'i",
+    "T1559": "以受為邊",
+    "Yaś": "jarāmaraṇaṃ caturaṃgasvabhāvaṃ vastu"
+   },
+   "rationale": "The Tibetan and Paramārtha independently render 'ending in vedanā', which fits the doctrine that jarāmaraṇa covers the states up to vedanā (jarāmaraṇam ā vidaḥ) and so can give rise to kleśa. vedanāvaśāt 'by force of vedanā' could come from vedanāvasānāt by haplography. The MS supports Pradhan, so this stays possible."
+  },
+  {
+   "page": 135,
+   "pradhan": "nahi niravadyā vedanā",
+   "proposed": "nahi niravidyā vedanā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.23a line 4 checked: 'nahi niravidyā vedanā tṛṣṇāyāḥ pratyayībhavaty arhatāṃ'.",
+    "tib": "D4090 127b: 'dgra bcom pa rnams kyi tshor ba ma rig pa med pa' – 'without avidyā'.",
+    "xuanzang": "非離無明受能為愛緣 – 'a vedanā free of avidyā'.",
+    "paramartha": "若受無無明 – 'without avidyā'.",
+    "yasomitra": "y15007 'yadi tarhi niravidyā vedanā tṛṣṇāyāḥ pratyayo na bhavati'; y14996 'savidyaiva vedanā tṛṣṇāpratyaya'.",
+    "pradhan_fn": "none",
+    "other": "The argument is that avidyā must accompany vedanā; 'blameless' (niravadya) is irrelevant."
+   },
+   "ms_ref": [
+    {
+     "side": "3.23a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "niravidyā",
+    "Tib": "ma rig pa med pa",
+    "T1558": "離無明",
+    "T1559": "無無明",
+    "Yaś": "niravidyā vedanā"
+   },
+   "rationale": "Śrīlāta argues that a feeling without avidyā (that of the Arhats) does not condition craving, so avidyā is implied at the time of vedanā. Every witness has niravidyā; niravadyā is a misreading."
+  },
+  {
+   "page": 135,
+   "pradhan": "punarniravadyasyārhataḥ",
+   "proposed": "punarniravidyasyārhataḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.23a line 5 checked: 'na ca punar niravidyasyārhataḥ sparśo viparīta'.",
+    "tib": "D4090 127b: 'dgra bcom pa ma rig pa med pa'i reg pa' – 'of the Arhat who is without avidyā'.",
+    "xuanzang": "亦非離無明觸可成顛倒，阿羅漢觸非顛倒故.",
+    "paramartha": "由於阿羅漢無無明故，觸不顛倒.",
+    "yasomitra": "y14998 'na ca punar niravidyasyārhato viparītaḥ sparśa iti'; y15020 'na ca niravidyasyārhato viparītaḥ sparśa'.",
+    "pradhan_fn": "p.135 fn 6 (Y. viparītaṃ sparśaḥ) concerns the next word.",
+    "other": "Same error as niravadyā above."
+   },
+   "ms_ref": [
+    {
+     "side": "3.23a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "niravidyasyārhataḥ",
+    "Tib": "dgra bcom pa ma rig pa med pa'i",
+    "T1558": "離無明",
+    "T1559": "無無明",
+    "Yaś": "niravidyasyārhataḥ"
+   },
+   "rationale": "The Arhat's contact is not distorted because he is without avidyā; MS, Yaśomitra and all translations read niravidya-."
+  },
+  {
+   "page": 135,
+   "pradhan": "acodyameva tvetad/ avidyājarāmaraṇayoḥ pareṇāṅgāntarānabhidhānātsaṃsārasyādyantavattvaprasaṅgaḥ/ nacāparipūrṇo nirdeśa iti",
+   "proposed": "acodyameva tvetad avidyājarāmaraṇayoḥ pareṇāṅgāntarānabhidhānātsaṃsārasyādyantavattvaprasaṅgaḥ, nacāparipūrṇo nirdeśa iti",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.23a line 6 checked: 'acodyam eva tv etad avidyājarāmaraṇayoḥ pareṇāṅgā-' written continuously, no daṇḍa after etad.",
+    "tib": "D4090 127b: 'ma rig pa dang rga shi dag las gzhan ma bstan pa'i phyir 'khor ba la thog ma dang tha ma dang ldan par thal bar 'gyur ro zhes bya ba 'di ni klan kar mi rung ba kho na yin la ma tshang bar bstan pa yang ma yin no' – 'this [objection] that … follows is not to be raised, and the teaching is not incomplete'.",
+    "xuanzang": "然上所言，經不別說老死有果、無明有因，生死便成有終始者，此難非理 … 亦非所說理不圓滿 – the prasaṅga is the content of 'this objection'.",
+    "paramartha": "謂度無明老死，不說餘故，故生死有初有邊，正說非不圓滿 – same construal.",
+    "yasomitra": "y15041: 'acodyam eva tv etat vistareṇa yāvan na cāparipūrṇo nirdeśa ity abhisambandhaḥ' – one construction up to nirdeśa iti.",
+    "pradhan_fn": "p.135 fn 7: MS. tvetadavidyā… (MS joins).",
+    "other": "Pradhan's daṇḍa makes the ādyantavattvaprasaṅga an independent assertion by Vasubandhu, the opposite of his view."
+   },
+   "ms_ref": [
+    {
+     "side": "3.23a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "acodyam eva tv etad avidyājarāmaraṇayoḥ",
+    "Tib": "… thal bar 'gyur ro zhes bya ba 'di ni klan kar mi rung ba kho na",
+    "T1558": "…生死便成有終始者，此難非理",
+    "Yaś": "acodyam eva tv etat … yāvan na cāparipūrṇo nirdeśa ity abhisambandhaḥ"
+   },
+   "rationale": "'etad' refers to the objection that saṃsāra would have a beginning and end, which is the content of the following words; Vasubandhu calls it unwarranted and adds that the teaching is not incomplete. The daṇḍas after etad and after prasaṅgaḥ cut this into a wrong assertion; the MS, the translations and Yaśomitra all take it as one sentence."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 134,
+   "base": "k leśāstrīṇi",
+   "probably": "kleśāstrīṇi"
+  },
+  {
+   "page": 134,
+   "base": "kle śāt kle śaḥ … vastu kle śāśca",
+   "probably": "kleśāt kleśaḥ … vastu kleśāśca"
+  },
+  {
+   "page": 134,
+   "base": "phala- hetū viśālitau",
+   "probably": "phalahetū viśālitau"
+  },
+  {
+   "page": 135,
+   "base": "sū- trāntarāt",
+   "probably": "sūtrāntarāt"
+  }
+ ],
+ "notes": "MS sides 3.21a-3.23a are clear and were checked on the images for every proposal. Not proposed but worth noting: (1) Pradhan prints 'yadyaṅgamaṅgaṃ pañca skandhāḥ … kīrttayati sma ?' in square brackets, but the MS has the sentence (3.21a line 5) and the Tibetan and Chinese render it, so the brackets (if Pradhan's and not stray marks) are unnecessary. (2) p.134 'atīte'dhvani heturekamukha…': Yaś. (y14863) and all translations have saṃkṣiptaḥ, the MS (3.22a line 2) does not; the ellipsis is natural Sanskrit, so not proposed. (3) 'yadi tarhyantarbhāvenaiva' (p.135): Yaś. y14946 reads 'yadi hy antarbhāvena'; the MS at 3.22b line 8 end was not legible enough to decide. (4) 'karmakleśasvabhāvabhūtatvāt' (Y. without bhūta) and 'tatsamutthitaṃ' (Y. tatsamuttham) are variants not clearly better. The MS 3.21b line 7 skips from ṣaḍāyatana to karmakleśasvabhāvabhūtatvāt (homoeoteleuton), not relevant to Pradhan's text."
+}

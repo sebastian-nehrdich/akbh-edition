@@ -1,0 +1,223 @@
+{
+  "chunk": "c10_p354-356",
+  "proposals": [
+    {
+      "page": 354,
+      "pradhan": "śraddhādhimuktadṛṣṭaprāptau mṛdutokṣṇendriyau tadā //31//",
+      "proposed": "śraddhādhimuktadṛṣṭyāptau mṛdutīkṣṇendriyau tadā //31//",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Side 6.20b l.10-11 (image checked): line 10 ends '...śraddhādhimukta dṛṣṭyā', line 11 begins '-ptau mṛdutīkṣṇendriyau tadā'. The OCR also reads dṛṣṭyā|ṣṭau. The MS has dṛṣṭyāptau, not dṛṣṭaprāptau.",
+        "tib": "kārikā 'dad pas mos dang mthong bas thob' (D4090-2, D4095): mthong bas thob = 'attained by seeing', with instrumental 'bas', i.e. dṛṣṭyā-āpta.",
+        "xuanzang": "prose paraphrase 信解、見至; no help on the form.",
+        "paramartha": "偈曰：是時信樂得，見至軟利根; no help on the form.",
+        "yasomitra": "y31258 quotes the kārikā verbatim: 'śraddhādhimuktadṛṣṭyāptau mṛdutīkṣṇendriyau tadety'.",
+        "pradhan_fn": "none",
+        "other": "Metre: śrad-dhā-dhi-muk-ta-dṛṣ-ṭa-prāp-tau has 9 syllables, which is hypermetric for an anuṣṭubh pāda. dṛṣṭyāptau gives 8. In the prose that follows, the bhāṣya uses the technical term dṛṣṭiprāpta, which explains how the kārikā form was normalised."
+      },
+      "rationale": "Pradhan's kārikā pāda is hypermetric and replaces the verse form with the prose term. The MS, Yaśomitra's verbatim quotation of the kārikā (y31258) and the Tibetan instrumental 'mthong bas thob' all give dṛṣṭyāptau. (mṛdutokṣṇa- is a transcription slip, listed separately.)"
+    },
+    {
+      "page": 355,
+      "pradhan": "bahukālasaṃvarddhitānāṃ 4 doṣāṇāṃ trivṛtkarṣavat 5",
+      "proposed": "bahukālasaṃvarddhitānāṃ doṣāṇāṃ trivṛtkarṣaniṣkarṣaṇavat",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.21b l.7 (image checked): '...doṣāṇāṃ trivṛtkarṣavat kṣaṇikālpapradīpa...'. The MS omits niṣkarṣaṇa, as Pradhan's footnote says.",
+        "tib": "'yun ring po nas bsags pa'i skyon rnams sman tri byid thun gcig gis 'byin pa lta bu' means 'like expelling ('byin pa) long-accumulated humours with a single dose of trivṛt'. It has an action noun = niṣkarṣaṇa.",
+        "xuanzang": "如經久時所集眾病，服少良藥能令頓愈 (s12102 alignment): 'make them heal at once', an action noun, freely rendered.",
+        "paramartha": "久時增長三病，以一兩三角根散即能牽滅: 牽滅 'draw out and destroy' = niṣkarṣaṇa.",
+        "yasomitra": "y28972, a pratīka with iti: '...tṛvṛtkarṣaniṣkarṣaṇavad iti'. The gloss at y28973 is 'yathā trivṛtkarṣeṇa ... doṣāṇāṃ niṣkarṣaṇaṃ'.",
+        "pradhan_fn": "p.355 fn5: 'Y. trivṛtkarṣaṇaniṣkarṣaṇavat. Ms. seems to drop niṣkarṣa'.",
+        "other": "The genitive doṣāṇāṃ needs a governing action noun. This parallels the next simile, pradīpa-mahātamopaghātavat, where tamas is governed by upaghāta. The loss of niṣkarṣaṇa after karṣa is an easy saut du même au même."
+      },
+      "rationale": "As printed, doṣāṇāṃ trivṛtkarṣavat has nothing to govern the genitive. The parallel simile has an action noun (upaghāta). Yaśomitra's pratīka and both the Tibetan and Paramārtha's version presuppose niṣkarṣaṇa. The MS omission is an eye-skip karṣa/niṣkarṣa."
+    },
+    {
+      "page": 356,
+      "pradhan": "yasya hi phalasthasyaiko'pi bhāvanāheyaḥ prakāro'prahīṇaḥ sa srotaāpannaḥ",
+      "proposed": "yasya hi phalasthasyaiko'pi bhāvanāheyaḥ prakāro na prahīṇaḥ sa srotaāpannaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Side 6.21b l.8 (image checked): clearly 'prakāro na prahīṇaḥ sa srota āpannaḥ'. The OCR agrees (prakāronaprahīṇaḥ).",
+        "tib": "'bsgom pas spang bar bya ba'i nyon mongs pa gcig kyang ma spangs pa de ni rgyun du zhugs pa' = 'one who has not abandoned even one ...'.",
+        "xuanzang": "修所斷失都未斷時名為預流 'when none at all of the faults to be abandoned by cultivation has been abandoned'.",
+        "paramartha": "未滅一品修道所滅惑 'has not destroyed a single category'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This is the definition in kārikā 34a, akṣīṇabhāvanāheyaḥ (none of the bhāvanāheya destroyed). Anyone who has abandoned 1–5 categories is still a srotaāpanna in the fruit but is distinguished later (kulaṃkula, etc.)."
+      },
+      "rationale": "With 'eko 'pi ... aprahīṇaḥ', the sentence says the srotaāpanna is one of whom even one category is unabandoned. That is the opposite of the doctrine and of the kārikā akṣīṇabhāvanāheyaḥ. The MS has 'na prahīṇaḥ', which all three translations confirm: 'not even one is abandoned'."
+    },
+    {
+      "page": 356,
+      "pradhan": "paraḥ sarvāntyaḥ / na hi sarvasaptakṛditi /",
+      "proposed": "paraḥ sarvāntyaḥ / na hi sarvaḥ saptakṛd iti /",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.21b l.8 end + 6.22a l.1 (image checked): 'na hi | sarva(s) saptakṛd iti'. The visarga is not clearly written, which is the usual MS dropping of visarga before s-.",
+        "tib": "'thams cad ni srid pa lan bdun pa ma yin pas' = 'since not all are seven-timers', i.e. sarvaḥ is the subject.",
+        "xuanzang": "非諸預流皆受七返故 'not all stream-enterers receive seven [births]'.",
+        "paramartha": "非一切皆作七生故 'not all make seven births'.",
+        "yasomitra": "not commented (y28977ff. gloss only saptakṛtvaḥ paramam).",
+        "pradhan_fn": "none",
+        "other": "A compound sarvasaptakṛt ('an all-seven-timer') makes no sense. The claim is that not every srotaāpanna has seven births, which is why para = 'at the utmost'."
+      },
+      "rationale": "Pradhan's compound sarvasaptakṛd is not meaningful. The sense, confirmed by all three translations, needs sarvaḥ as subject: 'for not everyone is a seven-timer'. The MS 'sarva saptakṛd' is the normal MS omission of visarga before a sibilant, which Pradhan has wrongly joined."
+    },
+    {
+      "page": 356,
+      "pradhan": "“saptakṛtvo devāśca manuṣyāśce”ti",
+      "proposed": "“saptakṛtvo devāṃś ca manuṣyāṃś ce”ti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.22b l.2 (image checked): 'saptakṛtvo devāśca manuṣyāśceti'. There is no anusvāra visible, which is MS orthography (anusvāra regularly omitted).",
+        "tib": "'lha rnams dang mi rnams kyi nang du lan bdun' (locative paraphrase). No help on case.",
+        "xuanzang": "以契經說天七及人 (free rendering). No help on case.",
+        "paramartha": "七返於人及於天. No help on case.",
+        "yasomitra": "y29080: 'evaṃ hi paṭhyate saptakṛtvo devāṃś ca manuṣyāṃś ceti'. The full sūtra is at y29133/y29044: '...saptakṛtvo devāṃś ca manuṣyāṃś ca saṃdhāvya saṃsṛtya duḥkhasyāntaṃ karoti'.",
+        "pradhan_fn": "none",
+        "other": "The Kāśyapīya version quoted directly after is in the accusative ('saptakṛtvo devān saptakṛtvo manuṣyān'), as is the sūtra phrase governed by saṃdhāvya saṃsṛtya."
+      },
+      "rationale": "The quoted sūtra phrase is the object of saṃdhāvya saṃsṛtya, and the parallel Kāśyapīya wording is accusative. Pradhan's nominative devāś ca manuṣyāś ca is a wrong case, produced by printing the MS's anusvāra-less spelling literally. Yaśomitra quotes the phrase with devāṃś ca manuṣyāṃś ca."
+    },
+    {
+      "page": 356,
+      "pradhan": "gatāvaṣṭama upapattibhāvo na prāpnoti",
+      "proposed": "gatāvaṣṭama upapattibhavo na prāpnoti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.22a l.10 (image checked): the line ends '...aṣṭama upapattibhā(?)vo'. The akṣara looks like bhā, but the MS confuses bha/bhā elsewhere, so this is not decisive.",
+        "tib": "'gong du 'pho ba 'gro ba gcig tu skye ba'i srid pa brgyad par mi 'gyur' = 'an eighth birth-existence (skye ba'i srid pa = upapattibhava)'.",
+        "xuanzang": "上流極有頂者，亦應一趣無第八生 'eighth birth'.",
+        "paramartha": "free rendering, no help.",
+        "yasomitra": "y29052: 'kathaṃ tarhi ūrdhvasrotaso 'ṣṭamabhavābhinirvṛttir ekasyāṃ gatau bhavati' (bhava). Elsewhere: upapattibhavaḥ (y5643).",
+        "pradhan_fn": "none",
+        "other": "The same passage uses saptopapattibhavān and saptāntarābhavān, and the sūtra uses aṣṭamaṃ bhavam. upapattibhava is the standard term in the bhava series (antarā-, upapatti-, maraṇa-, pūrvakāla-bhava)."
+      },
+      "rationale": "The objection is that the ūrdhvasrotas would not reach an eighth existence in one gati. The term required is upapattibhava, as in saptopapattibhavān a few lines earlier and in the Tibetan skye ba'i srid pa. upapattibhāva ('state of birth') is not the technical term and spoils the parallel."
+    },
+    {
+      "page": 356,
+      "pradhan": "asati buddhotpādagrahastha evārhattvaṃ prāpnoti",
+      "proposed": "asati buddhotpāde gṛhastha evārhattvaṃ prāpnoti",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.22b l.6 (image checked): 'asati buddhotpādagṛhastha evārhattvaṃ'. The e-mātrā on da is not visible, and the following akṣara is gṛ (not gra).",
+        "tib": "'sangs rgyas 'byung ba med na khyim pa kho nar dgra bcom pa nyid 'thob' = 'when there is no arising of a buddha, he attains arhatship as a householder'.",
+        "xuanzang": "逢無佛法時，彼在居家得阿羅漢果.",
+        "paramartha": "若諸佛不出世，在家得阿羅漢果.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The locative absolute 'asati buddhotpāde' requires the locative. -grahastha is not a word."
+      },
+      "rationale": "The locative absolute needs buddhotpāde, and the subject is gṛhastha ('as a householder'). Pradhan's buddhotpādagrahastha joins the two into a non-word. The translations unanimously read 'when no buddha has arisen, [he], as a householder ...'. If -grahastha- is only our transcription, the misdivision and missing locative ending remain."
+    },
+    {
+      "page": 356,
+      "pradhan": "prayogāśayaśuddhitaḥ",
+      "proposed": "saṃtaterbalavatkuśalamūlādhivāsanātprayogāśayaśuddhitaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.23a l.1 (image checked): '...saṃtater balavatkuśalādhivāsanāt prayogāśayaśuddhitaḥ'. There is no mūla, so the MS omits it.",
+        "tib": "'bsags pa yang sbyor ba dang bsam pa dag pa'i sgo nas dge ba'i rtsa ba stobs dang ldan pas bsgos pa'i phyir' = dge ba'i rtsa ba = kuśalamūla.",
+        "xuanzang": "強盛善根鎮彼身故 = 'strong roots of good' (善根 = kuśalamūla).",
+        "paramartha": "由相續為最強力善根所鎮故 = 善根, kuśalamūla.",
+        "yasomitra": "y29149, a pratīka with iti: 'balavatkuśalamūlādhivāsanād iti'. Also y29151 'kuśalamūlair adhivāsitā' and y29152, y29164 'balavatkuśalamūlādhivāsitā'.",
+        "pradhan_fn": "p.356 fn10: 'Y. kuśalamūlā°'.",
+        "other": "adhivāsana 'perfuming' is regularly said of kuśalamūlas."
+      },
+      "rationale": "Yaśomitra's pratīka and all three translations agree on kuśalamūla. A bare 'strong good' (balavatkuśala) perfuming the series is less precise and is unsupported outside the single MS. The MS loss of mūla is a simple omission."
+    },
+    {
+      "page": 356,
+      "pradhan": "apāyanipāte tu karmaṇyasau kṣāntimapi notpādayet",
+      "proposed": "apāyaniyate tu karmaṇyasau kṣāntimapi notpādayet",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Side 6.23a l.1 (image checked): 'apāyani?āte'. The akṣara after ni has a long-ā stroke and could be pā or yā; p/y are close in this hand, so it is ambiguous. The OCR reads nipāte.",
+        "tib": "'ngan song du nges pa'i las yod na' = 'if there is karma determined (nges pa = niyata) for the bad destinies'.",
+        "xuanzang": "諸有決定墮惡趣業尚不起忍 'karma determined (決定) to fall into bad destinies'.",
+        "paramartha": "若有定感惡道業 'karma that definitely (定) brings a bad destiny'.",
+        "yasomitra": "y29162: 'apāyaniyate tu karmaṇi saty asau pudgalaḥ kṣāntim api nirvedhabhāgīyalakṣaṇāṃ notpādayati'.",
+        "pradhan_fn": "none",
+        "other": "The point, as in AKBh ch. 4/6, is that karma fixed (niyata) to ripen in the apāyas blocks even kṣānti. 'apāyanipāte karmaṇi' does not construe: nipāta is a noun and cannot qualify karman."
+      },
+      "rationale": "The locative absolute requires an adjective qualifying karmaṇi. 'apāyaniyate' ('fixed for the bad destinies') is what Yaśomitra paraphrases and what all three translations render (nges pa, 決定, 定). nipāte for niyāte/niyate is an easy p/y misreading, and the MS is ambiguous at this akṣara."
+    },
+    {
+      "page": 356,
+      "pradhan": "anyāśramikaṃ liṅgenetyapare",
+      "proposed": "anyāśramikaliṅgenetyapare",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Side 6.22b l.7 (image checked): 'anyāśramikaṃ liṅgenetyapare'. An anusvāra seems to stand over ka, so Pradhan follows the MS.",
+        "tib": "'gzhan dag na re dge sbyong gzhan gyi mtshan mas so' = 'others say: with the sign of another śramaṇa' (one instrumental noun phrase).",
+        "xuanzang": "有言：彼往餘道出家 (free).",
+        "paramartha": "有餘師說：或作別道人威儀 'takes the deportment of a person of another path' (one noun phrase).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence contrasts with 'dharmatāpratilambhikaṃ tu bhikṣuliṅgaṃ pratilabhate'. The opinion of the apare is that he obtains it with the liṅga of another order. An accusative adjective anyāśramikaṃ next to an instrumental liṅgena does not construe. Anusvāra is often added or dropped wrongly in this MS (cf. devāśca for devāṃś ca)."
+      },
+      "rationale": "'anyāśramikaṃ liṅgena' mixes an accusative adjective with an instrumental noun and cannot be construed. The translations render a single phrase, 'with the sign of another religious order'. The compound anyāśramikaliṅgena (or else anyāśramikeṇa liṅgena) gives the intended sense. The MS anusvāra is probably spurious."
+    },
+    {
+      "page": 355,
+      "pradhan": "kleśānāmunmūlatvāt 3",
+      "proposed": "kleśānāmunmūlanāt",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Side 6.21b l.6 (image checked): 'kleśānām unmūlatvāt'. Pradhan follows the MS.",
+        "tib": "'nyon mongs pa chen po rnams rtsa ba nas med par byed pa'i phyir' = 'because [the path] makes the great defilements rootless'. This is an action of the path (byed pa), i.e. unmūlana.",
+        "xuanzang": "能令頓斷 'can cause them to be cut off at once' (action of the path).",
+        "paramartha": "皆得滅離 (no help on form).",
+        "yasomitra": "y28971: 'teṣāṃ kleśānām unmūlanāt prāpticchedataḥ' (gloss on the bhāṣya word).",
+        "pradhan_fn": "p.355 fn3: 'Y. unmūlanāt'.",
+        "other": "The instrumental agent 'kṣaṇikamṛdukenāpy āryamārgeṇa' is naturally construed with a verbal noun (unmūlana). With 'unmūlatvāt' ('because of being rootless') the instrumental hangs loose."
+      },
+      "rationale": "The instrumental agent āryamārgeṇa needs an action noun. Yaśomitra's gloss and the Tibetan 'med par byed pa' both point to unmūlanāt. unmūlatvāt is not impossible but construes badly, so the confidence is only possible because the MS supports Pradhan."
+    },
+    {
+      "page": 355,
+      "pradhan": "evaṃ tāvadbhūyaḥ kāmavītarāgāṇāṃ niyāmāvakrāntau pudgalavyavasthānam",
+      "proposed": "evaṃ tāvadbhūyaḥkāmavītarāgāṇāṃ niyāmāvakrāntau pudgalavyavasthānam",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Side 6.21a l.7-8 (OCR only; word spacing is not marked in the MS).",
+        "tib": "'phal cher las 'dod chags dang bral ba dang / 'dod pa las 'dod chags dang bral ba rnams kyi nges par 'jug pa' = 'of the bhūyovītarāgas and the kāmavītarāgas' (dvandva).",
+        "xuanzang": "先具倍離及全離欲入見諦者 = 'those already doubly free (bhūyo-) and wholly free (kāma-)', a dvandva.",
+        "paramartha": "安立多滅及離欲人入正定位中 (end of s12083 alignment): 'the many-destroyed and the free from desire'.",
+        "yasomitra": "y28945-28947: pratīka 'evaṃ tāvad bhūyaḥkāmavītarāgāṇām iti', glossed 'bhūyovītarāgāṇāṃ kāmavītarāgāṇāṃ ca'.",
+        "pradhan_fn": "none",
+        "other": "This refers back to kārikā 31b (dvitīye 'rvāṅ navakṣayāt, the bhūyovītarāga) and 31c (kāmād viraktau)."
+      },
+      "rationale": "Printed with a space, bhūyaḥ reads as the adverb 'again'. It is in fact the first member of the dvandva bhūyaḥ(-vītarāga)-kāmavītarāga, as Yaśomitra's pratīka with its gloss and both the Tibetan and Xuanzang show. It should be printed as one compound. If Pradhan already prints it as a compound, this is only a transcription matter."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 354, "base": "mṛdutokṣṇendriyau", "probably": "mṛdutīkṣṇendriyau"},
+    {"page": 354, "base": "śraddhā-prajñādhikatvena", "probably": "śraddhāprajñādhikatvena (line-break hyphen)"},
+    {"page": 355, "base": "ata idaṃ tāvadvacyavasthāpyate", "probably": "ata idaṃ tāvadvyavasthāpyate"},
+    {"page": 355, "base": "mṛduma-dhyādhimātrā", "probably": "mṛdumadhyādhimātrā (line-break hyphen)"},
+    {"page": 355, "base": "yathā ca doṣāḥ 1 tathā guṇāḥ", "probably": "yathā ca doṣāḥ tathā guṇāḥ (footnote numeral; the same applies to the numerals 2-6 on p.355 and 2-10 on p.356, and line numbers 5, 10, 15, 20)"},
+    {"page": 356, "base": "evaṃ deveṣvityaṣṭāviṃśatiyavān pratisaṃdadhāti", "probably": "evaṃ deveṣvityaṣṭāviṃśatibhavān pratisaṃdadhāti"},
+    {"page": 356, "base": "pratyekaṃ devamanuṣyeṣu saptakṛtvo'na punar", "probably": "pratyekaṃ devamanuṣyeṣu saptakṛtvo na punar (stray mark)"},
+    {"page": 356, "base": "saptapadāśīviṣa daṣṭavaccāturthakajvaravacca", "probably": "saptapadāśīviṣadaṣṭavaccāturthakajvaravacca (one compound)"},
+    {"page": 356, "base": "tāvat bhavavedanīyasya karmaṇo", "probably": "tāvadbhavavedanīyasya karmaṇo (one compound, 'karma to be experienced in that many existences'; MS writes it together)"},
+    {"page": 356, "base": "upacitavipākadānavai-guṇyācca", "probably": "upacitavipākadānavaiguṇyācca (line-break hyphen)"},
+    {"page": 356, "base": "buddhotpādagrahastha", "probably": "possibly Pradhan prints buddhotpāde gṛhastha; if so, proposal 7 lapses"}
+  ],
+  "notes": "Sides 6.20b–6.23a are legible, and I checked every MS reading cited above in the image crops. Smaller points I did not propose: (1) p.355 s12085: the MS (6.21a l.8, image) seems to read 'ānupūrvikaṃ tu prati vaktavyam' ('must be stated with regard to the gradual one'). Tib 'rim gyis 'jug pa brjod par bya' does not show prati, so I leave it as a variant. (2) p.356 s12117–18: Tib renders 'kāmavītarāgaḥ' as '... yang yin par 'gyur ro' (= kāmavītarāgo 'pi syāt), and Pradhan fn3 notes 'Y. adds api syāt'. However, Y's 'evaṃ kāmavītarāgo 'pi syāt' (y28994) looks like a gloss, the MS has the elliptic form, and the ellipsis is tolerable. The daṇḍa in 'ādyaphalalābhāccet / bhūyovītarāgo'pi syāt' wrongly separates protasis and apodosis (cf. the preceding 'ādyamārgalābhāccet aṣṭamako'pi syāt'), but this is minor. (3) p.354 s12054 'dvau tau': Y omits dvau, and the MS (6.20b l.3 OCR 'dvau tai') seems to have it. It is redundant but harmless. (4) p.356 'sūtrapāṭhaḥ': the MS at 6.22a l.1 is unclear (OCR 'sūtreyā'). It may be 'sūtre pāṭhaḥ', which is orthographic only. (5) p.356 'tadgāmikarmā-': Y has tadgāmikakarma-, but the MS (fn9 tatgāmi-) has a single ka. This is a variant only. Alignment: Tib D4091/D4090-2 lines are shifted by about one segment around s12079–s12081 and s12106–s12109, and Paramārtha's s12083 line contains the s12084 sentence."
+}

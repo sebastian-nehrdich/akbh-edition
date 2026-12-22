@@ -1,0 +1,117 @@
+{
+  "chunk": "p040-042",
+  "proposals": [
+    {
+      "page": 40,
+      "pradhan": "pratyekamindrimityupadarśanārthaṃ tathāśabdaḥ",
+      "proposed": "pratyekamindriyaṃ matamityupadarśanārthaṃ tathāśabdaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 2.3a line 3 (row 2), right half: clearly pratyekam indriyamatam ityupadarśanārthaṃ tathāśabdaḥ, i.e. pratyekam indriyaṃ matam ity.",
+        "tib": "D4090: de bzhin zhes bya ba'i sgra ni so sor dbang po yin no zhes bstan pa'i phyir ro ('each is an indriya'); the parallel rendering listed as D4091 has dbang po re re bstan par 'dod pa'i don. Both confirm 'indriya'. Neither clearly renders matam.",
+        "xuanzang": "言亦爾者，類顯一一各能為根 ('each can be an indriya'). Confirms 'pratyekam indriyam'.",
+        "paramartha": "三中一一應立為根，為顯此義故言爾",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "indrim is a non-word. The gloss picks up the wording of the preceding kārikā (śraddhādyāś cendriyaṃ matāḥ), which tathā carries over to the three pure indriyas, so matam is apt."
+      },
+      "ms_ref": [{"side": "2.3a", "line": 3}],
+      "witnesses": {"MS": "pratyekam indriyamatam ity", "Tib": "so sor dbang po yin no zhes", "T1558": "一一各能為根", "T1559": "一一應立為根"},
+      "rationale": "Pradhan's pratyekamindrimity is a non-word that has lost at least the syllables -ya(ṃ). The MS reads pratyekam indriyaṃ matam ity, and all the translations confirm 'each is an indriya'. matam is supported only by the MS, but it fits as an echo of indriyaṃ matāḥ in the previous kārikā, which tathā carries over. The whole is therefore proposed as probable. If our transcription of Pradhan dropped the syllables, at least matam is still missing from his text."
+    },
+    {
+      "page": 40,
+      "pradhan": "heyakleśaparihāṇaṃ pratyājñāsyāmīndriyasyādhipatyam",
+      "proposed": "heyakleśaprahāṇaṃ pratyājñāsyāmīndriyasyādhipatyam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 2.3a line 5 (row 4 L), end of the row: darśanaheyakleśaparihāṇaṃ (pa ri hā ṇaṃ, with an i-mātrā on r). So Pradhan follows the MS.",
+        "tib": "mthong bas spang bar bya ba'i nyon mongs pa spong ba la dbang byed do. spong ba = prahāṇa (abandoning), not parihāṇi (decline).",
+        "xuanzang": "見所斷煩惱滅中 (滅 = cessation, i.e. abandonment)",
+        "paramartha": "於見諦應除惑滅中",
+        "yasomitra": "not commented here. The parallel of the next clause in Y. y5218: bhāvanāheyakleśaprahāṇārtham.",
+        "pradhan_fn": "none",
+        "other": "The very next sentence reads bhāvanāheyakleśaprahāṇaṃ pratyājñendriyasya. parihāṇa means 'loss, decline' (as in parihāṇi from the fruit) and makes no sense with the kleśas as object here."
+      },
+      "ms_ref": [{"side": "2.3a", "line": 5}],
+      "witnesses": {"MS": "darśanaheyakleśaparihāṇaṃ", "Tib": "nyon mongs pa spong ba", "T1558": "見所斷煩惱滅", "T1559": "應除惑滅"},
+      "rationale": "The parallel clause that follows has bhāvanāheyakleśaprahāṇaṃ, and Tibetan spong ba and Chinese 滅 render abandonment, not decline. parihāṇa ('falling away') is a scribal error of the MS, easily made with pra/pari, and Pradhan reproduced it. Read prahāṇaṃ."
+    },
+    {
+      "page": 40,
+      "pradhan": "vimuktiprītisukhasaṃvedanāditi",
+      "proposed": "vimuktiprītisukhapratisaṃvedanāditi",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 2.3a line 7 (row 5 L) end + line 8 (row 5 R) start: vimuktiprītisukhasaṃveda | nād iti. No prati in the MS, so Pradhan follows it.",
+        "tib": "rnam par grol bas dga' ba dang bde ba la so sor yang dag par myong ba'i phyir ro. so sor yang dag par myong ba is the standard rendering of pratisaṃvedana.",
+        "xuanzang": "由此能領受解脫喜樂故 (領受, does not distinguish)",
+        "paramartha": "能證受解脫喜樂故 (does not distinguish)",
+        "yasomitra": "y4985 pratīka: vimuktiprītisukhapratisaṃvedanād iti. y4989 vimuktyā prītisukhasya pratisaṃvedanaṃ vimuktiprītisukhapratisaṃvedanam. y4992 and y5049 also pratisaṃvedana.",
+        "pradhan_fn": "none",
+        "other": "pratisaṃvedayate/pratisaṃvedin is the usual sūtra verb for experiencing the joy of release."
+      },
+      "ms_ref": [{"side": "2.3a", "line": 7}, {"side": "2.3a", "line": 8}],
+      "witnesses": {"MS": "vimuktiprītisukhasaṃvedanād iti", "Tib": "so sor yang dag par myong ba'i phyir", "T1558": "領受解脫喜樂", "T1559": "證受解脫喜樂", "Yaś": "vimuktiprītisukhapratisaṃvedanād iti (y4985)"},
+      "rationale": "Yaśomitra's pratīka and his analysis of the compound read four times pratisaṃvedana, and the Tibetan so sor yang dag par myong ba presupposes prati-. The MS omits it, perhaps by haplography in a long compound. The sense hardly changes, so this is only possible, but two independent witnesses agree against the MS."
+    },
+    {
+      "page": 42,
+      "pradhan": "kṣayānutpādijñānalābhāt",
+      "proposed": "kṣayānutpādajñānalābhāt",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 2.4b line 11 (row 8), start: kṣayānutpādajñānalābhāt duḥkhaṃ me...",
+        "tib": "zad pa dang mi skye ba'i ye shes thob pa'i phyir (knowledge of destruction and of non-arising)",
+        "xuanzang": "謂得盡智、無生智故",
+        "paramartha": "由已得盡智、無生智故",
+        "yasomitra": "not commented here. Elsewhere Y. y4122 kṣayānutpādajñānavarjyeti, y4124 kṣayānutpādadhīr.",
+        "pradhan_fn": "none",
+        "other": "The fixed compound is kṣaya-anutpāda-jñāna (kṣayajñāna + anutpādajñāna). anutpādi- is not a word here."
+      },
+      "ms_ref": [{"side": "2.4b", "line": 11}],
+      "witnesses": {"MS": "kṣayānutpādajñānalābhāt", "Tib": "zad pa dang mi skye ba'i ye shes thob pa'i phyir", "T1558": "得盡智、無生智", "T1559": "已得盡智、無生智"},
+      "rationale": "kṣayānutpādijñāna is a misprint (or possibly our transcription slip) for the standard compound kṣayānutpādajñāna, which the MS reads and all the translations render as 'knowledge of destruction and of non-arising'."
+    },
+    {
+      "page": 42,
+      "pradhan": "sarveṇa sarvaṃ na santi",
+      "proposed": "sarveṇa sarvāṇi na santi",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 2.5a line 5 (row 5), right half: yasyemāni pañcendriyāṇi sarveṇa sarvaṃ na santi. So Pradhan follows the MS.",
+        "tib": "gang la dbang po lnga po 'di dag thams cad du thams cad med pa. This is ambiguous: it fits sarvāṇi or adverbial sarvam.",
+        "xuanzang": "若全無此信等五根 (全 'entirely', ambiguous)",
+        "paramartha": "若人一切種，無有信等五根 (renders only sarveṇa)",
+        "yasomitra": "y5258 pratīka: sarveṇa sarvāṇi na santīti. y5259 sarveṇa prakāreṇa mṛdumadhyādhimātrabhedena. y5260 sarvāṇīti pañcāpi na santīty arthaḥ. y5279 (sūtra quoted in full): sarveṇa sarvāṇi na santi.",
+        "pradhan_fn": "fn 5: Y. सर्वाणि",
+        "other": "sarveṇa sarvam is a common adverbial idiom, so the MS reading is grammatical. Y.'s separate gloss on sarvāṇi ('not even one of the five') shows that his text had sarvāṇi."
+      },
+      "ms_ref": [{"side": "2.5a", "line": 5}],
+      "witnesses": {"MS": "sarveṇa sarvaṃ na santi", "Tib": "thams cad du thams cad med pa", "T1558": "全無", "T1559": "一切種，無有", "Yaś": "sarveṇa sarvāṇi na santīti (y5258), sarvāṇīti pañcāpi (y5260)"},
+      "rationale": "Yaśomitra both quotes and explicitly glosses sarvāṇi ('all five are absent'), and he reads it again in his full quotation of the sūtra. That is good evidence for the Bhāṣya text he had. The MS's sarvaṃ may be a normalization to the familiar idiom sarveṇa sarvam. The translations cannot decide, so this is only possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 40, "base": "ājñāsyā myākhyamājñākhyam", "probably": "ājñāsyāmyākhyamājñākhyam"},
+    {"page": 40, "base": "ājñātāvīndriyaprāptau' ājñātāvīndriyasya", "probably": "ājñātāvīndriyaprāptau ājñātāvīndriyasya (stray mark)"},
+    {"page": 40, "base": "yāvatā, tāvadindriyam", "probably": "yāvatā tāvadindriyam (stray comma)"},
+    {"page": 40, "base": "sthitirjīvitendriyeṇa' saṃkleśo", "probably": "sthitirjīvitendriyeṇa saṃkleśo"},
+    {"page": 40, "base": "vyavadānasaṃbharaṇaṃ' pañcabhir", "probably": "vyavadānasaṃbharaṇaṃ pañcabhir"},
+    {"page": 40, "base": "nivṛtte ranyāni", "probably": "nivṛtteranyāni"},
+    {"page": 40, "base": "nivṛtterāśrayāḥ,/", "probably": "nivṛtterāśrayāḥ/"},
+    {"page": 40, "base": "nendriyatvamutsarge ' gurudravyasyākāśe", "probably": "nendriyatvamutsarge gurudravyasyākāśe"},
+    {"page": 41, "base": "ākuñcanavikā-śanakriyāsvindriyatvaṃ", "probably": "ākuñcanavikāśanakriyāsvindriyatvaṃ"},
+    {"page": 41, "base": "aśātā caitasī punaḥ/5", "probably": "aśātā caitasī punaḥ/ (footnote digit 5)"},
+    {"page": 41, "base": "kāraṇamiyamabhisamasyai kamindriyaṃ", "probably": "kāraṇamiyamabhisamasyaikamindriyaṃ"},
+    {"page": 42, "base": "anyathā 2 ca kāyikaṃ", "probably": "anyathā ca kāyikaṃ (footnote digit 2)"},
+    {"page": 42, "base": "dukhaḥdaurmanasyendriye", "probably": "duḥkhadaurmanasyendriye"},
+    {"page": 42, "base": "dvidhā nava // 6 //", "probably": "dvidhā nava // 9 // (kārikā II.9; 7 and 8 precede)"}
+  ],
+  "notes": "All relevant sides (2.3a–2.5a) are clear photographs; every MS reading cited was checked on the image. The sentence that Pradhan prints in square brackets at the foot of p. 41, [kiṃ punaḥ kāraṇamiyamabhisamasyaikamindriyaṃ kriyate], is fully present in the MS (2.4a line 11, checked) and in Tib (ci'i phyir 'di bsdus nas dbang po gcig tu byas she na), T1558 and T1559. So the brackets, if they are Pradhan's, should be removed: the sentence is genuine text. Pradhan's footnoted variants that I considered and rejected: p.40 fn4 MS vacanena (Y. and the sense support vacane, as Pradhan prints); p.41 fn1 Y. vartmāṅguliparva (Tib, Xuanzang and Paramārtha have no 'finger', and Y.'s own gloss y5088 has only parvaṇaḥ); p.41 fn2 Y. saṃkoca (a gloss, not a reading); p.42 fn3 MS ājñātābhāvaḥ (a scribal error, since Y. confirms ājñātāvaḥ); p.42 fn6 Y. anāsravatvam adhikṛtya (a paraphrase; Tib zag pa med pa rnams kyi dbang du supports Pradhan's anāsravāṇy adhikṛtya). Translation alignment is roughly right in this stretch, but some Tibetan lines labelled D4091/D4095 are other commentaries' quotations and were used only as supporting evidence."
+}

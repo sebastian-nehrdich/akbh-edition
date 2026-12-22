@@ -1,0 +1,359 @@
+[
+ {
+  "n": 23,
+  "id": "h008-0037",
+  "verdict": "fix_ref",
+  "ejima_text": "śubhāśubha iti kuśalākuśalaḥ/ prāptipravāho 'py",
+  "pdf_page": 35,
+  "printed_page": "11",
+  "notes": [
+   {
+    "n": "8",
+    "text": "Here Ms interpolates “kuśalākuśale” which has no counterparts in any other versions and commentaries."
+   }
+  ],
+  "ref": "p. 11, n. 8",
+  "ms": "differs",
+  "comment": "Ejima omits Ms/Pradhan's repeated kuśalākuśale; note 8 is the source, so the 'text' ref should cite it."
+ },
+ {
+  "n": 24,
+  "id": "h008-0038",
+  "verdict": "fix_ref",
+  "ejima_text": "tannāmakāraṇajñāpanārthe/",
+  "pdf_page": 35,
+  "printed_page": "11",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:tannāmakaraṇajñāpanārthe, PR:tannāmakaraṇavijñāpanārthaḥ. T:deḥi miṅ śes par bya baḥi phyir te/; YM(29.31):tannāmakaraṇajñāpanārtha iti/(T 30b7-8). The following texts read “-nāmakāraṇa-” instead of “-nāmakaraṇa-”. Z(163c12):欲顕立名因故言“何(hi)”.; X(3a22-23):顕立名因故言“由此(hi)”; SB(335b16):為顕如是立名因縁故言“由此”.; SM(62a4):niḥi sgra ni deḥi miṅ gi rgyu śes par byed paḥi don te."
+   }
+  ],
+  "ref": "p. 11, n. 11",
+  "ms": "differs",
+  "comment": "Printed page number is 11 (PDF p. 35); our ref cites the PDF page number. Our quote has OCR errors: the note prints Ms 'tannāmakaraṇa-' (not -mākaraṇa-) and PR 'tannāmakaraṇavijñāpanārthaḥ' (not -kāraṇa-)."
+ },
+ {
+  "n": 25,
+  "id": "p007-009-05",
+  "verdict": "fix_ref",
+  "ejima_text": "rūpakriyāsvabhāvāpi satī",
+  "pdf_page": 35,
+  "printed_page": "11-12",
+  "notes": [],
+  "ref": "p. 11",
+  "ms": "agrees",
+  "comment": "Printed page number is 11 (PDF p. 35); our ref cites the PDF page number. No footnote; reading runs over to p. 12 line 1 (satī)."
+ },
+ {
+  "n": 26,
+  "id": "h008-0040",
+  "verdict": "fix_ref",
+  "ejima_text": "ity uktāni katamāni bhūtāni pṛthivīdhātur",
+  "pdf_page": 36,
+  "printed_page": "12",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:sic. PR:katamāni bhūtāni/ bhūtāni ..."
+   }
+  ],
+  "ref": "p. 12, n. 4",
+  "ms": "agrees",
+  "comment": "Ejima drops Pradhan's repeated bhūtāni following the Ms."
+ },
+ {
+  "n": 27,
+  "id": "h008-0041",
+  "verdict": "fix_ref",
+  "ejima_text": "catvāri mahābhūtānīty ucyante/",
+  "pdf_page": 36,
+  "printed_page": "12",
+  "notes": [
+   {
+    "n": "6",
+    "text": "Ms:sic. PR:... mahābhūtāny ucyante/ (“ity” neglected). Punctuation hereabout could be otherwise too. T:bshi po de dag ni raṅ gi mtshan ñid daṅ rgyur byas paḥi gzugs ḥdsin paḥi phyir khams dag go/ /ḥbyuṅ ba chen po bshi rnams shes bya ba ni ... chen po ñid do/, and X(3b1-2):地水火風能持自相及所造色故,名為界.如是四界亦名大種... They both read “... dhātavaḥ/ ... ucyante mahattvam ...”. Z(163c17-19):如此四大能持自相及所造色故,名界.云何四界名大...故名為大. Z's translation is in accordance with punctuation in our Ms."
+   }
+  ],
+  "ref": "p. 12, n. 6",
+  "ms": "agrees"
+ },
+ {
+  "n": 28,
+  "id": "h008-0042",
+  "verdict": "fix_ref",
+  "ejima_text": "sūtrānte",
+  "pdf_page": 37,
+  "printed_page": "13",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:sūtre. T:mdo sde las(=sūtrānte); X(3b11):契經. Cf. MĀ『中阿』30(Taisho 1,466b6f.):諸賢,云何風界.諸賢,謂風界有二.有内風界,有外風界.諸賢,云何内風界,謂内身中在内所摂風,風性動(=samudīraṇa(tva)?),内之所受.; SĀ『雜阿』273(Taisho 2,72c6-8):若彼眼肉形,若内若因縁軽飄(=laghu)·動揺(=samudīraṇa)是受,是名眼肉形内風界.; EĀ『増阿』20,4(do.,652a28-b3):云何名為風種.又風種有二,或有内風或有外風...彼云何名為外風,所謂軽飄(=laghu)·動揺(=samudīraṇa)·速疾(=?)之物此名為外風. Out of these three scriptures the second one may be the sūtrānta now in question. SM(66a7-8) and PV(40b2-3):rab tu byed pa dag las rluṅ gi khams gaṅ she na/ yaṅ shiṅ g'yo ba ñid do shes bstan la/ mdo sde las ni rluṅ gi khams ni yaṅ ba ñid do shes bstan to/."
+   }
+  ],
+  "ref": "p. 13, n. 4",
+  "ms": "differs",
+  "comment": "Printed page number is 13 (PDF p. 37); our ref cites the PDF page number. Quote was truncated; full note given."
+ },
+ {
+  "n": 29,
+  "id": "p007-009-06",
+  "verdict": "fix_ref",
+  "ejima_text": "ato ya īraṇāsvabhāvo dharmaḥ sa vāyudhātur iti",
+  "pdf_page": 37,
+  "printed_page": "13",
+  "notes": [
+   {
+    "n": "7",
+    "text": "Ms:sic, PR:vāyur."
+   }
+  ],
+  "ref": "p. 13, n. 7",
+  "ms": "agrees",
+  "comment": "Printed page number is 13 (PDF p. 37); our ref cites the PDF page number."
+ },
+ {
+  "n": 30,
+  "id": "h009-0044",
+  "verdict": "not_ejima",
+  "ejima_text": "yathā pṛthivy evam",
+  "pdf_page": 37,
+  "printed_page": "13",
+  "notes": [],
+  "ref": "p. 13",
+  "ms": "agrees",
+  "comment": "Sandhi only (Pradhan pṛthivī evam, Ejima pṛthivy evam); same word, no note. If sandhi corrections are credited at all, it would be 'p. 13' with no note."
+ },
+ {
+  "n": 31,
+  "id": "h009-0045",
+  "verdict": "fix_ref",
+  "ejima_text": "śalyaviddha iva rūpyate//\" iti/",
+  "pdf_page": 38,
+  "printed_page": "14",
+  "notes": [
+   {
+    "n": "3",
+    "text": "“iti” missed in Ms."
+   }
+  ],
+  "ref": "p. 14, n. 3",
+  "ms": "differs",
+  "comment": "Ejima adds iti after the verse against the Ms."
+ },
+ {
+  "n": 32,
+  "id": "h009-0046",
+  "verdict": "fix_ref",
+  "ejima_text": "pratighāto rūpaṇety apare/",
+  "pdf_page": 38,
+  "printed_page": "14",
+  "notes": [
+   {
+    "n": "5",
+    "text": "Ms and PR:rūpeṇety=."
+   }
+  ],
+  "ref": "p. 14, n. 5",
+  "ms": "differs"
+ },
+ {
+  "n": 33,
+  "id": "p007-009-08",
+  "verdict": "fix_ref",
+  "ejima_text": "idaṃ tāvad avaibhāṣikīyaṃ vṛkṣam āśritya",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [],
+  "ref": "p. 15",
+  "ms": "agrees",
+  "comment": "Printed page number is 15 (PDF p. 39); our ref cites the PDF page number. No footnote at this place (avaibhāṣikīyaṃ only underlined)."
+ },
+ {
+  "n": 34,
+  "id": "p010-012-01",
+  "verdict": "fix_ref",
+  "ejima_text": "tasyā anirodhābhyupagamāt/",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:tasyā anirodhābhyupagamyate. T:de mi ḥgag par khas len paḥi phyir; X(3c15-16):彼許(所依大種雖滅)而無表色不随滅故.; YM(36.1):tasyā anirodhābhyupagamād (iti); cf. SB(338b5-6)."
+   }
+  ],
+  "ref": "p. 15, n. 4",
+  "ms": "differs",
+  "comment": "Printed page number is 15 (PDF p. 39); our ref cites the PDF page number."
+ },
+ {
+  "n": 35,
+  "id": "h010-0051",
+  "verdict": "fix_ref",
+  "ejima_text": "kaścin na rūpyate manaḥ/",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [
+   {
+    "n": "6",
+    "text": "Ms puts here “yathā”, but T and YM(367) do not do so."
+   }
+  ],
+  "ref": "p. 15, n. 6",
+  "ms": "differs",
+  "comment": "'YM(367)' as printed (probably for 36.7)."
+ },
+ {
+  "n": 36,
+  "id": "p010-012-02",
+  "verdict": "fix_ref",
+  "ejima_text": "ity ata upapannam etad rūpaṇād rūpam iti//",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [
+   {
+    "n": "7",
+    "text": "Ms and PR:=āśrayarūpaṇād=rūpam=. T:gzugs su yod pas na gzugs so; Z(164b7-8):由可変壊故名色陰; X(3c20):変礙名色. YM(36.9):rūpaṇād rūpam ity āśrayarūpaṇād ity arthaḥ."
+   }
+  ],
+  "ref": "p. 15, n. 7",
+  "ms": "differs",
+  "comment": "Ejima deletes āśraya- against Ms and Pradhan."
+ },
+ {
+  "n": 37,
+  "id": "h010-0053",
+  "verdict": "not_ejima",
+  "ejima_text": "daśa dhātavaś cakṣurdhātū rūpadhātur",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [],
+  "ref": "p. 15",
+  "ms": "unknown",
+  "comment": "Ejima does print cakṣurdhātū, but this is only correct sandhi of cakṣurdhātuḥ before r- (Pradhan's cakṣurdhātu is a sandhi misprint); no note. Keep as a credit only if sandhi corrections are credited, ref 'p. 15'."
+ },
+ {
+  "n": 38,
+  "id": "p010-012-03",
+  "verdict": "fix_ref",
+  "ejima_text": "ukto rūpaskandhas tasya cāyatanadhātuvyavasthānam//",
+  "pdf_page": 39,
+  "printed_page": "15",
+  "notes": [
+   {
+    "n": "8",
+    "text": "Ms:...-vyavasthānaṃ. “-dhātu-” missed out in PR."
+   }
+  ],
+  "ref": "p. 15, n. 8",
+  "ms": "agrees",
+  "comment": "Printed page number is 15 (PDF p. 39); our ref cites the PDF page number. Note prints -vyavasthānaṃ (ṃ), not -vyavasthānam."
+ },
+ {
+  "n": 39,
+  "id": "p010-012-04",
+  "verdict": "fix_ref",
+  "ejima_text": "yan nīlapītadīrghahrasvastrīpuruṣamitrāmitrasukhaduḥkhādinimittodgrahaṇam asau saṃjñāskandhaḥ/",
+  "pdf_page": 40,
+  "printed_page": "16",
+  "notes": [
+   {
+    "n": "3",
+    "text": "Ms:sic, PR:yāvan."
+   }
+  ],
+  "ref": "p. 16, n. 3",
+  "ms": "agrees",
+  "comment": "Note 4 (T's svabhāvaviśeṣa) also covers the compound but is not about this change."
+ },
+ {
+  "n": 40,
+  "id": "h010-0056",
+  "verdict": "fix_ref",
+  "ejima_text": "śeṣāṇāṃ caitasikānāṃ viprayuktānāṃ ca skandhāsaṃgrahād",
+  "pdf_page": 40,
+  "printed_page": "16",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:viprayuktānāṃ ca saṃskārāṇāṃ. “saṃskārāṇāṃ” may be later interpolated, but not in T and C. T:sems las byuṅ ba lhag ma rnams daṅ ldan pa ma yin pa rnams; Z(164b24):所余心法及不相応法.; X(4a11):余心所法及不相応."
+   }
+  ],
+  "ref": "p. 16, n. 10",
+  "ms": "differs",
+  "comment": "Ejima deletes saṃskārāṇāṃ, which the Ms has."
+ },
+ {
+  "n": 41,
+  "id": "h011-0058",
+  "verdict": "fix_ref",
+  "ejima_text": "tat tan manodhātur ity ucyeta/",
+  "pdf_page": 42,
+  "printed_page": "18",
+  "notes": [
+   {
+    "n": "1",
+    "text": "Ms:tan=. T:de ñid ni(=tad eva?). But PV and YM read surely “tat tan”. PV(47a2):... de daṅ de ni yid(read so instead of “yod”) do ... YM(39.9-11):yad dhi tan mana iti jātinirdeśān... vīpsāprayogaḥ yad yat samanantaraniruddhaṃ vijñānam tat tan (T:de ni, false) manodhātur iti/."
+   }
+  ],
+  "ref": "p. 18, n. 1",
+  "ms": "differs"
+ },
+ {
+  "n": 42,
+  "id": "h011-0059",
+  "verdict": "fix_ref",
+  "ejima_text": "ṣaṣṭhāśrayaprasiddhyarthaṃ dhātavo 'ṣṭādaśa smṛtāḥ//17//",
+  "pdf_page": 42,
+  "printed_page": "18",
+  "notes": [],
+  "ref": "p. 18",
+  "ms": "unknown",
+  "comment": "No note; Pradhan's -siddhaya- is a misprint. Ejima prints -siddhyarthaṃ (kārikā 17)."
+ },
+ {
+  "n": 43,
+  "id": "h011-0060",
+  "verdict": "fix_ref",
+  "ejima_text": "atas tadāśrayaprasiddhyar-thaṃ manodhātur upadiṣṭaḥ/",
+  "pdf_page": 42,
+  "printed_page": "18",
+  "notes": [],
+  "ref": "p. 18",
+  "ms": "unknown",
+  "comment": "No note; correction of Pradhan's misprint -siddhaya-."
+ },
+ {
+  "n": 44,
+  "id": "h012-0061",
+  "verdict": "fix_ref",
+  "ejima_text": "tatra skandhaiḥ sarvasaṃskṛtānāṃ saṃgrahaḥ/",
+  "pdf_page": 42,
+  "printed_page": "18",
+  "notes": [
+   {
+    "n": "6",
+    "text": "Ms:sarvasaṃskṛtasaṃgrahaḥ. “saṃgrahaḥ” would be separated as it relates to the following elliptical sentence."
+   }
+  ],
+  "ref": "p. 18, n. 6",
+  "ms": "differs"
+ },
+ {
+  "n": 45,
+  "id": "h012-0063",
+  "verdict": "fix_ref",
+  "ejima_text": "nānyaiḥ skandhādibhis tatsvabhāvaviyuktatvāt/",
+  "pdf_page": 43,
+  "printed_page": "19",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:=tat·bhāvaviyuktatvāt·. T:de dag gi(P:gis) ṅo bo(=bhāva, or svabhāva) daṅ mi ldan paḥi phyir; Z(165a6-7):彼性不相応故; X(4b24):離彼性故. YM(41.14):tadbhāvaviyuktatvād(T 42a8:de dag gi ṅo bo daṅ mi ldan paḥi phyir)."
+   }
+  ],
+  "ref": "p. 19, n. 4",
+  "ms": "differs",
+  "comment": "Ejima emends tadbhāva- (Ms, YM, Pradhan) to tatsvabhāva-."
+ }
+]

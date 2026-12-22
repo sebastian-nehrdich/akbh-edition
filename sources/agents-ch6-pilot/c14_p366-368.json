@@ -1,0 +1,110 @@
+{
+  "chunk": "c14_p366-368",
+  "proposals": [
+    {
+      "page": 368,
+      "pradhan": "atastribhūmivairāgye dhyānasāmantakādapyanyo vimuktimārgo bhavati",
+      "proposed": "atastribhūmivairāgye dhyānasāmantakādapyantyo vimuktimārgo bhavati",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.31b line 1 (enlarged): 'dhyānasāmantakādapy' is clear; the following conjunct, after a small gap, is blurred and could be read -nyo or -ntyo (OCR: 'nyo'). Not decisive.",
+        "tib": "D4090 'de lta bas na sa gsum las 'dod chags dang bral ba la ni rnam par grol ba'i lam tha ma nyer bsdogs las kyang skye'o'; D4091 likewise 'nyer bsdogs las kyang tha ma rnam par grol ba'i lam'. 'tha ma' = antya ('the last'), not anya.",
+        "xuanzang": "no direct counterpart of this conclusion sentence (the point is in the verse 根本或近分).",
+        "paramartha": "是故於離欲三地，最後解脫道亦得從近分定起: 最後 = antya.",
+        "yasomitra": "not commented directly; y30241 discusses 'maulād evāntyaṃ vimuktimārgaṃ saṃmukhīkaroti', i.e. the topic is the antya vimuktimārga.",
+        "pradhan_fn": "none",
+        "other": "This sentence concludes the argument begun with the kārikā 'dhyānāt sāmantakād vā 'ntyo muktimārgas tribhūjaye' and the bhāṣya 'tasmin paścimo vimuktimārgaḥ sāmantakād bhavati dhyānād vā maulāt'. It restates that the last (antya) path of release may arise from the sāmantaka too; 'another (anya) path of release' has no referent."
+      },
+      "rationale": "The whole passage is about the last (antya/paścima) vimuktimārga in the conquest of the three lower bhūmis, and this sentence draws the conclusion ('ataḥ') of kārikā 48b 'dhyānāt sāmantakād vā 'ntyaḥ'. Both Tibetan versions (tha ma) and Paramārtha (最後) render antya. 'anyo' is an easy loss of the t in the conjunct ntya."
+    },
+    {
+      "page": 367,
+      "pradhan": "Wanāsraveṇa vairāgyamanāgāmyena sarvataḥ //47//",
+      "proposed": "anāsraveṇa vairāgyamanāgamyena sarvataḥ //47//",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.31a line 5: the MS here really reads 'vairāgyam anāgāmyena' (long ā after g is visible). On 6.31b line 1, where the bhāṣya quotes the kārikā, the MS reads 'anāgamyena' (image checked; Pradhan fn. says the same).",
+        "tib": "mi lcogs med pa = anāgamya (the preliminary stage of the first dhyāna), not anāgāmin.",
+        "xuanzang": "未至 = anāgamya.",
+        "paramartha": "非至 = anāgamya.",
+        "yasomitra": "Yaśomitra always writes anāgamya (e.g. y19422 'anāgamyānantaryamārgeṣv', y19425 'anāgamyabhūmikeṣu'); the form anāgāmya is not found in the Vyākhyā.",
+        "pradhan_fn": "p.367 fn.4: 'G. °gamyena. Ms. reads anāgamyena below but anāgāmyena also elsewhere.'",
+        "other": "Pradhan prints anāgamyena himself when the verse is quoted on p.368 ('anāsraveṇa vairāgyamanāgamyena sarvata ityuktam'), so his text contradicts itself. anāgāmya is a scribal confusion with anāgāmin."
+      },
+      "rationale": "The technical term is anāgamya (未至, mi lcogs med pa). The MS's anāgāmya in the kārikā is a scribal confusion with anāgāmin, and the same MS writes anāgamya when the verse is quoted on the next page. Pradhan should print anāgamyena in both places. (The leading 'W' is a stray mark of the transcription.)"
+    },
+    {
+      "page": 367,
+      "pradhan": "[katamayā punarbhū myā kuto vairāgyaṃ bhavati / ]",
+      "proposed": "katamayā punarbhūmyā kuto vairāgyaṃ bhavati /",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.31a lines 4–5: the end of line 4 reads '…jñāpakametat / katamayā punarbhū-' and line 5 begins '-myā kuto vairāgyaṃ bhavati / anāsraveṇa…'. The question is in the MS (OCR: 'katamayā punastvā syā kuto nairāgya bhavati').",
+        "tib": "D4090 'sa gang zhig gis gang las 'dod chags dang bral bar 'gyur zhe na' = the same question.",
+        "xuanzang": "由何地道離何地染？ = the same question.",
+        "paramartha": "復由何地？從何地得離欲？ = the same question.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none explains the brackets",
+        "other": "The question introduces kārikā 47 (anāsraveṇa … sarvataḥ) in the usual bhāṣya way."
+      },
+      "rationale": "Pradhan puts the question in square brackets, i.e. as an editorial supplement. The manuscript has it, and so do all three translations, so it is transmitted text and should be printed without brackets. ('punarbhū myā' is a spacing slip.)"
+    },
+    {
+      "page": 367,
+      "pradhan": "sarvakāmadhāturaṣṭau ca dhyānārūpāḥ",
+      "proposed": "sarvakāmadhāturaṣṭau ca dhyānārūpyāḥ",
+      "type": "misprint",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 6.31a line 9: '…kāmadhāturaṣṭau ca dhyānārūpyāḥ' with the conjunct pya clearly written (OCR: 'vyānārūpyāḥ').",
+        "tib": "D4090 'bsam gtan dang gzugs med pa brgyad' = dhyānas and ārūpyas.",
+        "xuanzang": "not covered at this point",
+        "paramartha": "四色定、四無色定",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The standard dvandva is dhyānārūpya (4 dhyānas + 4 ārūpyas); 'ārūpa' is not used as the name of the formless attainments in the Kośa. May be a slip of our transcription (dropped ya-phala) rather than of Pradhan."
+      },
+      "rationale": "The eight upapattibhūmis besides kāmadhātu are the four dhyānas and the four ārūpyas. The MS writes dhyānārūpyāḥ, which is the normal Kośa term. 'dhyānārūpāḥ' is either a misprint or a slip of our transcription."
+    },
+    {
+      "page": 368,
+      "pradhan": "kṣayajñānātsamantaramanutpādajñānamasyotpadyate",
+      "proposed": "kṣayajñānātsamanantaramanutpādajñānamasyotpadyate",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.32a line 3: '…kṣayajñānāt samanantaram anutpādajñānam…' with 'samanantaram' clearly written (OCR noisy: 'tyasasantaram').",
+        "tib": "D4090 'zad pa shes pa'i de ma thag tu' = samanantaram; D4091 'mjug thogs su'.",
+        "xuanzang": "盡智無間 (verse)",
+        "paramartha": "no help",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "'samantaram' is not a word; haplography of na. Could be a slip of our transcription rather than of Pradhan."
+      },
+      "rationale": "'samantaram' is a non-word. The MS and the Tibetan (de ma thag tu) have samanantaram 'immediately after', the normal term."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 366, "base": "kenāyaṃ śaikṣaṃḥ kuto", "probably": "kenāyaṃ śaikṣaḥ kuto"},
+    {"page": 366, "base": "na lau-kikena", "probably": "na laukikena"},
+    {"page": 366, "base": "sarvato bhūmelaukikenāpi", "probably": "sarvato bhūmer laukikenāpi"},
+    {"page": 367, "base": "saṃcarati' sa kṛtsna", "probably": "saṃcarati sa kṛtsna"},
+    {"page": 367, "base": "bhavāgrādhavimuktordhvajātavattvasamanvayaḥ'", "probably": "bhavāgrārdhavimuktordhvajātavat tvasamanvayaḥ (MS 6.30b l.10 image: bhavāgrārdha°; Yaś y30195 bhavāgrārdhavimuktordhvajātavat tv asamanvaya)"},
+    {"page": 367, "base": "visaṃyo- gaprāptau", "probably": "visaṃyogaprāptau"},
+    {"page": 367, "base": "bhavāgrādardha prakāravimuktasya", "probably": "bhavāgrādardhaprakāravimuktasya"},
+    {"page": 367, "base": "prathamadhyānabhūmerurdhvaṃ", "probably": "prathamadhyānabhūmerūrdhvaṃ"},
+    {"page": 367, "base": "Wanāsraveṇa", "probably": "anāsraveṇa"},
+    {"page": 367, "base": "prāpnoti' kimasyā nantaryamāgavatsarve", "probably": "prāpnoti kimasyānantaryamārgavatsarve"},
+    {"page": 367, "base": "nava hyupapattibhūmayaḥ \"", "probably": "nava hyupapattibhūmayaḥ"},
+    {"page": 367, "base": "maulādeva' na punaḥ", "probably": "maulādeva na punaḥ"},
+    {"page": 368, "base": "anāsravairaṣṭābhirdhyānadhyānāntarā rūpyaiḥ", "probably": "anāsravairaṣṭābhirdhyānadhyānāntarārūpyaiḥ"},
+    {"page": 368, "base": "uttarādharagocarāḥ //46//", "probably": "uttarādharagocarāḥ //49// (verse numbering runs 45, 46, 47, 48 on these pages)"},
+    {"page": 368, "base": "aśāntatvādaudarikato", "probably": "aśāntatvādaudārikato"},
+    {"page": 368, "base": "gata mānuṣaṅgikam", "probably": "gatamānuṣaṅgikam (gatam ānuṣaṅgikam)"},
+    {"page": 368, "base": "kṣayajñānādnutpādamatiḥ", "probably": "kṣayajñānādanutpādamatiḥ"}
+  ],
+  "notes": "Sides 6.30a–6.32a are legible; I checked the images for every proposal. Places I examined and left alone: (1) p.366 'svabhūmikasya vā pratipakṣatvāt' must be read 'vā 'pratipakṣatvāt' (Tib. gnyen po ma yin pa'i phyir; Paramārtha 非對治; the next question 'kasmān na pratipakṣaḥ' presupposes the negative). This is only an avagraha/sandhi matter, so I did not count it as an emendation, but a reader might like the avagraha printed. (2) p.367 'asatyāmapi tu tasyāṃ laukikyāṃ': Yaś (y30206) has 'tasya pudgalasya' (Pradhan fn. 2) and D4090 has 'de la', but the MS clearly reads 'tasyāṃ' (6.30b l.10 image) and it construes well, so I left it. (3) p.367 'muktimārgastribhūjaye': Ms. vimukti° (fn. 5) breaks the metre, so Pradhan is right. (4) p.367 'sarvakāmadhātur': D4091 and Paramārtha attach 'all' to the birth-planes (skye ba'i sa thams cad ni dgu), which suggests 'sarvāḥ kāmadhātur'. But the MS (6.31a l.9) seems to read 'sarvakāma°' with no visarga, and 'sarvaḥ kāmadhātuḥ' ('the whole kāmadhātu counts as one bhūmi') makes good sense, so I left it. (5) p.367 upekṣendriyasāmānyāt: D4090 'thun mong ma yin pa' is against it, but D4091/D4095 (thun mong yin pa) and Yaś y30236 support Pradhan. (6) p.368 'eṣāṃ viparyayeṇa': Yaś has teṣāṃ (fn. 4), the MS seems to read eṣāṃ (OCR 'evān'). Both are fine. (7) p.368 'anāgamyena sarvata ity uktam': the OCR reads 'bhavati', but the image (6.31b l.1) seems to show 'sarvata', so Pradhan stands. The alignment of section 4 is mostly right; s12474 is missing and s12481 picks up the following question correctly."
+}

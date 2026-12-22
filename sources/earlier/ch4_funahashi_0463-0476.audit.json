@@ -1,0 +1,168 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  463,
+  476
+ ],
+ "pages_read": [
+  463,
+  464,
+  465,
+  466,
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  473,
+  474,
+  475,
+  476
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 466,
+   "printed_page": "450",
+   "note": "1",
+   "quote": "註(1)　梵文 nāna は nāma の誤り。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 18,
+   "cited_ref": "梵文二六〇頁一六行 (section heading)",
+   "old": "asāmagrī nāna cittaviprayuktaḥ",
+   "new": "asāmagrī nāma cittaviprayuktaḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on p. 465 (449) after 不和合と名づけられた (bhāṣya, Pradhan 260.18); note printed on p. 466 (450). Pradhan's Devanagari print reads नाम; our IAST transcription has nāna, which is what the book (apparently using the same faulty e-text/print) corrects.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 472,
+   "printed_page": "456",
+   "note": "1",
+   "quote": "註(1) 称友疏に引用せられているものは、「諸羯磨を」となっている。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 262,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "vyagrāḥ karma kurvanti",
+   "new": "vyagrāḥ karmāṇi kurvanti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Marker on p. 471 (455) after 分裂して羯磨 (karma). The book only reports that Yaśomitra's lemma reads karmāṇi (= Pradhan fn. 1 'Y. कर्माणि'); the translation keeps singular. Not an explicit emendation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 474,
+   "printed_page": "458",
+   "note": "1",
+   "quote": "註(1)　梵文の -nyāya を -nyāyā- と訂正して、「道理」と読む。玄奘訳の「法爾」がこれに当るか。真諦訳とチベット訳は欠。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 262,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "bhinnanyāyaparivāsāttena",
+   "new": "bhinnanyāyāparivāsāttena",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 472 (456) at 道(1)理. Read bhinna-nyāyā-(a)parivāsāt 'since even when split, by rule it does not pass the night'; Xuanzang 法爾 possibly corresponds; Paramārtha and Tib lack it.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 473,
+   "printed_page": "457",
+   "note": "text",
+   "quote": "そしてまた、一切の諸仏において破〔法〕輪〔僧〕があるのではない。〔宿〕業に依存するからである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 262,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "sarveṣāṃ baddhānāṃ cakrabhedaḥ",
+   "new": "sarveṣāṃ buddhānāṃ cakrabhedaḥ",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Tacit: the translation 一切の諸仏 (and Yaśomitra's gloss 一切の諸仏には必ず声聞の一双が存在する on p. 473-474) presupposes buddhānāṃ; Pradhan's print (and our e-text) read baddhānāṃ. No note.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 464,
+   "printed_page": "448",
+   "note": "1",
+   "quote": "註(1)　梵文 sadhana は sādhana の誤り。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": null,
+   "cited_ref": "梵文四二七頁一行 (Wogihara Vyākhyā)",
+   "old": null,
+   "new": "sādhana",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "audit": "removed",
+   "comment": "REMOVED: marker is in the 称友疏 section (…〔-bheda という語に〕行為の(1)状態の意味, i.e. bhāva-sādhana) = correction of Wogihara's Vyākhyā, not the AKBh."
+  },
+  {
+   "jp_page": 470,
+   "printed_page": "454",
+   "note": "1",
+   "quote": "註(1)　シャーストリ本と『倶舎論』とに拠って、gṛhī の前に na を挿入する。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 261,
+   "pradhan_line": 8,
+   "cited_ref": "梵文四二七頁一七行 (Wogihara Vyākhyā)",
+   "old": "bhikṣurbhinatti na gṛhī",
+   "new": "bhikṣurbhinatti na gṛhī",
+   "already": true,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "audit": "removed",
+   "comment": "REMOVED: marker on p. 469 is in the 称友疏 section (在家でもなく、比丘尼等でもない(1)); the note corrects Wogihara's Vyākhyā lemma using Shastri and the bhāṣya, which (Pradhan 261.8) already reads na gṛhī."
+  },
+  {
+   "jp_page": 474,
+   "printed_page": "458",
+   "note": "2",
+   "quote": "(2)　梵文の pratiṣeyya- を、チベット訳の bsten によって、pratiṣevya- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 262,
+   "pradhan_line": null,
+   "cited_ref": "梵文四二八頁八行以下 (Wogihara Vyākhyā)",
+   "old": null,
+   "new": "pratiṣevya-",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "audit": "removed",
+   "comment": "REMOVED: marker on p. 473 is in the 称友疏 section (見の皰 quotation, 近習(2)せられているとき); correction of Wogihara's Vyākhyā via its Tibetan translation, not AKBh."
+  }
+ ]
+}

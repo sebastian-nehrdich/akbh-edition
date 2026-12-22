@@ -1,0 +1,111 @@
+{
+  "chunk": "p109-111",
+  "proposals": [
+    {
+      "page": 109,
+      "pradhan": "anye punarbhedenāhuḥ",
+      "proposed": "anye punar abhedenāhuḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 2.63a line 8 (row 5 R): 'anye punarabhenāhuḥ', with the a- of abheda clearly written; the scribe dropped -de- (Pradhan fn 5 'MS. drops de'). The MS therefore points to punar abhedena, not punar bhedena.",
+        "tib": "D4090: gzhan dag la ni khyad par med par ... = 'others, without distinguishing' = abhedena.",
+        "xuanzang": "有餘於此總說 'some explain it all together (without distinguishing)' = abhedena.",
+        "paramartha": "有餘師說：不分別得心 'without distinguishing' = abhedena.",
+        "yasomitra": "y12932 pratīka 'anye punar abhedenāhur iti', glossed y12935 'abhedeneti traidhātukānāṃ kliṣṭādīnām apṛthakkaraṇāt'.",
+        "pradhan_fn": "p.109 fn 5: MS. drops दे.",
+        "other": "The verse that follows lumps the kliṣṭa citta of all three dhātus together (navānāṃ lābhaḥ), as opposed to the kārikā's ṣaṇṇāṃ ṣaṇṇāṃ dvayoḥ, so the others speak without distinction."
+      },
+      "ms_ref": [{"side": "2.63a", "line": 8}],
+      "witnesses": {"MS": "punarabhenāhuḥ", "Tib": "khyad par med par", "T1558": "總說", "T1559": "不分別", "Yaś": "anye punar abhedenāhur iti; abhedeneti ... apṛthakkaraṇāt"},
+      "rationale": "The miśrakakāras' verse is quoted because it does not divide kliṣṭa citta by dhātu (nine for all kliṣṭa cittas together), so the sense needs abhedena. Pradhan's bhedena says the opposite. Yaśomitra's pratīka and gloss, both translations and the MS (which keeps the a- and only drops -de-) all read abhedena."
+    },
+    {
+      "page": 110,
+      "pradhan": "śaikṣāśaikṣasya ca niyāmāvakrāntyarhattvayoḥ",
+      "proposed": "śaikṣasyāśaikṣasya ca niyāmāvakrāntyarhattvayoḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image of 2.63b: the photograph cuts off the top of line 1, where this phrase stands; only the lower parts of the akṣaras survive, so it is illegible. Line 2 begins with '-niyāmāvakrāntyarhattvayoḥ' (Pradhan fn: MS hetvayoḥ).",
+        "tib": "slob pa dang ni mi slob pa'o: two separate items, śaikṣa and aśaikṣa.",
+        "xuanzang": "初入離生位證阿羅漢時，學無學心說名為得: two minds.",
+        "paramartha": "得有學無學心，由入正定聚及證阿羅漢果時: two minds.",
+        "yasomitra": "y12900 quotes this sentence: 'śaikṣasyāśaikṣasya ca niyamāvakrāntyarhattvayor iti'. Pratīka y12951: 'śaikṣasya cāśaikṣasya ca niyamāvakrāntyarhattvayor iti', glossed as two separate gains (śaikṣa at niyāmāvakrānti, aśaikṣa at arhattva).",
+        "pradhan_fn": "p.110 fn 1 (MS. hetvayoḥ) concerns the following word only.",
+        "other": "Parallel with the preceding members of the list (kāmāvacarasya kuśalasya ..., rūpārūpyāvacarayoḥ kuśalayoḥ ...): two minds matched with two occasions (dual -ayoḥ)."
+      },
+      "ms_ref": [{"side": "2.63b", "line": 1}],
+      "witnesses": {"MS": "illegible (top of side cut off in the photograph)", "Tib": "slob pa dang ni mi slob pa", "T1558": "學無學心", "T1559": "有學無學心", "Yaś": "śaikṣasyāśaikṣasya ca (y12900); śaikṣasya cāśaikṣasya ca (y12951)"},
+      "rationale": "Two minds are gained here, the śaikṣa at niyāmāvakrānti and the aśaikṣa at arhattva, so the singular genitive of a dvandva (śaikṣāśaikṣasya) is ungrammatical, and the ca has nothing to join. Yaśomitra quotes the sentence twice with separate genitives (śaikṣasyāśaikṣasya ca), and the proposal restores a lost -sya (haplography)."
+    },
+    {
+      "page": 111,
+      "pradhan": "tiryaścaḥ pretāśca viṃśatiḥ sthānāni",
+      "proposed": "tiryañcaḥ pretāśca ityetāni viṃśatiḥ sthānāni",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.1b line 9 (row 6 R): 'tiryañcaḥ pretāśca / ityetāni viṃśatiḥ sthānāni kāmadhātuḥ paranirmi-', with ityetāni clearly written.",
+        "tib": "D4090 s4086: 'de ltar na ... gnas nyi shu po de dag' = 'thus these twenty places', supporting iti + etāni.",
+        "xuanzang": "如是十二并六欲天、傍生、餓鬼處成二十 ('thus ...'), supports a summarising iti.",
+        "paramartha": "合數欲界成二十處: no explicit demonstrative, no help.",
+        "yasomitra": "y13080 pratīka: 'ity etāni viṃśatiḥ sthānānīti'.",
+        "pradhan_fn": "none",
+        "other": "ityetāni closes the list of 8 + 4 + 6 + 2 and sums it up as twenty, matching the commentary's pratīka."
+      },
+      "ms_ref": [{"side": "3.1b", "line": 9}],
+      "witnesses": {"MS": "tiryañcaḥ pretāśca / ityetāni viṃśatiḥ sthānāni", "Tib": "de ltar na ... gnas nyi shu po de dag", "T1558": "如是 ... 處成二十", "Yaś": "ity etāni viṃśatiḥ sthānānīti"},
+      "rationale": "The MS and Yaśomitra's pratīka both have ityetāni, which closes the list and sums it up. Pradhan probably lost it in his copy. The Tibetan 'thus these twenty places' renders it too. (tiryaścaḥ in the base is probably a transcription slip for tiryañcaḥ, see transcription_suspects.)"
+    },
+    {
+      "page": 111,
+      "pradhan": "parigaṇa ivābhinivṛttamekanāyakaṃ",
+      "proposed": "parigaṇa ivābhinirvṛttamekanāyakaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 3.2a line 5 (row 4 L/R join): 'mahābrahmaṇaḥ parigaṇa ivābhinirvṛtta-' with a repha over vṛ.",
+        "tib": "mngon par grub = abhinirvṛtta ('arisen, produced').",
+        "xuanzang": "有高臺閣 ... 一主所居: no verb equivalent, no direct help.",
+        "paramartha": "如別層起 'arises like a separate storey': 起 = abhinirvṛtta.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "abhinivṛtta means 'turned back, ceased' and gives no sense. abhinirvṛtta is the normal word for a place or being coming into existence."
+      },
+      "ms_ref": [{"side": "3.2a", "line": 5}],
+      "witnesses": {"MS": "ivābhinirvṛtta(m)", "Tib": "mngon par grub", "T1559": "起"},
+      "rationale": "The place of Mahābrahmā has 'arisen' (abhinirvṛtta) like a separate elevated spot, as the MS, the Tibetan mngon par grub and Paramārtha's 起 show. abhinivṛtta ('turned back') is the wrong lexeme. Possibly only a slip of the OCR transcription, which might have dropped a small repha. If so, the place belongs among the transcription suspects."
+    },
+    {
+      "page": 111,
+      "pradhan": "kāmarūpārūpyanaiyamyena cittādīnāṃ kṛto nirdeśaḥ",
+      "proposed": "kāmarūpārūpyadhātunaiyamyena cittādīnāṃ kṛto nirdeśaḥ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image, 3.1b line 2: 'kāmarūpārūpyanaiyamyena cittādīnāṃ kṛto nirde-', without dhātu (agrees with Pradhan).",
+        "tib": "D4090: 'dod pa dang gzugs dang gzugs med pa'i khams kyi nges pa nyid kyi sems la sogs pa; D4091: ... khams kyi sems kyi nges pa: khams = dhātu.",
+        "xuanzang": "已依三界分別心等: 界 = dhātu, but a translator could supply it.",
+        "paramartha": "not covered in the aligned text",
+        "yasomitra": "y13006 pratīka: 'kāmarūpārūpyadhātunaiyamyena cittādīnāṃ kṛto nirdeśa iti'.",
+        "pradhan_fn": "none",
+        "other": "The next sentence asks 'tatra katame te kāmarūpārūpyadhātavaḥ', which takes up the word dhātu, so dhātu was probably named in the transitional sentence."
+      },
+      "ms_ref": [{"side": "3.1b", "line": 2}],
+      "witnesses": {"MS": "kāmarūpārūpyanaiyamyena", "Tib": "'dod pa dang gzugs dang gzugs med pa'i khams kyi nges pa", "T1558": "依三界", "Yaś": "kāmarūpārūpyadhātunaiyamyena ... iti"},
+      "rationale": "Yaśomitra's pratīka and the Tibetan both have dhātu, and the following question (katame te kāmarūpārūpyadhātavaḥ) presupposes it. The MS agrees with Pradhan in omitting it, and the shorter compound is intelligible, so this is only a possible improvement."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 109, "base": "[yāni dvādaśa cittāni", "probably": "yāni dvādaśa cittāni (stray bracket)"},
+    {"page": 109, "base": "dhātupratyāga manāt", "probably": "dhātupratyāgamanāt"},
+    {"page": 109, "base": "tasyaivā vyākṛte khalu", "probably": "tasyaivāvyākṛte khalu (Pradhan fn 6 'MS. tasyaiva' implies he printed tasyaivāvyākṛte; Yaś y12975 'tasyaivāvyākṛte khalv', Tib lung ma bstan la de nyid; MS 2.63a l.9 'tasyaiva vyākṛte')"},
+    {"page": 110, "base": "tatastyasamādhilābhataḥ ' śaikṣāśaikṣasya", "probably": "stray pencil mark ' after lābhataḥ"},
+    {"page": 111, "base": "tiryaścaḥ", "probably": "tiryañcaḥ (MS 3.1b l.9 tiryañcaḥ)"},
+    {"page": 111, "base": "dvi-tīyaṃ", "probably": "dvitīyaṃ"},
+    {"page": 111, "base": "sudarśa nā", "probably": "sudarśanā"},
+    {"page": 110, "base": "sa mā pta mi ti", "probably": "samāptamiti"}
+  ],
+  "notes": "Side 2.63b: the photograph cuts off the top of line 1 (end of the miśraśloka explanation: kuśalamūlapratisaṃdhānāt ... śaikṣāśaikṣasya), which is illegible, and its OCR is noise. In the scribal colophon the MS reads something like śrīlāmāvā(da/ka)sya. This is not part of the Bhāṣya and I did not pursue it. Not proposed, but for the record: Yaś y12957 has 'upadhāryam' for 'avadhāryam' (MS avadhāryam, 2.63b l.2), Yaś 'nānyeṣāṃ' for 'nānyasya' (fn 4), 'tridhātuke' for 'traidhātuke' and 'cāturmahārājikāḥ' for 'cāturmahārājakāyikāḥ': all merely different. 'parigaṇa iva' (p.111, MS also parigaṇa) is obscure. Tib 'spags pa bzhin' and Xuanzang's simile 如尊處座四眾圍繞 suggest an assembly around a seat. I did not propose a change. Pradhan's own footnotes for p.111 (dhātorddhvaṃ, parītābhā) are orthographic only. The translation alignment is roughly right in this stretch, though the Tibetan for s4083–s4086 is shifted by about one segment."
+}

@@ -1,0 +1,231 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 15,
+ "items": [
+  {
+   "jp_page": 91,
+   "printed_page": "七五",
+   "note": "4",
+   "quote": "(4) この文章は倶舍論の引用であるが、漢譯にも西藏譯にも見當らない。けれども「已に往きたるが已生なるに」と説かれてゐるところに、その意味は充分表はれてゐる。何故なれば「往く」の語根は √gam で、「生ずる」は √pad の語根に upa の接頭辭を附した語であるからである。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 120,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "padergatyarthatvāt",
+   "new": "",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "doubts",
+   "comment": "Note 4 is attached to the Vyākhyā lemma 「√padなる語根にはgatiの義あるが故に」 (p.90) and states that this sentence of the Kośa is in neither the Chinese nor the Tibetan translation; the book's bhāṣya translation on p.89 (printed 73) accordingly omits it. Only a remark, no explicit deletion. The translation also renders upapattigato as 'gata' (Pradhan fn: MS upapagato); not recorded separately.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "七七",
+   "note": "text",
+   "quote": "「影像といはるる、色澤 (varṇa) の異なれる別のものが正しく生ず、」とのこれは不成なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 120,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "nāmānyadevotpadyate dharmāntaram",
+   "new": "nāmānyad evotpadyate varṇāntaram",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: Poussin's edition (cited in note 5, p.87, on the Vyākhyā's quotation)"
+   ],
+   "stance": "emends",
+   "comment": "Adopted in the translation of the bhāṣya. The justifying note (5) is on PDF p.103 (outside this range) and concerns the Vyākhyā's quotation of the same sentence: 「色澤 (varṇa)」は梵文テキストに「法 (dharma)」とあるけれども、プーサン氏校訂本並びに西藏譯 (kha-dog) に據つて訂正した。 Note 5 is on PDF p.103 (printed 87); 梵文テキスト there is Wogihara's Vyākhyā, so the emendation is formally on the Vyākhyā; the bhāṣya translation (p.93) adopts varṇa.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 94,
+   "printed_page": "七八",
+   "note": "text",
+   "quote": "例譬は〔譬へらるべきものと〕一致せず。影像は　二生なるが故なり。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 121,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "dṛṣṭāntasya/ pratibimbasya ca// dvayodayāt/",
+   "new": "dṛṣṭāntasya/ pratibimbasya ca dvayodayāt/",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: Poussin's edition (note 10, p.87-88, on the Vyākhyā)"
+   ],
+   "stance": "emends",
+   "comment": "The translation joins pratibimbasya (ca) to the following kārikā quarter dvayodayāt ('the reflection [is not comparable] because it arises from two'), instead of ending the sentence with pratibimbasya ca as Pradhan does. Note 10 (PDF p.103-104, outside range) makes the corresponding correction in the Vyākhyā (tasmāt sāmyaṃ dṛṣṭāntasya | pratibimbasya) after Poussin and Tib.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 94,
+   "printed_page": "七八",
+   "note": "text",
+   "quote": "しかるに、生有も亦かくの如くに死有と及び最勝の因の隨一との二因よりして生起するには非ず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 121,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "maraṇabhavāccānyataśca pradhānabhūtād",
+   "new": "maraṇabhavāc cānyatamāc ca pradhānakāraṇād",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation '最勝の因の隨一' corresponds to Tib gtso-bo'i rgyu gaṅ yaṅ ruṅ ba (anyatama ... pradhānakāraṇa). Note 11 (PDF p.104, outside range) corrects pradhānabhūtāt to pradhānakāraṇāt in the Vyākhyā's parallel and keeps anyataś there because both Chinese translations agree with the Sanskrit. Whether the bhāṣya translation implies an emendation is uncertain. Note 11 (p.104) for the Vyākhyā: corrects pradhānabhūtāt to pradhānakāraṇāt after Tib, but explicitly keeps anyataś (Tib anyatama) because both Chinese versions agree with the Sanskrit.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "七九",
+   "note": "text",
+   "quote": "諸の化生の者は虚空においてのみ生ずるに、中において何をか〔最勝の因なりと〕計せん。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 121,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "yatra cāndhakāṇa eva",
+   "new": "yatra cākāśa eva",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "emends",
+   "comment": "Book translates 'in space alone' (ākāśa eva). Our transcription reads cāndhakāṇa eva; the Devanagari OCR of Pradhan's line is garbled (चाश्रैकाणं एवं), so it is unclear whether Pradhan prints ākāśa; check the print. Image of p.95 checked: 諸の化生の者は虚空においてのみ生ずる.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "七六",
+   "note": "text",
+   "quote": "それ故に、有情の心のこの相續も亦、相續不斷にして餘處に生ずる傾向のもの (bhaviṣṇu) なり。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 120,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "tasmādasyāpi sattvasantānasyāvicchedena",
+   "new": "tasmād asyāpi sattvacittasantānasyāvicchedena",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "The translation has 有情の心の相續 without brackets, which may reflect a reading sattvacittasantāna (or Tib sems can gyi sems kyi rgyud?) against Pradhan's sattvasantāna. No note; possibly only interpretation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "七七",
+   "note": "text",
+   "quote": "一方處 (deśa) において二色が倶〔時〕に起ること (saha-bhāva) なし。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 120,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "rūpadvayasyāsti sahabhāva",
+   "new": "rūpadvayasyāsti sahabhāva",
+   "already": true,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads सद्भाव (sadbhāva); the book reads saha-bhāva, which our transcription already has.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "七九",
+   "note": "text",
+   "quote": "無思なる (acetana) 外の精と血 (śukla-śoṇita) 等はまた最勝の因たるべき理なし。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 121,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "bāhyameva cetanaṃ",
+   "new": "bāhyam evācetanaṃ",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "other: Pradhan's print"
+   ],
+   "stance": "emends",
+   "comment": "The book reads acetana (無思なる). Pradhan's print has बाह्यमेवा-|चेतनं (= bāhyam evācetanaṃ, across the line break 14/15); our transcription wrongly has 'bāhyameva cetanaṃ'. This is a transcription fix of our e-text rather than a correction of Pradhan.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "七九",
+   "note": "text",
+   "quote": "無思なる (acetana) 外の精と血 (śukla-śoṇita) 等はまた最勝の因たるべき理なし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 121,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "śukraśoṇitaṃ pradhānakāraṇamiti",
+   "new": "śuklaśoṇitaṃ pradhānakāraṇam iti",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "The book's parenthesised form is śukla-śoṇita against Pradhan's śukraśoṇitaṃ; it also adds 等 (ādi?). Probably only the translator's normalisation (śukla/śukra are interchangeable in this compound); no note.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "七七",
+   "note": "text",
+   "quote": "〔されど〕一の〔影像の〕色において、二の見者が倶〔時〕に見るには非ざるが故に、其處に〔池水より〕餘の色の起るは理に應ぜず。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 120,
+   "pradhan_line": 25,
+   "cited_ref": "",
+   "old": "natvekatra rūpe dvayoḥ paśyatoḥ sahadarśanaṃ na bhavatīti",
+   "new": "tvekatra rūpe dvayoḥ paśyatoḥ sahadarśanaṃ na bhavatīti",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Pradhan has a double negation (na tv ekatra ... sahadarśanaṃ na bhavatīti); the book translates a single negation ('two viewers do not see simultaneously'), with 〔されど〕 supplied in brackets; Yaśomitra's explanation (p.98) also reads 'ekatra rūpe ... sahadarśanaṃ na bhavati'. No note; which negation the book drops is not stated.",
+   "audit": "added"
+  }
+ ]
+}

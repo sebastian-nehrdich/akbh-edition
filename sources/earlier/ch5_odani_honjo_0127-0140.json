@@ -1,0 +1,459 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  127,
+  140
+ ],
+ "pages_read": [
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "notes_seen": 94,
+ "items": [
+  {
+   "jp_page": 127,
+   "printed_page": "216",
+   "note": "1",
+   "quote": "svatantrās ca が重複しているので前の一つを除去する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 314,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 314,3 (section)",
+   "old": "krodhamrakṣāḥ svatantrāśca / svatantrāścaite",
+   "new": "krodhamrakṣāḥ / svatantrāścaite",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker after 「ただ修所断である」 (end of the list īrṣyā...mrakṣāḥ). The first svatantrāś ca (after the list) is removed; the second (svatantrāś caite pañcopakleśā ...) kept."
+  },
+  {
+   "jp_page": 127,
+   "printed_page": "216",
+   "note": "2",
+   "quote": "adhimātra° は平川索引により avidyāmātra° に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh 314,3 (section)",
+   "old": "adhimātrasaṃprayogitvāt",
+   "new": "avidyāmātrasaṃprayogitvāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translated 「無明のみと相応するからである」."
+  },
+  {
+   "jp_page": 127,
+   "printed_page": "216",
+   "note": "3",
+   "quote": "īrṣyādapaḥ は平川索引により īrṣyādayaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 314,3 (section)",
+   "old": "yathaite īrṣyādayaḥ",
+   "new": "yathaite īrṣyādayaḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads īrṣyādayaḥ; the book's base had the misprint īrṣyādapaḥ."
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "218",
+   "note": "1",
+   "quote": "dvidhā は dvedhā に訂正。Cf. AK II,10a.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh 314,12 (section), k. 52c",
+   "old": "trayo dvidhā",
+   "new": "trayo dvedhā",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 52c. Pradhan's footnote: G. dve vā. Book cites AK II,10a for the form dvedhā."
+  },
+  {
+   "jp_page": 130,
+   "printed_page": "222",
+   "note": "1",
+   "quote": "AKBh には anuśayānāṃ があるが、チベット訳により除き、〔　〕内を両漢訳と内容とによって補う。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 315,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 315,11",
+   "old": "athaiṣāmanuśayānāṃ kati",
+   "new": "athaiṣāṃ kati",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "anuśayānāṃ deleted per Tib; translation supplies 〔の煩悩、随煩悩〕 (kleśa and upakleśa) from both Chinese translations and content, without giving Sanskrit."
+  },
+  {
+   "jp_page": 130,
+   "printed_page": "222",
+   "note": "2",
+   "quote": "°vijñānakāyikāḥ は平川索引により °vijñānabhūmikāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 315,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 315,11",
+   "old": "kati ṣaḍvijñānakāyikāḥ",
+   "new": "kati ṣaḍvijñānabhūmikāḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 130,
+   "printed_page": "222",
+   "note": "3",
+   "quote": "°siddhābhyām は °middhābhyām に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 315,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 315,11 (section)",
+   "old": "saha mānasiddhābhyāṃ",
+   "new": "saha mānamiddhābhyāṃ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Translated 修所断である慢と睡眠. Note also our transcription of k. 54a reads samānasiddhā where Pradhan prints samānamiddhā (line 12); the book translates 慢を伴う睡眠 without a note."
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "226",
+   "note": "1",
+   "quote": "ṣaṇ° は ṣaḍ° に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 316,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 316,3 (section)",
+   "old": "ṣaḍ‌vijñānabhūmikatvācca rāgad",
+   "new": "ṣaḍ‌vijñānabhūmikatvācca rāgad",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads ṣaḍ (with a zero-width non-joiner after ḍ)."
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "227",
+   "note": "2",
+   "quote": "dṛṣṭano は AKVy により dṛṣṭayo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 316,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh 316,3 (section)",
+   "old": "catasro dṛṣṭayo mānaśca",
+   "new": "catasro dṛṣṭayo mānaśca",
+   "already": true,
+   "evidence": [
+    "Yaśomitra",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「四見」 in the AKBh translation; our transcription already reads dṛṣṭayo."
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "227",
+   "note": "3",
+   "quote": "adho° は平川索引により ūrdhva° に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 317,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh 316,3 (section)",
+   "old": "adhobhūmikāḥ kathamityāha",
+   "new": "ūrdhvabhūmikāḥ kathamityāha",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translated 〔欲界については以上のようであるが、〕上地に属する〔煩悩〕はどうか."
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "227",
+   "note": "5",
+   "quote": "atas tayā は両漢訳、チベット訳により upekṣayā に訂正。チベット訳には anuśayāḥ が欠けている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 316,3 (section)",
+   "old": "atastayā sarve'nuśayāḥ",
+   "new": "upekṣayā sarve'nuśayāḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation: (58c) 捨は遍在するから、すべての随眠は捨と相応する. The remark that Tib lacks anuśayāḥ is not adopted as an emendation."
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "232",
+   "note": "3",
+   "quote": "dvekatā は dvyekatā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh 318,7 (section), k. 59b",
+   "old": "dvayekatā dvayorekatā dvayekatā",
+   "new": "dvyekatā dvayorekatā dvyekatā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book quotes Pradhan's form as dvekatā; our transcription has dvayekatā (kārikā + gloss). Correction dvyekatā applied to both the kārikā word and the gloss word; dvayor ekatā kept."
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "232",
+   "note": "6",
+   "quote": "atha をチベット訳 (gang zhe na) により kaḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh 318,7 (section)",
+   "old": "atha styānamiddhanivaraṇasyānāhāraḥ",
+   "new": "kaḥ styānamiddhanivaraṇasyānāhāraḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "232",
+   "note": "7",
+   "quote": "ekonāhāraḥ は eko 'nāhāraḥ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 319,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 318,7 (section)",
+   "old": "uktaḥ ekonāhāraḥ",
+   "new": "uktaḥ eko'nāhāraḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote: Ms. kenāhāraḥ."
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "232",
+   "note": "9",
+   "quote": "yadi はチベット訳 (gang gi tshe) により yadā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh 318,7 (section)",
+   "old": "[yadi sarvakleśā",
+   "new": "[yadā sarvakleśā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "In Pradhan's bracketed (reconstructed) question."
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "233",
+   "note": "12",
+   "quote": "aprayogena はチベット訳 (rigs pa ma yin par) により ayogena に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 318,7 (section)",
+   "old": "samādhipraviṣṭasyāprayogeṇa",
+   "new": "samādhipraviṣṭasyāyogena",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translated 正しくない仕方で."
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "233",
+   "note": "13",
+   "quote": "audhatyakaukṛtyam vicikitsā は AKVy により audhatyakaukṛtyavicikitse に訂正。ただし AKVy の第二の読みは Pradhan 本に同じ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 14,
+   "cited_ref": "AKBh 318,7 (section)",
+   "old": "styānamiddhamauddhatyakaukṛtyaṃ vicikitsā ca",
+   "new": "styānamiddhamauddhatyakaukṛtyavicikitse ca",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote: Y. one reading is auddhatyakaukṛtyavicikitse. AKVy's second reading = Pradhan."
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "237",
+   "note": "2",
+   "quote": "〔　〕内、玄奘訳、チベット訳にあり、真諦訳にない。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 319,
+   "pradhan_line": 23,
+   "cited_ref": "AKBh 319,17 (section)",
+   "old": "svabhūmyālambanānāmanāsravālambanānāṃ ca",
+   "new": "svabhūmyālambanānāṃ nirodhamārgadarśanaheyānām anāsravālambanānāṃ ca",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation supplies 〔見滅・道所断の〕 before 無漏〔法〕を所縁とする, noting it is present in Xuanzang and Tib but not in Paramārtha. Only a bracketed supplement; no Sanskrit given, 'new' is our reconstruction."
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "237",
+   "note": "3",
+   "quote": "チベット訳と、AKBh 320,2 とそのチベット訳とを参考にして atas を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 320,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 320,2",
+   "old": "sabhāgadhātusarvatragāḥ / teṣu prahīṇeṣu",
+   "new": "sabhāgadhātusarvatragāḥ / atasteṣu prahīṇeṣu",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "237",
+   "note": "4",
+   "quote": "nirodhamārgaheyānāṃ はチベット訳、AKVy、玄奘訳、真諦訳により nirodhamārgadarśanaheyānāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 320,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 319,17 (section)",
+   "old": "ālambanaprahāṇānnirodhamārgaheyānāṃ",
+   "new": "ālambanaprahāṇānnirodhamārgadarśanaheyānāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 139,
+   "printed_page": "240",
+   "note": "1",
+   "quote": "-bhūtatva- は Gokhale 本により -dūratva- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 320,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 320,7, k. 61a",
+   "old": "prahāṇādhārabhūtatva",
+   "new": "prahāṇādhāradūratva",
+   "already": false,
+   "evidence": [
+    "other: Gokhale",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 61a. Pradhan's footnote: G. dūratva. It seems to be correct."
+  },
+  {
+   "jp_page": 140,
+   "printed_page": "243",
+   "note": "1",
+   "quote": "svāsaṃtānikaḥ は AKVy により svāsāṃtānikaḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 320,16 (section)",
+   "old": "svāsaṃtānikaḥ prāpticchedāt",
+   "new": "svāsāṃtānikaḥ prāpticchedāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  }
+ ]
+}

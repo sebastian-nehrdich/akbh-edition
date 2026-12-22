@@ -1,0 +1,9 @@
+{"tag": "ch6_sakurabe_odani", "pages": [477, 483], "pages_read": [477, 478, 479, 480, 481, 482, 483], "notes_seen": 6,
+ "items": [
+  {"jp_page": 481, "printed_page": "461", "note": "1",
+   "quote": "註(1) prahajahāti は prajahāti に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 389, "pradhan_line": 8, "cited_ref": "AKBh, 389, 7 (section reference)",
+   "old": "mārgastu prajahāti tadāvṛtim", "new": "mārgastu prajahāti tadāvṛtim", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Kārikā VI.77d. Pradhan prints प्रहजहाति (prahajahāti); our transcription already reads prajahāti. Note marker sits in the translation of the 世親釈 section beginning AKBh 389,7 (77cd)."}
+ ]}

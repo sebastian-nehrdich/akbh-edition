@@ -1,0 +1,106 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  225,
+  238
+ ],
+ "pages_read": [
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 228,
+   "printed_page": "444",
+   "note": "1",
+   "quote": "Skt karoṭapāṇayas tāsu mālādhārāḥ¹ sadāmadāḥ / mahārājikadevāś ca parvateṣv api saptasu // 1 A, C mālādharāḥ; D, E mālādhārās sadā°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 167,
+   "pradhan_line": 4,
+   "cited_ref": "世間品第64頌 (通185); [D] p.167",
+   "old": "mālādhārāssadāmadāḥ",
+   "new": "mālādhārāḥ sadāmadāḥ",
+   "already": false,
+   "evidence": [
+    "other: the book's critical kārikā text; apparatus records D (Pradhan) and E (Shastri) as mālādhārās sadā°"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.64a. Sandhi/orthography only: visarga before s- instead of Pradhan's assimilated -s s-. The apparatus explicitly lists D. Audit: quote of apparatus corrected from the image (A, C mālādharāḥ, not mālādharaḥ).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 230,
+   "printed_page": "448",
+   "note": "text",
+   "quote": "Skt madhye sārdhadvisāhasrapārśvam adhyardhayojanam / puraṃ sudarśanaṃ nāma haimaṃ citratalaṃ mṛdu //",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 167,
+   "pradhan_line": 21,
+   "cited_ref": "世間品第66頌 (通187); [D] p.167",
+   "old": "sārdhadvisāhasrapārśva madhyardhayojanam",
+   "new": "sārdhadvisāhasrapārśvam adhyardhayojanam",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.66a. Pradhan prints सार्धद्विसाहस्रपार्श्व मध्यर्धयोजनम् with the word break in the wrong place; the book divides pārśvam adhyardha°. No apparatus entry (silent correction).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 231,
+   "printed_page": "450",
+   "note": "text",
+   "quote": "Skt sārdhadviśatapārśvo 'tra vaijayanto bahiḥ punaḥ / tac caitrarathapāruṣyamiśranandanabhūṣitam //",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 168,
+   "pradhan_line": 5,
+   "cited_ref": "世間品第67頌 (通188); [D] p.168",
+   "old": "taccai trarathapāruṣyamiśranandanabhūṣitam",
+   "new": "tac caitrarathapāruṣyamiśranandanabhūṣitam",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.67d. Pradhan prints तच्चै त्ररथ… with a stray space inside caitraratha; the book prints tac caitraratha°. Silent (no apparatus entry); trivial typographic fix.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 234,
+   "printed_page": "456",
+   "note": "1",
+   "quote": "Skt pañcavarṣopamo yāvad¹ daśavarṣopamaḥ śiśuḥ / saṃbhavaty eṣu saṃpūrṇāḥ savastrāś caiva rūpiṇaḥ // 1 D, E yāvat",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 169,
+   "pradhan_line": 20,
+   "cited_ref": "世間品第70頌 (通191); [D] pp.169-170",
+   "old": "yāvat daśavarṣopamaḥ",
+   "new": "yāvad daśavarṣopamaḥ",
+   "already": false,
+   "evidence": [
+    "other: the book's critical kārikā text; apparatus records D (Pradhan) and E (Shastri) as yāvat"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.70a. Sandhi correction only (-t before d- > -d).",
+   "audit": "kept"
+  }
+ ]
+}

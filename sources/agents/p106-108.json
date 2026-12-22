@@ -1,0 +1,149 @@
+{
+  "chunk": "p106-108",
+  "proposals": [
+    {
+      "page": 106,
+      "pradhan": "vipākajaryāpathikaśailyasthānikanairmitam",
+      "proposed": "vipākajairyāpathikaśailpasthānikanairmitam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.59b line 4 (kārikā) and line 7 (śailpasthānikaṃ varjayitvā), and compared with 2.61b line 3 (p. 108 vipākajairyāpathikaśailpasthānikāni). The ligature after śai- is the same glyph in all these places; Pradhan reads it -lpa- on p. 108 but -lya- on p. 106, so the MS does not distinguish two readings here.",
+        "tib": "bzo yi gnas / bzo'i gnas pa = śilpasthāna-, 'pertaining to the crafts'; never anything like śaila/śailya",
+        "xuanzang": "工巧處 = śilpasthāna",
+        "paramartha": "工巧 = śilpa",
+        "yasomitra": "y12490 pratīka 'vipākajam airyāpathikaṃ śailpasthānikaṃ nirmāṇacittaṃ ceti'; y12494 'śilpasthāneṣu bhavaṃ śailpasthānikaṃ'; y12516 'śailpasthānikasya tu śabdo 'pīti'; y12587 'śailpasthānikānantaraṃ ṣaḍ iti'",
+        "pradhan_fn": "none",
+        "other": "Pradhan himself prints śailpasthānika on p. 108 (kiṃ punaḥ kāraṇaṃ ... vipākajairyāpathikaśailpasthānikāni). The kārikā's own 'rūpe śilpavivarjitam' and the bhāṣya's 'tatra śilpābhāvāt' show the word derives from śilpa-sthāna."
+      },
+      "ms_ref": [{"side": "2.59b", "line": 4}, {"side": "2.59b", "line": 7}],
+      "witnesses": {"MS": "śai-[lpa/lya ligature, same glyph as on 2.61b l.3]-sthānika", "Tib": "bzo yi gnas", "T1558": "工巧處", "T1559": "工巧", "Yaś": "śailpasthānikaṃ (y12490, y12494)"},
+      "rationale": "śailyasthānika ('relating to a rocky place') is a wrong word. The vṛddhi derivative of śilpasthāna is śailpasthānika, which Yaśomitra glosses explicitly and Pradhan prints on p. 108. Every translation renders 'craft'. The same correction applies to Pradhan's śailya- at the other five places on p. 106: 'śailyasthānikaṃ nirmāṇacittaṃ ca' (s3911), 'śailyasthānikaṃ varjayitvā' (s3913), 'śailyasthānikasya tu śabdo'pi' (s3919), 'airyāpathikaśailyasthānikayoḥ' (s3921), 'śailyasthānikānantaraṃ ṣaṭ' (s3941)."
+    },
+    {
+      "page": 106,
+      "pradhan": "ṣoḍhā kuśalamanivṛtāvyākṛtaṃ ca saptadhā bhidyate",
+      "proposed": "ṣoḍhā kuśalamanivṛtāvyākṛtaṃ ca saptadhā bhittvā",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.59b lines 8–9: 'saptadhā' ends line 8; line 9 begins 'bhidyate /'. MS = Pradhan.",
+        "tib": "dge ba drug dang / ma bsgribs la lung du ma bstan pa bdun du phye nas nyi shur 'gyur ro (phye nas = gerund bhittvā, in the same sentence as 'become twenty')",
+        "xuanzang": "謂善分六，無覆分八 (explanatory clause, form not decidable)",
+        "paramartha": "善有六心，無覆無記有八心 (no help on form)",
+        "yasomitra": "y12498–y12500: 'punar viṃśatir bhavantīti. katham ity āha. ṣoḍhā kuśalam anivṛtāvyākṛtaṃ ca saptadhā bhittveti'",
+        "pradhan_fn": "p. 106 fn 2: 'Y. bhittvā'",
+        "other": "Yaśomitra then paraphrases with gerunds (y12501 'kuśalaṃ ṣoḍhā bhittvā', y12502 'saptadhā bhittvā')."
+      },
+      "ms_ref": [{"side": "2.59b", "line": 8}, {"side": "2.59b", "line": 9}],
+      "witnesses": {"MS": "saptadhā bhidyate", "Tib": "bdun du phye nas nyi shur 'gyur ro", "Yaś": "saptadhā bhittveti"},
+      "rationale": "Yaśomitra's pratīka and the Tibetan both have the gerund, which makes the clause the explanation of how the twelve 'become twenty' (…punarviṃśatirbhavanti, ṣoḍhā … saptadhā bhittvā). The MS's bhidyate repeats the finite verb of the preceding sentences and may be a scribal levelling. The sense hardly changes, so this is only possible."
+    },
+    {
+      "page": 106,
+      "pradhan": "airyāpathikābhinirvṛttaṃ manovijñānamasti",
+      "proposed": "airyāpathikābhinirhṛtaṃ manovijñānamasti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.59b line 10 (right half): 'airyāpathikābhini' followed by a ligature with superscript r and subscript ṛ that looks like rhṛ (OCR: abhinirhṛta), then 'ta' and 'manovijñānam asti'. I see no -vṛtta-.",
+        "tib": "mngon par bsgrubs pa'i yid kyi rnam par shes pa (mngon par sgrub pa is the standard rendering of abhinir-√hṛ)",
+        "xuanzang": "所引意識 ('the mental consciousness drawn forth'), = abhinirhṛta",
+        "paramartha": "威儀所引起 = abhinirhṛta",
+        "yasomitra": "y12530 pratīka 'airyāpathikābhinirhṛtam iti vistaraḥ'; y12531 'airyāpathikena manovijñānenābhinirhṛtam utpāditaṃ manovijñānam'",
+        "pradhan_fn": "none",
+        "other": "Tibetan names bzo'i gnas pa (śailpasthānika) instead of airyāpathika; Xuanzang has both. That is a separate problem and is not proposed."
+      },
+      "ms_ref": [{"side": "2.59b", "line": 10}],
+      "witnesses": {"MS": "airyāpathikābhinirhṛta-", "Tib": "mngon par bsgrubs pa'i", "T1558": "所引意識", "T1559": "所引起", "Yaś": "airyāpathikābhinirhṛtam"},
+      "rationale": "The MS, Yaśomitra's pratīka and gloss ('abhinirhṛtam utpāditam'), and all three translations ('drawn forth, produced') agree on abhinirhṛta. Pradhan's abhinirvṛtta looks like a misreading of the rhṛ ligature."
+    },
+    {
+      "page": 108,
+      "pradhan": "durbalānabhisaṃskāravāhitvāccaittāni na prāyogikānukūlāni",
+      "proposed": "durbalānabhisaṃskāravāhitvāccaitāni na prāyogikānukūlāni",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.61b line 4: 'vāhitvāccaittāni'. The MS does seem to write -tt- here, the same tta ligature as in cittānantaraṃ on the line above.",
+        "tib": "de dag ni ... sbyor ba las byung ba'i rjes su mthun pa ma yin no ('they', i.e. etāni, are not conducive). Nothing about caitta (sems las byung ba).",
+        "xuanzang": "不能順起加行善心: the subject is the three cittas, not caittas",
+        "paramartha": "是故不隨從加行心: no caitta",
+        "yasomitra": "y12699 'durbalānabhisaṃskāravāhitvāc caitāni vipākajairyāpathikaśailpasthānikāni na prayogikānukūlāni'",
+        "pradhan_fn": "none",
+        "other": "The subject is the vipākaja, airyāpathika and śailpasthānika cittas named in the question. Mental concomitants (caitta) have no place in the argument."
+      },
+      "ms_ref": [{"side": "2.61b", "line": 4}],
+      "witnesses": {"MS": "vāhitvāccaittāni", "Tib": "de dag ni", "Yaś": "vāhitvāc caitāni"},
+      "rationale": "The text must be ca + etāni ('and these [three cittas] are not conducive to prāyogika'), as Yaśomitra quotes and explains it ('etāni vipākajairyāpathikaśailpasthānikāni'). Pradhan's caittāni, taken over from a scribal doubling in the MS, wrongly introduces 'mental concomitants'."
+    },
+    {
+      "page": 108,
+      "pradhan": "tatparijñānāyuktaḥ prāyogikasaṃmukhībhāvaḥ",
+      "proposed": "tatparijñānād yuktaḥ prāyogikasaṃmukhībhāvaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.61b line 7: '…khinnasya tatparijñānādyuktaḥ / prāyogikasaṃmukhībhāvaḥ'. The akṣara before yu has a d conjunct (dyu).",
+        "tib": "de yongs su shes pa las sbyor ba las byung ba mngon du 'gyur bar rigs so ('from that full knowledge'; ablative las)",
+        "xuanzang": "為欲了知容起加行 ('in order to know', which suggests a dative, but it is still not 'unfitting')",
+        "paramartha": "或逼行加行心，能令相離故 (free rendering)",
+        "yasomitra": "y12711 'tathāpi kleśasamudācāraparikhinnasya yoginaḥ tatparijñānāt kleśasamudācāraparijñānād yuktaḥ prāyogikasaṃmukhībhāvaḥ'",
+        "pradhan_fn": "none",
+        "other": "The argument concedes (tathāpi) that the prāyogika arising is fitting (yuktaḥ). Pradhan's sandhi -jñānāyuktaḥ can only be read as -jñānā ayuktaḥ ('not fitting'), which contradicts tathāpi."
+      },
+      "ms_ref": [{"side": "2.61b", "line": 7}],
+      "witnesses": {"MS": "tatparijñānādyuktaḥ", "Tib": "de yongs su shes pa las … rigs so", "T1558": "為欲了知容起加行", "Yaś": "tatparijñānāt … yuktaḥ"},
+      "rationale": "The MS, Yaśomitra and the Tibetan have the ablative tatparijñānād followed by yuktaḥ. Pradhan's -jñānāyuktaḥ drops the d and reverses the sense, giving 'not fitting'."
+    },
+    {
+      "page": 108,
+      "pradhan": "aśubhāpramāṇārūpyavimokṣābhibhvāyatanakṛtsnāyatanādiṣu",
+      "proposed": "aśubhāpramāṇarūpivimokṣābhibhvāyatanakṛtsnāyatanādiṣu",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.61b line 12 (right end): 'aśubhāpramāṇārūpyavimo-', the same as Pradhan.",
+        "tib": "gzugs can gyi rnam par thar pa = rūpi-vimokṣa ('deliverances possessing form')",
+        "xuanzang": "有色解脫 = rūpi-vimokṣa",
+        "paramartha": "解脫 (unspecified)",
+        "yasomitra": "y12728 'aśubhāyāṃ yāvat kṛtsnāyatanādiṣu' (does not quote the word)",
+        "pradhan_fn": "none",
+        "other": "Adhimuktimanaskāra is attention by imaginative resolve on what is not really so (Yaś y12727 'adhimuktyā na bhūtārthe manasikaraṇam'). The standard list is aśubhā, apramāṇas, the first (rūpin) vimokṣas, abhibhvāyatanas and kṛtsnāyatanas, not the ārūpya vimokṣas."
+      },
+      "ms_ref": [{"side": "2.61b", "line": 12}],
+      "witnesses": {"MS": "aśubhāpramāṇārūpyavimo-", "Tib": "gzugs can gyi rnam par thar pa", "T1558": "有色解脫", "T1559": "解脫"},
+      "rationale": "The Tibetan and Xuanzang each specify 'vimokṣas possessing form', which points to a Sanskrit with rūpi- (or rūpa-) rather than ārūpya-. That also fits the doctrine of adhimuktimanaskāra. The MS agrees with Pradhan, so the corruption, if it is one (-ṇarūpi- > -ṇārūpya-), predates our witness. Hence only possible."
+    },
+    {
+      "page": 108,
+      "pradhan": "tasmādapi trividhaṃ manaskāram evaṃ sati yuktamidaṃ bhavati",
+      "proposed": "tasmādapi trividhaṃ manaskāram / evaṃ sati yuktamidaṃ bhavati",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.62a line 2: '…saṃmukhīkaroti tasmād api trividhaṃ manaskāraṃ evaṃ sati yuktam idaṃ bhavati'. No daṇḍa at either break; the MS punctuates sparsely here.",
+        "tib": "de las kyang yid la byed pa rnam pa gsum ste/ de lta na … rigs pa yin no (sentence break before de lta na = evaṃ sati)",
+        "xuanzang": "聖道無間亦能具起三種作意。若作是說，便順此言… (full stop, then 'if one says this')",
+        "paramartha": "從聖道生思惟亦爾。若爾，此言相應不相違… (full stop)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'tasmād api trividhaṃ manaskāram' is elliptical (saṃmukhīkaroti understood from the preceding clause). 'evaṃ sati' opens the conclusion."
+      },
+      "ms_ref": [{"side": "2.62a", "line": 2}],
+      "witnesses": {"MS": "manaskāraṃ evaṃ sati (no daṇḍa)", "Tib": "rnam pa gsum ste/ de lta na", "T1558": "三種作意。若作是說", "T1559": "亦爾。若爾"},
+      "rationale": "Without a break, 'manaskāram evaṃ sati yuktam' runs the elliptical object clause into the conclusion and invites reading 'manaskāram eva'. All three translations end the sentence after 'threefold attention' and start a new one with evaṃ sati / 'if so'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 106, "base": "vipākajaryāpathika", "probably": "vipākajairyāpathika (MS 2.59b l.3–4 vipākajai-; Yaś y12490)"},
+    {"page": 106, "base": "dvādaśāya-tanālambananityapare", "probably": "dvādaśāyatanālambanamityapare"},
+    {"page": 106, "base": "kasya katamatsamantaram", "probably": "kasya katamatsamanantaram (MS 2.60a l.2 samanantaram; if Pradhan really printed samantaram it is a misprint)"},
+    {"page": 107, "base": "ṣaṇṇāṃ vakṣāmaḥ", "probably": "ṣaṇṇāṃ vakṣyāmaḥ (MS 2.60b l.3 vakṣyām-; cf. caturṇāṃ vakṣyāmaḥ below)"},
+    {"page": 107, "base": "ta t punaḥ pañcānantaraṃ", "probably": "tat punaḥ pañcānantaraṃ"},
+    {"page": 108, "base": "anāgamyāditribhumiisaṃniḥśrayeṇa", "probably": "anāgamyāditribhūmisaṃniḥśrayeṇa"},
+    {"page": 108, "base": "yadā cintamitumārabhante", "probably": "yadā cintayitumārabhante (MS 2.62b l.4 cintayitum)"},
+    {"page": 106, "base": "prāyogikopapattyāptaṃ' śubhaṃ", "probably": "prāyogikopapattyāptaṃ śubhaṃ (stray mark)"}
+  ],
+  "notes": "Pages 106–107 are the samanantara enumeration of the twenty cittas. I checked every count against its list and against Xuanzang, Saṅghabhadra and Yaśomitra's saṃgrahaślokas (y12665–y12678), and all of Pradhan's numbers and lists are consistent. The MS sides 2.59a–2.62b are legible (no damaged plate). On 2.59b and 2.61b the śai+ligature in śailpasthānika is the same glyph throughout, so Pradhan's śailya- (p. 106) and śailpa- (p. 108) cannot both reflect the MS. One reading is not proposed: at s4011 'sāmānyamanaskārānantaraṃ mārgaṃ saṃmukhīkaroti', Yaśomitra (y12743, Pradhan p. 108 fn 3) and the Tibetan ('phags pa'i lam) have āryamārgaṃ, but the MS (2.62a l.4) has mārgaṃ and the sense is unaffected. At s3922 the Tibetan has bzo'i gnas pas (śailpasthānika) where the Sanskrit has airyāpathika-, and Xuanzang names both. The MS, Yaśomitra and Paramārtha support airyāpathika-, so this is left as it is. The automatic alignment is off by one or two segments in places (e.g. s3943/s3944, s3962 in D4095), but this did not affect any proposal."
+}

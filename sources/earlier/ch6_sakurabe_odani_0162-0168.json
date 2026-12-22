@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [162, 168], "pages_read": [162,163,164,165,166,167,168,169], "notes_seen": 12,
+ "items": [
+  {"jp_page": 162, "printed_page": "142", "note": "1",
+   "quote": "註(1) maules は Gokhale 本により maulais に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 347, "pradhan_line": 11, "cited_ref": "AKBh 22b (note text printed on p. 146)",
+   "old": "maulestatraiva satyadṛk", "new": "maulaistatraiva satyadṛk", "already": false,
+   "evidence": ["other: Gokhale's edition of the kārikās"], "stance": "emends",
+   "comment": "Kārikā 6.22b. Note marker is on p.162 (translation of 22b); note text on p.166 (printed 146). Pradhan's print (Devanagari) already reads maulais (मौलैस्तत्रैव); our e-text has the error maules."},
+  {"jp_page": 166, "printed_page": "146", "note": "1",
+   "quote": "註(1) vihīni は vihāni に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 347, "pradhan_line": 17, "cited_ref": "AKBh, 347, 18",
+   "old": "ete punarvihīniparihāṇī kiṃsvabhāve", "new": "ete punarvihāniparihāṇī kiṃsvabhāve", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Introductory question to 22d; cf. vihāniḥ in the following bhāṣya line and Yaśomitra's gloss vihāni/parihāṇi. Note text on p.168 (printed 148)."}
+ ]}

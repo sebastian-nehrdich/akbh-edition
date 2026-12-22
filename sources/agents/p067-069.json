@@ -1,0 +1,182 @@
+{
+  "chunk": "p067-069",
+  "proposals": [
+    {
+      "page": 67,
+      "pradhan": "evamuttarottaravṛddhiprasaṅge naitāḥ prāptayo visarpantyaḥ",
+      "proposed": "evam uttarottaravṛddhiprasaṅgenaitāḥ (= °prasaṅgena etāḥ) prāptayo visarpantyaḥ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.24a line 10 (right half): '...vṛddhiprasaṅgenaitāḥ prāptayo visarpantyaḥ' in scriptio continua; the MS letters are compatible with both divisions, so it decides nothing by itself.",
+        "tib": "gong nas gong du spel ba'i 'gres kyis bskyed na ... skye bar 'gyur: instrumental 'gres kyis = °prasaṅgena; the sentence is affirmative (the prāptis arise endlessly), there is no negation.",
+        "xuanzang": "如是諸得後後轉增: affirmative, no negation.",
+        "paramartha": "諸至得流...: affirmative.",
+        "yasomitra": "y8037 pratīka 'evam uttarottaravṛddhiprasaṃgeneti vistaraḥ', y8041-8042 'tena. uttarottaravṛddhiprasaṃgena', y8043 pratīka 'etāḥ prāptayo visarpantya iti'.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'naitāḥ' (= na etāḥ) negates the very point of the passage: the prāptis do spread and become infinite (anantā ... upajāyante, atyutsavo batāyaṃ prāptīnām)."
+      },
+      "ms_ref": [{"side": "2.24a", "line": 10}],
+      "witnesses": {"MS": "°prasaṅgenaitāḥ (continuous)", "Tib": "spel ba'i 'gres kyis", "T1558": "如是諸得後後轉增", "Yaś": "uttarottaravṛddhiprasaṃgeneti ... etāḥ prāptayo visarpantya iti"},
+      "rationale": "Yaśomitra's two pratīkas divide the string as °prasaṅgena + etāḥ, and the Tibetan instrumental confirms it. Pradhan's division yields a negation ('these prāptis do not spread') that contradicts the argument, which is that they multiply without end."
+    },
+    {
+      "page": 67,
+      "pradhan": "kuśalakṣaṇānāṃ saṃprayoga sahabhuvāmanādyantasaṃsāraparyāpannānāmanantā",
+      "proposed": "kuśalakṣaṇānāṃ sasaṃprayogasahabhuvām anādyantasaṃsāraparyāpannānām anantā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.24a line 11: 'kuśalakṣaṇānāṃ saṃprayogasahabhuvām anādyanta...' — the MS also lacks the prefix sa- (haplography after '-nāṃ').",
+        "tib": "mtshungs par ldan pa dang lhan cig 'byung bar bcas pa: 'together with (bcas pa) the associated and co-existent [dharmas]' = sa-saṃprayoga-sahabhū.",
+        "xuanzang": "相應俱有 (does not show the sa- clearly).",
+        "paramartha": "共相應及俱生法: '共' = together with associated and co-arisen dharmas.",
+        "yasomitra": "y8055 pratīka 'sasaṃprayogasahabhuvām iti', glossed y8056 'savedanādisajātyādīnām'.",
+        "pradhan_fn": "p.67 fn 5: Y. ससंप्रयोग.",
+        "other": "The moments of kleśa and kuśala are counted together with their concomitants and co-existents; 'saṃprayogasahabhuvām' without sa- makes the moments themselves 'co-existent by association', which is not the point."
+      },
+      "ms_ref": [{"side": "2.24a", "line": 11}],
+      "witnesses": {"MS": "saṃprayogasahabhuvām", "Tib": "mtshungs par ldan pa dang lhan cig 'byung bar bcas pa", "T1559": "共相應及俱生法", "Yaś": "sasaṃprayogasahabhuvām iti"},
+      "rationale": "Yaśomitra's pratīka and his gloss (sa-vedanādi-sajātyādīnām) show sa-saṃprayoga-sahabhuvām, and the Tibetan 'bcas pa' renders the sa-. The MS (followed by Pradhan) lost one 'sa' by haplography after '-kṣaṇānāṃ'."
+    },
+    {
+      "page": 67,
+      "pradhan": "sattveṣu sattvasattva ityabhedena buddhirna syāt",
+      "proposed": "sattveṣu sattvaḥ sattva ity abhedena buddhir na syāt",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.24b line 9: 'sattveṣu satva satva ity abhedena' — visarga before s- not written, as usual in this MS; no word division.",
+        "tib": "bye brag med par sems can zhes bya ba'i blo: the cognition 'sattva', no help on the form.",
+        "xuanzang": "有情有情等無差別，覺及施設: repeated 有情有情, i.e. the iterated cognition 'a being, a being'.",
+        "paramartha": "此亦眾生、彼亦眾生: 'this is a being, that is a being'.",
+        "yasomitra": "y8100 'skandheṣu skandhaḥ skandha ity abhedena buddhir na syāt'; y8103 'kāmāvacaraḥ kāmāvacara iti'; y8110 'sattvas sattva ity ākārasabhāgatā'.",
+        "pradhan_fn": "none",
+        "other": "The iterated nominative 'X, X' is the formula for a generic cognition; a compound 'sattvasattva' has no sense."
+      },
+      "ms_ref": [{"side": "2.24b", "line": 9}],
+      "witnesses": {"MS": "satva satva ity", "T1558": "有情有情", "T1559": "此亦眾生、彼亦眾生", "Yaś": "sattvas sattva ity; skandhaḥ skandha iti"},
+      "rationale": "The cognition meant is 'a being, a being', two nominatives followed by iti, as Yaśomitra's parallel formulations (skandhaḥ skandha iti, sattvas sattva iti) and both Chinese versions show. Pradhan's 'sattvasattva' takes over the MS's omitted visarga as a compound. (If Pradhan printed 'sattvaḥ sattva' this is a transcription slip.)"
+    },
+    {
+      "page": 67,
+      "pradhan": "sa hi pṛthagjanasabhāgatāṃ vijahyādā ryasabhāgatāṃ pratilabhate",
+      "proposed": "sa hi pṛthagjanasabhāgatāṃ vijahāty āryasabhāgatāṃ pratilabhate",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "2.24b line 11: OCR 'vijahyād āryasabhāgatāṃ pratilabhate' (image consulted for the line; the MS has the optative, as Pradhan).",
+        "tib": "'dor zhing ... 'thob bo: plain statement (indicative).",
+        "xuanzang": "捨異生同分，得聖者同分: statement.",
+        "paramartha": "此人捨凡夫聚同分，得聖人聚同分: statement.",
+        "yasomitra": "y8118 gloss 'sabhāgatāṃ vijahāti ... aparāṃ pratilabhate'; cf. y8116 'na cāsau ... vijahāti na ca pratilabhate'.",
+        "pradhan_fn": "p.67 fn 15: Y. विजहाति.",
+        "other": "The optative belongs to the question (syāc cyavetopapadyeta ... vijahyān na ca pratilabheta); in the answer the two coordinated verbs should both be indicative, as pratilabhate is."
+      },
+      "ms_ref": [{"side": "2.24b", "line": 11}],
+      "witnesses": {"MS": "vijahyād", "Tib": "'dor zhing", "T1558": "捨", "Yaś": "vijahāti (gloss)"},
+      "rationale": "Optative vijahyāt coordinated with indicative pratilabhate is incongruous; the MS reading is probably contaminated by the optative of the preceding question. Yaśomitra (per Pradhan's note and his gloss) read vijahāti."
+    },
+    {
+      "page": 68,
+      "pradhan": "śāliyavamudgamāṣā'panasalohakāñcanādīnāṃ",
+      "proposed": "śāliyavamudgamāṣāmrapanasalohakāñcanādīnāṃ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.25a line 3 end / line 4 start: '...mudgamāṣā' | 'mrapanasalohakā(ñ)canādīnāṃ' — the akṣara mra is clearly written at the start of line 4.",
+        "tib": "sA lu dang nas dang mon sran sde'u dang mon sran gre'u dang a mra dang shing pa na sa dang lcags dang gser: a mra = āmra listed.",
+        "xuanzang": "諸穀麥豆、金鐵菴羅半娜娑: 菴羅 = āmra.",
+        "paramartha": "舍利穀麥豆波那婆菴羅鐵金: 菴羅 = āmra.",
+        "yasomitra": "not commented beyond y8155 'śāliyavamudgamāṣādi'.",
+        "pradhan_fn": "none",
+        "other": "Pradhan's 'māṣā'panasa' is not a possible sandhi; the avagraha stands where mra has dropped out."
+      },
+      "ms_ref": [{"side": "2.25a", "line": 3}, {"side": "2.25a", "line": 4}],
+      "witnesses": {"MS": "māṣāmrapanasa", "Tib": "a mra dang shing pa na sa", "T1558": "菴羅半娜娑", "T1559": "波那婆菴羅"},
+      "rationale": "The MS, the Tibetan and both Chinese versions list the mango (āmra) between the pulses and the jackfruit. Pradhan's 'māṣā'panasa' drops it and is not even a correct sandhi form."
+    },
+    {
+      "page": 68,
+      "pradhan": "yadi dyotitā yadi na dyotitā, astyeṣā tu sabhāgatā sūtre vacanāditi vaibhāṣikāḥ",
+      "proposed": "yadi dyotitā yadi na dyotitā, astyeva tu sabhāgatā sūtre vacanād iti vaibhāṣikāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.25a line 9: 'yadi na dyotitā styeva tu sabhāgatā' — after dyotitā the MS has (a)styeva, the eva clearly written; no ṣā. (The OCR 'muṣṇe' is a misreading.) The MS then repeats 'vacanād iti' by dittography.",
+        "tib": "mdo las 'byung ba'i phyir skal ba mnyam pa ni yod pa kho na ste: 'yod pa kho na' = asty eva.",
+        "xuanzang": "然此同分必有實物，契經說故: 必有 = 'certainly exists'.",
+        "paramartha": "實有同分，由經所證 (no particle).",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "The concessive 'whether or not the Vaiśeṣikas are thereby supported, sabhāgatā certainly exists' calls for the emphatic eva; 'eṣā' adds nothing."
+      },
+      "ms_ref": [{"side": "2.25a", "line": 9}],
+      "witnesses": {"MS": "(a)styeva tu sabhāgatā", "Tib": "yod pa kho na", "T1558": "必有實物"},
+      "rationale": "The MS reads astyeva, and the Tibetan 'yod pa kho na' and Xuanzang's 必有 render the emphatic eva. Pradhan's 'astyeṣā' is a misreading of the MS (v/ṣ confusion)."
+    },
+    {
+      "page": 68,
+      "pradhan": "kiṃ punastenaiva kadācit saṃjñino bhavanti",
+      "proposed": "kiṃ punas te naiva kadācit saṃjñino bhavanti",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.25b line 5: 'punastenaivakadācitsaṃjñino bhavanti' in scriptio continua; supports either division.",
+        "tib": "ci de dag nam yang 'du shes can du mi 'gyur ram: 'are they (de dag = te) never (nam yang ... mi = naiva kadācit) conscious?'",
+        "xuanzang": "彼為恒無想、為亦有想耶: 'are they (彼) always without saṃjñā...'",
+        "paramartha": "彼眾生為一向無想...: 彼眾生 = te.",
+        "yasomitra": "y8198 'upapattikāle cyutikāle ca saṃjñina iti saṃbaṃdhanīyam' (the answer is construed with saṃjñinaḥ bhavanti).",
+        "pradhan_fn": "none",
+        "other": "The answer 'bhavanty upapattikāle cyutikāle ca' ('they are [conscious] at birth and death') answers the question 'are they never conscious?'. 'tenaiva' (by that very thing) has no referent."
+      },
+      "ms_ref": [{"side": "2.25b", "line": 5}],
+      "witnesses": {"MS": "punastenaivakadācit (continuous)", "Tib": "ci de dag nam yang 'du shes can du mi 'gyur ram", "T1558": "彼為恒無想", "T1559": "彼眾生為一向無想"},
+      "rationale": "The question is whether those beings (te) are never (naiva kadācit) conscious, as all three translations render it; 'tenaiva' is a wrong division. (It may also be a spacing loss in our transcription of Pradhan.)"
+    },
+    {
+      "page": 69,
+      "pradhan": "niḥsaraṇameṣāṃ manyante",
+      "proposed": "niḥsaraṇam enāṃ manyante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.26a line 2: 'niḥsaraṇam enāṃ manyante' — clearly enāṃ (as earlier in the same line 'kim artham enāṃ samāpadyante').",
+        "tib": "'di la nges par 'byung bar sems: 'they consider this [attainment] as escape' — the object is the samāpatti.",
+        "xuanzang": "彼執無想是真解脫: the attainment/its result is the object.",
+        "paramartha": "執此定為決定出離: 此定 = enām (the samāpatti).",
+        "yasomitra": "not quoted; y8227-8228 'niḥsaraṇasaṃjñino ... mokṣasaṃjñinaḥ'.",
+        "pradhan_fn": "none",
+        "other": "manyante needs an object: 'they consider it (enām, the samāpatti, fem.) an escape'; 'eṣām' (of them) leaves the verb without object. The preceding question uses enām of the same attainment."
+      },
+      "ms_ref": [{"side": "2.26a", "line": 2}],
+      "witnesses": {"MS": "niḥsaraṇam enāṃ manyante", "Tib": "'di la nges par 'byung bar sems", "T1559": "執此定為決定出離", "T1558": "彼執無想是真解脫"},
+      "rationale": "The MS clearly reads enāṃ, which supplies the object of manyante (the attainment), as Paramārtha's 此定 and the Tibetan 'di show. Pradhan's eṣāṃ is a misreading (n/ṣ)."
+    },
+    {
+      "page": 69,
+      "pradhan": "na dṛṣṭadharmaparyāyavedanīyā nāpi aniyatā",
+      "proposed": "na dṛṣṭadharmāparaparyāyavedanīyā nāpy aniyatā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.26a line 5: 'na dṛṣṭadharma(ṃ?)paryāyavedanīyā nāpy aniyatā' — the MS has the same defective text as Pradhan (perhaps an anusvāra-like mark after dharma); no 'apara'.",
+        "tib": "mthong ba'i chos dang lan grangs gzhan la myong bar 'gyur ba yang ma yin la ma nges pa yang ma yin no: 'not to be experienced in this life and in a later existence (lan grangs gzhan = aparaparyāya), nor indeterminate'.",
+        "xuanzang": "唯順生受，非順現後及不定受: 現 = dṛṣṭadharma, 後 = aparaparyāya.",
+        "paramartha": "此定唯生報，非現報及後報，亦非不定報.",
+        "yasomitra": "not commented here; the category name is aparaparyāyavedanīya (y8264 pratīka 'aparaparyāyavedanīyā ceti', y8271).",
+        "pradhan_fn": "none",
+        "other": "The four kinds of karma are dṛṣṭadharma-, upapadya-, aparaparyāya-vedanīya and aniyata; having said upapadyavedanīyaiva, the text excludes the other three. 'paryāyavedanīyā' alone is no category. Cf. p.68 'karmāparaparyāyavedanīyam'."
+      },
+      "ms_ref": [{"side": "2.26a", "line": 5}],
+      "witnesses": {"MS": "dṛṣṭadharma(ṃ)paryāyavedanīyā", "Tib": "mthong ba'i chos dang lan grangs gzhan la myong bar 'gyur ba", "T1558": "非順現後", "T1559": "非現報及後報"},
+      "rationale": "After 'upapadyavedanīyaiva' the text must exclude the other three types, dṛṣṭadharma-, aparaparyāya-vedanīya and aniyata, as the Tibetan and both Chinese versions do. 'apara' fell out after 'dharma' (dṛṣṭadharmāpara- > dṛṣṭadharma-) in the MS, and Pradhan reproduces the defective text."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 69, "base": "kuśa laivāsaṃjñisamāpattiḥ", "probably": "kuśalaivāsaṃjñisamāpattiḥ"},
+    {"page": 68, "base": "sa ceditthamtvamāgacchati", "probably": "sa ced itthaṃtvam āgacchati"},
+    {"page": 67, "base": "vijahyādā 15 ryasabhāgatāṃ", "probably": "vijahyād āryasabhāgatāṃ (footnote number split the word)"}
+  ],
+  "notes": "All five sides (2.24a–2.26a) are legible. Considered and not proposed: 'yadi sattvasabhāgatā dravyam' (p.67; the MS seems to read sattvabhāgatā, Tib/Xuanzang have no 'sattva', Yaś's model sentence y8103 'yadi sabhāgateti' is a substitution, so undecided); 'śaikṣāśaikṣyādi' (p.67; MS image looks like śe/śaikṣā-śaikṣyā, the expected form is aśaikṣa, possibly a misprint of śaikṣāśaikṣādi but too uncertain); 'pṛthivīṃ patanti' (p.68; Yaś y8209–8213 apparently read no 'patanti' and supplies upapadyante/gacchanti, but MS, Xuanzang and Paramārtha have the verb). Segment s2509 is missing from the base anchors; the MS on 2.26a line 3 dittographs 'avyākṛtam iti siddham / iyaṃ tu śubhā kuśalaivāsaṃjñisamā'."
+}

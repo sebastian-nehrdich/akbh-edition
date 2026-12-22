@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [435, 441], "pages_read": [435, 436, 437, 438, 439, 440, 441], "notes_seen": 16,
+ "items": [
+  {"jp_page": 438, "printed_page": "418", "note": "2",
+   "quote": "-vinirmuktastat prathamata は Shastri 本 fn. 1 により -nirmuktasya prathamata に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 382, "pradhan_line": 2, "cited_ref": "AKBh 382 (section heading on p. 434)",
+   "old": "vinirmuktastatprathamata utpadyate", "new": "vinirmuktasya prathamata utpadyate", "already": false,
+   "evidence": ["Shastri", "Yaśomitra"], "stance": "emends",
+   "comment": "Pradhan fn. 1 reports that Y. reads nirmuktaḥ and omits tat. The note anchor is in the translation on p. 434 (outside range); the note itself is printed on p. 438."},
+  {"jp_page": 438, "printed_page": "418", "note": "3",
+   "quote": "tajjātīyad adhi- は AKVy により tajjātīyādhi- に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 382, "pradhan_line": 4, "cited_ref": "",
+   "old": "tajjātīyādadhimātra", "new": "tajjātīyādhimātra", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "Pradhan's own fn. 7 already reports Y. tajjātīyādhimātra. Note anchor on p. 435 in the AKBh translation."},
+  {"jp_page": 441, "printed_page": "421", "note": "1",
+   "quote": "-parigrahaśamathavipaśyanā samatābhyām は AKVy により -parigrahaṇaśamathavipaśyanā-samatābhyām に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 382, "pradhan_line": 9, "cited_ref": "AKBh, 382, 6 (section)",
+   "old": "pratipadaṅgaparigrahaśamathavipaśyanā samatābhyām", "new": "pratipadaṅgaparigrahaṇaśamathavipaśyanāsamatābhyām", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "Two changes: parigraha -> parigrahaṇa and compound joining vipaśyanā-samatābhyām. Pradhan fn. 8 reports Y. °parigrahyā. Note anchor on p. 439. Note 3 on the same page (parigrahaṇa -> parigraha) concerns the AKVy text and is not recorded."}
+ ]}

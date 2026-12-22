@@ -1,0 +1,84 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  449,
+  455
+ ],
+ "pages_read": [
+  446,
+  447,
+  448,
+  449,
+  450,
+  451,
+  452,
+  453,
+  454,
+  455
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 449,
+   "printed_page": "429",
+   "note": "1",
+   "quote": "svabhādha は平川索引により svabhāva に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 383,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "prajñāvīryasamādhisvabhāvā hi",
+   "new": "prajñāvīryasamādhisvabhāvā hi",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) on JP p. 446 (printed 426) in the AKBh translation at 自性 (383.14 prajñāvīryasamādhisvabhāvā). Pradhan's print evidently has svabhādhā; our transcription already reads svabhāvā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 449,
+   "printed_page": "429",
+   "note": "3",
+   "quote": "samyagrstaś は samyagdrstiś に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 383,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "samyagdṛṣṭiśca prajñaiva",
+   "new": "samyagdṛṣṭiśca prajñaiva",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (3) on JP p. 446 in the AKBh translation at 正見 (383.16). Pradhan's print evidently has samyagṛṣṭaś (misprint); our transcription already reads samyagdṛṣṭiś.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 453,
+   "printed_page": "433",
+   "note": "2",
+   "quote": "śraddhadhāno は平川索引（四）により śraddadhāno に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 384,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "śraddadhāno hi phalārthaṃ",
+   "new": "śraddadhāno hi phalārthaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker on JP p. 450 in the AKBh translation (信を持する者は(2)). Our transcription already reads śraddadhāno.",
+   "audit": "kept"
+  }
+ ]
+}

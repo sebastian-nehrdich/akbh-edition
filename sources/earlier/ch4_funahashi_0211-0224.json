@@ -1,0 +1,13 @@
+{"tag": "ch4_funahashi", "pages": [211, 224], "pages_read": [211,212,213,214,215,216,217,218,219,220,221,222,223,224], "notes_seen": 12,
+ "items": [
+  {"jp_page": 219, "printed_page": "二〇五", "note": "1",
+   "quote": "註(1) この一句はチベット訳にも両漢訳にもない。後出の文章の中の一部分が誤って入ったものであろう。",
+   "target": "AKBh", "kind": "delete", "pradhan_page": 219, "pradhan_line": 13,
+   "cited_ref": "梵文二一九頁一〇行 (section start); note marker on 現在の蘊・処・界に対してのみ〔得せられる〕 (book p. 200)",
+   "old": "āpyate / [vartamānebhya eva skandhāyatanadhātubhyaḥ] kāmāpta iti",
+   "new": "āpyate / kāmāpta iti", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha", "Pradhan's own note"],
+   "stance": "suggests",
+   "comment": "The sentence after k. IV.35ab is absent from Tib and both Chinese translations; Funahashi takes it as an erroneous anticipation of 'vartamānebhya eva skandhāyatanadhātubhyo labhyate' a few lines below. Pradhan already prints it in square brackets. The book still translates it, so a suggested deletion, not an emendation."
+  }
+ ]}

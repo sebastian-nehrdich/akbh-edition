@@ -1,0 +1,191 @@
+{
+  "chunk": "p082-084",
+  "proposals": [
+    {
+      "page": 82,
+      "pradhan": "na kevalaṃ naiḥṣyandikī kāmarūpārūpyāvacarī",
+      "proposed": "na kevalaṃ naiḥṣyandikī / traidhātukī kāmarūpārūpyāvacarī",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.38a line 2 checked: 'naiḥṣyandikī kāmarūpārūpyāvacarī // āptayo dvidhā'. MS also lacks traidhātukī, so the omission is in the MS that Pradhan followed.",
+        "tib": "D4090 85b: 'rnam par smin pa 'ang yin/ khams gsum pa ste/ 'dod pa dang gzugs dang gzugs med pa na spyod pa yin no' = vipāko 'pi, traidhātukī, i.e. kāma-rūpa-ārūpyāvacarī. 'khams gsum pa' is the kārikā word, glossed by the following list.",
+        "xuanzang": "Verse: '同分亦如是，并無色異熟' (Xuanzang recasts the pāda; 并無色 'also ārūpya' expresses the three-realm point).",
+        "paramartha": "Verse: '同分亦果報，三界有' = sabhāgatā vipāko 'pi traidhātukī; bhāṣya '此通三界有，或欲界、或色界、或無色界有' = traidhātukī glossed by kāmarūpārūpyāvacarī.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.82 fn 3: 'G. reads sabhāgatā vipāko'pi traidhātukyāptayo dvidhā'.",
+        "other": "Metre: kārikā II.48a-b 'sabhāgatā sā tu punar / vipāko 'pi traidhātukī' needs traidhātukī for the second 8-syllable pāda; then 'āptayo dvidhā lakṣaṇāni ca' (8) and 'niḥṣyandāḥ samāpattyasamanvayāḥ' (8). Without it the pāda has 5 syllables."
+      },
+      "ms_ref": [{"side": "2.38a", "line": 2}],
+      "witnesses": {"MS": "naiḥṣyandikī kāmarūpārūpyāvacarī (no traidhātukī)", "Tib": "khams gsum pa ste/ 'dod pa dang gzugs dang gzugs med pa na spyod pa", "T1558": "并無色 (verse)", "T1559": "三界有 (verse); 此通三界有，或欲界、或色界、或無色界有", "Yaś": "not commented"},
+      "rationale": "The kārikā pāda 'vipāko 'pi traidhātukī' is metrically incomplete without traidhātukī, and both Tibetan and Paramārtha have the word in the verse/bhāṣya, with 'kāmarūpārūpyāvacarī' as its gloss. The MS skipped the kārikā word (it is glossed immediately afterwards, which invites the omission). Restore traidhātukī before the gloss."
+    },
+    {
+      "page": 82,
+      "pradhan": "kāraṇaheturutpādayati avighnabhāvāvasthānāt",
+      "proposed": "kāraṇahetur utpādaṃ praty avighnabhāvāvasthānāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.38a line 10 checked: 'kāraṇahetur utpādayati / avighnabhāvāvasthānāt'. The MS has the same corrupt reading (utpādayati, plain ya, no anusvāra).",
+        "tib": "D4090 86a: 'skye ba la bgegs mi byed pa'i ngo bor gnas pa'i phyir ro' = utpādaṃ prati avighnabhāvenāvasthānāt. No verb 'produces'.",
+        "xuanzang": "'由彼生時無障住故' = because they stand without obstruction at its arising (utpādaṃ prati).",
+        "paramartha": "'對彼生住不為障礙故' = with respect to its arising they are not an obstruction.",
+        "yasomitra": "y9722 pratīka: 'utpādaṃ praty avighnabhāvāvasthānād iti'; y9723 'yasmād utpādaṃ praty utpattimatāṃ svato 'nye dharmā avighnabhāvenāvatiṣṭhante'.",
+        "pradhan_fn": "p.82 fn 7: 'Y. utpādaṃ prati'.",
+        "other": "Pradhan's 'sarvadharmāḥ kāraṇahetur utpādayati' has a singular transitive verb with a plural subject and no object, and contradicts the doctrine (kāraṇahetu as such does not 'produce', see 'na kārakabhāvena' on p.83). 'utpādaṃ prati' > 'utpādayati' is an easy ṃpra/ya confusion."
+      },
+      "ms_ref": [{"side": "2.38a", "line": 10}],
+      "witnesses": {"MS": "kāraṇahetur utpādayati / avighnabhāvāvasthānāt", "Tib": "skye ba la bgegs mi byed pa'i ngo bor gnas pa'i phyir", "T1558": "由彼生時無障住故", "T1559": "對彼生住不為障礙故", "Yaś": "utpādaṃ praty avighnabhāvāvasthānād iti (y9722)"},
+      "rationale": "Yaśomitra's pratīka and all three translations read 'with respect to arising (utpādaṃ prati), because they stand in a state of non-obstruction'. Pradhan's 'utpādayati' (shared with the MS) is ungrammatical (singular verb, plural subject, no object) and doctrinally wrong, since the kāraṇahetu is defined by non-obstruction, not by producing."
+    },
+    {
+      "page": 83,
+      "pradhan": "sūryaprabhāvajjyotiṣāṃ darśanasyeti",
+      "proposed": "sūryaprabhā ca jyotiṣāṃ darśanasyeti",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.38a line 11 checked: 'sūryaprabhāvajyotiṣāṃ darśanasyeti'. The akṣara after prabhā looks like va. In this script va and ca are close, so a scribal ca > va is easy.",
+        "tib": "D4090 86a: '... shes pa gegs byed la/ skar ma rnams mthong ba la yang nyi ma'i 'od bgegs byed pa ma yin nam' = two coordinated statements (knowledge obstructs ..., and also sunlight obstructs the seeing of stars). No comparison particle (bzhin).",
+        "xuanzang": "'智於漏生能為障礙； 日光能障現覩眾星' = a separate, coordinated statement, not a simile.",
+        "paramartha": "'此智於彼生中能作障礙，日光於見星能作障礙' = coordinated statement.",
+        "yasomitra": "y9733: 'sūryaprabhā ca jyotiṣāṃ darśanasya vighnam utpattau karotīty adhikṛtaṃ'. y9736, y9739 treat jyotirdarśana/sūryaprabhā as a second, independent counter-example.",
+        "pradhan_fn": "p.83 fn 1: 'Y. ...prabhā ca jyotiṣāṃ'.",
+        "other": "The objection's conclusion 'kathaṃ svabhāvavarjyāḥ sarvadharmāḥ ...' counts both cases as exceptions (Yaś y9735-9739), which fits two coordinated cases better than a simile."
+      },
+      "ms_ref": [{"side": "2.38a", "line": 11}],
+      "witnesses": {"MS": "sūryaprabhāvajyotiṣāṃ", "Tib": "skar ma rnams mthong ba la yang nyi ma'i 'od bgegs byed pa", "T1558": "日光能障現覩眾星", "T1559": "日光於見星能作障礙", "Yaś": "sūryaprabhā ca jyotiṣāṃ darśanasya (y9733)"},
+      "rationale": "Yaśomitra, the Tibetan and both Chinese versions take sunlight/stars as a second objection coordinated with knowledge/āsravas, not as a simile. The opponent then names both as exceptions to 'svabhāvavarjyāḥ sarvadharmāḥ'. The MS 'prabhāva-' is probably a ca/va misreading. Pradhan's 'vat' gives sense, so this stays possible."
+    },
+    {
+      "page": 83,
+      "pradhan": "anāvaraṇabhāvena cetsarvaṃ dharmahetavo bhavanti",
+      "proposed": "anāvaraṇabhāvena cet sarvadharmā hetavo bhavanti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.38b line 8 checked: 'anāvaraṇabhāvena cet sarvadharmā heta-' (line ends; 'vo bhavanti' begins line 9). No anusvāra after sarva; ā-sign on dharmā.",
+        "tib": "D4090 86b: 'gal te mi sgrib pa'i ngo bos chos thams cad rgyu dag yin no' = if all dharmas are causes.",
+        "xuanzang": "'若一切法無障住故皆能作因' = if all dharmas ... are kāraṇahetu.",
+        "paramartha": "'一切法由不能礙故於他成因' = all dharmas become causes.",
+        "yasomitra": "y9787 only 'yas tv evaṃ codayatīti vistaraḥ'. Not quoted.",
+        "pradhan_fn": "none",
+        "other": "Parallel in the reply: 'yasmād anāvaraṇabhāvena sarvadharmāḥ hetuḥ pratijñāyante'. Pradhan's 'sarvaṃ dharmahetavo' (neuter singular sarvaṃ + masculine plural compound) does not construe."
+      },
+      "ms_ref": [{"side": "2.38b", "line": 8}, {"side": "2.38b", "line": 9}],
+      "witnesses": {"MS": "cet sarvadharmā hetavo bhavanti", "Tib": "chos thams cad rgyu dag yin", "T1558": "一切法...皆能作因", "T1559": "一切法...於他成因", "Yaś": "not quoted"},
+      "rationale": "'sarvaṃ dharmahetavo' is ungrammatical. The MS reads 'sarvadharmā hetavo', which the three translations and the parallel 'sarvadharmāḥ hetuḥ pratijñāyante' in the reply confirm: 'if all dharmas are causes by way of non-obstruction'."
+    },
+    {
+      "page": 83,
+      "pradhan": "parasparaḥ sahabhūheturyathā/ katham/",
+      "proposed": "parasparaḥ sahabhūhetuḥ / yathā katham /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.39a line 3 checked: 'parasparaḥ sahabhūhetur yathā kathaṃ bhūtavac...'. Sandhi -ur yathā and no clear daṇḍa between yathā and katham, so MS joins yathā with katham (sandhi across sentences is common, so it is not decisive about the preceding break).",
+        "tib": "D4090 86b: 'dpe ji lta bu zhe na' = 'what is the example?' (yathā katham). D4091 'ji lta zhe na'.",
+        "xuanzang": "'其相云何？' a single question.",
+        "paramartha": "'其譬類云何？' = what are the examples? = yathā katham.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Sentence-final 'yathā' with nothing following is not idiomatic. 'yathā katham' ('how, for example?') is a common question formula in the Bhāṣya, introducing the examples of the kārikā (bhūtavac cittacittānuvarti...)."
+      },
+      "ms_ref": [{"side": "2.39a", "line": 3}],
+      "witnesses": {"MS": "sahabhūhetur yathā kathaṃ", "Tib": "dpe ji lta bu zhe na", "T1558": "其相云何", "T1559": "其譬類云何", "Yaś": "not commented"},
+      "rationale": "Pradhan's daṇḍa leaves 'yathā' dangling at the end of the definition. The Tibetan ('dpe ji lta bu') and Paramārtha ('其譬類云何') render one question 'yathā katham'. That question introduces the kārikā's examples, so the daṇḍa belongs before yathā."
+    },
+    {
+      "page": 84,
+      "pradhan": "kliṣṭaṃ duḥkhasatyaṃ satkāyadṛṣṭihetukaṃ na satkāyadṛṣṭerhetuḥ/ satkāyadṛṣṭeśca heturyadetat sthāpitam",
+      "proposed": "kliṣṭaṃ duḥkhasatyam / satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetur yad etat sthāpitam",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.39b line 9 checked (OCR looped there): '...kliṣṭaṃ duḥkhasatyaṃ satkāyadṛṣṭihetukaṃ na satkāyadṛṣṭi hetuḥ satkāyadṛṣṭiś ca hetu-'; line 10 '-r yad etat sthāpitam iti'. The MS agrees with Pradhan here (with dṛṣṭi for dṛṣṭeḥ/dṛṣṭeś).",
+        "tib": "D4090 87b: '... de dag las gzhan pa'i sdug bsngal gyi bden pa nyon mongs pa can gang yin pa'o/ 'jig tshogs la lta ba'i rgyu can yang yin la 'jig tshogs la lta ba'i rgyu yang yin pa ni ma gtogs pa gang yin pa'o' = after 'whatever other kliṣṭa duḥkhasatya', no repeated 'na satkāyadṛṣṭer hetuḥ'. The second koṭi is 'both caused by and cause of satkāyadṛṣṭi = what was excluded'.",
+        "xuanzang": "Second koṭi: '或有苦諦以有身見為因，亦與有身見為因，即所除法' = satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetuḥ.",
+        "paramartha": "'以身見為因，亦作身見因，是所除法' = hetukaṃ + hetuś ca = sthāpitam.",
+        "yasomitra": "Quotes the passage twice: y9938-9939 '... yat tad anyat kliṣṭaṃ duḥkhasatyaṃ. satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetur yad etat sthāpitam iti'; y10022 pratīka 'satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetur yad etat sthāpitam iti'. y9930-9932 gives the trikoṭika in this form.",
+        "pradhan_fn": "p.84 fn 8: 'Y. omits na satkāyadṛṣṭer hetuḥ'. fn 6, 7, 9: MS dṛṣṭi, dṛṣṭiś ca.",
+        "other": "The predicate of the first koṭi was already given at the start of the quotation ('syād duḥkhasatyaṃ satkāyadṛṣṭihetukaṃ na satkāyadṛṣṭer hetuḥ'). The second koṭi of the Prakaraṇa is 'syāt satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetuḥ', so 'satkāyadṛṣṭihetukaṃ' belongs to it, not to the first."
+      },
+      "ms_ref": [{"side": "2.39b", "line": 9}, {"side": "2.39b", "line": 10}],
+      "witnesses": {"MS": "kliṣṭaṃ duḥkhasatyaṃ satkāyadṛṣṭihetukaṃ na satkāyadṛṣṭi hetuḥ satkāyadṛṣṭiś ca hetur yad etat sthāpitam iti", "Tib": "... nyon mongs pa can gang yin pa'o/ 'jig tshogs la lta ba'i rgyu can yang yin la 'jig tshogs la lta ba'i rgyu yang yin pa ni ma gtogs pa gang yin pa'o", "T1558": "或有苦諦以有身見為因，亦與有身見為因，即所除法", "T1559": "以身見為因，亦作身見因，是所除法", "Yaś": "satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeś ca hetur yad etat sthāpitam iti (y9939, y10022)"},
+      "rationale": "Yaśomitra (twice), the Tibetan and Paramārtha read the quoted Prakaraṇa as two koṭis: '[the remaining kliṣṭa duḥkhasatya is hetuka, not hetu]' and 'what is both satkāyadṛṣṭihetuka and cause of satkāyadṛṣṭi is what has been excluded'. The MS/Pradhan text repeats 'na satkāyadṛṣṭer hetuḥ' (a dittography of the opening clause) and so detaches 'satkāyadṛṣṭihetukaṃ' from the second koṭi. Delete the repetition and divide after duḥkhasatyam. The MS reading is still intelligible if read elliptically, so this is not certain."
+    },
+    {
+      "page": 84,
+      "pradhan": "anuparivartyanulakṣaṇāni",
+      "proposed": "cittānuparivartyanulakṣaṇāni",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.39b line 11 checked: '... tāni cānyonyam / anuparivartyanulakṣaṇāni caivaṃ cittasya tā-'. MS also lacks citta-. The small writing in the lower margin below this line looks like a folio numeral/catchword, not an insertion mark.",
+        "tib": "D4090 87b: 'sems kyi rjes su 'jug pa'i mthun pa'i mtshan nyid rnams nyid dang' = cittānuparivarty-anulakṣaṇāni (eva) ca.",
+        "xuanzang": "'隨心轉法隨相於心' = the anulakṣaṇas of the cittānuparivartins with respect to citta.",
+        "paramartha": "'隨心法隨相於心' = same.",
+        "yasomitra": "y10076 pratīka: 'cittānuparivartyanulakṣaṇāni ceti'; y10077 'cittānuparivartināṃ caittadhyānānāsravasaṃvarāṇām teṣāṃ ca lakṣaṇānām anulakṣaṇāni ca tathaiva cittasya sahabhūni'.",
+        "pradhan_fn": "p.84 fn 12: 'Y. cittānu...'.",
+        "other": "Bare 'anuparivartin' is never used as a term in this section. The technical term is cittānuparivartin/cittānuvartin (kārikā II.51-52). The scribe probably skipped the 'citta' because 'cittasya' follows in the same clause."
+      },
+      "ms_ref": [{"side": "2.39b", "line": 11}],
+      "witnesses": {"MS": "anuparivartyanulakṣaṇāni", "Tib": "sems kyi rjes su 'jug pa'i mthun pa'i mtshan nyid rnams", "T1558": "隨心轉法隨相", "T1559": "隨心法隨相", "Yaś": "cittānuparivartyanulakṣaṇāni ceti (y10076)"},
+      "rationale": "Yaśomitra's pratīka and all three translations have 'cittānuparivarty-anulakṣaṇāni'. Without 'citta-' the compound loses the technical term the whole passage is about. The MS shares the omission."
+    },
+    {
+      "page": 84,
+      "pradhan": "caivaṃ cittasya",
+      "proposed": "caiva cittasya",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.39b line 11 checked: 'caivaṃ cittasya', with a clear anusvāra on vaṃ.",
+        "tib": "D4090 87b: '... mtshan nyid rnams nyid dang' — nyid normally renders eva.",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y10079: 'evaśabdo 'rthapradarśanārthaḥ' — he comments on a word eva in this clause; y10077 glosses with 'tathaiva cittasya sahabhūni'.",
+        "pradhan_fn": "p.84 fn 13: 'Y. seems to read eva'.",
+        "other": "With eva: 'and the anulakṣaṇas of the cittānuparivartins [are sahabhū but not sahabhūhetu] of the citta too'. evaṃ also gives sense ('likewise'), hence only possible."
+      },
+      "ms_ref": [{"side": "2.39b", "line": 11}],
+      "witnesses": {"MS": "caivaṃ cittasya", "Tib": "rnams nyid dang", "Yaś": "evaśabdo 'rthapradarśanārthaḥ (y10079)"},
+      "rationale": "Yaśomitra explicitly comments on an 'eva-śabda' here, and the Tibetan has nyid (= eva). That points to 'caiva', and the MS 'caivaṃ' may be a slip with an added anusvāra. 'caivaṃ' is also construable, so the change is only possible."
+    },
+    {
+      "page": 84,
+      "pradhan": "saṃpradhārya tāvadetatkiṃ",
+      "proposed": "saṃpradhāryaṃ tāvad etat kiṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.40a line 4 checked: 'saṃpradhāryan tāvad etat kiṃ' (nasal before t, = saṃpradhāryaṃ).",
+        "tib": "D4090 87b: '... zhes bya ba 'di dpyad par bya'o' = 'this is to be examined' (gerundive).",
+        "xuanzang": "'此應詳辯' = this should be examined (gerundive).",
+        "paramartha": "'此義應共詳辯' = gerundive.",
+        "yasomitra": "y10119 pratīka: 'saṃpradhāryaṃ tāvad iti vistaraḥ'.",
+        "pradhan_fn": "none",
+        "other": "The predicate of 'etat' must be the neuter gerundive saṃpradhāryam. The absolutive 'saṃpradhārya' leaves the sentence without a main verb."
+      },
+      "ms_ref": [{"side": "2.40a", "line": 4}],
+      "witnesses": {"MS": "saṃpradhāryan tāvad etat", "Tib": "'di dpyad par bya'o", "T1558": "此應詳辯", "T1559": "此義應共詳辯", "Yaś": "saṃpradhāryaṃ tāvad iti (y10119)"},
+      "rationale": "'saṃpradhārya' (absolutive) gives no construction. The MS, Yaśomitra's pratīka and all translations have the gerundive 'saṃpradhāryaṃ tāvad etat': 'this must first be examined: is the lamp the cause of the light, or ...'. (If Pradhan printed the anusvāra and only our transcription lost it, this belongs among transcription slips.)"
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 82, "base": "sa-bhāgatā", "probably": "sabhāgatā"},
+    {"page": 82, "base": "samāpattya samanvayāḥ", "probably": "samāpattyasamanvayāḥ (MS 2.38a l.3 'samāpattyasamanvayāḥ'; the compound contains a-samanvaya; a space here would lose the negation)"},
+    {"page": 82, "base": "punarbumaḥ", "probably": "punarbrūmaḥ"},
+    {"page": 83, "base": "cakṣurvi-jñānam", "probably": "cakṣurvijñānam"},
+    {"page": 83, "base": "sāmānyenaiva nirdeśaḥ/5", "probably": "sāmānyenaiva nirdeśaḥ/ (footnote digit 5)"},
+    {"page": 84, "base": "cittamanuparivarttante'", "probably": "cittamanuparivarttante"},
+    {"page": 84, "base": "sarvālpa cittam", "probably": "sarvālpaṃ cittam or sarvālpacittam (Yaś y9887 'sarvālpaṃ cittam')"},
+    {"page": 84, "base": "sthāpitam\"ti", "probably": "sthāpitam iti"},
+    {"page": 84, "base": "dharmāṇā 11 mi\"tyetanna paṭhanti'", "probably": "dharmāṇām ity etan na paṭhanti"},
+    {"page": 84, "base": "tā-ni cānyonyaṃ", "probably": "tāni cānyonyaṃ"},
+    {"page": 84, "base": "anekaphalavipāka niṣyandatvāt", "probably": "anekaphalavipākaniṣyandatvāt"},
+    {"page": 84, "base": "dharmāṇā mekasya", "probably": "dharmāṇām ekasya"}
+  ],
+  "notes": "All relevant MS sides (2.37b-2.40a) are legible. Considered and not proposed: (1) 'mithaḥ pāraṃparyeṇa' (p.83). The MS clearly has pāraṃparyeṇa (2.39a l.2), but the Tibetan 'phan tshun zhes bya ba ni gcig la gcig ste' suggests a gloss like parasparam/anyonyam. 'pāraṃparyeṇa' ('successively') fits mithaḥ poorly, and an editor may want to look at it again. (2) 'ekādhvapatitatvena ca' (p.84): Pradhan fn 2 reports 'Y. caturthena', but Yaś y9854 '...caturtheneti' is his own gloss (cf. y9874). The MS (2.39a l.10) clearly reads 'ekādhvapatitatvena ca', so no change. (3) Quotation marks p.84: Pradhan closes the quotation after the first koṭi ('...na satkāyadṛṣṭerhetuḥ /\"') but the Prakaraṇa quotation actually runs to 'sthāpitam iti'. The marks should enclose the whole passage. In the transcription the closing marks may be scan artefacts. (4) 'apratighaṃ ca kiṃcit' (p.84) is kept. Tib 'thogs pa med pa cung zad' and Xuanzang '少分...無對造色' confirm it. Yaś y10084-10086 discusses only the dhyāna/anāsrava saṃvara apratigha, which are sahabhūhetu, consistent with 'kiṃcit'. (5) 'nirvāṇasyānutpattidharmakāṇāṃ' vs Yaś 'anutpattidharmāṇāṃ', and 'ārūpyasattvaskandha-' vs Yaś without sattva: these are only variants (Tib has sems can), so not proposed. Alignment: the Tibetan for s3068-3072 is shifted by one segment but covers the passage."
+}

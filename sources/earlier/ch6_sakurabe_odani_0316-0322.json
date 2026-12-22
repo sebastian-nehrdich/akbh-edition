@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [316, 322], "pages_read": [315, 316, 317, 318, 319, 320, 321, 322, 323], "notes_seen": 26,
+ "items": [
+  {"jp_page": 318, "printed_page": "298", "note": "1",
+   "quote": "註(1) paramārtha- は平川索引により parārtha- に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 365, "pradhan_line": 17, "cited_ref": "AKBh, 365, 9 (section heading); note printed on p. 299",
+   "old": "sa paramārthakaraṇārthatvāt", "new": "sa parārthakaraṇārthatvāt", "already": false,
+   "evidence": ["Hirakawa index", "Yaśomitra"],
+   "stance": "emends",
+   "comment": "Note marker (1) stands in the AKBh (世親釈) translation at 利他をなすにふさわしい (arhat); the note text is printed at the end of the following 称友疏 section on PDF p. 319. Pradhan's own fn. 4 already reports Y. parārthaṃ."}
+ ]}

@@ -1,0 +1,126 @@
+{
+  "chunk": "p172-174",
+  "proposals": [
+    {
+      "page": 172,
+      "pradhan": "dviguṇaṃ pañcaviṃśatiyojanaśatam",
+      "proposed": "dviguṇaṃ pañcaviṃśayojanaśatam",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.53b line 10 (left half), checked: dviguṇaṃ paṃcaviṃśayojanaṃ śataṃ tasmāt, i.e. pañcaviṃśa-, not pañcaviṃśati-",
+        "tib": "dpag tshad brgya nyi shu rtsa lnga = 125 yojanas; confirms the number, no help on the form",
+        "xuanzang": "not covered as such (his summary only says 減三踰繕那)",
+        "paramartha": "身長一百二十五由旬 = 125; confirms the number only",
+        "yasomitra": "y17342 paṃcaviṃśayojanaśatam anabhrakāṇāṃ śarīrapraṃāṇam",
+        "pradhan_fn": "p.172 fn 8: MS. पंचविंशयोजनं",
+        "other": "64 × 2 − 3 = 125. 'A hundred plus twenty-five' is pañcaviṃśaṃ (ordinal-type) śatam; pañcaviṃśati-yojanaśatam would properly mean '100 × 25' or '125' only loosely"
+      },
+      "ms_ref": [{"side": "3.53b", "line": 10}],
+      "witnesses": {"MS": "paṃcaviṃśayojanaṃ śataṃ", "Tib": "dpag tshad brgya nyi shu rtsa lnga", "T1559": "一百二十五由旬", "Yaś": "paṃcaviṃśayojanaśatam"},
+      "rationale": "The required number is 125 (twice 64 less 3), which Sanskrit says as pañcaviṃśaṃ yojanaśatam (a hundred with twenty-five added). Both the MS and Yaśomitra's pratīka have pañcaviṃśa-, so Pradhan's pañcaviṃśati- is a normalisation that gives the wrong form."
+    },
+    {
+      "page": 173,
+      "pradhan": "tena tatastenāhorātreṇa teṣāṃ",
+      "proposed": "tena tatratyenāhorātreṇa teṣāṃ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.54a line 11 (start), checked: ...śatāni tu / tena tatastenāhorātreṇa teṣāṃ triṃśadrātrakeṇa: the MS agrees with Pradhan",
+        "tib": "D4091 de pa'i nyin zhag des na; D4090 de'i nyin zhag des na: 'by that day of theirs/of there', compatible with tatratyena; nothing renders a separate tatas",
+        "xuanzang": "乘斯晝夜 in his summary; no help",
+        "paramartha": "以此三十日夜立為一月: no help",
+        "yasomitra": "y17391, expanding the abbreviated hell passage on p.174 (tena yāvat dvādaśamāsakena), which repeats this sentence: tena tatratyenāhorātreṇa teṣāṃ triṃśadrātrakeṇa māsena dvādaśamāsakena saṃvatsareṇa ... divyāni pañca varṣaśatāny āyuḥ",
+        "pradhan_fn": "none",
+        "other": "tatas has no function between the pratīka tena and its gloss tenāhorātreṇa. tatratyena → tatastena is an easy graphic corruption (tra-tye read as ta-ste)"
+      },
+      "ms_ref": [{"side": "3.54a", "line": 11}],
+      "witnesses": {"MS": "tena tatastenāhorātreṇa", "Tib": "de'i nyin zhag des na", "Yaś": "tena tatratyenāhorātreṇa (y17391)"},
+      "rationale": "The p.174 hell passage abbreviates this sentence with tena yāvat dvādaśamāsakena, and Yaśomitra fills the gap with this sentence's wording, reading tena tatratyenāhorātreṇa. Pradhan's (and the MS's) tatas tena leaves a stray tatas and is easily explained as a misreading of tatratyena. The MS is against the change, so it stays possible."
+    },
+    {
+      "page": 173,
+      "pradhan": "saṃkocavikāsātkumudabandhuvat",
+      "proposed": "saṃkocavikāsāt kumudapadmavat",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.54b line 8 (left half), checked: saṃkocavikāśāt kumudabandhuvat; the MS agrees with Pradhan",
+        "tib": "ku mu ta dang pad ma bzhin du me tog rnams kha 'dzums pa dang kha 'byed pa: 'like kumuda and padma'",
+        "xuanzang": "依花開合建立晝夜，如拘物陀、鉢特摩等 (kumuda and padma)",
+        "paramartha": "由花開花合，謂俱牟頭花、波頭摩花等 (kumuda and padma)",
+        "yasomitra": "y17346 kumudapadmavad iti; y17347–49: kumudas close by day and open at night, padmas the other way round",
+        "pradhan_fn": "p.173 fn 3: Y. कुमुदपद्म",
+        "other": "kumudabandhu is the moon, and there is no moon above Yugandhara, which is the point of the question. The comparison needs the two lotus kinds with opposite rhythms"
+      },
+      "ms_ref": [{"side": "3.54b", "line": 8}],
+      "witnesses": {"MS": "kumudabandhuvat", "Tib": "ku mu ta dang pad ma bzhin du", "T1558": "如拘物陀、鉢特摩等", "T1559": "俱牟頭花、波頭摩花等", "Yaś": "kumudapadmavad iti"},
+      "rationale": "Day and night are told apart by flowers closing and opening, as with kumuda (night-blooming) and padma (day-blooming). Yaśomitra's pratīka and all three translations name both flowers. The MS reading kumudabandhu- ('the moon') makes no sense where the sun and moon are said to be absent, and is a corruption of -padma-."
+    },
+    {
+      "page": 173,
+      "pradhan": "ālokakṛtyaṃ svayaṃprabhatvāt",
+      "proposed": "ālokakṛtyaṃ tu svayaṃprabhatvāt",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.54b line 9 (left half), checked: ālokakṛtyaṃ tu svayaṃprabhatvāt; tu is clearly written",
+        "tib": "snang ba'i bya ba ni bdag nyid la 'od yod pa'i phyir ro: the topic marker ni fits a contrastive tu",
+        "xuanzang": "依自身光明成外光明事: no particle",
+        "paramartha": "用光明事者，身自然光: no particle",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The question has two parts (ahorātravyavasthānam ... ālokakṛtyaṃ vā). tu marks the move to the second answer, and Pradhan prints no daṇḍa before ālokakṛtyaṃ"
+      },
+      "ms_ref": [{"side": "3.54b", "line": 9}],
+      "witnesses": {"MS": "ālokakṛtyaṃ tu", "Tib": "snang ba'i bya ba ni"},
+      "rationale": "The MS has tu, which marks the answer to the second half of the two-part question (light) off from the answer about day and night. Without it, and without a daṇḍa, Pradhan's text runs the two answers together. The change is small and the Chinese have no particle, so it stays possible."
+    },
+    {
+      "page": 174,
+      "pradhan": "parīttābhādeva nikāyāt prabhṛti",
+      "proposed": "parīttābhād devanikāyāt prabhṛti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.55a line 3 (right half) to line 4, checked: parīttābhāddevanikā | yāt prabhṛti, with the conjunct ddeva",
+        "tib": "D4090 lha'i ris 'od chung nas bzung ba'i tshe'i tshad: lha'i ris = devanikāya",
+        "xuanzang": "少光以上 (no help on the word)",
+        "paramartha": "從少光梵處 (no help)",
+        "yasomitra": "y17377 ardham adhas tata iti parīttābhād devanikāyād iti nirdeśāpekṣaṇāt",
+        "pradhan_fn": "none",
+        "other": "devanikāya is the standard term (cf. ṣaṇṇāṃ kāmāvacarāṇāṃ devanikāyānām on the same page). eva has no function here"
+      },
+      "ms_ref": [{"side": "3.55a", "line": 3}, {"side": "3.55a", "line": 4}],
+      "witnesses": {"MS": "parīttābhāddevanikāyāt", "Tib": "lha'i ris 'od chung nas bzung ba", "Yaś": "parīttābhād devanikāyād"},
+      "rationale": "Pradhan divides parīttābhād eva nikāyāt, but the MS (ddeva), Yaśomitra's quotation and the Tibetan lha'i ris all read parīttābhād devanikāyāt, 'from the Parīttābha class of gods onward'. The emphatic eva has no function."
+    },
+    {
+      "page": 174,
+      "pradhan": "yacca loko viṃśatimantarakalpānvivarta āste",
+      "proposed": "yacca loko viṃśatimantarakalpān vivṛtta āste",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.55a line 6 (right half), checked: viṃśatimantarakalpān vivartta āste. The MS agrees with Pradhan (vivarta-, with repha)",
+        "tib": "gang yang chags nas 'dug pa'i bar gyi bskal pa nyi shu / chags nas bar gyi bskal pa nyi shur 'dug pa: 'having evolved, remains', a past participle",
+        "xuanzang": "成住壞各二十中劫 (住 = the period of abiding)",
+        "paramartha": "二十別劫成已住: 'having evolved, remains'",
+        "yasomitra": "Not commented here, but Yaś uses vivṛtta for this period: y17547 vivṛttāvasthānam, y17553/17561 vivṛttāvasthā, y17555 (bhāṣya pratīka) vivṛttānāṃ tiṣṭhatām; cf. y17522 saṃvṛtto 'sthāt",
+        "pradhan_fn": "none",
+        "other": "The three periods are vivartate (evolves), vivṛtta āste (stays evolved) and saṃvartate (dissolves). vivarta āste ('the evolution sits') cannot be construed with loko as subject"
+      },
+      "ms_ref": [{"side": "3.55a", "line": 6}],
+      "witnesses": {"MS": "vivartta āste", "Tib": "chags nas 'dug pa", "T1559": "成已住", "Yaś": "vivṛttāvasthā / vivṛttānāṃ tiṣṭhatām"},
+      "rationale": "The middle twenty intermediate kalpas are those in which the world, having evolved, remains. The subject loko needs the participle vivṛtta, as the Tibetan chags nas 'dug pa, Paramārtha's 成已住 and Yaśomitra's term vivṛttāvasthā show. The MS's vivarta (ṛ/ar confusion, under the influence of the preceding vivartate) is ungrammatical."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 173, "base": "pañcavarṣaśatāni tu // 76 //", "probably": "pañcavarṣaśatāni tu // 79 //"},
+    {"page": 173, "base": "dviguṇo- ttaramūrdhvānāmubhayaṃ", "probably": "dviguṇottaramūrdhvānāmubhayaṃ"},
+    {"page": 174, "base": "yeṣāṃ yojanaṃ • teṣāṃ kalpam", "probably": "yeṣāṃ yojanaṃ teṣāṃ kalpam"},
+    {"page": 174, "base": "kalpasahasrāṇya 'dhikādhikam", "probably": "kalpasahasrāṇyadhikādhikam"}
+  ],
+  "notes": "The MS (3.53b–3.55a) is clear and legible throughout. Checked but not proposed: (1) p.172 dviguṇadviguṇā hitvā (fn 6: G. dviguṇo). The image of 3.53b l.9 shows guṇā, so the MS agrees with Pradhan; a masculine plural -āḥ before h is defensible. (2) Pradhan's square brackets around 'evaṃ pramāṇabhinnānāṃ kimāyuṣo'pyasti bhedaḥ' (p.172) and 'yugandharād ūrdhvaṃ ... ālokakṛtyaṃ vā' (p.173) are not needed: both sentences are in the MS (3.54a l.2; 3.54b l.6–7), so the brackets can go. The OCR of 3.54a l.2 ('bodhisattvānāṃ samanvāgatā...') is noise: the image reads ṣoḍaśayojanasahasrāṇi śarīraṃ // evaṃ.... (3) p.173 'sa eva caiṣāṃ vyavasthāpyate': the MS (3.54a l.9) reads sa eva teṣāṃ; the Tibetan re zhig (de dag gi) de nyid suggests tāvat. This is a different reading but not clearly better. (4) Y. middhāpagamopagamāc ca and Y.'s added ca before kūjanākūjanāt are not supported by the MS, which reads middhāpagamāgamāc ca and has no ca. (5) The MS reads teṣāṃ kalpaḥ for teṣāṃ kalpam (3.54b l.11), which is not significant. (6) p.174, the list viṃśatiś catvāriṃśat... is supported by the MS (3.55a l.1–2), the Tibetan and Paramārtha against Y. (fn 2). The translation alignment around s6271–s6275 and s6303–s6308 is shifted by a sentence or two."
+}

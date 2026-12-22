@@ -1,0 +1,243 @@
+{
+  "chunk": "p139-141",
+  "proposals": [
+    {
+      "page": 139,
+      "pradhan": "satīdaṃ na bhavatītyevācakṣata",
+      "proposed": "satīdaṃ na bhavatītyevācakṣyata",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.27a line 5 (right half): …bhavatītyevācakṣa(ta/te) /, i.e. a present/imperfect stem, no -y-; Pradhan fn 10 reports Ms. …cakṣate.",
+        "tib": "'di yod pas 'di mi 'byung ngo zhes bya ba kho nar bka' stsal par 'gyur la: 'would have said', irrealis.",
+        "xuanzang": "經義若然，應作是說: 'should/would have said'.",
+        "paramartha": "若經義如此，唯應說前句: 'would have to say only'.",
+        "yasomitra": "y15456 asmin satīdaṃ na bhavatīty evāvakṣyad iti (conditional of vac); Pradhan fn 10 reports Y. …cakṣyet.",
+        "pradhan_fn": "p.139 fn 10: MS. …cakṣate. Y. …cakṣyet …vakṣyat.",
+        "other": "The protasis is the conditional eṣa cet sūtrārtho 'bhaviṣyat; the apodosis needs the conditional too, and the subject is the Bhagavat (singular). ācakṣata (3 pl. imperfect middle) fits neither number nor mood."
+      },
+      "ms_ref": [{"side": "3.27a", "line": 5}],
+      "witnesses": {"MS": "…tyevācakṣata/-te", "Tib": "bka' stsal par 'gyur", "T1558": "應作是說", "T1559": "唯應說", "Yaś": "evāvakṣyat (y15456)"},
+      "rationale": "After eṣa cet sūtrārtho 'bhaviṣyat the apodosis must be a singular conditional ('he would have said'), as Yaśomitra's avakṣyat and all three translations show. The MS's ācakṣata/-te has dropped the conditional -y-. ācakṣyata keeps the MS's verb; Yaśomitra's avakṣyat is an alternative."
+    },
+    {
+      "page": 139,
+      "pradhan": "kāryasyotpādāne vācakṣata",
+      "proposed": "kāryasyotpādamevācakṣyata",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.27a line 6 (left half): pūrvaṃ ca tāvat kāryasyotpādāne vāca(kṣata): the MS has utpādāne vā-, which Pradhan follows.",
+        "tib": "re zhig sngar ni 'bras bu skye ba kho na yin la … bka' stsal par 'gyur te: 'first [he would have stated] just the arising of the effect': singular object + kho na = eva, irrealis verb.",
+        "xuanzang": "又應先言因生故果生: 'should first say …'.",
+        "paramartha": "復次先應說事生: 'should first state the arising of the effect'.",
+        "yasomitra": "y15458 pūrvaṃ ca kāryasyotpādam iti. y15459 asyotpādād idam utpadyata iti pūrvam avakṣyat.",
+        "pradhan_fn": "p.139 fn 12: Y. …tpādamevā…; fn 11 Y. omits tāvat.",
+        "other": "Parallel to the preceding sentence (see the proposal on ācakṣata): the Bhagavat 'would have stated the arising of the effect first'. utpādāne is no usable form here."
+      },
+      "ms_ref": [{"side": "3.27a", "line": 6}],
+      "witnesses": {"MS": "kāryasyotpādāne vāca(kṣata)", "Tib": "'bras bu skye ba kho na … bka' stsal par 'gyur", "T1558": "先言因生故果生", "T1559": "先應說事生", "Yaś": "kāryasyotpādam … avakṣyat"},
+      "rationale": "utpādāne vācakṣata does not construe. Yaśomitra reads kāryasyotpādam (+ conditional), and Tibetan kho na confirms eva. So read utpādam evā-, a simple m/n + word-division corruption shared by the MS. The verb should be conditional, as in the preceding sentence."
+    },
+    {
+      "page": 139,
+      "pradhan": "sukhārthamaduḥkhārthaṃ vā",
+      "proposed": "sukhārthamaduḥkhāsukhārthaṃ vā",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.27a line 10: ātmanaḥ sukhārtham aduḥkhārthaṃ vā kāyādibhis trividhaṃ, so the MS agrees with Pradhan (the omission is old).",
+        "tib": "bdag nyid bde ba'i don tam/ bde ba yang ma yin sdug bsngal yang ma yin pa'i don du = sukhārtham aduḥkhāsukhārthaṃ vā.",
+        "xuanzang": "為自受樂非苦樂故 = for pleasure or for neither-pain-nor-pleasure.",
+        "paramartha": "為自我得受樂及不苦不樂 = same.",
+        "yasomitra": "not commented directly; y15481 sukhaduḥkhāsukhārtham āniṃjyam (the āneñjya karma aims at pleasure and at neither-pain-nor-pleasure).",
+        "pradhan_fn": "none",
+        "other": "The following analysis maps the motives onto the three karmans: puṇya for (future) sukha, āneñjya for sukha and aduḥkhāsukha, apuṇya for present sukha. 'For the absence of pain' plays no part in it. The neutral feeling aduḥkhāsukha is needed."
+      },
+      "ms_ref": [{"side": "3.27a", "line": 10}],
+      "witnesses": {"MS": "sukhārtham aduḥkhārthaṃ vā", "Tib": "bde ba'i don tam/ bde ba yang ma yin sdug bsngal yang ma yin pa'i don du", "T1558": "為自受樂非苦樂故", "T1559": "受樂及不苦不樂", "Yaś": "sukhaduḥkhāsukhārtham āniṃjyam (y15481)"},
+      "rationale": "All three translations have 'for pleasure or for neither-pain-nor-pleasure', and the next sentence assigns āneñjya karma to sukha and aduḥkhāsukha. The MS's aduḥkhārthaṃ has lost -sukha- (eye-skip duḥkhā/sukhā). Read aduḥkhāsukhārthaṃ."
+    },
+    {
+      "page": 140,
+      "pradhan": "tasyāvidyāpratyayāḥ saṃskārāḥ",
+      "proposed": "te 'syāvidyāpratyayāḥ saṃskārāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.27b line 3: …sukhārtham apuṇyaṃ / te 'syāvidyāpratyayāḥ saṃskārāḥ: te + (avagraha)syā is clear. Pradhan fn 2 reports 'MS. tesyāṃ'.",
+        "tib": "no Tibetan aligned to this sentence in the dossier.",
+        "xuanzang": "如是名為無明緣行: 'these are called the saṃskāras conditioned by avidyā'.",
+        "paramartha": "此三種業說名緣無明生行: 'these three kinds of karma are called…'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.140 fn 2: MS. तेस्यां",
+        "other": "The sentence identifies the three karmans just listed (puṇya, āneñjya, apuṇya) as the link saṃskāra: te (those karmans) asya (of the fool) avidyāpratyayāḥ saṃskārāḥ. Cf. the parallel tad asya saṃskārapratyayaṃ vijñānam two sentences later."
+      },
+      "ms_ref": [{"side": "3.27b", "line": 3}],
+      "witnesses": {"MS": "te 'syāvidyāpratyayāḥ saṃskārāḥ", "T1558": "如是名為無明緣行", "T1559": "此三種業說名緣無明生行"},
+      "rationale": "Pradhan misread the MS te 'syā- (his fn 'tesyāṃ') as tasyā-. The MS reading makes the sentence the needed identification ('these are his saṃskāras conditioned by ignorance'). Paramārtha's 此三種業 and Xuanzang's 如是 show the demonstrative, and the sentence parallels tad asya saṃskārapratyayaṃ vijñānam."
+    },
+    {
+      "page": 140,
+      "pradhan": "tadanyasaṃskārāpratyayaṃ vijñānam",
+      "proposed": "tadasya saṃskārapratyayaṃ vijñānam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.27b line 3 end 'ta' + line 4 start: da(sya/nya) saṃskārā pratyayaṃ vijñānam. The akṣara after da is sya or nya (the scribe's sa and na are nearly alike here), and the MS writes -skārā- with long ā.",
+        "tib": "de ni 'di'i 'du byed kyi rkyen gyis rnam par shes pa yin no = tad asya saṃskārapratyayaṃ vijñānam ('di'i = asya).",
+        "xuanzang": "名行緣識: 'is called the consciousness conditioned by saṃskāra'.",
+        "paramartha": "行說名緣行生識 (compressed).",
+        "yasomitra": "y15493 saṃskārapratyayaṃ … vijñānam abhipretaṃ (the compound without long ā).",
+        "pradhan_fn": "none",
+        "other": "tad anya- ('other than that') makes no sense: the stream of consciousness just described is exactly the saṃskārapratyayaṃ vijñānam. The sentence parallels te 'syāvidyāpratyayāḥ saṃskārāḥ."
+      },
+      "ms_ref": [{"side": "3.27b", "line": 3}, {"side": "3.27b", "line": 4}],
+      "witnesses": {"MS": "ta|da(sya/nya) saṃskārāpratyayaṃ vijñānam", "Tib": "de ni 'di'i 'du byed kyi rkyen gyis rnam par shes pa", "T1558": "名行緣識", "T1559": "緣行生識", "Yaś": "saṃskārapratyayaṃ vijñānam (y15493)"},
+      "rationale": "The Tibetan 'di'i shows asya, and the sense requires 'this is his consciousness conditioned by saṃskāra'. tadanya is a sya/nya misreading (or misprint), and saṃskārā- with long ā copies a scribal lengthening. The base may be an OCR slip of तदस्य; check Pradhan's print."
+    },
+    {
+      "page": 140,
+      "pradhan": "\"tathā nāmarūpaparipākātkrameṇa ṣaḍāyatanam / tato viṣayasaṃprāptau satyāṃ vijñānasaṃbhava\" iti trayāṇāṃ",
+      "proposed": "tathā nāmarūpaparipākātkrameṇa ṣaḍāyatanam / tato viṣayasaṃprāptau satyāṃ vijñānasaṃbhava iti trayāṇāṃ",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.27b lines 6–8: …nirdeśāt / tathā nāmarūpaparipākāt krameṇa ṣaḍāyatanam / tato viṣayasaṃprāptau satyāṃ vijñānasaṃbhava iti trayāṇāṃ saṃnipātaḥ sparśaḥ… (the MS has no quotation marks; the text agrees with Pradhan).",
+        "tib": "de'i 'og tu yul dang phrad na rnam par shes pa skye bas gsum 'dus pa las … reg pa'o: 'skye bas' renders iti as causal ('since consciousness arises, from the meeting of the three…'), not as the end of a quotation.",
+        "xuanzang": "次與境合便有識生，三和故有順樂等觸: continuous exposition, no citation.",
+        "paramartha": "次於塵起亂心時，由識生故，從三和合生觸: 由識生故 = causal iti.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This is Vasubandhu's own step-by-step exposition (tato … tataḥ … tataḥ). Its wording is not sūtra wording, and the sūtra reference (vibhaṅge … nirdeśāt) closes the preceding sentence."
+      },
+      "ms_ref": [{"side": "3.27b", "line": 6}, {"side": "3.27b", "line": 7}, {"side": "3.27b", "line": 8}],
+      "witnesses": {"MS": "tathā nāmarūpaparipākāt krameṇa ṣaḍāyatanam / tato … vijñānasaṃbhava iti trayāṇāṃ", "Tib": "rnam par shes pa skye bas gsum 'dus pa las", "T1558": "便有識生，三和故", "T1559": "由識生故，從三和合"},
+      "rationale": "Pradhan prints this as a quotation, but it is the author's continuing exposition. The iti is causal and introduces the next link: 'arising of consciousness; hence the meeting of the three is contact'. Tibetan skye bas and Paramārtha 由識生故 confirm this. The quotation marks should go."
+    },
+    {
+      "page": 140,
+      "pradhan": "kāmādīnāmutpādanam",
+      "proposed": "kāmādīnāmupādānam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.27b line 11 start (after line 10 …iṣṭavedanātṛṣṇāyā-): ḥ kāmādīnām upādānam / tatra kāmāḥ: the akṣara after mu shows no t-conjunct, so the MS appears to read upādānam (the OCR's 'mutpādanam' is doubtful).",
+        "tib": "'dod pa la sogs pa nye bar len te = kāmādy-upādāna.",
+        "xuanzang": "從欣受愛，起欲等取 (取 = upādāna).",
+        "paramartha": "取欲等四法 (取).",
+        "yasomitra": "y15524 kāmādīnām upādānam iti (pratīka).",
+        "pradhan_fn": "none",
+        "other": "This is the ninth link, upādāna (the four upādānas: kāma, dṛṣṭi, śīlavrata, ātmavāda), explained next. teṣām upādānaṃ teṣu yaś chandarāgaḥ and upādānapratyayaṃ … bhavaḥ follow."
+      },
+      "ms_ref": [{"side": "3.27b", "line": 10}, {"side": "3.27b", "line": 11}],
+      "witnesses": {"MS": "kāmādīnām upādānam (apparently)", "Tib": "'dod pa la sogs pa nye bar len", "T1558": "起欲等取", "T1559": "取欲等四法", "Yaś": "kāmādīnām upādānam (y15524)"},
+      "rationale": "The passage defines the link upādāna. Yaśomitra's pratīka, all translations and the following explanation have upādānam. utpādanam ('production') is a misprint or misreading."
+    },
+    {
+      "page": 140,
+      "pradhan": "ātmadṛṣṭyasmimānādityapare",
+      "proposed": "ātmadṛṣṭyasmimānāvityapare",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.28a line 2: ātmadṛṣṭyasmimānāv ityapare (clearly -nāvi-).",
+        "tib": "gzhan dag na re bdag tu lta ba dang/ nga'o snyam pa'i nga rgyal yin no: the two are named as what ātmavāda is.",
+        "xuanzang": "我見我慢名為我語: they are called ātmavāda.",
+        "paramartha": "說此二名我言: 'these two are called ātmavāda'.",
+        "yasomitra": "y15544 ātmadṛṣṭyasmimānāv ity apara ātmavādam āhuḥ.",
+        "pradhan_fn": "none",
+        "other": "The next sentence asks katham anayor ātmavādatvam (dual): the two must be the subject (nominative dual), not an ablative."
+      },
+      "ms_ref": [{"side": "3.28a", "line": 2}],
+      "witnesses": {"MS": "ātmadṛṣṭyasmimānāv ity apare", "Tib": "bdag tu lta ba dang nga rgyal yin no", "T1558": "我見我慢名為我語", "T1559": "說此二名我言", "Yaś": "ātmadṛṣṭyasmimānāv ity apare (y15544)"},
+      "rationale": "The other masters identify ātmavāda with the two, self-view and the conceit 'I am', as the dual anayoḥ in the next question shows. MS and Yaśomitra read the nominative dual -mānāv. The ablative -mānād is a misprint (d/v), possibly only in the transcription."
+    },
+    {
+      "page": 140,
+      "pradhan": "kevalasyetyātmīyarahitasya",
+      "proposed": "kevalasyetyātmātmīyarahitasya",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.28a line 7: kevalasyetyātmīyarahitasya / mahato, so the MS agrees with Pradhan.",
+        "tib": "'ba' zhig ces bya ba ni bdag dang bdag gi dang bral ba'o = ātmātmīyarahita.",
+        "xuanzang": "顯唯有行無我我所: without self and what belongs to self.",
+        "paramartha": "謂離我我所故: same.",
+        "yasomitra": "y15576 kevalasyātmarahitasyety arthaṃ darśayati (Pradhan fn 7: Y. ātmarahitasya).",
+        "pradhan_fn": "p.140 fn 7: Y. आत्मरहितस्य",
+        "other": "'Devoid only of what belongs to the self' is a strange gloss of kevala. The doctrine (cf. na tv atrātmā vā ātmīyaṃ vā just above) denies both."
+      },
+      "ms_ref": [{"side": "3.28a", "line": 7}],
+      "witnesses": {"MS": "kevalasyetyātmīyarahitasya", "Tib": "bdag dang bdag gi dang bral ba", "T1558": "無我我所", "T1559": "離我我所", "Yaś": "ātmarahitasya (y15576)"},
+      "rationale": "All three translations have 'devoid of self and of what belongs to self', and Yaśomitra glosses with ātma-, not ātmīya-. The MS's ātmīya- alone is best explained by haplography of ātmātmīya-. The emendation is uncertain because MS and the Vyākhyā each have only one member."
+    },
+    {
+      "page": 141,
+      "pradhan": "cittaṃ nāvamucyate",
+      "proposed": "cittaṃ na vimucyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.28b line 10: rāgopakliṣṭaṃ cittaṃ nāvamucyate: the MS reads nā-va- with no i-mātrā hook visible over va (compare vi in avidyo- just after it). Pradhan follows the MS.",
+        "tib": "sems ni rnam par mi 'grol lo / rnam par ma grol ba'o = na vimucyate.",
+        "xuanzang": "貪欲染心令不解脫.",
+        "paramartha": "由欲染污心不解脫.",
+        "yasomitra": "not quoted at this place; the bhāṣya itself repeats the sūtra as rāgopakliṣṭaṃ cittaṃ na vimucyate (s5212) and uses vimucyate twice more (s5214–5215).",
+        "pradhan_fn": "none here; p.141 fn 6 shows the MS writing dhimucyate for vimucyate a few lines on.",
+        "other": "The standard sūtra phrase is rāgopakliṣṭaṃ cittaṃ na vimucyate, avidyopakliṣṭā prajñā na viśudhyati. The vi/a confusion is trivial."
+      },
+      "ms_ref": [{"side": "3.28b", "line": 10}],
+      "witnesses": {"MS": "nāvamucyate", "Tib": "rnam par mi 'grol", "T1558": "不解脫", "T1559": "不解脫"},
+      "rationale": "The sūtra quoted is the vimukti/viśuddhi pair, and the bhāṣya quotes the same phrase two sentences later as na vimucyate. Tibetan rnam par mi 'grol and the Chinese 不解脫 agree. avamucyate is a scribal slip of the MS that Pradhan kept."
+    },
+    {
+      "page": 141,
+      "pradhan": "na dṛṣṭistayā yujyate saṃprāyokṣyata",
+      "proposed": "na dṛṣṭistayā saṃprāyokṣyata",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.28b line 9: …na dṛṣṭistayā yujyate saṃprāyokṣyata / dvayoḥ…, so the MS has both verbs. No deletion mark is clearly visible.",
+        "tib": "lta ba de dang mtshungs par ldan par mi 'gyur ro: one verb, irrealis.",
+        "xuanzang": "應見不相應: one verb.",
+        "paramartha": "諸見不應與無明相應: one verb.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "avidyā cet prajñābhaviṣyat requires the conditional saṃprāyokṣyata. With yujyate as well the sentence has two finite verbs and does not construe. yujyate looks like an intrusive gloss or a scribe's false start (cf. yujyate in the sentence before last)."
+      },
+      "ms_ref": [{"side": "3.28b", "line": 9}],
+      "witnesses": {"MS": "na dṛṣṭistayā yujyate saṃprāyokṣyata", "Tib": "mtshungs par ldan par mi 'gyur", "T1558": "應見不相應", "T1559": "不應與無明相應"},
+      "rationale": "The conditional apodosis has one verb, saṃprāyokṣyata, and all translations render one verb. yujyate is superfluous and ungrammatical beside it, probably a gloss or dittography that entered the MS. Since the MS has it, the deletion is only possible."
+    },
+    {
+      "page": 141,
+      "pradhan": "tāṃ punarbhāvanāṃ vyāvartayato",
+      "proposed": "tāṃ punarvāsanāṃ vyāvartayato",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.29a line 4: tāṃ punarbhāvanāṃ vyāvartayato (the akṣara after puna- has the bhā shape), so the MS agrees with Pradhan.",
+        "tib": "bag chags rnam par bzlog pa ni rnam par grol bar 'gyur ro = vāsanā.",
+        "xuanzang": "後轉滅彼貪熏習時心便解脫 (熏習 = vāsanā).",
+        "paramartha": "若人治轉欲熏修即得解脫 (熏修, vāsanā).",
+        "yasomitra": "y15642 vāsanādhānena tad upahataṃ bhavati. y15643 tāṃ vāsanāṃ tad dauṣṭhulyaṃ vyāvartayato yoginaḥ tac cittaṃ vimucyate.",
+        "pradhan_fn": "p.141 fn 5: Y. one reading is वासनां.",
+        "other": "tāṃ needs an antecedent: the mind is 'upahata by rāga in that way', i.e. by the vāsanā rāga deposits. Turning back 'meditation' (bhāvanā) gives no sense. Bhāvanā is a common scribal substitute for vāsanā."
+      },
+      "ms_ref": [{"side": "3.29a", "line": 4}],
+      "witnesses": {"MS": "tāṃ punarbhāvanāṃ", "Tib": "bag chags rnam par bzlog pa", "T1558": "轉滅彼貪熏習", "T1559": "治轉欲熏修", "Yaś": "tāṃ vāsanāṃ … vyāvartayato (y15643)"},
+      "rationale": "The argument is that the mind is impaired by the residue (vāsanā) of rāga, not by rāga actually present, and is liberated when that residue is removed. Yaśomitra's pratīka and both Chinese translations and Tibetan read vāsanā. The MS's bhāvanā is a scribal error."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 139, "base": "asyotpādādimutpadyata ityanenaivobhaya", "probably": "asyotpādādidamutpadyata ityanenaivobhaya (MS 3.26b line 5 has …dādidam utpadyata; if Pradhan printed …dādimut… it is a misprint)"},
+    {"page": 140, "base": "sukhāduḥkhāsukhārthamāneñjayaṃmaihikasukhārthamapuṇyaṃ", "probably": "sukhāduḥkhāsukhārthamāneñjayamaihikasukhārthamapuṇyaṃ (stray ṃ; cf. fn 1 āneñjayaṃ)"},
+    {"page": 140, "base": "yathoktaṃ \"mātmā ātmeti", "probably": "yathoktam \"ātmā ātmeti"},
+    {"page": 141, "base": "dṛṣṭe statsaṃprayuktatvāt", "probably": "dṛṣṭestatsaṃprayuktatvāt"},
+    {"page": 141, "base": "prajñopakleśadeśanāt // 26//", "probably": "prajñopakleśadeśanāt // 29 // (kārikā III.29; २९ read as २६)"},
+    {"page": 139, "base": "paryudāsayitu midaṃ", "probably": "paryudāsayitumidaṃ"},
+    {"page": 141, "base": "na ca saiva prajñā ta- syāḥ", "probably": "na ca saiva prajñā tasyāḥ"}
+  ],
+  "notes": "MS sides 3.26a–3.29a are legible. Side 3.26b (not in the dossier's MS section, though its image and OCR exist: AKBh_3_026v.jpg, ocr/3_026b.json) carries p.139 from …ṅgasyotpādād… to …utpadyanta iti; line numbers I cite for it follow crop.py's ordering. 3.26b line 3 confirms darśayati (not darśayitum) at sākṣāt pāraṃparyeṇa pratyayabhāvaṃ darśayati, so no change there. OCR of 3.26a line 11 and 3.27b lines 1–2 is a loop/noise. At s5135 Tib and Paramārtha cite only the Vibhaṅga (no mahānidānaparyāye ca), while Xuanzang names both and the MS (3.27b line 6) has mahānidānaparyāye caivaṃ, so Pradhan's text is kept. In ityāder arthe kaḥ prakramo (3.27a line 8) the MS reads ityāder arthe kaḥ, followed by a stray kra before prakramo. Pradhan is right to drop it. yad vāpi (s5212): the MS (3.29a line 3) clearly reads yac cāpi; it is a minor variant and is not proposed. Alignment of Tibetan in s5180–s5208 mixes D4090 with D4091 (Yaśomitra's Tibetan) lines."
+}

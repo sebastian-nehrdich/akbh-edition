@@ -1,0 +1,169 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  183,
+  196
+ ],
+ "pages_read": [
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196
+ ],
+ "notes_seen": 8,
+ "items": [
+  {
+   "jp_page": 185,
+   "printed_page": "",
+   "note": "1",
+   "quote": "pūrvakleśadaśāvidyā¹ saṃskārāḥ pūrvakarmaṇaḥ / ... 1 D, E pūrvakleśā daśāvidyā",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 131,
+   "pradhan_line": 18,
+   "cited_ref": "[D] p. 131",
+   "old": "pūrvakleśā daśā'vidyā",
+   "new": "pūrvakleśadaśāvidyā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B)",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.21a. The book reads the compound pūrvakleśadaśā avidyā ('the state of former passions is avidyā') and records D (Pradhan) and E (Shastri) as pūrvakleśā daśāvidyā. Note: the Devanagari OCR of Pradhan's print seems to show पूर्वक्लेशदशाऽविद्या, so Pradhan's print may already have the compound and only our e-text splits it; the book nevertheless reports D as split.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 187,
+   "printed_page": "",
+   "note": "text",
+   "quote": "vittiḥ prāṅ maithunāt tṛṣṇā bhogamaithunarāgiṇaḥ /",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 132,
+   "pradhan_line": 10,
+   "cited_ref": "[D] p. 132",
+   "old": "vittiḥ prāk maithunāt",
+   "new": "vittiḥ prāṅ maithunāt",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.23a. The book's apparatus records no variant for D, and the Devanagari of Pradhan's print reads प्राङ् मैथुनात्; so the difference is an error of our e-text (prāk for sandhi prāṅ), not of Pradhan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 188,
+   "printed_page": "",
+   "note": "1",
+   "quote": "sa bhaviṣyadbhavaphalaṃ¹ kurute karma tad² bhavaḥ / ... 1 D bhaviṣyat bhavaphalaṃ 2 D tat",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 132,
+   "pradhan_line": 17,
+   "cited_ref": "[D] p. 132",
+   "old": "sa bhaviṣyat bhavaphalaṃ",
+   "new": "sa bhaviṣyadbhavaphalaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.24a. Sandhi/compound: the book reads one compound bhaviṣyadbhavaphalaṃ against D's bhaviṣyat bhavaphalaṃ. (Pradhan's Devanagari seems to have भविष्यद् भवफलं.)",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 188,
+   "printed_page": "",
+   "note": "2",
+   "quote": "kurute karma tad² bhavaḥ / ... 2 D tat",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 132,
+   "pradhan_line": 17,
+   "cited_ref": "[D] p. 132",
+   "old": "kurute karma tat bhavaḥ",
+   "new": "kurute karma tad bhavaḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.24b. Sandhi correction tat bhavaḥ -> tad bhavaḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 189,
+   "printed_page": "",
+   "note": "text",
+   "quote": "āvasthikaḥ kileṣṭo 'yaṃ prādhānyāt tv aṅgakīrtanam /",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 133,
+   "pradhan_line": 12,
+   "cited_ref": "[D] pp. 132-134",
+   "old": "prādhānyāttvaṅgakīrttanam",
+   "new": "prādhānyāttvaṅgakīrtanam",
+   "already": false,
+   "evidence": [
+    "other: orthographic normalisation"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.25b. Pradhan prints aṅgakīrttanam (rtt); the book's kārikā has aṅgakīrtanam without recording D in its apparatus. Orthographic only (doubling of t after r). Audit: 'new' re-spaced to match the spacing of our transcription (only rtt -> rt changes).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 194,
+   "printed_page": "",
+   "note": "1",
+   "quote": "pañca pratighasaṃsparśāḥ¹ ṣaṣṭho 'dhivacanāhvayaḥ² // 1 B's ms. C, D, E °saṃsparśaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 143,
+   "pradhan_line": 22,
+   "cited_ref": "[D] pp. 142-144",
+   "old": "pañca pratighasaṃsparśaḥ ṣaṣṭho",
+   "new": "pañca pratighasaṃsparśāḥ ṣaṣṭho",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's kārikā edition (B)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.30c. The book adopts the plural pratighasaṃsparśāḥ (Gokhale's text); Gokhale's MS, C, D (Pradhan) and E read the singular °saṃsparśaḥ. Pradhan's own footnote 9 on p. 143 records 'G. ...saṃsparśāḥ'. Against the MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 194,
+   "printed_page": "",
+   "note": "2",
+   "quote": "ṣaṣṭho 'dhivacanāhvayaḥ² // ... 2 D °āhvaya",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 143,
+   "pradhan_line": 22,
+   "cited_ref": "[D] pp. 142-144",
+   "old": "nāhvaya //30//",
+   "new": "nāhvayaḥ //30//",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.30d. Pradhan prints adhivacanāhvaya without visarga; the book reads adhivacanāhvayaḥ. (Our e-text has the line break 'ṣaṣṭho'dhivaca- nāhvaya'.)",
+   "audit": "kept"
+  }
+ ],
+ "comment": "Kārikā study pages for Lokanirdeśa 3.19-3.32 (one kārikā per page). Sanskrit apparatus notes on pp. 183 (A only), 185 (D,E), 188 (D x2), 189 (A only), 190 (A only), 193 (H,I = Vyākhyā eds.), 194 (B's ms./C/D/E; D). 註 on pp. 185, 189, 193, 194 (x2), 196 are interpretive or concern Xuanzang/Saṃghabhadra, no Sanskrit emendation. Not recorded: spacing artifacts of our e-text that do not differ from Pradhan's print (p.132 'jarāmaraṇamā vidaḥ', p.141 'dṛṣṭe statsaṃprayuktatvāt', p.134 'kle śāt kle śaḥ'); Pradhan's misnumbering //26// after kārikā 29 (p.141). Audit (second reader): all 14 kārikās (3.19-3.32) re-checked on the page images against our e-text and Pradhan's printed Devanagari; 註 on pp.185 (nn.1-3), 189 (n.1), 193 (n.1), 194 (nn.1-2), 196 (n.1) are interpretive/Chinese only. Further differences not recorded as they are notation only: 3.19b saṃtānaḥ (Pradhan santānaḥ), 3.24d jarāmaraṇam āvidaḥ (Pradhan जरामरणमा विदः, same text), 3.28d 'vidyāmitrānṛtādivat (Pradhan 'vidyā'mitrā° with avagraha), 3.26a/3.27 spacing artefacts of our e-text ('k leśāstrīṇi', 'kle śāt')."
+}

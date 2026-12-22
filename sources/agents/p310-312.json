@@ -1,0 +1,145 @@
+{
+  "chunk": "p310-312",
+  "proposals": [
+    {
+      "page": 311,
+      "pradhan": "śīlavrataparāmarśenānyamārgasaṃśrayaṇānmokṣavibhramaḥ",
+      "proposed": "śīlavrataparāmarśenānyamārgasaṃśrayaṇān mārgavibhramaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.26a line 11 (right half) checked: ...parāmarśenānyamārgasaṃśrayaṇān mārgavibhramaḥ / vicikitsayā mārgasaṃśayaḥ. Clearly mārga-, not mokṣa-.",
+        "tib": "lam gzhan la yang dag par brten pa'i phyir lam nor bar 'gyur ro: lam nor ba = mārgavibhrama (same word as in the kārikā and in s10783).",
+        "xuanzang": "由戒禁取依執邪道迷失正路 (s10784): going astray from the right path.",
+        "paramartha": "捨聖道取餘道，故於道心迷亂: confusion about the road (道).",
+        "yasomitra": "y26122-3: mārgavibhramaḥ katham ity āha. anyamārgasaṃśrayaṇād iti.",
+        "pradhan_fn": "none",
+        "other": "The three hindrances are named agantukāmatā, mārgavibhrama, mārgasaṃśaya in the verse and in s10783; the application to liberation must repeat mārgavibhrama."
+      },
+      "ms_ref": [{"side": "5.26a", "line": 11}],
+      "witnesses": {"MS": "anyamārgasaṃśrayaṇān mārgavibhramaḥ", "Tib": "lam nor bar 'gyur", "T1558": "迷失正路", "T1559": "於道心迷亂", "Yaś": "mārgavibhramaḥ katham ity āha. anyamārgasaṃśrayaṇād iti"},
+      "rationale": "The hindrance produced by śīlavrataparāmarśa is the 'going astray on the road' (mārgavibhrama) named in the verse and in the preceding explanation; 'mokṣavibhrama' is not one of the three. MS, Tibetan, both Chinese versions and Yaśomitra's pratīka all have mārga-."
+    },
+    {
+      "page": 311,
+      "pradhan": "prahāṇaṃ dyotayan bhagavān",
+      "proposed": "prahāṇaṃ srotaāpannasya dyotayan bhagavān",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.26b line 2 checked: ṇāṃ prahāṇaṃ srotaāpannasya dyotayan bhagavān kleśatrayasyaiva prahāṇaṃ deśitavān. srotaāpannasya is clearly written.",
+        "tib": "bcom ldan 'das kyis rgyun du zhugs pas thar par bgrod pa'i bar chad byed pa de dag spang bar ston pa na (D4090); rgyun du zhugs pas ... spangs par ston pa na (D4091): rgyun du zhugs pa = srotaāpanna.",
+        "xuanzang": "佛顯預流永斷如是趣解脫障，故說斷三: 預流 present.",
+        "paramartha": "佛世尊為顯須陀洹德，故說滅三結: 須陀洹 present.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The whole discussion (s10769) asks why the Buddha says that the srotaāpanna abandons only three fetters; the answer must name whose abandonment is shown."
+      },
+      "ms_ref": [{"side": "5.26b", "line": 2}],
+      "witnesses": {"MS": "prahāṇaṃ srotaāpannasya dyotayan", "Tib": "rgyun du zhugs pas ... spang bar ston pa na", "T1558": "佛顯預流永斷", "T1559": "為顯須陀洹德"},
+      "rationale": "The MS and all three translations name the stream-enterer as the one whose abandonment of the hindrances the Buddha shows; Pradhan's text drops the word, leaving prahāṇaṃ without its agent and weakening the link to the question of s10769."
+    },
+    {
+      "page": 311,
+      "pradhan": "vidveṣād bandhanatrayam",
+      "proposed": "vidvaśād bandhanatrayam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.26b line 7 checked: ...bandhanam uktaṃ bhagavatā / vidvaśād bandhanatrayaṃ // trivedanāvaśāt trīṇi bandhanāni. Clearly vidvaśād, no -e- or -ṣ-.",
+        "tib": "tshor ba'i dbang gis 'ching ba gsum: 'by force of feeling (vid-vaśāt), three bonds'.",
+        "xuanzang": "縛三由三受 (verse, s10800): bonds three, because of the three feelings.",
+        "paramartha": "因受說三縛 (verse).",
+        "yasomitra": "not commented as pratīka; but the bhāṣya gloss trivedanāvaśāt trīṇi bandhanāni immediately explains vid-vaśāt.",
+        "pradhan_fn": "none",
+        "other": "vid = vedanā in Kośa verses (cf. kārikā quoted by Yaś y26300: upekṣā ca vido dhyānopapattiṣu). The pāda vid-va-śād ban-dha-na-tra-yam has 8 syllables. 'vidveṣād' (from hatred) makes no sense: rāga and moha are not due to hatred."
+      },
+      "ms_ref": [{"side": "5.26b", "line": 7}],
+      "witnesses": {"MS": "vidvaśād bandhanatrayaṃ", "Tib": "tshor ba'i dbang gis 'ching ba gsum", "T1558": "縛三由三受", "T1559": "因受說三縛", "Yaś": "(bhāṣya gloss) trivedanāvaśāt"},
+      "rationale": "The verse says the three bonds are set up by force of the (three) feelings (vid-vaśāt), as the bhāṣya's gloss trivedanāvaśāt and all translations show; 'vidveṣāt' is a misreading that ruins the sense. (If our OCR of Pradhan rather than Pradhan himself is at fault, this belongs among transcription slips, but the base as transcribed is wrong.)"
+    },
+    {
+      "page": 312,
+      "pradhan": "tatra ye yāvat kleśā",
+      "proposed": "tatra ye tāvat kleśā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.26b line 10 checked: upakleśā vaktavyāḥ // tatra ye tāvat kleśā upakleśā api te cittopakleśanāt. Clear t-, not y-.",
+        "tib": "de la re zhig gang dag nyon mongs pa yin pa de dag ni ...: re zhig = tāvat.",
+        "xuanzang": "此諸煩惱亦名隨煩惱: no particle rendered.",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "ye tāvat ..., ye 'py anye ... is the usual 'first ..., and also the others ...' sequence; yāvat has no construction here."
+      },
+      "ms_ref": [{"side": "5.26b", "line": 10}],
+      "witnesses": {"MS": "tatra ye tāvat kleśā", "Tib": "de la re zhig gang dag nyon mongs pa"},
+      "rationale": "yāvat gives no sense; the argument lists first (tāvat) the kleśas, which are also upakleśas, then (ye 'py anye) the other mental factors. MS and Tibetan re zhig confirm tāvat. Possibly a transcription slip (य/त) rather than Pradhan's own."
+    },
+    {
+      "page": 312,
+      "pradhan": "caitasikāsta upakleśāste punarye",
+      "proposed": "caitasikās ta upakleśā eva na kleśāḥ / te punar ye",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.27a line 1 checked: tāś caitasikās ta upakleśās te punar ye kṣudravastuke paṭhitāḥ. The MS agrees with Pradhan (no eva na kleśāḥ).",
+        "tib": "de dag ni nye ba'i nyon mongs pa nyid (D4091) / kho na (D4090) yin gyi nyon mongs pa ni ma yin te / de dag kyang gzhi phran tshegs las 'byung ba gang yin pa'o: = upakleśā eva na kleśāḥ, te punar ye kṣudravastuke...",
+        "xuanzang": "隨煩惱起故亦名隨煩惱，不名煩惱非根本故: 'not called kleśa'.",
+        "paramartha": "說名小分惑，非是大惑: 'not great defilements'.",
+        "yasomitra": "y26171-2: ta upakleśā eveti. kleśasamīparūpāḥ.",
+        "pradhan_fn": "p. 312 fn 1: Y. upakleśā eva te.",
+        "other": "The verse says te tu na kleśasaṃjñitāḥ; the prose paraphrase should render both halves. The MS reading is explained by eye-skip from upakleśā(s) to (na) kleśās te (homoeoteleuton)."
+      },
+      "ms_ref": [{"side": "5.27a", "line": 1}],
+      "witnesses": {"MS": "caitasikās ta upakleśās te punar ye", "Tib": "nye ba'i nyon mongs pa kho na yin gyi nyon mongs pa ni ma yin te / de dag kyang", "T1558": "亦名隨煩惱，不名煩惱", "T1559": "說名小分惑，非是大惑", "Yaś": "ta upakleśā eveti"},
+      "rationale": "Yaśomitra's pratīka 'ta upakleśā eva' shows eva after upakleśāḥ, and all three translations add 'not kleśas', paraphrasing the verse's te tu na kleśasaṃjñitāḥ. The MS (and Pradhan) lost 'eva na kleśāḥ' by a skip between the two -kleśā(s) endings."
+    },
+    {
+      "page": 312,
+      "pradhan": "kleśā apīhi paryavasthānaṃ",
+      "proposed": "kleśo 'pi hi paryavasthānaṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.27a line 2 checked: ha / kleśāpi hi paryavasthānam / kāmarāgaparyavasthānapratyayaduḥkham iti sūtre vacanāt (= Pradhan fn 2 'Ms. kleśā pi hi').",
+        "tib": "nyon mongs pa yang kun nas dkris pa yin te: number not marked, singular construal natural.",
+        "xuanzang": "根本煩惱亦名為纏: number not marked.",
+        "paramartha": "煩惱亦名倒起: number not marked.",
+        "yasomitra": "y25929 (quoting this passage in advance with 'tathā hi vakṣyati'): kleśo 'pi hi haryavasthānaṃ [sic for paryavasthānaṃ].",
+        "pradhan_fn": "p. 312 fn 2: Ms. kleśā pi hi.",
+        "other": "Singular kleśaḥ agrees with the singular predicate paryavasthānam and with the sūtra example of a single kleśa (kāmarāga)."
+      },
+      "ms_ref": [{"side": "5.27a", "line": 2}],
+      "witnesses": {"MS": "kleśāpi hi", "Tib": "nyon mongs pa yang", "T1558": "根本煩惱亦名為纏", "T1559": "煩惱亦名倒起", "Yaś": "kleśo 'pi hi haryavasthānaṃ"},
+      "rationale": "Yaśomitra quotes this very sentence ('tathā hi vakṣyati') as kleśo 'pi hi paryavasthānam; the MS kleśāpi can be a slip for kleśo 'pi. The plural is not impossible, so the change is only possible; 'apīhi' in the base is in any case a word-division slip for api hi."
+    },
+    {
+      "page": 310,
+      "pradhan": "mūlaṃ gṛhītamiti",
+      "proposed": "ato mūlaṃ gṛhītamiti",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 5.26a lines 9-10 checked: ...mithyādṛṣṭir vicikitsāpravartitā / mū- | laṃ gṛhītam iti. No ato in the MS.",
+        "tib": "de'i phyir rtsa ba bsdus so (D4090, D4095); de'i phyir rtsa ba bsdus pa'i phyir yang (D4091): de'i phyir = ataḥ.",
+        "xuanzang": "說斷三種攝彼三根: no 'therefore'.",
+        "paramartha": "是故彼為能執根: 是故 = ataḥ.",
+        "yasomitra": "y26120: ato mūlagrahaṇān mūlasaṃbhūtagrahaṇasiddhir... (gloss, not a pratīka).",
+        "pradhan_fn": "p. 310 fn 7: Y. adds ato.",
+        "other": "Parallel clause s10775 teṣām ebhis tribhir mukhaṃ gṛhītam iti has no particle, which speaks against insertion."
+      },
+      "ms_ref": [{"side": "5.26a", "line": 9}, {"side": "5.26a", "line": 10}],
+      "witnesses": {"MS": "pravartitā / mūlaṃ gṛhītam iti", "Tib": "de'i phyir rtsa ba bsdus so", "T1559": "是故彼為能執根", "Yaś": "ato mūlagrahaṇān..."},
+      "rationale": "The sentence concludes from the three derivations, and the Tibetan and Paramārtha both render a 'therefore'; Yaśomitra's gloss starts with ato. But the MS lacks it and the parallel 'mukhaṃ gṛhītam iti' has no particle, so the conclusion may be implicit; recorded as possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 312, "base": "svāsāṃtanikālambanato", "probably": "svāsāṃtānikālambanato (MS 5.26b l.10 and Yaś y26147 have -sāṃtānika-)"},
+    {"page": 312, "base": "kleśā apīhi", "probably": "kleśā api hi"},
+    {"page": 311, "base": "[ ⟦s10800⟧ bandhanāni katamāni /]  and  [kasmādetadeva", "probably": "stray brackets (pencil marks?); the MS 5.26b ll.5,7 has both bandhanāni katamāni and kasmād etad eva trayaṃ bandhanam uktaṃ bhagavatā in the running text"},
+    {"page": 311, "base": "trayontarāyāḥ", "probably": "trayo'ntarāyāḥ"}
+  ],
+  "notes": "MS sides 5.25b-5.27a are well legible for this stretch. Verse 44 (agantukāmatā...): the MS (5.26a l.10) has no verse in the running text; it reads apare punar āhuḥ, āgantum akāmatā mārgavibhramo 'nyamārgasaṃśrayaṇān mārgasaṃśayaś ca, evaṃ mokṣagamane 'py eta eva trayo 'ntarāyāḥ, with the verse and 'trayo 'ntarāyā deśāntaragamane bhavanti' added in the margins (as in Pradhan fn 8). Tibetan and Paramārtha treat it as a verse, Xuanzang as prose; I made no proposal on its status. MS writes agantum akāmatā (two words) in s10785; equivalent. Verse 45b: the MS (5.26b l.3) seems to have a dittography in rūpyarūpijau (rūpyārūpyarūpijau or similar) and then 'tau' before auddhatya-, as Pradhan prints; 'tau' is outside the metre (dvau rāgau rūpyarūpijau is already 8 syllables) and may be a gloss, but I could not read the place securely, so no proposal. Pradhan's rūpyarūpijau = rūpi-arūpi-jau is fine (Tib gzugs dang gzugs med las skyes pa). The Tibetan aligns s10767 'gzhan dag na re' to the start of the second explanation of avarabhāgīya (Pradhan has ityapare only at the end, which is fine Sanskrit style)."
+}

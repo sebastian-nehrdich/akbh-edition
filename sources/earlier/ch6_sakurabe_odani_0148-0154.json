@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [148, 154], "pages_read": [148, 149, 150, 151, 152, 153, 154], "notes_seen": 7,
+ "items": [
+  {"jp_page": 153, "printed_page": "133", "note": "1",
+   "quote": "註(1) vardhane ca は平川索引、AKVy により vivardhane 'pi に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 345, "pradhan_line": 16, "cited_ref": "AKBh, 345, 12 (section b)",
+   "old": "nirodhālambanavardhane 4 cāntyam", "new": "nirodhālambanavivardhane'pyantyam", "already": false,
+   "evidence": ["Hirakawa index", "Yaśomitra"], "stance": "emends",
+   "comment": "Note marker (1) on JP p.130 (PDF 150) at 「増進するとき滅〔諦〕を所縁とする場合も」. Pradhan fn 4 already reports Y. °vivardhane'pi."},
+  {"jp_page": 153, "printed_page": "133", "note": "2",
+   "quote": "(2) vardhane は平川索引により vivardhane に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 345, "pradhan_line": 16, "cited_ref": "AKBh, 345, 12 (section b)",
+   "old": "trisatyālambanavardhane 5", "new": "trisatyālambanavivardhane", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Marker (2) on JP p.130 at 「増進するとき三諦を所縁とする場合は」. Pradhan fn 5: Y. vivardhane and adds tu."}
+ ]}

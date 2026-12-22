@@ -1,0 +1,11 @@
+{"tag": "ch6_sakurabe_odani", "pages": [421, 427], "pages_read": [421, 422, 423, 424, 425, 426, 427], "notes_seen": 4,
+ "items": [
+  {"jp_page": 422, "printed_page": "402", "note": "1",
+   "quote": "註(1) ṣadevārhanto は平川索引（III）により sarva evārthanto に訂正。",
+   "target": "AKBh", "kind": "replace",
+   "pradhan_page": 379, "pradhan_line": 16, "cited_ref": "AKBh, 379, 16 (section heading of (4) 無学位の九聖者)",
+   "old": "ta ete ṣaḍevārhanto", "new": "ta ete sarva evārhanto", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Note marker (1) is on 阿羅漢 in the translation on PDF p. 421 (すべての阿羅漢が). The book prints 'sarva evārthanto', evidently a misprint for 'sarva evārhanto' (translation: これらすべての阿羅漢). Audit: verified against the image; notes 14-16 at the top of p. 421 belong to the 称友疏 (AKVy) section of pp. 418-420 (note 14 niyatam (MS yatah) -> tatah per Tib des na is a correction of the Vyākhyā; the marker sits in the AKVy translation on p. 419, and the same note series cites AKBh separately, e.g. note 11 'AKBh, 362, 4 では janmāntara-'), so not recorded. Notes 15-16 are references only. Note markers (1)-(8) on pp. 423-427 have their notes after p. 427.",
+   "audit": "kept"}
+ ]}

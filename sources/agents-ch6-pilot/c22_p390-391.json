@@ -1,0 +1,96 @@
+{
+  "chunk": "c22_p390-391",
+  "proposals": [
+    {
+      "page": 390,
+      "pradhan": "nirvidyata eva duḥkhasamudayakṣāntijñānaiḥ kleśān prajahat nirvedavastvāla-mbanatvāt",
+      "proposed": "nirvidyata eva duḥkhasamudayakṣāntijñānaiḥ kleśān aprajahat nirvedavastvālambanatvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 6.45b line 8 (right half): after 'jñānaiḥ /' the MS clearly writes क्लेशानप्रजहत = kleśān aprajahat, then nirvedavastvālam(banatvāt). OCR also gives 'kleśāna prajahata'.",
+        "tib": "no segment aligned to this first koṭi; no help",
+        "xuanzang": "not aligned for this koṭi (s13152/s13153 give the 3rd and 4th koṭis: 有厭亦離，謂緣苦集能令惑斷 vs 有非厭離 ... 不令惑斷); by contrast the first koṭi must be 'not abandoning'",
+        "paramartha": "no help",
+        "yasomitra": "y31971-31974: 'nirvidyata eva duḥkhasamudayakṣāṃtibhir ... nirvedavastvālaṃbanatvāt ... na virajyate. kleśān aprajahad iti vacanena prahāṇakriyāyā asaṃbhavāt'; y31993: 'apadiṣṭaṃ prathamāyāṃ koṭyāṃ caturthyāṃ ca kleśān aprajahad iti'",
+        "pradhan_fn": "none",
+        "other": "Argument: the first koṭi is 'nirvidyate, na virajyate'. Since virāga is defined by the kārikā as 'sarvair jahāti yaiḥ', the first koṭi needs the knowledges of duḥkha/samudaya that do NOT abandon defilements; with 'prajahat' it would be identical to the third koṭi 'ubhayaṃ pūrvaiḥ kleśān prajahat'."
+      },
+      "rationale": "With 'prajahat' the first koṭi (nirvid without virāga) collapses into the third (ubhaya). The MS reads kleśān aprajahat, and Yaśomitra explicitly quotes 'kleśān aprajahad' for the first koṭi, explaining the absence of virāga by the absence of abandoning."
+    },
+    {
+      "page": 390,
+      "pradhan": "duḥkhe samudayakṣāntijñānaireva nirvidyate nānyaiḥ",
+      "proposed": "duḥkhasamudayakṣāntijñānaireva nirvidyate nānyaiḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 6.45b line 7 (left half): after 'jñānaiḥ /' the MS reads दुःखसमुदयक्षान्तिज्ञानैरेव (duḥkhasamudaya-, no e-mātrā on kha). OCR 'duḥkha samudaya...'.",
+        "tib": "s13141: sdug bsngal dang kun 'byung la bzod pa dang shes pa rnams kho nas yid 'byung bar 'gyur gyi gzhan dag gis ni ma yin no = 'only by the kṣāntis and jñānas regarding duḥkha and samudaya', i.e. a single compound duḥkhasamudaya-",
+        "xuanzang": "唯緣苦集所起忍智說名為厭，餘則不然 = duḥkha and samudaya together, one compound",
+        "paramartha": "由苦集忍及智心，但生厭惡，不由餘法 = same",
+        "yasomitra": "y31971 'duḥkhasamudayakṣāṃtibhir duḥkhasamudayajñānaiś ca'",
+        "pradhan_fn": "none",
+        "other": "The gloss explains kārikā 'duḥkhahetukṣāntijñānaiḥ' (hetu = samudaya); a locative 'duḥkhe' leaves samudaya alone and gives no sense."
+      },
+      "rationale": "The bhāṣya glosses the kārikā's duḥkhahetu- with duḥkhasamudaya-; 'duḥkhe samudaya-' would restrict nirvid to samudaya-knowledges regarding duḥkha, which is nonsense. MS, all three translations and Yaśomitra have the compound. (Possibly a slip of our transcription rather than Pradhan's print.)"
+    },
+    {
+      "page": 390,
+      "pradhan": "duḥkhasamudayanirodhamārgakṣāntijñānairvirajyate / yaiḥ kleśān prajahāti /",
+      "proposed": "duḥkhasamudayanirodhamārgakṣāntijñānairvirajyate yaiḥ kleśān prajahāti /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.45b lines 7-8: 'kṣāntijñānair virajyate' then (end of line 7) 'ye'/'yai' and line 8 'ḥ kleśān prajahāti /'; I cannot make out a clear daṇḍa between virajyate and yaiḥ (a small mark may be there; uncertain).",
+        "tib": "s13142 (D4095 version): sdug bsngal la sogs pa la bzod pa dang shes pa dag gis nyon mongs pa spong bar 'gyur ba thams cad kyis kyang 'dod chags dang bral bar 'gyur ro = 'by all the kṣāntis and jñānas ... by which one abandons defilements, one becomes free from passion': relative clause bound to 'all'",
+        "xuanzang": "四諦境中所起忍智，能斷惑者皆得離名 = 'those kṣāntijñānas of the four truths that cut defilements are all called virāga': relative restriction attached to the instrumentals",
+        "paramartha": "no help (only 離欲)",
+        "yasomitra": "y31965 explains the kārikā 'virajyate sarvair jahāti yair' as prahāṇakriyāhetukaṃ virāgam: the restriction 'yaiḥ jahāti' is part of the same statement",
+        "pradhan_fn": "none",
+        "other": "'yaiḥ kleśān prajahāti' is the bhāṣya's expansion of kārikā 'jahāti yaiḥ' and is a relative clause on 'sarvair api ...jñānaiḥ'; it cannot stand as a separate sentence."
+      },
+      "rationale": "Pradhan's daṇḍa cuts the relative clause 'yaiḥ kleśān prajahāti' off from its antecedent 'sarvair api ... kṣāntijñānaiḥ', leaving a dangling relative sentence. The point is that virāga occurs only by those knowledges (of all four truths) that actually abandon defilements, as Tibetan and Xuanzang construe."
+    },
+    {
+      "page": 391,
+      "pradhan": "eṣā ṣaḍvidhā laukikī prajñādṛṣṭiḥ anyā na dṛṣṭiḥ",
+      "proposed": "eṣā ṣaḍvidhā laukikī prajñā dṛṣṭiḥ / anyā na dṛṣṭiḥ",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "not available (chapter 7 opening folio not among the dossier sides; 6.46b line 5 OCR is unrelated noise)",
+        "tib": "no segment provided",
+        "xuanzang": "no segment provided",
+        "paramartha": "no segment provided",
+        "yasomitra": "y32081-32082: 'eṣā ṣaḍvidhā laukikī prajñā dṛṣṭiḥ. anyā na dṛṣṭiḥ.'",
+        "pradhan_fn": "none",
+        "other": "Sentence needs a predicate: 'this sixfold worldly prajñā is dṛṣṭi, the other (worldly prajñā) is not dṛṣṭi'; compound 'prajñādṛṣṭiḥ' leaves no predicate and the contrast with 'anyā na dṛṣṭiḥ' requires the division."
+      },
+      "rationale": "'prajñā' is the subject and 'dṛṣṭiḥ' the predicate, contrasted with 'anyā na dṛṣṭiḥ'; Yaśomitra's pratīka divides and punctuates so. May be only a lost space in our transcription."
+    },
+    {
+      "page": 391,
+      "pradhan": "ādyaṃ saṃvṛtijñāpakam",
+      "proposed": "ādyaṃ saṃvṛtisaṃjñakam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "not available in the dossier sides (chapter 7 folio)",
+        "tib": "no segment provided",
+        "xuanzang": "no segment provided",
+        "paramartha": "no segment provided",
+        "yasomitra": "y32101-32102 'sāṃvṛtam iti. saṃvṛtau bhavaṃ sāṃvṛtam' (bhāṣya gloss of the name; nothing supporting 'jñāpaka')",
+        "pradhan_fn": "fn 3: 'G. saṃjñakam' (G. reads saṃvṛtisaṃjñakam)",
+        "other": "The kārikā (VII.2) names the first, sāsrava, knowledge: it is 'called saṃvṛti(-jñāna)'. 'jñāpaka' ('indicating, making known') gives no sense here; '-saṃjñaka' is the usual idiom for a name and is metrically equivalent (8 syllables)."
+      },
+      "rationale": "The kārikā assigns the name saṃvṛtijñāna to sāsrava knowledge; '-jñāpaka' ('that which makes known') is not a naming term and looks like a misreading of '-saṃjñaka', which Pradhan himself reports from G. Uncertain because the MS and translations for this line are not in the dossier."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 391, "base": "yathā ca kṣāntayo dṛṣṭinaṃ jñānam", "probably": "yathā ca kṣāntayo dṛṣṭir na jñānam (repha on न misread as anusvāra)"},
+    {"page": 391, "base": "nāmalā kṣāntayo jñānaṃ", "probably": "nāmalāḥ kṣāntayo jñānaṃ (Yaś. y32033)"},
+    {"page": 390, "base": "nirvedavastvāla-mbanatvāt", "probably": "nirvedavastvālambanatvāt (line-break hyphen)"}
+  ],
+  "notes": "Side 6.45b and 6.46b are legible; I checked 6.45b l7-8 and 6.46b l3 on the images. The 6.45a OCR is a loop and unusable. The chapter 7 opening (p. 391) is not covered by the dossier's MS sides (6.46b line 5 OCR is unrelated) and no translations are aligned for p. 391, so the p. 391 proposals rest on Yaśomitra, Pradhan's footnotes and sense only. Footnote 1 on p. 390 (Y. omits saṃgṛhītaiḥ): MS (6.46b l3) and Tibetan (bsdus pa) have it, so Pradhan's text stands. The colophon 'śrī lāmāvākasya yadatra puṇyam' is scribal and left alone."
+}

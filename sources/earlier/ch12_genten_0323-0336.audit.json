@@ -1,0 +1,237 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  323,
+  336
+ ],
+ "pages_read": [
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 323,
+   "printed_page": "321",
+   "note": "text",
+   "quote": "(答え――)〔それは菩薩の予め抱いた〕意図を越えるということになろう。けれども〔事実は〕菩薩が〔予め抱いた自らの〕意図を越えることは無いのである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "syādvyutthānāśayāśca bodhisattvāḥ",
+   "new": "syād avyutthānāśayāś ca bodhisattvāḥ",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Translation-only: 菩薩が意図を越えることは無い = avyutthānāśayāḥ. Pradhan prints स्याद्व्युत्थानाशयाश्च (= syād vyutthāna-), which contradicts the argument; his fn. 2 cites MS vyutthānāśraya 'but later on āśayasyāvyutthānāt'. Next sentence satyam avyutthānāśayā confirms.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 326,
+   "printed_page": "322",
+   "note": "text",
+   "quote": "無漏の聖道を越えることがないというのではないから〔菩薩に有漏心が起こることもあろうではないか〕。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "natu āsravamārgāvyutthānāt",
+   "new": "na tv anāsravamārgāvyutthānāt",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "emends",
+   "comment": "Reading adopted in the translation only (無漏の聖道 = anāsravamārga); Pradhan prints natu āsrava-, MS āśrava- (his fn. 3).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 326,
+   "printed_page": "322",
+   "note": "text",
+   "quote": "しかし両方とも欲・色〔界〕に依る。（二・四四c）",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 16,
+   "cited_ref": "二・四四c",
+   "old": "kāmarūpāśraye bhūte",
+   "new": "kāmarūpāśraye tūbhe",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.44c; the translation しかし両方とも presupposes tūbhe (Pradhan fn. 6: Y. one reading tv ubhe, G. tūbhe) against Pradhan's bhūte. No note.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 326,
+   "printed_page": "322",
+   "note": "text",
+   "quote": "滅尽定は、初めには、〔欲界の〕人中において生起し、後に、〔その人が〕先ず〔一度その定より〕退失して、",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "manuṣyeṣūtpādyate 'paścādrūpadhātau",
+   "new": "manuṣyeṣūtpādyate paścād rūpadhātau",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints an avagraha ('पश्चाद्), which would give a-paścāt; the translation 後に reads paścād. Translation-only, no note.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 329,
+   "printed_page": "327",
+   "note": "4",
+   "quote": "原文の pratipatty-eva は種々の v. l. がある (Yaś p. 164, fn. 4 をも参照)。旧訳に「先」とし、チベット訳に daṅ po ñid du としているのは、pratipady-eva と読んだのであり、今はそれに従う。新訳の「勤修」は、荻原博士の推測によれば、pratipattyaiva と読んだのである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 72,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "pratipattye vājñāmārāgayati",
+   "new": "pratipady evājñām ārāgayati",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Udāyisūtra quotation. Book follows Paramārtha 先 and Tib daṅ po ñid du = pratipady eva (Pradhan fn. 3: Y. one reading pratipadyevā). Xuanzang 勤修 = pratipattyaiva per Wogihara.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 330,
+   "printed_page": "326",
+   "note": "text",
+   "quote": "これが定（等至）であると仮に立てられるのは、ただ心が起こらないことを〔そう立てるに〕過ぎない。〔そのように心が起こらないという状態は、入定の時より〕先には無かったし、また、後に、出〔定〕した者にも〔それは〕無いからして、",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 73,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "prajñapyate / taccāpravṛttimātraṃ na pūrvamāsīn",
+   "new": "prajñapyate taccāpravṛttimātraṃ / na pūrvamāsīn",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation-only: the relative clause yāsau samāpattir iti prajñapyate is construed with tac cāpravṛttimātram as its correlative (Pradhan puts a daṇḍa between them); the following na pūrvam āsīt clause gets a supplied subject. Sentence boundary moved; low confidence.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 332,
+   "printed_page": "328",
+   "note": "text",
+   "quote": "そうであるとすると、では〔三者は〕交互に依存して起こっているのであるから、それらの中のどれが先ず消滅するであろうか。〔そして〕それによって〔続いて〕他の二つが消滅するであろうか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 73,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "yadvaśādibhavau vivarttiṣyete",
+   "new": "yadvaśād itarau nivartiṣyete",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "emends",
+   "comment": "Implied by the translation 他の二つが消滅する (itarau nivartiṣyete); Pradhan's bracketed passage reads ibhavau vivarttiṣyete. No note.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 334,
+   "printed_page": "330",
+   "note": "text",
+   "quote": "彼の〔説く如くであ〕れば、そ〔の行〕は〔常にただ〕一つであるから、また〔他に何かそれを〕障げるものも無いから、",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "pratipannābhāvācca",
+   "new": "pratibandhābhāvāc ca",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Translation 障げるものも無い = pratibandhābhāvāt, the reading Pradhan's footnote gives from Y. (printed as fn. 1 at the foot of p. 74 against mark 3 in the text). No note in the book.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 333,
+   "printed_page": "331",
+   "note": "text",
+   "quote": "欲〔界〕繋の有情であって無想定にも滅尽定にも入っていない者らの〔寿〕は相続に伴って起こる、と説くべきである。〔欲界繋の有情であってその二定のどれかに〕入っている者らと色・無色〔界〕繋の有情との〔寿〕は一たび生起したものが住する",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "nirodhasamāpatti ca samāpannānāṃ santaty",
+   "new": "nirodhasamāpattiṃ cāsamāpannānāṃ santaty",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Jñānaprasthāna quotation. Translation 入っていない者ら = asamāpannānām (Pradhan samāpannānāṃ, contradicting the second clause samāpannānāṃ rūpārūpyāvacarāṇāṃ). Pradhan prints nirodhasamāpattiṃ (our transcription drops the anusvāra). Translation-only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 335,
+   "printed_page": "333",
+   "note": "text",
+   "quote": "終り〔の非想非非想処の名〕を挙げることによってその始め〔すなわち四静慮と三無色と〕をも表わしたのである。〔経の〕ある箇処では始めによって終りが意味せられる。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 75,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "tadādisaṃpratyayaḥ / kvacidādisaṃpratyayaḥ kvacidādinā",
+   "new": "tadādisaṃpratyayaḥ / kvacidādinā",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation renders no equivalent of kvacid ādisaṃpratyayaḥ (apparent dittography of tadādisaṃpratyayaḥ / kvacid ādinā). Translation-only, no note; low confidence.",
+   "audit": "added"
+  }
+ ]
+}

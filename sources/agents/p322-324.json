@@ -1,0 +1,68 @@
+{
+  "chunk": "p322-324",
+  "proposals": [
+    {
+      "page": 322,
+      "pradhan": "tatra jñānaparijñā sāsravaṃ jñānam",
+      "proposed": "tatra jñānaparijñā 'nāsravaṃ jñānam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 5.32a line 10 (row 7): the MS clearly reads jñānaparijñānāsravaṃ jñānaṃ, i.e. jñānaparijñā 'nāsravaṃ with the initial a elided in sandhi. The OCR's 'sā sra vaṃ' is a misreading of nā.",
+        "tib": "D4090 de la ye shes kyi yongs su shes pa ni zag pa med pa'i shes pa'o; D4091 zag pa med pa'i ye shes so: anāsrava",
+        "xuanzang": "智遍知者，謂無漏智: anāsrava",
+        "paramartha": "智永斷謂無流智: anāsrava",
+        "yasomitra": "No pratīka here. At y26715 (Tibetan portion) Yaś. cites 'śes pa dang yongs su śes pa ni zag pa med pa'i ye śes yin no', which identifies parijñā with anāsrava jñāna.",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 智遍知者，體即是慧，唯是無漏. Doctrinally, jñānaparijñā is the pure (anāsrava) knowledge whose fruit is prahāṇa. A sāsrava jñāna cannot be the cause whose name is transferred to the fruit (phale hetūpacārāt)."
+      },
+      "ms_ref": [{"side": "5.32a", "line": 10}],
+      "witnesses": {"MS": "jñānaparijñānāsravaṃ jñānaṃ", "Tib": "zag pa med pa'i shes pa", "T1558": "無漏智", "T1559": "無流智", "Yaś": "(Tib.) zag pa med pa'i ye śes"},
+      "rationale": "Pradhan's sāsravaṃ reverses the doctrine: knowledge-parijñā is pure (anāsrava) knowledge. The MS has 'nāsravaṃ in sandhi after parijñā, and all three translations and Saṅghabhadra say 'pure'. Pradhan, or his copy, probably misread nā as sā."
+    },
+    {
+      "page": 323,
+      "pradhan": "darśanamārgaphalamicchanti",
+      "proposed": "darśanamārgaphalamicchati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 5.33a line 5 (row 4 L): darśanamārgaphalamicchati / anāsrava..., with no nasal before cch and no -nti.",
+        "tib": "de ni ... mthong ba'i lam gyi 'bras bur 'dod do: singular subject de (Ghoṣaka)",
+        "xuanzang": "Recast as 許別道引無漏得故; no help on the number of the verb.",
+        "paramartha": "此師意明: 'this master', singular",
+        "yasomitra": "Tibetan portion y26745: btsun pa dbyaṅs sgrogs de ni ... ḥdod do (singular)",
+        "pradhan_fn": "none",
+        "other": "The subject is 'sa hi' (Bhadanta Ghoṣaka), singular, so the plural icchanti does not agree with it."
+      },
+      "ms_ref": [{"side": "5.33a", "line": 5}],
+      "witnesses": {"MS": "°phalamicchati", "Tib": "de ni ... 'dod do", "T1559": "此師意明"},
+      "rationale": "The sentence's subject is sa (Bhadanta Ghoṣaka), and the MS reads icchati in agreement. Pradhan's icchanti is either a misprint or an unwarranted change that breaks the agreement."
+    },
+    {
+      "page": 323,
+      "pradhan": "dhyānānāṃ pañca vāthavā aṣṭau ,",
+      "proposed": "dhyānānāṃ pañca vāṣṭa vā",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image checked, 5.33a line 2 (row 2): ...sarvā dhyānānāṃ pañca vā athavā / aṣṭau vaibhāṣikamatena..., with a daṇḍa after athavā, so the MS treats aṣṭau as the start of the bhāṣya (Pradhan fn: Ms. vā athavā).",
+        "tib": "bsam gtan rnams kyi lnga'am brgyad: a metrical pāda 'five or eight' that includes the eight",
+        "xuanzang": "根本靜慮果五或八",
+        "paramartha": "本定五或八 (in the verse)",
+        "yasomitra": "No Sanskrit pratīka; Yaś. is extant only in Tibetan here (Pradhan fn 1 on p. 323).",
+        "pradhan_fn": "p.323 fn 2: Ms. vā athavā",
+        "other": "Pradhan's pāda 'dhyānānāṃ pañca vāthavā aṣṭau' has 9 syllables, so it is hypermetric. If aṣṭau is cut off, as in the MS, the verse never states the eight that the bhāṣya then explains (bhadantaghoṣakasya matenāṣṭau) and the translations put in the verse. The pattern 'X Y-ṣṭa vā' (cf. kārikā 2.15 'kāme daśa navāṣṭa vā', Yaś. y5705) restores a regular 8-syllable pāda that says 'five or eight'. The MS's vā athavā looks like a gloss or corruption of vāṣṭa vā."
+      },
+      "ms_ref": [{"side": "5.33a", "line": 2}],
+      "witnesses": {"MS": "pañca vā athavā / aṣṭau", "Tib": "lnga'am brgyad", "T1558": "五或八", "T1559": "五或八"},
+      "rationale": "Pradhan's kārikā text is hypermetric (9 syllables), and the MS's division leaves the 'eight' out of the verse, although all translations have it there. A pāda 'dhyānānāṃ pañca vāṣṭa vā' is metrical and matches the translations. The exact wording is conjectural."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 324, "base": "maulā rūpyatrayasya ca", "probably": "maulārūpyatrayasya ca"},
+    {"page": 323, "base": "sarvasaṃyojanaparyādāna parijñā", "probably": "sarvasaṃyojanaparyādānaparijñā"},
+    {"page": 322, "base": "duḥkhasamudayada-rśanaheyasya", "probably": "duḥkhasamudayadarśanaheyasya"}
+  ],
+  "notes": "Sides 5.32b and 5.33b are on the damaged negative and largely illegible, so the MS could not be checked for pp. 322 end–323 (traidhātukānāṃ ... jñānasya śeṣitāḥ) or for p. 324 from kasmānnaikaikaṃ on. Pradhan's p. 324 notes (Ms. heyā°, Y. vā for 'pañca ca' in kārikā 67, Ms. parijñā, Ms. drops na) record only MS or Yaś. variants that are not better than the printed text. Y. 'paṃca veti' against Tib. 'drug dang lnga' (= ca) is left as printed. On 5.32a line 7, the OCR 'pu na' between kāleṣu and kleśasya was checked on the image and cannot be confirmed, so no 'punaḥ' is proposed. Yaśomitra on pp. 322–323 is preserved only in Tibetan (y26688–y26780)."
+}

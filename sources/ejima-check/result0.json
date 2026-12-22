@@ -1,0 +1,372 @@
+[
+ {
+  "n": 0,
+  "id": "h001-0001",
+  "verdict": "not_ejima",
+  "ejima_text": "ABHIDHARMAKOŚABHĀṢYAM / prathamaṃ kośasthānam",
+  "pdf_page": 25,
+  "printed_page": "1",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "Title/heading only. Ejima prints 'ABHIDHARMAKOŚABHĀṢYAM' and 'prathamaṃ kośasthānam'; he has no 'ācāryavasubandhuviracitam'."
+ },
+ {
+  "n": 1,
+  "id": "p001-003-03",
+  "verdict": "fix_ref",
+  "ejima_text": "sa vāśrayo 'syety abhidharmakośam//2//",
+  "pdf_page": 26,
+  "printed_page": "2",
+  "notes": [
+   {
+    "n": "12",
+    "text": "(12)Ms:cā-, G:vā-."
+   }
+  ],
+  "ref": "p. 2, n. 12",
+  "ms": "differs",
+  "comment": "Quote is right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 2,
+  "id": "h004-0007",
+  "verdict": "fix_ref",
+  "ejima_text": "na hi te samarthā atītaṃ",
+  "pdf_page": 29,
+  "printed_page": "5",
+  "notes": [
+   {
+    "n": "8",
+    "text": "(8)Ms: satyā. YM(17.32):samarthā(ḥ). Another possible reading is “śakyā(ḥ)”."
+   }
+  ],
+  "ref": "p. 5, n. 8",
+  "ms": "differs",
+  "comment": "Quote is right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 3,
+  "id": "p004-006-02",
+  "verdict": "fix_ref",
+  "ejima_text": "yāni rūpāntarāṇi śabdagandharasaspraṣṭavyāni cātyayante",
+  "pdf_page": 29,
+  "printed_page": "5",
+  "notes": [
+   {
+    "n": "5",
+    "text": "(5)Ms:rūpāṇi. T:gzugs gshan pa rnams; Z(162b27):余色; X(1c28):余色. YM(17.27):rūpāntarāṇi; SM(38b5):gzugs las(sic) gshan rnams. PV(24b7) as well seems to read “rūpāntarāṇi”."
+   }
+  ],
+  "ref": "p. 5, n. 5",
+  "ms": "differs",
+  "comment": "Quote is right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 4,
+  "id": "h004-0009",
+  "verdict": "fix_ref",
+  "ejima_text": "na hi te samarthā atītaṃ",
+  "pdf_page": 29,
+  "printed_page": "5",
+  "notes": [
+   {
+    "n": "8",
+    "text": "(8)Ms: satyā. YM(17.32):samarthā(ḥ). Another possible reading is “śakyā(ḥ)”."
+   }
+  ],
+  "ref": "p. 5, n. 8",
+  "ms": "differs",
+  "comment": "Same place and note as h004-0007 (duplicate entry); the reading has a footnote, so the ref is not just 'text'."
+ },
+ {
+  "n": 5,
+  "id": "h004-0011",
+  "verdict": "fix_ref",
+  "ejima_text": "santi yeṣām ubhayam",
+  "pdf_page": 29,
+  "printed_page": "5",
+  "notes": [
+   {
+    "n": "11",
+    "text": "(11) Ms:santi te. “te” omitted in T and YM(19.8)."
+   }
+  ],
+  "ref": "p. 5, n. 11",
+  "ms": "differs",
+  "comment": "Ejima omits 'te' with T and YM against the Ms; footnote exists, ref was e-text only."
+ },
+ {
+  "n": 6,
+  "id": "h004-0012",
+  "verdict": "not_ejima",
+  "ejima_text": "yat tūktaṃ “saṃskṛtā mārgavarjitāḥ/ sāsravāḥ” iti [4a]katame te saṃskṛtāḥ/",
+  "pdf_page": 29,
+  "printed_page": "5",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "At Pradhan's 'katame te saṃskṛtāḥ' Ejima reads the same (p. 5, l. 22-23). The quoted 'sametya saṃbhūya pratyayaiḥ kṛtā iti saṃskṛtāḥ' (p. 6, l. 4) is also identical in Pradhan; misaligned e-text diff."
+ },
+ {
+  "n": 7,
+  "id": "h005-0013",
+  "verdict": "fix_ref",
+  "ejima_text": "avirodho dugdhavat//",
+  "pdf_page": 30,
+  "printed_page": "6",
+  "notes": [
+   {
+    "n": "4",
+    "text": "(4)Ms:dugdhendhanavat·. TP(30b4):ḥo ma bshin no(=dugdhavat); TD(29a3):ḥo ma daṅ śiṅ(sic, not “śiṅ bu”) bshin no; Z(162c11):譬如独陀(=dugdhavat); X(2a12-13):如乳如薪(=dugdheddhavat, dugdhadagdhavat. Or, dugdhendhanavat?). YM(20.17):dugdhavat; SM(41b1-2) and PV(26b3):ḥo ma bshin no(=dugdhavat)."
+   }
+  ],
+  "ref": "p. 6, n. 4",
+  "ms": "differs",
+  "comment": "Quote is right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 8,
+  "id": "h005-0014",
+  "verdict": "fix_ref",
+  "ejima_text": "“kathāvastūny aṣṭādaśabhir dhātubhiḥ saṃgṛhītāni” iti/",
+  "pdf_page": 30,
+  "printed_page": "6",
+  "notes": [
+   {
+    "n": "8",
+    "text": "(8)Ms:... prakaraṇagrantho virudhyeta/ kathā-...saṃgṛhītāni/. T:rab tu byed pa(prakaraṇa) las/ gtan gyi ... bsdus so shes byuṅ baḥi gshuṅ(grantha) daṅ ḥgal bar ḥgyur ro/. An abridged citation from the PK. PK2『品類』9(Taisho 26,728a24):三世三言依事,十八界・十二処・五蘊摂.; PK1『衆事』7(Taisho 26,659a6). Cf. MV『婆沙』15(Taisho 27,74a20-22):問:言依以何為自性. 答:『品類足論』説,“言依十八界・十二処・五蘊所摂”."
+   }
+  ],
+  "ref": "p. 6, n. 8",
+  "ms": "differs",
+  "comment": "Ejima adds 'iti' after the quotation; n. 8 shows the Ms ends at 'saṃgṛhītāni/' (no iti), though the note does not comment on the addition explicitly."
+ },
+ {
+  "n": 9,
+  "id": "h005-0015",
+  "verdict": "not_ejima",
+  "ejima_text": "hetuvacanaḥ kila vastuśabda iti vaibhāṣikā iti// ete saṃskṛtadharmaparyāyāḥ//",
+  "pdf_page": 30,
+  "printed_page": "6",
+  "notes": [
+   {
+    "n": "11",
+    "text": "(11)Ms:vibhāṣikāḥ/ ity=ete."
+   },
+   {
+    "n": "12",
+    "text": "(12)Cf. MV『婆沙』196(do.,980b24-c1)."
+   }
+  ],
+  "ref": "p. 6, n. 11",
+  "ms": "differs",
+  "comment": "Same letters as Pradhan ('vaibhāṣikāḥ / ity ete'): Ejima only moves the punctuation so that iti closes the Vaibhāṣika statement. Punctuation-only change; if you keep punctuation credits, cite p. 6, n. 11. Ms reads 'vibhāṣikāḥ', so vai- is also against the Ms."
+ },
+ {
+  "n": 10,
+  "id": "h005-0016",
+  "verdict": "not_ejima",
+  "ejima_text": "vaibhāṣikā iti// ete saṃskṛtadharmaparyāyāḥ//",
+  "pdf_page": 30,
+  "printed_page": "6",
+  "notes": [
+   {
+    "n": "11",
+    "text": "(11)Ms:vibhāṣikāḥ/ ity=ete."
+   }
+  ],
+  "ref": "p. 6, n. 11",
+  "ms": "agrees",
+  "comment": "Ejima does not delete iti; he attaches it to the preceding 'vaibhāṣikā' (see h005-0015). Wording identical to Pradhan; punctuation only. Ms has the same words ('ity=ete')."
+ },
+ {
+  "n": 11,
+  "id": "p004-006-05",
+  "verdict": "fix_ref",
+  "ejima_text": "lujyata iti lokaḥ/",
+  "pdf_page": 31,
+  "printed_page": "7",
+  "notes": [
+   {
+    "n": "4",
+    "text": "(4)Ms:lakṣyata iti."
+   }
+  ],
+  "ref": "p. 7, n. 4",
+  "ms": "differs",
+  "comment": "Footnote exists, ref was e-text only. Short u ('lujyata') confirmed at 400 dpi."
+ },
+ {
+  "n": 12,
+  "id": "p004-006-05",
+  "verdict": "fix_reading",
+  "ejima_text": "lujyata iti lokaḥ/",
+  "pdf_page": 31,
+  "printed_page": "7",
+  "notes": [
+   {
+    "n": "4",
+    "text": "(4)Ms:lakṣyata iti."
+   }
+  ],
+  "ref": "p. 7, n. 4",
+  "ms": "differs",
+  "comment": "Ejima prints 'lujyata' with short u, not 'lūjyata'. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 13,
+  "id": "h005-0022",
+  "verdict": "not_ejima",
+  "ejima_text": "bhavatīti bhava iti/ ete sāsravāṇāṃ dharmāṇām anvarthaparyāyāḥ//",
+  "pdf_page": 31,
+  "printed_page": "7",
+  "notes": [
+   {
+    "n": "5",
+    "text": "(5)Ms:bhavaḥ/ ity=."
+   }
+  ],
+  "ref": "p. 7, n. 5",
+  "ms": "agrees",
+  "comment": "Same letters as Pradhan ('bhavaḥ / ity ete'); Ejima only moves the punctuation so iti closes the definition. Punctuation-only; if kept as a punctuation credit cite p. 7, n. 5 (quote right)."
+ },
+ {
+  "n": 14,
+  "id": "h006-0023",
+  "verdict": "fix_ref",
+  "ejima_text": "atha vā yāny etāni cakṣurādīny uktāni",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [
+   {
+    "n": "1",
+    "text": "(1)“atha vā” left out in Ms, supplemented acc. to YM(24.26), T(yaṅ na), Z(163a11:復次), X(2b16:或復)."
+   }
+  ],
+  "ref": "p. 8, n. 1",
+  "ms": "differs",
+  "comment": "Footnote exists, ref was e-text only."
+ },
+ {
+  "n": 15,
+  "id": "p004-006-07",
+  "verdict": "fix_ref",
+  "ejima_text": "evaṃ ca kṛtvā prakaraṇagrantho 'py anuvṛtto bhavati/",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [
+   {
+    "n": "2",
+    "text": "(2)Ms:sic, PR:evaṃ."
+   }
+  ],
+  "ref": "p. 8, n. 2",
+  "ms": "agrees",
+  "comment": "Ejima follows the Ms ('sic') against Pradhan. Quote right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 16,
+  "id": "h006-0027",
+  "verdict": "not_ejima",
+  "ejima_text": "saṃsthānam aṣṭavidhaṃ dīrghādi visātāntam/",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "Ejima prints dental 'visātāntam' like Pradhan (checked at 400 dpi); the quoted 'viśātāntam' is wrong. Note 7 there concerns aṣṭavidhaṃ only."
+ },
+ {
+  "n": 17,
+  "id": "h006-0029",
+  "verdict": "not_ejima",
+  "ejima_text": "sātaṃ visātam",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "Ejima prints dental 'visātam' like Pradhan (checked at 400 dpi)."
+ },
+ {
+  "n": 18,
+  "id": "h006-0030",
+  "verdict": "not_ejima",
+  "ejima_text": "mahikā cchāyātapa āloko 'ndhakāram iti/",
+  "pdf_page": 32,
+  "printed_page": "8",
+  "notes": [],
+  "ref": "",
+  "ms": "unknown",
+  "comment": "Ejima only applies sandhi to Pradhan's 'cchāyā ātapaḥ ālokaḥ'; same words, and he keeps 'cch'."
+ },
+ {
+  "n": 19,
+  "id": "p007-009-01",
+  "verdict": "fix_ref",
+  "ejima_text": "jighatsā bhojanābhilāṣakṛt/ pipāsā pānābhilāṣakṛt/ kāraṇe kāryopacārāt/",
+  "pdf_page": 34,
+  "printed_page": "10",
+  "notes": [
+   {
+    "n": "5",
+    "text": "(5)This definition of “pipāsā” is left out in Ms, and now supplemented acc. to T, C and the commentaries. T:/skom pa ni skom pa ḥdod par byed paḥo/; Z(163b16):(食愛為飢,)飲愛為渴; X(2c26) and SB(334c28):(食欲名飢,)飲欲名渴. See the next note."
+   }
+  ],
+  "ref": "p. 10, n. 5",
+  "ms": "differs",
+  "comment": "Footnote exists, ref was e-text only."
+ },
+ {
+  "n": 20,
+  "id": "h007-0033",
+  "verdict": "fix_ref",
+  "ejima_text": "caturbhir mahābhūtair ekena ca ślakṣṇatvādineti//",
+  "pdf_page": 34,
+  "printed_page": "10",
+  "notes": [
+   {
+    "n": "15",
+    "text": "(15)Ms:...ślakṣṇatvādinā, “iti” added. Cf. MV『婆沙』127(do.,665a28-29):有余師言,“極多縁五,謂四大種滑等随一”.;13(do.,65a7-10)."
+   }
+  ],
+  "ref": "p. 10, n. 15",
+  "ms": "differs",
+  "comment": "Quote right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 21,
+  "id": "h007-0034",
+  "verdict": "fix_ref",
+  "ejima_text": "na dravyasvalakṣaṇaṃ pratīty adoṣaḥ/",
+  "pdf_page": 35,
+  "printed_page": "11",
+  "notes": [
+   {
+    "n": "3",
+    "text": "(3)Ms:na dravyasvalakṣaṇam=ity=. Cf.YM(28.13); Z(163c2):(...対入別相...)非対物別相."
+   }
+  ],
+  "ref": "p. 11, n. 3",
+  "ms": "differs",
+  "comment": "Quote right. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ },
+ {
+  "n": 22,
+  "id": "p007-009-03",
+  "verdict": "fix_ref",
+  "ejima_text": "apiśabdenāvikṣiptasacittakasyāpīti vijñāyate/",
+  "pdf_page": 35,
+  "printed_page": "11",
+  "notes": [
+   {
+    "n": "6",
+    "text": "(6)Ms:apiśabdenāvikṣipta-〈syā〉sucittasyāpi .... T:yaṅ shes bya baḥi sgras ni ma g'yeṅs pa sems daṅ sems daṅ bcas paḥi yaṅ yin no shes bya bar mṅon no/. Z(163c8-9):顕非乱心及有心(sacittaka)故言“耶(api)”; X(3a19):“等(api)”言顕示不乱有心(sacittaka). YM(29.14-15):...-sacittakasyāpīti vijñāyate."
+   }
+  ],
+  "ref": "p. 11, n. 6",
+  "ms": "differs",
+  "comment": "Our quote has 'śes' twice in the Tibetan; the print reads 'shes'. Printed page = PDF page minus 24; the cited page number is the PDF page, not Ejima's printed page."
+ }
+]

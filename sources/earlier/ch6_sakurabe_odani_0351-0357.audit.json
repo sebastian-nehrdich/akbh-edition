@@ -1,0 +1,11 @@
+{"tag": "ch6_sakurabe_odani", "pages": [351, 357], "pages_read": [350, 351, 352, 353, 354, 355, 356, 357], "notes_seen": 9,
+ "items": [
+  {"jp_page": 356, "printed_page": "336", "note": "1",
+   "quote": "註(1) bāhmaṇya は brāhmaṇya に訂正。",
+   "target": "AKBh", "kind": "replace",
+   "pradhan_page": 370, "pradhan_line": 22, "cited_ref": "世親釈 (AKBh, 370, 20); marker (1) after 婆羅門性 (brāhmaṇya) in the bhāṣya gloss of 54ab",
+   "old": "kleśānāṃ vāhanādbrāhmaṇyaṃ", "new": "kleśānāṃ vāhanādbrāhmaṇyaṃ", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note text is on PDF p.356 (printed 336; first auditor gave p.355/336, but PDF 355 is printed 335 and has no notes). Marker (1) is on PDF p.350 directly after '諸煩悩を駆逐する (vāhana) から婆羅門性 (brāhmaṇya)' = kleśānāṃ vāhanād brāhmaṇyaṃ (370.22), so Pradhan's print evidently reads bāhmaṇyaṃ there; our transcription already has brāhmaṇyaṃ. Notes (4)-(8) on the same page (brāhmety->brahmety, Tib 所縁, prāti->prāpti, nipatati supplied from Tib, utpatati missing in Pek) all have their markers in the 称友疏 section (AKVy 578,23, PDF pp. 351-353) and concern the Vyākhyā, not recorded. Notes (2),(3),(9) are sūtra/literature references. Audit: jp_page corrected 355->356, location confirmed.",
+   "audit": "corrected"}
+ ]}

@@ -1,0 +1,70 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  407,
+  420
+ ],
+ "pages_read": [
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420
+ ],
+ "notes_seen": 9,
+ "items": [
+  {
+   "jp_page": 407,
+   "printed_page": "405",
+   "note": "1",
+   "quote": "（1） 原文はここに puruṣakāraphalāt という句を有するが、他の諸本にすべて欠き、不要と見られるので省いた。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 102,
+   "pradhan_line": 25,
+   "cited_ref": "",
+   "old": "bhūtānuvidhāyitvāt puruṣakāraphalādācāryādiniḥśrayavat",
+   "new": "bhūtānuvidhāyitvād ācāryādiniḥśrayavat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "other: all other versions lack it"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) is on PDF p. 408 (printed 404, niśrayahetu 依因); the note is printed at the top of PDF p. 407 (printed 405). The book omits puruṣakāraphalāt as absent from all other versions and unnecessary. Audit: verified on image; 'other versions' = Tib, Xuanzang, Paramārtha (not named individually in the note).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 420,
+   "printed_page": "416",
+   "note": "1",
+   "quote": "（1） 新訳のみが「無覆」とする。ここは明らかに「無覆無記」の意であるから、「無覆」とした方がよいかもしれない。avyākṛta を anivṛta と改めても、ここの韻律には差支えないように思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 6,
+   "cited_ref": "二・七二abc",
+   "old": "caturdhā'vyākṛtaṃ kāme",
+   "new": "caturdhānivṛtaṃ kāme",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "metre"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 2.72b. Only Xuanzang has 無覆 (anivṛta); the book tentatively suggests reading anivṛta for avyākṛta, noting the metre allows it. Marker (1) is on PDF p. 414 (printed 410). Audit: verified on image (p. 420 lower half).",
+   "audit": "kept"
+  }
+ ]
+}

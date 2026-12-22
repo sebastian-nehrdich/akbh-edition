@@ -1,0 +1,15 @@
+{"tag": "ch3_sekenhon", "pages": [281, 294], "pages_read": [281,282,283,284,285,286,287,288,289,290,291,292,293,294,295], "notes_seen": 21,
+ "items": [
+  {"jp_page": 282, "printed_page": "274", "note": "text",
+   "quote": "然し諸の大不善地〔法 akuśala-mahā-bhūmikāḥ〕は誦に隨應して（prasaṅgena）引かれたるものにして、先には誦せられざりき。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 146, "pradhan_line": 10, "cited_ref": "",
+   "old": "pāṭhaprasaṅge nāsaṅjitāḥ", "new": "pāṭhaprasaṅgenāsaṅjitāḥ", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "The translation quotes (prasaṅgena) and renders 'drawn in (āsaṅjitāḥ) through the recitation', i.e. pāṭhaprasaṅgena āsaṅjitāḥ, not Pradhan's word division pāṭhaprasaṅge na āsaṅjitāḥ. Their Yaśomitra translation (p. 282 of the book) glosses it as 'added later' (後から增補せられた). No separate note; adopted in the translation."},
+  {"jp_page": 283, "printed_page": "275", "note": "text",
+   "quote": "それはまた如何ぞ識にてあるも而も三の和合には非ざることあらん。或は和合にして觸に非ざるあらん。",
+   "target": "uncertain", "kind": "insert", "pradhan_page": 146, "pradhan_line": 20, "cited_ref": "",
+   "old": "saṃnipāto na ca sparśa iti", "new": "saṃnipāto vā na ca sparśa iti", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "The translation splits the sentence into two alternatives ('or a union that is not contact'), which suggests a reading like 'saṃnipāto vā na ca sparśaḥ'. Their Yaśomitra translation (book p. 283) quotes the lemma the same way: 「或は和合にして觸に非ざるあり」. No note, and no Sanskrit form is printed, so the exact reading is inferred. It may only be an interpretation of Pradhan's text."}
+ ]}

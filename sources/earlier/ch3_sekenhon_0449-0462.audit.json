@@ -1,0 +1,288 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  449,
+  462
+ ],
+ "pages_read": [
+  449,
+  450,
+  451,
+  452,
+  453,
+  454,
+  455,
+  456,
+  457,
+  458,
+  459,
+  460,
+  461,
+  462
+ ],
+ "notes_seen": 22,
+ "items": [
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "441",
+   "cited_ref": "",
+   "pradhan_line": 3,
+   "jp_page": 449,
+   "note": "text",
+   "quote": "〔そは即ち〕一生所繫の (eka-jāti-pratibaddha) 菩薩の覩史多〔天 Tuṣita〕に住すると",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "old": "tuṣitasthasyaikajātibaddhasya",
+   "new": "tuṣitasthasyaikajātipratibaddhasya",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Reading adopted in the translation; Pradhan prints ekajātibaddhasya with fn. 2 'Y. pratibaddhasya'; Yaśomitra's gloss on p.450 also has eka-jāti-pratibaddha. Image checked: (eka-jāti-pratibaddha) in translation; Yaśomitra's lemma on p.450 likewise.",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "442",
+   "cited_ref": "",
+   "pradhan_line": 4,
+   "jp_page": 450,
+   "note": "1",
+   "quote": "西藏譯は rgyal-baḥi-thad-du btaṅ-baḥi-pho-ña であるが、これと同じ意味のことを述べてゐる論五・一一右・六行では逆に「佛使（jina-dūta; rgyal-poḥi-pho-ña）」とあり、稱友（梵文一七〇頁）も「佛によつて遣はされた使者」の意味に理解してゐる。稱友の理解が正しいのなら、いまここで西藏譯が「佛による使者」を「佛への使者」と理解したのは誤りであらう。",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "old": "jinādiṣṭasya jinabhūtasya",
+   "new": "jinādiṣṭasya jinadūtasya",
+   "evidence": [
+    "Yaśomitra",
+    "Tib",
+    "parallel"
+   ],
+   "comment": "Note marker 1) is on p.449 at 佛の許に遣はされたる使者 (translation of the AKBh list); note text printed on p.450. The book reads 'messenger (dūta) of/sent by the Buddha' (jina-dūta, cf. AKBh ch.5 parallel and Yaśomitra), whereas Pradhan prints jinabhūtasya. The book does not cite the Sanskrit word for this passage explicitly; the emendation jinadūtasya is implied by the translation and note.",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "444",
+   "cited_ref": "",
+   "pradhan_line": 13,
+   "jp_page": 452,
+   "note": "text",
+   "quote": "諸の阿毘達磨論師は（Ābhidhārmikāḥ）曰く、「力を具する士夫（puruṣa）が彈指をなすだけの間に（acchaṭā-saṃghāta-mātreṇa）六十五剎那が經過す、」と。",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "old": "balavatpuruṣāṅgyamātreṇa",
+   "new": "balavatpuruṣācchaṭāsaṃghātamātreṇa",
+   "evidence": [
+    "other: reading cited in translation (Poussin/Yaśomitra)"
+   ],
+   "comment": "Image checked (Ābhidhārmikāḥ, acchaṭā-saṃghāta-mātreṇa). Our transcription is garbled here (āṅgya); Pradhan's print reads balavatpuruṣācchoṭamātreṇa (fn. MS vela...). The book's form acchaṭāsaṃghāta- (as in Yaśomitra/Poussin) differs from Pradhan's acchoṭa-.",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "445",
+   "cited_ref": "",
+   "pradhan_line": 3,
+   "jp_page": 453,
+   "note": "text",
+   "quote": "四肘において弓（dhanus）が滿たさる。尋（vyāma）が滿たさる、といふ義なり。",
+   "kind": "replace",
+   "pradhan_page": 177,
+   "old": "dhanuḥ vyāsenetyarthaḥ",
+   "new": "dhanuḥ vyāma ityarthaḥ",
+   "evidence": [
+    "other: reading cited in translation"
+   ],
+   "comment": "Pradhan prints vyāsenetyarthaḥ (MS vyāsetyarthaḥ); the book's gloss 尋（vyāma）implies vyāma ity arthaḥ (dhanus = a fathom). Image checked.",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "445",
+   "cited_ref": "",
+   "pradhan_line": 21,
+   "jp_page": 453,
+   "note": "text",
+   "quote": "三指節を指（aṅgula）となすといふことは、全く極成せられたる（prasiddha）によりて、〔頌の中に〕說かれず。",
+   "kind": "replace",
+   "pradhan_page": 176,
+   "old": "trīṇi parvāṇyaṅgurīti",
+   "new": "trīṇi parvāṇyaṅgulamiti",
+   "evidence": [
+    "other: Sanskrit form cited in translation"
+   ],
+   "comment": "Image checked: 三指節を指(aṅgula)となす. Pradhan aṅgurīti (MS aṃgurīti); aṅguri is a legitimate variant of aṅguli, the book's aṅgula may only be a citation form.",
+   "audit": "corrected"
+  },
+  {
+   "target": "uncertain",
+   "already": true,
+   "stance": "doubts",
+   "printed_page": "456",
+   "cited_ref": "",
+   "pradhan_line": 11,
+   "jp_page": 458,
+   "note": "1",
+   "quote": "稱友疏に引かれた所の梵文によれば、「傍生〔の果報〕を受くべき（vedanīya）云云」に相當するところが、「傍生の壞（saṃvartanī）と鬼の壞とも亦……」となつてゐる。",
+   "kind": "replace",
+   "pradhan_page": 178,
+   "old": "evaṃ tiryaksaṃvarttanī pretasaṃvarttanī",
+   "new": "evaṃ tiryaksaṃvarttanī pretasaṃvarttanī",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "The book's translation (made from Tib/Poussin, text on printed pp.450-455 which are missing from the PDF) has tiryag-vedanīya; the note only reports that Yaśomitra's quotation reads tiryaksaṃvartanī pretasaṃvartanī, which is exactly Pradhan's text. No emendation of Pradhan; recorded as already.",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": true,
+   "stance": "suggests",
+   "printed_page": "456",
+   "cited_ref": "",
+   "pradhan_line": 4,
+   "jp_page": 458,
+   "note": "4",
+   "quote": "稱友疏の引用文には「nirdahad arciḥ paraiti（火焰が……燒きつつ行く）」とあるが、恐らく原文はさうあつたのであらう。",
+   "kind": "replace",
+   "pradhan_page": 179,
+   "old": "vimānaṃ nirdahat paraiti",
+   "new": "vimānaṃ nirdahat paraiti",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Image checked. The book thinks the original read nirdahad arciḥ paraiti as quoted by Yaśomitra (its translation followed another wording). Pradhan has prajvalitād arcir vāyunā kṣiptaṃ ... vimānaṃ nirdahat paraiti (fn. 3 Y. paraiti); arcis stands earlier in Pradhan, so the only possible difference is the position of arciḥ. Recorded as already. Note marker on a page missing from the PDF.",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "emends",
+   "printed_page": "456",
+   "cited_ref": "",
+   "pradhan_line": 8,
+   "jp_page": 458,
+   "note": "9",
+   "quote": "梵文には jātaḥ yāvan とあるけれども、西藏譯に據つて jāto 'sthān と訂正する。プーサン氏も後註にこれを注意してゐる。",
+   "kind": "insert",
+   "pradhan_page": 178,
+   "old": "vivṛtto'sthāt",
+   "new": "vivṛtto jāto'sthāt",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Image checked: the book prints jāto 'sthān (not 'sthaṃ). Its Sanskrit (Yaśomitra's quotation as given by Poussin) read vivṛtto jātaḥ yāvan; corrected after Tib to jāto 'sthān (= 'sthāt before tan-). Pradhan already reads 'sthāt (fn. 2 Y. jātaḥ) but has no jāto; relative to Pradhan only jāto is new. Note marker on a page missing from the PDF (printed pp. 450-455 absent), placement inferred.",
+   "audit": "corrected"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "457",
+   "cited_ref": "",
+   "pradhan_line": 12,
+   "jp_page": 459,
+   "note": "text",
+   "quote": "虛空において諸の外器（bhājana）の前相となれる極めて微細なる（manda-manda）風が微動する（spandante）。",
+   "kind": "replace",
+   "pradhan_page": 179,
+   "old": "vāyavaḥ syandante",
+   "new": "vāyavaḥ spandante",
+   "evidence": [
+    "other: reading cited in translation"
+   ],
+   "comment": "Pradhan prints syandante; the book cites spandante ('quiver'), translated 微動する. Image checked (spandante).",
+   "audit": "kept"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "printed_page": "460",
+   "cited_ref": "",
+   "pradhan_line": 9,
+   "jp_page": 462,
+   "note": "text",
+   "quote": "第二十番目の一中劫は增のみにして減ぜず。〔即ち〕人壽十歲なるより壽八萬歲までとなる。",
+   "kind": "replace",
+   "pradhan_page": 180,
+   "old": "utkarṣa evamapakarṣaḥ",
+   "new": "utkarṣa eva nāpakarṣaḥ",
+   "evidence": [
+    "other: reading adopted in translation"
+   ],
+   "comment": "Pradhan evamapakarṣaḥ (fn. MS evam.apakarṣaḥ); the translation 增のみにして減ぜず presupposes utkarṣa eva nāpakarṣaḥ. Image checked.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 453,
+   "printed_page": "445",
+   "note": "text",
+   "quote": "五百弓を倶盧舎となし、村より倶盧舎だけ離れたる所が阿蘭若なりと許す。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 177,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "grāmādi raṇyamiṣṭam",
+   "new": "grāmādaraṇyamiṣṭam",
+   "already": false,
+   "evidence": [
+    "other: reading adopted in translation"
+   ],
+   "stance": "suggests",
+   "audit": "added",
+   "comment": "Pradhan prints grāmādi raṇyam iṣṭam (misdivision); the translation 村より…離れたる所が阿蘭若 (araṇya cited in the kārikā just before) presupposes grāmād araṇyam iṣṭam."
+  },
+  {
+   "jp_page": 460,
+   "printed_page": "458",
+   "note": "text",
+   "quote": "それより後に梵衆〔天〕と他化自在〔天〕と樂變化〔天〕と、乃至次第に、北倶盧〔洲〕と〔西〕牛貨〔洲〕と東勝身〔洲〕と〔南〕贍部洲と",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 179,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "brahmakāyikeṣu paranirmitavaśavartiṣu",
+   "new": "brahmakāyikeṣu paranirmitavaśavartiṣu nirmāṇaratiṣu",
+   "already": false,
+   "evidence": [
+    "other: reading adopted in translation (probably Tib)"
+   ],
+   "stance": "suggests",
+   "audit": "added",
+   "comment": "Image checked: 樂變化 is not bracketed, so the translation has an extra term (Nirmāṇarati) not in Pradhan, who has only brahmakāyikeṣu paranirmitavaśavartiṣu / krameṇa yāvad... No note; source not stated (probably the Tibetan). Exact Sanskrit form conjectural."
+  },
+  {
+   "jp_page": 462,
+   "printed_page": "460",
+   "note": "text",
+   "quote": "而して、〔その時〕成じ已りて二十中劫（antara-kalpa）の間住すべき、其〔の住劫〕が來れるなり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 179,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "vivarttaḥ sthāsyati",
+   "new": "vivṛttaḥ sthāsyati",
+   "already": false,
+   "evidence": [
+    "other: reading adopted in translation"
+   ],
+   "stance": "suggests",
+   "audit": "added",
+   "comment": "Pradhan prints vivarttaḥ sthāsyati; the translation 成じ已りて…住すべき presupposes vivṛttaḥ (cf. the kārikā loko vivṛtto'yaṃ ... tiṣṭhati on p.180). Note 1) on 而して is printed on p.463 (next chunk)."
+  }
+ ]
+}

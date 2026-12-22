@@ -1,0 +1,11 @@
+{"tag": "ch9_murakami1993b", "pages": [1, 7], "pages_read": [1, 2, 3, 4, 5, 6, 7], "notes_seen": 0,
+ "items": [
+  {"jp_page": 5, "printed_page": "107", "note": "text",
+   "quote": "またこの問題(grantha, 結)はもう古人たちによって解かれた。なぜなら、上座ナーガセーナ(Nāgasena, 龍軍)のところにミリンダ王(Milinda rājan, 畢鄰陀王)がやって来て言う。",
+   "target": "uncertain", "kind": "replace",
+   "pradhan_page": 469, "pradhan_line": 12, "cited_ref": "469^13",
+   "old": "kaliṅge na rājñopasaṃkramyoktaḥ", "new": "milindena rājñopasaṃkramyoktaḥ", "already": false,
+   "evidence": ["other: identification with the Milindapañha (note 68)"],
+   "stance": "suggests",
+   "comment": "The translation gives the king as 'Milinda rājan' where Pradhan prints kaliṅge na rā[jñā] (= kaliṅgena rājñā). Note 68 (PDF p.19, outside this range) only says the Nāgasena-Milinda dialogue is the theme of the Milindapañha, though this passage is not found there; it does not explicitly emend the Sanskrit. 'new' is our reconstruction of what the translation implies, so this may be identification rather than emendation."}
+ ]}

@@ -1,0 +1,280 @@
+{
+  "chunk": "p094-096",
+  "proposals": [
+    {
+      "page": 94,
+      "pradhan": "etatkāntametatpraṇītaṃ",
+      "proposed": "etacchāntam etat praṇītaṃ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.49a line 10 (left half) looked at: clearly etacchāntam etat praṇītaṃ (ccha + ā + nta).",
+        "tib": "'di ni zhi ba'o, 'di ni gya nom pa'o: zhi ba = śānta.",
+        "xuanzang": "not covered by the alignment at this point",
+        "paramartha": "not covered by the alignment at this point",
+        "yasomitra": "y14139 (same sūtra quoted later): etac chāṃtam etat praṇītaṃ",
+        "pradhan_fn": "none",
+        "other": "Standard nirvāṇa formula etac chāntam etat praṇītam yad uta sarvopadhipratiniḥsargaḥ ..."
+      },
+      "ms_ref": [{"side": "2.49a", "line": 10}],
+      "witnesses": {"MS": "etacchāntam etat praṇītaṃ", "Tib": "'di ni zhi ba'o", "Yaś": "etac chāṃtam etat praṇītaṃ (y14139)"},
+      "rationale": "kāntam ('lovely') is not the word of the sūtra formula; MS, Tibetan zhi ba and Yaśomitra's citation of the same sūtra all give śāntam. Possibly a slip of the transcription rather than of Pradhan, but either way the text must read etac chāntam."
+    },
+    {
+      "page": 94,
+      "pradhan": "sarvopādhipratiniḥsargastṛṣṇākṣayo",
+      "proposed": "sarvopadhipratiniḥsargas tṛṣṇākṣayo",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.49a line 10 (right half) looked at: sarvopadhi (pa + dhi, no ā-stroke after pa) pratiniḥsarga...; the following tṛṣṇākṣayo is blotted.",
+        "tib": "phung po thams cad nges par spangs pa: phung po = upadhi (substrate), not upādhi.",
+        "xuanzang": "not covered",
+        "paramartha": "not covered",
+        "yasomitra": "y14140 yad uta sarvopadhipratinisargas ...; y11801 sarvopadhiniḥsargeṇa",
+        "pradhan_fn": "none",
+        "other": "The fixed formula is sarvopadhipratiniḥsarga (upadhi 'substrate of existence'); upādhi is a different lexeme."
+      },
+      "ms_ref": [{"side": "2.49a", "line": 10}],
+      "witnesses": {"MS": "sarvopadhipratiniḥsarga", "Tib": "phung po thams cad nges par spangs pa", "Yaś": "sarvopadhipratinisargas (y14140)"},
+      "rationale": "upādhi is a wrong lexeme for this formula; MS and Yaśomitra (twice) have upadhi, which is what the Tibetan phung po renders."
+    },
+    {
+      "page": 94,
+      "pradhan": "sarvadharmajñeyā jñānena",
+      "proposed": "sarvadharmā jñeyā jñānena",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.49b line 10 (start) looked at: sarvadharmmā jñeyā — an ā-stroke follows the rmm ligature before jñe.",
+        "tib": "chos thams cad dngos po ji lta ba bzhin du shes pas shes par bya ba yin no: 'all dharmas are to be known by knowledge as their object is'.",
+        "xuanzang": "一切法智所知隨其事 (all dharmas are known by knowledge according to their object)",
+        "paramartha": "一切法如類智慧所知",
+        "yasomitra": "y1056 (same quotation glossed at ch.1): sarvadharmā jñānena jñeyā yathāvastu",
+        "pradhan_fn": "none",
+        "other": "sarvadharmāḥ is the subject of the predicative jñeyāḥ; a compound sarvadharma-jñeyāḥ has no noun to agree with."
+      },
+      "ms_ref": [{"side": "2.49b", "line": 10}],
+      "witnesses": {"MS": "sarvadharmmā jñeyā", "Tib": "chos thams cad ... shes par bya ba", "T1558": "一切法智所知", "T1559": "一切法...智慧所知", "Yaś": "sarvadharmā jñānena jñeyā (y1056)"},
+      "rationale": "The quotation says that all dharmas are knowable by knowledge according to their object, so sarvadharmāḥ must be a separate nominative plural. MS, all translations and Yaśomitra's gloss of the same passage agree."
+    },
+    {
+      "page": 94,
+      "pradhan": "aṅgībhāvo'pi cāsti",
+      "proposed": "aṅgībhāvo 'pi vāsti",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 2.50a lines 4–5 looked at: ...etad eva / aṅ|gībhāvo 'pi, then a syllable that looks like cā (the OCR's reading), then sti kāraṇahetoḥ. MS seems to agree with Pradhan.",
+        "tib": "byed rgyu'i rgyu la skyed pa'i dngos po yang yod de: no particle for ca/vā.",
+        "xuanzang": "或能作因亦有勝力: 或 = vā, an alternative answer.",
+        "paramartha": "隨造因復有助功能: 復 'moreover', ambiguous.",
+        "yasomitra": "y11361 pratīka: aṃgībhāvo 'pi vāstīti, glossed pradhānabhāvo 'pi janakabhāvo 'pi",
+        "pradhan_fn": "fn 5: Y. vā",
+        "other": "After the first answer (etad eva [ādhipatyam]) the sentence offers a second, alternative answer; vā marks that."
+      },
+      "ms_ref": [{"side": "2.50a", "line": 4}, {"side": "2.50a", "line": 5}],
+      "witnesses": {"MS": "aṅgībhāvo 'pi cāsti (apparently)", "Tib": "skyed pa'i dngos po yang yod de", "T1558": "或能作因亦有勝力", "T1559": "隨造因復有助功能", "Yaś": "aṃgībhāvo 'pi vāstīti (y11361)"},
+      "rationale": "Yaśomitra's pratīka reads vā, and Xuanzang's 或 presents this as an alternative answer to 'what dominance does a merely non-obstructing cause have?'. The MS seems to have cā, so this is uncertain; vā fits the argument better."
+    },
+    {
+      "page": 95,
+      "pradhan": "oṣadhirmattahasto manuṣya",
+      "proposed": "oṣadhir mattahastī manuṣya",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.50a line 11 (left half) looked at: mattahastī manuṣya iti, long ī clear.",
+        "tib": "mi glang po che myos pa (D4090) / mi glang po smyos pa (D4091): man called 'mad elephant'.",
+        "xuanzang": "醉象將軍",
+        "paramartha": "醉象將軍",
+        "yasomitra": "y11417–8: mattahastīva yo dṛṣṭaḥ śūro vā. sa manuṣyo mattahastīti.",
+        "pradhan_fn": "none",
+        "other": "The example is a man called 'mad elephant' (mattahastin), parallel to the plant called kākajaṅghā."
+      },
+      "ms_ref": [{"side": "2.50a", "line": 11}],
+      "witnesses": {"MS": "mattahastī manuṣya", "Tib": "mi glang po che myos pa", "T1558": "醉象將軍", "T1559": "醉象將軍", "Yaś": "manuṣyo mattahastīti"},
+      "rationale": "mattahasta ('drunken hand') makes no sense; the example is a man nicknamed 'mad elephant', mattahastin, nom. mattahastī, as MS, both Chinese translations, the Tibetan and Yaśomitra show. Possibly a transcription slip of the base."
+    },
+    {
+      "page": 95,
+      "pradhan": "tasmācca uttarakālaṃ bhavati",
+      "proposed": "tasmād ya uttarakālaṃ bhavati",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.50b line 4 (right half) looked at: tasmā(d) ya uttarakālaṃ; line 5 continues bhavati na saha nāntaraṃ sa vipākaḥ.",
+        "tib": "gang zhig de las dus phyi ma la 'byung zhing de ma thag tu ma yin pa de ni rnam par smin pa ste: gang zhig ... de = yaḥ ... saḥ.",
+        "xuanzang": "從彼後時異熟方起，非俱無間 (no relative marked)",
+        "paramartha": "從此後時生，非無間生，是名果報",
+        "yasomitra": "y11465–6: vyākṛtāt kuśalād akuśalād vā ya uttarakālam eva bhavati na yugapan nāpy anantaraṃ. sa vipāka iti.",
+        "pradhan_fn": "none",
+        "other": "The correlative sa vipākaḥ needs a relative ya; ca has nothing to join."
+      },
+      "ms_ref": [{"side": "2.50b", "line": 4}, {"side": "2.50b", "line": 5}],
+      "witnesses": {"MS": "tasmād ya uttarakālaṃ", "Tib": "gang zhig de las dus phyi ma la 'byung", "Yaś": "ya uttarakālam eva bhavati ... sa vipāka iti"},
+      "rationale": "Pradhan's tasmāc ca leaves sa vipākaḥ without a relative. The MS has tasmād ya, which the Tibetan gang zhig ... de ni and Yaśomitra's paraphrase confirm: 'what arises from that later, not together or immediately, is retribution'."
+    },
+    {
+      "page": 96,
+      "pradhan": "puruṣādhipatiphalayoḥ",
+      "proposed": "puruṣakārādhipatiphalayoḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51a line 10 looked at: puruṣakārādhipatiphalayoḥ, kārā clear.",
+        "tib": "skyes bu byed pa dang bdag po'i 'bras bu dag: skyes bu byed pa = puruṣakāra.",
+        "xuanzang": "士用、增上二果何殊",
+        "paramartha": "功力果與增上果其異云何",
+        "yasomitra": "not commented as pratīka",
+        "pradhan_fn": "none",
+        "other": "The fruit is always called puruṣakāraphala in the text (and in the answer just after: kartuḥ puruṣakāraphalam); puruṣa-phala is not a term."
+      },
+      "ms_ref": [{"side": "2.51a", "line": 10}],
+      "witnesses": {"MS": "puruṣakārādhipatiphalayoḥ", "Tib": "skyes bu byed pa dang bdag po'i 'bras bu dag", "T1558": "士用、增上二果", "T1559": "功力果與增上果"},
+      "rationale": "The question compares puruṣakāraphala and adhipatiphala; puruṣa- alone does not name the fruit. MS and all translations have the full term."
+    },
+    {
+      "page": 96,
+      "pradhan": "kiṃ nānā kāraṇam",
+      "proposed": "kiṃ nānākaraṇam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51a line 10 looked at: kiṃ nānākaraṇaṃ, with short ka-ra (no ā after k).",
+        "tib": "tha dad du bya ba ci zhig yod: tha dad du bya ba = nānākaraṇa ('making distinct', difference).",
+        "xuanzang": "何殊 (what is the difference)",
+        "paramartha": "其異云何",
+        "yasomitra": "not commented here; Yaś uses nānākaraṇa for 'difference' elsewhere (y1253, y7070)",
+        "pradhan_fn": "none",
+        "other": "nānākaraṇa is the standard term for 'difference' in Abhidharma Sanskrit; 'what is the various cause' does not fit the question, which asks for the difference."
+      },
+      "ms_ref": [{"side": "2.51a", "line": 10}],
+      "witnesses": {"MS": "kiṃ nānākaraṇaṃ", "Tib": "tha dad du bya ba ci zhig yod", "T1558": "何殊", "T1559": "其異云何"},
+      "rationale": "The question asks for the difference between the two fruits; that is nānākaraṇam, as the MS writes and as Tibetan tha dad du bya ba and both Chinese renderings show. kāraṇam ('cause') is a wrong lexeme."
+    },
+    {
+      "page": 96,
+      "pradhan": "tadyathā śilpini śilpaṃ",
+      "proposed": "tadyathā śilpinaḥ śilpaṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.51a line 10, end looked at: tadyathā śilpi- then a blurred akṣara (OCR na; Pradhan reports MS śilpino) then śilpaṃ. I cannot read the vowel sign with certainty.",
+        "tib": "bzo bo rnams kyi bzo: genitive 'the craft of craftsmen'.",
+        "xuanzang": "如匠所成，對能成匠 (with respect to the craftsman)",
+        "paramartha": "如工巧師所得",
+        "yasomitra": "y11586 on anyeṣām: aśilpinām ... tacchilpam adhipatiphalam eva",
+        "pradhan_fn": "fn 2: MS. śilpino",
+        "other": "The next sentence anyeṣām adhipatiphalam eva is genitive; the pair kartuḥ / akartuḥ is also genitive. The parallel requires śilpinaḥ."
+      },
+      "ms_ref": [{"side": "2.51a", "line": 10}],
+      "witnesses": {"MS": "śilpino (Pradhan fn) / śilpina? (image unclear)", "Tib": "bzo bo rnams kyi bzo", "T1558": "對能成匠", "Yaś": "aśilpinām ... tacchilpam (y11586)"},
+      "rationale": "The fruits are said to belong to someone: kartuḥ, akartuḥ, anyeṣām. So the craft is the fruit 'of the craftsman', śilpinaḥ, which the MS śilpino(ḥ) and the Tibetan genitive point to. The locative śilpini breaks the parallel."
+    },
+    {
+      "page": 96,
+      "pradhan": "samanantaranivarttanāt",
+      "proposed": "samanantaranirvartanāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51b line 4 looked at: samanantaranivarttamānāt (no repha on va), i.e. also from ni-vṛt; Pradhan fn 4 reports the same.",
+        "tib": "mjug thogs su bsgrub pa'i phyir: bsgrub = nirvartana, 'producing'.",
+        "xuanzang": "有等流果無間生故 (because the fruit arises immediately after)",
+        "paramartha": "由次第生故",
+        "yasomitra": "y11619 pratīka: samanantaranirvartanāt; y11708 samanantaranirvartananyāyena; y11822 samanantaranirvartanāt; y11631 utpadyamānāvasthāyām eva hi phalaṃ nirvartate",
+        "pradhan_fn": "fn 4: MS. nivarttamānāt",
+        "other": "The question is how present causes 'give' the fruit; the answer is that they produce it immediately afterwards, not that they cease."
+      },
+      "ms_ref": [{"side": "2.51b", "line": 4}],
+      "witnesses": {"MS": "samanantaranivarttamānāt", "Tib": "mjug thogs su bsgrub pa'i phyir", "T1558": "無間生故", "T1559": "由次第生故", "Yaś": "samanantaranirvartanāt (y11619)"},
+      "rationale": "Present causes give the fruit because they bring it about (nirvartana) in the next moment. Yaśomitra quotes and uses nirvartana three times, and Tibetan bsgrub and both Chinese 生 render 'produce'. The MS's nivartamānāt is a corruption of the same kind as Pradhan's."
+    },
+    {
+      "page": 96,
+      "pradhan": "nivṛtte tu phale tau",
+      "proposed": "nirvṛtte tu phale tau",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51b line 4 (end) looked at: ni-, then vṛ with what looks like a repha above it, tte tu phale tā(v); probably nirvṛtte, not fully certain.",
+        "tib": "'bras bu grub na: grub = nirvṛtta, 'accomplished, produced'.",
+        "xuanzang": "若果已生 (when the fruit has arisen)",
+        "paramartha": "若果已生",
+        "yasomitra": "pratīka y11622 begins only at tau cāpy atītau bhavata iti",
+        "pradhan_fn": "none",
+        "other": "Continues samanantaranirvartanāt: once the fruit has been produced the two causes become past and the fruit counts as given. A fruit that has 'ceased' (nivṛtta) does not fit."
+      },
+      "ms_ref": [{"side": "2.51b", "line": 4}],
+      "witnesses": {"MS": "nirvṛtte tu phale (apparently)", "Tib": "'bras bu grub na", "T1558": "若果已生", "T1559": "若果已生"},
+      "rationale": "The point is that once the fruit is produced, the causes are past and have already given it. Tibetan grub and the Chinese 已生 render nirvṛtta, and the MS seems to have the repha."
+    },
+    {
+      "page": 96,
+      "pradhan": "evaṃ tu vaktavyam / syāttā eva",
+      "proposed": "evaṃ tu vaktavyaṃ syāt / tā eva",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 2.51b lines 8–9 looked at: evaṃ tu vaktavyam / syāt tā eva pratisaṃdadhānasya — the MS daṇḍa stands where Pradhan has it, so it does not help.",
+        "tib": "'di skad du de dag nyid kyis nying mtshams sbyor bar byed pa'i zhes brjod par bya ba ni ma yin no: brjod par bya ba (vaktavyam) followed by no separate syāt; the negation ma yin looks like a corruption or misalignment.",
+        "xuanzang": "應說爾時續者前得 (it should be said: ...)",
+        "paramartha": "應說如此是人還接前至得",
+        "yasomitra": "y11666–7: evaṃ tu vaktavyaṃ syāt. tā eva pratisaṃdadhānasyeti; again y11689–90 (Saṅghabhadra's objection quoting it)",
+        "pradhan_fn": "none",
+        "other": "evaṃ tu vaktavyaṃ syāt is Vasubandhu's usual formula for a corrective; syāt cannot begin the next sentence, which is a bare noun phrase."
+      },
+      "ms_ref": [{"side": "2.51b", "line": 8}, {"side": "2.51b", "line": 9}],
+      "witnesses": {"MS": "vaktavyam / syāt tā eva", "Tib": "... zhes brjod par bya ba", "T1558": "應說", "T1559": "應說", "Yaś": "evaṃ tu vaktavyaṃ syāt. tā eva pratisaṃdadhānasyeti"},
+      "rationale": "syāt belongs with vaktavyam ('it should rather be said'), and tā eva pratisaṃdadhānasya is the corrected wording. Yaśomitra divides this way twice."
+    },
+    {
+      "page": 96,
+      "pradhan": "syāttā eva pratisaṃdhānasya",
+      "proposed": "syāt tā eva pratisaṃdadhānasya",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51b line 9 looked at: pratisaṃdadhānasya (two da/dha akṣaras).",
+        "tib": "de dag nyid kyis nying mtshams sbyor bar byed pa'i: 'of the one who reconnects', agent, not the act.",
+        "xuanzang": "爾時續者前得: 續者 = the one who reconnects",
+        "paramartha": "是人還接前至得",
+        "yasomitra": "y11667 and y11690: tā eva pratisaṃdadhānasyeti",
+        "pradhan_fn": "none",
+        "other": "Parallel corrective for the unwholesome: tā eva parihīyamāṇasya (present participle, genitive); and the koṭi itself says kuśalamūlāni pratisaṃdadhānaḥ."
+      },
+      "ms_ref": [{"side": "2.51b", "line": 9}],
+      "witnesses": {"MS": "pratisaṃdadhānasya", "Tib": "nying mtshams sbyor bar byed pa'i", "T1558": "續者", "Yaś": "pratisaṃdadhānasyeti"},
+      "rationale": "The correction speaks of the person who reconnects, matching pratisaṃdadhānaḥ in the koṭi and parihīyamāṇasya in the parallel. MS, Yaśomitra and the translations have the participle; pratisaṃdhānasya ('of the reconnection') is a haplography."
+    },
+    {
+      "page": 96,
+      "pradhan": "evaṃ tu vaktavyam / syāttā e-va parihīyamāṇasya",
+      "proposed": "evaṃ tu vaktavyaṃ syāt / tā eva parihīyamāṇasya",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.51b line 10 (end): evaṃ tu vaktavyam / syāt tā e-; continues on 2.52a line 2 va parihīyamāṇasya (line 1 of 2.52a OCR looped; I did not look at it closely). MS daṇḍa as in Pradhan.",
+        "tib": "'di skad du de dag nyid kyis yongs su nyams pa'i zhes brjod par bya ba ni yin no",
+        "xuanzang": "應說爾時退者前得",
+        "paramartha": "應說如此是退人前至得",
+        "yasomitra": "y11747–8: evaṃ tu vaktavyaṃ syāt. ta[ā] eva parihīyamāṇasyeti; y11781–2 same for the nivṛtāvyākṛta",
+        "pradhan_fn": "none",
+        "other": "Same formula as in the kuśala tetralemma just above."
+      },
+      "ms_ref": [{"side": "2.51b", "line": 10}, {"side": "2.52a", "line": 2}],
+      "witnesses": {"MS": "vaktavyam / syāt tā eva parihīyamāṇasya", "Tib": "... zhes brjod par bya ba ni yin no", "T1558": "應說", "T1559": "應說", "Yaś": "evaṃ tu vaktavyaṃ syāt. ta eva parihīyamāṇasyeti"},
+      "rationale": "As in the parallel above, syāt completes evaṃ tu vaktavyam, and tā eva parihīyamāṇasya is the corrected wording; Yaśomitra divides this way."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 94, "base": "yadi satītyabhisaṃbadhyate 'nityamevāprādurbhāvaprasaṅgo", "probably": "yadi satītyabhisaṃbadhyate nityam evāprādurbhāvaprasaṅgo (stray pencil mark; MS 2.49b l.2 and Tib rtag tu mi 'byung ba have nityam)"},
+    {"page": 94, "base": "sabhāga sarvatragayorniṣyandaḥ", "probably": "sabhāgasarvatragayor niṣyandaḥ (compound; stray space)"},
+    {"page": 94, "base": "nirvāṇamabhāva ' evaṃ", "probably": "nirvāṇam abhāva evaṃ (stray mark)"},
+    {"page": 96, "base": "tena pratisaṃkhyā nirodho", "probably": "tena pratisaṃkhyānirodho (compound; Yaś y11528 pratisaṃkhyānirodho)"},
+    {"page": 94, "base": "etatkāntametatpraṇītaṃ", "probably": "etacchāntam etat praṇītaṃ (also listed as proposal in case Pradhan printed it)"},
+    {"page": 95, "base": "mattahasto", "probably": "mattahastī (also listed as proposal in case Pradhan printed it)"}
+  ],
+  "notes": "All sides in this stretch (2.49a–2.52a) are good, legible photographs. Considered and not proposed: (1) etad eva / aṅgībhāvo (p.94): Pradhan fn 4 says Y. adds ādhipatyam and Tib (de nyid dbang byed pa yin no) and Paramārtha (即此是增上) render it, but the MS (2.50a l.4, looked at) has no ādhipatyam and the elliptical answer is good Sanskrit; translators would supply the word anyway. (2) yasya dharmasya yat kāritram / puruṣakāra iva hi puruṣakāraḥ (p.95): the MS OCR suggests yat tat kāritraṃ puruṣakāra iveti, and Tib reads it as one sentence, but Yaśomitra's pratīka y11411 confirms Pradhan's 'puruṣakāra iva hi puruṣakāraḥ'. (3) dravyata iti vaibhāṣikāḥ / tasya tu hetuphale na vidyete iti (p.94): Tib puts 'zer ro' after both clauses, Paramārtha attributes after the first; MS order agrees with Pradhan, left alone. (4) saṃskṛtasyaiva sarvasyādhipatiphalam (p.96): MS OCR dharmasya, but Tib thams cad and Yaś pratīka sarvasyeti (y11576) support Pradhan. (5) tau cābhyatītau: MS cābhyatītau (looked at, 2.51b l.5), Yaś pratīka cāpy atītau; not better. The Tibetan for s3558 has a negation (brjod par bya ba ni ma yin no) where the akuśala parallel has ni yin no; probably a Tibetan corruption."
+}

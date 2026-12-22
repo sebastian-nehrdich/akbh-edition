@@ -1,0 +1,3579 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  197,
+  210
+ ],
+ "pages_read": [
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "notes_seen": 187,
+ "items": [
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.5 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 391,3　dṛṣṭiḥ　samyagdṛṣṭiḥ　5(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 391,
+   "pradhan_line": 3,
+   "cited_ref": "391,3",
+   "old": "samyagjñānaṃ ca na dṛṣṭiḥ",
+   "new": "samyagjñānaṃ ca na samyagdṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.6 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 391,14　prajñādṛṣṭiḥ　prajñā dṛṣṭiḥ　6(7)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 391,
+   "pradhan_line": 14,
+   "cited_ref": "391,14",
+   "old": "prajñā dṛṣṭiḥ",
+   "new": "prajñā dṛṣṭiḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.13 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 392,1　-saṃvṛtigrahāt　-sāṃvṛtagrahāt　13(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 392,
+   "pradhan_line": 1,
+   "cited_ref": "392,1",
+   "old": "ghaṭapaṭastrīpuruṣādisaṃvṛtigrahāt",
+   "new": "ghaṭapaṭastrīpuruṣādisāṃvṛtagrahāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.13 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 393,6-7　-mārgaḥ saṃvṛti-　-mārgasaṃvṛti-　13(5)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 393,
+   "pradhan_line": 6,
+   "cited_ref": "393,6-7",
+   "old": "dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ",
+   "new": "dharmānvayajñānamārgasaṃvṛtijñānebhyaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.13 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 393,10　-samayamukta-　-samayavimukta-　13(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 393,
+   "pradhan_line": 10,
+   "cited_ref": "393,10",
+   "old": "śraddhādhimuktasamayamuktamārgeṇa",
+   "new": "śraddhādhimuktasamayavimuktamārgeṇa",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.13 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 393,15　-pratīkṣā-　-pratipakṣā　13(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 393,
+   "pradhan_line": 15,
+   "cited_ref": "393,15",
+   "old": "kāmadhāturdhvadhātupratikṣālambanatvāttayoḥ",
+   "new": "kāmadhāturdhvadhātupratipakṣālambanatvāttayoḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.17 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 394,12　tayoviśeṣaḥ　tayor viśeṣaḥ　17(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 394,
+   "pradhan_line": 12,
+   "cited_ref": "394,12",
+   "old": "atastadviśeṣeṇa tayorviśeṣaḥ",
+   "new": "atastadviśeṣeṇa tayorviśeṣaḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.17 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 394,13　yāvat　yat tāvat　17(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 394,
+   "pradhan_line": 13,
+   "cited_ref": "394,13",
+   "old": "ataevoktaṃ \"yāvat 3",
+   "new": "ataevoktaṃ \"yat tāvat 3",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.22 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 394,15　paracittajñānam　to be removed after the word ‘saṃvṛtijñānaṃ’　22(1)",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 394,
+   "pradhan_line": 15,
+   "cited_ref": "394,15",
+   "old": "saṃvṛtijñānaṃ duḥkhajñānaṃ samudāyajñānaṃ nirodhajñānaṃ mārgajñānaṃ paracittajñānaṃ 4 kṣayajñānam",
+   "new": "saṃvṛtijñānaṃ paracittajñānaṃ duḥkhajñānaṃ samudāyajñānaṃ nirodhajñānaṃ mārgajñānaṃ 4 kṣayajñānam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: 'paracittajñānam to be removed after the word saṃvṛtijñānaṃ', i.e. moved to follow saṃvṛtijñānaṃ in the list of ten jñānas. Footnote marker 4 of our transcription left in place."
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.25 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 395,10　dharmajñānanirodhe　dharmajñānaṃ ni°　25(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 395,
+   "pradhan_line": 10,
+   "cited_ref": "395,10",
+   "old": "dharmajñānanirodhe yanmārge",
+   "new": "dharmajñānaṃ nirodhe yanmārge",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.25 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 395,12　nirodhamārgajñāne　nirodhamārgadharmajñāne　25(2)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 395,
+   "pradhan_line": 12,
+   "cited_ref": "395,12",
+   "old": "nirodhamārgajñāne bhāvanāmārgasaṃgṛhīte",
+   "new": "nirodhamārgadharmajñāne bhāvanāmārgasaṃgṛhīte",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.28 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 396,9　cittānāṃ　caittānāṃ　28(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 396,
+   "pradhan_line": 9,
+   "cited_ref": "396,9",
+   "old": "na tadā cittānāṃ",
+   "new": "na tadā caittānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.43 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 396,12　sarāgasaṃprayuktaṃ　rāgasaṃpra°　43(1)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 396,
+   "pradhan_line": 12,
+   "cited_ref": "396,12",
+   "old": "sarāgasaṃprayuktaṃ cittaṃ",
+   "new": "rāgasaṃprayuktaṃ cittaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.43 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 396,16　saṃprayuktatayā　saṃyuktatayā　43(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 396,
+   "pradhan_line": 16,
+   "cited_ref": "396,16",
+   "old": "tasmādrāgasaṃprayuktatayā'pi",
+   "new": "tasmādrāgasaṃyuktatayā'pi",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.43 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 397,24　-vicaya-　-pravicaya-　43(7)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 397,
+   "pradhan_line": 24,
+   "cited_ref": "397,24",
+   "old": "dharmavicayavīryaprītisaṃbodhyaṅgānāṃ",
+   "new": "dharmapravicayavīryaprītisaṃbodhyaṅgānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.43 n.10)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 398,4　rāgasaṃprayuktaṃ　rāgasaṃyuktaṃ　43(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 4,
+   "cited_ref": "398,4",
+   "old": "sarvameva rāgasaṃprayuktaṃ cittaṃ",
+   "new": "sarvameva rāgasaṃyuktaṃ cittaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.44 n.12)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 398,4　rāgasaṃprayuktam　rāgasaṃyuktam　44(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 4,
+   "cited_ref": "398,4",
+   "old": "katamaccittaṃ rāgasaṃprayuktam",
+   "new": "katamaccittaṃ rāgasaṃyuktam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.44 n.14)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 398,8　taccittālambanaṃ rāgālambanam　taccittālambanarāgālambanam　44(14)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 398,
+   "pradhan_line": 8,
+   "cited_ref": "398,8",
+   "old": "taccittālambanaṃ rāgālambanam",
+   "new": "taccittālambanarāgālambanam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.44 n.15)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 398,9　rāgasaṃprayogāt　rāgasaṃyogāt　44(15)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 9,
+   "cited_ref": "398,9",
+   "old": "rāgasaṃprayogātsarāgaṃ",
+   "new": "rāgasaṃyogātsarāgaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.44 n.16)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 398,9　sarāgam asaṃprayuktaṃ　sarāgaṃ rāgāsaṃprayuktaṃ, or sarāgam arāgasaṃprayuktaṃ　44(16)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 9,
+   "cited_ref": "398,9",
+   "old": "cittaṃ sarāgamasaṃprayuktaṃ vigatarāgamiti",
+   "new": "cittaṃ sarāgaṃ rāgāsaṃprayuktaṃ vigatarāgamiti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table gives two alternatives: 'sarāgaṃ rāgāsaṃprayuktaṃ, or sarāgam arāgasaṃprayuktaṃ'; the first is given as new."
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.54 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 399,9　vijānīyāt /　vijānīyāt / vijānīyāt /　54(3)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 399,
+   "pradhan_line": 9,
+   "cited_ref": "399,9",
+   "old": "kāmapratisaṃyuktāndharmānvijānīyāt anityato",
+   "new": "kāmapratisaṃyuktāndharmānvijānīyāt / vijānīyāt / anityato",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: 399,9 'vijānīyāt /' -> 'vijānīyāt / vijānīyāt /' (the śāstra's answer 'vijānīyāt' repeated). Located at the first occurrence (the quotation from the śāstra); our transcription lacks the daṇḍa here."
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.54 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 399,17　evaṃ pāṭho　evaṃpāṭho　54(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 399,
+   "pradhan_line": 17,
+   "cited_ref": "399,17",
+   "old": "atrāpyevaṃ pāṭho'bhaviṣyat",
+   "new": "atrāpyevaṃpāṭho'bhaviṣyat",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.66 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 400,1　draṣyataḥ　dravyataḥ　66(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 400,
+   "pradhan_line": 1,
+   "cited_ref": "400,1",
+   "old": "dravyataḥ ṣoḍaśākārāḥ",
+   "new": "dravyataḥ ṣoḍaśākārāḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed draṣyataḥ per the book; our transcription already reads dravyataḥ."
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.66 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 400,2　tatpratyayā°　tatra pratyayā°　66(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 400,
+   "pradhan_line": 2,
+   "cited_ref": "400,2",
+   "old": "tatpratyayādhīnatvāt",
+   "new": "tatra pratyayādhīnatvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 208,
+   "printed_page": "13",
+   "note": "table (ref. to book p.66 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 400,6　agni-　agnitraya-　66(4)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 400,
+   "pradhan_line": 6,
+   "cited_ref": "400,6",
+   "old": "agninirvāpaṇāt",
+   "new": "agnitrayanirvāpaṇāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.66 n.10)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 401,4　api tu　api nu　66(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 401,
+   "pradhan_line": 4,
+   "cited_ref": "401,4",
+   "old": "syām apitu syām",
+   "new": "syām api nu syām",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.66 n.14)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 401,18　prajñāntarāsaṃyogāt　prajñāntarāsaṃprayogāt　66(14)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 401,
+   "pradhan_line": 18,
+   "cited_ref": "401,18",
+   "old": "prajñāntarāsaṃyogāt",
+   "new": "prajñāntarāsaṃprayogāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.66 n.15)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 402,4　ālambanā　anālambanā　66(15)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 402,
+   "pradhan_line": 4,
+   "cited_ref": "402,4",
+   "old": "ālambanā ākāryanta eveti",
+   "new": "anālambanā ākāryanta eveti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.72 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 402,5　eṣāṃ　eṣāṃ daśānāṃ　72(1)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 402,
+   "pradhan_line": 5,
+   "cited_ref": "402,5",
+   "old": "parameṣāṃ jñānānāṃ",
+   "new": "parameṣāṃ daśānāṃ jñānānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.72 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 403,7　paracittajñānaṃ dharmajñānanirmuktam　paracittajñānadharmajñānanirmuktam　72(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 403,
+   "pradhan_line": 7,
+   "cited_ref": "403,7",
+   "old": "paracittajñānaṃ dharmajñānanirmuktam",
+   "new": "paracittajñānadharmajñānanirmuktam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.75 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 404,5　°paracitajñāne　°paracittajñāne　75(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 404,
+   "pradhan_line": 5,
+   "cited_ref": "404,5",
+   "old": "saṃvṛtiparacittajñāne ālambanam",
+   "new": "saṃvṛtiparacittajñāne ālambanam",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed °paracitajñāne per the book; our transcription already reads paracitta."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.79 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 405,4　°tvād iti / saṃnikṛṣṭatvāc ca　°tvād atisaṃnikṛṣṭatvāc ca　79(1)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 405,
+   "pradhan_line": 4,
+   "cited_ref": "405,4",
+   "old": "ekālambanatvāditi saṃnikṛṣṭatvācca",
+   "new": "ekālambanatvādatisaṃnikṛṣṭatvācca",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "°tvād iti / saṃnikṛṣṭatvāc ca -> °tvād atisaṃnikṛṣṭatvāc ca."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.79 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 405,5　bhāvanāmayam　na bhāvanāmayam　79(2)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 405,
+   "pradhan_line": 5,
+   "cited_ref": "405,5",
+   "old": "śrutamayam bhāvanāmayam tasya",
+   "new": "śrutamayam na bhāvanāmayam tasya",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.82 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 405,13　ūrdhvas　ūrdhvaṃs　82(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 405,
+   "pradhan_line": 13,
+   "cited_ref": "405,13",
+   "old": "ūrdhvastu",
+   "new": "ūrdhvaṃstu",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 406,22　yat tat-　yas tat-　90(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 406,
+   "pradhan_line": 22,
+   "cited_ref": "406,22",
+   "old": "yattatsaṃmukhībhāvasamarthā",
+   "new": "yastatsaṃmukhībhāvasamarthā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,1　gotre hi labdhe　gotre 'bhilabdhe　90(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 1,
+   "cited_ref": "407,1",
+   "old": "gotre hi labdhe",
+   "new": "gotre 'bhilabdhe",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,1　eva tu　evaṃ tu　90(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 1,
+   "cited_ref": "407,1",
+   "old": "eva tu",
+   "new": "evaṃ tu",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,4　ānāgamya-　anāgamya-　90(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 4,
+   "cited_ref": "407,4",
+   "old": "ānāgamyabhūmikaścedbhavati'",
+   "new": "anāgamyabhūmikaścedbhavati'",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,7　tatra　tat　90(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 7,
+   "cited_ref": "407,7",
+   "old": "tatra punaḥ",
+   "new": "tat punaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.90 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,12　ālambanasya　ālambanam asya　90(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 12,
+   "cited_ref": "407,12",
+   "old": "tadākāravacanādālambanasya",
+   "new": "tadākāravacanādālambanam asya",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.99 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,17　mārgajñānamārgânvayajñāne　本文に対する注参照。　99(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 17,
+   "cited_ref": "407,17",
+   "old": "pratyutpanne mārgajñānamārgānvayajñāne",
+   "new": "pratyutpanne mārgajñānamārgānvayajñāne",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "doubts",
+   "comment": "Table (407,17) gives no reading but refers to the note on the translation (book p.99 n.1: 本文に対する注参照); that note lies outside this page range. new = old as placeholder."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 407,18　punarāgatāni　anāgatāni　100(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 18,
+   "cited_ref": "407,18",
+   "old": "mārgajñānamārgānvayajñāne purāgatāni",
+   "new": "mārgajñānamārgānvayajñāne anāgatāni",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: Pradhan punarāgatāni -> anāgatāni; our transcription reads purāgatāni."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 408,3　sarāgabhāvanā mārge　°bhāvanāmārge　100(3)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 408,
+   "pradhan_line": 3,
+   "cited_ref": "408,3",
+   "old": "sarāgabhāvanā mārge",
+   "new": "sarāgabhāvanāmārge",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.9)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 408,21　savṛti-　saṃvṛti-　100(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 408,
+   "pradhan_line": 21,
+   "cited_ref": "408,21",
+   "old": "tayoḥ saṃvṛtijñānasyāpi bhāvanā",
+   "new": "tayoḥ saṃvṛtijñānasyāpi bhāvanā",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: savṛti- -> saṃvṛti- at 408,21; our transcription already reads saṃvṛti (last occurrence on the page, presumed to be line 21)."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.10)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 409,15　kāmavairāgye　kāmadhātuvairāgye　100(10)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 409,
+   "pradhan_line": 15,
+   "cited_ref": "409,15",
+   "old": "kāmavairāgye navamo",
+   "new": "kāmadhātuvairāgye navamo",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.12)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 409,16　vimuktimārgaḥ　°mārgāḥ　100(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 409,
+   "pradhan_line": 16,
+   "cited_ref": "409,16",
+   "old": "vimuktimārgaḥ akopyaprativedho'ṣṭau",
+   "new": "vimuktimārgāḥ akopyaprativedho'ṣṭau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.100 n.13)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 409,16　akopyaprativedho　°prativedhe　100(13)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 409,
+   "pradhan_line": 16,
+   "cited_ref": "409,16",
+   "old": "akopyaprativedho'ṣṭau",
+   "new": "akopyaprativedhe 'ṣṭau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.108 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 410,6　câdhaś ca　vâdhaś ca　108(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 410,
+   "pradhan_line": 6,
+   "cited_ref": "410,6",
+   "old": "cādhaśca bhāvyate",
+   "new": "vādhaśca bhāvyate",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.109 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 410,13　°rājyaprāptau　°rājye prāptau　109(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 410,
+   "pradhan_line": 13,
+   "cited_ref": "410,13",
+   "old": "ādhirājyaprāptau",
+   "new": "ādhirājye prāptau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.112 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 411,5　kleśā　keśā　112(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 411,
+   "pradhan_line": 5,
+   "cited_ref": "411,5",
+   "old": "kle-śā\" iti",
+   "new": "keśā\" iti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has a line-break hyphen: kle-śā."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.112 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 411,6　-nirdhāva-　-nirdhāvana-　112(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 411,
+   "pradhan_line": 6,
+   "cited_ref": "411,6",
+   "old": "pratipakṣanirdhāva bhāvanāntarbhūte",
+   "new": "pratipakṣanirdhāvanabhāvanāntarbhūte",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 412,2　sarvatragāminī prati-　°gāminīprati-　126(1)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 412,
+   "pradhan_line": 2,
+   "cited_ref": "412,2",
+   "old": "sarvatragāminī pratipajjñānabalaṃ",
+   "new": "sarvatragāminīpratipajjñānabalaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 412,16　tad etad daśavidhaṃ　tad eva daśavidhaṃ　126(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 412,
+   "pradhan_line": 16,
+   "cited_ref": "412,16",
+   "old": "tadetaddaśavidhaṃ",
+   "new": "tadeva daśavidhaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,3　nārāyaṇabalaṃ　nārāyaṇaṃ balaṃ　126(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 413,
+   "pradhan_line": 3,
+   "cited_ref": "413,3",
+   "old": "nārāyaṇabalaṃ kāye,",
+   "new": "nārāyaṇaṃ balaṃ kāye,",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,4　barṇayati　varṇayanti　126(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 413,
+   "pradhan_line": 4,
+   "cited_ref": "413,4",
+   "old": "balaṃ varṇayati",
+   "new": "balaṃ varṇayanti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed barṇayati per the book; our transcription already has v but still reads the singular."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.10)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,13　-cānūra-　-cāṇūra-　126(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 413,
+   "pradhan_line": 13,
+   "cited_ref": "413,13",
+   "old": "varāṅgacānūranārāyaṇānāṃ",
+   "new": "varāṅgacāṇūranārāyaṇānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.11)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,14　tat dviguṇaṃ　taddviguṇaṃ　126(11)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 413,
+   "pradhan_line": 14,
+   "cited_ref": "413,14",
+   "old": "tat dviguṇaṃ",
+   "new": "taddviguṇaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.12)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,14　-svabhāvaṃ　-svabhāvaḥ　126(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 413,
+   "pradhan_line": 14,
+   "cited_ref": "413,14",
+   "old": "spraṣṭavyāyatanasvabhāvaṃ",
+   "new": "spraṣṭavyāyatanasvabhāvaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.126 n.13)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 413,16　eva　eva veditavyaḥ　126(13)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 413,
+   "pradhan_line": 16,
+   "cited_ref": "413,16",
+   "old": "mahābhūtaviśeṣa eva /",
+   "new": "mahābhūtaviśeṣa eva veditavyaḥ /",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.131 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 414,8　jñānakṛtaṃ　jñānakṛtaṃ tu　131(1)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 414,
+   "pradhan_line": 8,
+   "cited_ref": "414,8",
+   "old": "jñānakṛtaṃ vaiśāradyaṃ",
+   "new": "jñānakṛtaṃ tu vaiśāradyaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.135 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 414,15　tadanutpādād āścaryaṃ　tadanutpāda āścaryaṃ　135(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 414,
+   "pradhan_line": 15,
+   "cited_ref": "414,15",
+   "old": "tadanutpādādāścaryaṃ",
+   "new": "tadanutpāda āścaryaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.139 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 415,3　traidhātuka-　traidhātukasattva-　139(2)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 415,
+   "pradhan_line": 3,
+   "cited_ref": "415,3",
+   "old": "ālambanena traidhātukālambanāt",
+   "new": "ālambanena traidhātukasattvālambanāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.146 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 415,14　sarva-　pūrva-　146(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 415,
+   "pradhan_line": 14,
+   "cited_ref": "415,14",
+   "old": "sarva puṇyajñāna",
+   "new": "pūrvapuṇyajñāna",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.146 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 415,18　tīvrapremagauravaṃ　tīvraṃ prema gauravaṃ　146(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 415,
+   "pradhan_line": 18,
+   "cited_ref": "415,18",
+   "old": "tīvrapremagauravaṃ",
+   "new": "tīvraṃ prema gauravaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "14",
+   "note": "table (ref. to book p.146 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 415,21　yānatrayasugati prati°　yānatrayasugatiprati°　146(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 415,
+   "pradhan_line": 21,
+   "cited_ref": "415,21",
+   "old": "yānatrayasugatipratiṣṭhāpana",
+   "new": "yānatrayasugatipratiṣṭhāpana",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.146 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 416,3　-bahutvapraveśana vaśi°　-bahupraveśavaśi°　146(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 416,
+   "pradhan_line": 3,
+   "cited_ref": "416,3",
+   "old": "gamanālpabahutvapraveśana vaśitvasaṃpat",
+   "new": "gamanālpabahupraveśavaśitvasaṃpat",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.146 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 416,5　-sārāsthisaṃpat　-sārāsthiśarīratāsaṃpat　146(6)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 416,
+   "pradhan_line": 5,
+   "cited_ref": "416,5",
+   "old": "vajrasārāsthisaṃpat",
+   "new": "vajrasārāsthiśarīratāsaṃpat",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.146 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 416,10　ekāntike nâbhi°　ekāntikenâbhi°　146(7)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 416,
+   "pradhan_line": 10,
+   "cited_ref": "416,10",
+   "old": "ekāntike nābhiprasannā",
+   "new": "ekāntikenābhiprasannā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.146 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 416,14　'nyān　'lpān　146(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 416,
+   "pradhan_line": 14,
+   "cited_ref": "416,14",
+   "old": "ye'nyānāpi jine",
+   "new": "ye'lpānapi jine",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.151 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 417,17　-svabhūmyālambana tvāt　-svabhūmyālambanatvāt　151(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 417,
+   "pradhan_line": 17,
+   "cited_ref": "417,17",
+   "old": "svabhūmyālambana tvāt",
+   "new": "svabhūmyālambanatvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.153 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 418,4　niṣpanna-　niṣyanda-　153(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 4,
+   "cited_ref": "418,4",
+   "old": "niṣpannacaritaviśeṣāt",
+   "new": "niṣyandacaritaviśeṣāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.153 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 418,6　sarvas tat-　yāvāṃs tat-　153(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 6,
+   "cited_ref": "418,6",
+   "old": "sarvastatsamādhiviṣayaḥ",
+   "new": "yāvāṃstatsamādhiviṣayaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 418,13　arthavācitā　arthavāci tā　159(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 418,
+   "pradhan_line": 13,
+   "cited_ref": "418,13",
+   "old": "kāyeṣvarthavācitā",
+   "new": "kāyeṣvarthavāci tā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 418,13　avivartyajñānaṃ　avivartyaṃ jñānaṃ　159(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 13,
+   "cited_ref": "418,13",
+   "old": "avivartyajñānaṃ dharmārtha",
+   "new": "avivartyaṃ jñānaṃ dharmārtha",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 418,16　pratibhānasavit　pratibhānapratisaṃvit　159(4)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 418,
+   "pradhan_line": 16,
+   "cited_ref": "418,16",
+   "old": "jñānaṃ pratibhānasaṃvit",
+   "new": "jñānaṃ pratibhānapratisaṃvit",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed pratibhānasavit per the book; our transcription reads pratibhānasaṃvit."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 419,10　-ālambanasvabhāvatvāt　-ālambanatvāt　159(5)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 419,
+   "pradhan_line": 10,
+   "cited_ref": "419,10",
+   "old": "vāgālambanasvabhāvatvāt",
+   "new": "vāgālambanatvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 419,14　°yābhābāt　°yābhāvāt　159(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 14,
+   "cited_ref": "419,14",
+   "old": "nāmakā-yābhāvāt",
+   "new": "nāmakā-yābhāvāt",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed °yābhābāt per the book; our transcription already reads yābhāvāt."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 419,17　eva nirdeśaḥ　evaṃnirdeśaḥ　159(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 17,
+   "cited_ref": "419,17",
+   "old": "pratisaṃvidāmeva nirdeśaḥ",
+   "new": "pratisaṃvidāmevaṃnirdeśaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 419,18　dharmāvipratisaṃvida　dharmâdipratisaṃvida　159(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 18,
+   "cited_ref": "419,18",
+   "old": "dharmāvipratisaṃvida\"",
+   "new": "dharmādipratisaṃvida\"",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.159 n.10)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 419,19　ity ebamādi　ity evamādi　159(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 19,
+   "cited_ref": "419,19",
+   "old": "rūpamityevamādi",
+   "new": "rūpamityevamādi",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed ity ebamādi per the book; our transcription already reads ityevamādi."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.162 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 420,18　pragatāntakoṭir　pragatāntā koṭir　162(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 420,
+   "pradhan_line": 18,
+   "cited_ref": "420,18",
+   "old": "pragatā'ntakoṭirasyeti",
+   "new": "pragatāntā koṭirasyeti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan pragatāntakoṭir per the book; our transcription has pragatā'ntakoṭir."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.163 n.1)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 420,20　buddhaguṇāḥ　ṣaḍguṇāḥ　163(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 420,
+   "pradhan_line": 20,
+   "cited_ref": "420,20",
+   "old": "punaḥ buddhaguṇāḥ",
+   "new": "punaḥ ṣaḍguṇāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 421,18　daśa　daśa vā　174(2)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 421,
+   "pradhan_line": 18,
+   "cited_ref": "421,18",
+   "old": "daśa jñānānīti",
+   "new": "daśa vā jñānānīti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 422,3　rūpatirthyābhi°　rūpatīrthyābhi°　174(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 3,
+   "cited_ref": "422,3",
+   "old": "rūpatirthyābhiniṣpādyatvāt",
+   "new": "rūpatīrthyābhiniṣpādyatvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 422,4　°āntaraṃ maraṇā°　°āntarasmaraṇā°　174(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 4,
+   "cited_ref": "422,4",
+   "old": "anupūrvāvasthāntara maraṇābhiniṣpatteḥ",
+   "new": "anupūrvāvasthāntarasmaraṇābhiniṣpatteḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan °āntaraṃ maraṇā° per the book; our transcription reads °āntara maraṇā°."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 422,7　°manovijñāno　°manovijñānasya　174(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 7,
+   "cited_ref": "422,7",
+   "old": "niruddhamanovijñāno",
+   "new": "niruddhamanovijñānasya",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 422,9　°kṣaṇaṃ maraṇe　°kṣaṇasmaraṇe　174(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 9,
+   "cited_ref": "422,9",
+   "old": "syaikakṣaṇaṃ maraṇe'pi",
+   "new": "syaikakṣaṇasmaraṇe'pi",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.9)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 422,22　trīpyupa°　trīṇy upa°　174(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 422,
+   "pradhan_line": 22,
+   "cited_ref": "422,22",
+   "old": "trīpyupasthānāni",
+   "new": "trīṇyupasthānāni",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.174 n.11)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 423,4　ādyaṃ smṛty-　ādyaṃ smṛtyupasthānaṃ kāyasmṛty-　174(11)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 423,
+   "pradhan_line": 4,
+   "cited_ref": "423,4",
+   "old": "ādyaṃ smṛtyupasthānamityarthaḥ",
+   "new": "ādyaṃ smṛtyupasthānaṃ kāyasmṛtyupasthānamityarthaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.179 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 424,4　ki　kiṃ　179(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 4,
+   "cited_ref": "424,4",
+   "old": "kiṃ punarete abhijñe",
+   "new": "kiṃ punarete abhijñe",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed ki per the book; our transcription already reads kiṃ."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.179 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 424,5　nocyete　neṣyete　179(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 5,
+   "cited_ref": "424,5",
+   "old": "śaikṣyasya nocyete",
+   "new": "śaikṣyasya neṣyete",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "First of two occurrences of nocyete (in the question kiṃ punar ete abhijñe śaikṣyasya nocyete)."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.182 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 424,15　anuśāsanaṃ prātihāryam　anuśāsanaprātihāryam　182(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 424,
+   "pradhan_line": 15,
+   "cited_ref": "424,15",
+   "old": "anuśāsanaṃ prātihāryamagryam",
+   "new": "anuśāsanaprātihāryamagryam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.182 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 424,17　vidyayā vikriyete　vidyayāpi kriyete　182(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 424,
+   "pradhan_line": 17,
+   "cited_ref": "424,17",
+   "old": "vidyayā vikriyete",
+   "new": "vidyayāpi kriyete",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.182 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 424,18　anyathā　anyayā　182(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 425,
+   "pradhan_line": null,
+   "cited_ref": "424,18",
+   "old": "śāsanam anyathā śakyaṃ",
+   "new": "śāsanam anyayā śakyaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book gives 424,18; in our transcription the words fall at the top of p.425."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.182 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 425,1　śakyaṃ kartum avyabhicāritvāt / pradhānam āvarjanamātraṃ　śakyaṃ kartum / avyabhicāritvād etat pradhānam / āvarjanamātraṃ　182(7)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 425,
+   "pradhan_line": 1,
+   "cited_ref": "425,1",
+   "old": "śakyaṃ kartumavyabhicāritvāt / pradhānamāvarjanamātraṃ",
+   "new": "śakyaṃ kartum / avyabhicāritvād etat pradhānam / āvarjanamātraṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.182 n.8)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 425,2　ity evāvaśyam　idam evâgryam /　182(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 425,
+   "pradhan_line": 2,
+   "cited_ref": "425,2",
+   "old": "upāyopadeśādityevāvaśyam ṛddhir",
+   "new": "upāyopadeśāt idam evāgryam / ṛddhir",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 426,7　dvyāyātanaṃ　dvyāyatanaṃ　192(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 426,
+   "pradhan_line": 7,
+   "cited_ref": "426,7",
+   "old": "dvacāyātanaṃ nirmiṇotī",
+   "new": "dvyāyatanaṃ nirmiṇotī",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed dvyāyātanaṃ per the book; our transcription has the OCR error dvacāyātanaṃ."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 426,10　cartudaśa　caturdaśa　192(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 426,
+   "pradhan_line": 10,
+   "cited_ref": "426,10",
+   "old": "nirmāṇacittaistāni caturdaśa",
+   "new": "nirmāṇacittaistāni caturdaśa",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed cartudaśa per the book; our transcription already reads caturdaśa."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.7)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 427,2　antaraṃ　anantaraṃ　192(7)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 427,
+   "pradhan_line": 2,
+   "cited_ref": "427,2",
+   "old": "śuddhakāddhyānādantaraṃ",
+   "new": "śuddhakāddhyānādanantaraṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.6)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 427,2　nirmāṇacitam　nirmāṇacittam　192(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 427,
+   "pradhan_line": 2,
+   "cited_ref": "427,2",
+   "old": "antaraṃ nirmāṇacittamutpadyate",
+   "new": "antaraṃ nirmāṇacittamutpadyate",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed nirmāṇacitam per the book; our transcription already reads nirmāṇacittam."
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.9)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 427,16　saha nirmitāḥ　sarvanirmitāḥ　192(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 427,
+   "pradhan_line": 16,
+   "cited_ref": "427,16",
+   "old": "saha nirmitāḥ",
+   "new": "sarvanirmitāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.11)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 428,1　manasā　vijñaptisamutthāpakena manasā　192(11)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 428,
+   "pradhan_line": 1,
+   "cited_ref": "428,1",
+   "old": "'nyena manasā vācaṃ",
+   "new": "'nyena vijñaptisamutthāpakena manasā vācaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 207,
+   "printed_page": "15",
+   "note": "table (ref. to book p.192 n.12)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 428,1　ki　kiṃ　192(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 1,
+   "cited_ref": "428,1",
+   "old": "kiṃ jīvita",
+   "new": "kiṃ jīvita",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed ki per the book; our transcription already reads kiṃ."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.192 n.14)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 428,6　adhiṣṭhānāt　anadhiṣṭhānāt　192(14)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 6,
+   "cited_ref": "428,6",
+   "old": "māṃsādīnāmadhiṣṭhānāt",
+   "new": "māṃsādīnāmanadhiṣṭhānāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.192 n.15)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 428,18　°rddhibhāvanāmayī　°rddhiḥ bhā°　192(15)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 428,
+   "pradhan_line": 18,
+   "cited_ref": "428,18",
+   "old": "dvividhaddibhāvanāmayī",
+   "new": "dvividharddhiḥ bhāvanāmayī",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan °rddhibhāvanāmayī per the book; our transcription has the OCR error dvividhaddi°."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.198 n.2)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 430,2　saha śrāvako　mahāśrāvako　198(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 2,
+   "cited_ref": "430,2",
+   "old": "saha śrāvako'pi",
+   "new": "mahāśrāvako'pi",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.198 n.3)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 430,6　upapattipratilabhyam　upapattipratilabdham　198(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 6,
+   "cited_ref": "430,6",
+   "old": "upapattipratilabhyamasti",
+   "new": "upapattipratilabdhamasti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.198 n.4)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 430,8　antarībhavaḥ　antarābhavaḥ　198(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 430,
+   "pradhan_line": 8,
+   "cited_ref": "430,8",
+   "old": "nāntarībhavaḥ",
+   "new": "nāntarābhavaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.198 n.5)",
+   "quote": "智品本論訂正案（頁行 原文 訂正案 備考）: 431,1　-prātilambhikam　-pratilambhikam　198(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 431,
+   "pradhan_line": 1,
+   "cited_ref": "431,1",
+   "old": "upapattiprātilambhikam",
+   "new": "upapattipratilambhikam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.203 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 432,3　asya svabhāvānāṃ　anyasvabhāvānāṃ　203(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 432,
+   "pradhan_line": 3,
+   "cited_ref": "432,3",
+   "old": "asya svabhāvānāṃ",
+   "new": "anyasvabhāvānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.212 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 433,16　saṃyuktaṃ　saṃprayuktaṃ　212(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 433,
+   "pradhan_line": 16,
+   "cited_ref": "433,16",
+   "old": "vicāraprītisukhasaṃyuktaṃ",
+   "new": "vicāraprītisukhasaṃprayuktaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.215 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,3　catuskandhāḥ　catuḥskandhāḥ　215(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 3,
+   "cited_ref": "434,3",
+   "old": "saparivārāḥ 1 catuskandhāḥ",
+   "new": "saparivārāḥ 1 catuḥskandhāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.215 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,8　vimucyate　vivicyate　215(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 8,
+   "cited_ref": "434,8",
+   "old": "mārgeṇādhastādvimucyate",
+   "new": "mārgeṇādhastādvivicyate",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,11　catuskandhā　catuḥskandhā　229(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 11,
+   "cited_ref": "434,11",
+   "old": "\"catuskandhā\" iti",
+   "new": "\"catuḥskandhā\" iti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,14　-saṃvaravac cet /　-saṃvaravac cet / na　229(3)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 434,
+   "pradhan_line": 14,
+   "cited_ref": "434,14",
+   "old": "anāsravasaṃvaravaccet/",
+   "new": "anāsravasaṃvaravaccet/ na",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,15　tadīṣadrūpā　ta īṣadrūpā　229(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 15,
+   "cited_ref": "434,15",
+   "old": "kathaṃ tadīṣadrūpā",
+   "new": "kathaṃ ta īṣadrūpā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.12)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,22　saṃpradhāryaṃ　saṃpradhāryatvāt　229(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 22,
+   "cited_ref": "434,22",
+   "old": "saṃpradhāryaṃ tāvadetad",
+   "new": "saṃpradhāryatvāt tāvadetad",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.15)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 434,23　nāma　eva　229(15)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 23,
+   "cited_ref": "434,23",
+   "old": "kāmarūpāvacaraṃ nāma saṃdhāyokta",
+   "new": "kāmarūpāvacaraṃ eva saṃdhāyokta",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.16)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 435,2　pratyayam uktam　pratyaya uktam　229(16)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 2,
+   "cited_ref": "435,2",
+   "old": "pratyayamuktamāhosvit",
+   "new": "pratyaya uktamāhosvit",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.229 n.19)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 435,5　nāmāśritatvam　vijñānāśritatvam　229(19)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 5,
+   "cited_ref": "435,5",
+   "old": "nāmāśritatvamaviśeṣavacanāt",
+   "new": "vijñānāśritatvamaviśeṣavacanāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.230 n.27)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 435,11　ārūpya-　ārūpyatva-　230(27)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 435,
+   "pradhan_line": 11,
+   "cited_ref": "435,11",
+   "old": "niḥsaraṇatvādārūpyaprasaṅgaḥ",
+   "new": "niḥsaraṇatvādārūpyatvaprasaṅgaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.230 n.28)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 435,12　vedanāniḥsaraṇāt　vedanādiniḥsaraṇāt　230(28)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 435,
+   "pradhan_line": 12,
+   "cited_ref": "435,12",
+   "old": "adhobhūmikavedanāniḥsaraṇāt",
+   "new": "adhobhūmikavedanādiniḥsaraṇāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.230 n.32)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 435,21　kavaḍīkārāntareṇa　kavaḍīkārāhāreṇa　230(32)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 21,
+   "cited_ref": "435,21",
+   "old": "kavaḍīkārāntareṇā'pi",
+   "new": "kavaḍīkārāhāreṇā'pi",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.237 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 436,5　eva　evaṃ　237(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 436,
+   "pradhan_line": 5,
+   "cited_ref": "436,5",
+   "old": "kiṃcidityeva manasikurvāṇa",
+   "new": "kiṃcidityevaṃ manasikurvāṇa",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.237 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 436,9　saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ　saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ　237(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 436,
+   "pradhan_line": 9,
+   "cited_ref": "436,9",
+   "old": "saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ",
+   "new": "saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.237 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 436,9　āsaṃjñikasaṃmohaḥ　āsaṃjñikaṃ saṃmohaḥ　237(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 436,
+   "pradhan_line": 9,
+   "cited_ref": "436,9",
+   "old": "āsaṃjñikasaṃmohaḥ",
+   "new": "āsaṃjñikaṃ saṃmohaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.240 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 437,7　lobhādi śuddha-　lobhādiśuddha-　240(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 437,
+   "pradhan_line": 7,
+   "cited_ref": "437,7",
+   "old": "'lobhādi śuddhadharmayogāt",
+   "new": "'lobhādiśuddhadharmayogāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.242 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 437,13　dhyānāny eva bhavanti　dhyānāny evāṅgavanti　242(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 437,
+   "pradhan_line": 13,
+   "cited_ref": "437,13",
+   "old": "dhyānānyeva bhavanti'",
+   "new": "dhyānānyevāṅgavanti'",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.243 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 437,16　bhāge　dhyāne　243(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 437,
+   "pradhan_line": 16,
+   "cited_ref": "437,16",
+   "old": "prathame bhāge",
+   "new": "prathame dhyāne",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.246 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 438,12　ataevocyate　ata evocyate　246(3)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 438,
+   "pradhan_line": 12,
+   "cited_ref": "438,12",
+   "old": "ataevocyate",
+   "new": "ata evocyate",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.246 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 438,16　vedanāsukhaṃ　vedanā sukhaṃ　246(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 438,
+   "pradhan_line": 16,
+   "cited_ref": "438,16",
+   "old": "yasmāttadvedanāsukhaṃ",
+   "new": "yasmāttadvedanā sukhaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.256 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 439,3　sātaṃ　śātaṃ　256(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 3,
+   "cited_ref": "439,3",
+   "old": "sātaṃ veditaṃ",
+   "new": "śātaṃ veditaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.256 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 439,4　pāṭhaḥ / kenāpi　pāṭhaḥ kenāpi /　256(3)",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 439,
+   "pradhan_line": 4,
+   "cited_ref": "439,4",
+   "old": "pāṭhaḥ / kenāpi",
+   "new": "pāṭhaḥ kenāpi /",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.256 n.6)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 439,8　tadvṛddhiḥ　tadvṛddheḥ　256(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 8,
+   "cited_ref": "439,8",
+   "old": "tadvṛddhiḥ/ pūrvikābhyas",
+   "new": "tadvṛddheḥ/ pūrvikābhyas",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.256 n.5)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 439,8　pūrvikābhyas　pūrvikābhyāṃ　256(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 8,
+   "cited_ref": "439,8",
+   "old": "pūrvikābhyastādviśeṣāt",
+   "new": "pūrvikābhyāṃ tādviśeṣāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.256 n.14)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 439,17　cakṣur yāvad eva spraṣṭavyam　yāvad eva cakṣur yāvat spraṣṭavyam　256(14)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 17,
+   "cited_ref": "439,17",
+   "old": "cakṣuryāvadeva spraṣṭavyami\"tyasya",
+   "new": "yāvadeva cakṣuryāvat spraṣṭavyami\"tyasya",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.257 n.21)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 440,4　prajñāntam　prajñaptāḥ　257(21)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 440,
+   "pradhan_line": 4,
+   "cited_ref": "440,4",
+   "old": "prajñāntam / tasmād",
+   "new": "prajñaptāḥ / tasmād",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "16",
+   "note": "table (ref. to book p.267 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 441,17　nirvāta-　nivāta-　267(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 441,
+   "pradhan_line": 17,
+   "cited_ref": "441,17",
+   "old": "nirvātapradīpa",
+   "new": "nivātapradīpa",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.268 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 442,2　pravido　ca vido　268(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 2,
+   "cited_ref": "442,2",
+   "old": "upekṣā pravido",
+   "new": "upekṣā ca vido",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.268 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 442,3　-dhyānotpattau　-dhyānopapattau　268(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 3,
+   "cited_ref": "442,3",
+   "old": "prathamadhyānotpattau",
+   "new": "prathamadhyānopapattau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.268 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 442,5　asya vijñāna-　anyavijñāna-　268(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 5,
+   "cited_ref": "442,5",
+   "old": "nāstyasya vijñānakāyābhāvāt",
+   "new": "nāstyanyavijñānakāyābhāvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.270 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 442,8　cāvijñaptiṃ　ca vijñaptiṃ　270(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 8,
+   "cited_ref": "442,8",
+   "old": "kathaṃ cāvijñapti samutthāpayanti",
+   "new": "kathaṃ ca vijñaptiṃ samutthāpayanti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.274 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 442,21　vā　'pi　274(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 21,
+   "cited_ref": "442,21",
+   "old": "parihāṇito vā 5 hāna",
+   "new": "parihāṇito 'pi 5 hāna",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.274 n.6)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 443,4　utpadyamāno　upapadyamāno　274(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 443,
+   "pradhan_line": 4,
+   "cited_ref": "443,4",
+   "old": "brahmaloka utpadyamāno labhate",
+   "new": "brahmaloka upapadyamāno labhate",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.274 n.7)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 443,4　tasmāt punaḥ　tasmāt　274(7)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 443,
+   "pradhan_line": 4,
+   "cited_ref": "443,4",
+   "old": "tasmāt punaḥ kāmadhātāv",
+   "new": "tasmāt kāmadhātāv",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.280 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 443,13　upapadyante　utpadyante　280(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 443,
+   "pradhan_line": 13,
+   "cited_ref": "443,13",
+   "old": "katyupapadyante?",
+   "new": "katyutpadyante?",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.280 n.7)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 444,11　evaṃ　ekaṃ　280(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 444,
+   "pradhan_line": 11,
+   "cited_ref": "444,11",
+   "old": "evaṃ cādharaśuddhakam",
+   "new": "ekaṃ cādharaśuddhakam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.284 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 445,18　bhūmīḥ /　/ bhūmīḥ　284(4)",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 445,
+   "pradhan_line": 18,
+   "cited_ref": "445,18",
+   "old": "dvidhā bhūmīraṣṭau",
+   "new": "dvidhā / bhūmīraṣṭau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: 'bhūmīḥ /' -> '/ bhūmīḥ' (daṇḍa before bhūmīḥ, i.e. gatvāgamya dvidhā / bhūmīr aṣṭau ...). Our transcription has no daṇḍa in the kārikā here."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.287 n.7)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 446,16　tasmāt　yasmāt　287(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 446,
+   "pradhan_line": 16,
+   "cited_ref": "446,16",
+   "old": "tasmāttasya vṛthā",
+   "new": "yasmāttasya vṛthā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.289 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 447,9　-pakṣyo　-pakṣo　289(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 447,
+   "pradhan_line": 9,
+   "cited_ref": "447,9",
+   "old": "sarvānvayajñānapakṣayo",
+   "new": "sarvānvayajñānapakṣo",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan -pakṣyo per the book; our transcription reads pakṣayo."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.292 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 447,10　dhyānānāṃ rūpyārūpyāṇām　dhyānārūpyāṇām　292(1)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 447,
+   "pradhan_line": 10,
+   "cited_ref": "447,10",
+   "old": "dhyānānāṃ rūpyārūpyāṇām",
+   "new": "dhyānārūpyāṇām",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.297 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 448,7　nānārtham /　nānārtham / nānārtham /　297(2)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 448,
+   "pradhan_line": 7,
+   "cited_ref": "448,7",
+   "old": "āhosvinnānārtham ?",
+   "new": "āhosvinnānārtham / nānārtham /",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.297 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 448,10　dhyānam　prathamadhyānam　297(3)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 448,
+   "pradhan_line": 10,
+   "cited_ref": "448,10",
+   "old": "dhyānameva hi vitark",
+   "new": "prathamadhyānameva hi vitark",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book 448,10 dhyānam -> prathamadhyānam; located at the sentence after kārikā 22 (dhyānam eva hi vitarkāsaṃprayuktaṃ dhyānāntaram)."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.302 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 449,9　samākāraiḥ　śamākāraiḥ　302(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 449,
+   "pradhan_line": 9,
+   "cited_ref": "449,9",
+   "old": "ānimittaḥ samākāraiḥ",
+   "new": "ānimittaḥ śamākāraiḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.302 n.8)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 449,11　-lakṣaṇanimittāni　-lakṣaṇāni nimittāni　302(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 449,
+   "pradhan_line": 11,
+   "cited_ref": "449,11",
+   "old": "trisaṃskṛtalakṣaṇanimittāni",
+   "new": "trisaṃskṛtalakṣaṇāni nimittāni",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.313 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 451,12　-vihārāyāpari-　-vihārāya pari-　313(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 451,
+   "pradhan_line": 12,
+   "cited_ref": "451,12",
+   "old": "sukhavihārāyāparihīṇordhvo",
+   "new": "sukhavihārāya parihīṇordhvo",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.313 n.5)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 451,18　dhyāne sāsrava-　dhyāna āsrava-　313(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 451,
+   "pradhan_line": 18,
+   "cited_ref": "451,18",
+   "old": "yo dhyāne 'sāsravakṣayabhāvanā",
+   "new": "yo dhyāna āsravakṣayabhāvanā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.313 n.6)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 451,20　caturbhya　caturtha　313(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 452,
+   "pradhan_line": null,
+   "cited_ref": "451,20",
+   "old": "ataścaturbhya evāha",
+   "new": "ataścaturtha evāha",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book gives 451,20; in our transcription the passage is at the top of p.452."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.321 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 453,10　adhimucyeteti　adhimucyeti　321(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 453,
+   "pradhan_line": 10,
+   "cited_ref": "453,10",
+   "old": "diśamadhimucyeteti",
+   "new": "diśamadhimucyeti",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.323 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 453,15　dhyāneṣu ca / saprayogamaulagrahaṇāt　dhyāneṣu ca /　323(1)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 453,
+   "pradhan_line": 15,
+   "cited_ref": "453,15",
+   "old": "dhyāneṣu ca / saprayogamaulagrahaṇāt",
+   "new": "dhyāneṣu ca /",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.325 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 453,22　prahāṇa-　prahīṇa-　325(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 453,
+   "pradhan_line": 22,
+   "cited_ref": "453,22",
+   "old": "na taiḥ prahāṇaṃ",
+   "new": "na taiḥ prahīṇaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Table: prahāṇa- -> prahīṇa- (453,22, last line of the page); cf. Pradhan's footnote: Y. prahīṇa."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.328 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,8　tat sukham　tatsukham　328(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 454,
+   "pradhan_line": 8,
+   "cited_ref": "454,8",
+   "old": "mṛdau tat sukham",
+   "new": "mṛdau tatsukham",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.328 n.7)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,11　samucchinna kuśalamūle　samucchinnakuśalamūle　328(7)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 454,
+   "pradhan_line": 11,
+   "cited_ref": "454,11",
+   "old": "samucchinnakuśalamūle 6",
+   "new": "samucchinnakuśalamūle 6",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.328 n.9)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,12　pūrvaṃ puṇyāpuṇya-　pūrvapuṇyāpuṇya-　328(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 12,
+   "cited_ref": "454,12",
+   "old": "pūrvaṃ 8 puṇyāpuṇyaphala",
+   "new": "pūrvapuṇyāpuṇyaphala",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has Pradhan's footnote marker 8 between the words."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.328 n.10)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,13　apy evaṃ　apy eva　328(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 13,
+   "cited_ref": "454,13",
+   "old": "apyevaṃ duḥkhād",
+   "new": "apyeva duḥkhād",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.328 n.11)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,14　apy evātipramoderann　apy evābhipramoderann　328(11)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 14,
+   "cited_ref": "454,14",
+   "old": "apyevātipramoderann",
+   "new": "apyevābhipramoderann",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.329 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,18　kin tu　nāvaśyaṃ sarvaiḥ kin tu　329(1)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 454,
+   "pradhan_line": 18,
+   "cited_ref": "454,18",
+   "old": "sarvaiḥ / kintu tryanvito",
+   "new": "sarvaiḥ / nāvaśyaṃ sarvaiḥ kintu tryanvito",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.331 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 455,1　adhyātmarūpasaṃjñī　adhyātmam arūpasaṃjñī　331(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 455,
+   "pradhan_line": 1,
+   "cited_ref": "455,1",
+   "old": "adhyātmarūpasaṃjñī bahirdhā",
+   "new": "adhyātmamarūpasaṃjñī bahirdhā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.331 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 454,24　tṛtīthaḥ　tṛtīyaḥ　331(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 455,
+   "pradhan_line": null,
+   "cited_ref": "454,24",
+   "old": "viharatīti tṛtīyaḥ",
+   "new": "viharatīti tṛtīyaḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book cites 454,24 (tṛtīthaḥ), evidently for 455,4; our transcription already reads tṛtīyaḥ."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.335 n.6)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 455,16　tadyathāmaraṇabhave　tadyathā maraṇabhave　335(6)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 455,
+   "pradhan_line": 16,
+   "cited_ref": "455,16",
+   "old": "asamāhitāstadyathāmaraṇabhave",
+   "new": "asamāhitāstadyathā maraṇabhave",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.335 n.10)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 456,4　saṃjñā sūkṣmaṃ　saṃjñāsūkṣmaṃ　335(10)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 456,
+   "pradhan_line": 4,
+   "cited_ref": "456,4",
+   "old": "saṃjñā sūkṣmaṃ",
+   "new": "saṃjñāsūkṣmaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.335 n.12)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 456,7　vā sāsraveṇa　vānāsraveṇa　335(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 456,
+   "pradhan_line": 7,
+   "cited_ref": "456,7",
+   "old": "vā sāsraveṇa",
+   "new": "vānāsraveṇa",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.340 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 456,15　tasmāc　kasmāc　340(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 456,
+   "pradhan_line": 15,
+   "cited_ref": "456,15",
+   "old": "tasmācchubhaṃ vimokṣam",
+   "new": "kasmācchubhaṃ vimokṣam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.349 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 457,16　alobhāṣṭau　alobho 'ṣṭau　349(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 457,
+   "pradhan_line": 16,
+   "cited_ref": "457,16",
+   "old": "teṣām alobhāṣṭau",
+   "new": "teṣām alobho'ṣṭau",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.349 n.5)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 458,3　kāmāvacararūpāyatanam　kāmāvacaraṃ rūpāyatanaṃ　349(5)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 458,
+   "pradhan_line": 3,
+   "cited_ref": "458,3",
+   "old": "kāmāvacararūpāyatanam",
+   "new": "kāmāvacaraṃ rūpāyatanam",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.354 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 458,17　upapattir　utpattir　354(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 458,
+   "pradhan_line": 17,
+   "cited_ref": "458,17",
+   "old": "samāpattīnāmupapattirhetu",
+   "new": "samāpattīnāmutpattirhetu",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.354 n.4)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 458,21　utpattum　upapattum　354(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": null,
+   "cited_ref": "458,21",
+   "old": "śakyamutpattum",
+   "new": "śakyamupapattum",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book gives 458,21; in our transcription the word is on p.459 (line 3: nahy adhastād avītarāgeṇordhvaṃ śakyam utpattum iti)."
+  },
+  {
+   "jp_page": 206,
+   "printed_page": "17",
+   "note": "table (ref. to book p.354 n.7)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 459,6　kṛtsnānāṃ　kuśalānāṃ　354(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 6,
+   "cited_ref": "459,6",
+   "old": "kṛtsnānāṃ dharmāṇā",
+   "new": "kuśalānāṃ dharmāṇā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Pradhan's footnote: Y. kuśalānāṃ."
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "18",
+   "note": "table (ref. to book p.356 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 459,7　yatreme īdṛśānāṃ　yatrema īdṛśā　356(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 7,
+   "cited_ref": "459,7",
+   "old": "yatreme īdṛśānāṃ",
+   "new": "yatrema īdṛśā",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Pradhan's footnotes: Y. ima, Y. īdṛśā."
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "18",
+   "note": "table (ref. to book p.358 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 459,20　nītyādisiddha　nītyā siddha　358(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 459,
+   "pradhan_line": 20,
+   "cited_ref": "459,20",
+   "old": "kāśmīravaibhāṣikanītisiddhaḥ",
+   "new": "kāśmīravaibhāṣikanītyā siddhaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": "Book quotes Pradhan as nītyādisiddha; our transcription reads nītisiddhaḥ."
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "18",
+   "note": "table (ref. to book p.362 n.1)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 460,4　śāstarilokacakṣuṣi　śāstari lokacakṣuṣi　362(1)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 460,
+   "pradhan_line": 4,
+   "cited_ref": "460,4",
+   "old": "śāstarilokacakṣuṣi",
+   "new": "śāstari lokacakṣuṣi",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "18",
+   "note": "table (ref. to book p.362 n.2)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 460,10　gaṇaghātibhir　guṇaghātibhir　362(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 460,
+   "pradhan_line": 10,
+   "cited_ref": "460,10",
+   "old": "gaṇaghātibhirmataiḥ",
+   "new": "guṇaghātibhirmataiḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 205,
+   "printed_page": "18",
+   "note": "table (ref. to book p.362 n.3)",
+   "quote": "定品本論訂正案（頁行 原文 訂正案 備考）: 460,10　mataiḥ　malaiḥ　362(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 460,
+   "pradhan_line": 10,
+   "cited_ref": "460,10",
+   "old": "ghātibhirmataiḥ niraṅkuśaiḥ",
+   "new": "ghātibhirmalaiḥ niraṅkuśaiḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table 智品・定品原文訂正表; grounds given in the translation note cited (備考)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 200,
+   "printed_page": "28",
+   "note": "table",
+   "quote": "補遺：平川索引による訂正箇所で上に未収のものを以下に補足する … 394,13　ataevôktaṃ　ata evôktaṃ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 394,
+   "pradhan_line": 13,
+   "cited_ref": "394,13",
+   "old": "ataevoktaṃ \"yāvat",
+   "new": "ata evoktaṃ \"yāvat",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 200,
+   "printed_page": "28",
+   "note": "table",
+   "quote": "補遺：平川索引による訂正箇所で上に未収のものを以下に補足する … 412,11　°nivisa°　°nivāsa°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 412,
+   "pradhan_line": 11,
+   "cited_ref": "412,11",
+   "old": "prāṅinavisacyuto",
+   "new": "prāṅnivāsacyuto",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan °nivisa° per the book (Devanagari OCR shows प्राङ्निस); our transcription reads prāṅinavisa."
+  },
+  {
+   "jp_page": 200,
+   "printed_page": "28",
+   "note": "table",
+   "quote": "補遺：平川索引による訂正箇所で上に未収のものを以下に補足する … 434,20　anyatra°　anyatra",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 434,
+   "pradhan_line": 20,
+   "cited_ref": "434,20",
+   "old": "anyatrarūpād",
+   "new": "anyatra rūpād",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 200,
+   "printed_page": "28",
+   "note": "table",
+   "quote": "補遺：平川索引による訂正箇所で上に未収のものを以下に補足する … 450,19　caite para°　caite 'para°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 450,
+   "pradhan_line": 19,
+   "cited_ref": "450,19",
+   "old": "caite parasamādhayaḥ",
+   "new": "caite 'parasamādhayaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  }
+ ]
+}

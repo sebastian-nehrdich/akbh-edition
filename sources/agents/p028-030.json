@@ -1,0 +1,441 @@
+{
+ "chunk": "p028-030",
+ "proposals": [
+  {
+   "page": 28,
+   "pradhan": "yad dṛṣṭvā rūpāṇi niruddhaṃ nirudhyate",
+   "proposed": "yad adṛṣṭvā rūpāṇi niruddhaṃ nirudhyate",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.21b line 3 (left half): 'ya da dṛ ṣṭvā rūpāṇi niruddhaṃ', i.e. yad adṛṣṭvā (separate da before dṛ); OCR 'yadadṛṣṭā'.",
+    "tib": "mig gang gis gzugs rnams ma mthong bar 'gags pa ... (D4091 106b-8); D4090 46b-2 gzugs rnams ma mthong bar 'gags pa: 'having NOT seen'.",
+    "xuanzang": "彼同分眼但有四種，謂不見色已正當滅及不生法 (不見色).",
+    "paramartha": "若眼根不見色、已滅、正滅、當滅 (不見色).",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The tatsabhāga eye is by definition the one that does not see (s1004 yo na svakarmakṛt); parallel for rūpa s1015 yāny adṛṣṭāny eva niruddhāni."
+   },
+   "ms_ref": [
+    {
+     "side": "1.21b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "yad adṛṣṭvā",
+    "Tib": "ma mthong bar 'gags pa",
+    "T1558": "不見色已正當滅",
+    "T1559": "不見色、已滅",
+    "Yaś": "—"
+   },
+   "rationale": "Pradhan's 'yad dṛṣṭvā' defines the tatsabhāga eye as one that has seen forms, the exact opposite of the definition (the sabhāga eye is the one that sees). MS, Tibetan and both Chinese versions all have the negation; cf. the parallel yāny adṛṣṭāny eva niruddhāni for rūpa."
+  },
+  {
+   "page": 28,
+   "pradhan": "tasmādeṣāṃ rūpādivadatideśaḥ",
+   "proposed": "tasmādeṣāṃ rūpavadevātideśaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.22a line 3 (right half): 'tasmād eṣāṃ rūpa[va]d evātideśaḥ' (OCR rūpavadevātideśaḥ); there is a small correction mark between rū and va but no -ādi.",
+    "tib": "de lta bas na de dag ni gzugs bzhin du bsgre'o (D4090 47a-1): 'like rūpa', no 'etc.'",
+    "xuanzang": "眼等不然，故如色說 (s1032): 'like rūpa'.",
+    "paramartha": "是故香等如色可得例說 ('like rūpa').",
+    "yasomitra": "y3956 na tu vaktavyaṃ yathā rūpam evaṃ gandhādaya iti — the atideśa in question is 'yathā rūpam'.",
+    "pradhan_fn": "none",
+    "other": "The atideśa being defended is s1027 yathā rūpam evaṃ śabdagandharasaspraṣṭavyadhātavaḥ; 'rūpādivat' would include gandha etc. themselves and makes the comparison circular."
+   },
+   "ms_ref": [
+    {
+     "side": "1.22a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "rūpavad evātideśaḥ",
+    "Tib": "gzugs bzhin du bsgre'o",
+    "T1558": "如色說",
+    "T1559": "如色",
+    "Yaś": "yathā rūpam evaṃ gandhādayaḥ"
+   },
+   "rationale": "The conclusion vindicates the extension 'as with rūpa, so with gandha etc.' (s1027); gandha etc. cannot be extended 'like rūpa etc.' since they are among rūpādi. MS reads rūpavad evātideśaḥ, and Tibetan and both Chinese versions have 'like rūpa' only."
+  },
+  {
+   "page": 28,
+   "pradhan": "sa eṣāmastīti sabhāgaḥ",
+   "proposed": "sa eṣāmastīti sabhāgāḥ",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.22a line 6 (right half): 'sa eṣām astīti sabhāgāḥ sparśasamā-' — gā with visarga, plural.",
+    "tib": "no help (s1037 not rendered separately).",
+    "xuanzang": "同有此分故名同分 (refers to the three, indriya-viṣaya-vijñāna).",
+    "paramartha": "no help",
+    "yasomitra": "y3983 saha bhāgena vartante sabhāgā iti; y3988 (on sparśasamānakāryatvād vā) 'sabhāgā iti prakṛtam' — the word carried over from the bhāṣya is plural sabhāgāḥ.",
+    "pradhan_fn": "none",
+    "other": "eṣām refers to indriyaviṣayavijñānānām; the predicate of 'those who have it' must be plural."
+   },
+   "ms_ref": [
+    {
+     "side": "1.22a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "sabhāgāḥ",
+    "Yaś": "sabhāgā iti prakṛtam"
+   },
+   "rationale": "'sa eṣām asti' (they have this bhāga) requires a plural predicate: the indriyas, viṣayas and vijñānas are sabhāgāḥ. MS reads the plural and Yaśomitra explicitly says the word 'sabhāgāḥ' carries over to the next clause."
+  },
+  {
+   "page": 29,
+   "pradhan": "āryamārgavirodhi-tvāt na tad darśanaprahātavyam",
+   "proposed": "āryamārgavirodhitvāt / na tad darśanaprahātavyam",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Images 1.22a line 11 (end) and 1.22b line 1 (start): '...kāyavākkarmāryamārgavirodhi | tvāt(?) / na tad darśanaprahātavyam eṣa hi saṃkṣepaḥ' — the final sign after tvā may be read as c (tvāc ca?), but there is a daṇḍa before 'na tad'.",
+    "tib": "... 'phags pa'i lam dang 'gal ba'i phyir mthong bas spang bar bya ba gzhan yang yod pa ma yin nam zhe na/ de dag ni mthong bas spang bar bya ba ma yin te: the reason belongs to the objection.",
+    "xuanzang": "豈不更有見所斷法，謂異生性及招惡趣身語業等，此與聖道極相違故。 (reason inside the question)",
+    "paramartha": "凡夫性能感惡道，身口二業與聖道相違故，此非見諦滅 (ambiguous).",
+    "yasomitra": "y4039–4043: āryamārgavirodhitvād iti ... tasmāt satkāyadṛṣṭyādivat tad ubhayaṃ darśanaheyam iti varṇayanti (Vātsīputrīya argument, i.e. part of the objection).",
+    "pradhan_fn": "p.29 fn 4 MS ...tavyameṣa",
+    "other": "Without a stop, the opponent's reason reads as the siddhāntin's reason for denying darśanaheyatva, which is the opposite of the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "1.22a",
+     "line": 11
+    },
+    {
+     "side": "1.22b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "...virodhitvā[t/c ca] / na tad",
+    "Tib": "'gal ba'i phyir ... yod pa ma yin nam zhe na/ de dag ni ... ma yin te",
+    "T1558": "此與聖道極相違故",
+    "Yaś": "āryamārgavirodhitvād iti (objection)"
+   },
+   "rationale": "'āryamārgavirodhitvāt' is the Vātsīputrīya opponent's reason for counting pṛthagjanatva and āpāyika karma as darśanaheya (Yaśomitra, Tibetan, Xuanzang). The sentence must end after it; 'na tad darśanaprahātavyam' begins the answer."
+  },
+  {
+   "page": 29,
+   "pradhan": "tatsamanvāgataṃ rūpaṃ kāyavākkarma",
+   "proposed": "tatsamanvāgamāt / rūpaṃ kāyavākkarma",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.22b line 2 (left half): 'tatsamanvāgata(ṃ) rūpa kāyavākkarma tasmān na' — the MS agrees with Pradhan's -gataṃ (Pradhan fn 8: MS rūpa).",
+    "tib": "dge ba'i rtsa ba kun tu chad pa dang 'dod chags dang bral ba rnams kyang de dang ldan pa'i phyir ro/ lus dang ngag gi las ni gzugs yin no (D4090 47a-31/33): ablative 'because they possess it', then new sentence 'bodily and vocal action is rūpa'.",
+    "xuanzang": "已離欲者斷善根者猶成就故 (ablative reason).",
+    "paramartha": "斷善根凡夫及離欲人與此相應故、身口二業是色故.",
+    "yasomitra": "y4053 pratīka: akliṣṭāvyākṛtaṃ ca pṛthagjanatvaṃ samucchinnakuśalamūlavītarāgāṇām api tatsamanvāgamād iti.",
+    "pradhan_fn": "p.29 fn 7 Y. samanvāgamāt; fn 8 MS rūpa.",
+    "other": "With -gataṃ the sentence says 'bodily and vocal action endowed with it is rūpa', which is meaningless; the argument needs a reason for akliṣṭatva and a separate statement that kāyavākkarma is rūpa (answering the kārikā's 'na rūpam')."
+   },
+   "ms_ref": [
+    {
+     "side": "1.22b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "tatsamanvāgata(ṃ) rūpa",
+    "Tib": "de dang ldan pa'i phyir ro/ lus dang ngag gi las ni gzugs yin no",
+    "T1558": "猶成就故",
+    "T1559": "與此相應故、身口二業是色故",
+    "Yaś": "tatsamanvāgamād iti"
+   },
+   "rationale": "pṛthagjanatva is undefiled because even those who have cut the roots of good and the detached are endowed with it: an ablative reason is needed, as Yaśomitra's pratīka, the Tibetan and both Chinese versions show. 'rūpaṃ kāyavākkarma' is a separate statement. The MS shares Pradhan's corrupt -gata(ṃ)."
+  },
+  {
+   "page": 29,
+   "pradhan": "pañca satkāryadṛṣṭyādikā dṛṣṭayaḥ",
+   "proposed": "pañca satkāyadṛṣṭyādikā dṛṣṭayaḥ",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.22b line 6: 'pañca satkāyadṛṣṭyādikā' (sa-tkā-ya, no r).",
+    "tib": "'jig tshogs la lta ba = satkāyadṛṣṭi",
+    "xuanzang": "身見",
+    "paramartha": "身見",
+    "yasomitra": "y4117–4118 satkāyadṛṣṭyādiketi. satkāyadṛṣṭir antagrāhadṛṣṭir ...",
+    "pradhan_fn": "none",
+    "other": "satkāryadṛṣṭi is a non-term (could be a slip of the transcription; recurs at s1066)."
+   },
+   "ms_ref": [
+    {
+     "side": "1.22b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "satkāyadṛṣṭyādikā",
+    "Tib": "'jig tshogs la lta ba",
+    "T1558": "身見",
+    "T1559": "身見",
+    "Yaś": "satkāyadṛṣṭyādikā"
+   },
+   "rationale": "The first of the five dṛṣṭis is satkāyadṛṣṭi; 'satkārya-' is a misprint (or transcription slip). All witnesses have satkāya-."
+  },
+  {
+   "page": 29,
+   "pradhan": "tatra satkāryadṛṣṭyādīnāmanuśayanirdeśe",
+   "proposed": "tatra satkāyadṛṣṭyādīnāmanuśayanirdeśe",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.22b line 8 (row 5R): 'tatra satkāyadṛṣṭyādīnām anuśayanirdeśe'.",
+    "tib": "'jig tshogs la lta ba la sogs pa",
+    "xuanzang": "身見等五",
+    "paramartha": "身見等五見",
+    "yasomitra": "not commented here",
+    "pradhan_fn": "none",
+    "other": "same error as s1065"
+   },
+   "ms_ref": [
+    {
+     "side": "1.22b",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "satkāyadṛṣṭyādīnām",
+    "Tib": "'jig tshogs la lta ba la sogs pa",
+    "T1558": "身見等五",
+    "T1559": "身見等五見"
+   },
+   "rationale": "Same misprint as in the preceding sentence: satkāyadṛṣṭi, not satkārya-."
+  },
+  {
+   "page": 29,
+   "pradhan": "santīrikā hi dṛṣṭirupadhyāna pravṛttatvāt",
+   "proposed": "santīrikā hi dṛṣṭirupanidhyānapravṛttatvāt",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 1.23a line 1 (left half): 'dṛṣṭir upadhyāna pravṛttatvāt' — no ni visible, MS agrees with Pradhan.",
+    "tib": "nges par sems pa la zhugs pa (D4090 47b-30ff.): nges par sems pa is the usual rendering of upanidhyāna/nidhyāna 'reflective examination', not of upadhyāna.",
+    "xuanzang": "審慮為先決度名見 (審慮 = upanidhyāna).",
+    "paramartha": "能起簡擇是非故 (free).",
+    "yasomitra": "y4149 saṃtīraṇaṃ punar viṣayopanidhyānapūrvakaṃ niścayākarṣaṇaṃ; cf. y32053 (ch. 7) saṃtīraṇātmakatvād iti. upanidhyānasvabhāvatvād ity arthaḥ.",
+    "pradhan_fn": "p.29 fn 13: Y. seems to be upanidhyānāt.",
+    "other": "upanidhyāna is the Abhidharma technical term for the deliberative examination that makes prajñā a dṛṣṭi; upadhyāna is not used in this sense."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "upadhyāna pravṛttatvāt",
+    "Tib": "nges par sems pa la zhugs pa",
+    "T1558": "審慮為先",
+    "Yaś": "viṣayopanidhyānapūrvakaṃ"
+   },
+   "rationale": "santīraṇa is explained by Yaśomitra (here and in ch. 7) as upanidhyāna, and Tibetan nges par sems pa and Xuanzang's 審慮 point the same way. MS has upadhyāna, so this is a conjecture supported by the commentary and translations; it may be an old haplography (upa<ni>dhyāna)."
+  },
+  {
+   "page": 30,
+   "pradhan": "dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ",
+   "proposed": "tasmādasau na dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.23a line 1 (right half): '...pañcavijñānasahajā prajñā tasmād asau na dṛṣṭiḥ / ata eva cānyāpi kliṣṭākliṣṭā vā' — 'tasmād asau na' clearly written.",
+    "tib": "de lta bas na 'di ni lta ba ma yin no (D4090 47b-32; D4095 107a-12) = tasmād asau/iyaṃ na dṛṣṭiḥ.",
+    "xuanzang": "以無分別是故非見.",
+    "paramartha": "無分別故，是故非見.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Base reads '...prajñā/ [p.30] dṛṣṭiḥ/' — a bare 'dṛṣṭiḥ' with no verb or negation; the words may have been lost at Pradhan's page break (or in our transcription)."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "tasmād asau na dṛṣṭiḥ",
+    "Tib": "de lta bas na 'di ni lta ba ma yin no",
+    "T1558": "是故非見",
+    "T1559": "是故非見"
+   },
+   "rationale": "The conclusion 'therefore it is not a view' is needed after 'the prajñā co-arising with the five consciousnesses is not like that'; as printed, 'dṛṣṭiḥ' stands alone and asserts the opposite. MS, Tibetan and both Chinese versions have 'tasmād asau na'."
+  },
+  {
+   "page": 30,
+   "pradhan": "paśyatīti śakyamavijñātum",
+   "proposed": "paśyatīti śakyamavasātum",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.23a line 5 (row 4L): 'paśyatīti śakyam avasātuṃ //' — sa-tuṃ clearly (OCR 'śastamavaśāt').",
+    "tib": "de la brten pa'i rnam par shes pas mthong ngo zhes nges par bya bar nus pa ni min no (D4090 48a-2); nges par bya = avasātum 'to ascertain'.",
+    "xuanzang": "眼識定非能見 (定 = determination).",
+    "paramartha": "不可立眼識能見 ('cannot be established').",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "'na ... śakyam avijñātum' ('it is not possible not to know') gives no sense; the kārikā says it cannot be ascertained/established that the dependent consciousness sees."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "śakyam avasātum",
+    "Tib": "nges par bya bar nus pa ni min",
+    "T1558": "定非能見",
+    "T1559": "不可立"
+   },
+   "rationale": "The point is that it cannot be determined that consciousness sees; ava-√sā 'ascertain' is what the MS reads and what Tibetan nges par bya renders. 'avijñātum' is an unsuitable lexeme (probably a misreading of avasātum)."
+  },
+  {
+   "page": 30,
+   "pradhan": "vijñānasyānutpattirāśrayeṇaikaviṣayapravṛttatvāt",
+   "proposed": "vijñānasyāpyanutpattirāśrayeṇaikaviṣayapravṛttatvāt",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.23a line 9 (right half): 'vijñānasyānutpattir āśrayeṇaika-' — MS has neither api nor saha, agreeing with Pradhan.",
+    "tib": "rnam par shes pa yang rten dang lhan cig tu yul gcig la 'jug pa'i phyir mi skye bar mi rung ngo (D4090 48a-11): 'consciousness too'.",
+    "xuanzang": "識與所依一境轉故，可言於彼眼識不生 (no explicit 亦).",
+    "paramartha": "識不得生，與依共一境起故 (no explicit 亦).",
+    "yasomitra": "y4176 pratīka: vijñānasyāpy anutpattir iti; y4177 yathaiva cakṣuṣo vyavahite vṛttyabhāvo yujyate vijñānasyāpy anutpattiḥ.",
+    "pradhan_fn": "p.30 fn 4 Y. vijñānasyāpyanutpatti; fn 5 Y. āśrayeṇa sahaika (in Yaś's gloss).",
+    "other": "The argument pairs the eye's non-functioning with the non-arising of consciousness as well."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "vijñānasyānutpattir",
+    "Tib": "rnam par shes pa yang",
+    "Yaś": "vijñānasyāpy anutpattir iti"
+   },
+   "rationale": "The Vaibhāṣika says: the eye, being sapratigha, does not function on what is screened, and therefore the consciousness too does not arise, since it shares its basis's object. Yaśomitra's pratīka and the Tibetan 'yang' have api; the MS omits it, as does Pradhan."
+  },
+  {
+   "page": 30,
+   "pradhan": "yata āvṛtaṃ na paśyet/ sapratighatvāt/",
+   "proposed": "yata āvṛtaṃ na paśyet sapratighatvāt/",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.23a line 10 (left half): 'yata āvṛtaṃ na paśyet sapratighatvāt kācābhra-' — no daṇḍa after paśyet (nor after sapratighatvāt; Pradhan fn 6).",
+    "tib": "'di ltar thogs pa dang bcas pa'i phyir bsgribs pa mi mthong (D4090 48a-13): reason construed with 'does not see the screened'.",
+    "xuanzang": "眼豈如身根境合方取而言有對故不見彼耶？ (有對故不見 in one question).",
+    "paramartha": "猶如身根，由不見被障色，以有礙故.",
+    "yasomitra": "y4191 tasmāt sapratighatvāt āvṛtaṃ cakṣur na paśyed iti na vaktavyaṃ.",
+    "pradhan_fn": "p.30 fn 6 MS ...ghatvātkācābhra",
+    "other": "An isolated 'sapratighatvāt /' has nothing to attach to."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "na paśyet sapratighatvāt",
+    "Tib": "thogs pa dang bcas pa'i phyir bsgribs pa mi mthong",
+    "T1558": "有對故不見彼",
+    "Yaś": "sapratighatvāt āvṛtaṃ cakṣur na paśyed"
+   },
+   "rationale": "Vasubandhu's question is 'is the eye contact-receptive like the body, so that it would not see the screened because of being sapratigha?' The reason goes with 'na paśyet', as Yaśomitra's restatement, Tibetan and Xuanzang show; Pradhan's daṇḍa leaves 'sapratighatvāt' isolated."
+  },
+  {
+   "page": 30,
+   "pradhan": "cakṣurjñeyāni rūpāṇīṣṭāni",
+   "proposed": "cakṣurvijñeyāni rūpāṇīṣṭāni",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 1.23b line 4 (row 3R): 'sūtra uktaṃ cakṣurjñeyāni rūpāṇīṣṭāni kāntānīti' — MS agrees with Pradhan.",
+    "tib": "mig gi rnam par shes pas shes par bya ba'i gzugs (D4090 48a-29): 'to be cognised by visual consciousness', i.e. vijñeya with vijñāna.",
+    "xuanzang": "眼所識色",
+    "paramartha": "眼所識諸色",
+    "yasomitra": "y4230 atha coktaṃ cakṣurvijñeyāni rūpāṇi kāntānīti; cf. y4911 cakṣurvijñeyāni rūpāṇi (same sūtra formula).",
+    "pradhan_fn": "p.30 fn 10 Y. omits iṣṭāni (not relevant here)",
+    "other": "The point drawn is 'na ca tāni cakṣuṣā vijñāyante', which picks up vijñeya; the canonical formula is cakṣurvijñeya."
+   },
+   "ms_ref": [
+    {
+     "side": "1.23b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "cakṣurjñeyāni",
+    "Tib": "mig gi rnam par shes pas shes par bya ba",
+    "T1558": "眼所識",
+    "T1559": "眼所識",
+    "Yaś": "cakṣurvijñeyāni"
+   },
+   "rationale": "The sūtra quotation is the standard formula cakṣurvijñeyāni rūpāṇi, quoted so by Yaśomitra, and the following 'na ca tāni cakṣuṣā vijñāyante' argues from vi-√jñā. The MS agrees with Pradhan, so the change rests on Yaśomitra and the translations."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 28,
+   "base": "tatsabhā gaṃ cakṣuḥ",
+   "probably": "tatsabhāgaṃ cakṣuḥ"
+  },
+  {
+   "page": 28,
+   "base": "[bhavatu śa-bda evam/",
+   "probably": "bhavatu śabda evam/"
+  },
+  {
+   "page": 29,
+   "base": "nanu cāmyadapi",
+   "probably": "nanu cānyadapi"
+  },
+  {
+   "page": 29,
+   "base": "āryamārgavirodhi-tvāt",
+   "probably": "āryamārgavirodhitvāt"
+  },
+  {
+   "page": 29,
+   "base": "satyeṣva vipratipatterduḥkhe",
+   "probably": "satyeṣvavipratipatterduḥkhe"
+  },
+  {
+   "page": 29,
+   "base": "dharmadhāturdṛ ṣṭi ravaśiṣṭo",
+   "probably": "dharmadhāturdṛṣṭiravaśiṣṭo"
+  },
+  {
+   "page": 29,
+   "base": "śaikṣībhirdṛ ṣṭibhir",
+   "probably": "śaikṣībhirdṛṣṭibhir"
+  },
+  {
+   "page": 29,
+   "base": "pṛthag 6janatvam",
+   "probably": "pṛthagjanatvam"
+  },
+  {
+   "page": 30,
+   "base": "atī tatvāt",
+   "probably": "atītatvāt"
+  },
+  {
+   "page": 29,
+   "base": "satkāryadṛṣṭyādikā / satkāryadṛṣṭyādīnām",
+   "probably": "satkāyadṛṣṭyādikā / satkāyadṛṣṭyādīnām (listed as proposals; may be transcription slips)"
+  }
+ ],
+ "notes": "All MS sides of this stretch (1.21b–1.23b) are legible. Checked on images: 1.21b l3, 1.22a l3/l6/l11, 1.22b l1/l2/l6/l8, 1.23a l1/l5/l9/l10, 1.23b l4. The missing 'tasmād asau na' (p.30 top) falls at Pradhan's page break and may be a loss in our transcription rather than in Pradhan; check the print. Not proposed: p.29 apraheyāḥ (MS) vs Y. aheyāḥ (both acceptable); MS 'satyeṣv api vipratipatter' (inferior to Pradhan's avipratipatter, which Yaś y4077 and Tib confirm); Yaś's 'āśrayeṇa saha' (y4177 is a gloss, and MS lacks saha); kārikā 'daśa bhāvanayā heyāḥ' (MS bhāvanāheyāḥ is unmetrical). At p.29 the MS has after āryamārgavirodhitvā- a sign that may be read 'c ca'; this was not made a separate proposal. Tibetan D4090 alignment around s1056/s1057 mixes D4091 and D4095 lines."
+}

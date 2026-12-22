@@ -1,0 +1,128 @@
+{
+  "chunk": "p283-285",
+  "proposals": [
+    {
+      "page": 284,
+      "pradhan": "tadviparyāsāvīkṣyete",
+      "proposed": "tadviparyāsāviṣyete",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.7a line 3 (right half): tadviparyayāv iṣyete (written viparyaya for viparyāsa, but clearly iṣyete, no ka); OCR 'tadviparyayādhikṣyeta' is a misreading",
+        "tib": "de dag gi phyin ci log dag tu 'dod na = 'if they are held to be viparyāsas' ('dod = iṣ)",
+        "xuanzang": "便許聖者有樂淨倒 (許 = iṣyete)",
+        "paramartha": "於聖人立此二為顛倒 (立)",
+        "yasomitra": "not commented for this word; the parallel clause is quoted y24189 'tadviparyāsāv api kiṃ neṣyete'",
+        "pradhan_fn": "none",
+        "other": "The next clause is 'sattvasaṃjñācittasamudācārāt tadviparyāsāv api kiṃ neṣyete': the argument is a parallel yadi ... iṣyete / ... api kiṃ neṣyete."
+      },
+      "ms_ref": [{"side": "5.7a", "line": 3}],
+      "witnesses": {"MS": "tadviparyayāv iṣyete", "Tib": "de dag gi phyin ci log dag tu 'dod na", "T1558": "便許…有樂淨倒", "T1559": "立此二為顛倒", "Yaś": "(parallel) tadviparyāsāv api kiṃ neṣyete (y24189)"},
+      "rationale": "'īkṣyete' ('are seen') does not fit the Vaibhāṣika reductio, which turns on what is admitted (iṣ-), as the immediately following 'kiṃ neṣyete' shows. MS, Tibetan and Xuanzang all have 'admitted'. Pradhan's īkṣyete is a misprint or misreading of iṣyete."
+    },
+    {
+      "page": 284,
+      "pradhan": "viparyāse ca saṃjñānāṃ cittaṃ te paridahyate",
+      "proposed": "viparyāsena saṃjñānāṃ cittaṃ te paridahyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.7a line 10 (left half): viparyāsena saṃjñānāṃ cittaṃ te paridahyate (OCR 'viparyāsena dhajñānaṃ')",
+        "tib": "'du shes phyin ci log pa yis / khyod kyi sems ni yongs su gdung (instrumental 'yis' = viparyāsena)",
+        "xuanzang": "由有想亂倒，故汝心燋熱 (由 = cause, instrumental)",
+        "paramartha": "由起想顛倒，故汝心焦熱 (由)",
+        "yasomitra": "y24222 'viparyāsena saṃjñānāṃ cittaṃ te paridahyate'",
+        "pradhan_fn": "none",
+        "other": "Well-known verse of Ānanda to Vaṅgīśa (Pali: saññāya vipariyesā cittaṃ te pariḍayhati). A locative + 'ca' leaves the line without a cause and with a meaningless conjunction."
+      },
+      "ms_ref": [{"side": "5.7a", "line": 10}],
+      "witnesses": {"MS": "viparyāsena saṃjñānāṃ", "Tib": "'du shes phyin ci log pa yis", "T1558": "由有想亂倒", "T1559": "由起想顛倒", "Yaś": "viparyāsena saṃjñānāṃ (y24222)"},
+      "rationale": "All witnesses read the instrumental 'viparyāsena' ('your mind burns through the perversion of ideas'); Pradhan's 'viparyāse ca' has a stray 'ca' and a locative that gives no sense. Likely a misreading of na as ca."
+    },
+    {
+      "page": 285,
+      "pradhan": "samādviśiṣṭo'smītyabhimānaḥ",
+      "proposed": "samādviśiṣṭo'smītyatimānaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.7b line 4 (right half): samād viśiṣṭo 'smīty atimānaḥ (ti clearly; OCR 'abhimānaḥ' reflects its systematic ti/bhi confusion on this side)",
+        "tib": "mnyam pa bas bdag khyad par du 'phags so snyam pa ni lhag pa'i nga rgyal lo (lhag pa'i nga rgyal = atimāna)",
+        "xuanzang": "於等…謂勝…名過慢 (過慢 = atimāna)",
+        "paramartha": "於等計自勝，名過慢",
+        "yasomitra": "y24278 'samād viśiṣṭo 'smīty atimānalakṣaṇanirdeśāt'",
+        "pradhan_fn": "none",
+        "other": "Abhimāna is defined separately three sentences later ('aprāpte viśeṣādhigame prāpto mayety abhimānaḥ'); the seven are listed in the kārikā order māna, atimāna, mānātimāna, asmimāna, abhimāna..."
+      },
+      "ms_ref": [{"side": "5.7b", "line": 4}],
+      "witnesses": {"MS": "samād viśiṣṭo 'smīty atimānaḥ", "Tib": "lhag pa'i nga rgyal", "T1558": "過慢", "T1559": "過慢", "Yaś": "atimānalakṣaṇanirdeśāt (y24278)"},
+      "rationale": "The definition 'I am superior to an equal' is that of atimāna, the second of the seven; abhimāna is defined later as claiming an unattained attainment. Printing abhimāna here gives abhimāna two definitions and atimāna none. (Could be a slip of the OCR of Pradhan's ति/भि; if so it belongs under transcription.)"
+    },
+    {
+      "page": 285,
+      "pradhan": "śreyānasmītyekeṣu māno'pi",
+      "proposed": "śreyānasmītyeṣa māno'pi",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 5.8a line 3 end and line 4 start: 'śreyān asmīty eke' | 'ṣa māno 'pi syād iti māno 'pi mānātimāno 'pi', i.e. ityekeṣa, as Pradhan fn 4 reports; looked at the image",
+        "tib": "bdag mchog yin no snyam pa 'di ni dman pa dang mnyam pa dang khyad par du 'phags pa la ltos nas nga rgyal yang yin la... ('di ni = eṣa; nothing for 'some')",
+        "xuanzang": "且我勝慢從三慢出，謂慢、過慢、慢過慢三 (no 'some')",
+        "paramartha": "計我勝此慢，或慢、或過慢、或過過慢 (此慢 = eṣa)",
+        "yasomitra": "y24275 'śreyān asmīti māno 'pi syāt hīnāpekṣayā' (no ekeṣu)",
+        "pradhan_fn": "4. Ms. °tyekeṣa",
+        "other": "'ekeṣu' (locative plural, 'in some') has no construction; the subject of 'māno 'pi syād atimāno 'pi...' is the single mānavidhā 'śreyān asmi', i.e. 'eṣa'. MS 'ekeṣa' looks like eṣa with a stray ka."
+      },
+      "ms_ref": [{"side": "5.8a", "line": 3}, {"side": "5.8a", "line": 4}],
+      "witnesses": {"MS": "ityekeṣa", "Tib": "bdag mchog yin no snyam pa 'di ni", "T1558": "且我勝慢", "T1559": "計我勝此慢", "Yaś": "śreyān asmīti māno 'pi syāt (y24275)"},
+      "rationale": "The sentence says that this one form, 'I am better', may be māna, atimāna or mānātimāna depending on whether one compares oneself with an inferior, an equal or a superior. Tibetan 'di ni and Paramārtha 此慢 render a demonstrative 'eṣa'; Pradhan's 'ekeṣu' is a conjecture from the MS 'ekeṣa' that yields no syntax."
+    },
+    {
+      "page": 285,
+      "pradhan": "asti sadṛśo yo'bhiprete",
+      "proposed": "asti tādṛśo yo'bhiprete",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.8a line 2 end (beside the string hole): 'asti ?dṛśo' with one akṣara between sti and dṛ, shaped like na/ta rather than the sa of this hand; no visible ā-sign. OCR 'anti sadṛśo'. Reading uncertain.",
+        "tib": "gang zhig ... tha gi'o snyam du sems pa de lta bu de yod do ('such a one exists' = asti tādṛśaḥ)",
+        "xuanzang": "謂於如是自所愛樂勝有情聚 (如是, 'such')",
+        "paramartha": "有如此高處 ('there is such ...')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563: 謂有如斯於自所樂勝有情聚 ('there is such a one'). 'sadṛśa' ('equal') makes no sense in the answer to 'nāsti me hīnaḥ'."
+      },
+      "ms_ref": [{"side": "5.8a", "line": 2}],
+      "witnesses": {"MS": "asti ?dṛśo (sa doubtful, n/t-shaped)", "Tib": "de lta bu de yod do", "T1558": "如是", "T1559": "有如此", "Yaś": "not commented"},
+      "rationale": "The answer to 'where is the elevation in \"no one is inferior to me\"?' is 'there is such a person who, in a group of excellent beings he admires, thinks much of himself though very low'. All translations and Saṅghabhadra have 'such' (tādṛśa); 'sadṛśa' ('equal/similar') has no reference. The MS letter is not clearly sa."
+    },
+    {
+      "page": 285,
+      "pradhan": "sarve darśanabhāvanāprahātavyā iti yad bhāvanāheyamaprahīṇaṃ",
+      "proposed": "sarve darśanabhāvanāprahātavyā iti / yad bhāvanāheyamaprahīṇaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.8a line 5: 'prahātavyā iti yadbhāvanāheyam apra...', no daṇḍa visible (the MS punctuates sparsely); OCR has '/'",
+        "tib": "D4090 ends the sentence at 'bshad par 'gyur ro //' and starts a new question 'ci 'phags pa rnams bsgom pas spang bar bya ba ma spangs pa gang yin pa de kun du spyod dam zhe na'",
+        "xuanzang": "一切皆通見修所斷 ... 諸脩所斷，聖未斷時為可現行？ (separate question)",
+        "paramartha": "separate question: 為必定於聖人現前起、為不起？",
+        "yasomitra": "y24281ff. comments 'sarva iti grahaṇam' and then separately 'nāvaśyam iti'",
+        "pradhan_fn": "none",
+        "other": "'etad uktaṃ bhavati ... iti' closes the gloss on dṛgbhāvanākṣayāḥ; 'yad ... kim avaśyaṃ tad ... samudācarati' is the question answered by 'nāvaśyam'."
+      },
+      "ms_ref": [{"side": "5.8a", "line": 5}],
+      "witnesses": {"MS": "prahātavyā iti yadbhāvanāheyam (no daṇḍa)", "Tib": "... bshad par 'gyur ro // ci ...", "T1558": "一切皆通見修所斷。諸脩所斷…", "T1559": "…為必定於聖人現前起"},
+      "rationale": "Without a daṇḍa the new question 'yad bhāvanāheyam aprahīṇaṃ kim avaśyaṃ tad āryāṇāṃ samudācarati' runs into the preceding 'iti' clause and can be misread as part of it. All translations begin a new question here, answered by 'nāvaśyam'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 283, "base": "sūtre uktaṃ “manitye nityamiti", "probably": "sūtra uktam “anitye nityamiti"},
+    {"page": 284, "base": "sthavirānande nāryaṃ", "probably": "sthavirānandenāryaṃ (MS 5.7a l.10 written continuously; Yaś 'sthavirānandeneti')"},
+    {"page": 284, "base": "kathamityāhasapta mānāḥ", "probably": "kathamityāha / sapta mānāḥ"},
+    {"page": 285, "base": "syādati māno'pi", "probably": "syādatimāno'pi"},
+    {"page": 284, "base": "upāyasamā-khyānān", "probably": "upāyasamākhyānān"},
+    {"page": 283, "base": "athāhamityetasmā-t mameti", "probably": "athāhamityetasmāt mameti"}
+  ],
+  "notes": "MS for this stretch is on 5.6a–5.8a, all legible. Checked but not proposed: 'kathaṃ ca na viparyāsaḥ' (Y. 'bhavitavyam', but MS and Tib support Pradhan); 'yathābhūtaparijñānāt' (Y. yathābhūtajñānāt, MS = Pradhan, translations neutral); 'saṃjñādṛṣṭicittaviparyāsāstrayaḥ' (MS 5.6b l.10 and Yaś y24176 have the sūtra order saṃjñācittadṛṣṭi°, order only); 'anye kleśā na santīrakā ato' (MS 5.6b l.4 has nothing more, though Xuanzang and D4091 add 'not of the nature of view'); 'api cāstyeva' (Tib 'di ni suggests api caiṣa, but MS reads cāstyeva); 'dṛṣṭyanuśayasya eva' is a sandhi matter. The square brackets around 'yaduktaṃ ... kiṃsvabhāvam' on p. 283 are in the base; the MS has the whole passage (5.6a l.7–9), so if they are Pradhan's restoration marks they are unnecessary. Two of the certain items (abhimānaḥ, viparyāse ca) could conceivably be OCR slips of the Devanāgarī rather than Pradhan's own errors; worth checking against the print."
+}

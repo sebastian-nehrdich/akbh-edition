@@ -1,0 +1,106 @@
+{
+  "chunk": "c09_p351-353",
+  "proposals": [
+    {
+      "page": 352,
+      "pradhan": "satyānāmekābhisamayo'pi pūrvābhisamaya",
+      "proposed": "satyānām ekābhisamayaḥ, api tv anupūrvābhisamaya",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.19a line 6: reads clearly satyānām ekābhisamayo 'pi pūrvābhisamaya iti. So the MS has Pradhan's text and the corruption is already there.",
+        "tib": "khyim bdag bden pa rnams mngon par rtogs pa gcig pa ni med pa nyid de/ 'on kyang mthar gyis mngon par rtogs so = 'there is no single realization of the truths; rather (api tu) a gradual (anupūrva) realization'.",
+        "xuanzang": "於四聖諦非頓現觀，必漸現觀 = not single, but gradual.",
+        "paramartha": "非一時觀諸諦。云何觀？次第觀 = not at once; gradually.",
+        "yasomitra": "y28622-y28624 cites the sūtra (Saṃyuktāgama): caturṇāṃ gṛhapate āryasatyānām anupūrvābhisamayo na tv ekābhisamayaḥ; the question is phrased anupūrvābhisamayaḥ āhosvid ekābhisamayaḥ.",
+        "pradhan_fn": "p.352 fn 1: 'It seems to be anupūrvābhisamaya (see Sphuṭārthā p. 543)'.",
+        "other": "'pūrvābhisamaya' (prior realization) means nothing in this context, and 'ekābhisamayo 'pi' (even a single realization) is the opposite of the point being made. The 'na ... api tu' construction is what the translations reflect."
+      },
+      "rationale": "The bhāṣya quotes the sūtra to show that the Buddha taught gradual realization of the truths. Pradhan's text says 'there is no single realization, even prior realization', which makes no sense. All three translations have 'not single, but gradual', and Yaśomitra's sūtra citation has anupūrvābhisamaya. Pradhan's own footnote already suspects anupūrva. The MS's 'yo 'pi pūrvā-' looks like haplography of '-yo 'pi tv anupūrvā-'."
+    },
+    {
+      "page": 353,
+      "pradhan": "ṣoḍaśe tu nāstyapūrvaṃ dravyamiti",
+      "proposed": "ṣoḍaśe tu nāsty apūrvaṃ draṣṭavyam iti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.19b line 8: after nāstyapūrvaṃ comes द्र followed by a compressed conjunct, then म् इति. The conjunct could be read either as vya or as ṣṭavya; I cannot decide it with confidence. The OCR gives 'dravyeniti'.",
+        "tib": "bcu drug pa la ni sngon ma mthong ba blta bar bya ba (ni) med kyi = 'in the sixteenth there is nothing previously unseen that is to be seen'. blta bar bya ba renders a gerundive of √dṛś, i.e. draṣṭavya. Nothing corresponds to dravya ('substance').",
+        "xuanzang": "無一諦理未見今見: no truth not seen before that is now seen.",
+        "paramartha": "無未曾見今始見: nothing not seen before that is now seen for the first time.",
+        "yasomitra": "y28753 glosses: nāsty apūrvadṛṣṭasatyadarśanam iti. Compare the parallel wording at y5218: bhāvanāmārge nāsty apūrvam ājñeyaṃ (a gerundive in the same frame).",
+        "pradhan_fn": "none",
+        "other": "The argument turns on seeing what was not seen before (adṛṣṭadṛṣṭeḥ, adṛṣṭasatyadarśanāt). 'There is no new substance' introduces a category that is foreign to the discussion."
+      },
+      "rationale": "The sixteenth moment is excluded from the darśanamārga because it sees nothing new. The Tibetan blta bar bya ba is an exact rendering of draṣṭavyam, and both Chinese versions and Yaśomitra speak of seeing, not of a 'dravya'. Graphically, द्रव्यम् for द्रष्टव्यम् is an easy loss of ष्ट. Caution: this could also be an OCR slip in our transcription of Pradhan."
+    },
+    {
+      "page": 351,
+      "pradhan": "tadyadi satyānāṃ darśanābhisamayaṃ pratyekābhisamayaṃ brūyāt",
+      "proposed": "tad yadi satyānāṃ darśanābhisamayaṃ praty ekābhisamayaṃ brūyāt",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.18b line 10: darśanābhisamayaṃ pratyekābhisamayaṃ brūyāt / ayuktaṃ brūyād ākārabhedāt. These are the same akṣaras as Pradhan's; the question is only how to divide them.",
+        "tib": "D4091: bden pa rnams mthong bas mngon par rtogs par bya ba la mngon par rtogs pa gcig go zhes smra na (la = prati; gcig = eka). D4090: mthong ba'i mngon par rtogs pa'i mngon par rtogs pa gcig go.",
+        "xuanzang": "若諸諦中約見現觀說頓現觀 = 'if, with respect to (約) darśanābhisamaya, one teaches a single/sudden realization'.",
+        "paramartha": "若彼說約見觀立為一觀 = 'with respect to darśanābhisamaya one posits one realization'.",
+        "yasomitra": "not quoted directly. The rebuttal ākārabhedāt (y28578-9: pratyekam eṣāṃ duḥkhādīnām ākārabhedāt) answers a claim of single realization.",
+        "pradhan_fn": "none",
+        "other": "Parallel later in the passage: darśanābhisamayaṃ tu prati sūtre satyānāṃ krameṇābhisamaya ukto lakṣyate (p.352)."
+      },
+      "rationale": "The opponents (nikāyāntarīyāḥ) teach an ekābhisamaya. Vasubandhu tests which of the three abhisamayas this could mean: 'if they claimed a single realization with respect to the darśanābhisamaya, that would be wrong, because the aspects differ.' Read as one word, 'pratyekābhisamaya' ('separate realization') would be Vasubandhu's own position, which cannot be the thing rejected as ayukta. All three translations have prati + eka. In Devanāgarī the two divisions look the same, so this matters for a romanized edition."
+    },
+    {
+      "page": 351,
+      "pradhan": "abhedena hyabhisamaya ucyate / satyeṣu / tridhā /",
+      "proposed": "abhedena hy abhisamaya ucyate satyeṣu / tridhā /",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.18b line 5 (OCR, consistent with the image style): ucyate / satyeṣu tridhā. The MS has a daṇḍa after ucyate and none after satyeṣu, so the MS's division differs from both Pradhan's and mine; not decisive.",
+        "tib": "bye brag med par ni mngon par rtogs pa zhes bya'o; nothing renders satyeṣu separately.",
+        "xuanzang": "彼現觀言無差別故 (no 'satyeṣu').",
+        "paramartha": "於彼經中說四諦觀，類不分別故 = 'in their sūtra the realization of the four truths is spoken of without distinguishing kinds': the truths go with 'is spoken of'.",
+        "yasomitra": "y28549 pratīka: abhedena hy abhisamaya ucyata iti (ends before satyeṣu).",
+        "pradhan_fn": "none",
+        "other": "The kārikā pāda is 'satyābhisamayas tridhā' (8 syllables), so satyeṣu is not part of the verse. Standing between two daṇḍas, Pradhan's 'satyeṣu' has no construction at all."
+      },
+      "rationale": "Pradhan isolates 'satyeṣu' as a one-word sentence. It belongs with the preceding bhāṣya sentence: 'for (the opponents' sūtra) speaks of abhisamaya with respect to the truths without distinction.' Paramārtha supports this construal. Joining it to 'tridhā' would also be possible (as the MS seems to do), but either way Pradhan's isolation of the word is wrong."
+    },
+    {
+      "page": 351,
+      "pradhan": "duḥkhe hi dṛśyamāne tasya trividho'bhisamayaḥ samudayādīnāṃ kāryābhisamayaḥ",
+      "proposed": "duḥkhe hi dṛśyamāne tasya trividho 'bhisamayaḥ / samudayādīnāṃ kāryābhisamayaḥ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.18b lines 8-9 (OCR): trividho bhisamayaḥ samudāyādānāṃ, with no daṇḍa. Image not checked in detail.",
+        "tib": "D4090: sdug bsngal mthong na de'i mngon par rtogs pa ni gsum mo/ /kun 'byung la sogs pa ni bya ba'i mngon par rtogs pa yin te: a full stop after 'threefold'.",
+        "xuanzang": "見苦諦時於苦聖諦具三現觀，於餘三諦唯事現觀: two clauses.",
+        "paramartha": "若已見苦，此三觀即成。 於集等餘諦有事觀: two sentences.",
+        "yasomitra": "y28573-y28575: tasyābhisamayitur duḥkhasya vā trividho 'bhiṣamayo yathoktaḥ. katham ity āha. samudayādīnāṃ ... abhisamayaḥ prahāṇasākṣātkaraṇabhāvanāt. This treats samudayādīnāṃ as the start of a new statement.",
+        "pradhan_fn": "none",
+        "other": "Without a break, 'trividho 'bhisamayaḥ samudayādīnāṃ' could be misread as 'the threefold abhisamaya of samudaya etc.', which is the opposite of the doctrine: only kāryābhisamaya applies to the other three truths."
+      },
+      "rationale": "Two separate statements are run together. Duḥkha is realized in all three ways, while samudaya, nirodha and mārga are realized only as kāryābhisamaya. All translations and Yaśomitra separate them. This is a minor punctuation fix that prevents a wrong construal."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 351, "base": "yāvat 10 mārga vā mārgato", "probably": "yāvan mārgaṃ vā mārgato (fn 10: Ms. yāvatmārgaṃ)"},
+    {"page": 351, "base": "kāmāvacaraduḥkhanirodhedharmajñānakṣāntirni-rodhe", "probably": "kāmāvacaraduḥkhanirodhe dharmajñānakṣāntir nirodhe (spacing/hyphen from line break)"},
+    {"page": 351, "base": "kurvato'nāsrave-ṇa", "probably": "kurvato 'nāsraveṇa"},
+    {"page": 352, "base": "[\"yo ⟦s11993⟧ duḥkhe", "probably": "\"yo duḥkhe (stray bracket)"},
+    {"page": 352, "base": "⟦s12009⟧ [kṣāntibhiḥ", "probably": "kṣāntibhiḥ (stray bracket)"},
+    {"page": 352, "base": "[kiṃ punaḥ sarvāṇi ... kiṃ tarhi /]", "probably": "no brackets"},
+    {"page": 353, "base": "ki kāraṇam", "probably": "kiṃ kāraṇam"},
+    {"page": 353, "base": "satyaṃ prati cintā' na kṣaṇam", "probably": "satyaṃ prati cintā na kṣaṇam"},
+    {"page": 353, "base": "5aparihāṇistu darśanaheyakleśa-prahāṇasaṃdhāraṇāt", "probably": "aparihāṇis tu darśanaheyakleśaprahāṇasaṃdhāraṇāt (footnote numeral 5 fused)"},
+    {"page": 353, "base": "pañcādaśa kṣaṇā", "probably": "pañcadaśa kṣaṇā (MS 6.20a l.3 pañcadaśa)"},
+    {"page": 353, "base": "phalādyapratipannakau, //26//", "probably": "//29// (२९ OCR'd as २६; verse numbering 27, 28 precedes)"},
+    {"page": 353, "base": "srotaāpattiphalaṃ' / sakalabandhanau' / vyavasthānaṃ'", "probably": "stray pencil marks"},
+    {"page": 353, "base": "mārge'nvayajñāna kṣāntirete", "probably": "mārge'nvayajñānakṣāntir ete"}
+  ],
+  "notes": "Sides 6.18a-6.20b are legible, and I checked the images for the passages that matter (6.18b l.10, 6.19a l.2 and l.6, 6.19b l.8-9). Considered and rejected: 'na hi kṣaṇenādṛṣṭena'. Tib D4090 and Xuanzang have 'one moment' (ekakṣaṇena, as in Yaśomitra's gloss y28755), but the MS image (6.19b l.9) shows na hi kṣaṇenādṛṣṭena with no eka, so I left it. Also rejected: Y.'s 'vicaya' for 'pravicaya', since both the MS and the Tibetan (rnam par 'byed pa) support pravicaya. Not taken up: Pradhan's anantaryamārgāḥ against the MS's ānantaryamārgāḥ at p.352. The MS form is the standard term, and Yaśomitra comments on both anantarya (kārikā) and ānantaryamārga, so an editor may prefer the MS here; I left it because it is a matter of word formation rather than sense. Also not taken up: the Tibetan omits kleśa in darśanaheyakleśaprahāṇasaṃdhāraṇāt (Yaśomitra's restatement also lacks it), but the MS and Paramārtha have it. The alignment of section 4 is about one segment off around s12018-s12021 (Xuanzang's text for s12020 is listed under s12018). On the draṣṭavyam proposal: the MS conjunct is ambiguous, and the base 'dravyam' could be an OCR slip of Pradhan's द्रष्टव्यम्."
+}

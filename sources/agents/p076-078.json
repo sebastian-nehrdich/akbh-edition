@@ -1,0 +1,243 @@
+{
+  "chunk": "p076-078",
+  "proposals": [
+    {
+      "page": 76,
+      "pradhan": "dravyataḥ saṃvidyante yathā'bhivyajyante",
+      "proposed": "dravyataḥ saṃvidyante yathā vibhajyante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.32b line 4: after yathā the MS appears to read bhi-[vya]-jya-nte, i.e. abhivyajyante as Pradhan (the middle conjunct is not fully clear). Pradhan follows the MS.",
+        "tib": "ji ltar rnam par 'byed pa ltar rdzas su yod pa ma yin = 'not substantially existent in the way they are distinguished/analysed' (rnam par 'byed pa = vibhaj-)",
+        "xuanzang": "非生等相有實法體如所分別 ('as [you] distinguish/analyse')",
+        "paramartha": "生等諸法非實有物故，如汝所分 ('as you divide them')",
+        "yasomitra": "y8875 na hy ete dravyataḥ svalakṣaṇataḥ saṃvidyaṃte yathā vibhajyaṃte; y8876 jātir ātmānaṃ virahayyāṣṭau dharmān janayatīty evaṃ vistareṇa vibhajyaṃte; y8937 yathā tu dravyarūpeṇa vibhajyaṃte tathā na saṃvidyaṃta iti brūmaḥ",
+        "pradhan_fn": "none",
+        "other": "The Sautrāntika objection is aimed at the Vaibhāṣika's elaborate division of the lakṣaṇas (jāti produces eight, jātijāti one, ...), which has just been set out: they do not exist as they are analysed. 'abhivyajyante' (are manifested) fits the argument poorly."
+      },
+      "ms_ref": [{"side": "2.32b", "line": 4}],
+      "witnesses": {"MS": "yathābhivyajyante (?)", "Tib": "ji ltar rnam par 'byed pa ltar", "T1558": "如所分別", "T1559": "如汝所分", "Yaś": "yathā vibhajyaṃte (y8875, y8876, y8937)"},
+      "rationale": "Yaśomitra glosses the pratīka with vibhajyante three times and explains it as the Vaibhāṣika's detailed division of the lakṣaṇas. Tibetan and both Chinese versions agree with 'distinguish/analyse'. The MS reading abhivyajyante is probably a scribal error for vibhajyante (the same letters in a different order)."
+    },
+    {
+      "page": 77,
+      "pradhan": "“jātirapūrvo bhāvaḥ sthitiḥ prabandho",
+      "proposed": "punarapyāha / “jātirapūrvo bhāvaḥ sthitiḥ prabandho",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.33a line 5: '...pūrvāparaviśiṣṭatā // punarapyāha / jātirapūrvo bhāvaḥ...' The words punarapyāha are clearly written.",
+        "tib": "yang 'dir smras pa / sngon med las byung skye ba ste ... (introduces the second verse separately)",
+        "xuanzang": "gives the two verses one after the other with no new introduction",
+        "paramartha": "復次偈曰：非曾有名生… (separate introduction 'and again a verse says')",
+        "yasomitra": "y8956 etam evārthaṃ ślokadvayena saṃgṛhṇann āha (two ślokas, cited separately)",
+        "pradhan_fn": "none",
+        "other": "The first verse is a śloka and the second an āryā, so they are two separate citations. The third verse is also introduced separately in Xuanzang (又有頌言)."
+      },
+      "ms_ref": [{"side": "2.33a", "line": 5}],
+      "witnesses": {"MS": "punarapyāha /", "Tib": "yang 'dir smras pa", "T1559": "復次偈曰", "Yaś": "ślokadvayena"},
+      "rationale": "The MS, Tibetan and Paramārtha all have a separate introduction to the second verse, which is in a different metre (āryā) from the first (śloka). Pradhan dropped the MS words without a note."
+    },
+    {
+      "page": 77,
+      "pradhan": "na ca vyetyeva tenāsya",
+      "proposed": "sa ca vyetyeva tenāsya",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.33a line 6: '...vyayo bhavet na ca vyetyeva tenāsya vṛthā'. The first akṣara looks like na, not sa. Pradhan follows the MS.",
+        "tib": "de yang 'jig 'gyur de yi phyir / de yi der rtogs don med do = 'and it perishes anyway, so imagining that for it is pointless' (de yang = sa ca)",
+        "xuanzang": "彼自然滅故，執有住非理 ('it perishes of itself')",
+        "paramartha": "此常滅是故，分別住非理 ('this always perishes')",
+        "yasomitra": "y8971-8976 sthitir astīti manyase cet. sa ca dharmo vyety eva satyām api sthitau ... tasmād vṛthā tatparikalpanā",
+        "pradhan_fn": "none",
+        "other": "Argument: 'If you think a momentary dharma would perish without sthiti: it perishes anyway, so imagining sthiti is pointless.' A negative 'na ca vyety eva' contradicts the conclusion vṛthā tatparikalpanā."
+      },
+      "ms_ref": [{"side": "2.33a", "line": 6}],
+      "witnesses": {"MS": "na ca vyetyeva", "Tib": "de yang 'jig 'gyur", "T1558": "彼自然滅", "T1559": "此常滅", "Yaś": "sa ca dharmo vyety eva (y8972)"},
+      "rationale": "Every translation and Yaśomitra's paraphrase have an affirmative 'and it does perish anyway', and that is what the conclusion (vṛthā tatparikalpanā) needs. The MS na is an easy n/s confusion."
+    },
+    {
+      "page": 77,
+      "pradhan": "pūrvasya pūrvasyottarakṣaṇānubandhaḥ sthitiḥ",
+      "proposed": "pūrvasya pūrvasyottarottarakṣaṇānubandhaḥ sthitiḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.33b line 1: 'pūrvasya pūrvasyottarottarakṣaṇānubandhaḥ sthitiḥ' clearly.",
+        "tib": "snga ma snga ma dang phyi ma phyi ma'i skad cig ma rjes su 'brel ba ni gnas pa'o (phyi ma phyi ma = uttarottara)",
+        "xuanzang": "後後剎那嗣前前起名為住",
+        "paramartha": "前前後後剎那相應名住",
+        "yasomitra": "y9003 pratīka: uttarottarakṣaṇānubandhaḥ sthitir iti",
+        "pradhan_fn": "none",
+        "other": "The repeated uttara matches the repeated pūrvasya pūrvasya."
+      },
+      "ms_ref": [{"side": "2.33b", "line": 1}],
+      "witnesses": {"MS": "pūrvasyottarottarakṣaṇānubandhaḥ", "Tib": "phyi ma phyi ma'i skad cig ma", "T1558": "後後剎那", "T1559": "前前後後剎那", "Yaś": "uttarottarakṣaṇānubandhaḥ (y9003)"},
+      "rationale": "The MS, Yaśomitra's pratīka and all three translations have uttarottara-, which matches pūrvasya pūrvasya. Pradhan's text lost one 'uttara' (haplography)."
+    },
+    {
+      "page": 77,
+      "pradhan": "na vai saṃskṛtasya sthitirevocyate /",
+      "proposed": "na vai saṃskṛtasya sthitirevocyate",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.33b line 6: 'na vai saṃskṛtasya sthitirevocyate lakṣaṇam api tu sthityanyathātvam /' with no daṇḍa between ucyate and lakṣaṇam.",
+        "tib": "'dus byas kyi mtshan nyid ni gnas pa kho na yang ma yin gyi gnas pa gzhan du 'gyur ba nyid kyang yin no = 'the characteristic of the conditioned is not just sthiti, but sthityanyathātva'",
+        "xuanzang": "此不說住為有為相。其義云何？謂住之異。",
+        "paramartha": "若不說住為有為相…",
+        "yasomitra": "not commented verbatim",
+        "pradhan_fn": "none",
+        "other": "lakṣaṇam is the predicate of the first clause (sthitir eva ucyate lakṣaṇam), and 'api tu sthityanyathātvam' is the contrast. Pradhan's daṇḍa at the end of p. 77 makes p. 78 begin with an independent sentence 'lakṣaṇam api tu sthityanyathātvam'."
+      },
+      "ms_ref": [{"side": "2.33b", "line": 6}],
+      "witnesses": {"MS": "sthitirevocyate lakṣaṇam api tu sthityanyathātvam", "Tib": "mtshan nyid ni gnas pa kho na yang ma yin gyi", "T1558": "此不說住為有為相", "T1559": "不說住為有為相"},
+      "rationale": "Remove the daṇḍa at the end of p. 77 and read on p. 78 'lakṣaṇam, api tu sthityanyathātvam': 'not sthiti alone is called the characteristic of the conditioned, but sthityanyathātva'. That is how Tibetan and both Chinese versions construe it, and the MS has no break."
+    },
+    {
+      "page": 78,
+      "pradhan": "yadbhūtvā bhavati bhūtvā ca punarna bhavati",
+      "proposed": "yadabhūtvā bhavati bhūtvā ca punarna bhavati",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.33b line 7: 'saṃskṛtaṃ nāma yadabhūtvā bhavati', with the da written as a full akṣara followed by bhū.",
+        "tib": "gang ma byung ba las 'byung ba dang / byung nas kyang mi 'byung ba",
+        "xuanzang": "謂有為法本無今有，有已還無",
+        "paramartha": "若先未有今有、有已更不有",
+        "yasomitra": "y9063 abhūtvā bhavati bhūtvā ca na bhavatīti; y9079 abhūtvābhavadbhūtvācābhavat",
+        "pradhan_fn": "none",
+        "other": "Same definition as p. 77 pratikṣaṇam abhūtvābhāva utpādaḥ / bhūtvā'bhāvo vyayaḥ."
+      },
+      "ms_ref": [{"side": "2.33b", "line": 7}],
+      "witnesses": {"MS": "yadabhūtvā bhavati", "Tib": "ma byung ba las 'byung ba", "T1558": "本無今有", "T1559": "先未有今有", "Yaś": "abhūtvā bhavati (y9063)"},
+      "rationale": "'yad bhūtvā bhavati' is nonsense. The definition of the conditioned is 'what comes to be after not having been, and having been, is no more'. The MS, all translations and Yaśomitra have abhūtvā. This may be a slip in our transcription rather than in Pradhan."
+    },
+    {
+      "page": 78,
+      "pradhan": "kimatra dravyāntarairjātyādibhiḥ kathamidānīṃ",
+      "proposed": "kimatra dravyāntarairjātyādibhiḥ / kathamidānīṃ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.33b line 8: 'jātyādibhiḥ kathamidānīṃ' with no daṇḍa. Pradhan follows the MS.",
+        "tib": "'dir skye ba la sogs pa rdzas gzhan dag gis ci zhig bya / da ni ji ltar na ... rung bar 'gyur zhe na (two sentences; the second is an objection marked by zhe na)",
+        "xuanzang": "此中何用生等別物？ 云何所相法即立為能相？",
+        "paramartha": "於中何用立生等物。 云何此法是所相即立為能相？",
+        "yasomitra": "y9056-9058 katham idānīṃ sa eva dharmo lakṣyaḥ tasyaiva ca lakṣaṇam iti. lakṣyalakṣaṇayor jalabalākāvat anyatvaṃ paśyantaś codayanti (the katham clause is the opponent's objection)",
+        "pradhan_fn": "none",
+        "other": "The first clause ends the Sautrāntika statement. katham idānīṃ starts the Vaibhāṣika objection, which the Sautrāntika answers with kathaṃ tāvan mahāpuruṣalakṣaṇāni..."
+      },
+      "ms_ref": [{"side": "2.33b", "line": 8}],
+      "witnesses": {"MS": "jātyādibhiḥ kathamidānīṃ (no daṇḍa)", "Tib": "ci zhig bya / da ni ji ltar na ... zhe na", "T1558": "何用生等別物？ 云何所相法", "T1559": "何用立生等物。 云何此法", "Yaś": "katham idānīṃ ... codayanti"},
+      "rationale": "Without a stop the conclusion and the opponent's question run together. Yaśomitra explicitly assigns the katham clause to objectors, and all the translations divide here."
+    },
+    {
+      "page": 78,
+      "pradhan": "tāvat saṃskṛtatvaṃ lakṣyate/ gṛhṇatāpi svabhāvaṃ",
+      "proposed": "tāvat saṃskṛtatvaṃ lakṣyate gṛhṇatāpi svabhāvaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.34a line 4: 'tvaṃ lakṣyate gṛhṇatāpi svabhāvaṃ'. A vertical stroke after lakṣyate may be a daṇḍa; it is unclear.",
+        "tib": "'dus byas gzugs la sogs pa rang gi ngo bo bzung yang ji srid du ... mi shes pa de srid du 'dus byas nyid du mi shes te (one sentence)",
+        "xuanzang": "雖了有為色等自性，乃至未了先無後無相續差別，仍未知彼體是有為 (one sentence)",
+        "paramartha": "若人已了別自性，乃至未解先無後有相續差別相…",
+        "yasomitra": "y9092 pratīka: na ca saṃskṛtānāṃ rūpādīnāṃ tāvat saṃskṛtatvaṃ lakṣyate gṛhṇatāpi svabhāvaṃ (read as one unit)",
+        "pradhan_fn": "none",
+        "other": "The instrumental gṛhṇatā is the agent of lakṣyate and has no verb of its own in Pradhan's second 'sentence'."
+      },
+      "ms_ref": [{"side": "2.34a", "line": 4}],
+      "witnesses": {"MS": "lakṣyate (|?) gṛhṇatāpi", "Tib": "rang gi ngo bo bzung yang ... 'dus byas nyid du mi shes", "T1558": "雖了…自性…仍未知彼體是有為", "Yaś": "saṃskṛtatvaṃ lakṣyate gṛhṇatāpi svabhāvaṃ (y9092)"},
+      "rationale": "'gṛhṇatāpi svabhāvaṃ yāvat ...' is the concessive agent clause of lakṣyate: 'the conditionedness of rūpa etc. is not discerned by one who grasps their own-nature, as long as ...'. Pradhan's daṇḍa leaves the instrumental without a verb. Yaśomitra's pratīka and all the translations take it as one sentence."
+    },
+    {
+      "page": 78,
+      "pradhan": "kāritrakālabhedāt/",
+      "proposed": "na, kāritrakālabhedāt/",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.34a line 8: '...syādeṣāṃ sahabhūtvāt / na kāritrakālabhe-' with a na (possibly nā) after the daṇḍa.",
+        "tib": "ma yin te / bya ba'i dus tha dad pa'i phyir ro",
+        "xuanzang": "此難不然，用時別故",
+        "paramartha": "是義不然，由功能差別故",
+        "yasomitra": "y9111-9113 na. kāritrakālabhedād iti. naitad evaṃ.",
+        "pradhan_fn": "none",
+        "other": "The Vaibhāṣika reply rejects the preceding prasaṅga, so the negation is required."
+      },
+      "ms_ref": [{"side": "2.34a", "line": 8}],
+      "witnesses": {"MS": "na kāritrakālabhedāt", "Tib": "ma yin te", "T1558": "此難不然", "T1559": "是義不然", "Yaś": "na. kāritrakālabhedād iti"},
+      "rationale": "The reply 'No, because the times of activity differ' needs the negation. The MS, Yaśomitra and all three translations have it, and Pradhan omitted it."
+    },
+    {
+      "page": 78,
+      "pradhan": "varttamānāḥ kṣityādayaḥ kāritraṃ kurvantīti",
+      "proposed": "varttamānāḥ sthityādayaḥ kāritraṃ kurvantīti",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.34a line 10 (beginning): 'rttamānāḥ sthityādayaḥ kāritraṃ kurvantīti', with sthi clearly written.",
+        "tib": "da ltar gnas pa la sogs pa bya ba byed pas",
+        "xuanzang": "住等三相作用方起",
+        "paramartha": "住等正在現世得起功能",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "kṣiti ('earth') has no place here. The subject is sthiti, jarā and anityatā, which act in the present."
+      },
+      "ms_ref": [{"side": "2.34a", "line": 10}],
+      "witnesses": {"MS": "sthityādayaḥ", "Tib": "gnas pa la sogs pa", "T1558": "住等三相", "T1559": "住等"},
+      "rationale": "The sense requires sthityādayaḥ (sthiti, jarā, anityatā act on the present dharma), and the MS and all translations have it. kṣityādayaḥ is a misprint, or a slip in our transcription."
+    },
+    {
+      "page": 78,
+      "pradhan": "sthitajīrṇavinaṣṭatāṃ prasañjeyuḥ",
+      "proposed": "sthitajīrṇavinaṣṭatāṃ prasañjayeyuḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.34b line 1: '...vinaṣṭatāṃ prasaṃjayeyuḥ', apparently with ya before yeyuḥ.",
+        "tib": "thal bar 'gyur te (no help for the form)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The transitive 'entail X' with an accusative object is the causative prasañjayati, the standard form in the Bhāṣya. 'prasañjeyuḥ' is not a regular form (the root is sajati)."
+      },
+      "ms_ref": [{"side": "2.34b", "line": 1}],
+      "witnesses": {"MS": "prasaṃjayeyuḥ"},
+      "rationale": "With an accusative object (sthitajīrṇavinaṣṭatām) the verb must be the causative prasañjayeyuḥ, which the MS appears to read. Pradhan's prasañjeyuḥ is irregular, and may be a misprint or a slip in our transcription."
+    },
+    {
+      "page": 78,
+      "pradhan": "sthāturyuktamanutsoḍhum",
+      "proposed": "jāteryuktamanutsoḍhum",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.34b line 8: '...notsahate jātivat / jātu yuktam anutsoḍhuṃ / nahi na śakyaṃ jātyādi janyaṃ...'. The MS has jātu (Pradhan fn. 8).",
+        "tib": "skye bas ni mi nus par rigs te = 'it is right that jāti cannot'",
+        "xuanzang": "生應可然。夫生用者，謂引所生令入現在，已入不應復引入故。住不應爾 (it is right for jāti, not for sthiti)",
+        "paramartha": "此義應理。何以故？應生法生已引至現在，無更引義",
+        "yasomitra": "y9155-9157 na hi śakyam iti vistaraḥ. na vartamānatām ānītaṃ janyaṃ punar ānetuṃ śakyate ... śakyaṃ tu khalu sthityā sthāpyam atyantaṃ sthāpayitum",
+        "pradhan_fn": "8. MS. जातु",
+        "other": "The following sentence gives the reason why jāti cannot act again (the dharma already brought to the present cannot be brought again), and contrasts it with sthiti (śakyaṃ tu khalu sthityā ...). Pradhan's sthātuḥ ('of the one that makes stand') makes the sentence say the opposite of the next one."
+      },
+      "ms_ref": [{"side": "2.34b", "line": 8}],
+      "witnesses": {"MS": "jātu yuktam anutsoḍhuṃ", "Tib": "skye bas ni mi nus par rigs te", "T1558": "生應可然", "T1559": "此義應理", "Yaś": "na hi śakyam ... janyaṃ punar ānetum"},
+      "rationale": "The Sautrāntika concedes that for jāti inability to act again is right, but not for sthiti. The MS jātu is a corruption of jāteḥ, and Tibetan skye bas confirms the subject. Pradhan's conjecture sthātuḥ inverts the argument."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 76, "base": "punarjīvitādyacaparopayetāṃ", "probably": "punarjīvitādvyaparopayetāṃ (MS 2.31b l.10 jīvitādvyaparopayetān, checked on image)"},
+    {"page": 76, "base": "caturla̭kṣaṇī", "probably": "caturlakṣaṇī"},
+    {"page": 76, "base": "sthāpayati' sthitisthitistu", "probably": "sthāpayati / sthitisthitistu"},
+    {"page": 78, "base": "samāsastastvatra", "probably": "samāsatastvatra"},
+    {"page": 78, "base": "anāgata lakṣaṇaṃ", "probably": "anāgatalakṣaṇaṃ"},
+    {"page": 78, "base": "yadbhūtvā", "probably": "yadabhūtvā (listed as a proposal in case Pradhan printed it)"},
+    {"page": 78, "base": "kṣityādayaḥ", "probably": "sthityādayaḥ (listed as a proposal in case Pradhan printed it)"}
+  ],
+  "notes": "All MS sides (2.31b–2.34b) are clear negatives, and the readings that matter were checked on the images. Considered and not proposed: yathāyogyaṃ (MS and Y. yathāyogaṃ, both acceptable); ātmanā navamo (the MS has ātmanā like Pradhan; Y. ātmanavamā); tanmahābhūtānāṃ (Y. tadbhūtānāṃ, and Tib. 'byung ba without chen po may support Y., but the sense is the same); the second hi in 'anāgatā hi jātiḥ kāritraṃ hi karoti' (the MS seems to have both; Y.'s pratīka has only one); viditā eva/ava (Y.(N) iva, which is Yaśomitra's gloss and not a bhāṣya reading); yadaināṃ (Y. yad enāṃ = yasmāt, and both construals work); jātyādijanyaṃ on p. 78 (Tib. skye bas bskyed par bya ba suggests jātyā janyaṃ, but the MS seems to read jātyādi, so not proposed). Tibetan D4090 alignment interleaves D4091 (Śamathadeva) lines for s2774–s2793 and s2864; I used only the D4090 lines."
+}

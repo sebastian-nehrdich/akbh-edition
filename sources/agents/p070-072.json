@@ -1,0 +1,311 @@
+{
+ "chunk": "p070-072",
+ "proposals": [
+  {
+   "page": 70,
+   "pradhan": "dṛṣṭadharmanirvāṇasya tadadhimuktiḥ",
+   "proposed": "dṛṣṭadharmanirvāṇasya tadadhimuktitaḥ",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 2.26b line 10 end/line 11 start: '...dṛṣṭadharmanirvāṇa-|sya tadadhimuktitaḥ //' (clearly -muktitaḥ).",
+    "tib": "mthong ba'i chos la mya ngan las 'das pa ni de la mos pa'i phyir ro: a causal clause ('because ... is intent on it'), i.e. ablative.",
+    "xuanzang": "現法涅槃勝解入故 (third reason, '...故')",
+    "paramartha": "於中生現世涅槃願樂故 (reason)",
+    "yasomitra": "y8286 pratīka 'dṛṣṭadharmanirvāṇasya tadadhimuktita iti', y8289-8292 'tadadhimuktitaḥ ... tadadhimuktes tadadhimuktitaḥ'; variant y8295 'dṛṣṭanirvāṇasya tadadhimuktita iti'.",
+    "pradhan_fn": "none",
+    "other": "The sentence gives three reasons in parallel ablatives: ucchedabhīrutvād, ... cotpādanād, tadadhimuktitaḥ. A bare nominative tadadhimuktiḥ hangs without construction."
+   },
+   "ms_ref": [
+    {
+     "side": "2.26b",
+     "line": 10
+    },
+    {
+     "side": "2.26b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "tadadhimuktitaḥ",
+    "Tib": "de la mos pa'i phyir ro",
+    "T1558": "現法涅槃勝解入故",
+    "T1559": "願樂故",
+    "Yaś": "dṛṣṭadharmanirvāṇasya tadadhimuktita iti"
+   },
+   "rationale": "The clause is the third of three causal ablatives explaining why only āryas produce nirodhasamāpatti; Pradhan's nominative tadadhimuktiḥ leaves it unconstrued. MS, Yaśomitra's pratīka and gloss, and all translations (causal 'phyir', '故') have the ablative tadadhimuktitaḥ."
+  },
+  {
+   "page": 71,
+   "pradhan": "vyutthānāśayaḥ syādvyutthānāśayāśca bodhisattvāḥ",
+   "proposed": "vyutthānāśayaḥ syād avyutthānāśayāś ca bodhisattvāḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.27b line 1: 'vyutthānāśrayaḥ syād avyutthānāśrayāś ca bodhisattvāḥ' (MS has the negative a-; -āśraya for -āśaya is the MS's spelling, cf. Pradhan fn 2).",
+    "tib": "bsam pa ldang ba can du 'gyur te / byang chub sems dpa' rnams ni bsam pa mi ldang ba can yin no: bodhisattvas are of NON-rising intention (mi ldang ba).",
+    "xuanzang": "然諸菩薩不越期心 ('but bodhisattvas do not transgress their vow')",
+    "paramartha": "有更起心，諸菩薩無更起心 (bodhisattvas have no rising mind)",
+    "yasomitra": "y8364 'vyutthānāśayaḥ syād iti vistaraḥ'; y8371 reply 'satyam avyutthānāśayo ...' presupposes the preceding claim that bodhisattvas are avyutthānāśaya.",
+    "pradhan_fn": "p.71 fn 2: MS vyutthānāśraya, but later on āśayasyāvyutthānāt; Y. vyutthānāśayaḥ.",
+    "other": "The objection is a contradiction: '[he] would have the intention to rise, but bodhisattvas are of non-rising intention'; the reply 'satyam avyutthānāśayāḥ' repeats the negative term. Without a- the sentence says the bodhisattvas are of rising intention, which inverts the argument. The dropped a- could also be a slip of our transcription (द्व्यु for दव्यु)."
+   },
+   "ms_ref": [
+    {
+     "side": "2.27b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "syād avyutthānāśrayāś ca",
+    "Tib": "bsam pa mi ldang ba can yin no",
+    "T1558": "不越期心",
+    "T1559": "無更起心",
+    "Yaś": "satyam avyutthānāśayo (reply)"
+   },
+   "rationale": "The Vaibhāṣika objection needs the negative: producing a dissimilar mind would make the bodhisattva one who intends to rise, but bodhisattvas are of non-rising intention. MS, Tibetan, both Chinese versions and the immediately following 'satyam avyutthānāśayāḥ' all have avyutthāna-; Pradhan's syād vyutthānāśayāś ca contradicts the argument."
+  },
+  {
+   "page": 71,
+   "pradhan": "natu āsravamārgāvyutthānāt",
+   "proposed": "na tv anāsravamārgāvyutthānāt",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.27b line 1 end/line 2: 'satyam avyu-|tthānāśrayā na tu / āsravamārgāvyutthānāt //' — MS agrees with Pradhan (no an-), with a daṇḍa after na tu.",
+    "tib": "bsam pa mi ldang ba can yin pa bden mod kyi / zag pa med pa'i lam las ni ma yin no: 'not [non-rising] from the UNCONTAMINATED path'.",
+    "xuanzang": "然非不越無漏聖道 ('but not that they do not leave the pure (anāsrava) noble path')",
+    "paramartha": "不由無流道不更起 (無流 = anāsrava)",
+    "yasomitra": "y8371 'satyam avyutthānāśayo na tu yathā bhavanto varṇayantīti' (paraphrase only; does not quote the word).",
+    "pradhan_fn": "p.71 fn 3: MS āśrava.",
+    "other": "The Bahirdeśakas concede the bodhisattva's resolve not to rise, but restrict it to rising from the seat (paryaṅka) before āsravakṣaya, not to never leaving the anāsrava path (i.e. a visabhāga sāsrava mind in between is allowed). 'Not leaving the sāsrava path' makes no sense in context. na tu + anāsrava- > na tv anāsrava-; loss of an- after tu is an easy haplography."
+   },
+   "ms_ref": [
+    {
+     "side": "2.27b",
+     "line": 1
+    },
+    {
+     "side": "2.27b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "na tu / āśravamārgāvyutthānāt",
+    "Tib": "zag pa med pa'i lam las ni ma yin no",
+    "T1558": "非不越無漏聖道",
+    "T1559": "不由無流道不更起"
+   },
+   "rationale": "The concession says bodhisattvas' non-rising concerns not leaving their seat, not uninterrupted continuance in the pure path; only anāsrava- gives this sense. Tibetan (zag pa med pa'i lam), Xuanzang (無漏聖道) and Paramārtha (無流道) all read anāsrava-; the MS shares Pradhan's error, probably a haplography after tu."
+  },
+  {
+   "page": 71,
+   "pradhan": "kāmadhātau rūpadhātau cotpatsyete",
+   "proposed": "kāmadhātau rūpadhātau cotpadyete",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.27b line 6 start (after line 5 '...kāmadhātau rūpadhātau'): 'cotpadyete / ye tvāsaṃjñisamāpattiṃ...' — present -padyete (the ligature can be misread as -paśyete, which is what Pradhan's fn reports).",
+    "tib": "'dod pa'i khams dang gzugs kyi khams dag tu skyed par byed do (present, not future)",
+    "xuanzang": "此二俱依欲色二界而得現起 (present/general)",
+    "paramartha": "依欲色二界修得 (general)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p.71 fn 7: MS. utpaśyete.",
+    "other": "The statement is a general doctrinal rule (both attainments arise in Kāma- and Rūpadhātu), glossing kārikā 'kāmarūpāśraye'; a future 'will arise' is unmotivated. Pradhan's utpatsyete looks like his correction of a misread 'utpaśyete', whereas the MS form is the ordinary present utpadyete."
+   },
+   "ms_ref": [
+    {
+     "side": "2.27b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "cotpadyete",
+    "Tib": "skyed par byed do",
+    "T1558": "而得現起",
+    "T1559": "修得"
+   },
+   "rationale": "The general rule calls for a present, and the MS actually reads utpadyete; Pradhan reported it as utpaśyete and seems to have emended to the future utpatsyete. The translations render a general present."
+  },
+  {
+   "page": 72,
+   "pradhan": "so'bhīkṣṇaṃ saṃjñāvedayita nirodhaṃ",
+   "proposed": "so'bhīkṣṇaṃ saṃjñāveditanirodhaṃ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.28a line 2: 'so 'bhīkṣṇaṃ saṃjñāveditanirodhaṃ samāpadyate ca vyuttiṣṭhate' — vedita, no -ya-, written continuously.",
+    "tib": "'du shes dang tshor ba 'gog pa (no help on the form)",
+    "xuanzang": "滅受想定 (no help on the form)",
+    "paramartha": "滅想受定",
+    "yasomitra": "y8426 (sūtra quoted in full) 'so 'bhīkṣṇaṃ saṃjñāveditanirodhaṃ samāpadyate ca vyuttiṣṭhate ca'.",
+    "pradhan_fn": "p.72 fn 1: Y vedita.",
+    "other": "Pradhan himself prints saṃjñāveditanirodhaṃ in the parallel sentence of the same quotation (sa tatropapanno 'bhīkṣṇaṃ saṃjñāveditanirodhaṃ) and saṃjñāveditanirodhasamāpattiḥ below; the term is always a single compound."
+   },
+   "ms_ref": [
+    {
+     "side": "2.28a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃjñāveditanirodhaṃ",
+    "Yaś": "saṃjñāveditanirodhaṃ"
+   },
+   "rationale": "MS and Yaśomitra's full citation of the Udāyi-sūtra read saṃjñāveditanirodhaṃ, as does Pradhan's own text in the second half of the same quotation. Pradhan's -vedayita with a word break has no witness and breaks the compound."
+  },
+  {
+   "page": 72,
+   "pradhan": "pratipattye vājñāmārāgayati",
+   "proposed": "pratipady evājñām ārāgayati",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.28a line 3: '...dṛṣṭa eva dharme pratipattyevājñām ārāgayati nāpi maraṇakālasamaye' — continuous pratipattyevā-; Pradhan divided it as pratipattye vā.",
+    "tib": "segment not aligned for this clause; no help",
+    "xuanzang": "彼於現法或臨終位，不能勤修令解滿足 (does not resolve the word)",
+    "paramartha": "此人於現法先若不得知已根 ('先' = beforehand, i.e. pratipady eva)",
+    "yasomitra": "y8428 'sa na haiva dṛṣṭa eva dharme pratipady evājñām ārāgayati'; y8481 gloss 'pratipady eveti pūrvam evety arthaḥ'.",
+    "pradhan_fn": "p.72 fn 3: Y. one reading is pratipadyevā.",
+    "other": "The sūtra says 'neither in this very life beforehand (pratipady eva = Pāli paṭikacca) ... nor at the time of death'. Pradhan's 'vā' gives a disjunction inside the first member of a na ... nāpi pair, and 'pratipattye' (dative 'for practice') has no sense here."
+   },
+   "ms_ref": [
+    {
+     "side": "2.28a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "pratipattyevājñām",
+    "T1559": "先",
+    "Yaś": "pratipady evājñām ārāgayati; gloss pūrvam eva"
+   },
+   "rationale": "Yaśomitra quotes and glosses pratipady eva ('beforehand'), and Paramārtha's 先 renders it; the MS letters pratipattyevā- are the same sequence with tty for dy and must be divided pratipady evā-. Pradhan's pratipattye vā introduces a meaningless dative and a disjunction that breaks the na ... nāpi construction."
+  },
+  {
+   "page": 72,
+   "pradhan": "kavaḍīkārāhārabhakṣānanyatarasmin",
+   "proposed": "kavaḍīkārāhārabhakṣān anyatamasmin",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked, 2.28a line 4 start: '-kārāhārabhakṣān anyataṃsmin divye' — anusvāra over ta, i.e. anyata(m)smin = anyatamasmin with ma written as anusvāra; no -ra-.",
+    "tib": "yid las byung ba'i lha'i lus gang yang rung ba zhig tu ('in some one or other'), does not decide between -tara and -tama",
+    "xuanzang": "隨受一處意成天身 ('in one of [the many]')",
+    "paramartha": "隨一意生諸天中",
+    "yasomitra": "y8430 'kavaḍīkārabhakṣān anyatamasmin divye manomaye kāya upapadyate'; also y8435, y8458 anyatamasmiṃ / anyatamaṃ divyaṃ manomayaṃ kāyaṃ.",
+    "pradhan_fn": "none",
+    "other": "The divine mind-made bodies are those of the many Rūpadhātu heavens, so 'one among many' (anyatama), not 'one of two' (anyatara)."
+   },
+   "ms_ref": [
+    {
+     "side": "2.28a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "anyataṃsmin (= anyatamasmin)",
+    "Tib": "gang yang rung ba zhig tu",
+    "T1558": "隨受一處",
+    "Yaś": "anyatamasmin"
+   },
+   "rationale": "Yaśomitra's sūtra text reads anyatamasmin three times, and the MS's anyataṃsmin is best read as the same word; anyatara ('one of two') does not fit a choice among the many rūpāvacara heavens. Pradhan's -tara has no witness support."
+  },
+  {
+   "page": 72,
+   "pradhan": "caturthadhyānatayā'grabhūmikatvāt",
+   "proposed": "caturthadhyānabhavāgrabhūmikatvāt",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 2.28b line 3 start: 'caturthadhyānabhavāgrabhūmikatvāt prayogato 'pi' — clearly bhavāgra.",
+    "tib": "bsam gtan bzhi pa dang srid pa'i rtse mo'i sa pa yin pa'i phyir ro (srid pa'i rtse mo = bhavāgra)",
+    "xuanzang": "第四靜慮有頂地故 (有頂 = bhavāgra)",
+    "paramartha": "一以第四定為地，一以有頂為地",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The two bhūmis are caturthadhyāna (asaṃjñisamāpatti) and bhavāgra (nirodhasamāpatti), cf. p.70 'sā khalvapi caturthadhyānabhūmikā, iyaṃ tu bhavāgrajā'. -tayā'gra- is a misreading of भवाग्र as तयाग्र."
+   },
+   "ms_ref": [
+    {
+     "side": "2.28b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "caturthadhyānabhavāgrabhūmikatvāt",
+    "Tib": "bsam gtan bzhi pa dang srid pa'i rtse mo'i sa pa",
+    "T1558": "第四靜慮有頂地",
+    "T1559": "第四定...有頂為地"
+   },
+   "rationale": "The difference by level is between the fourth dhyāna and bhavāgra; caturthadhyānatayā'gra- is not meaningful Sanskrit. MS, Tibetan and both Chinese versions name bhavāgra explicitly."
+  },
+  {
+   "page": 72,
+   "pradhan": "mama tu sacittikā samāpattir",
+   "proposed": "mama tu sacittikā nirodhasamāpattir",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 2.28b line 12: 'yasyācittikā nirodhasamāpattis tasyaiṣa doṣo mama tu sacittikā nirodhasamāpattir iti /' — nirodha- is written in the second member too.",
+    "tib": "kho bo ni 'gog pa'i snyoms par 'jug pa sems dang bcas pa yin no ('gog pa'i = nirodha-)",
+    "xuanzang": "我說滅定猶有細心 (滅定 = nirodhasamāpatti)",
+    "paramartha": "我今執滅心定有心 (滅心定 = nirodhasamāpatti)",
+    "yasomitra": "not quoted; y8570 paraphrases Vasumitra's view as 'sacittakatve 'pi tasyā nirodhasamāpatteḥ'.",
+    "pradhan_fn": "p.72 fn 8: MS. ...cittekā (on the form sacittikā only).",
+    "other": "The second member mirrors the first ('yasyācittikā nirodhasamāpattis ... mama tu sacittikā nirodhasamāpattiḥ'); a bare 'samāpattiḥ' would be ambiguous among the samāpattis just discussed."
+   },
+   "ms_ref": [
+    {
+     "side": "2.28b",
+     "line": 12
+    }
+   ],
+   "witnesses": {
+    "MS": "mama tu sacittaikā nirodhasamāpattir iti",
+    "Tib": "kho bo ni 'gog pa'i snyoms par 'jug pa sems dang bcas pa yin no",
+    "T1558": "我說滅定猶有細心",
+    "T1559": "我今執滅心定有心"
+   },
+   "rationale": "The MS and all three translations have nirodha- in Vasumitra's counter-statement, parallel to 'yasyācittikā nirodhasamāpattiḥ'. Pradhan's omission is unsupported and leaves the statement less exact."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 71,
+   "base": "sthitānāmasaṃjñisamāpatti nirodhasamāpattiṃ",
+   "probably": "sthitānāmasaṃjñisamāpattiṃ nirodhasamāpattiṃ (anusvāra lost; MS and Yaś y8386 have -samāpattiṃ)"
+  },
+  {
+   "page": 71,
+   "base": "anyathā hi udāthi",
+   "probably": "anyathā hi udāyi(sūtraṃ) (MS 2.27b l.10 'udāyi'; Yaś udāyisūtram; थि/यि confusion)"
+  },
+  {
+   "page": 72,
+   "base": "samāpattiri”ti”ti",
+   "probably": "samāpattir” iti (duplicated 'ti')"
+  },
+  {
+   "page": 72,
+   "base": "sa na haiva.dṛṣṭa",
+   "probably": "sa na haiva dṛṣṭa (stray dot)"
+  },
+  {
+   "page": 71,
+   "base": "necchanti' teṣām",
+   "probably": "necchanti teṣām (stray mark)"
+  },
+  {
+   "page": 71,
+   "base": "manuṣyeṣūtpādyate 'paścād",
+   "probably": "manuṣyeṣūtpādyate / paścād (stray mark, not avagraha)"
+  },
+  {
+   "page": 71,
+   "base": "visabhāgacittā-saṃbhavān",
+   "probably": "visabhāgacittāsaṃbhavān (line-end hyphen)"
+  }
+ ],
+ "notes": "MS sides 2.26a-2.28b are well legible; every MS reading cited was checked on the image. Not proposed (MS or witnesses merely different): p.70 kṣayajñānasamānaṃ kālaṃ (MS samānaṃ with kālaṃ added in the upper margin of 2.27a l.2; Y. samakālaṃ); p.72 niyatāniyatopapadyobhayathāvedanīyatvāt (MS = Pradhan; Y. niyatobhayathā-, Tib nges pa dang gnyi ga favours the shorter Y. text but this is not decisive); p.72 bahukālaṃ niruddhāt (Y. bahukālaniruddhāt); p.71 kim ato 'py asti (Y. omits ataḥ, Tib 'di las kyang keeps it). p.71 'syād rūpāvacarāṇāṃ': Tib renders the Abhidharma quote as question + answer (yod dam zhe na / yod de), suggesting 'syāt? syāt / rūpāvacarāṇāṃ...', but Yaś y8385-8386 lacks the second syāt; left as is. Tibetan alignment is partly off around s2591-2610 (D4091 fragments interleaved)."
+}

@@ -1,0 +1,223 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  92,
+  98
+ ],
+ "pages_read": [
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 92,
+   "printed_page": "七二",
+   "note": "2",
+   "quote": "bhūthaskāmatā は平川索引（Ⅲ）により bhūyaskāmatā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 335,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "bhūyaskāmatā'saṃtuṣṭiḥ",
+   "new": "bhūyaskāmatā'saṃtuṣṭiḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on PDF p.90 after the Ābhidhārmika definition (labdheṣu kila ... bhūyaskāmatā'saṃtuṣṭiḥ); the book's Pradhan copy read bhūthaskāmatā. Our transcription already reads bhūyaskāmatā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "七二",
+   "note": "3",
+   "quote": "paritāso (second ed. paritāpo) を平川索引は aparitoṣo に訂正する。しかし AKVy がこの語を tena hi paritasyati と注釈することからして、Pradhan first ed. の通り paritāso のままにする方がよいと考えられる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 335,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "paritāpo'saṃtuṣṭiḥ",
+   "new": "paritāso'saṃtuṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: Pradhan first edition"
+   ],
+   "stance": "emends",
+   "comment": "Book keeps Pradhan 1st ed. paritāso (translated 心偏しまぬこと, paritāsa) against 2nd ed. paritāpo (our transcription) and rejects Hirakawa's aparitoṣo. Devanagari print in our OCR shows परितोषो. Note: Pradhan's printed Devanagari (OCR) appears as परितोषो while our IAST has paritāpo; the old string is our transcription.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "七二",
+   "note": "4",
+   "quote": "pratisaṃyuktau は平川索引により apratisaṃyuktau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 336,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "cāpratisaṃyuktau",
+   "new": "cāpratisaṃyuktau",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (4) at 非繋 on PDF p.91 (tridhātukau cāpratisaṃyuktau ca). Our transcription already reads apratisaṃyuktau.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "七五",
+   "note": "3",
+   "quote": "-hetor iti. bhava- を -hetor iti-bhava- に訂正。A Critical Pāli Dictionary, vol. II p. 279 参照。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 336,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "śayyāsanahetoriti / bhavavibhavahetor",
+   "new": "śayyāsanahetor itibhavavibhavahetor",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "iti is not the quotation-closing particle but the first member of the compound iti-bhava-vibhava (Pāli itibhavābhava); remove the daṇḍa. Passage continues on p.337 line 1.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 96,
+   "printed_page": "七六",
+   "note": "5",
+   "quote": "mamāha kāra- を mamāhaṃkāra に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "ma- māha kāravastvicchā",
+   "new": "mamāhaṃkāravastvicchā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 6.8c. Pradhan's Devanagari (per our OCR) has माहंकार; our IAST lacks the anusvāra and has a spurious space.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 96,
+   "printed_page": "七六",
+   "note": "6",
+   "quote": "pariśeṣeṇa を漢訳（異門）西蔵訳（rnam grangs kyis）により paryāyeṇa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "pariśeṣeṇocyate",
+   "new": "paryāyeṇocyate",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "sa evārthaḥ punaḥ paryāyeṇocyate.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 96,
+   "printed_page": "七六",
+   "note": "7",
+   "quote": "yathā bhūtasya は yathābhūtasya と compound にする。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 337,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "yathā bhūtasya",
+   "new": "yathābhūtasya",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "uktam idaṃ yathābhūtasya bhāvanā saṃpadyate.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 98,
+   "printed_page": "七八",
+   "note": "2",
+   "quote": "eṣāṃ は西蔵訳（'di）と AKVy, 526, 6 により eṣā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "avicitrālambanatvādeṣāṃ vitarko",
+   "new": "avicitrālambanatvādeṣā vitarko",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "eṣā = ānāpānasmṛti (subject of saṃvartate).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 98,
+   "printed_page": "七八",
+   "note": "3",
+   "quote": "yatra saṃsthāna- は varṇa-saṃsthāna- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "aśubhā tu yatra saṃsthānaviśeṣālambanatvād",
+   "new": "aśubhā tu varṇasaṃsthānaviśeṣālambanatvād",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 特殊な顕［色］・形［色］を所縁とするから.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 98,
+   "printed_page": "七八",
+   "note": "4",
+   "quote": "abahimukhatvāt は Shastri 本により abahirmukhatvāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 337,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "avahimukhatvād",
+   "new": "abahirmukhatvād",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has avahi- (v for b) as well as the missing r; Pradhan's Devanagari per our OCR reads अबहिर्मुखत्वा-.",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Second reading of PDF pp.92-98 from images: all 19 notes checked. Notes p.92(1,5), p.95(1,2,4), p.98(1,5) are references/Tib remarks; p.96 notes 8 (vṛtti-jīvikā -> vṛttir jīvikā) and 9 (iti bhava-vibhava-hetor -> iti-bhava-vibhava-hetor) and p.98 note 5 (Pāṇini) belong to the Yaśomitra (AKVy) section and are not recorded."
+}

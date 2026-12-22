@@ -1,0 +1,229 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  505,
+  518
+ ],
+ "pages_read": [
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 505,
+   "printed_page": "489",
+   "note": "1",
+   "quote": "梵文 -mayo をチベット訳及び漢訳二本に拠って -maye と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 268,
+   "pradhan_line": 3,
+   "cited_ref": "梵文二六八頁一行 (section start, p.487)",
+   "old": "bhāvanāmayo maitrī",
+   "new": "bhāvanāmaye maitrī",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p.503 at 修より成れる〔福業事〕に(1)おいては; note text printed on p.505."
+  },
+  {
+   "jp_page": 505,
+   "printed_page": "489",
+   "note": "2",
+   "quote": "梵文 -sahabhuvaḥ をシャーストリ本及び『称友疏』に拠って、-sahabhūḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 268,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tatsahabhuvaścetanā",
+   "new": "tatsahabhūścetanā",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.503 at 其〔慈〕と倶有なる(2)意思と戒とは (singular, agreeing with cetanā). Not the later 'anye tatsahabhuvaḥ puṇyameva'. Notes (3)-(5) on this page concern the Vyākhyā passage (称友疏, Wogihara) and are not recorded; (6) is a Pāṇini reference."
+  },
+  {
+   "jp_page": 509,
+   "printed_page": "493",
+   "note": "1",
+   "quote": "梵文は bhavati sma 〔であった〕であるが、諸訳を参考にして、bhaya-lipsā- と訂正する。bhaya については疑問はないが、lipsā の対応訳は「求得」「希求」lan la re ba（報いを求めること）で、re ba は少し前の所で lipsamāna の訳とせられているのを参考にした。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 268,
+   "pradhan_line": 10,
+   "cited_ref": "梵文二六八頁八行",
+   "old": "bhavati sma / rāgādibhirapi",
+   "new": "bhayalipsārāgādibhirapi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation (p.506): 怖畏と希求と貪等によっても布施せられる. Book takes 'bhavati sma' as corruption of 'bhayalipsā-', compounded with rāgādibhir. The danda before rāgādibhir is thus removed; 'taddānaṃ' then ends the kārikā quotation. Notes (2) (Vyākhyā, a-parinirvṛta) and (3) (Pāṇini) on this page are not AKBh."
+  },
+  {
+   "jp_page": 511,
+   "printed_page": "495",
+   "note": "1",
+   "quote": "梵文には āryaḥ 〔聖者〕の語があり、真諦訳にもあるが、チベット訳と玄奘訳にはない。いまこれを除いて、「未だ欲貪を離れていない者」の中には聖者も凡夫も含まれると見ることとする。玄奘訳の「一切」はそういう意味であろう。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 268,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "yadavītarāgaḥ āryaḥ pṛthagjano vā",
+   "new": "yadavītarāgaḥ pṛthagjano vā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.510 at the first 未だ(1)欲貪を離れていない者 (caitya case). Paramārtha has āryaḥ; book follows Tib and Xuanzang."
+  },
+  {
+   "jp_page": 511,
+   "printed_page": "495",
+   "note": "2",
+   "quote": "梵文は gauravaṁ kṛta- であるが、これを gaurava-kṛta- と訂正する。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 269,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "gauravaṃ kṛtajñābhyāṃ",
+   "new": "gauravakṛtajñābhyāṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.510 at 尊重(2)と感恩との為に."
+  },
+  {
+   "jp_page": 513,
+   "printed_page": "497",
+   "note": "1",
+   "quote": "梵文 taddāna- をチベット訳及び真諦訳に拠って tad dānaṃ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 269,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "tasya taddānadātṛviśeṣeṇa",
+   "new": "tasya tad dānaṃ dātṛviśeṣeṇa",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.511 at 其〔施主〕のその施(1)は."
+  },
+  {
+   "jp_page": 513,
+   "printed_page": "497",
+   "note": "2",
+   "quote": "梵文は ācchādyante 〔蔽い隠される〕とあるが、諸訳を参照してこれを ācchidyante と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 269,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "parairācchidyante",
+   "new": "parairācchidyante",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.512 at 他のひとびとによって侵奪(2)されることもなく. Our transcription (and the Devanagari line) already read ācchidyante; the book's copy of Pradhan evidently read ācchādyante."
+  },
+  {
+   "jp_page": 514,
+   "printed_page": "498",
+   "note": "1",
+   "quote": "梵文 yaśasvivā を、ゴーカレ本『倶舎論偈』によって、yaśasvitā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 269,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "surūpatvaṃ yaśasvi vā",
+   "new": "surūpatvaṃ yaśasvitā",
+   "already": false,
+   "evidence": [
+    "other: Gokhale kārikā edition"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 116a. Marker on p.513 at 名声(1)あることと. Devanagari OCR of Pradhan's line shows यशस्विता, our IAST reads 'yaśasvi vā'; Funahashi's Pradhan printed yaśasvivā."
+  },
+  {
+   "jp_page": 516,
+   "printed_page": "500",
+   "note": "1",
+   "quote": "梵文 upathāpake を upathāyake と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 270,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "glānopasthāpake dānam",
+   "new": "glānopasthāyake dānam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.515 at 看病人(1)に対する布施."
+  },
+  {
+   "jp_page": 516,
+   "printed_page": "500",
+   "note": "2",
+   "quote": "シャーストリ本と『称友疏』とによって、プラダン本の梵文の ṛṣya〔羚羊〕を ṛkṣa〔熊〕と訂正する。『婆沙論』一一四では「羆（ひぐま）」と訳されている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 270,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "ṛṣyamṛgajātakādyudāharaṇāt",
+   "new": "ṛkṣamṛgajātakādyudāharaṇāt",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.515 at 熊(2)と鹿との本生経. Pradhan's own fn 8 gives Y. ṛkṣa. Notes (3),(4) on this page correct Wogihara's Vyākhyā and are not recorded."
+  }
+ ]
+}

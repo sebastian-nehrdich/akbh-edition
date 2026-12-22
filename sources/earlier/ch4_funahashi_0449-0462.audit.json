@@ -1,0 +1,210 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  449,
+  462
+ ],
+ "pages_read": [
+  449,
+  450,
+  451,
+  452,
+  453,
+  454,
+  455,
+  456,
+  457,
+  458,
+  459,
+  460,
+  461,
+  462
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 452,
+   "printed_page": "436",
+   "note": "1",
+   "quote": "原写本は nirviśya であるが、シャーストリ本の如く、これを nirvartya と訂正する。『称友疏』の荻原本も同じ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 258,
+   "pradhan_line": 17,
+   "cited_ref": "梵文二五八頁一〇行 (section start)",
+   "old": "sahasraṃ nirviśyāha",
+   "new": "sahasraṃ nirvartyāha",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Wogihara"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) at 造り出し in the AKBh translation (p.450). Pradhan's own fn 2: 'Y. adopts the reading of nirvartya'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 452,
+   "printed_page": "436",
+   "note": "2",
+   "quote": "平川索引の如く、kliṣṭasya を kṣiptasya と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 258,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "karmaṇā kliṣṭasya nikāyasabhā",
+   "new": "karmaṇā kṣiptasya nikāyasabhā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) at 引かれた衆同分 (p.451). Translation: 一業によって引かれた衆同分. Devanagari OCR of Pradhan's print gives क्षिप्रस्य here while our IAST has kliṣṭasya; the book reports Pradhan as kliṣṭasya. Possibly karmaṇākṣiptasya intended. Audit: Pradhan's print (Devanagari) appears to read kṣiprasya (misprint), our IAST kliṣṭasya; the book cites kliṣṭasya; in either case the corrected reading is kṣiptasya.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 458,
+   "printed_page": "442",
+   "note": "1",
+   "quote": "扇搋の梵語はシャーストリ本の如く、ṣaṇḍha とあるのが正しい。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 259,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "yathā ṣaṇḍhādīnām",
+   "new": "yathā ṣaṇḍhādīnām",
+   "already": true,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) at 扇搋等における in the AKBh translation (p.454). Our transcription already reads ṣaṇḍha; the book implies Pradhan printed a different form (probably ṣaṇḍa). Audit: Pradhan's print at 259.11 also reads षण्ढादीनाम्; perhaps the note targets a variant spelling (ṣaṇḍa) in Pradhan or the MS. Recorded as already.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 458,
+   "printed_page": "442",
+   "note": "2",
+   "quote": "梵文は samūho 'pi（たとい集合体であっても）であるが、意味が通じない。チベット訳 dal yaṅ によって mando 'pi と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 259,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "na tu samūho 'pyājasrikaḥ",
+   "new": "na tu mando 'pyājasrikaḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) at たとい昧鈍であっても (p.455). Note text continues onto p.459.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 459,
+   "printed_page": "443",
+   "note": "3",
+   "quote": "「これ (sa)」はチベット訳に拠って補った。「これ」とは常恒的に起る煩悩を指す。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 259,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "tasmāt evāvaraṇaṃ",
+   "new": "tasmāt sa evāvaraṇaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) at それ故に〔これ〕だけが障である (p.455).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 459,
+   "printed_page": "443",
+   "note": "4",
+   "quote": "『称友疏』には suprajñāpakāni〔示し易い〕とある。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 259,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "sudarśakāni suprajñakāni",
+   "new": "sudarśakāni suprajñāpakāni",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Marker (4) at 知り易い(suprajñaka) (p.455). The book only reports the Vyākhyā reading; translation keeps suprajñaka. Pradhan's fn 6: Y. suprajñapakāni. Audit: the note only reports Yaśomitra's reading (Vy, Wogihara) and the translation keeps suprajñaka; no emendation of the AKBh is adopted. Kept as uncertain/doubts for completeness.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 462,
+   "printed_page": "446",
+   "note": "1",
+   "quote": "「その同じ」の梵語は tadeva であるが、『称友疏』の所引とシャーストリ本に拠って、yadeva と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tadevāsaṃvarābhāve",
+   "new": "yadevāsaṃvarābhāve",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) at その同じ〔理由〕 (p.459).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 462,
+   "printed_page": "446",
+   "note": "3",
+   "quote": "「慚 (hrī-)」は梵文に hi とあるが、チベット訳に拠って誤りと見て訂正する。『称友疏』四二六頁一三行、三一行参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "na tīvraṃ hyapatrāpyaṃ",
+   "new": "na tīvraṃ hryapatrāpyaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) at 強烈な慚・愧 (p.460). Book reads hrī-apatrāpya (慚・愧) instead of hi + apatrāpya; exact sandhi form of the new reading is ours.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 462,
+   "printed_page": "446",
+   "note": "4",
+   "quote": "梵文 kauravā を kauravāḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 260,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "vipākāvaraṇam / kauravā deveṣv",
+   "new": "vipākāvaraṇam / kauravāḥ deveṣv",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (4) at 〔北〕倶盧〔洲〕のひとびと (p.460). Only the visarga is added. Audit: image confirms kauravāḥ (with visarga); in sandhi before deveṣu the form would be kauravā, so the correction probably concerns the stem/form intended rather than the surface sandhi; recorded as the book prints it.",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Re-read 449-462 with images of 452, 458, 459, 462. Not recorded (correctly): p449 n1-2 (Vy, Wogihara), p452 n3-4 (Vy / Madhyama-āgama), p459 n5-6 (Vy: iti per Tib; Wogihara parebhya), n7-8 (kārikā refs), p462 n2 (scope of kila per Tib, interpretation only). No missed AKBh items found."
+}

@@ -1,0 +1,190 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  351,
+  364
+ ],
+ "pages_read": [
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  370,
+  371
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 360,
+   "printed_page": "三四六",
+   "note": "2",
+   "quote": "梵文は 'pyutpannabhāva であるが、チベット訳〔及び玄奘訳？〕に拠って、これを vyutpannabhāve と訂正する。「〔語を〕理解する状態が起っている」とは、語を理解する意識が起れば、いつでもすぐに語を理解することができる状態にあることを言う。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 245,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "samartho'pyutpannabhāva utpanne",
+   "new": "samartho vyutpannabhāve utpanne",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Note text on PDF p. 370 (printed 356). Book gives only 'pyutpannabhāva -> vyutpannabhāve; sandhi of samarthaḥ adjusted. Xuanzang support marked with '?' by the book."
+  },
+  {
+   "jp_page": 362,
+   "printed_page": "三四八",
+   "note": "3",
+   "quote": "梵文は yena であるが、この経典は『相応部』四巻七二頁に相当経があり、そこでは peman (preman) となっている。また玄奘訳の「愛」、チベット訳の「喜 (dgaḥ ba)」がこれに当るようであるから、yena を prema と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 245,
+   "pradhan_line": 19,
+   "cited_ref": "相応部 IV 72",
+   "old": "sneho vā yena vā ālayo",
+   "new": "sneho vā prema vā ālayo",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Pāli parallel SN IV 72 (peman). Note text on PDF p. 370."
+  },
+  {
+   "jp_page": 362,
+   "printed_page": "三四八",
+   "note": "4",
+   "quote": "平川索引は sūtraṃ を na sūtraṃ と訂正しているが、称友疏に引用せられている文章には na がないので、tāvajjñāpakam を tāvad ajñāpakam と訂正する。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 245,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "sūtraṃ tāvajjñāpakamanyārthatvāt",
+   "new": "sūtraṃ tāvadajñāpakamanyārthatvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book rejects Hirakawa's 'na sūtraṃ' and reads tāvad ajñāpakam following the Vyākhyā lemma; both yield the negative sense."
+  },
+  {
+   "jp_page": 363,
+   "printed_page": "三四九",
+   "note": "5",
+   "quote": "梵文は bhāvenā- であるが、チベット訳の「修習して (bsgoms nas)」によって、bhāvanā- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 246,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "pratyakṣabhāvenādhiṣṭhitaṃ",
+   "new": "pratyakṣabhāvanādhiṣṭhitaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 363,
+   "printed_page": "三四九",
+   "note": "6",
+   "quote": "括弧の中は『称友疏』の所引によって補った。 [text: 耳をもって〔聞かれたる〕と、他より伝聞せられたるとのものが所聞であり]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 246,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "śrutaṃ yacchrotreṇa parataś",
+   "new": "śrutaṃ yacchrotreṇa śrutaṃ parataś",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "The book supplies 〔聞かれたる〕 after 耳をもって from the Vyākhyā quotation but does not print the Sanskrit; 'śrutaṃ' is our reconstruction of the supplied word."
+  },
+  {
+   "jp_page": 363,
+   "printed_page": "三四九",
+   "note": "7",
+   "quote": "平川索引の如く、『称友疏』の所引によって梵文の ākharitam を āgamitam と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 246,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "parataścākharitam",
+   "new": "parataścāgamitam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's own note 6: Y. śvāgamitaṃ."
+  },
+  {
+   "jp_page": 363,
+   "printed_page": "三四九",
+   "note": "8",
+   "quote": "梵文は cotpannam. prasaṅgena śāstram pravartayatām. であるが、これを ca. niṣpannaṃ prasaṅgena. śāstraṃ pravartatām. と訂正する。なお玄奘訳は「且止傍論、応申正論」、真諦訳は「勿広論此、更釈此論」、チベット訳は「傍論は完了した。〔本〕論に入ろう」である。チベット訳の「完了した (rdsogs so)」はしばしば niṣpanna の訳として用いられ、また śāstraṃ pravartatām という言い方は、梵文二七九頁四行において、同じ意味のことを言うときに用いられている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 246,
+   "pradhan_line": 8,
+   "cited_ref": "梵文二七九頁四行 (parallel)",
+   "old": "adhigataṃ cotpannam / prasaṅgena śāstraṃ pravartayatām",
+   "new": "adhigataṃ ca / niṣpannaṃ prasaṅgena / śāstraṃ pravartatām",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Two changes: cotpannam -> ca. niṣpannaṃ (with new punctuation), pravartayatām -> pravartatām; parallel phrase at Pradhan 279.4. Pradhan's print (Devanagari) seems to read pravartayetām."
+  },
+  {
+   "jp_page": 363,
+   "printed_page": "三四九",
+   "note": "9",
+   "quote": "平川索引は梵文の anyathātvaṃ を anyārthatvaṃ と訂正したが、これはチベット訳に拠ったものらしい。ところが『称友疏』の引用では anyathā となっている。いまは平川索引による。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 246,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "kāyenānyathātvaṃ prāpayet",
+   "new": "kāyenānyārthatvaṃ prāpayet",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Book follows Hirakawa (apparently based on Tib) against the Vyākhyā lemma 'anyathā'. Note text spans PDF pp. 370-371."
+  }
+ ]
+}

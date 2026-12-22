@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [456, 462], "pages_read": [455, 456, 457, 458, 459, 460, 461, 462], "notes_seen": 16,
+ "items": [
+  {"jp_page": 461, "printed_page": "四四一", "note": "1",
+   "quote": "nigrahāryam は nigrahārtham に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 384, "pradhan_line": 22, "cited_ref": "AKBh, 384, 21",
+   "old": "buddhīnāṃ nigrahārthaṃ", "new": "buddhīnāṃ nigrahārthaṃ", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note to the 世親釈 section (AKBh 384,21 ff.), marker at 制約するために on p.458. The book reports a reading nigrahāryam (presumably in the edition it used); Pradhan's print as rendered in our Devanagari OCR and our IAST already read nigrahārtham."},
+  {"jp_page": 461, "printed_page": "四四一", "note": "2",
+   "quote": "upanibaddhāni は upanibandhanāni に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 385, "pradhan_line": 1, "cited_ref": "AKBh, 384, 21",
+   "old": "cetasa upanibaddhāni bhavanti", "new": "cetasa upanibandhanāni bhavanti", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Sūtra quotation (MĀ 198 / MN 125) 'smṛtyupasthānāni cetasa upanibandhanāni bhavanti'; translated 心の繋ぎ止め."},
+  {"jp_page": 461, "printed_page": "四四一", "note": "3",
+   "quote": "MĀ 198, 本庄 A, Chap. 6 [76], 本庄 D, p. 51.  Pradhan, Shastri 本は「初めには ādita」から引文とする。本庄は「四念住」からを引文とする。『中阿含』経（大正一）七五八頁、中、十一参照。MN 125.",
+   "target": "AKBh", "kind": "punctuation", "pradhan_page": 385, "pradhan_line": 1, "cited_ref": "AKBh, 384, 21",
+   "old": "smṛtyupasthānāni cetasa", "new": "\"smṛtyupasthānāni cetasa", "already": false,
+   "evidence": ["parallel", "other: Honjō"], "stance": "emends",
+   "comment": "Quotation boundary: Pradhan and Shastri open the sūtra quotation at 'ādita eva tāvad...' (p.384 l.22); the book, following Honjō, begins it at 'smṛtyupasthānāni' (end of p.384 l.22 / p.385 l.1), so 'ādita eva ... nigrahārthaṃ' is Vasubandhu's (the apare's) own words. Our IAST has no quotation mark before ādita, so only the opening mark before smṛtyupasthānāni is added."}
+ ]}

@@ -1,0 +1,2816 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 35,
+ "items": [
+  {
+   "jp_page": 155,
+   "printed_page": "272",
+   "note": "1",
+   "quote": "（１）°kṣāntīm は AKVy により °kṣāntau に訂正。",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 12,
+   "cited_ref": "325,12 °kṣāntiṃ → °kṣāntau 272(1)",
+   "old": "samudayadharmajñānakṣāntiṃ naiva",
+   "new": "samudayadharmajñānakṣāntau naiva",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 325,12. Pradhan's own fn. 4: Y. °kṣāntau.",
+   "already": false,
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 155,
+   "printed_page": "272",
+   "note": "3",
+   "quote": "（３）dvābhyāṃ は dvābhyām に訂正。",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 19,
+   "cited_ref": "325,19 dvabhyām → dvābhyām 272(3)",
+   "old": "prāpto dvabhyāmavarabhāgīya",
+   "new": "prāpto dvābhyāmavarabhāgīya",
+   "evidence": [
+    "misprint"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 325,19 (table: dvabhyām → dvābhyām; the note's printed base form 'dvābhyāṃ' is itself a misprint for dvabhyām).",
+   "already": false,
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 155,
+   "printed_page": "272",
+   "note": "4",
+   "quote": "（４）prahīṇo は AKVy, Shastri 本により parihīṇo に訂正。",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 20,
+   "cited_ref": "325,20 prahīṇo → parihīṇo 272(4)",
+   "old": "prahīṇo'pyārūpyāvacareṇa",
+   "new": "parihīṇo'pyārūpyāvacareṇa",
+   "evidence": [
+    "Yaśomitra",
+    "Shastri"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 325,20. Pradhan's fn. 10: Y. parihīṇo.",
+   "already": false,
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 155,
+   "printed_page": "272",
+   "note": "5",
+   "quote": "（５）paryavasthānenābhyāṃ はチベット訳により paryavasthānena dvābhyāṃ に訂正。",
+   "kind": "insert",
+   "pradhan_page": 325,
+   "pradhan_line": 20,
+   "cited_ref": "325,20 paryavasthānenābhyām → paryavasthānena dvābhyām 272(5)",
+   "old": "paryavasthānenābhyāmeva",
+   "new": "paryavasthānena dvābhyāmeva",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 325,20.",
+   "already": false,
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 155,
+   "printed_page": "272",
+   "note": "6",
+   "quote": "（６）vyapasthāpanam は AKVy により vyavasthāpanam に訂正。",
+   "kind": "replace",
+   "pradhan_page": 326,
+   "pradhan_line": 2,
+   "cited_ref": "326,1 vyapasthāpanam → vyavasthāpanam 272(6)",
+   "old": "ekatvena vyavasthāpanaṃ",
+   "new": "ekatvena vyavasthāpanaṃ",
+   "already": true,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 326,1 (table line 1 = our printed line 2). Our transcription already reads vyavasthāpanaṃ.",
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 157,
+   "printed_page": "277",
+   "note": "2",
+   "quote": "(2) tu nai は、チベット訳 (med pa nyid do) により tu naiva と訂正する。",
+   "kind": "insert",
+   "pradhan_page": 326,
+   "pradhan_line": 11,
+   "cited_ref": "326,11 tu nai → tu naiva 276(2)",
+   "old": "pañca tu nai kaścillabhate",
+   "new": "pañca tu naiva kaścillabhate",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Also listed in the correction table (随眠品原文訂正表), PDF p.167, row 326,11. Note 16 on the same page also cites AKBh: pañca tu nai [va] kaścil labhate vs AKVy nâiva kaścit.",
+   "already": false,
+   "target": "AKBh",
+   "stance": "emends"
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "288,14　sa evânvaya-　sarva evânvaya-　82(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 288,
+   "pradhan_line": 14,
+   "cited_ref": "288,14 (note 82(2))",
+   "old": "sa evānvayajñānapakṣyo",
+   "new": "sarva evānvayajñānapakṣyo",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "290,3　ata　to be omitted　86(3)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 290,
+   "pradhan_line": 3,
+   "cited_ref": "290,3 (note 86(3))",
+   "old": "rukṣānanuśayanavat / ata uktā",
+   "new": "rukṣānanuśayanavat / uktā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "290,5　anuśareta　anuśeta　86(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 290,
+   "pradhan_line": 5,
+   "cited_ref": "290,5 (note 86(4))",
+   "old": "anuśareta iti varttate",
+   "new": "anuśeta iti varttate",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari appears to read anuśerata; our transcription anuśareta."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "290,5　saṃprayuktas tasmin　saṃprayuktaḥ sa tasmin　86(5)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 290,
+   "pradhan_line": 5,
+   "cited_ref": "290,5 (note 86(5))",
+   "old": "saṃprayuktastasmin saṃprayogato",
+   "new": "saṃprayuktaḥ sa tasmin saṃprayogato",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "290,7　na syur　syur　86(6)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 290,
+   "pradhan_line": 7,
+   "cited_ref": "290,7 (note 86(6))",
+   "old": "ālambanataḥ na syurvisabhāga",
+   "new": "ālambanataḥ syurvisabhāga",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's own fn. 4 remarks that a na is expected/dropped; the book deletes na."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "290,17　ataevoktaṃ　ata evoktaṃ　89(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 290,
+   "pradhan_line": 17,
+   "cited_ref": "290,17 (note 89(2))",
+   "old": "ataevoktaṃ bhagavatā",
+   "new": "ata evoktaṃ bhagavatā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "291,2　aśubhā anuśayā　anuśayā　89(6)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 291,
+   "pradhan_line": 2,
+   "cited_ref": "291,2 (note 89(6))",
+   "old": "śeṣāstvaśubhā anuśayāḥ",
+   "new": "śeṣāstvanuśayāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "291,12　vipākajā-　vipākajā　95(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 291,
+   "pradhan_line": 12,
+   "cited_ref": "291,12 (note 95(2))",
+   "old": "vipākajāapi",
+   "new": "vipākajā api",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table: vipākajā- -> vipākajā (hyphen/compound split)."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "291,16　mūlam | vividhasmṛtimūlāni　mūlavaidharmyād | mūlāni　95(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 291,
+   "pradhan_line": 16,
+   "cited_ref": "291,16 (note 95(3))",
+   "old": "māno/ mūlam/ vividhasmṛtimūlāni hi",
+   "new": "māno/ mūlavaidharmyād/ mūlāni hi",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "292,12　maranotpatti viśiṣṭā°　maranotpattiviśiṣṭā°　103(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 292,
+   "pradhan_line": 12,
+   "cited_ref": "292,12 (note 103(4))",
+   "old": "maraṇotpatti viśiṣṭātmā",
+   "new": "maraṇotpattiviśiṣṭātmā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "292,15　saṃkleśā　sakleśā　104(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 292,
+   "pradhan_line": 15,
+   "cited_ref": "292,15 (note 104(6))",
+   "old": "saṃkleśā 3 janiṣyante",
+   "new": "sakleśā janiṣyante",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,13　tuṣṇīṃ　tūṣṇīṃ　104(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 13,
+   "cited_ref": "293,13 (note 104(10))",
+   "old": "yāvattūṣṇīṃ vā",
+   "new": "yāvattūṣṇīṃ vā",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: tuṣṇīṃ -> tūṣṇīṃ; our transcription already tūṣṇīṃ."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,16　paripṛcchayaiva　paripṛcchayaiva ca　104(11)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 293,
+   "pradhan_line": 16,
+   "cited_ref": "293,16 (note 104(11))",
+   "old": "paripṛcchayaiva 4 vyākaraṇāt",
+   "new": "paripṛcchyaiva ca vyākaraṇāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note 104(11): paripṛcchayaiva -> paripṛcchyaiva ca following AKVy (Pradhan fn. 4: Y. paripṛcchyaiva ca). Devanagari print reads paripṛcchyaiva."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,20　bhikṣavaḥ　bhikṣava　104(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 20,
+   "cited_ref": "293,20 (note 104(12))",
+   "old": "katamaśca bhikṣavaḥ ekāṃśa",
+   "new": "katamaśca bhikṣava ekāṃśa",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,24　sa ced　saced　104(13)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 293,
+   "pradhan_line": 24,
+   "cited_ref": "293,24 (note 104(13))",
+   "old": "sa cedevaṃ",
+   "new": "sacedevaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,25　ahay āyuṣmann　aham āyuṣmann　104(14)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 25,
+   "cited_ref": "293,25 (note 104(14))",
+   "old": "khalvahamāyuṣmann",
+   "new": "khalvahamāyuṣmann",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Book: ahay/ahaṃ āyuṣmann -> aham āyuṣmann; our transcription already aham."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "293,26　ayaṃ i　ayaṃ hi　104(15)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 293,
+   "pradhan_line": 26,
+   "cited_ref": "293,26 (note 104(15))",
+   "old": "ayaṃ hi paripṛcchya",
+   "new": "ayaṃ hi paripṛcchya",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: ayaṃ i -> ayaṃ hi; our transcription already hi."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,1-2　antavān antataḥ　antavān anantaḥ　104(16)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 1,
+   "cited_ref": "294,1-2 (note 104(16))",
+   "old": "antavānantataḥ",
+   "new": "antavānanantaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari print appears to read anantaḥ already; our transcription antataḥ."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,4　saṃprayuktaḥ　saṃyuktaḥ　110(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 4,
+   "cited_ref": "294,4 (note 110(1))",
+   "old": "tena tasmin saṃprayuktaḥ",
+   "new": "tena tasmin saṃyuktaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,4-5　atīte na　atītena　110(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 294,
+   "pradhan_line": 4,
+   "cited_ref": "294,4-5 (note 110(2))",
+   "old": "vaktavyamatītena kasmin",
+   "new": "vaktavyamatītena kasmin",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: atīte na -> atītena; our transcription already atītena."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,7　ḍavidyāḥ　'vidyāḥ　110(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 7,
+   "cited_ref": "294,7 (note 110(3))",
+   "old": "dṛṣṭivicikitsā'vidyāḥ",
+   "new": "dṛṣṭivicikitsā'vidyāḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: ḍavidyāḥ -> 'vidyāḥ (misprint); our transcription already 'vidyāḥ."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,14　saṃyutas　saṃyuktas　110(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 14,
+   "cited_ref": "294,14 (note 110(4))",
+   "old": "vastuni saṃyutastraiyadhvike",
+   "new": "vastuni saṃyuktastraiyadhvike",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn: Y. saṃyuktaḥ."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,16　pañca vijñānakāyikā　pañcavijñānakāyikā　110(5)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 294,
+   "pradhan_line": 16,
+   "cited_ref": "294,16 (note 110(5))",
+   "old": "ye pañca vijñānakāyikā",
+   "new": "ye pañcavijñānakāyikā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,17　utpattidharmabhir　utpattidharmibhir　110(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 17,
+   "cited_ref": "294,17 (note 110(6))",
+   "old": "pratighāśca / utpattidharmabhireva",
+   "new": "pratighāśca / utpattidharmibhireva",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,17　eva　evaṃ　110(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 17,
+   "cited_ref": "294,17 (note 110(7))",
+   "old": "utpattidharmabhireva / taireva",
+   "new": "utpattidharmabhirevaṃ / taireva",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note 110(7): eva -> evaṃ (Tib). The table gives line 17 for both 'eva' and 'utpattidharmabhir'; we take the eva after utpattidharmabhir (no other eva on line 17 except 'taireva'), placement somewhat uncertain."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "294,19　utpattidharmabhir　utpattidharmibhir　110(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 294,
+   "pradhan_line": 19,
+   "cited_ref": "294,19 (note 110(8))",
+   "old": "anutpattidharmabhiḥ pañca",
+   "new": "anutpattidharmibhiḥ pañca",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Table 294,19 utpattidharmabhir -> utpattidharmibhir (note 110(8), following AKVy). Our transcription of p.294 has 'anutpattidharmabhiḥ pañcavijñānakāyikair' on line 19: old given there."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "295,2　ucyate　dravyato　141(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 2,
+   "cited_ref": "295,2 (note 141(1))",
+   "old": "idamatītānāgatamucyate 1, 'styatha",
+   "new": "idamatītānāgataṃ dravyato 'styatha",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note 141(1): ucyate -> dravyato after Tib rdzas su; cf. Akimoto ed. p. 96 n.1."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "295,9　\"'tītaṃ　\"'tītaṃ　142(3)",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 295,
+   "pradhan_line": 9,
+   "cited_ref": "295,9 (note 142(3))",
+   "old": "bhagavatā''tītaṃ ced",
+   "new": "bhagavatā “'tītaṃ ced",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table: ‴tītaṃ -> “’tītaṃ (quotation mark + avagraha)."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "295,15　vā　ca　142(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 295,
+   "pradhan_line": 15,
+   "cited_ref": "295,15 (note 142(6))",
+   "old": "asati vā'tītānāgate",
+   "new": "asati cātītānāgate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note 142(6) (probable): vā -> ca since Tib has no yaṅ na."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "296,4　kecid　kiṃcid　142(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 296,
+   "pradhan_line": 4,
+   "cited_ref": "296,4 (note 142(7))",
+   "old": "ye tu kecidasti",
+   "new": "ye tu kiṃcidasti",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "297,2　avasthāntarato na dravyāntarataḥ　to be omitted　142(9)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 297,
+   "pradhan_line": 2,
+   "cited_ref": "297,2 (note 142(9))",
+   "old": "ucyate avasthāntarato na dravyāntarataḥ / yathaikā",
+   "new": "ucyate / yathaikā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note 142(9): omitted per Tib and both Chinese; cf. Akimoto & Honjō p. 97 n.10."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "297,2　vocyate duhitā veti　cocyate duhitā ceti　142(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 297,
+   "pradhan_line": 2,
+   "cited_ref": "297,2 (note 142(10))",
+   "old": "mātā vocyate duhitā veti",
+   "new": "mātā cocyate duhitā ceti",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "297,5　sarvakṣaṇa-　sarvalakṣaṇa-　142(11)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 297,
+   "pradhan_line": 5,
+   "cited_ref": "297,5 (note 142(11))",
+   "old": "sarvasya sarvvakṣaṇayogāt",
+   "new": "sarvasya sarvalakṣaṇayogāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "298,2　karitraṃ　kāritraṃ　142(13)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 298,
+   "pradhan_line": 2,
+   "cited_ref": "298,2 (note 142(13))",
+   "old": "yadā kāritraṃ na karoti",
+   "new": "yadā kāritraṃ na karoti",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: karitraṃ -> kāritraṃ; Devanagari print करित्रं, our transcription already kāritraṃ."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "298,15　iti yo　iti vā　142(14)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 298,
+   "pradhan_line": 15,
+   "cited_ref": "298,15 (note 142(14))",
+   "old": "ajāta iti yo vinaṣṭaḥ",
+   "new": "ajāta iti vā vinaṣṭaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,9　paribrājakān　parivrājakān　142(17)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 9,
+   "cited_ref": "299,9 (note 142(17))",
+   "old": "laguḍaśikhīyakānparivrājakān",
+   "new": "laguḍaśikhīyakānparivrājakān",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: paribrājakān -> parivrājakān; our transcription already parivrājakān."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,12　utyadyamānaṃ　utpadyamānaṃ　143(21)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 12,
+   "cited_ref": "299,12 (note 143(21))",
+   "old": "cakṣurutpadyamānaṃ na",
+   "new": "cakṣurutpadyamānaṃ na",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: utyadyamānaṃ -> utpadyamānaṃ; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,14　pratigacchati　prativigacchati　143(22)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 14,
+   "cited_ref": "299,14 (note 143(22))",
+   "old": "bhūtvā ca pratigacchatī",
+   "new": "bhūtvā ca prativigacchatī",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Note 143(22): per AKVy 475,2 and Tattvasaṃgrahapañjikā p. 631 (Akimoto & Honjō p. 97 n.27)."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,14　bhūtvā na bhavati　abhūtvā bhavati　143(23)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 14,
+   "cited_ref": "299,14 (note 143(23))",
+   "old": "syād bhūtvā na bhavatīti",
+   "new": "syād abhūtvā bhavatīti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,17　dharmaś　dharmāṃś　143(24)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 17,
+   "cited_ref": "299,17 (note 143(24))",
+   "old": "pratītya dharmaścotpadyate",
+   "new": "pratītya dharmāṃścotpadyate",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,17-18　mano-janakaḥ　mano janakaḥ　143(25)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 299,
+   "pradhan_line": 17,
+   "cited_ref": "299,17-18 (note 143(25))",
+   "old": "yathā mano janakaḥ",
+   "new": "yathā mano janakaḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: mano-janakaḥ -> mano janakaḥ; our transcription already separates."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "299,21　yadā tad ālambanaṃ　yathā tad ālambanaṃ　143(26)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 299,
+   "pradhan_line": 21,
+   "cited_ref": "299,21 (note 143(26))",
+   "old": "brūmaḥ / yadā tadālambanaṃ",
+   "new": "brūmaḥ / yathā tadālambanaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Akimoto & Honjō p. 98 n.35."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,7　trayodaśam apy āyatanaṃ　trayodaśam apy āyatanam ālambanaṃ　143(29)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 300,
+   "pradhan_line": 7,
+   "cited_ref": "300,7 (note 143(29))",
+   "old": "trayodaśamapyāyatanaṃ syāt",
+   "new": "trayodaśamapyāyatanam ālambanaṃ syāt",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,11　yāvatā　yo vā　143(32)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 11,
+   "cited_ref": "300,11 (note 143(32))",
+   "old": "ekatvāt / yāvatā tasya",
+   "new": "ekatvāt / yo vā tasya",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Akimoto & Honjō p. 91 n.41."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,12　yattat loke　yal loke　143(33)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 12,
+   "cited_ref": "300,12 (note 143(33))",
+   "old": "“yattat loke",
+   "new": "“yal loke",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,16　etat　etu　143(37)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 16,
+   "cited_ref": "300,16 (note 143(37))",
+   "old": "“etat bhikṣurmama",
+   "new": "“etu bhikṣurmama",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari appears to read एतत्तु; our transcription 'etat'."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,17　kalpam avoditaḥ　kalyam avoditaḥ　144(38)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 17,
+   "cited_ref": "300,17 (note 144(38))",
+   "old": "mayā kalpamavoditaḥ",
+   "new": "mayā kalyamavoditaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,17　kalpaṃ viśeṣāya　kalyaṃ viśeṣāya　144(39)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 17,
+   "cited_ref": "300,17 (note 144(39))",
+   "old": "kalpaṃ viśeṣāya",
+   "new": "kalyaṃ viśeṣāya",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "300,18　sacca sato jñāsyati asaccāsataḥ　sac ca satto jñāsyaty asac cāsattaḥ　144(40)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 300,
+   "pradhan_line": 18,
+   "cited_ref": "300,18 (note 144(40))",
+   "old": "sacca sato jñāsyati asaccāsataḥ",
+   "new": "sac ca satto jñāsyaty asac cāsattaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "301,9　tadālambane kleśā-　tadālambanakleśā-　144(45)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 9,
+   "cited_ref": "301,9 (note 144(45))",
+   "old": "kleśena tadālambane kleśānuśaya",
+   "new": "kleśena tadālambanakleśānuśaya",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Akimoto & Honjō p. 99 n.60."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "301,10-11　yatra...tatrātmakātmanaivaṃ　yan na...tatrātmakāmenaivaṃ　144(46)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 10,
+   "cited_ref": "301,10-11 (note 144(46))",
+   "old": "yatra netuṃ śakyate tatrātmakātmanaiva veditavyam",
+   "new": "yan na netuṃ śakyate tatrātmakāmenaivaṃ veditavyam",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Cf. Akimoto & Honjō p. 99 n.61. Pradhan's Devanagari seems to read यन्न ... तत्रात्मकामुनैवं; our transcription differs."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "301,13　tarhyasādhyā　tarkasādhyā　144(47)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 13,
+   "cited_ref": "301,13 (note 144(47))",
+   "old": "nāvaśyaṃ tarhyasādhyā",
+   "new": "nāvaśyaṃ tarkasādhyā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "301,19　prahīṇa　prahīṇaṃ　150(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 301,
+   "pradhan_line": 19,
+   "cited_ref": "301,19 (note 150(1))",
+   "old": "syāttu prahīṇaṃ na ca",
+   "new": "syāttu prahīṇaṃ na ca",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table 301,19 prahīṇa -> prahīṇaṃ; our transcription has prahīṇaṃ in all occurrences; the exact occurrence on line 19 not certain."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "302,7　ṣoḍaśa etāny　ṣoḍaśâitāny　163(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 302,
+   "pradhan_line": 7,
+   "cited_ref": "302,7 (note 163(1))",
+   "old": "ṣoḍaśa etānyeva",
+   "new": "ṣoḍaśaitānyeva",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "sandhi"
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "302,11　rūprāptaṃ　rūpāptaṃ　163(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 302,
+   "pradhan_line": 11,
+   "cited_ref": "302,11 (note 163(2))",
+   "old": "ekaṃ ca tadrūpāptaṃ",
+   "new": "ekaṃ ca tadrūpāptaṃ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: rūprāptaṃ -> rūpāptaṃ; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "303,5　rūpārūpyāvacarāṇi　rūpārūpyāvacarāḥ　163(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 5,
+   "cited_ref": "303,5 (note 163(4))",
+   "old": "evaṃ rūpārūpyāvacarāṇi",
+   "new": "evaṃ rūpārūpyāvacarāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "303,18　dvādaśadharmasya　dvādaśavidhasya　163(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 18,
+   "cited_ref": "303,18 (note 163(5))",
+   "old": "samāsato dvādaśadharmasya",
+   "new": "samāsato dvādaśavidhasya",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "303,22　jñātavyam　vijñātavyam　163(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 22,
+   "cited_ref": "303,22 (note 163(6))",
+   "old": "iti jñātavyam",
+   "new": "iti vijñātavyam",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "303,23　sukhendriyālambanālambanaṃ　sukhendriyālambanaṃ　163(7)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 303,
+   "pradhan_line": 23,
+   "cited_ref": "303,23 (note 163(7))",
+   "old": "tat punaḥ sukhendriyālambanālambanaṃ",
+   "new": "tat punaḥ sukhendriyālambanaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "304,1　dvāvaśa-　dvādaśa-　163(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 1,
+   "cited_ref": "304,1 (note 163(8))",
+   "old": "tasyaiva dvādaśavidhasyārūpyāvacarasya",
+   "new": "tasyaiva dvādaśavidhasyārūpyāvacarasya",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: dvāvaśa- -> dvādaśa-; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "304,12　sa muhyati　saṃmuhyati　168(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 12,
+   "cited_ref": "304,12 (note 168(1))",
+   "old": "satyeṣu sa muhyati",
+   "new": "satyeṣu saṃmuhyati",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "304,13　mohākāṅkṣā　mohāt kāṅkṣā　168(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 13,
+   "cited_ref": "304,13 (note 168(2))",
+   "old": "tataḥ mohākāṅkṣā",
+   "new": "tataḥ mohāt kāṅkṣā",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "304,16　mithyāśramaṇacittānāṃ　mithyāśravaṇacintāyā　168(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 16,
+   "cited_ref": "304,16 (note 168(3))",
+   "old": "saṃśayitasya mithyāśramaṇacittānāṃ",
+   "new": "saṃśayitasya mithyāśravaṇacintāyā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "305,16　ayoniśo manaskārāt　ayoniśomanaskārāt　170(1)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 305,
+   "pradhan_line": 16,
+   "cited_ref": "305,16 (note 170(1))",
+   "old": "pratyupasthitāt ayoniśo manaskārāt",
+   "new": "pratyupasthitāt ayoniśomanaskārāt",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "305,18　ayoniśo manaskāra　ayoniśomanaskāra　170(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 305,
+   "pradhan_line": 18,
+   "cited_ref": "305,18 (note 170(2))",
+   "old": "tatra cāyoniśo manaskāra,",
+   "new": "tatra cāyoniśomanaskāra,",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "306,4　kāmopadānaṃ　kāmopādānaṃ　171(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 4,
+   "cited_ref": "306,4 (note 171(3))",
+   "old": "catvāryupādānāni kāmopādānaṃ",
+   "new": "catvāryupādānāni kāmopādānaṃ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: kāmopadānaṃ -> kāmopādānaṃ; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "306,4　dṛṣṭyupādānā　dṛṣṭyupādānaṃ　171(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 4,
+   "cited_ref": "306,4 (note 171(4))",
+   "old": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "new": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: dṛṣṭyupādānā -> dṛṣṭyupādānaṃ; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "306,11　rūpārūpyāvarā　rūpārūpyāvacarā　175(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 11,
+   "cited_ref": "306,11 (note 175(1))",
+   "old": "vartate / rūpārūpyāvarā avidyā",
+   "new": "vartate / rūpārūpyāvacarā avidyā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "306,16　bhavāgra　bhavāsrava　175(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 16,
+   "cited_ref": "306,16 (note 175(4))",
+   "old": "samasyaiko bhavāgra uktaḥ",
+   "new": "samasyaiko bhavāsrava uktaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "306,20　sādharmyeṇaikatāḥ　sādharmyeṇaikīkṛtāḥ　175(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 20,
+   "cited_ref": "306,20 (note 175(5))",
+   "old": "trividhena sādharmyeṇaikatāḥ",
+   "new": "trividhena sādharmyeṇaikīkṛtāḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "307,17　karmadṛṣṭibhyo　kasmād dṛṣṭibhyo　181(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 307,
+   "pradhan_line": 17,
+   "cited_ref": "307,17 (note 181(1))",
+   "old": "ṣaḍdravyāṇi / karmadṛṣṭibhyo niṣkṛṣṭam",
+   "new": "ṣaḍdravyāṇi / kasmād dṛṣṭibhyo niṣkṛṣṭam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Wogihara"
+   ],
+   "stance": "emends",
+   "comment": "Note 181(1): following a footnote in Wogihara's edition and the Tib."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,3　kāmagṛddhaḥ　kāmagardhaḥ　181(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 3,
+   "cited_ref": "308,3 (note 181(2))",
+   "old": "kāmamūrcchā kāmagṛddhaḥ",
+   "new": "kāmamūrcchā kāmagardhaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,3　°parigarddhaḥ　°parigardhaḥ　181(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 3,
+   "cited_ref": "308,3 (note 181(3))",
+   "old": "kāmagṛddhaḥ kāmaparigrahaḥ",
+   "new": "kāmagṛddhaḥ kāmaparigardhaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Table: °parigarddhaḥ -> °parigardhaḥ (note 181(3): against Hirakawa's parīgarddhaḥ). Our transcription reads kāmaparigrahaḥ, so the book's base reading parigarddhaḥ is not what we have."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,4　tad anya-　tad asya　181(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 4,
+   "cited_ref": "308,4 (note 181(4))",
+   "old": "vasānaṃ tadanyacittaṃ",
+   "new": "vasānaṃ tadasyacittaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Tib des 'di'i."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,4-5　bhavayogaḥ　dṛṣṭiyogaḥ　182(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 4,
+   "cited_ref": "308,4-5 (note 182(6))",
+   "old": "yāva- dbhavayogaḥ",
+   "new": "yāva- ddṛṣṭiyogaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,5　kāmā hy upādānam　kāmādyupādānam　182(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 5,
+   "cited_ref": "308,5 (note 182(8))",
+   "old": "vijñāyate kāmā hyupādānamapi",
+   "new": "vijñāyate kāmādyupādānamapi",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,12　karaṇair　kāraṇair　186(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 12,
+   "cited_ref": "308,12 (note 186(2))",
+   "old": "ebhiḥ kāraṇairanuśayā",
+   "new": "ebhiḥ kāraṇairanuśayā",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: karaṇair -> kāraṇair; Devanagari print करणैर्, our transcription already kāraṇair."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,15　ṣaṅbhir　ṣaḍbhir　186(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 15,
+   "cited_ref": "308,15 (note 186(3))",
+   "old": "avīciṃ ṣaḍbhirāyatana",
+   "new": "avīciṃ ṣaḍbhirāyatana",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: ṣaṅbhir -> ṣaḍbhir; already in our transcription."
+  },
+  {
+   "jp_page": 168,
+   "printed_page": "16-17",
+   "note": "table",
+   "quote": "308,18　gratiprasravdhyā　pratipraśrabdhyā　186(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 18,
+   "cited_ref": "308,18 (note 186(4))",
+   "old": "saṃskārāṇāṃ pratiprasrabdhyā",
+   "new": "saṃskārāṇāṃ pratipraśrabdhyā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reading gratiprasravdhyā; our transcription pratiprasrabdhyā."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "308,19　tarhi　tair hi　186(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 19,
+   "cited_ref": "308,19 (note 186(6))",
+   "old": "oghāḥ ; tarhi tadvānuhyate",
+   "new": "oghāḥ ; tair hi tadvānuhyate",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print appears to read तैर्हि already."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "308,20　nātimātrasamudācāriṇo 'pi　nādhimātrasamudācāriṇo hi　186(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 20,
+   "cited_ref": "308,20 (note 186(7))",
+   "old": "nātimātra samudācāriṇo'pi yogā",
+   "new": "nādhimātrasamudācāriṇo hi yogā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "309,2　°vicikitserṣyā mātsarya°　°vicikitserṣyāmātsarya°　195(1)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 309,
+   "pradhan_line": 2,
+   "cited_ref": "309,2 (note 195(1))",
+   "old": "vicikitserṣyā mātsaryasaṃyojanāni",
+   "new": "vicikitserṣyāmātsaryasaṃyojanāni",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "309,5　samudayajñāne utpanne　samudayajñāna utpanne　196(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 309,
+   "pradhan_line": 5,
+   "cited_ref": "309,5 (note 196(4))",
+   "old": "syāt samudayajñāne utpanne",
+   "new": "syāt samudayajñāna utpanne",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "309,10　dṛṣṭisaṃprayojanaṃ　dṛṣṭisaṃyojanaṃ　196(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 309,
+   "pradhan_line": 10,
+   "cited_ref": "309,10 (note 196(5))",
+   "old": "dṛṣṭayo dṛṣṭisaṃprayojanaṃ",
+   "new": "dṛṣṭayo dṛṣṭisaṃyojanaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "309,14　°svabhāvena śeṣāiti　°svabhāve na śeṣā iti　196(6)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 309,
+   "pradhan_line": 14,
+   "cited_ref": "309,14 (note 196(6))",
+   "old": "parāmarśasvabhāvena śeṣā iti",
+   "new": "parāmarśasvabhāve na śeṣā iti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "310,15　mūlaṃ　ato mūlaṃ　202(7)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 310,
+   "pradhan_line": 15,
+   "cited_ref": "310,15 (note 202(7))",
+   "old": "vicikitsāpravartitā/7 mūlaṃ gṛhītamiti",
+   "new": "vicikitsāpravartitā/ ato mūlaṃ gṛhītamiti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "311,2　trayontarāyāḥ　trayo 'ntarāyāḥ　202(8)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 311,
+   "pradhan_line": 2,
+   "cited_ref": "311,2 (note 202(8))",
+   "old": "eva trayontarāyāḥ",
+   "new": "eva trayo'ntarāyāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "311,3　mokṣavibhramaḥ　mārgavibhramaḥ　202(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 3,
+   "cited_ref": "311,3 (note 202(9))",
+   "old": "saṃśrayaṇānmokṣavibhramaḥ",
+   "new": "saṃśrayaṇānmārgavibhramaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "311,6　°bhāmīyaṃ　°bhāgīyaṃ　204(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 6,
+   "cited_ref": "311,6 (note 204(1))",
+   "old": "pañcadhaivordhvabhāgīyaṃ",
+   "new": "pañcadhaivordhvabhāgīyaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: °bhāmīyaṃ -> °bhāgīyaṃ; already in our transcription (location on line 6 assumed)."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,2　svāsāṃtanikā°　svāsāṃtānikā°　206(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 2,
+   "cited_ref": "312,2 (note 206(1))",
+   "old": "svāsāṃtanikālambanato",
+   "new": "svāsāṃtānikālambanato",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,4　yāvat　tāvat　208(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 4,
+   "cited_ref": "312,4 (note 208(1))",
+   "old": "tatra ye yāvat kleśā",
+   "new": "tatra ye tāvat kleśā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,5　yepyanye　ye 'py anye　208(2)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 312,
+   "pradhan_line": 5,
+   "cited_ref": "312,5 (note 208(2))",
+   "old": "cittopakleśanāt / ye'pyanye caitasāḥ",
+   "new": "cittopakleśanāt / ye 'py anye caitasāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,8　ta upakleśās　ta upakleśā eva　208(5)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 312,
+   "pradhan_line": 8,
+   "cited_ref": "312,8 (note 208(5))",
+   "old": "caitasikāsta upakleśāste punarye",
+   "new": "caitasikāsta upakleśā eva te punarye",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table: ta upakleśās -> ta upakleśā eva."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,9　kleśā apīhi　kleśo 'pi hi　212(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 9,
+   "cited_ref": "312,9 (note 212(1))",
+   "old": "āha / kleśā apīhi paryavasthānaṃ",
+   "new": "āha / kleśo 'pi hi paryavasthānaṃ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note 212(1): per MS and AKVy 489,6-7."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,10　°pratyayaduḥkham iti　°pratyayaṃ duḥkham iti　212(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 10,
+   "cited_ref": "312,10 (note 212(3))",
+   "old": "kāmarāgaparyavasthānapratyayaduḥkhamiti",
+   "new": "kāmarāgaparyavasthānapratyayaṃ duḥkhamiti",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "312,21　rāganiḥṣyandāḥ　rāganiṣyandāḥ　212(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 21,
+   "cited_ref": "312,21 (note 212(5))",
+   "old": "upakleśā rāganiḥṣyandāḥ",
+   "new": "upakleśā rāganiṣyandāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,2　tṛṣṇāniḥṣyanda　tṛṣṇāniṣyanda　212(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 2,
+   "cited_ref": "313,2 (note 212(6))",
+   "old": "vivādaḥ tṛṣṇāniḥṣyanda",
+   "new": "vivādaḥ tṛṣṇāniṣyanda",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,2　avidyāniḥṣyanda　avidyāniṣyanda　212(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 2,
+   "cited_ref": "313,2 (note 212(7))",
+   "old": "ityeke / avidyāniḥṣyanda",
+   "new": "ityeke / avidyāniṣyanda",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,5　'vidyāniḥṣyandāḥ　'vidyāniṣyandāḥ　212(8)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 5,
+   "cited_ref": "313,5 (note 212(8))",
+   "old": "trayo'vidyāniḥṣyandāḥ",
+   "new": "trayo'vidyāniṣyandāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,6　kodherṣye　krodherṣye　212(10)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 6,
+   "cited_ref": "313,6 (note 212(10))",
+   "old": "kodherṣye",
+   "new": "krodherṣye",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,8　kleśaniḥṣyandā　kleśaniṣyandā　212(11)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 8,
+   "cited_ref": "313,8 (note 212(11))",
+   "old": "daśa kleśaniḥṣyandā",
+   "new": "daśa kleśaniṣyandā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,11　mayā　māyā　214(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 11,
+   "cited_ref": "313,11 (note 214(1))",
+   "old": "māyā śāṭhyaṃ madastathā",
+   "new": "māyā śāṭhyaṃ madastathā",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: mayā -> māyā (kārikā 49); Devanagari print मया, our transcription already māyā."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "313,18　vihisaṃne　vihiṃsane　214(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 18,
+   "cited_ref": "313,18 (note 214(5))",
+   "old": "upanāhavihiṃsane",
+   "new": "upanāhavihiṃsane",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: vihisaṃne -> vihiṃsane; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "314,2　dṛṣṭiniḥṣyandaḥ　dṛṣṭiniṣyandaḥ　214(7)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 2,
+   "cited_ref": "314,2 (note 214(7))",
+   "old": "śāṭhyaṃ dṛṣṭiniḥṣyandaḥ",
+   "new": "śāṭhyaṃ dṛṣṭiniṣyandaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "314,9　svatantrāś ca | svatantrāś caite　| svatantrāś caite　216(1)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 314,
+   "pradhan_line": 9,
+   "cited_ref": "314,9 (note 216(1))",
+   "old": "krodhamrakṣāḥ svatantrāśca / svatantrāścaite",
+   "new": "krodhamrakṣāḥ / svatantrāścaite",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table: svatantrāś ca | svatantrāś caite -> | svatantrāś caite (repetition removed)."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "314,9　adhimātra°　avidyāmātra°　216(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 9,
+   "cited_ref": "314,9 (note 216(2))",
+   "old": "pañcopakleśā adhimātrasaṃprayogitvāt",
+   "new": "pañcopakleśā avidyāmātrasaṃprayogitvāt",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "314,10　īrṣyādapaḥ　īrṣyādayaḥ　216(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 10,
+   "cited_ref": "314,10 (note 216(3))",
+   "old": "yathaite īrṣyādayaḥ",
+   "new": "yathaite īrṣyādayaḥ",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: īrṣyādapaḥ -> īrṣyādayaḥ; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "314,15　dvidhā　dvedhā　218(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 15,
+   "cited_ref": "314,15 (note 218(1))",
+   "old": "tatrāpi trayo dvidhā",
+   "new": "tatrāpi trayo dvedhā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "kārikā 52 trayo dvidhā (line 15)."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "315,11　anuśayānāṃ　to be omitted　222(1)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 315,
+   "pradhan_line": 11,
+   "cited_ref": "315,11 (note 222(1))",
+   "old": "athaiṣāmanuśayānāṃ kati",
+   "new": "athaiṣāṃ kati",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note 222(1): anuśayānāṃ omitted per Tib; bracketed material supplied from both Chinese translations and content."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "315,11　°vijñānakāyikāḥ　°vijñānabhūmikāḥ　222(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 315,
+   "pradhan_line": 11,
+   "cited_ref": "315,11 (note 222(2))",
+   "old": "kati ṣaḍvijñānakāyikāḥ",
+   "new": "kati ṣaḍvijñānabhūmikāḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "315,13　°siddhābhyāṃ　°middhābhyāṃ　222(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 315,
+   "pradhan_line": 13,
+   "cited_ref": "315,13 (note 222(3))",
+   "old": "saha mānasiddhābhyāṃ",
+   "new": "saha mānamiddhābhyāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "316,8　ṣaṅ°　ṣaḍ°　226(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 316,
+   "pradhan_line": 8,
+   "cited_ref": "316,8 (note 226(1))",
+   "old": "ṣaḍ‌vijñānabhūmikatvācca",
+   "new": "ṣaḍvijñānabhūmikatvācca",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: ṣaṇ° -> ṣaḍ° (misprint); our transcription already ṣaḍ."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "316,18　dṛṣṭano　dṛṣṭayo　227(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 316,
+   "pradhan_line": 18,
+   "cited_ref": "316,18 (note 227(2))",
+   "old": "catasro dṛṣṭayo mānaśca",
+   "new": "catasro dṛṣṭayo mānaśca",
+   "already": true,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book: dṛṣṭano -> dṛṣṭayo; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "317,4　adho°　ūrdhva°　227(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 317,
+   "pradhan_line": 4,
+   "cited_ref": "317,4 (note 227(3))",
+   "old": "upekṣā saṃtiṣṭhate // adhobhūmikāḥ",
+   "new": "upekṣā saṃtiṣṭhate // ūrdhvabhūmikāḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "318,3　atas tayā　upekṣayā　227(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 3,
+   "cited_ref": "318,3 (note 227(5))",
+   "old": "sarvagopekṣā] atastayā sarve'nuśayāḥ",
+   "new": "sarvagopekṣā] upekṣayā sarve'nuśayāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note 227(5): Tib lacks anuśayāḥ."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "318,15　dvekatā　dvyekatā　232(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 15,
+   "cited_ref": "318,15 (note 232(3))",
+   "old": "dvayorekatā dvayekatā / vipakṣaḥ",
+   "new": "dvayorekatā dvyekatā / vipakṣaḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Table line 318,15; the kārikā form '+ dvayekatā' (line 14) is not listed."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "318,18　atha　kaḥ　232(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 18,
+   "cited_ref": "318,18 (note 232(6))",
+   "old": "līnatvamiti / atha styānamiddha",
+   "new": "līnatvamiti / kaḥ styānamiddha",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note 232(6): atha -> kaḥ per Tib gang zhe na."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "319,1　ekonāhāraḥ　eko 'nāhāraḥ　232(7)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 319,
+   "pradhan_line": 1,
+   "cited_ref": "319,1 (note 232(7))",
+   "old": "uktaḥ ekonāhāraḥ",
+   "new": "uktaḥ eko'nāhāraḥ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "319,5　yadi　yadā　232(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 5,
+   "cited_ref": "319,5 (note 232(9))",
+   "old": "[yadi sarvakleśā",
+   "new": "[yadā sarvakleśā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "319,13　aprayogeṇa　ayogena　233(12)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 13,
+   "cited_ref": "319,13 (note 233(12))",
+   "old": "samādhipraviṣṭasyāprayogeṇa",
+   "new": "samādhipraviṣṭasyāyogena",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Tib rigs pa ma yin par."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "319,14　audhatyakaukṛtyaṃ vicikitsā　audhatyakaukṛtyavicikitse　233(13)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 319,
+   "pradhan_line": 14,
+   "cited_ref": "319,14 (note 233(13))",
+   "old": "styānamiddhamauddhatyakaukṛtyaṃ vicikitsā ca",
+   "new": "styānamiddhamauddhatyakaukṛtyavicikitse ca",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "320,1　teṣu　atas teṣu　236(3)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 320,
+   "pradhan_line": 1,
+   "cited_ref": "320,1 (note 236(3))",
+   "old": "sarvatragāḥ / teṣu prahīṇeṣu",
+   "new": "sarvatragāḥ / atas teṣu prahīṇeṣu",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "320,1　nirodhamārgaheyānāṃ　nirodhamārgadarśanaheyānāṃ　236(4)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 320,
+   "pradhan_line": 1,
+   "cited_ref": "320,1 (note 236(4))",
+   "old": "prahāṇānnirodhamārgaheyānāṃ",
+   "new": "prahāṇānnirodhamārgadarśanaheyānāṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "320,8　°bhūtatva°　°dūratva°　240(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 320,
+   "pradhan_line": 8,
+   "cited_ref": "320,8 (note 240(1))",
+   "old": "prahāṇādhārabhūtatva'dūṣaṇākhyaś",
+   "new": "prahāṇādhāradūratva'dūṣaṇākhyaś",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,6　vilakṣaṇa-dūratā　lakṣaṇa-dūratā　247(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 6,
+   "cited_ref": "321,6 (note 247(1))",
+   "old": "vilakṣaṇadūratā yathā",
+   "new": "lakṣaṇadūratā yathā",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,7　dauḥśīlyam　dauḥśīlyāt　247(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 7,
+   "cited_ref": "321,7 (note 247(3))",
+   "old": "śīlasya dauḥśīlyam",
+   "new": "śīlasya dauḥśīlyāt",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,8　atītānāgatadūram　atītānāgataṃ dūram　247(4)",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 321,
+   "pradhan_line": 8,
+   "cited_ref": "321,8 (note 247(4))",
+   "old": "yathā atītānāgatadūramucyate",
+   "new": "yathā atītānāgataṃ dūramucyate",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print appears to read अतीतानागतं दूरम् already."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,9　vā　ca　247(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 9,
+   "cited_ref": "321,9 (note 247(6))",
+   "old": "utpadyamānaṃ vā]",
+   "new": "utpadyamānaṃ ca]",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,12　anyo 'nyaṃ　anyonyaṃ　248(9)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 12,
+   "cited_ref": "321,12 (note 248(9))",
+   "old": "tarhyatītānāgatamanyo'nyaṃ",
+   "new": "tarhyatītānāgatamanyonyaṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "321,19　praṇāṇamārgas　prahāṇamārgas　252(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": 19,
+   "cited_ref": "321,19 (note 252(2))",
+   "old": "yasya yaḥ prahāṇamārgas",
+   "new": "yasya yaḥ prahāṇamārgas",
+   "already": true,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": "Book: praṇāṇamārgas -> prahāṇamārgas; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "322,8　°parijñā sāsravaṃ　°parijñānāsravaṃ　256(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 322,
+   "pradhan_line": 8,
+   "cited_ref": "322,8 (note 256(1))",
+   "old": "tatra jñānaparijñā sāsravaṃ jñānam",
+   "new": "tatra jñānaparijñānāsravaṃ jñānam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "322,8　prahāṇaprarijñā　prahāṇaparijñā　256(2)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 322,
+   "pradhan_line": 8,
+   "cited_ref": "322,8 (note 256(2))",
+   "old": "jñānaparijñā prahāṇaparijñā ca",
+   "new": "jñānaparijñā prahāṇaparijñā ca",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: prahāṇaprarijñā -> prahāṇaparijñā; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "322,15　kṣaye　kṣayo　257(4)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 322,
+   "pradhan_line": 15,
+   "cited_ref": "322,15 (note 257(4))",
+   "old": "dvayoḥ kṣaye dve te",
+   "new": "dvayoḥ kṣayo dve te",
+   "already": false,
+   "evidence": [
+    "other: Gokhale"
+   ],
+   "stance": "emends",
+   "comment": "Note 257(4): following Gokhale's edition (kārikā)."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "323,8　yā eva　yā etā　263(1)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 323,
+   "pradhan_line": 8,
+   "cited_ref": "323,8 (note 263(1))",
+   "old": "kṣāntiphalaṃ yā eva darśanaheya",
+   "new": "kṣāntiphalaṃ yā etā darśanaheya",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "323,17　icchanti　icchati　263(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 323,
+   "pradhan_line": 17,
+   "cited_ref": "323,17 (note 263(3))",
+   "old": "darśanamārgaphalamicchanti",
+   "new": "darśanamārgaphalamicchati",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "324,12　dharmajñānakṣāntijñānānām　dharmakṣāntijñānānām　263(4)",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 324,
+   "pradhan_line": 12,
+   "cited_ref": "324,12 (note 263(4))",
+   "old": "yā eva dharmajñānakṣāntijñānānām",
+   "new": "yā eva dharmakṣāntijñānānām",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "325,1　tāvat　tat　268(3)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 1,
+   "cited_ref": "325,1 (note 268(3))",
+   "old": "kṣāntiphalaṃ tāvat prahāṇam",
+   "new": "kṣāntiphalaṃ tat prahāṇam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "325,3-4　atas tāsv avasthāsu　atas tāsu tāsv avasthāsu　268(4)",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 325,
+   "pradhan_line": 3,
+   "cited_ref": "325,3-4 (note 268(4))",
+   "old": "atastāsvavasthāsu prahāṇaṃ",
+   "new": "atastāsu tāsvavasthāsu prahāṇaṃ",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "325,9　°samuddhātāt　°samudghātāt　268(5)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 9,
+   "cited_ref": "325,9 (note 268(5))",
+   "old": "ubhayahetusamudghātāt",
+   "new": "ubhayahetusamudghātāt",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book: °samuddhātāt -> °samudghātāt; already in our transcription."
+  },
+  {
+   "jp_page": 167,
+   "printed_page": "18-19",
+   "note": "table",
+   "quote": "325,9　nāsya　nānya　268(6)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 325,
+   "pradhan_line": 9,
+   "cited_ref": "325,9 (note 268(6))",
+   "old": "sa tu nāsya ubhaya",
+   "new": "sa tu nānya ubhaya",
+   "already": false,
+   "evidence": [
+    "other: correction table (随眠品原文訂正表)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  }
+ ]
+}

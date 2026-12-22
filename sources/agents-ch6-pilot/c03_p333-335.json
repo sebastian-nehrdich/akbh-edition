@@ -1,0 +1,307 @@
+{
+  "chunk": "c03_p333-335",
+  "proposals": [
+    {
+      "page": 333,
+      "pradhan": "tadyathā bījaṃ śālivādijātiprakārabhedenāṅkuropapadanasya hetuḥ",
+      "proposed": "tadyathā bījaṃ śāliyavādijātiprakārabhedenāṅkuropapadanasya hetuḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.7a line 6 (image checked, crop 0.45-1.00 and 0.55-0.80): after śāli there is a ya-akṣara followed by vā/thā before di; OCR 'śāliyathādi'. The MS has an akṣara 'ya' that Pradhan lacks; the following akṣara is best read vā (OCR tha/va confusion).",
+        "tib": "sa bon sA lu dang nas la sogs pa'i rigs kyi bye brag gis = śāli and yava (nas = barley) etc.",
+        "xuanzang": "穀麥等 (grain, barley etc.)",
+        "paramartha": "舍利麥等種子 (śāli, barley etc.)",
+        "yasomitra": "y27560: śālibījaṃ śālyaṃkuropapādanasya hetuḥ yavabījaṃ yavāṃkuropapādanasyetyādi (glosses both śāli and yava)",
+        "pradhan_fn": "none",
+        "other": "'śālivādi' is not a meaningful compound; 'śāliyava-' is the standard pair (cf. Y y8155 śāliyavamudgamāṣādi)."
+      },
+      "rationale": "Pradhan's 'śālivādi' has lost the syllable ya: the example is rice and barley seeds producing their respective sprouts. Tibetan, both Chinese versions and Yaśomitra's gloss all name barley, and the MS shows the extra ya-akṣara."
+    },
+    {
+      "page": 333,
+      "pradhan": "sarvāṅkuraprarohamātrasyetyeva dṛṣṭāntaḥ",
+      "proposed": "sarvāṅkuraprarohamātrasyety eṣa dṛṣṭāntaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.7a line 8 (image checked): the akṣara after 'tye' looks like va, so the MS appears to read 'ityeva' as Pradhan; ṣa/va are easily confused in this script.",
+        "tib": "'di ni dpe yin no = 'this is the example' (eṣa dṛṣṭāntaḥ)",
+        "xuanzang": "no direct wording (merged into a paraphrase)",
+        "paramartha": "no help",
+        "yasomitra": "y27564 'atas tāḥ sarvāṃkuraprarohamātrasya hetur iti' (no pratīka of the closing formula)",
+        "pradhan_fn": "none",
+        "other": "Same closing formula elsewhere in the chunk: 'taratītyeṣa dṛṣṭāntaḥ' (p.335) and 'na hetur ityeṣa dṛṣṭāntaḥ' (p.333 above, MS 6.6a l.11)."
+      },
+      "rationale": "'ity eva dṛṣṭāntaḥ' gives no good sense; the Bhāṣya's fixed formula for closing an illustration is 'ity eṣa dṛṣṭāntaḥ', used twice nearby, and the Tibetan renders 'this is the example'. The MS seems to have va, a common ṣa/va slip, so the emendation is conjectural."
+    },
+    {
+      "page": 334,
+      "pradhan": "yatra bhinnena tadbuddhiranyāpohe dhiyā ca, tat",
+      "proposed": "yatra bhinne na tadbuddhir anyāpohe dhiyā ca tat",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.7b line 3: damaged negative, illegible (checked image).",
+        "tib": "gang la cha shas su bcom na de'i blo mi 'jug pa (bhāṣya) = 'when it is broken, the cognition of it does not arise': negation na with bhinne",
+        "xuanzang": "若彼物覺彼破便無",
+        "paramartha": "若物分分被破，物智則不起",
+        "yasomitra": "not commented as pratīka",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya's own paraphrase: 'yasminn avayavaśo bhinne na tadbuddhir bhavati'. 'bhinnena' (instr.) has no construction and loses the negation."
+      },
+      "rationale": "The kārikā must read 'bhinne na tadbuddhiḥ' (locative absolute plus negation), as the bhāṣya's paraphrase and all translations show. 'bhinnena' drops the essential negation."
+    },
+    {
+      "page": 334,
+      "pradhan": "ghaṭārthavatsaṃvṛtisat",
+      "proposed": "ghaṭāmbuvat saṃvṛtisat",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.7b line 3: damaged, illegible (OCR noise 'havātyaktyākṛtisat').",
+        "tib": "bum chu bzhin du kun rdzob tu = like pot and water",
+        "xuanzang": "如瓶水世俗",
+        "paramartha": "bhāṣya gives the examples 瓶等 and 水等",
+        "yasomitra": "y27595 pratīka 'ghaṭāṃbuvad iti', followed by 'dṛṣṭāntadvayopanyāso bhedadvayopapradarśanārthaḥ' (two examples for two kinds)",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya explains the two examples ghaṭa (s11470) and ambu (s11473) and concludes 'ghaṭaś cāmbu cāstīti'."
+      },
+      "rationale": "The kārikā names two examples, pot and water, corresponding to the two criteria (breaking, mental analysis). 'ghaṭārtha' makes no sense; Yaśomitra's pratīka, the Tibetan and Xuanzang all read ghaṭāmbuvat."
+    },
+    {
+      "page": 334,
+      "pradhan": "tatra cānyānapohya dharmān buddhyā tadbuddhirna bhavati taccāpi saṃvṛtisadveditavyam",
+      "proposed": "yatra cānyān apohya dharmān buddhyā tadbuddhir na bhavati tac cāpi saṃvṛtisad veditavyam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.7b line 5: damaged negative, illegible.",
+        "tib": "gang la blos chos gzhan bsal na de'i blo mi 'jug pa de yang kun rdzob tu yod pa (gang la ... de yang = yatra ... tad api)",
+        "xuanzang": "又若有物以慧析餘彼覺便無亦是世俗 (若有物 = relative)",
+        "paramartha": "於此物中由智析除餘法 (ambiguous)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Parallel to the first definition 'yasminn ... na tadbuddhir bhavati tat saṃvṛtisat' and to the kārikā 'yatra ... anyāpohe dhiyā ca tat'; 'tac cāpi' needs a relative antecedent."
+      },
+      "rationale": "The sentence is a relative-correlative definition ('that in which ... that too is conventional'), so it must begin with yatra, as in the kārikā; 'tatra' leaves 'tac cāpi' without a relative. The Tibetan 'gang la ... de yang' confirms."
+    },
+    {
+      "page": 334,
+      "pradhan": "tatra bhinne'pi tadbuddhirbhavatyeva / anyadharmāpohe'pi buddhyā, tat paramārthasat",
+      "proposed": "yatra bhinne 'pi tadbuddhir bhavaty eva anyadharmāpohe 'pi buddhyā tat paramārthasat",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.7b line 9-10: damaged negative, illegible (OCR 'aya' for the first word).",
+        "tib": "gang la bcom yang de'i blo 'jug pa kho na yin la / blos chos gzhan bsal yang de'i blo 'jug pa de ni don dam par yod pa (gang la ... de ni = yatra ... tat; one sentence; D4095 version: gang la bcom pa'am blos chos gzhan bsal yang de'i blo 'jug pa)",
+        "xuanzang": "謂彼物覺彼破不無，及慧析餘彼覺仍有，應知彼物名勝義諦 (single relative definition)",
+        "paramartha": "若物分分被破，物智起不異；若由智析除餘法，物智亦不異",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Mirror of the saṃvṛtisat definition; 'tat paramārthasat' requires a relative antecedent, and the two conditions (bhinne 'pi, anyadharmāpohe 'pi) belong to one clause."
+      },
+      "rationale": "As with the saṃvṛtisat definition, the correlative 'tat paramārthasat' needs 'yatra', and Pradhan's daṇḍa after 'bhavaty eva' wrongly cuts the relative clause from its correlative. The Tibetan and Xuanzang render one relative sentence with both conditions."
+    },
+    {
+      "page": 334,
+      "pradhan": "bhinne vastuni rasārhānapi ca dharmānapohya buddhyā",
+      "proposed": "bhinne vastuni rasādīn api ca dharmān apohya buddhyā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.7b line 10: damaged negative, not reliably legible (OCR 'ramāhīmavi').",
+        "tib": "blos ro la sogs pa'i chos bsal = rasādīn dharmān (taste etc.)",
+        "xuanzang": "或以勝慧析除味等",
+        "paramartha": "由智除味等餘法",
+        "yasomitra": "y27616 for vedanā: 'vedanādīn dharmān apohya buddhyā' (same construction with -ādīn)",
+        "pradhan_fn": "fn 2 on p.334: Ms. vastuvani (for vastuni), so the MS was read here by Pradhan",
+        "other": "'rasārhān' ('deserving taste') is meaningless here."
+      },
+      "rationale": "The analysis removes taste and the other co-present dharmas from the material thing, and the cognition of rūpa remains. All three translations have 'taste etc.', and Yaśomitra's parallel has the -ādīn construction. 'rasārhān' is a corruption, probably a misprint, of 'rasādīn'."
+    },
+    {
+      "page": 334,
+      "pradhan": "bhāvanāyāṃ prayujyate / samādhau tasya śrutamayīṃ prajñāṃ niśritya",
+      "proposed": "bhāvanāyāṃ prayujyate samādhau / tasya śrutamayīṃ prajñāṃ niśritya",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.8a line 5 (image checked): 'prayujyate samādhau' followed by a punctuation mark, then 'tasya śrutamayīṃ prajñāṃ niśritya' (OCR 'samādhau // tasya').",
+        "tib": "bsams nas ting nge 'dzin sgom pa la rab tu sbyor bar byed do / de thos pa las byung ba'i shes rab la brten nas (samādhi goes with the application to cultivation; the next sentence starts with de = tasya)",
+        "xuanzang": "思已方能依定修習 (定 with 修習)",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'samādhau tasya ... cintāmayī jāyate' makes no sense: thought-born insight does not arise 'in samādhi'."
+      },
+      "rationale": "'samādhau' is the locative complement of 'bhāvanāyāṃ prayujyate' (he applies himself to cultivation in concentration); the new sentence begins with 'tasya'. The MS punctuates after samādhau and the Tibetan construes the same way."
+    },
+    {
+      "page": 334,
+      "pradhan": "kadācidvacyañjanenārthamākarṣati",
+      "proposed": "kadācid vyañjanenārtham ākarṣati",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.8a line 8: OCR 'kadācidyañjanenā...' with no extra 'vac' syllable (not separately checked in the image).",
+        "tib": "res 'ga' ni yi ges don 'dren par byed do",
+        "xuanzang": "有時由文引義",
+        "paramartha": "有時由文句引義",
+        "yasomitra": "y27643 pratīka 'kadācid vyaṃjanenārgham [sic] ākarṣati'",
+        "pradhan_fn": "none",
+        "other": "Balanced with 'kadācid arthena vyañjanam'."
+      },
+      "rationale": "'vacyañjanena' is a non-word; Yaśomitra's pratīka and the MS read 'vyañjanena'. It may also be a slip of our transcription rather than Pradhan's own misprint."
+    },
+    {
+      "page": 335,
+      "pradhan": "plavanneva muñcati",
+      "proposed": "plavaṃ naiva muñcati",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.8a line 10 (image checked): 'aśikṣitaḥ' followed by pla-va with anusvāra, then 'naiva muñcati' (OCR 'pūrvaṃ naiva mucyati', reading the ligature pla as pū and the anusvāra).",
+        "tib": "chu'i nang du 'ju bar bya ba mi gtong ba kho na yin la = 'does not at all let go of the thing to hold on to' (plava = float, object of muñcati; naiva = mi ... kho na)",
+        "xuanzang": "曾未學者不捨所依",
+        "paramartha": "未曾學泅，不離浮物",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 1 on p.335: Ms. plavanneva (so Pradhan's printed text may already differ from what our transcription gives)",
+        "other": "Same image in 'suśikṣitaḥ plavaṃ (plavan) nirapekṣas tarati' (Tib. 'ju bar bya ba la mi ltos par): the untrained swimmer never lets go of the float, the half-trained sometimes lets go, the trained crosses without needing it."
+      },
+      "rationale": "The simile needs 'plavam' (float) as the object of 'muñcati' plus a strong negation: the untrained person does not let go of the float at all. 'plavann eva muñcati' (lets go while swimming) reverses the sense. The MS and all translations support 'plavaṃ naiva'."
+    },
+    {
+      "page": 335,
+      "pradhan": "kiyacchikṣitaḥ kadācit muñcet kadācidālambate",
+      "proposed": "īṣacchikṣitaḥ kadācin muñcati kadācid ālambate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.8a line 10 (image checked, hard to read): OCR 'iṣaikṣitaḥ' suggests initial ī-ṣa, not ki-ya. The verb after kadācit is unclear in the image (OCR 'puñceta').",
+        "tib": "cung zad lobs pa ni res 'ga' ni gtong res 'ga' ni 'ju bar byed do (cung zad = īṣat; both verbs indicative)",
+        "xuanzang": "曾學未成或捨或執",
+        "paramartha": "若已學未成，或離或捉",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 2: Ms. kadācitmuñcet; 'muñcati seems to be correct' (Pradhan's own doubt)",
+        "other": "Optative muñcet beside indicative ālambate is unbalanced."
+      },
+      "rationale": "The Tibetan 'cung zad' points to 'īṣac-', and the MS letters seem to agree, although 'kiyat' can also mean 'somewhat'. Pradhan himself thought 'muñcati' correct, and it matches the parallel indicative 'ālambate' and the Tibetan. The reading of the verb in the image is uncertain."
+    },
+    {
+      "page": 335,
+      "pradhan": "yāhi nāmālambanā śrutamayī prāpnoti, yā'rthālambanā bhāvanāmayīti",
+      "proposed": "yā hi nāmālambanā sā śrutamayī prāpnoti yārthālambanā sā bhāvanāmayīti",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.8a line 11 (image checked): an extra akṣara read 'sā' after each '-ālambanā' (OCR '...nā sā śrutamayaṃ prāpnoti / yāvajjambanā sā bhāvanāmayīti').",
+        "tib": "ming la dmigs pa gang yin pa de ni thos pa las byung ba yin par 'gyur la / don la dmigs pa gang yin pa de ni bsgom pa las byung ba (gang ... de ni = yā ... sā)",
+        "xuanzang": "如次應是聞修所成 (no help)",
+        "paramartha": "若思緣名起，則成聞慧；若緣義起，則成修慧 (no help)",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "Relative-correlative yā ... sā is the Bhāṣya's normal construction."
+      },
+      "rationale": "The MS appears to have the correlative 'sā' in both clauses, and the Tibetan translates 'gang ... de ni'. Pradhan's text is construable without it, so this is an improvement only if the MS reading is confirmed."
+    },
+    {
+      "page": 335,
+      "pradhan": "idaṃ tu lakṣaṇaṃ nāniravadyaṃ vidyate",
+      "proposed": "idaṃ tu lakṣaṇam āsāṃ niravadyaṃ vidyate",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.8a line 11 end + 6.8b line 1 (6.8a image checked: '...lakṣaṇamā' at line end; 6.8b is damaged, OCR 'sāniravadyā'). Together: lakṣaṇam ā | sā niravadyaṃ.",
+        "tib": "'di ni 'di dag gi mtshan nyid kha na ma tho ba med par snang ngo zhes zer ro ('di dag gi = āsām, 'of these [insights]'; no double negation)",
+        "xuanzang": "no direct wording here",
+        "paramartha": "若立三慧相，如此則無過失 (faultless, simple positive)",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "fn 3: Ms. looks like lakṣaṇāmā sāniravadyaṃ",
+        "other": "'na aniravadyam' (not not-faultless) is an unidiomatic double negative; āsām refers back to the three prajñās."
+      },
+      "rationale": "The MS letters 'lakṣaṇamāsāniravadyaṃ' (Pradhan's own footnote) should be divided 'lakṣaṇam āsāṃ niravadyaṃ'. The Tibetan's 'di dag gi (of these) and the simple 'faultless' of both translations confirm it. Pradhan's 'nāniravadyaṃ' is a misdivision."
+    },
+    {
+      "page": 335,
+      "pradhan": "yadyathā'nnamayāḥ prāṇāḥ",
+      "proposed": "tadyathānnamayāḥ prāṇāḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.8b line 1: damaged, but the OCR has 'tadyathā' here ('aḥ tadyathābrasapār').",
+        "tib": "not covered by the alignment",
+        "xuanzang": "猶如世間於命牛等 (猶如 = tadyathā)",
+        "paramartha": "譬如說食為命 (譬如 = tadyathā)",
+        "yasomitra": "y27669 'annamayāḥ prāṇās tṛṇamayyo gāva iti loke prayogadarśanāt' (no particle quoted)",
+        "pradhan_fn": "none",
+        "other": "'yadyathā' is not a Sanskrit introducer of examples; 'tadyathā' is used throughout."
+      },
+      "rationale": "'yad yathā' has no function before the examples; the standard 'tadyathā' is what the translations reflect and what the MS OCR gives. It could be a slip of our transcription (ta/ya)."
+    },
+    {
+      "page": 335,
+      "pradhan": "nanu ca sā'tibhūyaskāmatā'labdha eva na labdhe bhavatīti",
+      "proposed": "nanu ca sāpi bhūyaskāmatālabdha eva na labdhe bhavatīti",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.8b line 7: damaged, OCR 'nātidūrya...' (has -ti-, but unreliable).",
+        "tib": "yang dang yang du 'dod pa de yang ma rnyed pa kho na la yin gyi = 'that desire for more, too, concerns only the unobtained' (de yang = sāpi; no 'excessive')",
+        "xuanzang": "豈不更求亦緣未得 (亦 = api)",
+        "paramartha": "此求多得，於未得起，非於已得 (no 'ati')",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "The objection takes up the Ābhidhārmika term 'bhūyaskāmatā' from the preceding definition; 'atibhūyaskāmatā' does not occur there."
+      },
+      "rationale": "The objection says that 'bhūyaskāmatā', too, concerns only the unobtained, so it cannot be told apart from mahecchatā. Both the Tibetan (de yang) and Xuanzang (亦) reflect 'api', and none has an intensifier 'ati'. 'sāpi' differs from 'sāti' by one akṣara."
+    },
+    {
+      "page": 335,
+      "pradhan": "paritāpo'saṃtuṣṭiḥ",
+      "proposed": "paritāso 'saṃtuṣṭiḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.8b line 9: damaged, illegible (OCR 'yasosambhavit').",
+        "tib": "yid mi bde ba = daurmanasya (fits either word)",
+        "xuanzang": "悵望不歡 (longing, unhappiness)",
+        "paramartha": "心憂不安",
+        "yasomitra": "y27675 pratīka 'labdhenāpraṇītenāprabhūtena paritāsa iti', glossed 'paritāso daurmanasyaṃ. tena hi paritasyati' and repeated y27680 'tena labdhena paritāso 'saṃtuṣṭiḥ'",
+        "pradhan_fn": "none",
+        "other": "paritāsa (from pari-tas, 'to be anxious, to crave') is the canonical term (cf. Pāli paritassanā); Y's gloss with the verb paritasyati excludes paritāpa."
+      },
+      "rationale": "Yaśomitra quotes the sentence twice with 'paritāsa' and explains it by 'paritasyati', so his bhāṣya clearly read paritāsa. Xuanzang's 悵望 (longing) also suits paritāsa better than 'torment'. The MS is illegible here."
+    },
+    {
+      "page": 335,
+      "pradhan": "viparyāsāttadvipakṣau",
+      "proposed": "viparyayāt tadvipakṣau",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.8b line 9: damaged, illegible (OCR 'vidhayānāccatri...').",
+        "tib": "bzlog pa de yi gnyen po (bzlog pa = reversal, fits viparyaya)",
+        "xuanzang": "與此相違 (the opposite)",
+        "paramartha": "翻此二對治",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "fn 9: G. viparyayāt",
+        "other": "The bhāṣya glosses the kārikā word with 'asaṃtuṣṭimahecchatāviparyayeṇa'. Both readings scan; viparyāsa in Abhidharma means 'perverted view', not 'opposite'."
+      },
+      "rationale": "The bhāṣya's own paraphrase 'viparyayeṇa' shows that the kārikā read 'viparyayāt' (by reversal), the reading Pradhan reports from G. 'viparyāsa' (cognitive perversion) is the wrong lexeme for 'the opposites of discontent and great desire'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 333, "base": "sarvaṃ sāstravaṃ duḥkhamiti", "probably": "sarvaṃ sāsravaṃ duḥkham iti"},
+    {"page": 333, "base": "pradhānyādasau sūtra uktā", "probably": "prādhānyād asau sūtra uktā (Y y27481 prādhānyād iti)"},
+    {"page": 333, "base": "ni-rdeśo", "probably": "nirdeśo"},
+    {"page": 333, "base": "kena-cidāgṛhīto", "probably": "kenacid āgṛhīto"},
+    {"page": 334, "base": "satyāni ha draṣṭukāma", "probably": "satyāni hi draṣṭukāma (MS 6.8a l.3 OCR 'hi'; image unclear)"},
+    {"page": 335, "base": "na siddhayatītyapare", "probably": "na sidhyatīty apare (Y y27651 na sidhyatīti)"},
+    {"page": 335, "base": "āpta vacanaprāmāṇya", "probably": "āptavacanaprāmāṇya"},
+    {"page": 335, "base": "yāhi nāmālambanā", "probably": "yā hi nāmālambanā"},
+    {"page": 335, "base": "ityāha+", "probably": "ityāha"},
+    {"page": 335, "base": "nāsaṃtuṣṭamahecchayoḥ ,/", "probably": "nāsaṃtuṣṭamahecchayoḥ //"}
+  ],
+  "notes": "MS sides 6.7b and 6.8b (all of p.334 from the kārikā VI.4 to the end of the saṃvṛti/paramārtha section, and p.335 from 'niravadyaṃ' onward) are on the damaged negative and their OCR is noise, so the proposals there rest on the translations, Yaśomitra and the internal argument. 6.7a and 6.8a are legible and were checked in the image for śāliyavādi, ityeva/eṣa, samādhau, plavaṃ naiva, īṣac-, sā ... sā and lakṣaṇam āsāṃ. Considered and rejected: 'iti sūtre vacanāt' (Pradhan fn 2 / Y sūtrāntare vacanāt), because the MS (6.7a l.2) and the Tibetan (mdo las) agree with Pradhan. 'karma ca tṛṣṇā ca atho' vs Ms. cātho is orthographic/metrical. 'saṃtatinamanāt' vs Y nāmanāt is not clearly better. 'cāvidyoktā' vs Y 'cāvidyā coktā' was left alone because the MS agrees with Pradhan. In the Tibetan, sred/srid (tṛṣṇā/bhava) are confused in s11438/s11444. The Tibetan alignment for s11465-66 draws on D4091/D4095 commentary lines. The second definition of saṃvṛtisat and the paramārthasat definition are both introduced by 'tatra' in Pradhan; both should be 'yatra'."
+}

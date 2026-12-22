@@ -1,0 +1,110 @@
+{
+  "chunk": "p455-457",
+  "proposals": [
+    {
+      "page": 455,
+      "pradhan": "kuśalāḥ samāhitā eva cārūpyavimokṣākhyāṃ labhante",
+      "proposed": "kuśalāḥ samāhitā eva cārūpyā vimokṣākhyāṃ labhante",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.15b line 4 (right half): ...samāhitā eva cārūpyā vimokṣākhyāṃ, with long ā after rūpy-, i.e. ārūpyāḥ as a separate nominative; OCR 'cārūpyāvilokyākhyām' agrees.",
+        "tib": "gzugs med pa dag mnyam par gzhag pa dge ba nyid rnam par thar pa zhes bya ba'i ming 'thob: 'the ārūpyas, only when samāhita and kuśala, get the name vimokṣa' (ārūpyāḥ is the subject).",
+        "xuanzang": "次四解脫…以四無色定善為性: the four ārūpya (absorptions) are the subject.",
+        "paramartha": "若善若定地，四無色觀是四無色解脫: the four ārūpyas are what become vimokṣa.",
+        "yasomitra": "y35965-66 śubhārūpyā iti śuddhakānāsravāḥ (glosses ārūpyāḥ as the subject); not quoted at this exact place.",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's compound the sentence has no subject and labhante has nothing to agree with; the kārikā śubhārūpyāḥ samāhitāḥ is being explained, so ārūpyāḥ must be nominative plural with kuśalāḥ samāhitāḥ."
+      },
+      "ms_ref": [{"side": "8.15b", "line": 4}],
+      "witnesses": {"MS": "cārūpyā vimokṣākhyāṃ", "Tib": "gzugs med pa dag … rnam par thar pa zhes bya ba'i ming 'thob", "T1558": "以四無色定善為性", "T1559": "四無色觀是四無色解脫"},
+      "rationale": "The sentence glosses the kārikā 'śubhārūpyāḥ samāhitāḥ': the ārūpya absorptions, only if good and concentrated, get the name vimokṣa. Pradhan's compound ārūpyavimokṣākhyāṃ leaves labhante without a subject. The MS clearly has cārūpyā vimokṣākhyāṃ, and all three translations take the ārūpyas as subject."
+    },
+    {
+      "page": 456,
+      "pradhan": "bhavāgraṃ hi saṃjñā sūkṣmaṃ tat punaḥ sūkṣmataraṃ kṛtvā",
+      "proposed": "bhavāgraṃ hi saṃjñāsūkṣmaṃ tat punaḥ sūkṣmataraṃ kṛtvā",
+      "type": "misdivision",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.15b line 8 (left half): bhavāgraṃ hi saṃjñāsūkṣmaṃ tat punaḥ sūkṣmataraṃ kṛtvā (scriptio continua; bhavāgraṃ, -sūkṣmaṃ and tat are all neuter, as in Pradhan). The MS does not decide the word division, but it excludes a feminine construal (saṃjñā sūkṣmā, tāṃ).",
+        "tib": "srid pa'i rtse mo'i 'du shes ni phra ba yin la, de bas kyang shin tu phra bar byas nas: 'the saṃjñā of bhavāgra is subtle; having made it still subtler'. Tib renders the sense freely and is no help on the division.",
+        "xuanzang": "前對想心已名微細，此更微細 (paraphrase).",
+        "paramartha": "有頂者由想最細故，此定更修令最細: 'bhavāgra, because its saṃjñā is most subtle, this [state] is made still subtler' (bhavāgra is the thing that is subtle by saṃjñā and is made subtler).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "In Pradhan's division saṃjñā (f.) cannot agree with sūkṣmaṃ (n.) or be taken up by tat (n.). As a compound, 'bhavāgra is subtle in saṃjñā' gives a neuter predicate and a neuter antecedent for tat."
+      },
+      "ms_ref": [{"side": "8.15b", "line": 8}],
+      "witnesses": {"MS": "bhavāgraṃ hi saṃjñāsūkṣmaṃ tat punaḥ", "Tib": "srid pa'i rtse mo'i 'du shes ni phra ba", "T1558": "前對想心已名微細", "T1559": "有頂者由想最細故，此定更修令最細"},
+      "rationale": "As printed, saṃjñā sūkṣmaṃ … tat is ungrammatical (fem. noun with neuter adjective and pronoun). Joining saṃjñāsūkṣmaṃ gives 'bhavāgra is subtle as regards saṃjñā; making it still subtler, they enter nirodha'. This fits the neuter forms that the MS shares and agrees with Paramārtha's construal."
+    },
+    {
+      "page": 456,
+      "pradhan": "bhavatyākiṃcanyāyatanabhūmikena vā sāsraveṇa",
+      "proposed": "bhavatyākiṃcanyāyatanabhūmikena vānāsraveṇa",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.16a line 2 (left half): …ākiṃcanyāyatanabhūmikena vānāsraveṇa / (clearly -nā-, not -sā-); OCR 'vānānuṣeṇa'.",
+        "tib": "ci yang med pa'i skye mched kyi sa pa'i sems zag pa med pa'i sems: anāsrava.",
+        "xuanzang": "或即能起無所有處無漏心: anāsrava.",
+        "paramartha": "無所有入為地 … 無流心: anāsrava.",
+        "yasomitra": "not commented at this place",
+        "pradhan_fn": "none",
+        "other": "The kārikā says svaśuddhakādharāryeṇa … cetasā: emergence by a śuddhaka mind of its own level or by an ārya (pure) mind of the level below. The next sentence draws the conclusion that the emerging mind is both sāsrava and anāsrava, which needs anāsraveṇa here."
+      },
+      "ms_ref": [{"side": "8.16a", "line": 2}],
+      "witnesses": {"MS": "vānāsraveṇa", "Tib": "zag pa med pa'i sems", "T1558": "無所有處無漏心", "T1559": "無流心"},
+      "rationale": "The lower-level mind of emergence is the kārikā's adharārya-, i.e. pure (anāsrava). 'sāsraveṇa' contradicts the kārikā and the conclusion 'sāsravānāsravaṃ vyutthānacittam'. The MS, the Tibetan, Xuanzang and Paramārtha all have anāsrava. (The base reading could be our OCR's misreading of Pradhan's vā'nāsraveṇa. If so, treat this as a transcription slip.)"
+    },
+    {
+      "page": 456,
+      "pradhan": "sāsravānāntaryaṃ tu vyutthānacittamiti",
+      "proposed": "sāsravānāsravaṃ tu vyutthānacittamiti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.16a line 2 (right half): sāsravānāsravaṃ tu vyutthānacittam iti; OCR 'sānupānānuprāpta…' is noise.",
+        "tib": "ldang ba'i sems ni zag pa dang bcas pa dang zag pa med pa yin no: sāsrava and anāsrava.",
+        "xuanzang": "如是入心唯是有漏，通從有漏無漏心出.",
+        "paramartha": "出心通有流無流.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence contrasts the entering mind (only sāsrava) with the emerging mind (sāsrava or anāsrava), the result of the preceding sentence. 'ānantarya' makes no sense here."
+      },
+      "ms_ref": [{"side": "8.16a", "line": 2}],
+      "witnesses": {"MS": "sāsravānāsravaṃ", "Tib": "zag pa dang bcas pa dang zag pa med pa", "T1558": "有漏無漏", "T1559": "有流無流"},
+      "rationale": "The conclusion is that the mind of entering nirodha is only sāsrava, while the mind of emerging is sāsrava or anāsrava. 'sāsravānāntaryaṃ' is meaningless here. The MS and all translations have sāsravānāsravaṃ. (Possibly an OCR slip of our base text rather than Pradhan's own.)"
+    },
+    {
+      "page": 456,
+      "pradhan": "tasmācchubhaṃ vimokṣamutpādayati ?",
+      "proposed": "kasmācchubhaṃ vimokṣamutpādayati ?",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.16a line 7 (right half, end): …sukhamaṇḍeñjitatvāc ca / kasmā-, continuing line 8: cchubhaṃ vimokṣam utpādayati; OCR 'ceśma' = 'ca kasmā'.",
+        "tib": "ci'i phyir sdug pa'i rnam par thar pa skyed par byed ce na: 'why…?'",
+        "xuanzang": "行者何緣修淨解脫？",
+        "paramartha": "云何彼修淨解脫觀…？",
+        "yasomitra": "y36016 kasmāc chubhaṃ vimokṣam utpādayatīti, introduced by 'yadi tṛtīyadhyānabhūmiko varṇarāgo nāsti'.",
+        "pradhan_fn": "p. 456 fn 5: Y. seems to be कस्माच्छुभं.",
+        "other": "Pradhan himself prints a question mark, and the following sentence answers with purposes (pramodayituṃ, jijñāsanārthaṃ)."
+      },
+      "ms_ref": [{"side": "8.16a", "line": 7}, {"side": "8.16a", "line": 8}],
+      "witnesses": {"MS": "kasmācchubhaṃ", "Tib": "ci'i phyir", "T1558": "何緣", "T1559": "云何", "Yaś": "kasmāc chubhaṃ vimokṣam utpādayatīti (y36016)"},
+      "rationale": "This is a question (Pradhan's own '?'), answered by the next sentence. 'tasmāt' gives a false inference. The MS, Yaśomitra's pratīka and all translations have kasmāt, as Pradhan's footnote already suspected."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 455, "base": "labhante'na kliṣṭā'nāpyasamāhitāstadyathāmaraṇabhave", "probably": "labhante na kliṣṭā nāpyasamāhitāstadyathā maraṇabhave (stray pencil marks; MS 8.15b l.5 tadyathā maraṇabhave)"},
+    {"page": 456, "base": "sā ca pūrve nirdiṣṭā", "probably": "sā ca pūrvaṃ nirdiṣṭā (MS 8.15b l.7 pūrvaṃ, image checked; Tib sngar; if Pradhan really printed pūrve it should be emended)"},
+    {"page": 456, "base": "dvitīyadhyānabhūmika varṇarāgābhāvāt", "probably": "dvitīyadhyānabhūmikavarṇarāgābhāvāt (one compound, as in Yaś y36007)"},
+    {"page": 456, "base": "araṇādiguṇābhinirhārāya āryāścaiccheḥ", "probably": "araṇādiguṇābhinirhārāya āryāyāśca rddheḥ (MS 8.16a l.11 āryāyāś carddheḥ, image checked; Yaś y36024 āryāyāś ca rddheḥ)"},
+    {"page": 456, "base": "kasmā-ttṛtīyāṣṭamayoreva sākṣātkaraṇamuktaṃ 'nānyeṣām", "probably": "kasmāt tṛtīyāṣṭamayoreva sākṣātkaraṇamuktaṃ nānyeṣām"},
+    {"page": 457, "base": "yathā śubho vimokṣa' evamanyāni", "probably": "yathā śubho vimokṣa evamanyāni"},
+    {"page": 456, "base": "saṃjñāveditanirodhastu aṣṭamo", "probably": "saṃjñāveditanirodhastvaṣṭamo (sandhi only; not an emendation)"}
+  ],
+  "notes": "MS sides 8.15a–8.16b are legible. I checked the proposals and the transcription suspects on the images (8.15b ll.4, 7, 8; 8.16a ll.2, 7, 8, 11). Considered and rejected: vinīlakādyākāratvāt (Y. -ālambanatvāt, but Tib rnam pa and Xuanzang 行相 support ākāra); sāmantakavimuktimārgāḥ (Y. vimukta-: not better); tair vaimukhyamātram (Y. vimokṣamātram, but MS, Tib rgyab kyis phyogs pa tsam and Xuanzang 棄背 support vaimukhya); yatheccham (Y. yatheṣṭam: synonymous); nirantarakṛtsnaspharaṇāt (MS nirantarāṇi; Yaś supports Pradhan); alobhāṣṭau (kārikā sandhi). The two sāsrava/anāsrava items on p. 456 look like they could be OCR slips in our base text (vā'nāsraveṇa → vā sāsraveṇa; -ānāsravaṃ → -ānāntaryaṃ). Please check them against the printed page. The Tibetan alignment for s15020–s15022 is shifted (the D4091 entry under s15020 already contains s15021–s15022)."
+}

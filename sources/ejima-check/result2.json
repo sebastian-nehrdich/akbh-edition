@@ -1,0 +1,361 @@
+[
+ {
+  "n": 46,
+  "id": "h012-0064",
+  "verdict": "not_ejima",
+  "ejima_text": "anya[10a]thā hy",
+  "pdf_page": 43,
+  "printed_page": "19",
+  "notes": [],
+  "ref": "p. 19",
+  "ms": "agrees",
+  "comment": "Pradhan also reads anyathā: our transcription splits 'anya' / [p. 13] / 'thā hy'. Ejima only inserts the folio mark [10a]. Not a textual change."
+ },
+ {
+  "n": 47,
+  "id": "h013-0065",
+  "verdict": "not_ejima",
+  "ejima_text": "ekacakṣuḥśrotrādhiṣṭhānaikanāsikābilasaṃbhavān mahad",
+  "pdf_page": 43,
+  "printed_page": "19",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:-bila-. Or -vila-."
+   }
+  ],
+  "ref": "p. 19, n. 11",
+  "ms": "agrees",
+  "comment": "Ejima prints -bila- (= Ms) and -saṃbhavān before mahad. The only differences from Pradhan's -vila-…-saṃbhavāt are b/v spelling and sandhi, and Ejima's note allows -vila-. If you count b/v as a real variant, the credit is right but the ref must be p. 19, n. 11."
+ },
+ {
+  "n": 48,
+  "id": "h013-0066",
+  "verdict": "fix_ref",
+  "ejima_text": "ādhyātmikaṃ bāhyaṃ vā audārikaṃ vā",
+  "pdf_page": 44,
+  "printed_page": "20",
+  "notes": [
+   {
+    "n": "1",
+    "text": "Ms:=ādhyātmikabāhyā audārikaṃ vā."
+   }
+  ],
+  "ref": "p. 20, n. 1",
+  "ms": "differs",
+  "comment": "The reading is right. p. 44 is the PDF page; the printed page is 20. The note starts with 'Ms:=' (an equals sign, not a hyphen). The correction table (p. 60) confirms: 13.5 ādhyātmikabāhyam -> ādhyātmikaṃ bāhyaṃ vā, 20.4."
+ },
+ {
+  "n": 49,
+  "id": "h013-0067",
+  "verdict": "not_ejima",
+  "ejima_text": "bhūmito vā/ iti vaibhāṣikāḥ//",
+  "pdf_page": 44,
+  "printed_page": "20",
+  "notes": [],
+  "ref": "p. 20",
+  "ms": "agrees",
+  "comment": "Pradhan reads 'bhūmito veti vaibhāṣikāḥ'. Ejima's 'vā/ iti' only undoes the sandhi and adds a daṇḍa. The wording is the same."
+ },
+ {
+  "n": 50,
+  "id": "h013-0068",
+  "verdict": "fix_ref",
+  "ejima_text": "hīnam amanaāpam",
+  "pdf_page": 44,
+  "printed_page": "20",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:amanāpaṃ, and manāpaṃ"
+   }
+  ],
+  "ref": "p. 20, n. 10",
+  "ms": "differs",
+  "comment": "Ejima prints amanaā-pam (with hiatus) against the Ms and Pradhan amanāpaṃ. Note 10 covers both amanaāpam and manaāpam. The printed note has no final full stop."
+ },
+ {
+  "n": 51,
+  "id": "h013-0069",
+  "verdict": "fix_ref",
+  "ejima_text": "praṇītaṃ manaāpam",
+  "pdf_page": 44,
+  "printed_page": "20",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:amanāpaṃ, and manāpaṃ"
+   }
+  ],
+  "ref": "p. 20, n. 10",
+  "ms": "differs"
+ },
+ {
+  "n": 52,
+  "id": "h013-0070",
+  "verdict": "fix_ref",
+  "ejima_text": "tribhiḥ skandhair deyaṃ dāsyāmaḥ",
+  "pdf_page": 45,
+  "printed_page": "21",
+  "notes": [
+   {
+    "n": "12",
+    "text": "Ms:skandha..r=."
+   }
+  ],
+  "ref": "p. 21, n. 12",
+  "ms": "unknown",
+  "comment": "The quote is right but the page is wrong (p. 45 is the PDF page). The Ms is damaged ('..'), so whether it agrees cannot be told. Ejima's correction table has no entry for this place."
+ },
+ {
+  "n": 53,
+  "id": "h014-0071",
+  "verdict": "exact",
+  "ejima_text": "yady ābhidhārmikaḥ",
+  "pdf_page": 46,
+  "printed_page": "22",
+  "notes": [],
+  "ref": "text, no note (Pradhan p. 14)",
+  "ms": "agrees",
+  "comment": "No footnote; the correction table (p. 60) lists 'H 14.4 ābhidharmikaḥ -> ābhidhārmikaḥ 22.5'."
+ },
+ {
+  "n": 54,
+  "id": "p013-015-02",
+  "verdict": "fix_reading",
+  "ejima_text": "kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhe nikṣiptā",
+  "pdf_page": 46,
+  "printed_page": "22",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:kiṃ punaḥ kāraṇaṃ/ anye caitasikā, PR:kiṃ kāraṇaṃ caitasikā. T:yaṅ ciḥi phyir sems las byuṅ ba gshan rnams; Z(165c13):...一切所余心法; X(5b8):...余心所."
+   },
+   {
+    "n": "12",
+    "text": "Ms:ekatra saṃkāraskandhanikṣiptā vedanāsaṃjñe tu p . thak· skandhī[11b]kṛte ity=."
+   }
+  ],
+  "ref": "p. 22, nn. 11, 12",
+  "ms": "differs",
+  "comment": "Ejima also splits 'saṃskāraskandhe nikṣiptā' (locative, two words) against Ms and Pradhan 'saṃskāraskandhanikṣiptā'. 'anye' comes from the Ms (n. 11), so the Ms agrees on anye and differs on -skandhe nikṣiptā. Note 11 gives Pradhan as 'kiṃ kāraṇaṃ caitasikā' (no punaḥ), but our Pradhan text has punaḥ. Table p. 60: 14.14 -> 'anye caitasikā saṃskāraskandhe nikṣiptā' 22.20."
+ },
+ {
+  "n": 55,
+  "id": "h014-0073",
+  "verdict": "fix_ref",
+  "ejima_text": "vedanāgṛddho hi",
+  "pdf_page": 47,
+  "printed_page": "23",
+  "notes": [
+   {
+    "n": "2",
+    "text": "Ms: vedanāsvādagṛddho. T:tshor ba(not “tshor ba ro myaṅ ba(=vedanāsvāda)”) so as in the line 4) la shen ciṅ; YM(48.23):vedanāgṛddho; SM(91a6) and PV(57a5):tshor ba la shen pa; Z(165c19):貪著受(not “受味”); X(5b15):耽著受(not “味受”)."
+   }
+  ],
+  "ref": "p. 23, n. 2",
+  "ms": "differs",
+  "comment": "The quote is essentially right; p. 47 is the PDF page."
+ },
+ {
+  "n": 56,
+  "id": "p013-015-03",
+  "verdict": "fix_ref",
+  "ejima_text": "etac ca tatraivopapādayiṣyāmaḥ//",
+  "pdf_page": 47,
+  "printed_page": "23",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:traidho-, PR:tredho-. T:de ñid du."
+   }
+  ],
+  "ref": "p. 23, n. 4",
+  "ms": "differs",
+  "comment": "The quote is right; p. 47 is the PDF page."
+ },
+ {
+  "n": 57,
+  "id": "p013-015-05",
+  "verdict": "exact",
+  "ejima_text": "rūpaṃ hi sapratighatvāt sarvaudārikam/",
+  "pdf_page": 48,
+  "printed_page": "24",
+  "notes": [],
+  "ref": "text, no note (Pradhan p. 15)",
+  "ms": "agrees",
+  "comment": "No footnote, and the correction table (p. 61) has no entry for it. Ejima's printed text clearly reads sarvaudārikam."
+ },
+ {
+  "n": 58,
+  "id": "p013-015-06",
+  "verdict": "fix_ref",
+  "ejima_text": "bhājanabhojanavyañjanapaktṛbhoktṛbhūtā hi rūpādayaḥ skandhāḥ/",
+  "pdf_page": 48,
+  "printed_page": "24",
+  "notes": [
+   {
+    "n": "7",
+    "text": "Ms:-kartṛ-. T:byan po; Z(166a14) and X(5c11):厨人. Now we read “paktṛ” instead of “kartṛ”, as T, Z, X and one of the manuscripts of YM(50, note 1) suggest."
+   }
+  ],
+  "ref": "p. 24, n. 7",
+  "ms": "differs",
+  "comment": "The quote is right; p. 48 is the PDF page."
+ },
+ {
+  "n": 59,
+  "id": "p013-015-07",
+  "verdict": "fix_ref",
+  "ejima_text": "yata eta audārikatare saṃkleśānukramahetū bhojanavyañjanabhūte/",
+  "pdf_page": 48,
+  "printed_page": "24",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:sic, PR: bhājana-."
+   }
+  ],
+  "ref": "p. 24, n. 11",
+  "ms": "agrees",
+  "comment": "The quote is right; p. 48 is the PDF page."
+ },
+ {
+  "n": 60,
+  "id": "p016-018-01",
+  "verdict": "fix_ref",
+  "ejima_text": "kiṃcid yāvat tryadhvānadhvaviṣayam/",
+  "pdf_page": 48,
+  "printed_page": "24",
+  "notes": [
+   {
+    "n": "14",
+    "text": "Ms:...kiṃcit· tryadhvānadhvaviṣayaṃ, “yāvat” omitted. T:... nas/ kha cig gi yul ni dus gsum daṅ dus ma yin paḥi bar yin no//. YM(50.26f.):... āha/ “...kiṃcid yāvat tryadhvānadhvaviṣayam” iti/ yāvacchabdena kiṃcid atītaviṣayaṃ ...; see also PV(60a5f.)."
+   }
+  ],
+  "ref": "p. 24, n. 14",
+  "ms": "differs",
+  "comment": "There is a footnote, so 'text' is wrong. The note starts on p. 24 and runs on to p. 25. Table p. 61: 16.1 kiṃcit -> kiṃcid yāvat 24.23."
+ },
+ {
+  "n": 61,
+  "id": "h016-0081",
+  "verdict": "not_ejima",
+  "ejima_text": "atha vāsmin śarīre",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [],
+  "ref": "p. 25",
+  "ms": "agrees",
+  "comment": "Ejima prints 'vāsmin śarīre', not 'charīre'. The sandhi form must come from the e-text."
+ },
+ {
+  "n": 62,
+  "id": "h016-0082",
+  "verdict": "fix_ref",
+  "ejima_text": "vyavasthānān na samastānām",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [
+   {
+    "n": "13",
+    "text": "Ms:sic, PR:vyavasthānaṃ. T:rnam par bshag paḥi sgo nas; cf. YM(51.22)."
+   }
+  ],
+  "ref": "p. 25, n. 13",
+  "ms": "agrees",
+  "comment": "Ablative vyavasthānāt (before na), against Pradhan's vyavasthānaṃ. 'p. 85' is the PDF page of the correction table (printed p. 61, row 16.18, 25.21). The footnote is the proper ref."
+ },
+ {
+  "n": 63,
+  "id": "p016-018-08",
+  "verdict": "fix_ref",
+  "ejima_text": "śīlasamādhiprajñāvimuktivimuktijñānadarśanaskandhānāṃ",
+  "pdf_page": 51,
+  "printed_page": "27",
+  "notes": [
+   {
+    "n": "5",
+    "text": "Ms:sic, PR:-vimuktijñānadarśana-."
+   }
+  ],
+  "ref": "p. 27, n. 5",
+  "ms": "agrees",
+  "comment": "'p. 85' is the PDF page of the correction table (printed p. 61, row H 18.1, 27.16). The footnote is the proper ref."
+ },
+ {
+  "n": 64,
+  "id": "h018-0084",
+  "verdict": "fix_ref",
+  "ejima_text": "catuḥskandhasvabhāvān manodharmāyatanābhyām/",
+  "pdf_page": 51,
+  "printed_page": "27",
+  "notes": [],
+  "ref": "p. 27 (text, no note)",
+  "ms": "agrees",
+  "comment": "The reading is right. p. 51 is the PDF page; the printed page is 27 (line 22-23). There is no footnote and no entry in the correction table."
+ },
+ {
+  "n": 65,
+  "id": "p016-018-09",
+  "verdict": "fix_ref",
+  "ejima_text": "saparivārāṇi tu śabdamanodharmāyatanaiḥ/",
+  "pdf_page": 51,
+  "printed_page": "27",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:śabdo-."
+   }
+  ],
+  "ref": "p. 27, n. 11",
+  "ms": "differs",
+  "comment": "The ref quoted Ejima's text, not the note. Note 11 is printed on p. 28, after the run-over of note 10. Table p. 61: H 18.5, 27.25."
+ },
+ {
+  "n": 66,
+  "id": "p016-018-10",
+  "verdict": "fix_ref",
+  "ejima_text": "yāvac cyuticittam ādhārabhūtāḥ/",
+  "pdf_page": 53,
+  "printed_page": "29",
+  "notes": [
+   {
+    "n": "1",
+    "text": "Ms:=yāvat· cyuticittasādhārabhūtāḥ, PR:yāvat cyuticittasādhāraṇabhūtāḥ. T:de dag ñid mtshams sbyor baḥi sems nas(P:—) ḥchi baḥi sems kyi bar du skye baḥi gshir gyur pa ste/. Z(167a8-9):此六界従初託生心乃至死堕心生所依止. X(6c19):如是諸界従続生心至命終心恒持生. Cf. YM(57.31):... ādhārabhūtāḥ/."
+   }
+  ],
+  "ref": "p. 29, n. 1",
+  "ms": "differs",
+  "comment": "'p. 85' is the PDF page of the correction table (printed p. 61, row H 18.22, 29.1). The footnote is the proper ref."
+ },
+ {
+  "n": 67,
+  "id": "h019-0090",
+  "verdict": "not_ejima",
+  "ejima_text": "tad yathā titīlolūkādīnām/",
+  "pdf_page": 54,
+  "printed_page": "30",
+  "notes": [],
+  "ref": "p. 30",
+  "ms": "agrees",
+  "comment": "Ejima prints titī- (long ī), not our 'titi-'. Against Pradhan's tittī- that is only a gemination difference. There is no footnote or table entry. Our text 'titilolūkādīnām' matches neither edition: restore Pradhan (or titī- if you want to keep the degeminated spelling)."
+ },
+ {
+  "n": 68,
+  "id": "h019-0091",
+  "verdict": "fix_ref",
+  "ejima_text": "kutaḥ punaḥ svasmin",
+  "pdf_page": 54,
+  "printed_page": "30",
+  "notes": [
+   {
+    "n": "5",
+    "text": "Ms:kaḥ punaḥ. T:yaṅ ji ltar na; Z(167b2) and X(7a28):云何. “kathaṃ punaḥ”?"
+   }
+  ],
+  "ref": "p. 30, n. 5",
+  "ms": "differs",
+  "comment": "The quote is right; p. 54 is the PDF page. Ejima prints kutaḥ but asks whether kathaṃ should be read. Table p. 61: 19.16, 30.12."
+ }
+]

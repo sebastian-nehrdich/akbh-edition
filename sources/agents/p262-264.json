@@ -1,0 +1,316 @@
+{
+ "chunk": "p262-264",
+ "proposals": [
+  {
+   "page": 262,
+   "pradhan": "bhinnanyāyaparivāsāttena ca pratisaṃdhānīyatvāt",
+   "proposed": "bhinnasyāparivāsāt tena ca pratisaṃdhānīyatvāt",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.57b line 6 checked: 'bhinnasyāparivāsāttena ca prati-' (syā directly followed by pa; no 'nyāya'). OCR agrees: bhinnasyāparivāsāt.",
+    "tib": "bye na yang mi gnas pa'i phyir (D4091) / bye ba yongs su mi gnas pa'i phyir (D4090) = 'because the broken [saṅgha] does not remain (overnight)': bhinnasya aparivāsāt.",
+    "xuanzang": "未立止觀第一雙時，法爾由彼速還合故 (paraphrase; does not render the first reason separately)",
+    "paramartha": "由已破不經宿故，由二更和合故 = bhinnasya aparivāsāt, tena ca pratisaṃdhānīyatvāt",
+    "yasomitra": "y22724-5 (on the preceding discussion) na vivasaty asau. na tāṃ rātriṃ parivasatīty arthaḥ; y22765-6 tena ca pratisaṃdhānīyatvād iti. tena ca śrāvakayugena ...",
+    "pradhan_fn": "none",
+    "other": "The bhāṣya has already said the broken saṅgha does not stay broken overnight (na vivasati, p. 261); this is the reason referred back to."
+   },
+   "ms_ref": [
+    {
+     "side": "4.57b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "bhinnasyāparivāsāttena",
+    "Tib": "bye ba yongs su mi gnas pa'i phyir",
+    "T1559": "由已破不經宿故",
+    "Yaś": "na tāṃ rātriṃ parivasati (gloss of na vivasati)"
+   },
+   "rationale": "'bhinnanyāya-parivāsa' gives no sense. The MS, Tibetan and Paramārtha all have 'because the broken [saṅgha] does not last (overnight)', i.e. bhinnasya aparivāsāt, picking up the earlier statement that a broken saṅgha 'na vivasati'."
+  },
+  {
+   "page": 262,
+   "pradhan": "na ca punaḥ sarveṣāṃ baddhānāṃ cakrabhedaḥ",
+   "proposed": "na ca punaḥ sarveṣāṃ buddhānāṃ cakrabhedaḥ",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.57b line 9 end / line 10 start checked: '...sarveṣāṃ bu|ddhā' + 'nāṃ cakrabhedaḥ'; the last akṣaras of l.9 are blurred but read as bu-ddhā, not ba-ddhā (OCR 'vedyā').",
+    "tib": "sangs rgyas thams cad kyi 'khor lo la yang dbyen mi 'byung ngo = buddhānām",
+    "xuanzang": "非破法輪諸佛皆有 = not all Buddhas",
+    "paramartha": "非一切佛皆有此破輪",
+    "yasomitra": "y22782-7 karmādhīnatvād iti. yena śiṣyasaṃghabhedasaṃvartanīyaṃ karma kṛtaṃ bhavati tasyaiva tadbhedo ... (about Buddhas, Śākyamuni's karma); y22767 avaśyaṃ ca sarveṣāṃ buddhānāṃ śrāvakayugaṃ bhavati",
+    "pradhan_fn": "none",
+    "other": "'baddhānām' may be a slip of our OCR transcription (u-mātrā lost) rather than of Pradhan; either way the text must read buddhānām."
+   },
+   "ms_ref": [
+    {
+     "side": "4.57b",
+     "line": 9
+    },
+    {
+     "side": "4.57b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "buddhānāṃ (probable reading of blurred akṣaras)",
+    "Tib": "sangs rgyas thams cad kyi",
+    "T1558": "諸佛皆有",
+    "T1559": "一切佛",
+    "Yaś": "yena śiṣyasaṃghabhedasaṃvartanīyaṃ karma kṛtaṃ"
+   },
+   "rationale": "The sentence says that not every Buddha suffers a schism of the wheel, because it depends on karma; all translations have 'Buddhas'. 'baddhānām' (perhaps triggered by 'sīmā baddhā' just before) makes no sense."
+  },
+  {
+   "page": 262,
+   "pradhan": "tatraikasminnāmnāyo",
+   "proposed": "tatraikasminn āśraye",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.58a line 2 checked: '...pitur vā tatraikasminn āśrayo 'vyañjanāntarito 'pi syāt' — the akṣara after 'nnā' is a ś-ligature (śra), followed by yo; not 'mnā'. OCR 'nnānrāyo'.",
+    "tib": "lus gcig pa de la ni / mtshan ni gzhan du gyur kyang 'gyur = 'in that one body (āśraya), even when the sex has changed, there is [ānantarya]' — locative āśraye, and the pāda as verse.",
+    "xuanzang": "逆罪亦成，依止一故 = because the āśraya is one",
+    "paramartha": "於此一依止中，偈曰：別根障亦有 = tatraikasminn āśraye, then kārikā pāda vyañjanāntarite 'pi syāt",
+    "yasomitra": "y22807-10 yadi punar mātur vyaṃjanaparivṛttaṃ syāt pitur veti ... (pratīka of the question only)",
+    "pradhan_fn": "p. 263 fn 1: G. -ntarite (the kārikā text reads vyañjanāntarite)",
+    "other": "āśraya is the key notion of the passage (āśrayāvadhāraṇāt, āśrayaikatvāt below). 'āmnāya' (tradition) has no place here."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "tatraikasminnāśrayo 'vyañjanāntarito 'pi syāt",
+    "Tib": "lus gcig pa de la ni mtshan ni gzhan du gyur kyang 'gyur",
+    "T1558": "依止一故",
+    "T1559": "於此一依止中 … 別根障亦有",
+    "Yaś": "not commented"
+   },
+   "rationale": "Pradhan's 'āmnāyo' misreads the MS 'āśrayo'; the sense (and Tib./Paramārtha) require the locative 'in that one āśraya', and the following pāda of kārikā 103 is 'vyañjanāntarite 'pi syāt' (Pradhan's own fn records the kārikā reading -ite). The MS -o endings are its usual confusion of e/o. (Pradhan's 'vyañjanāntarito' at the top of p. 263 should likewise read 'vyañjanāntarite', as his fn 1 notes from the kārikā text.)"
+  },
+  {
+   "page": 263,
+   "pradhan": "sā hyāpāyikā poṣikā saṃvardhikā ca",
+   "proposed": "sā hy āpyāyikā poṣikā saṃvardhikā ca",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.58a line 7 checked: 'sā hyāpāyikā poṣikā saṃvardhikā ca' — only one akṣara (pā) between hyā and yi; MS agrees with Pradhan.",
+    "tib": "nu zho ldud par byed pa dang / gso bar byed pa dang / skyed par byed pa = 'she who gives milk to drink, nourishes, rears'",
+    "xuanzang": "能飲能養能長成故",
+    "paramartha": "此女能飲此兒，及能長養教訓是非",
+    "yasomitra": "y22818 āpyāyikā katāhārikā; y22822 (apare) āpyāyikā stanyadhātṛketi",
+    "pradhan_fn": "p. 263 fn 4: Y. āpyāyikā",
+    "other": "āpāyika means 'leading to the bad destinies' and is nonsense here."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "hyāpāyikā",
+    "Tib": "nu zho ldud par byed pa",
+    "T1558": "能飲",
+    "T1559": "能飲此兒",
+    "Yaś": "āpyāyikā katāhārikā"
+   },
+   "rationale": "The foster-mother is described as the one who feeds/nourishes; Yaśomitra reads and glosses āpyāyikā, and the translations render 'gives to drink'. The MS 'āpāyikā' (= 'hell-bound') is a haplography of pyā, retained by Pradhan."
+  },
+  {
+   "page": 263,
+   "pradhan": "amātṛprayogeṇa mārayettathāpi na syāt",
+   "proposed": "amātṛprayogeṇa mātaraṃ mārayet tathāpi na syāt",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.58a line 9 checked: 'amātṛprayogeṇa mātaraṃ mārayettathāpi na syāt' — 'mātaraṃ' clearly written before mārayet (OCR 'nātaraṃ nārayetudhāpi').",
+    "tib": "ma ma yin pa la sbyor ba byas nas ma bsad na = having made the effort against a non-mother, kills the mother",
+    "xuanzang": "於非父母起殺加行，誤殺父母亦不成逆",
+    "paramartha": "不於自母行殺害方便，誤殺自母，亦無無間業",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Parallel to the preceding clause 'mātari prayogaṃ kṛtvā 'nyāṃ mārayet'; without an object the case is not stated."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "amātṛprayogeṇa mātaraṃ mārayettathāpi",
+    "Tib": "ma ma yin pa la sbyor ba byas nas ma bsad na",
+    "T1558": "誤殺父母",
+    "T1559": "誤殺自母"
+   },
+   "rationale": "The second case is the converse of the first: an attempt on someone else that kills the mother. The object 'mātaraṃ' is in the MS and in all three translations and was dropped in Pradhan."
+  },
+  {
+   "page": 263,
+   "pradhan": "aham ha~-nmītyāśrayāvadhāraṇāt",
+   "proposed": "amuṃ hanmīty āśrayāvadhāraṇāt",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 4.58a line 11 end + 4.58b line 1 start checked: '...bhavatyānantaryam a(ma?) ha|nmītyāśrayāvadhāraṇāt'; the akṣara(s) between 'ānantaryam' and 'ha' are cramped at the line end and ambiguous; Pradhan fn 7 reads MS 'ama hanmī'.",
+    "tib": "'di gsad do snyam du rten nges par bzung ba'i phyir = thinking 'I shall kill this one' — an object pronoun, no 'I'",
+    "xuanzang": "於彼依止起定殺心 = determined intent to kill on that āśraya",
+    "paramartha": "謂我今必殺 (has 'I')",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p. 263 fn 7: MS ...nantaryaṃ ama hanmī..",
+    "other": "āśrayāvadhāraṇa means the killer fixed on a definite person; a demonstrative object expresses this, whereas 'ahaṃ' is redundant with 1sg hanmi."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58a",
+     "line": 11
+    },
+    {
+     "side": "4.58b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "ama hanmī (Pradhan's report; image ambiguous)",
+    "Tib": "'di gsad do snyam du",
+    "T1558": "於彼依止起定殺心",
+    "T1559": "我今必殺"
+   },
+   "rationale": "The MS 'ama' is closer to 'amuṃ' (u-sign lost) than to 'ahaṃ', and the Tibetan has an object ('this one'), which is what makes the killing an 'āśraya-avadhāraṇa'. Paramārtha's 我 supports Pradhan, so this remains possible only; 'imaṃ' is an alternative."
+  },
+  {
+   "page": 263,
+   "pradhan": "kimavaśyaṃ tathāgatasyāsti kuduṣṭacittarudhirotpādanādānantaryam",
+   "proposed": "kim avaśyaṃ tathāgatasyāntike duṣṭacittarudhirotpādanād ānantaryam",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.58b line 3 checked: 'tathāgatasyā-ntika duṣṭacittarudhirotpādanādānantaryaṃ' — the conjunct after syā looks like n+t with i-sign (as in ānantarya on the line above), then ka; the vowel of ka is not clearly e. OCR 'syāstika dapta-'.",
+    "tib": "de bzhin gshegs pa la ngan sems kyis khrag phyung bas = by drawing blood with evil mind from the Tathāgata (la = antike); no 'asti'",
+    "xuanzang": "若於佛所惡心出血 (於佛所 = tathāgatasyāntike)",
+    "paramartha": "於如來邊起惡心出血 (如來邊 = antike)",
+    "yasomitra": "y19863 (quoting the bhāṣya elsewhere in ch. 4): kathaṃ tathāgatasyāntike duṣṭacittarudhirotpādanād ānantaryaṃ bhavatīti; y22800 tathāgataśarīre duṣṭacittarudhirotpādanāt",
+    "pradhan_fn": "none",
+    "other": "'kuduṣṭa' is not a word; the fixed formula is duṣṭacittarudhirotpādana."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "tathāgatasyāntika(?) duṣṭacitta…",
+    "Tib": "de bzhin gshegs pa la ngan sems kyis",
+    "T1558": "於佛所惡心出血",
+    "T1559": "於如來邊起惡心出血",
+    "Yaś": "tathāgatasyāṃtike duṣṭacittarudhirotpādanād ānaṃtaryaṃ (y19863)"
+   },
+   "rationale": "Pradhan divided 'syāntika duṣṭa' as 'syāsti kuduṣṭa', producing a non-word. Paramārtha's 如來邊, Xuanzang's 佛所 and Yaśomitra's own wording of the same formula give 'tathāgatasyāntike duṣṭacitta-'."
+  },
+  {
+   "page": 264,
+   "pradhan": "anyakarmaphalapathaprayogaṃ tu kṛtvāryamārgotpattau",
+   "proposed": "anyakarmapathaprayogaṃ tu kṛtvāryamārgotpattau",
+   "type": "addition",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.58b line 8 end checked: '...vairāgyaphalasaṃbhavaḥ / anya-ka(rma?)ṃ phala patha pra-' + l.9 'yogaṃ' (Pradhan fn 1: MS prayogogaṃ). The MS also has 'phala' here.",
+    "tib": "las kyi lam gzhan gyi sbyor ba byas nas = anyakarmapathaprayogaṃ kṛtvā (no 'phala')",
+    "xuanzang": "餘惡業道加行中間 (no 'fruit')",
+    "paramartha": "若人於餘業道，作前方便 (no 'fruit')",
+    "yasomitra": "y22847-8 āśrayasyātyaṃtaṃ tadviruddhatvād iti. utpannāryamārgasyāśrayasya taiḥ karmapathaiḥ viruddhatvāt — speaks of karmapathas only",
+    "pradhan_fn": "p. 264 fn 1: MS prayogogaṃ",
+    "other": "Same sentence continues 'na punaḥ karmapathotpattiḥ'; 'karmaphalapatha' is not a term. 'phala' is probably carried over from 'vairāgyaphala-' in the kārikā just before."
+   },
+   "ms_ref": [
+    {
+     "side": "4.58b",
+     "line": 8
+    },
+    {
+     "side": "4.58b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "anyaka(rma)ṃphalapathaprayogogaṃ",
+    "Tib": "las kyi lam gzhan gyi sbyor ba",
+    "T1558": "餘惡業道加行",
+    "T1559": "於餘業道，作前方便",
+    "Yaś": "taiḥ karmapathaiḥ"
+   },
+   "rationale": "The contrast is between preparation for an ānantarya and preparation for another karmapatha; all three translations and Yaśomitra's gloss have only karmapatha. 'phala' (shared by the MS) is an intrusion, probably from 'vairāgyaphala' in the preceding pāda."
+  },
+  {
+   "page": 264,
+   "pradhan": "ānantaryāṇi niyamasya saṃghabhedo",
+   "proposed": "ānantaryāṇi niyamayya saṃghabhedo",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.59a line 7 checked: 'ānantaryāṇi niyamayya saṃghabhedo mahāsāvadya uktaḥ' — the final conjunct is yya; same form 'niyamayya' twice on line 8.",
+    "tib": "mtshams med pa rnams nges par mdzad nas = having delimited (gerund) the ānantaryas — same construction as the next two clauses (las gsum nges par mdzad nas, lta ba rnams nges par mdzad nas)",
+    "xuanzang": "據五無間說破僧重 (據 = with reference to)",
+    "paramartha": "若約無間 …",
+    "yasomitra": "y22866-7 niyamasyeti. tad evāvadhāryety arthaḥ — the pratīka as printed reads niyamasya, but the gloss is a gerund (avadhārya), which presupposes a gerund niyamayya/niyamya.",
+    "pradhan_fn": "none",
+    "other": "Pradhan himself prints 'trīṇi karmāṇi niyamayya … dṛṣṭīr niyamayya' in the next sentence; the three clauses are parallel."
+   },
+   "ms_ref": [
+    {
+     "side": "4.59a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "niyamayya",
+    "Tib": "nges par mdzad nas",
+    "T1558": "據五無間",
+    "Yaś": "niyamasyeti. tad evāvadhārya"
+   },
+   "rationale": "A genitive 'niyamasya' cannot be construed; the sentence needs the gerund parallel to the two following 'niyamayya' clauses. The MS has niyamayya, Tib. a gerund, and Yaśomitra glosses with the gerund avadhārya (his pratīka 'niyamasya' is likely the same ya/sya confusion)."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 263,
+   "base": "aham ha~-nmītyāśrayāvadhāraṇāt",
+   "probably": "ahaṃ hanmītyāśrayāvadhāraṇāt (OCR garble of the line break)"
+  },
+  {
+   "page": 263,
+   "base": "cātrodāhārya dhāvakasya",
+   "probably": "cātrodāhāryaṃ dhāvakasya (cf. Yaś udāhāryaṃ; MS -āryaḥ)"
+  },
+  {
+   "page": 262,
+   "base": "baddhānāṃ cakrabhedaḥ",
+   "probably": "buddhānāṃ (if Pradhan printed buddhānāṃ, the proposal above is moot)"
+  },
+  {
+   "page": 264,
+   "base": "tathāga- tadharmaśarīra",
+   "probably": "tathāgatadharmaśarīra"
+  },
+  {
+   "page": 264,
+   "base": "sarvasaṃ-yojanaparyadāna",
+   "probably": "sarvasaṃyojanaparyādāna"
+  },
+  {
+   "page": 264,
+   "base": "mahāsāvadya uktaḥ '1 ⟦s9359⟧ trīṇi karmāṇi niyamayya manodaṇḍaḥ 'dṛṣṭīrniyamayya",
+   "probably": "stray pencil marks '1 and ' (also '[' after pitṛvadhaḥ)"
+  }
+ ],
+ "notes": "MS sides 4.57a–4.59b are well legible (proto-Bengali hand). Checked on images: 4.57b l6, l9–11; 4.58a l2, l7, l9, l11; 4.58b l1, l3, l8–9; 4.59a l3–4, l6–8. Not proposed: 'arhadvadhād ānantaryam' (Tib. adds 'la sogs pa', but MS 4.57b l11 agrees with Pradhan); 'yasmāc cāvīcau' — MS 4.59a l4 reads 'yasmāc cāsyāvīcau' (Tib. 'di'i), a harmless addition; 'vyagrāḥ karma kurvanti' (Y. karmāṇi, MS karma) merely different; 'masaka' vs Y. 'maśaka' orthographic; 'jagaccākulaṃ vimanaskaṃ vartate' — MS 4.59a l3 seems to read 'jagad vyākulaṃ vimanaskaṃ (ca?) vartate', too unclear to propose. Tibetan alignment around s9313–s9318 and s9353–s9355 is shifted by a sentence; Paramārtha s9367 includes the following question."
+}

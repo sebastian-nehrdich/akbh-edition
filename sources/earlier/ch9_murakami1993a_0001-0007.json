@@ -1,0 +1,333 @@
+{
+ "tag": "ch9_murakami1993a",
+ "pages": [
+  1,
+  7
+ ],
+ "pages_read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "notes_seen": 0,
+ "items": [
+  {
+   "jp_page": 2,
+   "printed_page": "273",
+   "note": "text (note 1)",
+   "quote": "〔答〕まず、もし〔人格主体が〕実体として存在する（実有）ならば、本性が異なるものだから(bhinna-svabhāva-tvāt)、〔身心の諸要素の〕諸集合体〔五蘊＝色・受・想・行・識〕とは別なものと言わなければならない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 14,
+   "cited_ref": "461²⁰ margin; note 1 p.461¹⁷",
+   "old": "dravyataḥ, saṃbhinnasvabhāvatvāt",
+   "new": "dravyataḥ, sa bhinnasvabhāvatvāt",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 10: Y. bhinna. Translation adopts bhinna-svabhāvatvāt (without saṃ). Note (1) on PDF p.9 (outside this range): 'dravyataḥ | saṃbhinna-svabhāvatvāt (p.461¹⁷). Read dravyataḥ *saṃ bhinna-svabhāvatvāt (*Y p.699¹⁸ omits saṃ; E reads sa)'. new follows Ejima's sa; Y simply omits saṃ."
+  },
+  {
+   "jp_page": 3,
+   "printed_page": "274",
+   "note": "text (note 2)",
+   "quote": "それら〔集合体（蘊）〕においてのみ、人格主体の概念設定(pudgala-prajñapti)が得られる。たとえば、色等を認識対象（所縁）として、それら（色等）においてのみ、牛乳が概念設定される（示される）ように。 ... (skandhān ālambya)〔の意〕ならば",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 19,
+   "cited_ref": "p.461²³",
+   "old": "yadyayamarthaḥ skandhānāṃ lakṣyate,",
+   "new": "yadyayamarthaḥ skandhān ālambyeti,",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Translation gives (skandhān ālambya)⁽²⁾. Note (2) on PDF p.9: 'skandhānāṃ lakṣyate (p.461²³). Read skandhān ālambyeti (= Y p.699³⁰ = E). Tib.: phuṅ-po-rnams-la dmigs-nas'. Pradhan fn 13 (Ms. rūpādīnām ālaṃbya) is on the following parallel, not this phrase."
+  },
+  {
+   "jp_page": 3,
+   "printed_page": "274",
+   "note": "text (note 3)",
+   "quote": "また、もしこの「依って」という〔意味が〕諸集合体（蘊）に縁って(pratītya, 蘊を因縁として)〔という〕意味である",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 20,
+   "cited_ref": "p.461²⁴",
+   "old": "skandhān pratīyeti",
+   "new": "skandhān pratītyeti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation gives (pratītya)⁽³⁾. Note (3) on PDF p.9: 'pratīyeti (p.461²⁴). Read pratītyeti (= Y p.699³³ = E)'."
+  },
+  {
+   "jp_page": 4,
+   "printed_page": "277",
+   "note": "text (note 6)",
+   "quote": "もし眼によって認識される諸の色に縁って(pratītya)人格主体を了知する(prativibhāvayati)⁽⁶⁾ならば",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 9,
+   "cited_ref": "463⁶ margin",
+   "old": "pudgalaṃ pratibhāvayati 2",
+   "new": "pudgalaṃ prativibhāvayati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "parallel",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Translation gives prativibhāvayati with note (6) (note text on PDF p.10, not read). Pradhan's first occurrence reads pratibhāvayati (with his footnote 2); later occurrences have prativibhāvayati. Our 'old' includes Pradhan's footnote numeral 2. Pradhan fn 2: Y. prativibhāvayati."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "280",
+   "note": "text (note 15)",
+   "quote": "もし人格主体が六識によって認識されるなら、それは耳識（聴覚による認識作用）によって認識されるのであるから、色とは異なることになる。〔たとえば〕声〔が色と異なる〕と同様である。眼識⁽¹⁵⁾によって認識されるものであるから、声とは異なることになる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 464,
+   "pradhan_line": 16,
+   "cited_ref": "464¹⁸ margin",
+   "old": "caturvijñānavijñeyatvācchabdādanyaḥ",
+   "new": "cakṣurvijñānavijñeyatvācchabdādanyaḥ",
+   "already": false,
+   "evidence": [
+    "other: translation (眼識)"
+   ],
+   "stance": "emends",
+   "comment": "Translation renders 眼識 (cakṣurvijñāna); note (15) on a later page not read. Pradhan's printed Devanagari (line 16) actually reads cakṣurvijñāna-; our e-text has caturvijñāna, so this is an error of our transcription that the book's reading confirms."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 19)",
+   "quote": "ここではその〔五根の〕支配力（増上勢力）に引かれた(ādhipatyâdhyāhṛta)⁽¹⁹⁾意識を根（器官）として説かれたのである。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 1,
+   "cited_ref": "465¹ margin",
+   "old": "atastadādhipatyādhyākṛta 2",
+   "new": "atastadādhipatyādhyāhṛta",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 2: Y. adopts -dhyāhṛtaṃ, Mss -dhyākṛta. Translation gives ādhipatyâdhyāhṛta for Pradhan's -ādhyākṛta (his footnote 2); note (19) on later page. The same correction applies to 'manaādhipatyādhyākṛtaṃ' a few words later (translated 意の支配力に引かれた)."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 19)",
+   "quote": "そして単に意の支配力に引かれたその意識は、他の〔眼等の〕対象を決して期待しない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 2,
+   "cited_ref": "465¹",
+   "old": "manaādhipatyādhyākṛtaṃ",
+   "new": "manaādhipatyādhyāhṛtaṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Same correction as ādhipatyâdhyāhṛta above, implied by the translation 引かれた; no separate Sanskrit given here."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 21)",
+   "quote": "汝らに「一切の通達され了知されるべき法門」(sarvâbhijñeya-parijñeya dharma-paryāya, 一切所達所知法門)を説こう",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 465,
+   "pradhan_line": 3,
+   "cited_ref": "465¹",
+   "old": "sarvābhijñeyaṃ vo bhikṣavo",
+   "new": "sarvābhijñeyaparijñeyaṃ vo bhikṣavo",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Translation of the opening announcement adds parijñeya (as in the concluding 'sarvābhijñeyaparijñeyo dharmaparyāyaḥ'); note (21) on later page."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 23)",
+   "quote": "その眼触を縁として内的に感受される楽、または苦⁽²³⁾、または不苦不楽が生ずる。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 465,
+   "pradhan_line": 5,
+   "cited_ref": "465⁷ area",
+   "old": "veditaṃ suḥkhaṃ vā aduḥkhāsukhaṃ vā",
+   "new": "veditaṃ sukhaṃ duḥkhaṃ vā aduḥkhāsukhaṃ vā",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's print"
+   ],
+   "stance": "emends",
+   "comment": "Translation has 楽、または苦⁽²³⁾、または不苦不楽. Pradhan's printed Devanagari (line 5) reads सुखं दुःखं वा अदुःखामसुखं वा; our e-text drops duḥkhaṃ and has suḥkhaṃ, so this mainly fixes our transcription. Content of note 23 (later page) unknown; it may concern 'vā' or the Ms."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 25)",
+   "quote": "これゆえに、通達されるべきものと了知されるべきものとは、これだけであると確認されるが⁽²⁵⁾",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 6,
+   "cited_ref": "465⁷",
+   "old": "pratijñeyaṃ cetyavardhāryate",
+   "new": "parijñeyaṃ cetyavadhāryate",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 了知されるべきもの = parijñeya (Pradhan pratijñeya) and 確認される = avadhāryate (Pradhan avardhāryate, a misprint). Note (25) on later page not seen; recorded from the translation."
+  },
+  {
+   "jp_page": 6,
+   "printed_page": "281",
+   "note": "text (note 18)",
+   "quote": "ここではその〔五根の〕支配力（増上勢力）に引かれた(ādhipatyâdhyāhṛta)意識を根（器官）として説かれたのである。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 465,
+   "pradhan_line": 2,
+   "cited_ref": "465¹",
+   "old": "manovijñānendriyaṃ 3 kṛtvoktam",
+   "new": "manovijñānamindriyaṃ kṛtvoktam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 意識を根として = manovijñānam indriyaṃ kṛtvā (Pradhan fn 3: Y. manovijñānamindriyam). Note (18) is attached to 説かれたのである (cf. Pradhan fn 4: Y. ityuktaṃ); note text on later page not read. Inferred from the translation."
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "282",
+   "note": "text (note 28)",
+   "quote": "これら一切の諸要素（法）は無常であり、また作られたもの（有為）であり、願われたもの⁽²⁸⁾であり、縁起したもの(pratītyasamutpanna, 縁生)である",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 465,
+   "pradhan_line": 16,
+   "cited_ref": "465¹¹ area",
+   "old": "saṃskṛtāśceti tāḥ pratītyasamutpannā",
+   "new": "saṃskṛtāścetitāḥ pratītyasamutpannā",
+   "already": false,
+   "evidence": [
+    "other: see note 28"
+   ],
+   "stance": "emends",
+   "comment": "Translation 願われたもの = cetitāḥ, i.e. Pradhan's 'saṃskṛtāśceti tāḥ' read as 'saṃskṛtāś cetitāḥ'. Note (28) on later page. Pradhan's print also has संस्कृताश्चेति ताः."
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "282",
+   "note": "text (note 30)",
+   "quote": "もし〔認識の〕十二の領域(āyatana, 処＝眼耳舌身意、色声香味触法)のある限りである",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 18,
+   "cited_ref": "465¹⁹ area",
+   "old": "dvādaśāyanānī",
+   "new": "dvādaśāyatanānī",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's print"
+   ],
+   "stance": "emends",
+   "comment": "Translation glosses āyatana (note 30 on later page). Pradhan's printed Devanagari reads द्वादशायतनानी; the error is in our e-text only."
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "283",
+   "note": "text (note 33)",
+   "quote": "しかしここに我或いは我に属するもの(ātmīya, 我所)はない。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 465,
+   "pradhan_line": 21,
+   "cited_ref": "465²³",
+   "old": "na tvātrā tmā vā ātmīyaṃ",
+   "new": "na tvatrātmā vā ātmīyaṃ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Translation 'しかしここに我…はない' = na tv atrātmā; Pradhan prints 'tvātrā tmā'. Note (33) at ここに, on later page."
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "283",
+   "note": "text (note 38)",
+   "quote": "また『小阿含』(Kṣudraka āgama, 雑阿笈摩)にも、バーダリ・バラモン(Bādari-brāhmaṇa, 婆羅門婆陀梨)に関して、〔こう〕説かれている。⁽³⁸⁾",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 5,
+   "cited_ref": "466⁵ area",
+   "old": "kṣadrake'pi cāgame daridrabrāhmaṇamadhikṛtyoktaṃ",
+   "new": "kṣudrake'pi cāgame bādaribrāhmaṇamadhikṛtyoktaṃ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "other: see note 38"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads Kṣudraka āgama and Bādari-brāhmaṇa (Chinese 婆羅門婆陀梨) for Pradhan's daridrabrāhmaṇam; note (38) on later page. Pradhan's print has क्षुद्रके (kṣadrake is an error of our e-text only)."
+  },
+  {
+   "jp_page": 7,
+   "printed_page": "283",
+   "note": "text (note 39)",
+   "quote": "〈バーダリよ。⁽³⁹⁾一切のわだかまりから解脱させる法（教え）を、汝は聴け。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 6,
+   "cited_ref": "466⁵",
+   "old": "śṛṇu tvaṃ svādare dharmaṃ",
+   "new": "śṛṇu tvaṃ bādare dharmaṃ",
+   "already": false,
+   "evidence": [
+    "other: see note 39"
+   ],
+   "stance": "emends",
+   "comment": "Translation has the vocative バーダリよ for Pradhan's svādare; note (39) on later page. Pradhan's print: स्वांदरे."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+  "chunk": "p277-279",
+  "proposals": [
+    {
+      "page": 277,
+      "pradhan": "kuśalapakṣādvyutkrāmati",
+      "proposed": "kuśalapakṣādvyutkramayati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.1b line 5 (start): 'lapakṣād vyutkrāmati' (kuśa- at end of line 4); no -ya- visible, so Pradhan follows the MS.",
+        "tib": "dge ba'i phyogs las g.yo bar byed do: 'makes [it] move away from the wholesome side', transitive/causative like the other nine kṛtyas.",
+        "xuanzang": "not covered in the aligned text",
+        "paramartha": "九令離淨品善法類: 令 = causative 'causes to depart'.",
+        "yasomitra": "y23508 pratīka 'kuśalapakṣād vyutkramayatīti', glossed y23509 'kuśalapakṣāt parihāpayati' (causative).",
+        "pradhan_fn": "p. 277 fn 3: Y. vyutkramayati.",
+        "other": "All the other kṛtyas in the list are transitive acts of the kleśa on the series (dṛḍhīkaroti, avasthāpayati, āpādayati, nirvarttayati, saṃmohayati, namayati); the kleśa does not itself 'step away' from the good side, it makes the series do so."
+      },
+      "ms_ref": [{"side": "5.1b", "line": 4}, {"side": "5.1b", "line": 5}],
+      "witnesses": {"MS": "vyutkrāmati", "Tib": "g.yo bar byed do", "T1559": "令離淨品善法類", "Yaś": "kuśalapakṣād vyutkramayatīti ... parihāpayati"},
+      "rationale": "The list enumerates what the active kleśa does to the series; an intransitive 'steps away' does not fit. Yaśomitra's pratīka and causative gloss, the Tibetan 'byed' and Paramārtha's 令 all point to the causative vyutkramayati; the MS (= Pradhan) has the simplex, an easy loss of -ya-."
+    },
+    {
+      "page": 277,
+      "pradhan": "rāgavaśenānyeṣāmālambanānuśāyitajñāpanārtham",
+      "proposed": "rāgavaśenānyeṣāmālambanānuśāyitatvajñāpanārtham",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.1b line 8 (start; rāgavaśenā- at end of line 7): '-nyeṣāṃ mālambanānuśāyitatvajñāpanārthaṃ' — the akṣaras yi-ta-tva-jñā are clear. No api after anyeṣām.",
+        "tib": "gzhan dag dmigs pa las rgyas par gyur pa nyid shes par bya ba'i phyir: nyid renders the abstract suffix -tva.",
+        "xuanzang": "意顯慢等亦由貪力於境隨增: paraphrase, no help on the suffix.",
+        "paramartha": "顯餘惑與欲同，由境界隨眠故: paraphrase, no help.",
+        "yasomitra": "y23524 pratīka only 'rāgavaśenānyeṣām apīti'; does not reach the compound.",
+        "pradhan_fn": "fn 5: Y. adds api after anyeṣām (not followed here: MS and Tib lack it).",
+        "other": "The abstract 'anuśayitatva / anuśāyitva' is the regular term for 'the fact of being adhered to (by anuśayas)', cf. Vyākhyā y1116-1119 tadanuśayitatvam, y4880 tadanuśāyitvāt. Bare 'anuśāyita' as object of jñāpana is not a good form."
+      },
+      "ms_ref": [{"side": "5.1b", "line": 7}, {"side": "5.1b", "line": 8}],
+      "witnesses": {"MS": "ālambanānuśāyitatvajñāpanārthaṃ", "Tib": "rgyas par gyur pa nyid shes par bya ba'i phyir", "Yaś": "rāgavaśenānyeṣām apīti"},
+      "rationale": "What tathā is meant to make known is the *fact* that the other anuśayas grow in the object through the force of rāga, an abstract noun; the MS reads -tva- and the Tibetan has nyid. Pradhan's anuśāyitajñāpana- drops the suffix (haplography of ta/tva)."
+    },
+    {
+      "page": 278,
+      "pradhan": "sthāmaśaḥ samyaktvasamavahataṃ",
+      "proposed": "sthāmaśaḥ samyaksusamavahataṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.2a line 2: 'sthāmaśaḥ samyaksusamavahataṃ' — after samya- a k+s conjunct with a u-hook below, then samavahataṃ; no -tva-. (OCR 'samyaksaṃsamavahataṃ'.)",
+        "tib": "de'i mthus yang dag par shin tu kun nas 'joms shing: yang dag par = samyak, shin tu = su-, kun nas 'joms = samavahata.",
+        "xuanzang": "能正遣除: 正 = samyak; no help on su-.",
+        "paramartha": "由根由力正所斷除: 由力 = sthāmaśaḥ, 正 = samyak.",
+        "yasomitra": "y23539 'sthāmaśaḥ susamavahataṃ', glossed y23540 'balaśaḥ suṣṭhu samyag avahatam'.",
+        "pradhan_fn": "fn 4: Y. susamavahataṃ, D. samyaksusaṃvahataṃ.",
+        "other": "samyaktva ('rightness', = niyāma/nirvāṇa) makes no sense compounded with samavahata here; the sūtra formula is an adverb + participle."
+      },
+      "ms_ref": [{"side": "5.2a", "line": 2}],
+      "witnesses": {"MS": "samyaksusamavahataṃ", "Tib": "yang dag par shin tu kun nas 'joms", "T1558": "正遣除", "T1559": "正所斷除", "Yaś": "susamavahataṃ (suṣṭhu samyag avahatam)"},
+      "rationale": "Pradhan's samyaktva- is a misreading of samyak-su-: the MS shows samyaksu-, the Tibetan renders both yang dag par (samyak) and shin tu (su-), and Yaśomitra has su-samavahatam. 'samyaktva' gives no construable sense."
+    },
+    {
+      "page": 278,
+      "pradhan": "sānuśayaṃ sānubandhamityarthaḥ",
+      "proposed": "sānuśayaṃ sānubandhamityarthāt",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.2a line 6: '...sānubandham ityarthaḥ | aupacāriko' — the MS has arthaḥ (= Pradhan).",
+        "tib": "phra rgyas dang bcas pa ni rjes su 'brel ba dang bcas pa zhes bya ba'i don yin pa'i phyir ro: '... because it means ...' (phyir = ablative).",
+        "xuanzang": "無違經失，并隨眠者并隨縛故: 故 = causal clause, i.e. a reason.",
+        "paramartha": "no help",
+        "yasomitra": "y23552 pratīka 'sānuśyaṃ sānubandham ity arthād iti'.",
+        "pradhan_fn": "fn 6: Y. ityarthāt.",
+        "other": "The sentence gives the reason for 'nāsti virodhaḥ'."
+      },
+      "ms_ref": [{"side": "5.2a", "line": 6}],
+      "witnesses": {"MS": "ityarthaḥ", "Tib": "zhes bya ba'i don yin pa'i phyir ro", "T1558": "并隨縛故", "Yaś": "sānubandham ity arthād iti"},
+      "rationale": "Yaśomitra's pratīka, the Tibetan phyir and Xuanzang's 故 all read an ablative giving the ground of 'nāsti virodhaḥ'. The MS arthaḥ is construable, so the change is not compelling, but three independent witnesses agree on arthāt."
+    },
+    {
+      "page": 278,
+      "pradhan": "tasmātsaṃyuktā evānuśayāḥ",
+      "proposed": "tasmātsaṃprayuktā evānuśayāḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.2a line 8: 'tasmāt saṃprayuktā evānuśayāḥ' — saṃ (anusvāra) + pra + yuktā clearly written.",
+        "tib": "de lta bas na phra rgyas rnams ni mtshungs par ldan pa kho na yin no: mtshungs par ldan pa = saṃprayukta.",
+        "xuanzang": "由此隨眠是相應法: 相應 = saṃprayukta.",
+        "paramartha": "一切隨眠皆與受相應: 相應.",
+        "yasomitra": "y23571 'tasmāt saṃprayuktā evānuśayāḥ'.",
+        "pradhan_fn": "none",
+        "other": "The whole debate is saṃprayukta vs viprayukta (cf. 'kāmarāgānuśayas tribhir indriyaiḥ saṃprayukta', 'na viprayuktāḥ'); saṃyukta is a different technical term (connected by saṃyoga)."
+      },
+      "ms_ref": [{"side": "5.2a", "line": 8}],
+      "witnesses": {"MS": "saṃprayuktā", "Tib": "mtshungs par ldan pa kho na", "T1558": "相應法", "T1559": "相應", "Yaś": "tasmāt saṃprayuktā evānuśayāḥ"},
+      "rationale": "The conclusion of the Vaibhāṣika argument is that the anuśayas are associated (saṃprayukta) with the mind, not dissociated; saṃyukta is the wrong technical term. MS, Yaśomitra's pratīka and all translations read saṃprayuktā; Pradhan dropped -pra-."
+    },
+    {
+      "page": 278,
+      "pradhan": "copalambhāda- viprayuktāḥ atha / ihānuśayāḥ”",
+      "proposed": "copalambhād aviprayuktā ihānuśayāḥ”",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 5.2a line 10 (ends '...kuśalasya copalambhād') and 5.2b line 1 (begins 'viprayuktāḥ atha ihānuśayāḥ iti'): the MS does have atha, which Pradhan printed.",
+        "tib": "not in the aligned Tibetan (segment s9776 has no Tibetan); no help.",
+        "xuanzang": "既諸善法容有起時，故知隨眠是相應法: no word for atha.",
+        "paramartha": "由善法有時可得故，知隨眠與心相應: no atha.",
+        "yasomitra": "y23574 and y23601 quote the verse 'kuśalasya copalaṃbhād aviprayuktā ihānuśayā' without atha.",
+        "pradhan_fn": "fn 10: Y. omits atha.",
+        "other": "The verse (cittakleśakaratvād ... ihānuśayāḥ) is an āryā: first half 30 morae, second half 'kuśalasya copalambhād aviprayuktā ihānuśayāḥ' exactly 27 morae. 'atha' breaks the metre and the sense of the verse; Pradhan's daṇḍa inside the verse is also wrong."
+      },
+      "ms_ref": [{"side": "5.2a", "line": 10}, {"side": "5.2b", "line": 1}],
+      "witnesses": {"MS": "copalambhād aviprayuktāḥ atha ihānuśayāḥ", "T1558": "故知隨眠是相應法", "T1559": "知隨眠與心相應", "Yaś": "kuśalasya copalaṃbhād aviprayuktā ihānuśayā"},
+      "rationale": "The quoted āryā closes with 'aviprayuktā ihānuśayāḥ'; the metre (27 morae) and Yaśomitra's two quotations exclude atha, which is a scribal intrusion of the MS (perhaps from the preceding 'atha viprayuktair'). Pradhan printed it and also put a daṇḍa inside the pāda."
+    },
+    {
+      "page": 279,
+      "pradhan": "yathā dṛṣṭisvabhāvāḥ rāgaḥ pratigho māno'vidyā vicikitsā",
+      "proposed": "pañcādṛṣṭisvabhāvāḥ rāgaḥ pratigho māno'vidyā vicikitsā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.3a line 10: '...śīlavrataparāmarśaś ca | pañca(-?)dṛṣṭisvabhāvāḥ rāga pratigho māno 'vidyā vicikitsā' — pañca is clearly written (a vertical stroke after ñca may be the ā of pañcādṛṣṭi-); there is no yathā.",
+        "tib": "lta ba'i rang bzhin ma yin pa lnga ni 'dod chags dang / khong khro ba dang / nga rgyal dang / ma rig pa dang / the tshom mo: 'the five that are NOT of the nature of view'.",
+        "xuanzang": "五非見性：一貪、二瞋、三慢、四無明、五疑。",
+        "paramartha": "五以非見為性，謂欲、瞋、慢、無明、疑。",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The preceding sentence lists 'pañca dṛṣṭisvabhāvāḥ'; rāga etc. are by definition not views, so the second group must be 'pañcādṛṣṭisvabhāvāḥ' (pañca + adṛṣṭi-)."
+      },
+      "ms_ref": [{"side": "5.3a", "line": 10}],
+      "witnesses": {"MS": "pañca[a]dṛṣṭisvabhāvāḥ", "Tib": "lta ba'i rang bzhin ma yin pa lnga", "T1558": "五非見性", "T1559": "五以非見為性", "Yaś": "not commented"},
+      "rationale": "Pradhan's 'yathā dṛṣṭisvabhāvāḥ' calls rāga, pratigha, māna, avidyā and vicikitsā 'of the nature of view', the opposite of the doctrine and of the preceding sentence. All three translations have 'five not of the nature of view', and the MS has pañca, not yathā; read pañcādṛṣṭisvabhāvāḥ."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 278, "base": "bhavatya̭pūrva kuśalaṃ notpadyate 'utpannācca", "probably": "bhavatyapūrvaṃ kuśalaṃ notpadyate utpannācca (MS 5.2a l.9 bhavatyapūrvaṃ)"},
+    {"page": 278, "base": "[8kathamidaṃ gamyate", "probably": "kathamidaṃ gamyate (bracket and footnote digit 8 are apparatus marks)"},
+    {"page": 279, "base": "kleśaevānuśaya uktaḥ", "probably": "kleśa evānuśaya uktaḥ"},
+    {"page": 279, "base": "ya e- ṣa sūtre", "probably": "ya eṣa sūtre"},
+    {"page": 279, "base": "satkāyadṛṣṭirantagrāhadṛṣṭirmithyādṛṣṭidṛṣṭiparāmarśaḥ", "probably": "...mithyādṛṣṭirdṛṣṭiparāmarśaḥ (MS 5.3a l.10 has -dṛṣṭir dṛṣṭi-)"}
+  ],
+  "notes": "Sides 5.1b-5.3a are clear and legible. Considered and not proposed: (1) p.277 Y. 'anyeṣām api' (fn 5): MS and Tib lack api, Xuanzang's 亦 is a paraphrase, so not adopted. (2) p.279 'nāsau tadaivānuśayaḥ' (MS/D tadeva; Tib de kho na = tad eva): Pradhan's tadaiva is backed by Yaś y23637, both Chinese (爾時/是時) and the follow-up 'kadā tarhi', so kept. (3) p.279 'tasmāt bhavarāgaḥ/ uktastayoḥ kila ...': one could punctuate 'tasmād bhavarāga uktaḥ / tayoḥ kila ...' (Paramārtha 說名有欲 closes the first sentence), but the MS (5.3a l.2) writes bhavarāgaḥ with visarga and a daṇḍa before uktas, and Pradhan's division is construable, so not proposed. (4) p.279 'ete punarete daśānuśayāḥ' is also the MS reading (5.3a l.11); possibly a dittography but left alone. (5) p.278 'uttari-' (MS) vs Y. 'uttara-' and 'dhātvanatikrama-' vs Y. '-kramaṇa-' are not improvements. Tibetan alignment around s9776 is missing."
+}

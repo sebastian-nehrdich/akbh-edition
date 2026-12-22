@@ -1,0 +1,48 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  15,
+  28
+ ],
+ "pages_read": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "notes_seen": 10,
+ "remarks": "Audit: pp.15-20 preface end, contents, 凡例; p.21 title; pp.22-24 top and 25 bottom-28 = Yaśomitra commentary with its notes (p.23 nn.1-3, p.24 nn.4-9, p.28 n.1), all on Yaśomitra (Wogihara vs LVP + Tib) or references, none on the AKBh; p.23 n.1 (phrase only in Tib, not in Chinese) has its marker on a page missing from the PDF and gives no Sanskrit. Notes 2-5 marked on p.28 are printed on p.29 (outside range). AKBh text of k.III.2 and bhāṣya (pp.24-25) checked against Pradhan p.111: one Sanskrit form in parentheses differs (Mahā-brahmāṇaḥ vs Pradhan's mahābrahmaṇaḥ). Other names agree; our transcription's 'sudarśa nā' is a spacing artefact of our e-text, not a book reading.",
+ "items": [
+  {
+   "jp_page": 25,
+   "printed_page": "九",
+   "note": "text",
+   "quote": "その中、初靜慮は梵衆(Brahma-kāyikāḥ)と梵輔(Brahma-purohitāḥ)と大梵(Mahā-brahmāṇaḥ)となり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 111,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "brahmapurohitāḥ mahābrahmāṇaḥ",
+   "new": "brahmapurohitāḥ mahābrahmāṇaḥ",
+   "already": true,
+   "evidence": [
+    "Yaśomitra",
+    "other: adopted in the translation (restored Sanskrit name)"
+   ],
+   "stance": "emends",
+   "comment": "Book (1955, translating AKBh from Tib, with Sanskrit names from Yaśomitra, whose gloss on p.26 also has Mahā-brahmāṇaḥ) gives nom. pl. Mahābrahmāṇaḥ in the list of the first-dhyāna heavens; Pradhan prints महाब्रह्मणः (gen. sg. form), wrong in a list of nominative plurals. Not a note, an adopted form in parentheses. The later 'sthānam ... mahābrahmaṇaḥ' (gen.) on the same page is correct and not affected. Our transcription already reads mahābrahmāṇaḥ; the Devanagari OCR of Pradhan's print (line 22) shows महाब्रह्मणः, so the item is kept with already=true.",
+   "audit": "added"
+  }
+ ]
+}

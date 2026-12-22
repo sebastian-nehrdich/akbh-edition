@@ -1,0 +1,129 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  71,
+  84
+ ],
+ "pages_read": [
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84
+ ],
+ "notes_seen": 6,
+ "items": [
+  {
+   "jp_page": 71,
+   "printed_page": "132",
+   "note": "Skt 1",
+   "quote": "sanidarśana¹ eko 'tra rūpaṃ sapratighā daśa/ rūpiṇo 'vyākṛtā aṣṭau ta evārūpaśabdakāḥ// 1 B sanidarśanam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 19,
+   "pradhan_line": 1,
+   "cited_ref": "界品第29頌 (通29); 備考 [D] pp. 18-20",
+   "old": "sanidarśanaṃ eko'tra rūpaṃ",
+   "new": "sanidarśana eko 'tra rūpaṃ",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (A, C, D, E against B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.29a. The book reads sanidarśana (masc., agreeing with ekaḥ) and lists only B (Gokhale) sanidarśanam as variant, i.e. it takes D (Pradhan) as sanidarśana. Pradhan's print (p.19 l.1, सनिदर्शन, with footnote 1 'G. सनिदर्शनम्') indeed reads sanidarśana; our e-text has sanidarśanaṃ, so this corrects our transcription rather than Pradhan's print.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 79,
+   "printed_page": "146",
+   "note": "text",
+   "quote": "chinatti cchidyate¹ caiva bāhyaṃ dhātucatuṣṭayam/ dahyate tulayaty evaṃ vivādo dagdhṛtulyayoḥ²// 1 A, C °tti chidyate 2 H dagdhatulyayoḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 24,
+   "pradhan_line": 19,
+   "cited_ref": "界品第36頌 (通36); 備考 [D] pp. 24-25",
+   "old": "kastulyate / chinatti chidyate",
+   "new": "kastulyate / chinatti cchidyate",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (Gokhale/B, Shastri/E), orthography"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.36a. The book's critical kārikā text prints cchidyate; its apparatus lists only A (La Vallée Poussin) and C (Shastri kārikā) for chidyate and does not cite D (Pradhan), although Pradhan's kārikā line reads chidyate. Purely orthographic (doubling of ch after a short vowel); the book's apparatus is incomplete here. Audit: verified on image; Pradhan p.24 l.19 prints छिनत्ति छिद्यते (also l.23 in the repetition).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 79,
+   "printed_page": "146",
+   "note": "text",
+   "quote": "chinatti cchidyate¹ caiva bāhyaṃ dhātucatuṣṭayam/",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 24,
+   "pradhan_line": 19,
+   "cited_ref": "界品第36頌 (通36); 備考 [D] pp. 24-25",
+   "old": "bāhyaṃ dhātu catuṣṭayam / rūpa",
+   "new": "bāhyaṃ dhātucatuṣṭayam / rūpa",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.36b. The book prints the compound bāhyaṃ dhātucatuṣṭayam (no apparatus entry). Pradhan's kārikā line (p.24 l.19) prints बाह्य धातु चतुष्टयम् (bāhya without anusvāra and dhātu separated; his footnote 11 gives MS. बाह्यं धातुरु...), while his repetition at l.23 has बाह्यं धातुचतुष्टयम्. Our e-text already restores bāhyaṃ but keeps the split dhātu catuṣṭayam. Silent typographic correction.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 80,
+   "printed_page": "148",
+   "note": "Skt 2",
+   "quote": "vipākajaupacayikāḥ pañcādhyātmaṃ vipākajaḥ¹/ na śabdo 'pratighā aṣṭau naiṣyandikavipākajāḥ²// 1 B, C vipākajāḥ 2 D, E naiḥṣyandika°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 25,
+   "pradhan_line": 24,
+   "cited_ref": "界品第37頌 (通37); apparatus D (Pradhan) pp. 25-26",
+   "old": "aṣṭau naiḥṣyandi-kaॱvipākajāḥ",
+   "new": "aṣṭau naiṣyandikavipākajāḥ",
+   "already": false,
+   "evidence": [
+    "Wogihara",
+    "other: kārikā editions (A, B, C)",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.37d. Book reads naiṣyandika° against D (Pradhan) and E (Shastri) naiḥṣyandika°. Pradhan's own footnote 10 on p.25 gives G. naiṣyandika. Our transcription also has a stray hyphen and 'ॱ' inside the compound. Same spelling issue recurs in Pradhan's bhāṣya (naiḥṣyandikā na santi etc.), but the book only treats the kārikā. Audit: verified on image (apparatus 2 D, E naiḥṣyandika°).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 81,
+   "printed_page": "150",
+   "note": "Skt 2",
+   "quote": "tridhānye dravyavān ekaḥ kṣaṇikāḥ¹ paścimās trayaḥ/ cakṣurvijñānadhātvoḥ syāt pṛthag lābhaḥ² sahāpi ca// 1 A kṣaṇikāś paś° 2 A, H pṛthaglābhaḥ; D pṛthak lābhaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 26,
+   "pradhan_line": 14,
+   "cited_ref": "界品第38頌 (通38); apparatus D pṛthak lābhaḥ; 備考 [D] p.26",
+   "old": "syāt pṛthak lābhaḥ sahāpi",
+   "new": "syāt pṛthag lābhaḥ sahāpi",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (B, C, E), sandhi"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.38d. Sandhi correction: book reads pṛthag lābhaḥ against D (Pradhan) pṛthak lābhaḥ. Audit: verified on image.",
+   "audit": "kept"
+  }
+ ]
+}

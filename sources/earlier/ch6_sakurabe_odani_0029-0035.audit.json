@@ -1,0 +1,41 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  29,
+  35
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "notes_seen": 23,
+ "items": [
+  {
+   "jp_page": 33,
+   "printed_page": "11",
+   "note": "1",
+   "quote": "註(1) kati ca 西蔵訳、両漢訳にはない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 327,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "kānīmāni satyāni kati ca /",
+   "new": "kānīmāni satyāni /",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note only observes that kati ca is absent in the Tibetan and both Chinese translations; Sanskrit not emended in the book. Note marker (1) is on PDF p. 27/28 (AKBh 327 translation); note text printed on p. 33 (printed 11). Notes (2)-(4) on p. 33 are non-textual (Vibhāṣā, sūtra source, MAVṬ parallel). Notes (5)-(16) belong to the Yaśomitra (AKVy 514,1ff.) section and correct the Vyākhyā, not AKBh (incl. (13) eṣa -> eṣa eva 'as in AKBh', (16) Shastri vyācakṣate). Notes (1)-(4) of the AKBh section beginning on p. 34 (AKBh 328,11) are printed after p. 35, outside this range. Audit (second reader, all pages 29-35 re-read from images): confirmed no other AKBh textual items. Note (4) (p.33) only cites a MAVṬ parallel (dṛṣṭā bhūmiḥ niḥśaṅkam aśvavāhanam iva), no reading proposed for AKBh. Notes (5)-(16) incl. (15) on p.34 are in the AKVy 514,1 section. AKBh 328,11 section on pp.34-35 carries markers (1)-(4) whose note texts lie beyond p.35.",
+   "audit": "kept"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"tag": "ch3_sekenhon", "pages": [519, 532], "pages_read": [519,520,521,522,523,524,525,526,527,528,529,530,531,532], "notes_seen": 33,
+ "items": [
+  {"jp_page": 519, "printed_page": "五一七", "note": "5",
+   "quote": "「縁の房」を玄奘は「多縷」と譯し、眞諦は「縷和合」と譯してゐる。…西藏譯においては、次に「を見る」が挿入されてゐるが、これは稱友の引用する梵文にも、その西藏譯にもない。稱友によれば、その次の「合しても（saṃghāte, saṃhate）」が「認めても（gṛhyamāṇe）」の意味であるから、「を見る」があると重複することになり、従つてこれはない方がよいと思はれる。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 189, "pradhan_line": 19, "cited_ref": "",
+   "old": "daśāmātrasaṃyoge", "new": "daśāmātrasaṃghāte", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "The note's main point is to reject the Tibetan bhāṣya's extra 'seeing' (not a change to the Sanskrit). It gives the bhāṣya word as saṃghāte (saṃhate), Yaśomitra's lemma, against Pradhan's saṃyoge (Pradhan fn 4: Y. ...saṃghāte). Implicit only; may just reflect Yaśomitra's quotation."}
+ ]}

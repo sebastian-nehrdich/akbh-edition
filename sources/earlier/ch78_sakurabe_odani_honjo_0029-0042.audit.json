@@ -1,0 +1,355 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  29,
+  42
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "notes_seen": 129,
+ "items": [
+  {
+   "jp_page": 33,
+   "printed_page": "43",
+   "note": "1",
+   "quote": "（１） sarāgasaṃprayuktaṃ は rāgasaṃprayuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 396,
+   "pradhan_line": 12,
+   "cited_ref": "本論 AKBh 396,11ff (section b), note 1",
+   "old": "tatra /sarāgasaṃprayuktaṃ cittaṃ dvābhyāṃ",
+   "new": "tatra /rāgasaṃprayuktaṃ cittaṃ dvābhyāṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 貪と相応する心は二つ〔の有貪性〕によって有貪であり. Ms reading not stated. Note marker belongs to the AKBh translation (section b, AKBh 396,11ff), printed with the notes on PDF p.33.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "43",
+   "note": "2",
+   "quote": "-saṃprayuktatayā は -saṃyuktatayā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 396,
+   "pradhan_line": 15,
+   "cited_ref": "本論 AKBh 396 (section b), note 2",
+   "old": "tasmādrāgasaṃprayuktatayā'pi",
+   "new": "tasmādrāgasaṃyuktatayā'pi",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 貪と繋がっていることからしてもまた「有貪心」. Pradhan fn 1 on 396.12 already records Y. saṃyukta for a neighbouring word.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "43",
+   "note": "3",
+   "quote": "「毘婆沙師らは」は梵文、真諦訳になく、玄奘訳、チベット訳にある。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 396,
+   "pradhan_line": 17,
+   "cited_ref": "本論 AKBh 396 (section b), note 3",
+   "old": "veditavyam// saṃkṣiptaṃ kuśalam",
+   "new": "veditavyam// vaibhāṣikāḥ saṃkṣiptaṃ kuśalam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "The translation supplies in brackets 〔次に「聚心」等について、毘婆沙師らは説く〕 before saṃkṣiptaṃ kuśalam ālambanābhisaṃkṣepāt; the note only says the attribution is absent in the Sanskrit and Paramārtha but present in Xuanzang and Tib. No Sanskrit wording proposed; the inserted word and its position are our reconstruction.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "43",
+   "note": "7",
+   "quote": "-vicaya- は平川索引により -pravicaya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 397,
+   "pradhan_line": 24,
+   "cited_ref": "本論 AKBh 397 (sūtra quotation 択法・精進・喜), note 7",
+   "old": "dharmavicayavīryaprītisaṃbodhyaṅgānāṃ",
+   "new": "dharmapravicayavīryaprītisaṃbodhyaṅgānāṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Our Devanagari line OCR shows धर्मप्रविचय but our IAST transcription reads dharmavicaya; check Pradhan's print.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 33,
+   "printed_page": "43",
+   "note": "10",
+   "quote": "rāgasaṃprayuktaṃ は rāgasaṃyuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 4,
+   "cited_ref": "本論 AKBh 398 「貪と繋がれたすべての心は有貪である」, note 10",
+   "old": "sarvameva rāgasaṃprayuktaṃ cittaṃ",
+   "new": "sarvameva rāgasaṃyuktaṃ cittaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Quotation of the earlier statement on saṃyoga-sarāgatā (396.12-13).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 34,
+   "printed_page": "44",
+   "note": "12",
+   "quote": "(12) rāgasaṃprayuktaṃ は rāgasaṃyuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 4,
+   "cited_ref": "本論 AKBh 398 「貪と繋がれた心」とは何か, note 12",
+   "old": "katamaccittaṃ rāgasaṃprayuktam",
+   "new": "katamaccittaṃ rāgasaṃyuktam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Verified on image (OCR garbles the note). Note marker at 「貪と繋がれた心」とは何か (PDF p.28).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 34,
+   "printed_page": "44",
+   "note": "14",
+   "quote": "taccittālambanaṃ rāgālambanaṃ は AKVy により taccittālambanarāgālambanaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 398,
+   "pradhan_line": 8,
+   "cited_ref": "本論 AKBh 398, note 14",
+   "old": "nāpi taccittālambanaṃ rāgālambanam",
+   "new": "nāpi taccittālambanarāgālambanam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Agrees with Pradhan fn 7 (Y. °lambanarāgālambanam).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 34,
+   "printed_page": "44",
+   "note": "15",
+   "quote": "(15) rāgasaṃprayogāt は rāgasaṃyogāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 9,
+   "cited_ref": "本論 AKBh 398 貪との繋がり（saṃyoga）, note 15",
+   "old": "tasmānna rāgasaṃprayogātsarāgaṃ",
+   "new": "tasmānna rāgasaṃyogātsarāgaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Verified on image (OCR misreads the new form as saṃprayogāt). Pradhan fn 9 gives Y. saṃyogāt.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 34,
+   "printed_page": "44",
+   "note": "16",
+   "quote": "sarāgaṃ asaṃprayuktaṃ は sarāgaṃ rāgāsaṃprayuktaṃ か、あるいは sarāgaṃ arāgasaṃprayuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 9,
+   "cited_ref": "本論 AKBh 398, note 16",
+   "old": "sarāgamasaṃprayuktaṃ vigatarāgam",
+   "new": "sarāgaṃ rāgāsaṃprayuktaṃ vigatarāgam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Alternative proposed: sarāgam arāgasaṃprayuktaṃ. Pradhan's Devanagari appears to print सरागसंप्रयुक्तं (fn 10 Ms. sarāgasaṃprayuktaṃ); our transcription reads sarāgamasaṃprayuktaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 37,
+   "printed_page": "50",
+   "note": "1 (section c)",
+   "quote": "(１) pari-citta-jñānaṃ は para-citta-jñānaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 15,
+   "cited_ref": "本論 AKBh 398,15 (section c), note 1",
+   "old": "kiṃ paracittajñānaṃ paracittasyākāram",
+   "new": "kiṃ paracittajñānaṃ paracittasyākāram",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Verified on image: Pradhan's print is said to read pari-; our transcription already reads para-. Marker at 他心智は(1) = 398.15 kiṃ paracittajñānaṃ.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 37,
+   "printed_page": "50",
+   "note": "3 (section c)",
+   "quote": "śūnyatā-nimitta-samādhi viprayuktaṃ は śūnyatā-nimitta-samādhi-viprayuktaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 398,
+   "pradhan_line": 19,
+   "cited_ref": "本論 AKBh 398 空・無相三昧とは相応せず, note 3",
+   "old": "śūnyatā'nimittasamādhiviprayuktaṃ",
+   "new": "śūnyatā'nimittasamādhiviprayuktaṃ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan separates samādhi from viprayuktaṃ (line break); our transcription already joins the compound.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 37,
+   "printed_page": "50",
+   "note": "2 (section c)",
+   "quote": "(２) 玄奘訳に対応箇所がない。真諦訳は「於修位中得」。チベット訳は bsgom pa'i lam la dmigs pa である。「修道に依る」であろうか。dmigs pa が√lamb に由来するなら Wogihara 本N写本の upalambate に近いようである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 398,
+   "pradhan_line": 19,
+   "cited_ref": "本論 AKBh 398,15ff (section c) 修道において得られ, note 2",
+   "old": "bhāvanāmārga upalabhyate",
+   "new": "bhāvanāmārga upalambate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Xuanzang",
+    "other: Wogihara ms. N (of the Vyākhyā lemma)"
+   ],
+   "stance": "doubts",
+   "comment": "The translation keeps upalabhyate (修道において得られ); the note only remarks that Tib dmigs pa may reflect upalambate as in Wogihara's MS N. No emendation adopted; new is the variant the note mentions.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 37,
+   "printed_page": "51",
+   "note": "1 (section 6)",
+   "quote": "（１） 玄奘訳「餘行相」、真諦訳「別行相」。Vinitabhadra (Otani No.5592), Ngu, 274b1f: ci zag pa med pa'i rang gi mtshan nyid kyi rnam pa gzhan yang yod dam 'on te med ce na.",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 399,
+   "pradhan_line": 6,
+   "cited_ref": "本論 AKBh 399,4 無漏なる自相の行相は〔十六以外に〕(1)あるか, note 1",
+   "old": "kimanāsravaḥ svalakṣaṇākāro'styatha na",
+   "new": "kimanāsravaḥ svalakṣaṇākāro'nyo'styatha na",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation supplies 〔十六以外に〕 in brackets; the note cites 餘行相/別行相 and the Tibetan (via Vinītabhadra) rnam pa gzhan yang, i.e. 'another' ākāra. No Sanskrit wording proposed; the inserted anyo is our reconstruction.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 39,
+   "printed_page": "54",
+   "note": "3 (section 6)",
+   "quote": "vijānīyāt. はチベット訳、両漢訳により vijānīyāt. vijānīyāt. に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 399,
+   "pradhan_line": 11,
+   "cited_ref": "本論 AKBh 399,4ff (section 6), note 3",
+   "old": "kāmapratisaṃyuktāndharmānvijānīyāt anityato",
+   "new": "kāmapratisaṃyuktāndharmānvijānīyāt / vijānīyāt / anityato",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Question-answer form of the quoted Abhidharma passage: '…vijānīyāt? vijānīyāt.' as in the parallel at 399.16 (āha vijānīyāt).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 39,
+   "printed_page": "54",
+   "note": "4 (section 6)",
+   "quote": "evaṃ pāṭho は evaṃpāṭho に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 399,
+   "pradhan_line": 19,
+   "cited_ref": "本論 AKBh 399, note 4",
+   "old": "atrāpyevaṃ pāṭho'bhaviṣyat",
+   "new": "atrāpyevaṃpāṭho'bhaviṣyat",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 38,
+   "printed_page": "52",
+   "note": "text",
+   "quote": "…愚かに迷うであろう、理の具わらぬ〔認識〕として〔そう〕知ることがあるだろう』と、と誦せられているその箇所でもまた…",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 399,
+   "pradhan_line": 19,
+   "cited_ref": "本論 AKBh 399 (section 6), translation",
+   "old": "muhyedyogavihitato vijānīyādi",
+   "new": "muhyedayogavihitato vijānīyādi",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: sense (contrast with yogavihitato for the pure mind)"
+   ],
+   "stance": "emends",
+   "comment": "Adopted in the translation without an AKBh note: 理の具わらぬ = ayogavihitato for the darśanaheya mind (cf. their AKVy note 10 ayoga-vihitatā → ayoga-vihitato; Pradhan fn 6 Y. ayogavihitatā). Our transcription reads muhyedyogavihitato; check whether Pradhan's print already has muhyed ayoga- (then already=true).",
+   "audit": "added"
+  }
+ ]
+}

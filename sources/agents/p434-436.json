@@ -1,0 +1,205 @@
+{
+  "chunk": "p434-436",
+  "proposals": [
+    {
+      "page": 434,
+      "pradhan": "yena mārgeṇādhastādvimucyate",
+      "proposed": "yena mārgeṇādhastād vivicyate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.2b line 8 checked: 'yena mārgeṇādhastād vi-pa-cyate' (second akṣara pa/ya, without i-mātrā); certainly not 'mu'. Pradhan fn 3 also reports Ms. vipacyate, so vimucyate is Pradhan's conjecture.",
+        "tib": "D4090: lam gang gis ni 'og ma las rnam par 'byed pa ste = 'by which path one is separated (vi-vic) from the lower'. rnam par 'byed renders vi-vic, not vi-muc (which would be rnam par grol).",
+        "xuanzang": "謂由此道解脫下地惑 (解脫, more like vimucyate, but a free paraphrase adding 惑).",
+        "paramartha": "由此道彼解脫他地故 (解脫).",
+        "yasomitra": "y34740-41: 'vivicyate aneneti vivekaḥ. yena mārgeṇeti. ānantaryamārgeṇa...': he defines viveka by vivicyate directly before the pratīka 'yena mārgeṇa'.",
+        "pradhan_fn": "3. Ms. vipacyate",
+        "other": "The question is 'ko 'yaṃ viveko nāma?'; the natural answer defines viveka by its own root (vivicyate). MS vipacyate is one akṣara away from vivicyate (vi + i-less akṣara + cyate), further from vimucyate."
+      },
+      "ms_ref": [{"side": "8.2b", "line": 8}],
+      "witnesses": {"MS": "vipacyate", "Tib": "rnam par 'byed pa", "T1558": "解脫下地惑", "T1559": "解脫他地", "Yaś": "vivicyate aneneti vivekaḥ. yena mārgeṇeti"},
+      "rationale": "Pradhan's vimucyate is not in the MS (vipacyate) and is his own correction. The question asks what viveka is; the Tibetan (rnam par 'byed) and Yaśomitra's gloss (vivicyate aneneti vivekaḥ) point to vivicyate, which is also closer to the MS ductus. The Chinese 解脫 favours vimucyate, so the case stays open."
+    },
+    {
+      "page": 434,
+      "pradhan": "anāsravasaṃvaravaccet/",
+      "proposed": "anāsravasaṃvaravac cet/ na/",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.3a line 3 checked: '...anāsravasaṃvaravac cet na sāsravabhūtasadbhāvāt samāpattāv api'; the 'na' is written between cet and sāsrava.",
+        "tib": "gal te zag pa med pa'i sdom pa bzhin no zhe na/ ma yin te zag pa dang bcas pa'i 'byung ba yod pa'i phyir ro: 'ma yin te' = na.",
+        "xuanzang": "若謂如有無漏律儀。不爾，無漏依有漏大種故 (不爾 = na).",
+        "paramartha": "若汝言：如無流護。是義不然，由有流四大有故 (是義不然 = na).",
+        "yasomitra": "y34776-78: 'anāsravasaṃvaravac cet. na. sāsravabhūtasadbhāvād iti.' Also y34763 'tac ca na'.",
+        "pradhan_fn": "none",
+        "other": "Same pattern as the following 'iti cet / na /' rejections in this passage."
+      },
+      "ms_ref": [{"side": "8.3a", "line": 3}],
+      "witnesses": {"MS": "anāsravasaṃvaravac cet na sāsrava°", "Tib": "ma yin te", "T1558": "不爾", "T1559": "是義不然", "Yaś": "anāsravasaṃvaravac cet. na. sāsravabhūtasadbhāvād iti"},
+      "rationale": "The objection 'like the pure restraint' must be rejected before the reason 'because impure elements exist' is given. MS, Tibetan, both Chinese and Yaśomitra's pratīka all have the negation; Pradhan dropped it."
+    },
+    {
+      "page": 434,
+      "pradhan": "anyonyaniśritavacanā \"dvijñānapratyayaṃ",
+      "proposed": "anyonyaniśritavacanād \"vijñānapratyayaṃ",
+      "type": "quotation boundary",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.3a line 10: '...niśritavacanād vijñānapratyayaṃ nāmarūpam iti vacanāt' (no quotation marks in the MS, of course).",
+        "tib": "rnam par shes pa'i rkyen kyis ming dang gzugs zhes gsungs pa'i phyir: the quotation is vijñānapratyayaṃ nāmarūpam.",
+        "xuanzang": "又說名色識為緣故",
+        "paramartha": "依識名色生",
+        "yasomitra": "y34836: 'vijñānapratyayaṃ nāmarūpam iti vacanāt.'",
+        "pradhan_fn": "none",
+        "other": "The sūtra phrase is vijñānapratyayaṃ nāmarūpam (taken up again on p. 435: 'yacca vijñānapratyayaṃ nāmarūpamuktaṃ')."
+      },
+      "ms_ref": [{"side": "8.3a", "line": 10}],
+      "witnesses": {"MS": "°vacanād vijñānapratyayaṃ nāmarūpam iti vacanāt", "Tib": "rnam par shes pa'i rkyen kyis ming dang gzugs", "T1558": "名色識為緣", "Yaś": "vijñānapratyayaṃ nāmarūpam iti vacanāt"},
+      "rationale": "Pradhan opens the quotation after the -d of the sandhi vacanād, so that the quoted text begins with a non-word 'dvijñāna-'. The quotation is 'vijñānapratyayaṃ nāmarūpam'; the -d belongs to the preceding ablative."
+    },
+    {
+      "page": 435,
+      "pradhan": "vijñānasyāgatipratiṣedhaḥ",
+      "proposed": "vijñānasyāgatigatipratiṣedhaḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.3b line 3 checked: '...bhyo vijñānasyāgatigatipratiṣedhaḥ'.",
+        "tib": "rnam par shes pa 'ong ba dang 'gro ba bkag par gsungs pa ('coming and going').",
+        "xuanzang": "遮離色至行識有來去者 (來去).",
+        "paramartha": "撥識去來 (去來).",
+        "yasomitra": "y34889: 'tatpratiṣedha āgatigatipratiṣedhaḥ', then explains āgati and gati separately (y34890-91).",
+        "pradhan_fn": "none",
+        "other": "Pradhan p. 434 has 'vijñānasyāgatigatipratiṣedhāc' in the argument being taken up here; the sūtra (y34845) has 'āgatiṃ vā gatiṃ vā'."
+      },
+      "ms_ref": [{"side": "8.3b", "line": 3}],
+      "witnesses": {"MS": "vijñānasyāgatigatipratiṣedhaḥ", "Tib": "'ong ba dang 'gro ba bkag pa", "T1558": "識有來去", "T1559": "撥識去來", "Yaś": "āgatigatipratiṣedhaḥ"},
+      "rationale": "The passage takes up the opponent's argument from 'vijñānasyāgatigatipratiṣedhāt' just above, and the sūtra speaks of both coming and going. MS, Tibetan, both Chinese and Yaśomitra have āgatigati-; Pradhan's āgati- is a haplography."
+    },
+    {
+      "page": 435,
+      "pradhan": "\"arūpiṇaḥ santi sattvāḥ sarvaśo rūpasaṃjñānāṃ samatikramādi\"ti vacanāt",
+      "proposed": "\"arūpiṇaḥ santi sattvāḥ\" \"sarvaśo rūpasaṃjñānāṃ samatikramād\" iti vacanāt",
+      "type": "quotation boundary",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.3b line 10: 'arūpiṇaḥ santi sattvāḥ sarvaśo rūpasaṃjñānāṃ samatikramād iti vacanāt', no daṇḍa between the two phrases (the MS does not mark quotations, so it does not decide).",
+        "tib": "gzugs can ma yin pa'i sems can dag yod ces bya ba dang / rnam pa thams cad du gzugs kyi 'du shes rnams las yang dag par 'das nas zhes gsungs pa'i phyir: two citations joined by 'ces bya ba dang'.",
+        "xuanzang": "又契經說：無色有情，一切色想皆超越故 (could be read as one).",
+        "paramartha": "復有說有眾生無色。復有說由過一切色想及有礙想故: two separate citations.",
+        "yasomitra": "y34929-32 counts four sūtra passages: '...arūpiṇaḥ santi sattvā iti tṛtīyaṃ. sarvaśo rūpasaṃjñānāṃ samatikramād iti caturtham.'",
+        "pradhan_fn": "none",
+        "other": "The next sentence 'sati hi rūpe svaṃ rūpam avaśyaṃ saṃjānīrann iti' comments on the fourth quotation alone (Yaś y34935)."
+      },
+      "ms_ref": [{"side": "8.3b", "line": 10}],
+      "witnesses": {"MS": "arūpiṇaḥ santi sattvāḥ sarvaśo rūpasaṃjñānāṃ samatikramād iti vacanāt", "Tib": "...yod ces bya ba dang / ...'das nas zhes gsungs pa'i phyir", "T1559": "復有說...復有說...", "Yaś": "arūpiṇaḥ santi sattvā iti tṛtīyaṃ. sarvaśo rūpasaṃjñānāṃ samatikramād iti caturtham"},
+      "rationale": "Pradhan prints the last two scriptural proofs as a single quotation. Yaśomitra counts them as the third and fourth sūtra, and the Tibetan and Paramārtha cite them separately. The following 'sati hi rūpe ...' explains only the second, which needs its own quotation."
+    },
+    {
+      "page": 435,
+      "pradhan": "adhobhūmikavedanāniḥsaraṇāt",
+      "proposed": "adhobhūmikavedanādiniḥsaraṇāt",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.4a line 2 checked: 'adhobhūmikavedanādiniḥsaraṇāt' (the 'nādi' is clear; the 'da' is somewhat blurred, the OCR reads 've di taṃ nā di').",
+        "tib": "sa 'og ma pa'i tshor ba la sogs pa las nges par 'byung ba'i phyir (tshor ba la sogs pa = vedanādi).",
+        "xuanzang": "彼亦超下麁受等故 (受等).",
+        "paramartha": "由是下地受等出離故 (受等).",
+        "yasomitra": "y34959 and y34970: 'adhobhūmikavedanādiniḥsaraṇāt'; y34960 glosses 'adhobhūmyaudārikavedanādiniḥsaraṇāt'.",
+        "pradhan_fn": "none",
+        "other": "It answers 'vedanādiniḥsaraṇaṃ ca kiṃ noktāḥ'; the argument covers vedanā up to vijñāna (Yaś y34956 'ādiśabdena yāvad avijñānāḥ')."
+      },
+      "ms_ref": [{"side": "8.4a", "line": 2}],
+      "witnesses": {"MS": "adhobhūmikavedanādiniḥsaraṇāt", "Tib": "sa 'og ma pa'i tshor ba la sogs pa las", "T1558": "下麁受等", "T1559": "下地受等", "Yaś": "adhobhūmikavedanādiniḥsaraṇāt"},
+      "rationale": "The question is why the ārūpyas are not called the escape from vedanā etc., and the reason must cover the same range: escape from the lower-level vedanā and the other non-material aggregates. All witnesses have -ādi-; Pradhan has lost it."
+    },
+    {
+      "page": 435,
+      "pradhan": "tenaiva tasyāniḥsaraṇādasarvāntyantaniḥsaraṇācca",
+      "proposed": "tenaiva tasyāniḥsaraṇād asarvānatyantaniḥsaraṇāc ca",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.4a line 3 checked: '...tasyāniḥsaraṇād asarvamatyantaniḥsaraṇā[c ca/d] dhyāneṣu'. Pradhan fn 11 reports Ms. °dasaṃvamatyanta.",
+        "tib": "thams cad dang gtan du nges par 'byung ba ma yin pa'i phyir ro = because it is not an escape from everything, nor a definitive one.",
+        "xuanzang": "非遍出故、非永出故 (two negations: not total, not permanent).",
+        "paramartha": "不能出離一切有及永出離有故.",
+        "yasomitra": "y34978: 'asarvānatyantaniḥsaraṇāc ca', then 'asarvaniḥsaraṇam' (y34979) and 'na cātyantaniḥsaraṇam' (y34982, y34986).",
+        "pradhan_fn": "11. Ms. °dasaṃvamatyanta",
+        "other": "The compound is a-sarva + an-atyanta: both members must be negated."
+      },
+      "ms_ref": [{"side": "8.4a", "line": 3}],
+      "witnesses": {"MS": "asarvamatyanta-", "Tib": "thams cad dang gtan du nges par 'byung ba ma yin pa", "T1558": "非遍出故、非永出故", "T1559": "不能出離一切有及永出離有", "Yaś": "asarvānatyantaniḥsaraṇāc ca"},
+      "rationale": "'asarvāntyanta-' is not a word. The sense, given by Yaśomitra's pratīka and gloss and by the Tibetan and Chinese, is 'not escape from all and not a final escape', i.e. asarvānatyanta-. The MS asarvamatyanta- is a slip for the same compound. (If the scan shows asarvānatyanta, this is only a slip of our transcription.)"
+    },
+    {
+      "page": 435,
+      "pradhan": "kavaḍīkārāntareṇā'pi vinā rūpadhātau na vartitavyam",
+      "proposed": "kavaḍīkārāhāreṇāpi vinā rūpadhātau na vartitavyam",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 8.4a lines 9 (end: 'ka-') and 10 checked: '(ka)vaḍīkārāntareṇāpi vinā rūpadhātau na vartitavyam': the MS has antareṇa, as Pradhan.",
+        "tib": "kham gyi zas med par yang gzugs kyi khams na gnas par mi 'gyur ro = 'without morsel-food, too, one could not live in the form realm' (one 'without', no second word).",
+        "xuanzang": "色界無段食，身復依何轉？ (段食 = kavaḍīkārāhāra).",
+        "paramartha": "若爾，離段食，於色界中不應得生起 (離段食).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'antareṇa' and 'vinā' both mean 'without', so 'kavaḍīkārāntareṇāpi vinā' says 'without' twice; elsewhere the text writes kavaḍīkārāhāra (p. 435 kavaḍīkārāhāraprasaṅgaḥ). In the MS script hā and nta are close."
+      },
+      "ms_ref": [{"side": "8.4a", "line": 9}, {"side": "8.4a", "line": 10}],
+      "witnesses": {"MS": "kavaḍīkārāntareṇāpi vinā", "Tib": "kham gyi zas med par", "T1558": "無段食", "T1559": "離段食", "Yaś": "not commented"},
+      "rationale": "As printed (and in the MS) the phrase doubles 'without' (antareṇa ... vinā). All translations render plainly 'without morsel-food'. kavaḍīkārāhāreṇa would be the normal expression, and āhāre/āntare is an easy misreading. Alternatively vinā is a gloss on kavaḍīkāram antareṇa; the MS does not decide."
+    },
+    {
+      "page": 436,
+      "pradhan": "saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ āsaṃjñikasaṃmohaḥ",
+      "proposed": "saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ āsaṃjñikaṃ saṃmohaḥ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.4b line 5 checked: '-lyaḥ / āsaṃjñikaṃ saṃmohaḥ / etac chāntam etat praṇītaṃ': āsaṃjñikaṃ with anusvāra, followed by saṃmohaḥ (Pradhan fn 3 'Ms. āsaṃjñaikaṃ' reports the same anusvāra). saṃjñā rogaḥ etc. on line 4.",
+        "tib": "'du shes ni nad do / 'du shes ni 'bras so / 'du shes ni zug rngu'o / 'du shes med pa ni kun du rmongs pa'o: subject + predicate in each clause ('ideation is a disease ... absence of ideation is delusion').",
+        "xuanzang": "諸想如病如箭如癰。若想全無便同癡闇 (absence of ideation = delusion).",
+        "paramartha": "想即是病、想即是癰、想即是刺，無想即是癡闇.",
+        "yasomitra": "y35007 'saṃjñā gaṇḍaḥ gaṇḍavad gaṇḍaḥ' (separate words); y35009-10 'asaṃjñakaḥ saṃmoham iti. saṃjñāyā abhāvo hi saṃmohakāraṇaṃ'.",
+        "pradhan_fn": "3. Ms. āsaṃjñaikaṃ; Y. adopts āsaṃjñikaḥ ... 4. Y. saṃmoham",
+        "other": "The well-known formula is a series of nominal sentences: saṃjñā rogaḥ, saṃjñā gaṇḍaḥ, saṃjñā śalyam, āsaṃjñikaṃ saṃmohaḥ, etac chāntam etat praṇītam."
+      },
+      "ms_ref": [{"side": "8.4b", "line": 4}, {"side": "8.4b", "line": 5}],
+      "witnesses": {"MS": "saṃjñā rogaḥ saṃjñā gaṇaḥ saṃjñā śalyaḥ āsaṃjñikaṃ saṃmohaḥ", "Tib": "'du shes ni nad do ... 'du shes med pa ni kun du rmongs pa'o", "T1558": "諸想如病...若想全無便同癡闇", "T1559": "想即是病...無想即是癡闇", "Yaś": "saṃjñā gaṇḍaḥ; asaṃjñakaḥ saṃmoham"},
+      "rationale": "Pradhan's compounds ('the disease of ideation', 'the delusion of unconsciousness') miss that these are predications: ideation is a disease, a boil, a dart; non-ideation is delusion; only the in-between state is calm. The MS has āsaṃjñikaṃ with anusvāra as a separate subject, and every translation and Yaśomitra's gloss read subject plus predicate."
+    },
+    {
+      "page": 436,
+      "pradhan": "mṛdutvātsaṃjñāmityetadevoktam",
+      "proposed": "mṛdutvāt saṃjñānām ity etad evoktam",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.4b line 7 checked: 'mṛdutvāt saṃjñānām ity etad evoktam'.",
+        "tib": "'du shes rnams chung ba'i phyir ro (plural 'du shes rnams, genitive dependent on chung ba).",
+        "xuanzang": "以於彼處想昧劣故 (no number).",
+        "paramartha": "相微細故 (no number).",
+        "yasomitra": "y35024: 'mṛdatvāt saṃjñānāṃ' (sic for mṛdutvāt).",
+        "pradhan_fn": "none",
+        "other": "An accusative saṃjñām cannot depend on mṛdutvāt; above the bhāṣya has 'mṛdutvāt tu saṃjñāyāḥ' with a genitive."
+      },
+      "ms_ref": [{"side": "8.4b", "line": 7}],
+      "witnesses": {"MS": "mṛdutvāt saṃjñānām", "Tib": "'du shes rnams chung ba'i phyir", "Yaś": "mṛdatvāt saṃjñānāṃ"},
+      "rationale": "saṃjñām (acc.) cannot be construed with mṛdutvāt, which needs a genitive. The MS and Yaśomitra's pratīka have saṃjñānām, and the Tibetan plural 'du shes rnams confirms it."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 434, "base": "ete'pi hi dvidhā' upapattisamāpattitaḥ, catvāraśca", "probably": "ete 'pi hi dvidhā upapattisamāpattitaḥ catvāraś ca (stray pencil marks)"},
+    {"page": 435, "base": "āhosvitsava nāmarūpaṃ vijñānapratyayamiti", "probably": "āhosvit sarvaṃ nāmarūpaṃ vijñānapratyayam iti (MS 8.3b l.2 sarvaṃ; Tib thams cad)"},
+    {"page": 435, "base": "bāhyasyāpi hyaṣmaṇa āyuṣā", "probably": "bāhyasyāpi hy ūṣmaṇa āyuṣā (Yaś y34901 hy ūṣmaṇa; the MS seems also to lack the ū, so Pradhan may have printed it: if so, a misprint to correct)"},
+    {"page": 435, "base": "kavaḍokārāhārabhakṣāni\"ti", "probably": "kavaḍīkārāhārabhakṣān iti"},
+    {"page": 435, "base": "atikramya rūpānyārūpyāḥ", "probably": "atikramya rūpāṇy ārūpyāḥ"},
+    {"page": 435, "base": "rūpajāti tu kṛtsnāmatikrāntā", "probably": "rūpajātiṃ tu kṛtsnām atikrāntā (Yaś y34961 rūpajātiṃ)"},
+    {"page": 435, "base": "cādhobhūmi niḥsaraṇatvādārūpyaprasaṅgaḥ", "probably": "cādhobhūminiḥsaraṇatvād ārūpyaprasaṅgaḥ (one compound; Yaś y34947)"}
+  ],
+  "notes": "All MS sides here (8.2a-8.4b) are legible; every MS reading cited was checked on the image. Not proposed: p.435 'nāmarūpasya pratyayamuktam' where the MS (8.3b l.2, checked) has 'pratyaya uktam' (masc. predicate, as in Yaś y34870); both are grammatical. p.435 'nāmāśritatvam' (Pradhan fn 4: Y. vijñānāśritatvam): the MS and Paramārtha (外色應依止名) support nāma-, while Tib and Xuanzang have vijñāna-; left as printed. p.434 'saṃpradhāryaṃ tāvad etad': Tib 'dpyad par bya ba yin pa'i phyir' and Yaś y34849 'saṃpradhāryatvāt' suggest a causal form, but the MS (8.3a l.11, checked) has 'saṃpradhārya-s/ṃ tāvad', not -tvāt, and the Chinese read a gerundive, so left as printed. 'noktāḥ' / 'uktāḥ' (Y. noktam / uktam) agree with the MS and construe with ārūpyāḥ. The Tibetan alignment for s14417-s14427 mixes D4090 with D4091/D4095 (other commentaries); I used the D4090-2 lines."
+}

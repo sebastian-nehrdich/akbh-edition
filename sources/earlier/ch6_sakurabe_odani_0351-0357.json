@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [351, 357], "pages_read": [350, 351, 352, 353, 354, 355, 356, 357], "notes_seen": 9,
+ "items": [
+  {"jp_page": 355, "printed_page": "336", "note": "1",
+   "quote": "註(1) bāhmaṇya は brāhmaṇya に訂正。",
+   "target": "AKBh", "kind": "replace",
+   "pradhan_page": 370, "pradhan_line": 22, "cited_ref": "AKBh, 370, 20 (section heading); note marker at 54ab 婆羅門性 (brāhmaṇya)",
+   "old": "kleśānāṃ vāhanādbrāhmaṇyaṃ", "new": "kleśānāṃ vāhanādbrāhmaṇyaṃ", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note text is on PDF p.355 (end of section notes); its marker (1) is on PDF p.350 in the AKBh translation of 54ab, at 'vāhana から婆羅門性 (brāhmaṇya)'. So Pradhan's print evidently has bāhmaṇya in kleśānāṃ vāhanād brāhmaṇyaṃ (370.22); our transcription already reads brāhmaṇyaṃ. Less likely alternative: 371.2 anuttarabrahmaṇyayogāt (our e-text brahmaṇya, short a), which would then also need brāhmaṇya. Notes (4)-(9) on the same page concern the Vyākhyā section (AKVy 578,23) and are not recorded; notes (2),(3) are sūtra references."}
+ ]}

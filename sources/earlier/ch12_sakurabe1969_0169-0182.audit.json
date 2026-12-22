@@ -1,0 +1,69 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  169,
+  182
+ ],
+ "pages_read": [
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182
+ ],
+ "notes_seen": 11,
+ "items": [
+  {
+   "jp_page": 177,
+   "printed_page": "三五一",
+   "note": "1",
+   "quote": "新訳は「同分亦如是、并無色異熟」である。原文ではその「并無色」に当る字が無いが、これは当然あるべきである。V. V. Gokhale 本の本偈ではここが tathā sabhāgatā vipāko' pi traidhātukī となっていて、その方がよい。チベット訳も旧訳もそれに合する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 82,
+   "pradhan_line": 8,
+   "cited_ref": "二・四七d、四八ab",
+   "old": "sa-bhāgatā, sā tu punarvipāko'pi",
+   "new": "sabhāgatā vipāko'pi traidhātukī",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "other: Gokhale's kārikā edition"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā II.47d-48a. Pradhan: tathā / sabhāgatā, sā tu punar vipāko'pi; the book prefers Gokhale's kārikā text 'tathā sabhāgatā vipāko'pi traidhātukī' (with 'traidhātukī' = 并無色), supported by Xuanzang, Paramārtha and Tib. The book quotes only this form; whether 'sā tu' is kept is not stated (as printed the pāda has 6+8 syllables). Pradhan's bhāṣya gloss 'kāmarūpārūpyāvacarī' reflects traidhātukī. Audit: verified on image p.177/178; item kept as is.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 175,
+   "printed_page": "三四六",
+   "note": "3",
+   "quote": "チベット訳は「そのゆえは未生なる〔法〕が生ずるからである」としているから、原文 yasmān na jātaṁ janyate が yasmād ajātaṁ janyate となっていたに違いない。もちろん前者がよいが、後者でも意味が通らないわけではない。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 78,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "yasmānna jātaṃ janyate",
+   "new": "yasmādajātaṃ janyate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "REMOVED: not a position against Pradhan. Sakurabe only reconstructs the Sanskrit underlying the Tibetan (yasmād ajātaṃ janyate) and explicitly says Pradhan's yasmān na jātaṃ janyate is better (もちろん前者がよい). Note text verified on image p.175: 原文 yasmān na jātaṁ janyate (OCR 'yasmin' is wrong).",
+   "audit": "removed"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+  "chunk": "p064-066",
+  "proposals": [
+    {
+      "page": 64,
+      "pradhan": "paripṛṣṭaṃ ca vaśitvakāle",
+      "proposed": "paripuṣṭaṃ ca vaśitvakāle",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.22a line 1 (start of side): the first word reads paripuṣṭaṃ (pu + ṣṭaṃ; OCR 'paripraṣṭavyaṃ' is noise); no ca is visible before vaśitvakāle.",
+        "tib": "dbang nyid kyi dus na rgyas par gyur pa = 'grown/nourished at the time of mastery', i.e. paripuṣṭa.",
+        "xuanzang": "增長自在 'grown, mastered' = paripuṣṭa.",
+        "paramartha": "增長自在時 = paripuṣṭaṃ vaśitvakāle.",
+        "yasomitra": "y7625 paripuṣṭaṃ ca vaśitvakāle yatnabhāvināṃ kuśalānāṃ bījam iti prakṛtaṃ.",
+        "pradhan_fn": "none",
+        "other": "paripṛṣṭa 'asked about' makes no sense of a seed; the seed must be 'fully nourished' when mastery is reached."
+      },
+      "ms_ref": [{"side": "2.22a", "line": 1}],
+      "witnesses": {"MS": "paripuṣṭaṃ", "Tib": "rgyas par gyur pa", "T1558": "增長", "T1559": "增長", "Yaś": "paripuṣṭaṃ ca vaśitvakāle (y7625)"},
+      "rationale": "All witnesses (MS, Yaśomitra's pratīka, Tibetan, both Chinese) read or render paripuṣṭa 'nourished, grown'. Pradhan's paripṛṣṭaṃ is a one-letter misprint yielding the wrong lexeme."
+    },
+    {
+      "page": 64,
+      "pradhan": "yat tūktaṃ \"lobhena samanvāgato'bhavyaścatvāri",
+      "proposed": "yatra tūktaṃ \"lobhena samanvāgato'bhavyaścatvāri",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.22a line 2 (right end): yatra tūktaṃ lobhena samanvāgato 'bhavyaś (OCR 'yatra bhūktaṃ').",
+        "tib": "gang las ... zhes gsungs pa der ni = 'where it was said ..., there' (yatra ... tatra).",
+        "xuanzang": "然有處說 'but in a certain place it is said' = yatra.",
+        "paramartha": "有處說如此 = yatra uktam.",
+        "yasomitra": "y7644 yatra tūktam iti vistaraḥ; y7645 yatra tu sūtra uktaṃ.",
+        "pradhan_fn": "none",
+        "other": "The correlative in the next sentence is tatra (tatrādhivāsanaṃ ...), which presupposes yatra."
+      },
+      "ms_ref": [{"side": "2.22a", "line": 2}],
+      "witnesses": {"MS": "yatra tūktaṃ", "Tib": "gang las ... gsungs pa der", "T1558": "有處說", "T1559": "有處說", "Yaś": "yatra tūktam iti vistaraḥ (y7644)"},
+      "rationale": "The MS, Yaśomitra's pratīka and gloss (yatra tu sūtra uktam), the Tibetan gang ... der and both Chinese 有處說 all have the locative relative yatra, answered by tatra in the next clause. Pradhan's yat tūktaṃ has no support and loses the yatra/tatra correlation."
+    },
+    {
+      "page": 64,
+      "pradhan": "tāvat bhavyastāni bhāvayitum",
+      "proposed": "tāvadabhavyastāni bhāvayitum",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.22a line 4 (row 3 R, end): bhavati tāvad abhavyas tāni (OCR 'tāvata bhavyastāni', i.e. tāvad-a-bhavyas).",
+        "tib": "de srid du de dag bsgom pa'i skal ba dang mi ldan no = 'for that long he is incapable (abhavya) of cultivating them'.",
+        "xuanzang": "於四念住必不能修 'certainly cannot cultivate'.",
+        "paramartha": "無有功能修習四念處 'has no capacity to cultivate'.",
+        "yasomitra": "not commented at this sentence; y7647 glosses the sūtra's abhavyaḥ as ayogyaḥ.",
+        "pradhan_fn": "none",
+        "other": "The sentence explains the quoted sūtra lobhena samanvāgato 'bhavyaḥ ... bhāvayitum; as long as one acquiesces in greed one is abhavya, not bhavya."
+      },
+      "ms_ref": [{"side": "2.22a", "line": 4}],
+      "witnesses": {"MS": "tāvad abhavyas tāni", "Tib": "skal ba dang mi ldan no", "T1558": "必不能修", "T1559": "無有功能修習", "Yaś": "abhavyaḥ ayogyaḥ (of the sūtra, y7647)"},
+      "rationale": "Pradhan's tāvat bhavyaḥ reverses the sense: the passage glosses the sūtra statement that one possessed of greed is abhavya to cultivate the smṛtyupasthānas. The MS, Tibetan and both Chinese versions all have the negative, so the a- of abhavyaḥ has been lost."
+    },
+    {
+      "page": 65,
+      "pradhan": "śailapasthānikasyāpi kasyacidīryāpathikasyātyarthamabhyastasyecchanti",
+      "proposed": "śailpasthānikasyāpi kasyacidīryāpathikasyātyarthamabhyastasyecchanti",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.23a line 4 (row 4 L, end): the word is written śailpasthāni- (OCR 'śailyasthāne'); I see no extra akṣara between śai and lpa, though the conjunct is not crisp.",
+        "tib": "bzo'i gnas pa kha cig = 'some [object] of the craft domain (śilpasthāna)'.",
+        "xuanzang": "工巧處.",
+        "paramartha": "工巧處無記.",
+        "yasomitra": "y7845 śailpasthānikasyāpi kasyacit tadyathā viśvakarmaṇaḥ; y7846 airyāpathikasya ca.",
+        "pradhan_fn": "fn 2 on p. 65: Y. airyāpathikasya ca (concerns the next word).",
+        "other": "śailpasthānika is the regular vṛddhi derivative of śilpasthāna; śailapa- is not a word."
+      },
+      "ms_ref": [{"side": "2.23a", "line": 4}],
+      "witnesses": {"MS": "śailpasthāni[kasyāpi]", "Tib": "bzo'i gnas pa kha cig", "T1558": "工巧處", "T1559": "工巧處", "Yaś": "śailpasthānikasyāpi kasyacit (y7845)"},
+      "rationale": "śailapasthānika is a non-word; the derivative of śilpasthāna is śailpasthānika, as Yaśomitra's pratīka reads and as the MS appears to write. Tibetan and Chinese confirm the meaning 'pertaining to the crafts'. (Yaśomitra's airyāpathikasya ca, with Tib dang and Chinese 及, may also reflect a better text, but the MS has kasyacid īryāpathikasya without ca, so that is not proposed.)"
+    },
+    {
+      "page": 65,
+      "pradhan": "kimprāpterapi prāptivatprakārabhedaḥ",
+      "proposed": "kimaprāpterapi prāptivatprakārabhedaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.23a line 10 (right half): kim aprāptir api prāptivat prakārabhedaḥ / netyāha kiṃ tarhi (MS has aprāpti, in the nominative; cf. Pradhan fn 5).",
+        "tib": "ci ma thob pa yang thob pa bzhin du rnam pa'i bye brag yod dam = 'does non-acquisition (aprāpti) too, like acquisition, have a distinction of kinds?'",
+        "xuanzang": "非得如得，亦有如上品類別耶 'does aprāpti, like prāpti, also have such distinctions?'",
+        "paramartha": "如至得，非至得亦有如此差別不.",
+        "yasomitra": "not commented as a pratīka; the following kārikā (akliṣṭāvyākṛtāprāptiḥ) and gloss y7871 aprāptir anivṛtāvyākṛtaiva sarvā show the topic is aprāpti.",
+        "pradhan_fn": "fn 5 on p. 65: MS. ...prāptirapi (i.e. the MS reads -prāptir api).",
+        "other": "'Does prāpti, like prāpti, have ...' is self-contradictory; the answer (netyāha ... akliṣṭāvyākṛtāprāptiḥ) is about aprāpti."
+      },
+      "ms_ref": [{"side": "2.23a", "line": 10}],
+      "witnesses": {"MS": "kim aprāptir api", "Tib": "ci ma thob pa yang", "T1558": "非得如得", "T1559": "非至得亦有", "Yaś": "(next kārikā) akliṣṭāvyākṛtāprāptiḥ"},
+      "rationale": "The question compares aprāpti with prāpti ('prāptivat'), and the reply introduces the kārikā on aprāpti. MS, Tibetan and both Chinese have aprāpti. Read kim aprāpter api (genitive with prakārabhedaḥ). If Pradhan actually printed kimaprāpterapi, this is only a slip of the transcription."
+    },
+    {
+      "page": 66,
+      "pradhan": "na ca tadyogādanāryatvaprasaṅgaḥ",
+      "proposed": "na ca tattyāgādanāryatvaprasaṅgaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.23b line 9 (row 6 R, start): na ca tadyogād anāryatvaprasaṅgas tad- (the conjunct before gād looks like dyo, with the o-stroke above). So the MS agrees with Pradhan.",
+        "tib": "de dag btang bas 'phags pa ma yin pa nyid du thal bar yang mi 'gyur te = 'nor does it follow that one becomes non-ārya through giving them up' (btang ba = tyāga).",
+        "xuanzang": "不可難言道類智時捨此法故應成非聖 'one cannot object that, abandoning these dharmas at the moment of anvayajñāna, one would become non-ārya' (捨 = tyāga).",
+        "paramartha": "亦不可說由捨此還成凡夫 'by abandoning these' (捨).",
+        "yasomitra": "y7937 na ca tattyāgāt; y7938 na ca teṣāṃ kṣāntisahabhuvāṃ tyāgād anāryatvaprasaṅgaḥ; y7936 explains the objection: at phalaprāpti the kṣānti etc. are lost (vihāni).",
+        "pradhan_fn": "fn 4 on p. 66: Y. tattyāgād.",
+        "other": "The objection is that on obtaining the fruit the kṣānti and its concomitants are relinquished, so their non-obtainment would return. 'yoga' (connection with them) gives no sense."
+      },
+      "ms_ref": [{"side": "2.23b", "line": 9}],
+      "witnesses": {"MS": "tadyogād", "Tib": "de dag btang bas", "T1558": "捨此法故", "T1559": "由捨此", "Yaś": "na ca tattyāgāt (y7937)"},
+      "rationale": "The argument concerns abandoning (tyāga) the duḥkhe dharmajñānakṣānti and its concomitants at the attainment of the fruit. Yaśomitra's pratīka and gloss, the Tibetan btang ba and both Chinese 捨 all point to tattyāgād. The MS's tadyogād (followed by Pradhan) is an easy graphic corruption of tattyāgād."
+    },
+    {
+      "page": 66,
+      "pradhan": "“anutpannāryadharmasantatiḥ pṛthagjanatvami”ti",
+      "proposed": "“anutpannāryadharmā santatiḥ pṛthagjanatvami”ti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.23b line 11 (left): anutpannāryadharmmā santatiḥ pṛthagjanatvam iti, with a clear long ā after dharmma.",
+        "tib": "'phags pa'i chos rnams ma skyes pa'i rgyud = 'the series in which the noble dharmas have not arisen'.",
+        "xuanzang": "謂曾未生聖法相續分位差別 (a series in which noble dharmas have never arisen).",
+        "paramartha": "若未曾起聖法相續.",
+        "yasomitra": "y7956 anutpannāryadharmā saṃtatir iti; y7957 anutpannā āryadharmā asyām ity anutpannāryadharmā saṃtatiḥ (bahuvrīhi); y7959 contrasts utpannāryadharmā saṃtatir āryatvam.",
+        "pradhan_fn": "none",
+        "other": "The definition is of the series (santati) qualified by a bahuvrīhi, not 'the series of unarisen noble dharmas' (which would be a series of non-existent things)."
+      },
+      "ms_ref": [{"side": "2.23b", "line": 11}],
+      "witnesses": {"MS": "anutpannāryadharmā santatiḥ", "Tib": "'phags pa'i chos rnams ma skyes pa'i rgyud", "T1558": "曾未生聖法相續", "T1559": "未曾起聖法相續", "Yaś": "anutpannāryadharmā saṃtatir iti (y7956)"},
+      "rationale": "The Sautrāntika definition is 'a series in which the noble dharmas have not arisen', a feminine bahuvrīhi agreeing with santatiḥ, as the MS writes and Yaśomitra explicitly analyses. Pradhan's compound anutpannāryadharmasantatiḥ turns it into a series made of unarisen dharmas."
+    },
+    {
+      "page": 66,
+      "pradhan": "yasya yā dharmasya prāptirasau",
+      "proposed": "yasya yā dharmasyāprāptirasau",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.23b line 11 (middle): yasya yā dharmmasyāprāptir asau // (clear).",
+        "tib": "chos gang gi ma thob pa gang yin pa de ni = 'whatever is the non-acquisition (aprāpti) of a given dharma, that ...'.",
+        "xuanzang": "此法非得，得此法時或轉易地捨此非得 'the aprāpti of this dharma is lost when the dharma is obtained or the stage changes'.",
+        "paramartha": "是法是非至得 ... 由至度餘地則捨.",
+        "yasomitra": "y7960-7961 atheyam aprāptir iti, sarvadharmāprāptiś codyate; y7966 pṛthagjanatvam alābhalakṣaṇaṃ vihīyate.",
+        "pradhan_fn": "none",
+        "other": "The question just before is atheyam aprāptiḥ kathaṃ vihīyate, and the kārikā says it is lost by obtaining that dharma (tatprāpti-); a prāpti is not lost by its own prāpti."
+      },
+      "ms_ref": [{"side": "2.23b", "line": 11}],
+      "witnesses": {"MS": "dharmasyāprāptir asau", "Tib": "chos gang gi ma thob pa", "T1558": "此法非得", "T1559": "是法是非至得", "Yaś": "atheyam aprāptir iti (y7960)"},
+      "rationale": "The kārikā answers how aprāpti is lost: the aprāpti of a dharma ceases when that dharma is obtained or on change of stage. MS, Tibetan and Xuanzang all read aprāpti here; Pradhan's prāptir contradicts tatprāpti- in the same verse. (If Pradhan printed dharmasyā'prāptir, this is only a transcription slip.)"
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 66, "base": "sā'tītājātayostridhā // 36 //", "probably": "sā'tītājātayostridhā // 39 // (verse number; 37, 38 and 40 surround it)"},
+    {"page": 65, "base": "bhāvanāheyā prāptiḥ 'anāryaprāptasya", "probably": "bhāvanāheyā prāptiḥ anāryaprāptasya (stray pencil mark)"},
+    {"page": 65, "base": "tasyaivāryamārgaprāptasyānāsravā'heyā' mārgasatyasya ca", "probably": "tasyaivāryamārgaprāptasyānāsravā'heyā mārgasatyasya ca (stray mark after aheyā)"},
+    {"page": 65, "base": "kāmāvacarasya . vijñaptyavijñaptirūpasyāgrajā", "probably": "kāmāvacarasya vijñaptyavijñaptirūpasyāgrajā (stray dot)"}
+  ],
+  "notes": "MS sides 2.21b-2.24a are legible; all eight places were checked on the images. The MS itself omits 'avinodanaṃ vā' at p. 64 (fn 5, lobhasyāsamanvāgamaḥ): Pradhan's text is supported by Yaśomitra (y7652) and Tibetan, so it is not changed. At p. 66 the MS has only one 'pṛthagjanatvaṃ katamat' (haplography of kārikā word + quotation); Pradhan is right. p. 65 'kasyacidīryāpathikasya': Yaśomitra has airyāpathikasya ca, Tib dang and Chinese 及 suggest a 'ca', but the MS lacks it; not proposed. p. 64 fn 1 (Y. samanvāgama ucyate for samanvāgata ucyate) is not adopted: samanvāgata parallels the preceding sentence and Yaś's 'kaiḥ' fits either. The square brackets '[' in the base are probably Pradhan's own or pencil marks and were ignored."
+}

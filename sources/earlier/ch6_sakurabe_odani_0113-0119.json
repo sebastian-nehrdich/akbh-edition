@@ -1,0 +1,214 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  113,
+  119
+ ],
+ "pages_read": [
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "1",
+   "quote": "cittābhisaṃkṣepa vikṣepa- は平川索引により cittābhisaṃkṣepavikṣepa- と compound にする。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 339,
+   "pradhan_line": 20,
+   "cited_ref": "AKBh, 339, 16 (section)",
+   "old": "cittābhisaṃkṣepavikṣepabhayān",
+   "new": "cittābhisaṃkṣepavikṣepabhayān",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p.111 (printed 91); note text printed on p.114. Pradhan prints the word split across a line break (cittābhisaṃkṣepa-/vikṣepa-); our transcription already has the compound."
+  },
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "4",
+   "quote": "sthitāṃ は sthitān に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "sthitāṃ paśyati",
+   "new": "sthitān paśyati",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p.112 (止 section)."
+  },
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "5",
+   "quote": "vṛddhiṃ は平川索引（Ⅲ）により buddhiṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "vāyvālambanāṃ vṛddhiṃ",
+   "new": "vāyvālambanāṃ buddhiṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (Devanagari) already reads बुद्धिं; our transcription has vṛddhiṃ, so the correction is still needed in our e-text."
+  },
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "6",
+   "quote": "uttareṣu は平川索引により uttarottareṣu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "vivarttyottareṣu",
+   "new": "vivarttyottarottareṣu",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 2: Y. uttarottareṣu."
+  },
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "7",
+   "quote": "lakṣaṇārtha は lakṣaṇātha に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "lakṣaṇā'rthavivarttanā",
+   "new": "lakṣaṇātha vivarttanā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Read lakṣaṇā atha vivartanā (verse of the saṃgrahaśloka)."
+  },
+  {
+   "jp_page": 114,
+   "printed_page": "94",
+   "note": "8",
+   "quote": "ślokāḥ は ślokaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "saṃgrahaślokāḥ",
+   "new": "saṃgrahaślokaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Singular: only one summarizing verse."
+  },
+  {
+   "jp_page": 115,
+   "printed_page": "95",
+   "note": "11",
+   "quote": "kṣaya-jñānādi-viśuddhir は kṣaya-jñānādir viśuddhir に訂正。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 340,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "kṣayajñānādiśuddhiriti",
+   "new": "kṣayajñānādir viśuddhiriti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the 称友疏 (AKVy 528,4) section, i.e. corrects Wogihara's Vyākhyā lemma, but the lemma quotes AKBh 340.10-11. Pradhan prints क्षयज्ञानादि विशुद्धिरिति (two words); our transcription has lost 'vi' (kṣayajñānādiśuddhiriti)."
+  },
+  {
+   "jp_page": 118,
+   "printed_page": "98",
+   "note": "1",
+   "quote": "etai は etau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 340,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "tadbhūmikāvetai",
+   "new": "tadbhūmikāvetau",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints तद्भूमिकावेतौ; our transcription has etai, so the fix still applies to our e-text."
+  },
+  {
+   "jp_page": 118,
+   "printed_page": "98",
+   "note": "2",
+   "quote": "anupacayāt, 西蔵訳は 'grib par 'gyur ba'i phyir, 玄奘は損減、真諦は不増長、AKVy は apacayān である。apacayāt に訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 341,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "kāyopacayenānupacayāt",
+   "new": "kāyopacayenāpacayāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Paramārtha 不増長 supports anupacaya; book follows Tib/Xuanzang/AKVy."
+  },
+  {
+   "jp_page": 118,
+   "printed_page": "98",
+   "note": "3",
+   "quote": "adhareṇeryāpathika- は adhareṇairyāpathika- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 341,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "nādhareṇeryāpathika",
+   "new": "nādhareṇairyāpathika",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari reads नाधरेणैर्यापथिक; our transcription has eryā."
+  }
+ ]
+}

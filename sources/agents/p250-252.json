@@ -1,0 +1,171 @@
+{
+  "chunk": "p250-252",
+  "proposals": [
+    {
+      "page": 250,
+      "pradhan": "strī ca samucchinatti puruṣaśca / mandacchandavīryaprajñatvāt / na strītyapare /",
+      "proposed": "strī ca samucchinatti puruṣaśca / mandacchandavīryaprajñatvānna strītyapare /",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 4.48a line 10 (left): 'puruṣaśca / mandacchandavīryaprajñatvāt [mark] na strītyapare /'; the faint photo seems to show a stroke after prajñatvāt, so the MS punctuation probably agrees with Pradhan; the MS daṇḍas are not decisive here.",
+        "tib": "gzhan dag na re 'dun pa dang brtson 'grus zhen pa'i phyir bud med kyis ni ma yin no zhes zer te: the reason (weak will and effort) is part of the opinion of the others (apare), not of the main statement.",
+        "xuanzang": "有餘師說：亦非女身，欲勤慧等皆昧鈍故。 The reason (欲勤慧 dull) belongs to the 餘師 view.",
+        "paramartha": "餘師說：智根、精進根昧鈍故，女人不斷。 Same construal.",
+        "yasomitra": "not commented on the reason; y21836 only explains strī pumāṃś ca.",
+        "pradhan_fn": "none",
+        "other": "Dull will, effort and insight is a reason why women can NOT cut the roots; with Pradhan's daṇḍa it is attached to the statement that women and men DO cut, which makes no sense."
+      },
+      "ms_ref": [{"side": "4.48a", "line": 10}],
+      "witnesses": {"MS": "puruṣaśca / mandacchandavīryaprajñatvāt (?) na strītyapare", "Tib": "gzhan dag na re 'dun pa dang brtson 'grus zhen pa'i phyir bud med kyis ni ma yin no", "T1558": "有餘師說：亦非女身，欲勤慧等皆昧鈍故", "T1559": "餘師說：智根、精進根昧鈍故，女人不斷"},
+      "rationale": "The ablative mandacchandavīryaprajñatvāt gives the reason for the view of other masters that women do not cut the roots of good; all three translations construe it so. Pradhan's daṇḍa makes it the reason for the siddhānta that women and men both cut, which is self-contradictory."
+    },
+    {
+      "page": 250,
+      "pradhan": "tṛṣṇācarite śakyatvāt",
+      "proposed": "tṛṣṇācaritapakṣatvāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.48b line 1 (right part): '...na ṣaṇḍādayas tṛṣṇācarite[p/y]akṣyatvāt / āpāyikava...'; the syllable before kṣya looks like ya but pa/ya are confusable; the MS points to -carita-pakṣ(y)atvāt, not śakyatvāt.",
+        "tib": "sred pa'i spyad pa'i phyogs dang mthun pa'i phyir (D4090) / sred pa spyod pa'i phyogs can yin pa'i phyir (D4091): 'because they belong to the side (pakṣa) of those whose conduct is craving'.",
+        "xuanzang": "非扇搋等能斷善根，愛行類故 ('because they are of the class of craving-conduct').",
+        "paramartha": "是故黃門等不能斷，是貪愛行部類故",
+        "yasomitra": "y21850-51: tṛṣṇācaritapakṣatvād iti. tṛṣṇācaritajātīyatvād ity arthaḥ.",
+        "pradhan_fn": "fn 5: Y. caritapakṣatvāt.",
+        "other": "'śakyatvāt' (because it is possible) gives no sense for why eunuchs cannot cut; the argument requires the class-membership reason."
+      },
+      "ms_ref": [{"side": "4.48b", "line": 1}],
+      "witnesses": {"MS": "tṛṣṇācarite[p]akṣyatvāt", "Tib": "sred pa'i spyad pa'i phyogs dang mthun pa'i phyir", "T1558": "愛行類故", "T1559": "是貪愛行部類故", "Yaś": "tṛṣṇācaritapakṣatvād iti (y21850)"},
+      "rationale": "Eunuchs etc. do not cut the roots because they belong to the class of the tṛṣṇācarita (who has an unstable intention, as just said). Yaśomitra's pratīka, the Tibetan phyogs, both Chinese 類 and the MS (pakṣyatvāt) all give pakṣa; 'carite śakyatvāt' is a misreading. If Pradhan actually printed -pakṣyatvāt with the MS, the base string is a transcription slip, but the Y. reading -pakṣatvāt is still the correct form."
+    },
+    {
+      "page": 250,
+      "pradhan": "niyatamayaṃ navakebhyaścyavamāno",
+      "proposed": "niyatamayaṃ narakebhyaścyavamāno",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 4.48b line 9: 'niyatamayaṃ na[ব]kebhyaś cyavamāno vā'; the second akṣara is the ব-shaped letter, which in this script can be ra or va; Pradhan read va.",
+        "tib": "'di ni nges par dmyal ba dag na 'chi 'pho ba 'am skye ba na: 'in the hells'.",
+        "xuanzang": "彼人定從地獄將歿",
+        "paramartha": "此人或從地獄正退正生",
+        "yasomitra": "y21870 narakagamanāyāntarābhavasthaḥ; y21872 narakāc cyutyabhimukhaḥ.",
+        "pradhan_fn": "none",
+        "other": "The context is the ānantaryakārin, who is reborn in hell; 'navakebhyaḥ' (from the novices/new ones) is meaningless."
+      },
+      "ms_ref": [{"side": "4.48b", "line": 9}],
+      "witnesses": {"MS": "na[ra/va]kebhyaś", "Tib": "dmyal ba dag na", "T1558": "從地獄", "T1559": "從地獄", "Yaś": "narakāc cyutyabhimukhaḥ (y21872)"},
+      "rationale": "The sūtra says the ānantaryakārin will reconnect the roots of good when dying from or being reborn in the hells. All translations and Yaśomitra's glosses have 'hell'; the MS letter is ambiguous between ra and va, and narakebhyaḥ is the only sensible reading."
+    },
+    {
+      "page": 250,
+      "pradhan": "evaṃ yaḥ svabalena parabalena",
+      "proposed": "evaṃ yaḥ svabalena yaḥ parabalena",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.48b line 10 end ('...sa upapadyamānaḥ / evaṃ') and 4.49a line 1 start ('yaḥ parabalena / punar āha'): the MS has 'evaṃ yaḥ parabalena', i.e. it lacks svabalena (Pradhan supplied it from Y.), and the 'yaḥ' it has stands before parabalena.",
+        "tib": "rang gi stobs kyis gcod pa gang yin pa dang / gzhan gyi stobs kyis gcod pa gang yin pa de dang 'dra'o: two relative clauses, each with gang.",
+        "xuanzang": "由自他力應知亦爾 (condensed).",
+        "paramartha": "由自力、由他力亦爾",
+        "yasomitra": "y21880-85: evaṃ yaḥ svabaleneti ... sa cyavamānaḥ. yaḥ parabalena ... sa upapadyamānaḥ.",
+        "pradhan_fn": "fn 7: From Y. it seems that svabalena is dropped here in the MS. fn 8: Y. adds yo.",
+        "other": "Parallel with the preceding 'yo hetubalena ... yaḥ pratyayabalena' and the following 'ya āśayavipannaḥ ... ya āśayaprayogavipannaḥ'."
+      },
+      "ms_ref": [{"side": "4.48b", "line": 10}, {"side": "4.49a", "line": 1}],
+      "witnesses": {"MS": "evaṃ yaḥ parabalena", "Tib": "rang gi stobs kyis ... gang yin pa dang / gzhan gyi stobs kyis ... gang yin pa", "T1558": "由自他力", "T1559": "由自力、由他力", "Yaś": "evaṃ yaḥ svabaleneti ... yaḥ parabalena (y21880, y21883)"},
+      "rationale": "Two kinds of person are meant, as in the parallel hetubala/pratyayabala sentence: the one who cuts by his own power and the one who cuts by another's power. Yaśomitra quotes 'yaḥ' before each, the Tibetan has gang twice, and the MS keeps the 'yaḥ' of the second member, having lost svabalena by saut du même au même; Pradhan restored svabalena but put no relative before parabalena."
+    },
+    {
+      "page": 251,
+      "pradhan": "dṛṣṭiśīlavipanna iti/",
+      "proposed": "yo dṛṣṭiśīlavipanna iti/",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 4.49a line 1 end and line 2 start: 'evaṃ yo dṛṣṭivipanno / dṛṣṭiśīlavipanna iti' – the MS has no second yo (agrees with Pradhan).",
+        "tib": "lta ba nyams pa gang yin pa dang / lta ba dang tshul khrims nyams pa gang yin pa de yang de dang 'dra'o: gang twice.",
+        "xuanzang": "見壞戒不壞、見壞戒亦壞斷善根者，應知亦爾 (two classes, no help on wording).",
+        "paramartha": "若人由見壞，由見戒壞亦爾",
+        "yasomitra": "y21893: evaṃ yo dṛṣṭivipanno yo dṛṣṭiśīlavipanna iti.",
+        "pradhan_fn": "none",
+        "other": "Parallel to 'ya āśayavipannaḥ ... ya āśayaprayogavipannaḥ' immediately before."
+      },
+      "ms_ref": [{"side": "4.49a", "line": 1}, {"side": "4.49a", "line": 2}],
+      "witnesses": {"MS": "evaṃ yo dṛṣṭivipanno / dṛṣṭiśīlavipanna iti", "Tib": "lta ba nyams pa gang yin pa dang / lta ba dang tshul khrims nyams pa gang yin pa", "T1559": "由見壞，由見戒壞", "Yaś": "evaṃ yo dṛṣṭivipanno yo dṛṣṭiśīlavipanna iti (y21893)"},
+      "rationale": "Two different persons are distinguished (as with āśayavipanna / āśayaprayogavipanna), and Yaśomitra's pratīka and the Tibetan each give a relative for both. The MS omits the second yo, probably by haplography after vipanno; the same MS lost a member in the preceding sentence too."
+    },
+    {
+      "page": 252,
+      "pradhan": "navabhiḥ kuśaleṣu pañcaṣu vijñāneṣu / tatsamādāne",
+      "proposed": "navabhiḥ kuśaleṣu pañcasu vijñāneṣu tatsamādāne",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.49b line 11: 'navabhiḥ kuśaleṣu pañcasu vijñāneṣu / tatsamādāne . kṣayānutpādajñānasaṃprayukte ca manovijñāne'; the MS seems to have a stroke after vijñāneṣu and a dot after tatsamādāne, so its punctuation is unclear.",
+        "tib": "D4095: dgu dang ni dge ba'i rnam par shes pa lnga la gnas pas dge slong gi sdom pa yang dag par len na'o: the five good consciousnesses together with the taking of the bhikṣu vow.",
+        "xuanzang": "九俱轉者，謂善五識現在前時得苾芻戒",
+        "paramartha": "與九相應者，善五識起時，受比丘護。",
+        "yasomitra": "y22059-60: navabhiḥ kuśaleṣu paṃcasu vijñāneṣu tatsamādāne. bhikṣusaṃvarasamādāne.",
+        "pradhan_fn": "none",
+        "other": "Just before, 'tatra dvābhyāṃ saha vartate kuśaleṣu pañcasu vijñāneṣu': the good five consciousnesses alone give only two (anabhidhyā, avyāpāda). Nine is reached only with the seven bodily and vocal paths of the bhikṣu vow, so 'tatsamādāne' must go with 'pañcasu vijñāneṣu'."
+      },
+      "ms_ref": [{"side": "4.49b", "line": 11}],
+      "witnesses": {"MS": "pañcasu vijñāneṣu / tatsamādāne .", "Tib": "dge ba'i rnam par shes pa lnga la gnas pas dge slong gi sdom pa yang dag par len na'o (D4095)", "T1558": "善五識現在前時得苾芻戒", "T1559": "善五識起時，受比丘護", "Yaś": "navabhiḥ kuśaleṣu paṃcasu vijñāneṣu tatsamādāne (y22059)"},
+      "rationale": "Pradhan's daṇḍa makes 'navabhiḥ kuśaleṣu pañcasu vijñāneṣu' a separate case, but the five good consciousnesses by themselves come with only two paths, as the text itself just said. The nine-case is the five good consciousnesses at the moment of taking the bhikṣu vow, as Yaśomitra's pratīka and all translations show; the daṇḍa belongs after tatsamādāne (or after manovijñāne, if tatsamādāne also governs the next item)."
+    },
+    {
+      "page": 252,
+      "pradhan": "pāruṣyaṃ rukṣasaṃtānatayā / parasparadveṣādvyāpādaḥ",
+      "proposed": "pāruṣyaṃ / rūkṣasaṃtānatayā parasparadveṣādvyāpādaḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.50a line 9: 'parasparaparitāpaṇāt pāruṣyaṃ [।?] rūkṣasaṃtānatayā [faint ।] paraspara-'; the MS punctuation is faint and inconclusive. The MS writes rūkṣa- with long ū.",
+        "tib": "phan tshun spyo bar byed pa'i phyir na tshig rtsub po yin no / gcig la gcig sems kyi rgyud rtsub pos zhe sdang ba'i phyir na gnod sems yin no: 'rough mental series' (sems kyi rgyud rtsub po = rūkṣasaṃtāna) is the reason for ill-will.",
+        "xuanzang": "身心麁強𢤱悷不調，由互相憎故有瞋恚: roughness of body and mind goes with 瞋恚.",
+        "paramartha": "由相續惱互相憎故有瞋恚: 相續 (saṃtāna) goes with 瞋恚.",
+        "yasomitra": "not commented here; but y22099 for Uttarakuru: snigdhasaṃtānatvād āghātavastvabhāvāc ca na vyāpādaḥ.",
+        "pradhan_fn": "fn 9: MS. tapaṇātpāruṣyaṃ.",
+        "other": "Exact counterpart in the bhāṣya for Kuru: 'snigdhasaṃtānatvād' is the reason for the absence of vyāpāda; so a rough series explains its presence in hell."
+      },
+      "ms_ref": [{"side": "4.50a", "line": 9}],
+      "witnesses": {"MS": "pāruṣyaṃ rūkṣasaṃtānatayā paraspara-", "Tib": "gcig la gcig sems kyi rgyud rtsub pos zhe sdang ba'i phyir na gnod sems", "T1558": "身心麁強𢤱悷不調，由互相憎故有瞋恚", "T1559": "由相續惱互相憎故有瞋恚", "Yaś": "snigdhasaṃtānatvād ... na vyāpādaḥ (y22099, Kuru counterpart)"},
+      "rationale": "All three translations take the roughness of the mental series together with mutual hatred as the reason for ill-will, and the Kuru passage uses the opposite, snigdhasaṃtāna, to explain the absence of vyāpāda. Pradhan's daṇḍa wrongly attaches rūkṣasaṃtānatayā to pāruṣya, which already has its own reason. The base 'rukṣa' should also read rūkṣa (MS)."
+    },
+    {
+      "page": 252,
+      "pradhan": "saptamaḥ svayamapyatra asaṃbhinnapralāpaḥ",
+      "proposed": "saptamaḥ svayamapyatra // saṃbhinnapralāpaḥ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 4.50b line 1: 'saptamaḥ svayam apy atra saṃbhinnapralāpaḥ saṃmukhībhāvato 'py asti'; I see no a- before saṃbhinna.",
+        "tib": "de na bdun pa dngos su yang / de na tshig kyal pa ni mngon sum du gyur pa'i sgo nas yang yod de: tshig kyal pa = saṃbhinnapralāpa (not its abstention).",
+        "xuanzang": "唯雜穢語通現及成，由彼有時染心歌詠",
+        "paramartha": "第七彼自有 ... 非應語於彼現前有",
+        "yasomitra": "y22102-04: svayam apīti ... asya saṃmukhībhāvata iti vyākhyānaṃ.",
+        "pradhan_fn": "fn 13: MS. ...mapyatrāsaṃbhinna...",
+        "other": "The topic is the unwholesome paths (kārikā: kurau trayaḥ, saptamaḥ svayam apy atra); the reason given, 'te hi kliṣṭacittāḥ kadācid gāyanti', describes idle chatter, an unwholesome path, not abstention from it."
+      },
+      "ms_ref": [{"side": "4.50b", "line": 1}],
+      "witnesses": {"MS": "svayamapyatra saṃbhinnapralāpaḥ", "Tib": "tshig kyal pa ni mngon sum du gyur pa'i sgo nas yang yod", "T1558": "唯雜穢語通現及成", "T1559": "非應語於彼現前有", "Yaś": "svayam apīti ... asya saṃmukhībhāvata iti vyākhyānaṃ"},
+      "rationale": "The seventh unwholesome path, idle chatter, is present in Uttarakuru even actively, because they sometimes sing with defiled minds. 'asaṃbhinnapralāpaḥ' (abstention from idle chatter) contradicts the argument and all translations; the a- arose from a misdivision of 'atra saṃbhinna-'. The bhāṣya gloss also begins here, after the kārikā pāda."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 250, "base": "ṣaṇḍadayastṛṣṇācarite", "probably": "ṣaṇḍhādayastṛṣṇācarite (MS ṣaṇḍādayas; Y. ṣaṇḍhādayaḥ)"},
+    {"page": 250, "base": "aṣṭidṛṣṭirvā", "probably": "astidṛṣṭirvā"},
+    {"page": 250, "base": "saṃmukhībhāva'ārogyabalalābhavat", "probably": "saṃmukhībhāva ārogyabalalābhavat"},
+    {"page": 251, "base": "samucchinna kuśalamūlo'na", "probably": "samucchinnakuśalamūlo na"},
+    {"page": 251, "base": "karmapatharyāvat", "probably": "karmapathairyāvat (MS karmapathair yāvat)"},
+    {"page": 251, "base": "ekenāṣṭābhi pañcabhiśca", "probably": "ekenāṣṭābhiḥ pañcabhiśca"},
+    {"page": 252, "base": "pañcaṣu vijñānakāyeṣu", "probably": "pañcasu vijñānakāyeṣu (also 'pañcaṣu vijñāneṣu' later)"},
+    {"page": 252, "base": "syādanya cittasyaikāṅga", "probably": "syādanyacittasyaikāṅga"},
+    {"page": 252, "base": "bhāvānnadattādāna", "probably": "bhāvānnādattādāna"},
+    {"page": 252, "base": "snigdha saṃtānatvād", "probably": "snigdhasaṃtānatvād"},
+    {"page": 252, "base": "rukṣasaṃtānatayā", "probably": "rūkṣasaṃtānatayā (may be Pradhan's own misprint; included in the punctuation proposal)"}
+  ],
+  "notes": "MS sides 4.48a-4.50b are legible (good plate). Not proposed but worth a look: (1) p.252 'parasparaparitāpanāt pāruṣyaṃ': the MS clearly has paritāp(a)ṇāt, but Tib (phan tshun spyo ba / brgyad gags), Xuanzang 相罵 and Paramārtha 互相罵 all render 'mutual reviling', which would suit paribhāṣaṇāt rather than paritāpanāt; no Sanskrit witness supports a change, so left as is. (2) p.252 'dvābhyāṃ saprakārābhyāṃ santi': the MS also has 'dvābhyāṃ sa-/prakārābhyāṃ' (4.50a lines 7-8); Tib rnam pa gnyi ga, Xuanzang 通二種 suggest simply 'dvābhyāṃ prakārābhyāṃ'; 'sa' may be an anticipation of santi, but the evidence is too weak. (3) p.250 'upapadyamāno'ntarābhavasthaścyavamānaścyutyabhimukhastatra' would be clearer with daṇḍas after -sthaḥ and -mukhaḥ (two glosses, as in Tib and Y.). (4) p.251 fn 6/7: Y. omits parakīya and reads tatparisamāptau, but these are glosses and the MS supports Pradhan. (5) p.252 'amamāparigrahatvāt' (MS asamā-): Paramārtha 無我所無攝 supports amama + aparigraha; Y. has amamaparigraha-; left as is. Alignment of Tibetan segments around s8912-s8948 mixes D4090/D4091/D4095 and is sometimes one sentence off."
+}

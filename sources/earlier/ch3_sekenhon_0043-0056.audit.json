@@ -1,0 +1,109 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  43,
+  56
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 38,
+ "items": [
+  {
+   "jp_page": 47,
+   "printed_page": "三一",
+   "note": "text",
+   "quote": "もし人ありて初靜慮に依止せる神變 (ṛddhi) を生ぜしむるときは、その者が其處に生れたるによりて〔神變を〕生ぜしむる所の、その世界のみにある梵世 (Brahma-loka) にまで往くも、餘處に〔往くに〕は非ず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 114,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "prathamadhyānasaṃniśrayāddhi utpādayati",
+   "new": "prathamadhyānasaṃniśrayād ṛddhim utpādayati",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: Sanskrit form in parentheses in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Translation (from the Tibetan) gives the object 神變 (ṛddhi), which Pradhan's '-saṃniśrayāddhi utpādayati' lacks; Pradhan's 'āddhi' looks like a corruption of 'ād ṛddhim'. No note discusses it.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 49,
+   "printed_page": "三三",
+   "note": "text",
+   "quote": "迦濕彌羅の諸師 (Kāśmīrakāḥ) はまた、「長老舎利子 (Śāriputra) は…」と契經を誦す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 114,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "kāśmīrāśca sūtraṃ paṭhanti",
+   "new": "kāśmīrakāśca sūtraṃ paṭhanti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation (made from the Tibetan; the book predates Pradhan and takes its Sanskrit from Yaśomitra's lemma 'Kāśmīrakāḥ'). Pradhan's own fn 8 records 'Y. kāśmīrakāḥ'. No note discusses it. Verified on image p.49 (Kāśmīrakāḥ).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 49,
+   "printed_page": "三三",
+   "note": "text",
+   "quote": "實に諸の趣が有する結生心 (saṃdhi-citta) には五の品類あり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 115,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "pratisaṃdhicittāni hi gatīnāṃ",
+   "new": "saṃdhicittāni hi gatīnāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation; matches Yaśomitra's lemma (Pradhan fn 1: 'Y. sandhicittāni'). No note discusses it; may be mere citation of the Vyākhyā form. Verified on image p.49 (saṃdhi-citta).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "三四",
+   "note": "text",
+   "quote": "かくの如くんば、爾らば、中有なることそのことの故に、中有は趣に非ず。〔二〕趣の中間（gatayor antarā）にあるが故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 115,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "gatirgatyantarālatvāt",
+   "new": "gatirgatayor antarā bhāvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: Sanskrit form in parentheses in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "The book's Sanskrit for the reason is 'gatayor antarā' (cf. Yaśomitra p.53: 〔二〕趣の中間に(antarā)〔即ち〕中間に(antarāle)), against Pradhan's 'gatyantarālatvāt'. Only 'gatayor antarā' is attested; 'bhāvāt' in new is a reconstruction. Note also that the translation has nothing for Pradhan's following sentence 'yadi hi gatiḥ syādantarābhava ityeva na syāt' (no note).",
+   "audit": "added"
+  }
+ ],
+ "remarks": "Audit: kept 2 (Kāśmīrakāḥ, saṃdhicitta), added 2 bhāṣya-translation parenthetical readings (p.47 ṛddhi -> P114.3; p.50 gatayor antarā -> P115.8). All Sanskrit-correcting notes (p.45 nn.6-20, p.55 nn.6,10,11, p.56 nn.12,14) belong to 稱友の疏 sections (confirmed p.42-43, 51-54 are Vyākhyā) and correct Wogihara; excluded. Bhāṣya notes p.44 nn.1-5, p.46 n.1, p.54 n.1, p.55 nn.2-5 concern Xuanzang/Paramārtha/Tib only."
+}

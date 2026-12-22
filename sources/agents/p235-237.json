@@ -1,0 +1,246 @@
+{
+ "chunk": "p235-237",
+ "proposals": [
+  {
+   "page": 235,
+   "pradhan": "\"ime te ānanda dharmā ekāntakuśalā ekāntānavadyā\" iti",
+   "proposed": "\"ime te ānanda dharmā ekāntaśuklā ekāntakuśalā ekāntānavadyā\" iti",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.37b line 2 (right half): 'ime te ānanda dharmā ekāntakuśalā ekāntānavadyā iti / śāstre ca'. Only two ekānta- members, so the MS agrees with Pradhan and lacks ekāntaśuklā.",
+    "tib": "D4090 198a: 'kun dga' bo chos 'di dag ni gcig tu dkar ba gcig tu dge ba/ gcig tu kha na ma tho ba med pa yin no': three members, the first being gcig tu dkar ba = ekāntaśuklāḥ.",
+    "xuanzang": "諸無學法純善純白一向無罪: has 純白 (ekāntaśukla).",
+    "paramartha": "如此法，一向白、一向善、一向無訶: three members, 白 first, the same order as the Tibetan.",
+    "yasomitra": "y20972-3 comments only on mahatyāṃ śūnyatāyām. In y20967-71 he explains aśukla as 'not śukla in vipāka', which assumes the bhāṣya shows that anāsrava dharmas are in fact called śukla.",
+    "pradhan_fn": "p.235 fn19: 'D. ..śuklā' (D apparently has a śuklā here).",
+    "other": "The sūtra is cited to prove that 'aśukla' is ābhiprāyika (s8417), i.e. that the Buddha calls the aśaikṣa dharmas śukla. The parallel śāstra quote that follows ('śuklā dharmāḥ katame') makes the same point. Without ekāntaśuklā the sūtra proves nothing about śukla. The loss is an easy eye-skip from ekānta- to ekānta-."
+   },
+   "ms_ref": [
+    {
+     "side": "4.37b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "dharmā ekāntakuśalā ekāntānavadyā iti",
+    "Tib": "gcig tu dkar ba gcig tu dge ba gcig tu kha na ma tho ba med pa",
+    "T1558": "純善純白一向無罪",
+    "T1559": "一向白、一向善、一向無訶"
+   },
+   "rationale": "The quotation is adduced to show that the Buddha calls the anāsrava/aśaikṣa dharmas śukla, so the word śukla must be in it. All three translations have 'wholly white' (the Tibetan and Paramārtha put it first). The MS and Pradhan lost it by saut du même au même on ekānta-."
+  },
+  {
+   "page": 236,
+   "pradhan": "ato'nya kāmadhātau",
+   "proposed": "ato'nyatra kāmadhātau",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.38a line 4 (row 4 L): 'mityucyate / ato 'nyakāmadhātau kuśalākuśalasya karmaṇo': ato'nya- with no -tra, written continuously with kāmadhātau.",
+    "tib": "D4090 198b-4/5: 'de las gzhan pa'i 'dod pa'i khams na ni': fits both anyatra and anya-compound.",
+    "xuanzang": "唯除地獄，餘欲界中: no decision.",
+    "paramartha": "離地獄於欲界餘道中: no decision.",
+    "yasomitra": "y21011-12: pratīka 'ato 'nyatreti vistaraḥ. tato narakagater anyatra kāmadhātau manuṣyādigatau ...'",
+    "pradhan_fn": "p.236 fn10: 'Y. anyatra'.",
+    "other": "Pradhan prints a free-standing stem 'anya', which is not a Sanskrit word form."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "ato 'nyakāmadhātau",
+    "Tib": "de las gzhan pa'i 'dod pa'i khams na",
+    "T1559": "離地獄於欲界餘道中",
+    "Yaś": "ato 'nyatreti ... anyatra kāmadhātau"
+   },
+   "rationale": "Pradhan's 'ato'nya kāmadhātau' has an uninflected 'anya' and cannot stand. Yaśomitra's pratīka gives 'ato 'nyatra', which he glosses 'narakagater anyatra kāmadhātau'. The MS has the compound 'ato 'nyakāmadhātau', which is a defensible alternative (compare 'narakāc cānyakāmadhātuvedanīyaṃ' just before). Either way Pradhan's word division has to go."
+  },
+  {
+   "page": 237,
+   "pradhan": "aśaikṣe kāyavākkarmaṇo kāyavāṅmauneye",
+   "proposed": "aśaikṣe kāyavākkarmaṇī kāyavāṅmauneye",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Images 4.38a line 9 (end: 'aśaikṣe kāyavā-') and line 10 (start: '-kkarmaṇī kāyavāṅmauneye'): the ending is -ṇī.",
+    "tib": "D4090 198b-19: 'mi slob pa'i lus dang ngag gi las dag': dual dag.",
+    "xuanzang": "無學身語業，名身語牟尼",
+    "paramartha": "無學身口二業，名身口牟那",
+    "yasomitra": "not quoted.",
+    "pradhan_fn": "none",
+    "other": "A dual neuter nominative agreeing with aśaikṣe and kāyavāṅmauneye. Pradhan himself has 'kāyavākkarmaṇī viratisvabhāve...' a few lines later. '-ṇo' is not a possible sandhi form here."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38a",
+     "line": 9
+    },
+    {
+     "side": "4.38a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "aśaikṣe kāyavākkarmaṇī",
+    "Tib": "mi slob pa'i lus dang ngag gi las dag",
+    "T1558": "無學身語業",
+    "T1559": "無學身口二業"
+   },
+   "rationale": "The subject is a neuter dual (aśaikṣe ... -karmaṇī ... -mauneye), and '-karmaṇo' is ungrammatical. The MS has -ṇī. This could be a slip of the OCR transcription (णो/णी) rather than of Pradhan; the editor should check the print."
+  },
+  {
+   "page": 237,
+   "pradhan": "kāyavākkarmaṇī viratisvabhāvena na manaskarma",
+   "proposed": "kāyavākkarmaṇī viratisvabhāve na manaskarma",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.38a line 11 (row 8, left part): '...kāyavākkarmaṇī viratisvabhāvena manaskarma cittāvijñaptyabhāvāt': one 'na' only, i.e. viratisvabhāve na manaskarma.",
+    "tib": "D4090 198b-25: 'lus dang ngag gi las dag ni spong ba'i rang bzhin yin gyi ... yid kyi las ni ma yin no': virati is the nature (predicate) of the two acts, and manaskarma is negated.",
+    "xuanzang": "又身語業是遠離體，意業不然: predicate 'is of the nature of abstention'.",
+    "paramartha": "此身口二業離惡為性，意業但思...",
+    "yasomitra": "y21059: 'ato na manaskarma viratisvabhāvaṃ': the bahuvrīhi viratisvabhāva- is used as a predicate adjective.",
+    "pradhan_fn": "p.237 fn6: 'Y. ...svabhāvaṃ'.",
+    "other": "With Pradhan's instrumental '-svabhāvena' plus a second 'na', the sentence has no predicate for kāyavākkarmaṇī. The MS reading 'viratisvabhāvena manaskarma' should be divided as viratisvabhāve na; Pradhan both kept -svabhāvena and added a 'na'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "viratisvabhāvena manaskarma (= viratisvabhāve na manaskarma)",
+    "Tib": "spong ba'i rang bzhin yin gyi ... yid kyi las ni ma yin",
+    "T1558": "是遠離體，意業不然",
+    "T1559": "離惡為性",
+    "Yaś": "na manaskarma viratisvabhāvaṃ"
+   },
+   "rationale": "The bahuvrīhi viratisvabhāve (neuter dual, agreeing with kāyavākkarmaṇī) is the predicate: 'body and speech acts have abstention as their nature, the mental act does not'. The MS has a single 'na' after -svabhāve. Pradhan's '-svabhāvena na' comes from misdividing that and adding a duplicate negation. Tibetan, Xuanzang and Yaśomitra's 'viratisvabhāvaṃ' all support the predicate construal."
+  },
+  {
+   "page": 237,
+   "pradhan": "kāyaśauceyaṃ vākśauceyaṃ ca",
+   "proposed": "kāyaśauceyaṃ vākśauceyaṃ manaḥśauceyaṃ ca",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.38b line 2 (right half): 'kāyaśauceyaṃ vākśauceyaṃ manaḥśauceyaṃ ca / tadetat tridhā śaucaṃ sarvaṃ', with manaḥśauceyaṃ clearly written.",
+    "tib": "D4090 198b-30: 'lus gtsang byed dang ngag gtsang byed dang yid gtsang byed dang / gtsang byed gsum'.",
+    "xuanzang": "名身語意三種清淨: all three.",
+    "paramartha": "有三種清淨，謂身清淨、口清淨、意清淨",
+    "yasomitra": "not quoted.",
+    "pradhan_fn": "none",
+    "other": "'trīṇi śauceyāni' needs three members; the parallel 'kāyamauneyaṃ vāṅmauneyaṃ manomauneyaṃ ca' and the kārikā 'tridhā śaucam' as well."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "kāyaśauceyaṃ vākśauceyaṃ manaḥśauceyaṃ ca",
+    "Tib": "lus gtsang byed dang ngag gtsang byed dang yid gtsang byed",
+    "T1558": "身語意三種清淨",
+    "T1559": "身清淨、口清淨、意清淨"
+   },
+   "rationale": "'Three śauceyas' are announced but only two are listed. The MS and all translations have the third, manaḥśauceyam. The word dropped by homoeoteleuton (-śauceyaṃ)."
+  },
+  {
+   "page": 237,
+   "pradhan": "duścaritamalāpakarṣaṇāttāvatkālamatyantaṃ vā",
+   "proposed": "duścaritakleśamalāpakarṣaṇāttāvatkālamatyantaṃ vā",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 4.38b line 3 (right half): '...duścaritakleśamalāpakarṣaṇāt tāvatkālam atyantaṃ vā // eṣā ca deśanā'; 'kleśamalā-' is clear.",
+    "tib": "D4090 199a-3: 'nyes par spyad pa'i nyon mongs pa'i dri ma spongs pa'i phyir' (kleśa present). D4095 is the same. D4091 'nyes par spyad pa'i dri ma' lacks it.",
+    "xuanzang": "暫永遠離一切惡行煩惱垢故名為清淨: 惡行煩惱垢.",
+    "paramartha": "能除遮惡行及惑污故，或暫或永: 惡行及惑污 (duścarita and kleśa-stain).",
+    "yasomitra": "y21074: 'tāvatkāladuścaritamalāpakarṣakaṃ sāsraveṇa sucaritatrayeṇa' paraphrases without kleśa. Not decisive.",
+    "pradhan_fn": "none (fn7 concerns vā/ca).",
+    "other": "Saṅghabhadra T1563 0878c14: 惡行煩惱垢."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "duścaritakleśamalāpakarṣaṇāt",
+    "Tib": "nyes par spyad pa'i nyon mongs pa'i dri ma",
+    "T1558": "惡行煩惱垢",
+    "T1559": "惡行及惑污",
+    "Yaś": "tāvatkāladuścaritamalāpakarṣakaṃ"
+   },
+   "rationale": "The MS, the Tibetan (D4090 and D4095), Xuanzang, Paramārtha and Saṅghabhadra all speak of removing the stain of duścarita and kleśa. Pradhan's text drops kleśa-. Yaśomitra's paraphrase is shorter but is a gloss, not a pratīka."
+  },
+  {
+   "page": 237,
+   "pradhan": "viparyayātsucaritam",
+   "proposed": "viparyayātsucaritam duścaritaviparyayāt sucaritam",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 4.38b line 11 (left part): '...ritaṃ / viparyayāt sucaritaṃ / duścaritaviparyayāt sucaritam iṣṭaṃ / kuśalaṃ kāyavāṅmanaskarmā...'. The kārikā pāda is followed by its bhāṣya restatement.",
+    "tib": "D4091 175b-9/10: 'bzlog pa legs par spyad pa'o/ / nyes par spyad pa las bzlog pa ni legs par spyad par 'dod de' = kārikā + bhāṣya 'duścaritaviparyayāt sucaritam iṣṭam'. D4090 199a-22 has the bhāṣya sentence.",
+    "xuanzang": "三妙行者，翻此應知 (summary only).",
+    "paramartha": "偈曰：翻此名善行。釋曰：由翻惡行應許為善行，謂善身口意業...: kārikā, then the bhāṣya 'duścaritaviparyayāt sucaritam iṣṭam'.",
+    "yasomitra": "not quoted.",
+    "pradhan_fn": "p.237 fn11: 'MS. ...caritamiṣṭaṃ'. Pradhan saw the MS ending but did not print the repeated clause.",
+    "other": "The usual bhāṣya pattern restates the kārikā with the gloss (duścarita-viparyayāt) before the list. 'iṣṭaṃ' belongs to the bhāṣya, not to the kārikā."
+   },
+   "ms_ref": [
+    {
+     "side": "4.38b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "viparyayāt sucaritaṃ / duścaritaviparyayāt sucaritam iṣṭaṃ",
+    "Tib": "bzlog pa legs par spyad pa'o / nyes par spyad pa las bzlog pa ni legs par spyad par 'dod de",
+    "T1559": "偈曰：翻此名善行。釋曰：由翻惡行應許為善行"
+   },
+   "rationale": "After the kārikā pāda 'viparyayāt sucaritam', the bhāṣya opens with 'duścaritaviparyayāt sucaritam iṣṭam: kuśalaṃ kāyavāṅmanaskarma ...'. The MS, the Tibetan and Paramārtha all have this clause. Pradhan's text skipped from sucaritam to sucaritam, which leaves 'iṣṭaṃ' attached to the kārikā."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 235,
+   "base": "ka-rmākṛṣṇamaśuklamavipākam",
+   "probably": "karmākṛṣṇamaśuklamavipākam"
+  },
+  {
+   "page": 235,
+   "base": "kliṣṭatvāt' kṛṣṇavipākaṃ",
+   "probably": "kliṣṭatvāt kṛṣṇavipākaṃ (stray mark)"
+  },
+  {
+   "page": 235,
+   "base": "tadvyacakṛṣṇamakliṣṭatvādaśuklaṃ",
+   "probably": "tadakṛṣṇamakliṣṭatvādaśuklaṃ (MS 4.37a l10 tad akṛṣṇam; Tib de ni ... mi gnag pa)"
+  },
+  {
+   "page": 236,
+   "base": "dhyānādvyānādvairāgyaṃ",
+   "probably": "dhyānāddhyānādvairāgyaṃ (Tib bsam gtan nas bsam gtan du)"
+  },
+  {
+   "page": 236,
+   "base": "prahāṇaṃ 'nānyena",
+   "probably": "prahāṇaṃ nānyena"
+  },
+  {
+   "page": 236,
+   "base": "dṛgdheyaṃ kṛṣṇamanye",
+   "probably": "dṛggheyaṃ kṛṣṇamanye (Yaś y21023 dṛggheyaṃ)"
+  }
+ ],
+ "notes": "MS sides 4.36b–4.38b are legible. (1) Pradhan brackets '[ārūpyāptaṃ kasmānnocyate?]' (p.235) and '[kiṃ punaḥ sarvamanāsravaṃ karma ... saṃvartate/]' as if they were supplements, but both are in the MS (4.37a l3, 4.37b l3) and in Tib/Xuanzang/Paramārtha. The brackets can be dropped and the text kept (fn24: the MS may lack kṣayāya in the second). (2) 'trividhasya kāyavāṅmanaskarmaṇo yatraiva' (p.235): Yaś's gloss (y20946) has 'trividhasya ca', and the Tib has 'dang'. The MS (4.37a l4, read on the image) has no ca and also drops kāya (fn8). Not proposed. (3) p.237 'kāyavāṅmauneye / manomauneyaṃ': Yaś reads -maune/-maunam (y21044-49, 'svārthe vṛddhividhānāt'), but the MS has -mauneye/-mauneyaṃ. Not proposed. (4) 'tāvatkālamatyantaṃ vā': Yaś ca; MS vā; Tib D4090 dang vs D4091 dam; Paramārtha 或...或. Left as is. (5) 'nāvaśyamakuśalaṃ kuśalena vyavakīryate/ kāmadhātau tasya balavattvāt': the Tibetan attaches kāmadhātau to the first clause, while Xuanzang and Paramārtha attach it to the reason. Ambiguous, not proposed. (6) At s8427 the MS (4.37b l7) has prahāṇāya, as Pradhan does; the Tib 'zad par byed pa' (kṣaya) does not justify a change."
+}

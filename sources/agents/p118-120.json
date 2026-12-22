@@ -1,0 +1,225 @@
+{
+  "chunk": "p118-120",
+  "proposals": [
+    {
+      "page": 118,
+      "pradhan": "pañcaskandhasaṃgṛhītā",
+      "proposed": "pañcaskandhasvabhāvāḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.8a line 3 checked: the MS reads pañcaskandhasaṃgṛhītā iti, as Pradhan prints it.",
+        "tib": "rnam par shes pa gnas pa bdun phung po lnga'i rang bzhin dag yin no (rang bzhin = svabhāva)",
+        "xuanzang": "前七識住五蘊為體 (體 = svabhāva)",
+        "paramartha": "七種識住五陰為性 (性 = svabhāva)",
+        "yasomitra": "y13644 pratīka: sapta ca vijñānasthitayaḥ paṃcaskaṃdhasvabhāvāḥ tat katham iti; y13645 paṃcaskaṃdhasvabhāvatveneṣṭāsu; y13677 paṃcaskaṃdhasvabhāvatvāt saptānāṃ vijñānasthitīnāṃ",
+        "pradhan_fn": "p.118 fn 2: Y. pañcaskandhasvabhāvāḥ",
+        "other": "The objection is that vijñāna is part of what the seven sthitis are made of. 'svabhāva' states that directly, while 'saṃgṛhīta' is the term of the catuṣkoṭi discussion that comes later."
+      },
+      "ms_ref": [{"side": "3.8a", "line": 3}],
+      "witnesses": {"MS": "pañcaskandhasaṃgṛhītā iti", "Tib": "phung po lnga'i rang bzhin dag", "T1558": "五蘊為體", "T1559": "五陰為性", "Yaś": "paṃcaskaṃdhasvabhāvāḥ (y13644)"},
+      "rationale": "Yaśomitra's pratīka and all three translations read svabhāva ('consisting of the five skandhas'), and the sentence is quoted as an authority. The MS's saṃgṛhītā is probably an echo of the nearby saṃgṛhīteṣu and saṃgrahe passages."
+    },
+    {
+      "page": 118,
+      "pradhan": "saṃkleśāya bhavanti/ tasmāccatasṛṣu",
+      "proposed": "saṃkleśāya bhavanti na tathā vijñānam/ tasmāccatasṛṣu",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.8a line 4 checked: the MS reads ...saṃkleśāya bhavanti / tasmāc catasṛṣu..., with no negative clause. It agrees with Pradhan.",
+        "tib": "D4090: ji ltar gzugs la sogs pa rnam par shes pa kun nas nyon mongs par byed pa yin pa ltar rnam par shes pa 'ba' zhig ni de lta ma yin te ('just as rūpa etc. ..., so is vijñāna alone not')",
+        "xuanzang": "然色等蘊一一能生種種喜染令識依著，獨識不然 (獨識不然 = 'vijñāna alone is not so')",
+        "paramartha": "若如色等，各各能起識染污，若單識不能為如此 (the same contrast is stated)",
+        "yasomitra": "y13652 naivaṃ kevalaṃ pṛthag vijñānaṃ. kiṃ. saṃkleśāya bhavatīty adhikṛtaṃ: he supplies the predicate of a negative correlative clause",
+        "pradhan_fn": "none",
+        "other": "In Pradhan's text 'yathā' has no correlative. The sentence 'tasmāc catasṛṣu ... kevalaṃ vijñānaṃ na sthitiḥ proktam' is complete on its own, so the 'na tathā' clause is missing, not supplied by the kārikā."
+      },
+      "ms_ref": [{"side": "3.8a", "line": 4}],
+      "witnesses": {"MS": "bhavanti / tasmāc catasṛṣu (no clause)", "Tib": "rnam par shes pa 'ba' zhig ni de lta ma yin te", "T1558": "獨識不然", "T1559": "若單識不能為如此", "Yaś": "naivaṃ kevalaṃ pṛthag vijñānaṃ ... saṃkleśāya bhavatīty adhikṛtam"},
+      "rationale": "The comparison 'yathā rūpādayo ... bhavanti' needs a correlative. All three translations have 'vijñāna (alone) is not so', and Yaśomitra comments on such a clause. The exact wording is uncertain (na tathā vijñānam, or naivaṃ kevalaṃ vijñānam), so this is entered as possible against the MS."
+    },
+    {
+      "page": 118,
+      "pradhan": "atha kathaṃ saptabhirvijñānasthitibhiścatasro",
+      "proposed": "atha kiṃ saptabhirvijñānasthitibhiścatasro",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.8a line 7 checked: the MS clearly reads atha kiṃ saptabhir vijñānasthiti...",
+        "tib": "yang ci rnam par shes pa gnas pa bdun gyis bzhi bsdus sam ... bzhis bdun bsdus (ci ... sam = kiṃ, a yes/no question)",
+        "xuanzang": "為七攝四、四攝七耶？ (a yes/no question)",
+        "paramartha": "為以七識住攝四識住不？為以四識住攝七識住不？ (a yes/no question)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The answer 'naiva hi saptabhiś catasro nāpi catasṛbhiḥ sapta' replies 'no' to an alternative question of the form kiṃ ... vā. It does not answer a 'how'."
+      },
+      "ms_ref": [{"side": "3.8a", "line": 7}],
+      "witnesses": {"MS": "atha kiṃ", "Tib": "yang ci ... sam", "T1558": "為...耶", "T1559": "為...不"},
+      "rationale": "The MS reads kiṃ, which marks the interrogative alternative 'are the four contained in the seven, or the seven in the four?'. All the translations agree, and so does the negative answer that follows. Pradhan's kathaṃ goes against his own manuscript."
+    },
+    {
+      "page": 119,
+      "pradhan": "ata eva upapadne",
+      "proposed": "ata eva upapādane",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.8b line 11 checked: the MS reads ata eva upapadne sādhukāritvād, as Pradhan prints it.",
+        "tib": "de nyid kyi phyir de dag skye ba la mdzes par byed pa'i phyir: 'skye ba la' (in birth) does not decide the form",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y13702 upapādane upapattau sādhukāritvāt",
+        "pradhan_fn": "p.119 fn 1: Y upapādane",
+        "other": "'upapadna' is not a regular formation. The etymology of upapāduka needs a noun upapāda/upapādana, and Yaśomitra glosses that noun as upapatti."
+      },
+      "ms_ref": [{"side": "3.8b", "line": 11}],
+      "witnesses": {"MS": "upapadne", "Tib": "skye ba la", "Yaś": "upapādane (y13702)"},
+      "rationale": "The MS form upapadne is not a regular word. Yaśomitra's pratīka upapādane provides the noun that the derivation of upapāduka ('excelling in upapādana') requires. Possible only, because the MS and Pradhan agree and the Tibetan does not decide."
+    },
+    {
+      "page": 119,
+      "pradhan": "prāptopapattivaśitve'pi",
+      "proposed": "prāptopapattivaśitvo'pi",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.9a line 6 checked: the MS reads prāptopapattivaśitvo(')pi jarāyujāṃ yoniṃ bhajate.",
+        "tib": "srid pa tha ma pa'i byang chub sems dpa' skye ba la dbang thob pa yang: an attributive of the bodhisattva",
+        "xuanzang": "後身菩薩得生自在而受胎生 (said of the bodhisattva)",
+        "paramartha": "最後生菩薩已至得，生自在 (said of the bodhisattva)",
+        "yasomitra": "y13747 prāptopapattivaśitvo 'pīty anena jarāyujopapattau karmabalātkārayogaṃ darśayati",
+        "pradhan_fn": "none",
+        "other": "This is a bahuvrīhi agreeing with caramabhaviko bodhisattvaḥ: 'though he has attained mastery over birth'."
+      },
+      "ms_ref": [{"side": "3.9a", "line": 6}],
+      "witnesses": {"MS": "prāptopapattivaśitvo 'pi", "Tib": "skye ba la dbang thob pa yang", "T1558": "得生自在", "T1559": "已至得，生自在", "Yaś": "prāptopapattivaśitvo 'pi (y13747)"},
+      "rationale": "The MS and Yaśomitra's pratīka both have the nominative bahuvrīhi qualifying the bodhisattva. Pradhan's locative abstract is unsupported and awkward."
+    },
+    {
+      "page": 119,
+      "pradhan": "prajāṃ vijñāya",
+      "proposed": "pūjāṃ vidhāya",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.9b line 3 checked: the MS clearly reads anye ca pūjāṃ vidhāya sahasraśaḥ svargaṃ ca prāptā apavargaṃ ceti.",
+        "tib": "mi rnams dang gzhan dag gis mchod pa byas nas ('having made worship')",
+        "xuanzang": "令無量人及諸異類一興供養千返生天及證解脫 (供養 = pūjā)",
+        "paramartha": "於中人及餘眾生作供養事竟 ('having done worship')",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The relics (śarīradhātu) are preserved so that people can worship them and gain heaven and liberation through the merit. 'prajāṃ vijñāya' makes no sense here."
+      },
+      "ms_ref": [{"side": "3.9b", "line": 3}],
+      "witnesses": {"MS": "pūjāṃ vidhāya", "Tib": "mchod pa byas nas", "T1558": "一興供養", "T1559": "作供養事竟"},
+      "rationale": "The MS and all three translations read 'having performed worship (pūjāṃ vidhāya)' at the relics. Pradhan's prajāṃ vijñāya is a misreading of the manuscript and gives no sense."
+    },
+    {
+      "page": 119,
+      "pradhan": "yadyapyupapādukānāṃ",
+      "proposed": "yadyupapādukānāṃ",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.9b lines 5–6 checked: the MS reads yadya | pyupapādukānāṃ across the line break, so it has api, as Pradhan prints it.",
+        "tib": "gal te rdzus te skye ba rnams kyi lus zhig pa med na ji ltar mdo las ... ('if ..., how ...?'; no 'kyang')",
+        "xuanzang": "若化生身如滅燈光死無遺者，何故契經說 ('if ...')",
+        "paramartha": "若化生眾生屍骸不可得，經中云何說 ('if ...')",
+        "yasomitra": "y13768 yady upapādukānām iti vistaraḥ",
+        "pradhan_fn": "p.119 fn 8: Y. omits api",
+        "other": "This is a conditional objection drawn from the preceding claim: 'if the body of apparitional beings does not visibly perish, how does the sūtra say the garuḍa carries off a nāga to eat it?'. Concessive 'yady api' does not fit 'katham'."
+      },
+      "ms_ref": [{"side": "3.9b", "line": 5}, {"side": "3.9b", "line": 6}],
+      "witnesses": {"MS": "yadyapy upapādukānāṃ", "Tib": "gal te ... na", "T1558": "若", "T1559": "若", "Yaś": "yady upapādukānām (y13768)"},
+      "rationale": "The objection is a plain conditional. Yaśomitra's pratīka and all three translations have 'if', not 'even though'. The MS supports Pradhan, so this is entered as possible."
+    },
+    {
+      "page": 120,
+      "pradhan": "sā hi dvigatī",
+      "proposed": "sā hi dve gatī",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.9b line 10 checked: the MS reads sā hi dvigatī tisṛṇāṃ ca pradeśaḥ, as Pradhan prints it.",
+        "tib": "de ni 'gro ba gnyis dang gsum gyi phyogs ('two gatis and part of three')",
+        "xuanzang": "三趣少分及二趣全",
+        "paramartha": "此具二道、三道中一分",
+        "yasomitra": "y13788 sā hi dve gatī iti narakagatir devagatiś ca",
+        "pradhan_fn": "p.120 fn 1: Y. dve gatī",
+        "other": "'dve gatī' (two gatis entire) parallels 'tisṛṇāṃ ca pradeśaḥ'. 'dvigatī' is not a regular form."
+      },
+      "ms_ref": [{"side": "3.9b", "line": 10}],
+      "witnesses": {"MS": "dvigatī", "Tib": "'gro ba gnyis", "T1558": "二趣全", "T1559": "具二道", "Yaś": "dve gatī (y13788)"},
+      "rationale": "Yaśomitra's pratīka has dve gatī, a numeral with a dual noun, which parallels 'tisṛṇāṃ ca pradeśaḥ'. The MS's dvigatī looks like a scribal compound form and is not regular Sanskrit. Possible, because the MS agrees with Pradhan."
+    },
+    {
+      "page": 120,
+      "pradhan": "upapattigato hyupapanna",
+      "proposed": "upagato hyupapanna",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.10a line 1 checked: the MS reads u-pa-pa-ga-to hyupapanna, i.e. upapagato (= Pradhan's fn 2). This is upagato with an extra pa, not upapattigato.",
+        "tib": "D4090: son pa ni byung ba yin na ('one who has gone is called arisen'); D4091: nye bar song ba ni skye zhes bya ba ('upagata is called upapanna')",
+        "xuanzang": "生謂當來所應至處，依所至義建立生名 (the name 'birth' is given from 'arriving')",
+        "paramartha": "若至所應至處方得名生",
+        "yasomitra": "y13803–05 pade gatyarthatvād iti. pada gatāv iti paṭhyate. tenopapannaśabdasyopagatārthaṃ darśayati",
+        "pradhan_fn": "p.120 fn 2: MS. upapagato",
+        "other": "The next sentence, 'na cāyaṃ gamyadeśam upagato 'ntarābhavas tasmān nopapannaḥ', applies exactly the equation upapanna = upagata."
+      },
+      "ms_ref": [{"side": "3.10a", "line": 1}],
+      "witnesses": {"MS": "upapagato", "Tib": "son pa / nye bar song ba", "T1558": "依所至義建立生名", "T1559": "若至所應至處方得名生", "Yaś": "upapannaśabdasyopagatārthaṃ (y13805)"},
+      "rationale": "The argument derives upa-panna from √pad 'go' and so equates it with upa-gata. The sentence after it uses 'upagato'. The MS's upapagato is upagato with a dittographic pa, and Pradhan's upapattigato is a conjecture that spoils the etymology."
+    },
+    {
+      "page": 120,
+      "pradhan": "kathaṃ tāvatsiddham",
+      "proposed": "kathaṃ tāvadasiddham",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.10a line 10 checked: the MS clearly reads kathaṃ tāvad asiddhaṃ sahaikatra dvayābhāvāt.",
+        "tib": "re zhig ji ltar ma grub ce na ('how, first, is it unestablished?')",
+        "xuanzang": "言像不成故非喻者 (the 'not established' argument)",
+        "paramartha": "云何非成實？",
+        "yasomitra": "y13861 kathaṃ tāvad asiddham iti. y13863 asiddhatāyuktiṃ tāvad darśayann āha",
+        "pradhan_fn": "none",
+        "other": "This takes up the first of the two objections, 'asiddhatvāt'. 'tāvat' marks it as the first."
+      },
+      "ms_ref": [{"side": "3.10a", "line": 10}],
+      "witnesses": {"MS": "tāvad asiddhaṃ", "Tib": "ji ltar ma grub", "T1559": "云何非成實", "Yaś": "kathaṃ tāvad asiddham (y13861)"},
+      "rationale": "The passage explains why the reflection is asiddha (kārikā: pratibimbam asiddhatvāt). The MS, Yaśomitra and the translations all read asiddham. Pradhan's 'siddham' reverses the sense."
+    },
+    {
+      "page": 120,
+      "pradhan": "digbhedavyavasthite rekasminvāpyambudeśe",
+      "proposed": "digbhedavyavasthitairekasminvāpyambudeśe",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.10b line 2 checked: the MS reads digbhedavyavasthite rekasmin..., i.e. -sthite with r-, without a clear ai sign. Most likely this is -sthitair ekasmin with the second mātrā lost.",
+        "tib": "phyogs tha dad pa na gnas pa rnams kyi ... phan tshun dmigs te ('by those standing in different directions ... are perceived mutually')",
+        "xuanzang": "居兩岸者互見分明 (persons standing on the two banks)",
+        "paramartha": "復次別方定故 (no help on the form)",
+        "yasomitra": "y13888 digbhedavyavasthitaiḥ puruṣair ekair uttaradigvyavasthitair itarair dakṣiṇadigvyavasthitaiḥ",
+        "pradhan_fn": "p.120 fn 5: Y. ...sthite... (as OCR'd)",
+        "other": "An agent is needed with 'anyonyaṃ pratibimbakam upalabhyate'. 'vyavasthite rekasmin' is not grammatical."
+      },
+      "ms_ref": [{"side": "3.10b", "line": 2}],
+      "witnesses": {"MS": "digbhedavyavasthite(r)ekasmin", "Tib": "phyogs tha dad pa na gnas pa rnams kyis", "T1558": "居兩岸者", "Yaś": "digbhedavyavasthitaiḥ puruṣaiḥ (y13888)"},
+      "rationale": "Yaśomitra glosses an instrumental plural 'by people standing in different directions', which is the agent of upalabhyate, and the Tibetan and Xuanzang also mean persons. The printed '-sthite rekasmin' is ungrammatical. The r- shows that the instrumental -sthitair ekasmin was intended."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 119, "base": "nāgasuparṇi prabhṛtayaḥ", "probably": "nāgasuparṇiprabhṛtayaḥ"},
+    {"page": 119, "base": "pretā api jarāyujāḥ // 6 //", "probably": "pretā api jarāyujāḥ //9//"},
+    {"page": 119, "base": "sthavi-rau", "probably": "sthavirau"},
+    {"page": 120, "base": "ko'yamantarābhāvo nāma", "probably": "ko'yamantarābhavo nāma (MS 3.9b l.10 antarābhavo)"},
+    {"page": 120, "base": "deśāntaropapattisaṃprāptaye' so'ntarābhava", "probably": "deśāntaropapattisaṃprāptaye so'ntarābhava"},
+    {"page": 120, "base": "[kathamayaṃ jātaśca nāma nacopapa-nno", "probably": "kathamayaṃ jātaśca nāma na copapanno"},
+    {"page": 120, "base": "[vicchinno'pi", "probably": "vicchinno'pi"},
+    {"page": 120, "base": "[kathaṃ tāvatsiddham", "probably": "kathaṃ tāvat... (stray bracket; see proposal)"}
+  ],
+  "notes": "All relevant MS sides (3.7b–3.10b) are legible, and every reading cited was checked on the image. Not proposed: 'atha kimarthaṃ ... api caināṃ siddhiṃ' (MS 3.9a l.7–8 has api caināṃ, which can be construed). 'krauñcīnirjātau' (Yaś) vs 'kroñcīniryātau' is a lexical variant, not clearly better. 'ye ca dharmāḥ' (Yaś) vs 'ye dharmāḥ' is trivial. 'parikalpayāmāsa' (the MS also has -āmāsa): Xuanzang's 仰測 might point to 'parikalpayāmaḥ', but the evidence is too weak. The automatic alignment is roughly right in this stretch, but s4351 and s4353–55 are shifted by about a sentence in the Chinese."
+}

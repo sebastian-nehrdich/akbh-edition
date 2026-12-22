@@ -1,0 +1,151 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  379,
+  392
+ ],
+ "pages_read": [
+  379,
+  380,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392,
+  393,
+  394
+ ],
+ "notes_seen": 3,
+ "items": [
+  {
+   "jp_page": 385,
+   "printed_page": "三八三",
+   "note": "1",
+   "quote": "チベット訳は「ということは、〔無為が〕因でないと説かれているのである」と解される。原文の原写本には、paryāyeṇā hetur とあり、校訂者はそれを称友疏によって paryāyeṇa hetur と修正した。もしそれを paryāyeṇāhetur と読むならチベット訳と一致する。意味はどちらでも通じ得るが、あとの文章との続き具合からいって、やはりチベット訳の方が少し不自然である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 91,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "uktaṃ tu paryāyeṇa hetur",
+   "new": "uktaṃ tu paryāyeṇāhetur",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Note marker (1) is in the translation on PDF p. 380 (printed 376); the note itself is printed on PDF p. 385. MS reads paryāyeṇā hetur (Pradhan fn. 8), which Pradhan corrected to paryāyeṇa hetur following Yaśomitra. The book says that reading paryāyeṇāhetur (= MS divided differently) would agree with the Tibetan ('it is said to be a non-cause'), but it concludes that the Tibetan reading fits the following argument slightly less well. So it keeps Pradhan's text and only discusses the alternative. Benchmark use: an alternative that was considered, not an adopted emendation. Audit: MS reading paryāyeṇā hetur and paryāyeṇāhetur checked on the page image (PDF 385).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 391,
+   "printed_page": "三八九",
+   "note": "1",
+   "quote": "旧訳は「次に」以下を欠く。新訳は「取果与果其義云何、能為彼種故名取果、正与彼力故名与果」とある。新訳の文のようでなければ完全でないように見える。旧訳が全くこれを欠いているところから見て、或いはこの文節はあとから挿入されたのかも知れない。そうだとして考えると、挿入の場所がやや適当でないように思われる。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 97,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati/ tasya bījabhāvopagamāt",
+   "new": null,
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The note continues on PDF p. 394 (printed 390), read only to complete it. The book says the sentence 'kathaṃ punaḥ phalaṃ pratigṛhītaṃ bhavati / tasya bījabhāvopagamāt' looks incomplete without the matching explanation of giving a fruit (dāna) that Xuanzang has. Paramārtha omits the whole sentence, so it may be a later insertion in a slightly odd place. The book proposes no Sanskrit wording, so new is null. Pradhan fn. 2 says Yaśomitra reads ...gamanāt and notes that some manuscripts lack this passage. Audit: note text checked on the page image (PDF 391).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 392,
+   "printed_page": "三八八",
+   "note": "text",
+   "quote": "〔この同類・遍行二因の果である等流果は〕因の無間に〔未来正生位において〕生ずることがあるからである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 96,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "samanantaranivarttanāt",
+   "new": "samanantaranirvartanāt",
+   "already": false,
+   "evidence": [
+    "other: implied by translation"
+   ],
+   "stance": "suggests",
+   "comment": "Tacit: 生ずる ('is produced') presupposes nirvartanāt, against Pradhan's nivarttanāt (MS nivarttamānāt, Pradhan fn. 4). No note in the book. Marked uncertain because it is only implied by the translation.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 392,
+   "printed_page": "三八八",
+   "note": "text",
+   "quote": "しかし、果が既に〔現在に〕生じた時はこれら二〔因〕は共に過去になっている。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 96,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "nivṛtte tu phale",
+   "new": "nirvṛtte tu phale",
+   "already": false,
+   "evidence": [
+    "other: implied by translation"
+   ],
+   "stance": "suggests",
+   "comment": "Tacit: 果が既に生じた時 ('when the fruit has been produced') presupposes nirvṛtte, against Pradhan's nivṛtte ('ceased'). No note. Marked uncertain because it is only implied by the translation.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 391,
+   "printed_page": "三八九",
+   "note": "text",
+   "quote": "無覆無記なる〔同類因〕については順後句がある。〔すなわち、〕与果する〔因〕は〔必らず〕取〔果〕もするが、取〔果〕しても与〔果〕はしない〔因〕があるであろう。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 97,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "yāstāvat dadāti",
+   "new": "yas tāvad dadāti",
+   "already": false,
+   "evidence": [
+    "other: implied by translation"
+   ],
+   "stance": "suggests",
+   "comment": "Tacit: 与果する〔因〕は (the cause that gives) presupposes masculine yas tāvad, referring to the sabhāgahetu (pratigṛhṇāty api saḥ), against Pradhan/our yāstāvat. No note. Possibly only a misprint in Pradhan or our transcription; check the print.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 379,
+   "printed_page": "三七七",
+   "note": "text",
+   "quote": "㈡すでに生起した随眠と生種とが滅し、択（法を弁別する慧の作用）の力によって他の〔随眠と生種〕が生起しないのが、択滅である。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 92,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "utpannānuśayajanmanirodhaḥ pratisaṃkhyābalenā",
+   "new": "utpannānuśayajanmanirodhe pratisaṃkhyābalenā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "other: implied by translation"
+   ],
+   "stance": "suggests",
+   "comment": "Tacit and low confidence: 滅し、…生起しないのが ('when … have ceased, the non-arising … is') fits the locative nirodhe that Yaśomitra reads (Pradhan fn. 2: Y. nirodhe), against Pradhan's nominative nirodhaḥ. No note in the book. The Japanese could also be a loose rendering of Pradhan's two juxtaposed nominatives. Our transcription has a decomposed character here; old copied from it.",
+   "audit": "added"
+  }
+ ]
+}

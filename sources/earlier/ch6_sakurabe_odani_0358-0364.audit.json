@@ -1,0 +1,39 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  358,
+  364
+ ],
+ "pages_read": [
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364
+ ],
+ "notes_seen": 15,
+ "items": [
+  {
+   "jp_page": 363,
+   "printed_page": "341",
+   "note": "7",
+   "quote": "(7) trih parivarttanāt は AKVy により trih-parivarttanāt に訂正。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 371,
+   "pradhan_line": 17,
+   "cited_ref": "AKVy lemma (称友疏 section, AKVy 580, 25ff.)",
+   "old": "satyānāṃ triḥ parivarttanāt",
+   "new": "satyānāṃ triḥparivarttanāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note text on PDF p.363 (printed 343); note mark (7) on p.361 (printed 341) on the lemma 「三たび転ずることによるのであるとは」 inside the 称友疏 section (AKVy 580,25ff., started p.358), so it most likely concerns the Vyākhyā lemma. Kept as uncertain because the cited spelling 'parivarttanāt' (double tt) matches Pradhan 371.17-18 (triḥ pari-/varttanāt), not Wogihara. Word-division only. Audit: re-read pp.358-364 from images. Other notes rightly excluded: (2)-(4),(11),(12) only record AKBh parijñeyam/praheyam vs AKVy/Shastri parijñātavyam/prahātavyam (no AKBh emendation; cf. Pradhan fn. 3-4 'Y.'); (5),(14) Tib renderings; (6) corrects the sūtra quotation in AKVy (caksū-rūpāni yāvan mano-dharmās -> cakṣūrūpāṇi yāvan mano dharmās; AKVy forms, AKBh parallel at Pradhan 295 reads cakṣū rūpāṇi yāvat mano dharmā); (8)-(10) Fabao; (13) parijñāna-kriyām -> parijñānādi-kriyām by Tib is AKVy wording, absent from AKBh; (15) interpretation of pra (AKBh 424,11 cited only as parallel). Note (1) on p.364 belongs to section e, its text lies after this range.",
+   "audit": "kept"
+  }
+ ]
+}

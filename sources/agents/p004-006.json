@@ -1,0 +1,314 @@
+{
+ "chunk": "p004-006",
+ "proposals": [
+  {
+   "page": 4,
+   "pradhan": "duḥkhādīnāmāryasatyānāṃ pratisaṃkhyānaṃ pratisaṃkhyā",
+   "proposed": "duḥkhādīnām āryasatyānāṃ pratipratisaṃkhyānaṃ pratisaṃkhyā",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.3a line 7: '...satyānāṃ prati pratisaṃkhyānaṃ pratisaṃkhyā prajñāviśeṣas te-' with prati written twice.",
+    "tib": "Two Tibetan versions differ. D4090 28a: 'so sor rtog pa ni so sor brtags pa' (so sor alone). The D4091 96b version: 'yang dang yang du brtags pa ni so sor brtags pa', 'repeated examination', which renders a reduplicated prati-prati.",
+    "xuanzang": "各別簡擇四聖諦 ('examines the four noble truths each separately'), distributive sense of prati.",
+    "paramartha": "各數簡擇苦等聖諦 ('examines each of the noble truths, suffering etc.'), distributive.",
+    "yasomitra": "The Wogihara text available here has no pratīka of this word (y764 starts at duḥkhādīnām āryasatyānām). Pradhan fn1 reports Y. 'prati pratisaṃkhyānaṃ'.",
+    "pradhan_fn": "p.4 fn1: Y. प्रति प्रतिसंख्यानं",
+    "other": "The gloss explains the prefix prati- of pratisaṃkhyā distributively ('examining each truth in turn'). Glossing pratisaṃkhyā with pratisaṃkhyāna would be nearly circular."
+   },
+   "ms_ref": [
+    {
+     "side": "1.3a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "prati pratisaṃkhyānaṃ",
+    "Tib": "yang dang yang du brtags pa (D4091 version) / so sor rtog pa (D4090)",
+    "T1558": "各別簡擇",
+    "T1559": "各數簡擇",
+    "Yaś": "prati pratisaṃkhyānaṃ (per Pradhan fn1)"
+   },
+   "rationale": "The MS and Yaśomitra (as Pradhan himself reports) both read prati-pratisaṃkhyānam, and the translations render the distributive sense ('each truth separately'). Pradhan's text drops the reduplicated prati, which carries the etymology the gloss is meant to give."
+  },
+  {
+   "page": 4,
+   "pradhan": "yāni rūpāṇi śabdagandharasaspraṣṭavyāni cātyayante",
+   "proposed": "yāni rūpāntarāṇi śabdagandharasaspraṣṭavyāni cātyayante",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.3b line 5: '...cakṣurmanaso yāni rūpāṇi śabdagandharasaspraṣṭavyāni cātyaya-'. The MS reads rūpāṇi, as Pradhan does.",
+    "tib": "D4090: 'gzugs gzhan pa rnams dang sgra dang...' ('the other visible forms and sounds...'), which presupposes rūpāntarāṇi. The D4091 version has 'gzugs gzhan rnams' as well.",
+    "xuanzang": "餘色聲香味觸等謝 ('the other colours, sounds... pass away').",
+    "paramartha": "餘色聲香味觸等悉有即謝 ('the other colours...').",
+    "yasomitra": "y850: 'yāni rūpāntarāṇi gṛhyamāṇāt nīlād anyāni nīlāntarapītalohitāvadātādīni...' His pratīka reads rūpāntarāṇi and he glosses it 'other than the blue being grasped'.",
+    "pradhan_fn": "p.4 fn4: Y. रूपान्तराणि",
+    "other": "The example concerns someone whose eye and mind are fixed on one visible form (ekarūpavyāsakta-). Only the other forms pass away without the five consciousnesses arising for them. 'yāni rūpāṇi' would include the attended form, which is in fact seen."
+   },
+   "ms_ref": [
+    {
+     "side": "1.3b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "yāni rūpāṇi",
+    "Tib": "gzugs gzhan pa rnams",
+    "T1558": "餘色",
+    "T1559": "餘色",
+    "Yaś": "yāni rūpāntarāṇi (y850)"
+   },
+   "rationale": "The argument needs 'the other forms': the form one is absorbed in is cognised, so it does not belong to the forms whose consciousnesses can never arise. Yaśomitra's pratīka, the Tibetan and both Chinese versions all have 'other'. The MS has lost -antar-, probably by haplography after ekarūpa-."
+  },
+  {
+   "page": 4,
+   "pradhan": "nahi te satyāatītaṃ viṣayamālambayitumiti",
+   "proposed": "na hi te śaktā atītaṃ viṣayam ālambayitum iti",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.3b line 7: 'na hi te satyā atītaviṣayam ālambayitum iti'. The akṣara after sa looks like the ta+ya ligature of this hand, so the MS has the non-word satyā, which Pradhan reproduces. In this script śa/sa and kta/tya are easily confused, so satyā is most easily explained as a miscopy of śaktā.",
+    "tib": "D4090: 'de dag 'das pa'i yul la dmigs pa'i mthu med pa'i phyir ro' ('because they have no capacity to take a past object'): mthu = sāmarthya/śakti.",
+    "xuanzang": "由彼不能緣過去境 ('because they cannot take a past object').",
+    "paramartha": "五識無有功能緣過去塵為境 ('the five consciousnesses have no capacity to take a past object').",
+    "yasomitra": "y860 pratīka: 'na hi te samarthā iti vistaraḥ'. y861 gloss: 'na hi te pañca vijñānakāyā atītaṃ viṣayaṃ ... śaktā grahītuṃ'.",
+    "pradhan_fn": "p.4 fn6: Y. समर्था",
+    "other": "The sentence picks up the preceding 'na śakyaṃ punar utpattum'. satyā gives no sense."
+   },
+   "ms_ref": [
+    {
+     "side": "1.3b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "satyā atīta-",
+    "Tib": "mthu med pa",
+    "T1558": "不能",
+    "T1559": "無有功能",
+    "Yaś": "na hi te samarthā (y860); gloss śaktā (y861)"
+   },
+   "rationale": "satyā is not a word here. Every witness that can be read requires 'able/capable'. śaktā accounts best for the MS letters (s/ś, ty/kt) and is Yaśomitra's own gloss, but samarthā (his pratīka) is the alternative reading. Either way Pradhan's satyā must go."
+  },
+  {
+   "page": 5,
+   "pradhan": "ya upādānaskandhāḥ skandhā api te syuḥ skandhā eva nopādānaskandhāḥ",
+   "proposed": "ya upādānaskandhāḥ skandhā api te / syuḥ skandhā eva nopādānaskandhāḥ",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.4a line 9: '...skandhā api te syuḥ skandhā eva nopādānaskandhāḥ' with no daṇḍa between te and syuḥ. The MS does not mark the boundary.",
+    "tib": "D4090: 'nye bar len pa'i phung po lnga gang dag yin pa de dag ni phung po yang yin no/ phung po dag kho na yin la nye bar len pa'i phung po ma yin pa dag kyang yod de/' The first clause ends with 'yin no'. The second starts the new sentence, and 'yod de' renders syuḥ ('there are/may be').",
+    "xuanzang": "謂立取蘊亦名為蘊。或有唯蘊而非取蘊，謂無漏行。 Two sentences, with 或有 ('there may be') = syuḥ opening the second.",
+    "paramartha": "是有取可說名陰有。但陰非取，謂無流有為: two clauses.",
+    "yasomitra": "Not commented directly (y1076 kiṃ siddham iti...).",
+    "pradhan_fn": "none",
+    "other": "syuḥ is existential and opens the second statement ('there may be skandhas that are only skandhas'). Printed without a break, the text invites 'te syuḥ' ('they would be'), which blurs the two-part statement."
+   },
+   "ms_ref": [
+    {
+     "side": "1.4a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "skandhā api te syuḥ skandhā eva (no daṇḍa)",
+    "Tib": "...phung po yang yin no/ phung po dag kho na ... yod de",
+    "T1558": "亦名為蘊。或有唯蘊",
+    "T1559": "可說名陰有。但陰非取"
+   },
+   "rationale": "The passage makes two statements: the upādānaskandhas are also skandhas, and there may be (syuḥ) skandhas that are not upādānaskandhas, namely the pure saṃskāras. The Tibetan and Chinese divide after te and render syuḥ with the second clause. A daṇḍa after te gives the right construal."
+  },
+  {
+   "page": 5,
+   "pradhan": "lakṣyata iti lokaḥ",
+   "proposed": "lujyata iti lokaḥ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 1.4b line 1. In the MS kārikā 8cd and the glosses on duḥkha, samudaya and loka were left out of the text and added in the top margin, which is partly cut off in the photograph. The end is legible: '...samudayaḥ / l[a]kṣyata iti lo[kaḥ]'. The akṣara after la is unclear but looks like kṣ(y)a, so the MS most likely has lakṣyata, as Pradhan prints it.",
+    "tib": "D4090: ''jig pas na 'jig rten no' ('because it is destroyed, it is the world'); D4095: 'skad cig re rer 'jig pas na'. 'jig = lujyate.",
+    "xuanzang": "亦名世間，可毀壞故 ('because it is liable to destruction').",
+    "paramartha": "破壞故名世間 ('because it breaks up').",
+    "yasomitra": "y1129 pratīka: 'lujyata iti loka iti'. y1131–1135 quote the sūtra 'lujyate pralujyate tasmāl loka' and explain that the root luj is meant, with k substituted for j by nirukta.",
+    "pradhan_fn": "p.5 fn6: Y. लुप्यत (as OCR'd; presumably लुज्यत)",
+    "other": "The canonical etymology of loka in this school is from luj- 'to crumble'. lakṣyate would fit any knowable dharma, including the path, and so would not yield a paryāya restricted to sāsrava dharmas."
+   },
+   "ms_ref": [
+    {
+     "side": "1.4b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "lakṣyata iti lokaḥ (margin, partly cut)",
+    "Tib": "'jig pas na 'jig rten",
+    "T1558": "可毀壞故",
+    "T1559": "破壞故",
+    "Yaś": "lujyata iti loka iti (y1129)"
+   },
+   "rationale": "Yaśomitra's pratīka and his discussion of the sūtra etymology, the Tibetan and both Chinese translations all read 'it crumbles' (lujyate). lakṣyata is a scribal corruption of an unfamiliar form into a familiar one (ज्य > क्ष्य), and it loses the point of the etymology."
+  },
+  {
+   "page": 6,
+   "pradhan": "yānyetāni cakṣurādīnyuktāni' tadvijñānāśrayā",
+   "proposed": "atha vā yāny etāni cakṣurādīny uktāni tadvijñānāśrayā",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 1.4b line 10: '...rūpaprasāda iti vistaraḥ // yāny etāni cakṣurādīny uktāni'. The MS has no atha vā, so Pradhan follows the MS.",
+    "tib": "D4090 30a: 'yang na mig la sogs pa 'di dag smos pa gang dag yin pa / de dag rnams kyi rnam shes rten...' (yang na = atha vā).",
+    "xuanzang": "或復彼者，謂前所說眼等五根 ('Or else, \"those\" means the five faculties described before').",
+    "paramartha": "復次前已說眼等五根 ('Again/alternatively, the five faculties already described').",
+    "yasomitra": "y1210–1211: 'atha vā yānīti vistaraḥ. atha vā tacchabdena indriyāṇy abhisaṃbadhyante...' He explains that this is a second interpretation (vyākhyānāntaram, y1217).",
+    "pradhan_fn": "p.6 fn1: Y. adds अथवा",
+    "other": "The first explanation takes tad- in tadvijñānāśrayāḥ as the objects (rūpādi). This sentence takes it as the faculties (cakṣurādi). It is an alternative construal and needs a marker."
+   },
+   "ms_ref": [
+    {
+     "side": "1.4b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vistaraḥ // yāny etāni (no atha vā)",
+    "Tib": "yang na",
+    "T1558": "或復",
+    "T1559": "復次",
+    "Yaś": "atha vā yānīti vistaraḥ (y1210)"
+   },
+   "rationale": "The bhāṣya gives a second reading of the kārikā (tad = the faculties, not the objects). Yaśomitra's pratīka, the Tibetan and both Chinese versions mark it with 'or'. Without atha vā the passage reads as a mere repetition of the kārikā. The MS has lost the word."
+  },
+  {
+   "page": 6,
+   "pradhan": "evaṃ kṛtvā prakaraṇagrantho'pyanuvṛtto bhavati",
+   "proposed": "evaṃ ca kṛtvā prakaraṇagrantho 'py anuvṛtto bhavati",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.4b line 11: '...ity arthaḥ / evaṃ ca kṛtvā prakaraṇagrantho 'py anuvṛtto bhavati'. The MS has ca.",
+    "tib": "D4090: 'de ltar bshad na rab tu byed pa las ... mthun par 'gyur ro': no particle that helps here.",
+    "xuanzang": "如是便順《品類足論》: no help for the particle.",
+    "paramartha": "若立此義，則順《分別道理論》: no help.",
+    "yasomitra": "y1219 pratīka: 'evaṃ ca kṛtvā prakaraṇagrantho 'py anuvṛtta iti vistaraḥ'.",
+    "pradhan_fn": "none",
+    "other": "'evaṃ ca kṛtvā' is the standard idiom of the Kośabhāṣya for 'and on this view'."
+   },
+   "ms_ref": [
+    {
+     "side": "1.4b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "evaṃ ca kṛtvā",
+    "Yaś": "evaṃ ca kṛtvā (y1219)"
+   },
+   "rationale": "Both the MS, which is Pradhan's own base, and Yaśomitra's pratīka read evaṃ ca kṛtvā. The omission of ca in Pradhan appears to be a slip. The change is small, but the witnesses are unanimous and the idiom is standard."
+  },
+  {
+   "page": 6,
+   "pradhan": "astyubhayasya tatra prajñānāt",
+   "proposed": "ubhayasya tatra prajñānāt",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked, 1.5a line 10: '...ubhayathā vidyate / asty ubhayasya tatra prajñānāt / jñānārtho hy eṣa vidir na sattārthaḥ'. The MS does have asty. On the line above (line 9), close by, stands 'asty ubhayathā pariśiṣṭaṃ rūpāyatanam'.",
+    "tib": "D4090 30b: 'de la gnyi ga mngon pa'i phyir te' ('because both are apparent there'), with nothing for asti.",
+    "xuanzang": "由於此中俱可知故 ('because both are knowable in it'), with nothing for asti.",
+    "paramartha": "此二色於一塵中現故 ('because these two appear in one object'), with nothing for asti.",
+    "yasomitra": "y1289 pratīka: 'ubhayasya tatra prajñānāt', glossed 'varṇasaṃsthānasya tatra grahaṇāt'. No asti.",
+    "pradhan_fn": "none",
+    "other": "The next sentence states that vidyate here means 'is known', not 'exists' (jñānārtho hy eṣa vidir na sattārthaḥ). An answer beginning with 'asti' ('it exists') runs against that very point."
+   },
+   "ms_ref": [
+    {
+     "side": "1.5a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "asty ubhayasya tatra prajñānāt",
+    "Tib": "de la gnyi ga mngon pa'i phyir",
+    "T1558": "由於此中俱可知故",
+    "T1559": "此二色於一塵中現故",
+    "Yaś": "ubhayasya tatra prajñānāt (y1289)"
+   },
+   "rationale": "Only the MS has asti. Yaśomitra's pratīka and all three translations begin the answer with ubhayasya. The asti is probably a dittography of 'asty ubhayathā' on the line above. It also contradicts the immediately following claim that vid here means knowing, not existing. Since the MS is the only Sanskrit witness to the bhāṣya, the deletion is offered as possible."
+  },
+  {
+   "page": 6,
+   "pradhan": "punarmanojñāmanojñabhedādaṣṭavidho bhavati",
+   "proposed": "sa punar manojñāmanojñabhedād aṣṭavidho bhavati",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 1.5b line 1: '...sattvāsattvākhyaś ceti caturvidhaḥ / sa punar manojñāmanojñabhedād aṣṭavidho bhavati'. The MS has sa.",
+    "tib": "D4090 30b: 'de yang yid du 'ong ba dang yid du mi 'ong ba'i bye brag gis rnam pa brgyad du 'gyur ro' (de yang = sa punar). D3866 has 'yang de nyid'.",
+    "xuanzang": "此復可意及不可意差別成八 (此復 = sa punar).",
+    "paramartha": "此聲由可愛、非可愛差別，故成八種 (此聲 = sa).",
+    "yasomitra": "y1340 paraphrases: 'caturvidhaḥ śabdo manojñāmanojñabhedāt punar aṣṭavidho bhavati'. He supplies the subject (śabdaḥ) himself, so this does not show sa.",
+    "pradhan_fn": "none",
+    "other": "The pronoun resumes the fourfold sound as subject of the next division."
+   },
+   "ms_ref": [
+    {
+     "side": "1.5b",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "sa punar",
+    "Tib": "de yang",
+    "T1558": "此復",
+    "T1559": "此聲",
+    "Yaś": "caturvidhaḥ śabdo ... punar (paraphrase)"
+   },
+   "rationale": "The MS reads sa punar, and the Tibetan (de yang) and both Chinese versions (此復, 此聲) render a resumptive pronoun. Pradhan's text drops sa, apparently by oversight."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 4,
+   "base": "[kiṃ punareka eva",
+   "probably": "kiṃ punar eka eva (stray '[' pencil mark)"
+  },
+  {
+   "page": 5,
+   "base": "dṛṣṭisyānaṃ bhavaśca te //8//",
+   "probably": "dṛṣṭisthānaṃ bhavaś ca te (स्था misread as स्या by OCR)"
+  },
+  {
+   "page": 5,
+   "base": "cakṣuḥśrotraghrāṇajihvākāyendriyāṇa",
+   "probably": "cakṣuḥśrotraghrāṇajihvākāyendriyāṇi (MS indriyāṇi)"
+  },
+  {
+   "page": 5,
+   "base": "rūpaprasādāścakṣurādayaḥ //6//",
+   "probably": "rūpaprasādāś cakṣurādayaḥ //9// (kārikā 9; ९ read as ६)"
+  },
+  {
+   "page": 6,
+   "base": "cakṣurādīnyuktāni' tadvijñānāśrayā",
+   "probably": "cakṣurādīny uktāni tadvijñānāśrayā (stray ')"
+  },
+  {
+   "page": 6,
+   "base": "viṃśatidhā ,",
+   "probably": "viṃśatidhā (stray ',')"
+  },
+  {
+   "page": 6,
+   "base": "śabdastvaṣṭavidhaḥ\"",
+   "probably": "śabdas tv aṣṭavidhaḥ (stray quotation mark)"
+  },
+  {
+   "page": 6,
+   "base": "vidyete\" ityapare",
+   "probably": "an unmatched closing quotation mark; an opening mark before ātapālokāv is presumably lost in transcription"
+  }
+ ],
+ "notes": "Sides 1.3a–1.5b are all legible, and all MS readings cited were checked on the images. In 1.4b the kārikā 8cd (duḥkhaṃ samudayo ...) and the glosses on duḥkha, samudaya and loka are a marginal addition in the top margin (OCR line 1), largely cut off in the photograph. The main text jumps from 'saraṇāḥ sāsravavat' to 'dṛṣṭir asmiṃs tiṣṭhati...'. Considered and rejected: (1) 'dugdhendhanavat' (p.5): the MS (1.4a line 2) clearly has dugdhendhanavat. Yaśomitra comments only on dugdhavat, and Paramārtha's 獨陀 renders only dugdha, but Pradhan notes Y. knows dugdhavat as 'one of the readings', so it is left as is, though the editor may want to weigh it. (2) 'virudhyeta' (MS and Y. virudhyate): different, not better. (3) 'yattūktaṃ' (Y. yaduktaṃ): not checked on the image; insignificant. (4) 'kila' (MS kilārtha per fn4): not adopted. The Tibetan alignment is good throughout. Most D4091/D4095 lines are parallel Tibetan versions and are cited only where they differ."
+}

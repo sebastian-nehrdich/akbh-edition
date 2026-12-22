@@ -1,0 +1,158 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  365,
+  371
+ ],
+ "pages_read": [
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370,
+  371
+ ],
+ "notes_seen": 13,
+ "items": [
+  {
+   "jp_page": 366,
+   "printed_page": "346",
+   "note": "1",
+   "quote": "anāgāmi phala- は平川索引により anāgāmiphala- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 372,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 372, 1 (section heading)",
+   "old": "vītarāgasyānāgāmiphalaprāptir",
+   "new": "vītarāgasyānāgāmiphalaprāptir",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on PDF p.364 (printed 344), at 不還果 in the translation of the bhāṣya on 55b. Pradhan breaks the word at the line end (anāgāmi-/phala); our transcription already joins it."
+  },
+  {
+   "jp_page": 366,
+   "printed_page": "346",
+   "note": "3",
+   "quote": "saṃgena は saṃvegena に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 372,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "vinā saṃgenāryamārgaḥ",
+   "new": "vinā saṃvegenāryamārgaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 厭うことなくしては (PDF p.365). Our IAST has saṃgenā; the Devanagari OCR of Pradhan's line shows संवेगेन, so the error may be only in some copies or our transcription."
+  },
+  {
+   "jp_page": 371,
+   "printed_page": "351",
+   "note": "1",
+   "quote": "anurakṣaṇā dharma は anurakṣaṇā-dharma に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 372,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "anu-rakṣaṇādharmā",
+   "new": "anurakṣaṇādharmā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 護法 in the sūtra list (PDF p.367). Pradhan's line break separates the compound; our transcription has a spurious hyphen 'anu-rakṣaṇādharmā' (folio marker [34b] in the print) rather than the space the book corrects."
+  },
+  {
+   "jp_page": 371,
+   "printed_page": "351",
+   "note": "3",
+   "quote": "-adhimukti- は AKVy により -adhimukta- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 372,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "śraddhādhimuktijāḥ",
+   "new": "śraddhādhimuktajāḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 56b. Pradhan's footnote: Y. °muktajāḥ."
+  },
+  {
+   "jp_page": 371,
+   "printed_page": "351",
+   "note": "4",
+   "quote": "śraddhādhimuktipūrvakāḥ は AKVy により śraddhādhimuktapūrvakāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 373,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "śraddhādhimuktipūrvakāḥ",
+   "new": "śraddhādhimuktapūrvakāḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote 1: Y. °mukta."
+  },
+  {
+   "jp_page": 371,
+   "printed_page": "351",
+   "note": "5",
+   "quote": "adhimuktāś は西蔵訳と AKVy により vimuktāś に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 373,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "samayāpekṣāścaite'dhimuktāśceti",
+   "new": "samayāpekṣāścaite vimuktāśceti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 解脱した者であるから時解脱 (PDF p.368)."
+  },
+  {
+   "jp_page": 371,
+   "printed_page": "351",
+   "note": "6",
+   "quote": "可動、不動法に当たる kopyākopyadharmaṇoḥ の語は西蔵訳にも両漢訳にもない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 373,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "vā kopyākopyadharmaṇoḥ samayāsamaye",
+   "new": "vā samayāsamaye",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The book only notes that the word is absent from Tib and both Chinese translations; it still translates it (可動の阿羅漢 ... 不動法). Marker on PDF p.368."
+  }
+ ]
+}

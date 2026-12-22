@@ -1,0 +1,67 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 88,
+   "printed_page": "164",
+   "note": "Skt 1",
+   "quote": "ato 'sādhāraṇatvāc ca¹ vijñānaṃ tair nirucyate// 1 D ºṇatvād dhi",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 34,
+   "pradhan_line": 22,
+   "cited_ref": "[D] (Pradhan) kārikā I.45d",
+   "old": "ato'sādhāraṇatvāddhi vijñānaṃ",
+   "new": "ato'sādhāraṇatvāc ca vijñānaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale MS (B) and the other editions collated (A, C, E-I); only D reads dhi",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā I.45d. The book adopts ca against Pradhan's dhi (its apparatus lists only D for ºṇatvād dhi). Pradhan's own footnote reports G(okhale) ...sādhāraṇatvācca. The bhāṣya paraphrase (āśrayabhāvād asādhāraṇatvāc ca) supports ca.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 92,
+   "printed_page": "172",
+   "note": "Skt 1",
+   "quote": "caturṇāṃ¹ pañcakāṣṭānāṃ saṃkleśavyavadānayoḥ// 1 D, E caturṇṇāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 38,
+   "pradhan_line": 12,
+   "cited_ref": "[D] pp. 38-39, kārikā II.1c",
+   "old": "dvayoḥ kila/ caturṇāṃ,",
+   "new": "dvayoḥ kila/ caturṇāṃ,",
+   "already": true,
+   "evidence": [
+    "other: editions A, B, C, F-I"
+   ],
+   "stance": "emends",
+   "comment": "Orthographic only: the book reports D (Pradhan) and E (Shastri) as reading caturṇṇāṃ (geminated ṇ) and normalises to caturṇāṃ. Our transcription (and the Devanagari OCR of Pradhan's line 12) already has caturṇāṃ.",
+   "audit": "kept"
+  }
+ ]
+}

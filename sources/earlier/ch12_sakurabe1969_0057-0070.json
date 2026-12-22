@@ -1,0 +1,10 @@
+{"tag": "ch12_sakurabe1969", "pages": [57, 70], "pages_read": [57,58,59,60,61,62,63,64,65,66,67,68,69,70], "notes_seen": 12,
+ "items": [
+  {"jp_page": 70, "printed_page": "一三六", "note": "1",
+   "quote": "(1)……(1) 原文ではこの部分は、次のパラグラフの最初の文章の次に置かれている。両漢訳でもそうなっているようである。しかし、チベット訳の文章の順序の方が理解しやすいので、それに従った。",
+   "target": "AKBh", "kind": "transposition", "pradhan_page": 1, "pradhan_line": 16, "cited_ref": "",
+   "old": "ya evamātmaparahitapratipattisaṃpadā yuktastasmai nama skṛtyeti śirasā praṇipatya / yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti /",
+   "new": "yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti / ya evamātmaparahitapratipattisaṃpadā yuktastasmai namaskṛtyeti śirasā praṇipatya /",
+   "already": false, "evidence": ["Tib"], "stance": "emends",
+   "comment": "The translation moves the gloss on yathārthaśāstā (yathārtham ... prabhāveṇeti) before the sentence 'ya evam ... śirasā praṇipatya', following the Tibetan sentence order against Pradhan and (apparently) both Chinese translations. Only adopted in the translation for readability; cf. Pradhan's own fn. 2 on this spot. Our transcription has 'nama skṛtyeti' split by a page-break marker."}
+ ]}

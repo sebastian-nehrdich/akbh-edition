@@ -1,0 +1,67 @@
+{
+  "chunk": "p274-276",
+  "proposals": [
+    {
+      "page": 274,
+      "pradhan": "catvāraḥ pudgalā brāhmaṃyaṃ puṇyaṃ prasavantī",
+      "proposed": "catvāraḥ pudgalā brāhmaṃ puṇyaṃ prasavantī",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.66b line 2 (left part): after pudgalā the MS has brāhma followed by a ligature that looks like ṇyaṃ and then puṇyaṃ, i.e. apparently brāhmaṇyaṃ puṇyaṃ (dittography of -ṇyaṃ from puṇyaṃ, or brāhmaṇya 'brahminhood'). In the gāthā a few lines later (same side, line 5/6, visible on the same crop) the MS writes brāhma(ṃ) puṇyaṃ prasavati.",
+        "tib": "tshangs pa'i bsod nams bskyed do = brāhmaṃ puṇyaṃ prasavanti; nothing for an extra -yaṃ.",
+        "xuanzang": "能生梵福 'produce Brahmā-merit'.",
+        "paramartha": "能生梵福業.",
+        "yasomitra": "y23300 sūtra quotation: catvāraḥ pudgalāḥ brāhmaṃ puṇyaṃ prasavaṃti; also y23302ff. ayaṃ prathamaḥ pudgalo brāhmaṃ puṇyaṃ prasavati; y23316 idaṃ brāhmaṃ puṇyam iti; y23323 brāhmaṃ puṇyaṃ prasavati.",
+        "pradhan_fn": "fn. 3: Y. ब्राह्मं.",
+        "other": "The bhāṣya itself continues katamat tad brāhmapuṇyam, yāvatā puṇyena ... idaṃ brāhmaṃ puṇyam, and the gāthā brāhmaṃ puṇyaṃ prasavati. brāhmaṃyaṃ is not a word; brāhmaṇya (MS) means 'brahminhood' and does not fit."
+      },
+      "ms_ref": [{"side": "4.66b", "line": 2}],
+      "witnesses": {"MS": "brāhmaṇyaṃ puṇyaṃ (apparently)", "Tib": "tshangs pa'i bsod nams", "T1558": "梵福", "T1559": "梵福業", "Yaś": "brāhmaṃ puṇyaṃ prasavaṃti (y23300)"},
+      "rationale": "Pradhan's brāhmaṃyaṃ (whatever exactly he printed: brāhmyaṃ or a conflation with the MS's brāhmaṇyaṃ) is not the sūtra's wording. Yaśomitra's full quotation of the sūtra, the gāthā quoted in the same passage and the bhāṣya's own idaṃ brāhmaṃ puṇyam all read brāhmaṃ puṇyaṃ, and all translations render a simple 'Brahmā-merit'. The MS's -ṇyaṃ is best explained as anticipation of the following puṇyaṃ."
+    },
+    {
+      "page": 275,
+      "pradhan": "tāvadyogapravartitaṃ kāyakarma samutthāpanam",
+      "proposed": "tāvadyogapravartitaṃ kāyakarma sasamutthānam",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 4.67a line 7 (left half): yogapravartitaṃ / kāyakarmmaṃ samutthāpanaṃ gaṇanā ... — only one sa after karmmaṃ, with anusvāra on karmmaṃ; i.e. the MS supports Pradhan's samutthāpanam (the sa- of sasa- lost by haplography after karma).",
+        "tib": "D4091/D4090/D4095: lus kyi las sbyor bas (rigs pas) rab tu bcug pa kun nas slong ba dang bcas pa yin no = kāyakarma yogapravartitaṃ sasamutthānam/sasamutthāpakam ('together with what originates it').",
+        "xuanzang": "書印以前身業及彼能發五蘊為體 'bodily action together with what produces it' (能發 = samutthāpaka, included).",
+        "paramartha": "此共緣起 'together with its originating [factors]'.",
+        "yasomitra": "y23370 tat kāyakarma sasamutthānaṃ yogapravartitaṃ; y23379 (on gaṇanā kāvyaṃ ca vākkarma) yogapravartitaṃ sasamutthānam iti vartate; y23366 sasamutthānam iti. sacittacaitasikakalāpaṃ.",
+        "pradhan_fn": "p. 275 fn. 2: Y. समेमुत्थानम् (= sasamutthānam, OCR-garbled).",
+        "other": "The kārikā has karma sasamutthāpakaṃ tridhā, and the bhāṣya's next sentence concludes ity etāni pañcaskandhasvabhāvāni: lipi and mudrā are five-skandha only if the bodily action is counted together with its mental originators (Yaś y23381-83). samutthāpanam alone ('the act of originating') makes the writing itself the originator, which contradicts both."
+      },
+      "ms_ref": [{"side": "4.67a", "line": 7}],
+      "witnesses": {"MS": "kāyakarmmaṃ samutthāpanaṃ", "Tib": "kun nas slong ba dang bcas pa", "T1558": "及彼能發", "T1559": "此共緣起", "Yaś": "tat kāyakarma sasamutthānaṃ yogapravartitaṃ (y23370)"},
+      "rationale": "The bhāṣya glosses the kārikā's sasamutthāpakam and concludes that lipi, mudrā, gaṇanā and kāvya are five-skandha in nature; this requires 'bodily action together with its originator', which is what Tibetan, both Chinese versions and Yaśomitra have. The MS and Pradhan lost the sa- after kāyakarma (haplography sa-sa). The form sasamutthānam follows Yaśomitra (twice) and Pradhan's own footnote; the minimal correction of the MS, sasamutthāpanam, would give the same sense."
+    },
+    {
+      "page": 274,
+      "pradhan": "uktaṃ puṇyakriyāvastubhedena trividhaṃ kuśalaṃ punaḥ",
+      "proposed": "uktaṃ puṇyakriyāvastubhedena trividhaṃ kuśalam / punaḥ",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 4.66b line 9 (right half): uktaṃ puṇyakriyāvastubhedena trividhaṃ kuśalaṃ punaḥ puṇyanirvāṇa... without punctuation; no help either way.",
+        "tib": "D4091: ... dge ba rnam pa gsum bshad zin to/_/_yang / [kārikā] — 'yang' begins the new sentence; D4095 likewise bshad nas/_/_yang /.",
+        "xuanzang": "前已別釋三福業事，今釋經中順三分善 — two sentences, the second introducing the new triad.",
+        "paramartha": "說福業類差別已，復有三種業類差別 — 復 'further' opens the new statement.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "kārikā 125cd (puṇyanirvāṇanirvedhabhāgīyaṃ kuśalaṃ tridhā) is a complete 16-syllable half-verse; punaḥ is bhāṣya and introduces it ('again, [there is another] threefold good')."
+      },
+      "ms_ref": [{"side": "4.66b", "line": 9}],
+      "witnesses": {"MS": "trividhaṃ kuśalaṃ punaḥ (no daṇḍa)", "Tib": "bshad zin to/_/_yang /", "T1558": "今釋…", "T1559": "復有三種"},
+      "rationale": "Without a break, punaḥ reads with uktam ('the threefold good has again been stated'), which is wrong: the threefold division by puṇyakriyāvastu has been stated once, and punaḥ introduces the second, different triad of kārikā 125cd. Tibetan yang and Paramārtha's 復 place punaḥ at the head of the new sentence."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 275, "base": "dharmā̭ṇām", "probably": "dharmāṇām"},
+    {"page": 274, "base": "brāhmaṃyaṃ", "probably": "brāhmyaṃ (Pradhan's print may be ब्राह्म्यं; the proposal above stands either way)"}
+  ],
+  "notes": "MS 4.66a-4.67b is well legible except 4.67b lines 4-5 (faded, the end of the chapter after nirvāṇād viśiṣṭa-; the OCR there is a loop) so Pradhan's viśiṣṭataram vs Yaś's viśiṣṭatamam could not be checked; comparative with ablative is fine and was not proposed. Checked and rejected: 4.67a line 8 reads saṃkhyā manaskarma as Pradhan (the OCR 'naskandhā' is wrong); kārikā sasamutthāpakaṃ (MS asamutthāpakaṃ per fn.) kept, it is metrical; puṣpais tilabhāvanāvat (MS bhāvanā-, Y. vāsanā-) is a variant, not an improvement. Xuanzang and Paramārtha add 'and others' merit' (自他) to ātmanaḥ puṇyajyāniṃ, Tibetan has only bdag nyid; not proposed. Section 4 alignment is roughly right but Xuanzang's s9684 entry actually contains the pūrvācārya verse and gāthā (s9685-90)."
+}

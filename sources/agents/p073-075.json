@@ -1,0 +1,245 @@
+{
+  "chunk": "p073-075",
+  "proposals": [
+    {
+      "page": 73,
+      "pradhan": "tasyāviśeṣitatvāt",
+      "proposed": "tan na, viśeṣitatvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.29a line 2 (right half): clearly तन्न विशेषितत्वात् (tan na viśeṣitatvāt), daṇḍa before and after.",
+        "tib": "khyad par du byas pa'i phyir de ni ma yin te = 'that is not so, because it is qualified' (tan na, viśeṣitatvāt).",
+        "xuanzang": "此例不然，有差別故 'this example does not hold, because there is a qualification'.",
+        "paramartha": "是義不然，有簡別故 'this is not so, because there is a qualification'.",
+        "yasomitra": "not quoted as a pratīka; y8572-8576 explain the qualification avidyāsaṃsparśaja, 'na tu vedanotpattau sparśo viśeṣita īdṛśaḥ sparśo vedanāpratyaya iti', i.e. the tṛṣṇā case IS qualified.",
+        "pradhan_fn": "none",
+        "other": "The next sentence (avidyāsaṃsparśajaṃ hi veditaṃ ... natu vedanotpattau sparśo viśeṣita ityasamānametat) justifies precisely that the vedanā→tṛṣṇā statement is qualified, so the reason must be 'viśeṣitatvāt', not 'aviśeṣitatvāt'."
+      },
+      "ms_ref": [{"side": "2.29a", "line": 2}],
+      "witnesses": {"MS": "tanna viśeṣitatvāt", "Tib": "khyad par du byas pa'i phyir de ni ma yin te", "T1558": "此例不然，有差別故", "T1559": "是義不然，有簡別故"},
+      "rationale": "Pradhan's 'tasyāviśeṣitatvāt' ('because it is unqualified') says the opposite of what the argument needs: the reply rejects the analogy because the sūtra statement on craving is qualified (avidyāsaṃsparśaja), whereas the arising of feeling from contact is not. MS, Tibetan, Xuanzang and Paramārtha all have 'that is not so, because it is qualified'."
+    },
+    {
+      "page": 73,
+      "pradhan": "yā'sau samāpattiriti prajñapyate",
+      "proposed": "sā'sau samāpattiriti prajñapyate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.29a line 9: यासौ समापत्तिरिति प्रज्ञप्यते (yāsau), i.e. MS agrees with Pradhan.",
+        "tib": "de la snyoms par 'jug pa zhes gdags so 'that is designated as samāpatti' (demonstrative, not relative).",
+        "xuanzang": "唯不轉位假立為定 'only the state of non-occurrence is provisionally set up as the attainment' (main clause).",
+        "paramartha": "not clearly aligned here.",
+        "yasomitra": "y8608-8609: 'yad etad apravṛttimātraṃ. sāsau samāpattir iti prajñapyate.' Yaś reads sā'sau.",
+        "pradhan_fn": "none",
+        "other": "With yā the clause has no correlative (Pradhan's daṇḍas isolate it); with sā it is the main assertion that the mere non-occurrence is what is called samāpatti, which the following 'tac cāpravṛttimātraṃ ...' then develops."
+      },
+      "ms_ref": [{"side": "2.29a", "line": 9}],
+      "witnesses": {"MS": "yāsau samāpattiriti prajñapyate", "Tib": "de la snyoms par 'jug pa zhes gdags so", "T1558": "唯不轉位假立為定", "Yaś": "sāsau samāpattir iti prajñapyate"},
+      "rationale": "As printed, 'yā'sau ... prajñapyate' is a relative clause hanging between daṇḍas with no correlative. Yaśomitra's pratīka reads 'sā'sau', and the Tibetan renders a demonstrative main clause. The MS has yā, so the change rests on Yaś and the sense."
+    },
+    {
+      "page": 73,
+      "pradhan": "yadvaśādibhavau vivarttiṣyete",
+      "proposed": "yadvaśāditarau vivarttiṣyete",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.29b lines 8-9: line 8 ends 'yadvaśā', line 9 begins दितरौ विवर्त्तिष्येते (ditarau vivarttiṣyete).",
+        "tib": "de dag las gang gi dbang gis na gzhan dag ldog par 'gyur ba = 'by whose power the others will cease' (gzhan = itara).",
+        "xuanzang": "由此滅故，餘二隨滅 'by its cessation the other two cease' (餘二 = itarau).",
+        "paramartha": "由此法謝，餘法後謝 'by this ceasing, the other dharmas cease afterwards'.",
+        "yasomitra": "not commented (y8629-8630 only on nityānivṛttiprasaṅga).",
+        "pradhan_fn": "none",
+        "other": "'ibhavau' is not a Sanskrit word; the dual refers to the two of āyus/ūṣman/vijñāna other than the one that ceases first."
+      },
+      "ms_ref": [{"side": "2.29b", "line": 8}, {"side": "2.29b", "line": 9}],
+      "witnesses": {"MS": "yadvaśāditarau vivarttiṣyete", "Tib": "gang gi dbang gis na gzhan dag ldog par 'gyur ba", "T1558": "由此滅故，餘二隨滅", "T1559": "由此法謝，餘法後謝"},
+      "rationale": "Pradhan's 'yadvaśādibhavau' is a non-word (possibly a misprint, or a slip of the base transcription). The MS reads 'itarau' and all three translations render 'the other (two)'."
+    },
+    {
+      "page": 74,
+      "pradhan": "pratipannābhāvācca",
+      "proposed": "pratibandhābhāvācca",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.30a line 5 (right end) and 6: प्रतिपन्नाभा|वात्तु / -vāc ca, i.e. MS reads pratipannābhāvā- like Pradhan (a p/b, nn/ndh corruption).",
+        "tib": "gegs byed pa med pa'i phyir = pratibandhābhāvāt ('because there is no obstruction').",
+        "xuanzang": "無障礙故 'because there is no obstruction'.",
+        "paramartha": "及無礙故 'and because there is no obstruction'.",
+        "yasomitra": "y8665: 'pratibaṃdhābhāvāc ca pratibaṃdhasya kāṣṭhapratyāghātādilakṣaṇasyābhāvāc ca.'",
+        "pradhan_fn": "p. 74 fn 1: 'Y. pratibandhābhāvācca'.",
+        "other": "The next objection 'vāyunā tatpratibandha iti cet' answers exactly this point: the opponent supplies wind as the obstruction (pratibandha). 'pratipanna-abhāva' gives no sense."
+      },
+      "ms_ref": [{"side": "2.30a", "line": 5}, {"side": "2.30a", "line": 6}],
+      "witnesses": {"MS": "pratipannābhāvāc ca", "Tib": "gegs byed pa med pa'i phyir", "T1558": "無障礙故", "T1559": "無礙故", "Yaś": "pratibaṃdhābhāvāc ca"},
+      "rationale": "The argument against the Vaiśeṣika 'saṃskāra' needs 'because there is no obstruction', which the following 'vāyunā tatpratibandha iti cet' takes up. Yaśomitra, Tibetan, Xuanzang and Paramārtha all have it, and Pradhan's own footnote records Y.'s reading. The MS 'pratipannābhāvāt' is a scribal corruption that Pradhan kept."
+    },
+    {
+      "page": 74,
+      "pradhan": "prajñaptāvuktam “āyuḥkṣayānmaraṇaṃ",
+      "proposed": "prajñaptāvuktam “astyāyuḥkṣayānmaraṇaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.30a line 9: प्रज्ञप्तावुक्तमायुःक्षयात्मरणं न पुण्यक्षयादिति, no 'asty'; MS agrees with Pradhan.",
+        "tib": "tshe zad par 'chi bar 'gyur la bsod nams zad pas ma yin pa yang yod ces bya ba mu bzhi gsungs te = 'asty ... iti catuṣkoṭiḥ'.",
+        "xuanzang": "有壽盡故死，非福盡故死 (有 = asti).",
+        "paramartha": "有死由壽盡、死由福盡 (有 = asti).",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "p. 74 fn 3: 'MS. ...kṣayātmaraṇaṃ D. astyāyuḥ...'",
+        "other": "This is the first member of the catuṣkoṭi, cited from the Prajñapti; such lemmas run 'asti X na Y'. Without asti it reads as a flat claim that death is due to life exhaustion and not to merit exhaustion, which the four alternatives then contradict."
+      },
+      "ms_ref": [{"side": "2.30a", "line": 9}],
+      "witnesses": {"MS": "uktam āyuḥkṣayāt maraṇaṃ na puṇyakṣayād iti", "Tib": "... ma yin pa yang yod ces bya ba mu bzhi", "T1558": "有壽盡故死，非福盡故死", "T1559": "有死由壽盡"},
+      "rationale": "The quotation is the first lemma of a catuṣkoṭi ('there is death through exhaustion of life, not through exhaustion of merit'); without 'asti' it becomes a general statement that the next koṭis contradict. All three translations render 'asti', and Pradhan's footnote reports 'asty' in D. The MS lacks it, so the confidence is probable rather than certain."
+    },
+    {
+      "page": 74,
+      "pradhan": "maraṇamāyuḥkṣayādityuktam",
+      "proposed": "maraṇamubhayakṣayādityuktam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.30b line 2 (the OCR of this line is a loop): तस्मादुभयक्षये सति मरणमुभयक्षयादित्युक्तं, i.e. ubhayakṣayād.",
+        "tib": "de lta bas na gnyi ga zad na gnyi ga zad pa las 'chi bar bshad do 'when both are exhausted, death is said to be from the exhaustion of both'.",
+        "xuanzang": "故俱盡時有死，說為俱盡故死 'death when both are exhausted is called death from exhaustion of both'.",
+        "paramartha": "是故於二盡死，是名俱盡死.",
+        "yasomitra": "y8689-8691: 'tasmād ubhayakṣaye sati maraṇam ubhayakṣayād iti. ubhayakṣaye satīti yo 'rthaḥ so 'rtha ubhayakṣayād ity ayam artha ukto veditavyaḥ.'",
+        "pradhan_fn": "none",
+        "other": "The sentence justifies the third koṭi (ubhayakṣaya), threatened by the remark that exhausted merit has no power to kill once life is exhausted; 'āyuḥkṣayād' would abolish the third koṭi rather than explain it."
+      },
+      "ms_ref": [{"side": "2.30b", "line": 2}],
+      "witnesses": {"MS": "maraṇam ubhayakṣayād ity uktaṃ", "Tib": "gnyi ga zad pa las 'chi bar bshad do", "T1558": "說為俱盡故死", "T1559": "是名俱盡死", "Yaś": "maraṇam ubhayakṣayād iti"},
+      "rationale": "The point is that the third koṭi's 'death from exhaustion of both' means 'death when both are exhausted'. MS, Yaśomitra's pratīka and gloss, Tibetan, Xuanzang and Paramārtha all read ubhayakṣayād. Pradhan's 'āyuḥkṣayād' looks like an anticipation of the preceding 'āyuḥkṣayād eva'."
+    },
+    {
+      "page": 74,
+      "pradhan": "sattvānāmasaṃjñisamāpatti nirodhasamāpatti ca samāpannānāṃ",
+      "proposed": "sattvānāmasaṃjñisamāpattiṃ nirodhasamāpattiṃ cāsamāpannānāṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.30b lines 2-3: -samāpattim / nirodhasamāpattiṃ ca samāpannānāṃ (च समापन्नानां, no long ā after ca). The MS has the accusatives in -ṃ but lacks the negation.",
+        "tib": "'du shes med pa'i snyoms par 'jug pa dang 'gog pa'i snyoms par 'jug pa la snyoms par ma zhugs pa rnams = 'who have NOT entered' (asamāpanna).",
+        "xuanzang": "the first clause is not in the aligned segment; the second clause has 若入無想定、若入滅盡定及色無色纏一切有情，當言此壽一起便住, so those who have entered belong to the second group.",
+        "paramartha": "欲界眾生不入無想定、無心定 'beings of the desire realm who do not enter the two attainments'.",
+        "yasomitra": "not quoted.",
+        "pradhan_fn": "p. 74 fn 6: 'MS. kāmavacarāṇāṃ...' (not relevant to the point).",
+        "other": "The next sentence assigns 'samāpannānāṃ rūpārūpyāvacarāṇāṃ ca' to the other answer (sakṛdutpannaṃ tiṣṭhati); the same people cannot be in both groups. The accusatives -samāpattiṃ are objects of (a)samāpanna."
+      },
+      "ms_ref": [{"side": "2.30b", "line": 3}],
+      "witnesses": {"MS": "asaṃjñisamāpattim nirodhasamāpattiṃ ca samāpannānāṃ", "Tib": "snyoms par ma zhugs pa rnams", "T1559": "不入無想定、無心定", "T1558": "(second clause) 若入無想定、若入滅盡定 ... 一起便住"},
+      "rationale": "As printed, desire-realm beings who have entered the two attainments get both answers ('santatyupanibaddha' here and 'sakṛdutpanna' in the next sentence). The Jñānaprasthāna answer contrasts those who have not entered with those who have, as the Tibetan (ma zhugs pa) and Paramārtha (不入) show. The MS has lost the a- of asamāpannānāṃ (after ca), but it keeps the accusatives -samāpattiṃ, which Pradhan also lacks."
+    },
+    {
+      "page": 74,
+      "pradhan": "yasyāśrayopaghātādupāghatastatsantatyadhīnatvāt",
+      "proposed": "yasyāśrayopaghātādupaghātastatsantatyadhīnatvāt",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.30b line 5: उपघातस्तत्सन्तत्य... (upaghātas).",
+        "tib": "gnod par 'gyur ba (harm), no help on the form.",
+        "xuanzang": "壽隨損害, no help on the form.",
+        "paramartha": "壽亦被傷害.",
+        "yasomitra": "y8700: 'yasyāśrayopaghātād upaghātas tatsaṃtatyadhīnatvād iti.'",
+        "pradhan_fn": "none",
+        "other": "'upāghata' is not a word; the parallel 'āśrayopaghāta' in the same sentence."
+      },
+      "ms_ref": [{"side": "2.30b", "line": 5}],
+      "witnesses": {"MS": "upaghātas", "Yaś": "upaghātas"},
+      "rationale": "'upāghatas' is a non-word with the vowel lengths swapped; MS and Yaśomitra's pratīka have 'upaghātas'. It may be a slip of the base transcription rather than Pradhan's print; if so, treat it as a transcription suspect."
+    },
+    {
+      "page": 75,
+      "pradhan": "ubhayamapyeṣāṃ kāmāvacarāṇāṃ prāyeṇa",
+      "proposed": "ubhayamanyeṣāṃ kāmāvacarāṇāṃ prāyeṇa",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.30b line 11 (right half): उभयमन्येषां कामावचराणां प्रायेण (anyeṣāṃ).",
+        "tib": "'dod pa na spyod pa rnams gzhan dag phal cher ni gnyi ga yin no 'for the OTHER desire-realm beings, mostly both' (gzhan dag = anye).",
+        "xuanzang": "俱可害者，謂餘多分欲界有情 (餘 = anye).",
+        "paramartha": "二俱害者，於欲界多, does not render 'other'.",
+        "yasomitra": "y8716 comments only on prāyeṇa.",
+        "pradhan_fn": "none",
+        "other": "The third koṭi covers the desire-realm beings other than the gods and embryos just listed; 'api eṣāṃ' ('of these too') has no referent."
+      },
+      "ms_ref": [{"side": "2.30b", "line": 11}],
+      "witnesses": {"MS": "ubhayam anyeṣāṃ", "Tib": "gzhan dag phal cher ni gnyi ga", "T1558": "謂餘多分欲界有情", "T1559": "於欲界多"},
+      "rationale": "The third alternative applies to the remaining desire-realm beings. MS, Tibetan and Xuanzang all have 'others', and Pradhan's 'apy eṣāṃ' is a p/n confusion that leaves 'eṣāṃ' without a referent."
+    },
+    {
+      "page": 75,
+      "pradhan": "rūpārūpyāvacarāṇāmanekajātīyānāṃ kāmāvacarāṇāṃ",
+      "proposed": "rūpārūpyāvacarāṇām ekatīyānāṃ kāmāvacarāṇāṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.31a line 2: रूपारूप्यावचराणाम् । एकतीयानां कामावचराणां (ekatīyānāṃ), with a daṇḍa before it.",
+        "tib": "not in the aligned segments (s2726 has no Tibetan here).",
+        "xuanzang": "及在欲界一分有情 'and a PART of the desire-realm beings' (一分 = ekatīya).",
+        "paramartha": "欲界隨一 'some one of the desire realm'.",
+        "yasomitra": "not quoted; y8716 'caturthakoṭyabhihitanārakāntarābhavikādi' only names the listed groups.",
+        "pradhan_fn": "none",
+        "other": "Contrast with 'sarveṣām antarābhavikāṇāṃ rūpārūpyāvacarāṇāṃ': all intermediate and upper-realm beings, but only SOME desire-realm beings, enumerated by 'tadyathā nārakāṇām ...'. 'anekajātīya' ('of many kinds') does not make this contrast."
+      },
+      "ms_ref": [{"side": "2.31a", "line": 2}],
+      "witnesses": {"MS": "ekatīyānāṃ kāmāvacarāṇāṃ", "T1558": "及在欲界一分有情", "T1559": "欲界隨一"},
+      "rationale": "The fourth koṭi includes all intermediate-state and upper-realm beings but only certain desire-realm beings, which are then listed. MS 'ekatīyānāṃ' ('some'), Xuanzang 一分 and Paramārtha 隨一 agree, and Pradhan's 'anekajātīyānāṃ' loses the restriction."
+    },
+    {
+      "page": 75,
+      "pradhan": "dhyānarūpyeṣvātmasaṃcetanāsvabhūmika",
+      "proposed": "dhyānārūpyeṣvātmasaṃcetanā svabhūmika",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.31a line 6: ध्यानारूप्येष्वात्मसंचेतना स्वभू... (dhyānārūpyeṣv).",
+        "tib": "bsam gtan dang gzugs med pa gzhan dag 'the other dhyānas and ārūpyas'.",
+        "xuanzang": "所餘無色靜慮 'the remaining formless realms and dhyānas'.",
+        "paramartha": "於餘定及餘無色處.",
+        "yasomitra": "y8741 'dhyānārūpyā eva tadādiḥ'.",
+        "pradhan_fn": "none",
+        "other": "dhyāna + ārūpya gives dhyānārūpya; 'rūpya' ('silver') makes no sense."
+      },
+      "ms_ref": [{"side": "2.31a", "line": 6}],
+      "witnesses": {"MS": "dhyānārūpyeṣv", "Tib": "bsam gtan dang gzugs med pa gzhan dag", "T1558": "所餘無色靜慮", "Yaś": "dhyānārūpyā"},
+      "rationale": "The compound is dhyāna + ārūpya ('meditations and formless attainments'), as in MS, the translations and Yaśomitra. Pradhan's 'dhyānarūpyeṣu' (perhaps a dropped ā-mātrā in print or in our transcription) is a non-compound. Separating 'svabhūmika' is only a matter of word division."
+    },
+    {
+      "page": 75,
+      "pradhan": "manuṣyastadekatyāśca",
+      "proposed": "manuṣyāstadekatyāśca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.31b line 1 (right end): तद्यथा मनुष्यास्तदे(कत्याश्च) (manuṣyās).",
+        "tib": "'di lta ste mi rnams dang lha kha cig go (mi rnams, plural).",
+        "xuanzang": "如人一分天 (number not marked).",
+        "paramartha": "如人及隨一諸天.",
+        "yasomitra": "y8759: 'manuṣyās tadekatyāś ca devā iti.'",
+        "pradhan_fn": "none",
+        "other": "Plural 'manuṣyāḥ' parallels the plural 'tadekatyāś ca devāḥ' and the plural 'santi sattvāḥ'."
+      },
+      "ms_ref": [{"side": "2.31b", "line": 1}],
+      "witnesses": {"MS": "manuṣyās tade-", "Tib": "mi rnams dang lha kha cig", "Yaś": "manuṣyās tadekatyāś ca devā"},
+      "rationale": "The sūtra lists classes of beings in the plural ('humans and some gods'). MS, Yaśomitra's pratīka and the Tibetan plural have 'manuṣyāḥ'. The singular may be a dropped ā-mātrā in our transcription rather than Pradhan's print."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 73, "base": "[evaṃ tarhi", "probably": "evaṃ tarhi (stray pencil mark)"},
+    {"page": 73, "base": "ūṣmā ca' vijñānasya", "probably": "ūṣmā ca vijñānasya"},
+    {"page": 73, "base": "syādū~ṣmābhāvāt", "probably": "syād ūṣmābhāvāt"},
+    {"page": 73, "base": "citta-mevāsau", "probably": "cittamevāsau (line-break hyphen)"},
+    {"page": 74, "base": "brūmo' natu", "probably": "brūmo natu"},
+    {"page": 74, "base": "prathamakoṭyantarga-māt", "probably": "prathamakoṭyantargamāt"},
+    {"page": 75, "base": "nārakāṇā muttarakauravāṇāṃ", "probably": "nārakāṇāmuttarakauravāṇāṃ"},
+    {"page": 75, "base": "sarveṣā caramabhavikānāṃ", "probably": "sarveṣāṃ caramabhavikānāṃ"},
+    {"page": 75, "base": "[yattarhi idaṃ sthityanyathātvami\"ti /]", "probably": "yattarhīdaṃ sthityanyathātvamiti / (brackets probably stray marks)"}
+  ],
+  "notes": "MS sides 2.29a-2.31b are legible (not the damaged plate); OCR lines 2.30b l1-2 and 2.31a l1 are repetition loops, read from the image. Not proposed: (1) p.75 'paryantagrahaṇāttarhi tadādisaṃpratyayaḥ / kvacidādisaṃpratyayaḥ kvacidādinā paryanto'pi pratīyate': the MS (2.31a l9) has the same words, the Tibetan has no counterpart of 'kvacid ādisaṃpratyayaḥ', and Xuanzang has two 'sometimes' clauses. Yaś y8744 ('asti kvacid anyatrāpy evaṃ dṛṣṭam iti astīty āha') suggests that a question stood before 'kvacid ādinā ...'. The punctuation of this place needs an editor's look. (2) p.75 the quotation marks around 'tadyathā devā brahmakāyikāḥ ... dvitīyā sukhopapattiri\"ti' enclose Vasubandhu's own 'kvacit paryantenādirapi pratīyate / yadāha /'; two separate quotations are meant (may be a transcription artefact). (3) p.74 'sūtre uktam': Y. (fn 9) and Yaś y8708 have 'sūtre 'py uktam', MS 'sūtra uktaṃ' (no api), not better enough to propose. (4) p.73 'parasparāpekṣyavṛttitvād': MS (2.29b l8) seems to read parasparāpekṣa-, Tib phan tshun ltos te 'jug pa, a minor point. (5) p.73 'vivarttiṣyete': the MS has vi- here (ni- in the preceding nivarttiṣyate), Tib ldog pa; left as is."
+}

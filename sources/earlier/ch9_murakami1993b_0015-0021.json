@@ -1,0 +1,1015 @@
+{
+ "tag": "ch9_murakami1993b",
+ "pages": [
+  15,
+  21
+ ],
+ "pages_read": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "notes_seen": 80,
+ "items": [
+  {
+   "jp_page": 18,
+   "printed_page": "133",
+   "note": "55",
+   "quote": "avaktavyam veti (p. 468⁷). Read avaktavyo veti (=E). 不可説なるプドガラ（人格主体、霊魂）が有る、というのが犢子部の主張である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 7,
+   "cited_ref": "p. 468⁷",
+   "old": "nityo vā avaktavyaṃ veti",
+   "new": "nityo vā avaktavyo veti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "57",
+   "quote": "sattveṣv antarbhāvāt (p. 468¹⁵). Read satyeṣv anantarbhāvāt (=Y=E)",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 15,
+   "cited_ref": "p. 468¹⁵",
+   "old": "pudgalasya sattveṣvantarbhāvāt",
+   "new": "pudgalasya satyeṣvanantarbhāvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 4 already reports Y. satyeṣv anantarbhāvāt."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "60",
+   "quote": "T二、一〇二中三―四（人名は頗求那）。S. II. p. 14⁷⁻⁸（経名 Phagguna）(H, E)。Phalguna (p. 468²⁴,²⁵) を Y (p. 707¹⁷) に従って Phālguna と改めた (E)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 24,
+   "cited_ref": "p. 468²⁴,²⁵",
+   "old": "phalgu 6 sūtre coktam",
+   "new": "phālgunasūtre coktam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Book's base (2nd ed.) reads Phalguna; our e-text has truncated 'phalgu'. First of two occurrences."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "60",
+   "quote": "Phalguna (p. 468²⁴,²⁵) を Y (p. 707¹⁷) に従って Phālguna と改めた (E)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 25,
+   "cited_ref": "p. 468²⁴,²⁵",
+   "old": "upādatta iti phalgu 7 na vadāmīti",
+   "new": "upādatta iti phālguna na vadāmīti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Second occurrence (vocative)."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "61",
+   "quote": "nikṣiptā (p. 468²⁶). Read nikṣeptā (Y=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 468,
+   "pradhan_line": 23,
+   "cited_ref": "p. 468²⁶",
+   "old": "nāpi nikṣiptā 8",
+   "new": "nāpi nikṣeptā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "62",
+   "quote": "-m adhimucyate | dṛṣṭāntaṃ karoti pudgalaṃ yadi | so 'siddhaḥ | (p. 469¹). Read ...-m adhikṛtya dṛṣṭāntam karoti (E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 1,
+   "cited_ref": "p. 469¹",
+   "old": "madhimucyate / dṛṣṭātaṃ karoti/",
+   "new": "madhikṛtya dṛṣṭāntaṃ karoti/",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Also our e-text has the typo dṛṣṭātaṃ for dṛṣṭāntaṃ (book's lemma has dṛṣṭāntaṃ)."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "63",
+   "quote": "citta-caittāḥ (p. 469¹). Read citta-caittān (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 1,
+   "cited_ref": "p. 469¹",
+   "old": "atha cittacaittāḥ",
+   "new": "atha cittacaittān",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "134",
+   "note": "64",
+   "quote": "Sāṃkhyīyaḥ pariṇāma-vādaḥ (p. 469⁴). Read Sāṃkhyeyaḥ p. v. (=E). サーンクヤ派の転変説は p. 159²¹⁻²⁵ に説かれている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 4,
+   "cited_ref": "p. 469⁴",
+   "old": "sāṃkhyīyaḥ pariṇāmavādaḥ",
+   "new": "sāṃkhyeyaḥ pariṇāmavādaḥ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "66",
+   "quote": "tac charīrakanyo veti... (p. 469¹⁰). Read tac charīram anyo... (=E=1st ed.).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 10,
+   "cited_ref": "p. 469¹⁰",
+   "old": "sa jīvastaccharīrakanyo veti",
+   "new": "sa jīvastaccharīramanyo veti",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": "Book says the 1st ed. reads correctly; our transcription has the 2nd-ed. misprint."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "67",
+   "quote": "romṇo 'ntaḥ kharatā (p. 469¹³). Read romṇaḥ kharatā (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 13,
+   "cited_ref": "p. 469¹³",
+   "old": "romṇo'ntaḥ kharatā",
+   "new": "romṇaḥ kharatā",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "69",
+   "quote": "bahuvollakāśva śravaṇā bhavanti (p. 469¹⁴). Read bahuvollakāś ca śramaṇā bhavanti (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 14,
+   "cited_ref": "p. 469¹⁴",
+   "old": "bahuvollakāśca śravaṇā bhavanti",
+   "new": "bahuvollakāśca śramaṇā bhavanti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Our e-text already has ca (book's base reads śva)."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "70",
+   "quote": "pareti (p. 470⁶). Read paraiti (p. 471²⁸ に従う =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 6,
+   "cited_ref": "p. 470⁶",
+   "old": "śāśvatāya pareti/",
+   "new": "śāśvatāya paraiti/",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Following the same sūtra quoted at p. 471.28. Two occurrences on the line; this is the first."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "70",
+   "quote": "pareti (p. 470⁶). Read paraiti (p. 471²⁸ に従う =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 6,
+   "cited_ref": "p. 470⁶",
+   "old": "nāstyātmetyānandocchedāya paretīti",
+   "new": "nāstyātmetyānandocchedāya paraitīti",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Second occurrence of pareti on the same line."
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "74",
+   "quote": "vāstyeva (p. 470¹⁷). Read Vātsyena (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 17,
+   "cited_ref": "p. 470¹⁷",
+   "old": "pṛṣṭo vāstyeva nāvadat",
+   "new": "pṛṣṭo vātsyena nāvadat",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 19,
+   "printed_page": "135",
+   "note": "75",
+   "quote": "āśayâpekṣāyā (p. 470¹⁸). Read āśayâpekṣayā (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 18,
+   "cited_ref": "p. 470¹⁸",
+   "old": "āśayāpekṣayā 11 praṣṭuḥ",
+   "new": "āśayāpekṣayā praṣṭuḥ",
+   "already": true,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads āśayāpekṣayā (misprint āśayāpekṣāyā in the book's base)."
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "136",
+   "note": "78",
+   "quote": "muktikaḥ parivrājaka eva (p. 471⁶). Read Uktikaḥ parivrājaka evaṃ (=H). 次の Muktika (p. 471⁹) も Uktika と読む (H, E)。人名は『雑阿含』では欝低迦、『別訳雑阿含』では優陟、パーリでは Uttiya.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 6,
+   "cited_ref": "p. 471⁶",
+   "old": "tathāhi muktikaḥ parivrājaka eva catuṣkaṃ",
+   "new": "tathāhi uktikaḥ parivrājaka evaṃ catuṣkaṃ",
+   "already": false,
+   "evidence": [
+    "other: Honjō (H)",
+    "Ejima",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "H = Honjō (阿含資料), cf. Pāli Uttiya, Chinese 欝低迦."
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "136",
+   "note": "78",
+   "quote": "次の Muktika (p. 471⁹) も Uktika と読む (H, E)。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 9,
+   "cited_ref": "p. 471⁹",
+   "old": "yameva tvaṃ muktika tatprathamato",
+   "new": "yameva tvaṃ uktika tatprathamato",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "parallel",
+    "other: Honjō (H)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "136",
+   "note": "81",
+   "quote": "muktvāmānam (p. 471¹⁰). Read muktvâtmānam (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 10,
+   "cited_ref": "p. 471¹⁰",
+   "old": "sa hi muktvāmānaṃ tathāgataṃ",
+   "new": "sa hi muktvātmānaṃ tathāgataṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "136",
+   "note": "84",
+   "quote": "utpāditam (p. 471¹⁶). Read utsāditam (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 16,
+   "cited_ref": "p. 471¹⁶",
+   "old": "sarvajñatvaṃ śāsturutpāditaṃ",
+   "new": "sarvajñatvaṃ śāsturutsāditaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "136",
+   "note": "85",
+   "quote": "sarvajño vāna vā bhagavān na veti (p. 471¹⁹). Read sarvajño vā bhagavān na veti (=E).",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 471,
+   "pradhan_line": 19,
+   "cited_ref": "p. 471¹⁹",
+   "old": "sarvajño vā na vā bhagavānna veti",
+   "new": "sarvajño vā bhagavānna veti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "88",
+   "quote": "saṃṣāra eṣa (p. 471²⁴). Read saṃsāra eva (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 24,
+   "cited_ref": "p. 471²⁴",
+   "old": "nahi saṃsāra 11 eṣa saṃsaratīti",
+   "new": "nahi saṃsāra eva saṃsaratīti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "91",
+   "quote": "śāśvato hi syāt (p. 472⁶). Read śāśvataḥ tarhi syāt (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 6,
+   "cited_ref": "p. 472⁶",
+   "old": "sa evāsau / śāśvato hi syāt",
+   "new": "sa evāsau / śāśvatastarhi syāt",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "93",
+   "quote": "saiṣā syāt (p. 472⁹) Read saiṣāṃ syāt (Y p. 710²⁵ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 9,
+   "cited_ref": "p. 472⁹",
+   "old": "saiṣā syātsatkāyadṛṣṭiḥ",
+   "new": "saiṣāṃ syātsatkāyadṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "94",
+   "quote": "dṛḍhatarâtmâtmīya-sneha-parisādita-bandhanānām. Y p. 710²⁶ ... -parigāhita- (instead of -parisādita- =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 10,
+   "cited_ref": "Y p. 710²⁶",
+   "old": "sneha parisādita 3bandhanānāṃ",
+   "new": "snehaparigāhitabandhanānāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "suggests",
+   "comment": "Book only reports Y's reading parigāhita instead of parisādita (with Ejima); no explicit Read. Pradhan fn 3 reports the same."
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "95",
+   "quote": "teṣām eva (p. 472¹⁴). Read teṣām eṣa (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 14,
+   "cited_ref": "p. 472¹⁴",
+   "old": "teṣāmeva mokṣābhāvadoṣo",
+   "new": "teṣāmeṣa mokṣābhāvadoṣo",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "96",
+   "quote": "anyasyāṃ sāmarthyâdarśanāt (p. 472²²). Read anyasya tatsāmarthyâdarśanāt (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 22,
+   "cited_ref": "p. 472²²",
+   "old": "smṛtirbhavatyanyasyāṃ 6 sāmarthyādarśanāt",
+   "new": "smṛtirbhavatyanyasya tatsāmarthyādarśanāt",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "97",
+   "quote": "ka eṣa smarati (p. 472²⁷). Read ka eva smarati (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 27,
+   "cited_ref": "p. 472²⁷",
+   "old": "asatyātmani ka eṣa smarati",
+   "new": "asatyātmani ka eva smarati",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "98",
+   "quote": "tato caitrâkhyāt (p. 473¹). Read tato hi caitrâkhyāt (1st ed. =E).",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 473,
+   "pradhan_line": 1,
+   "cited_ref": "p. 473¹",
+   "old": "tato caitrākhyātasaṃtānāttāṃ",
+   "new": "tato hi caitrākhyātasaṃtānāttāṃ",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "99",
+   "quote": "tadādhino (p. 473⁴). Read tadadhīno (1st ed. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 4,
+   "cited_ref": "p. 473⁴",
+   "old": "tadādhīno hi tasyā",
+   "new": "tadadhīno hi tasyā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "101",
+   "quote": "yathā vijānāti (p. 473¹⁹⁻). Read tathā vijānāti (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 19,
+   "cited_ref": "p. 473¹⁹⁻",
+   "old": "devadatto gacchati yathā vijānāti",
+   "new": "devadatto gacchati tathā vijānāti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "102",
+   "quote": "saṃtānasya deśântare (p. 473²¹). Read saṃtānasya deśântarôtpattau (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 21,
+   "cited_ref": "p. 473²¹",
+   "old": "saṃtānasya deśāntare kāraṇaṃ",
+   "new": "saṃtānasya deśāntarotpattau kāraṇaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "137",
+   "note": "103",
+   "quote": "deśântarôpattir gatir ita (p. 473²²). Read deśântarôtpattir gatir iti (1st ed. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 22,
+   "cited_ref": "p. 473²²",
+   "old": "deśāntaropattirgatirita",
+   "new": "deśāntarotpattirgatiriti",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "104",
+   "quote": "jānāti (p. 473²⁴). Read vijānāti (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 473,
+   "pradhan_line": 24,
+   "cited_ref": "p. 473²⁴",
+   "old": "ucyante jānāti devadatta",
+   "new": "ucyante vijānāti devadatta",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "106",
+   "quote": "vacanān nirdoṣam (p. 474³). Read vacanan nirdoṣam (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 3,
+   "cited_ref": "p. 474³",
+   "old": "vacanānnirdoṣaṃ",
+   "new": "vacanaṃ nirdoṣaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Book prints 'vacanan nirdoṣam' = vacanaṃ nirdoṣam."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "107",
+   "quote": "taṃ deśaṃ (p. 474⁶). Read taṃ taṃ deśaṃ (=Y. p. 713⁶ =E).",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 6,
+   "cited_ref": "p. 474⁶",
+   "old": "taṃ deśaṃ 2 gacchatītyucyate",
+   "new": "taṃ taṃ deśaṃ gacchatītyucyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "108",
+   "quote": "taṃ viṣayaṃ (p. 474⁷). Read taṃ taṃ viṣayaṃ (Y. p. 713⁸ =E).",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 7,
+   "cited_ref": "p. 474⁷",
+   "old": "taṃ 3 viṣayaṃ vijānātītyucyate",
+   "new": "taṃ taṃ viṣayaṃ vijānātītyucyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "109",
+   "quote": "yathā cābhijāyate tiṣṭhati rupam ity (p. 474⁸). Read yathā vā bhavati jāyate tiṣṭhati rūpam ity (=Y. p. 713⁹ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 8,
+   "cited_ref": "p. 474⁸",
+   "old": "yathā cābhijāyate tiṣṭhati rūpamityatra",
+   "new": "yathā vā bhavati jāyate tiṣṭhati rūpamityatra",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "110",
+   "quote": "yato nūtpattavyaṃ (p. 474¹³). Read yato yad utpattavyaṃ (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 13,
+   "cited_ref": "p. 474¹³",
+   "old": "yato nūtpattavyaṃ",
+   "new": "yato yadutpattavyaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "111",
+   "quote": "yadyathā (p. 474¹⁷). Read tadyathā (=1st ed. =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 474,
+   "pradhan_line": 17,
+   "cited_ref": "p. 474¹⁷",
+   "old": "gotraviśeṣāt / yadyathā",
+   "new": "gotraviśeṣāt / tadyathā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed."
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "112",
+   "quote": "bahutaram āsannataraṃ vā (p. 474¹⁹). Read tato yad bahutaraṃ paṭutaram āsannataraṃ vā (=E cf. Y. p. 714⁷).",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 474,
+   "pradhan_line": 19,
+   "cited_ref": "p. 474¹⁹",
+   "old": "cittamutpannaṃ, bahutaramāsannataraṃ vā",
+   "new": "cittamutpannaṃ, tato yadbahutaraṃ paṭutaramāsannataraṃ vā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "117",
+   "quote": "ātmānaḥ (p. 475⁵). Read ātmanaḥ (Y. p. 715¹⁶ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 5,
+   "cited_ref": "p. 475⁵",
+   "old": "lakṣaṇavyākhyānāccātmānaḥ",
+   "new": "lakṣaṇavyākhyānāccātmanaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "138",
+   "note": "118",
+   "quote": "virāgasya vā (p. 475⁶). Read vināśasya vā (=Y. p. 715²¹ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 6,
+   "cited_ref": "p. 475⁶",
+   "old": "saṃcāraprasaṅgo virāgasya vā",
+   "new": "saṃcāraprasaṅgo vināśasya vā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "121",
+   "quote": "saṃskāra-viśeṣâpekṣatvāt (p. 475⁹). Read saṃskāra-viśeṣâpekṣāt (=Y. p. 716⁹ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 9,
+   "cited_ref": "p. 475⁹",
+   "old": "cittādevāstu saṃskāraviśeṣāpekṣatvāt",
+   "new": "cittādevāstu saṃskāraviśeṣāpekṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "122",
+   "quote": "saṃyoga (p. 475¹¹). Read saṃbhava (=Y. p. 716¹⁸ =E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 11,
+   "cited_ref": "p. 475¹¹",
+   "old": "satyātmani tayoḥ saṃyoga iti cet",
+   "new": "satyātmani tayoḥ saṃbhava iti cet",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 「その［潜勢力と心との］両者が可能となる」. Pradhan fn 13 Y. saṃbhava."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "123",
+   "quote": "pratighātiyuta-doṣāt (p. 475¹⁸). Y. p. 716²⁷ (=E) に従って改めた。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 475,
+   "pradhan_line": 18,
+   "cited_ref": "p. 475¹⁸",
+   "old": "pratighātiyutadoṣāt",
+   "new": "pratighātiyutatvadoṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "The adopted form is given in the translation (PDF p.13): (pratighāti-yutatva-doṣāt). Pradhan fn 14 Y. °yutatva."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "125",
+   "quote": "skandha-viṣayaḥ (p. 476⁵). Read kiṃviṣayo 'yam ahaṃkāraḥ | skandha-viṣayaḥ (=E).",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 476,
+   "pradhan_line": 4,
+   "cited_ref": "p. 476⁵",
+   "old": "yadviṣayo'yamahaṃkāraḥ / skandhaviṣayaḥ",
+   "new": "yadviṣayo'yamahaṃkāraḥ / kiṃviṣayo'yamahaṃkāraḥ / skandhaviṣayaḥ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "The book's base (2nd ed.) apparently lacks the question; it supplies 'kiṃviṣayo 'yam ahaṃkāraḥ' before skandhaviṣayaḥ. Our e-text already has 'ko'sāvahaṃ nāma yadviṣayo'yamahaṃkāraḥ'; it is unclear whether the book intends kiṃviṣayo as a replacement for yadviṣayo or an additional question."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "126",
+   "quote": "sâvadyaṃ cittam (p. 476¹⁶). Read sâvidyaṃ cittam (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 16,
+   "cited_ref": "p. 476¹⁶",
+   "old": "sāvadyaṃ cittam",
+   "new": "sāvidyaṃ cittam",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 1: Ms. looks like savidyaṃ."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "127",
+   "quote": "kartêti ka eṣa vāhyârthaḥ (p. 476¹⁹). Read kartêti bhoktêti vā ka eṣa vākyârthaḥ (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 19,
+   "cited_ref": "p. 476¹⁹",
+   "old": "karteti ka eṣa vāhyārthaḥ",
+   "new": "karteti bhokteti vā ka eṣa vākyārthaḥ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "128",
+   "quote": "kaḥ (p. 476²²). Read kaṃ (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 476,
+   "pradhan_line": 22,
+   "cited_ref": "p. 476²²",
+   "old": "kaḥ punarbhavān devadattamudāharati",
+   "new": "kaṃ punarbhavān devadattamudāharati",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "129",
+   "quote": "tat parayāpuṣpe (p. 477¹⁴). Read tat paraṃparayā puṣpe (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 14,
+   "cited_ref": "p. 477¹⁴",
+   "old": "tat parayāpuṣpe",
+   "new": "tat paraṃparayā puṣpe",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "139",
+   "note": "130",
+   "quote": "tat-pūrvikānabhaviṣyat (p. 477¹⁵). Read tat-pūrvakan nâbhaviṣyat (=E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 477,
+   "pradhan_line": 15,
+   "cited_ref": "p. 477¹⁵",
+   "old": "tatpūrvikānnabhaviṣyat",
+   "new": "tatpūrvakaṃ nābhaviṣyat",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  }
+ ]
+}

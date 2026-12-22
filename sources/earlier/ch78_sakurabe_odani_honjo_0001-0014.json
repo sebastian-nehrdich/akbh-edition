@@ -1,0 +1,9 @@
+{"tag": "ch78_sakurabe_odani_honjo", "pages": [1, 14], "pages_read": [1,2,3,4,5,6,7,8,9,10,11,12,13,14], "notes_seen": 2,
+ "items": [
+  {"jp_page": 14, "printed_page": "5", "note": "1",
+   "quote": "(1) dṛṣṭiḥ はチベット訳と両漢訳により samyagdṛṣṭiḥ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 391, "pradhan_line": 4, "cited_ref": "AKBh, 391.2 (section reference)",
+   "old": "samyagjñānaṃ ca na dṛṣṭiḥ", "new": "samyagjñānaṃ ca na samyagdṛṣṭiḥ", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "emends",
+   "comment": "Note marker (1) in the translation on PDF p.12 (printed p.1) at 正智は正見でないのか. Opening question: kiṃ punaḥ kṣāntayo na jñānaṃ samyagjñānaṃ ca na samyagdṛṣṭiḥ."}
+ ]}

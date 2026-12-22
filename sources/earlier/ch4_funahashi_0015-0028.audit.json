@@ -1,0 +1,48 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  15,
+  28
+ ],
+ "pages_read": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "notes_seen": 12,
+ "items": [
+  {
+   "jp_page": 20,
+   "printed_page": "四",
+   "note": "2",
+   "quote": "平川索引のように、プラダン本には evaṁjātīyāti とあるが、シャーストリ本によって evaṁjātīyāni と訂正する。「そのような種類の」とは、瘡の如き身を引くにふさわしい不善業と、愛楽すべき財物を引くにふさわしい善業とを指すのであろう。なおチベット訳は「雑ぜて造った諸の有情の、まさしくそのような種類のそれら諸業によって」と訳している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 192,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "tānyevaṃjātīyāni vyāmiśrakāriṇāṃ",
+   "new": "tānyevaṃjātīyāni vyāmiśrakāriṇāṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Funahashi reports Pradhan's print as evaṁjātīyāti (OCR of the book's own note; the Devanagari OCR of Pradhan line 7 shows तान्येवंजातीयानि); our transcription already reads evaṃjātīyāni. Audit: verified on page image p.20 (note 2 prints 'evaṁjātīyāti' as Pradhan's reading, corrected to 'evaṁjātīyāni' after Shastri, following Hirakawa's errata).",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Second reader: all pages 15-28 reread. Notes on these pages: sec.1 nn.1-6 (pp.20-21). n.2 is the only AKBh item. n.4 (Wogihara pratīkārasya viṣayo -> pratīkārāya ramya-viṣayo) and n.6 (Tib supplement 〔語〕) concern Yaśomitra's Vyākhyā, excluded. Markers (1)-(8) in sec.3 translation (pp.23-26) have their notes on p.29ff., covered by chunk 0029-0042 (e.g. n.6 -saṃbandhā -> -saṃbandhād)."
+}

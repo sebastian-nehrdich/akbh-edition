@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [232, 238], "pages_read": [228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238], "notes_seen": 17,
+ "items": [
+  {"jp_page": 234, "printed_page": "224", "note": "1",
+   "quote": "SĀ 947. Itiv. 24G. SN 56, 49. 中村元『原始仏教の思想 下』二三二頁参照。saptakṛtvaḥ | parama は saptakṛtvaḥparama に訂正。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 356, "pradhan_line": 9, "cited_ref": "世親釈 AKBh 356, 8 (note anchored at 「極多は七度である」)",
+   "old": "saptakṛtvaḥ parama uktaḥ", "new": "saptakṛtvaḥparama uktaḥ", "already": false,
+   "evidence": ["other: sūtra wording saptakṛtvaḥparama (cf. 356.2-3)"], "stance": "emends",
+   "comment": "Note anchor is on PDF p.228 (bhāṣya translation of 356.8ff.), note text printed on p.234. Pradhan 356.9 prints सप्तकृत्वः परम उक्तः as two words; book writes it as the compound as in the sūtrapāṭha at 356.2-3."},
+  {"jp_page": 236, "printed_page": "226", "note": "1",
+   "quote": "buddhotpādagrahastha は平川索引に従い buddhotpāde gṛhastha に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 356, "pradhan_line": 21, "cited_ref": "世親釈 AKBh 356, 17",
+   "old": "buddhotpādagrahastha", "new": "buddhotpāde gṛhastha", "already": false,
+   "evidence": ["Hirakawa index"], "stance": "emends",
+   "comment": "Pradhan's printed Devanagari (line 21) already reads बुद्धोत्पादे गृहस्थ; our transcription has buddhotpādagrahastha, so this is a transcription error on our side as well."},
+  {"jp_page": 236, "printed_page": "226", "note": "2",
+   "quote": "anyāśramikaṃ liṅgenety は anyāśramika-liṅgenety に訂正。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 356, "pradhan_line": 22, "cited_ref": "世親釈 AKBh 356, 17",
+   "old": "anyāśramikaṃ liṅgenetyapare", "new": "anyāśramikaliṅgenetyapare", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Compound anyāśramika-liṅgena instead of anyāśramikaṃ liṅgena."}
+ ]}

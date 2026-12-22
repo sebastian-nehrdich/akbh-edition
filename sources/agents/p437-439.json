@@ -1,0 +1,147 @@
+{
+  "chunk": "p437-439",
+  "proposals": [
+    {
+      "page": 437,
+      "pradhan": "śuddhadharmayogāt",
+      "proposed": "śukladharmayogāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 8.5a line 2 (start of line): '...kam ucyate / lobhādiśukladharmayogāt / kiṃ punas...'; the conjunct after śu is kla, not ddha (OCR also reads śukladharma).",
+        "tib": "ma chags pa la sogs pa chos dkar po dang ldan pa'i phyir (all three Tib versions): dkar po = śukla, 'white dharmas'.",
+        "xuanzang": "與無貪等諸白淨法相應起故: 白淨法, the standard rendering of śukla dharma.",
+        "paramartha": "與無貪等白淨法相應故: 白淨法 = śukla dharma.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "alobhādayaḥ śuklā dharmāḥ is the regular Abhidharma phrase; 'śuddha-dharma' is a gloss-like echo of śuddhaka and makes the etymology circular."
+      },
+      "ms_ref": [{"side": "8.5a", "line": 2}],
+      "witnesses": {"MS": "śukladharmayogāt", "Tib": "chos dkar po dang ldan pa'i phyir", "T1558": "白淨法相應", "T1559": "白淨法相應", "Yaś": "not commented"},
+      "rationale": "The MS reads śukladharmayogāt, and Tibetan (dkar po) and both Chinese versions (白淨法) render śukla 'white/bright' dharmas. Pradhan's śuddha- seems to be an assimilation to the word being explained (śuddhaka), which would make the explanation circular."
+    },
+    {
+      "page": 437,
+      "pradhan": "samāpattidravyāṇāṃ dhyānānyeva bhavanti",
+      "proposed": "samāpattidravyāṇāṃ dhyānāny evāṅgavanti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 8.5a line 4 (beginning): 'dhyānāny evāṅgavanti / nārūpyāḥ / tatra pañcādye /'. After evā the akṣara is ṅga (not bha), then vanti. The OCR's 'vā bha va nti' misreads ṅga as bha, like Pradhan.",
+        "tib": "snyoms par 'jug pa'i rdzas de dag las bsam gtan rnams kho na yan lag dang ldan pa yin gyi gzugs med pa rnams ni ma yin no: 'only the dhyānas have limbs (yan lag dang ldan pa), not the ārūpyas'.",
+        "xuanzang": "如是所說八等至中靜慮攝支，非諸無色: only the dhyānas include limbs.",
+        "paramartha": "此三摩跋提法中，唯四持訶那有分，四無色定無分: only the four dhyānas have limbs (有分).",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 2 on p. 437 ('Ms. looks like nveṣāṃ') concerns the neighbouring eṣāṃ, not this word.",
+        "other": "The next sentence lists the five aṅgas of the first dhyāna, which presupposes that this sentence is about aṅgas. As printed ('of these samāpattidravyas only the dhyānas exist, not the ārūpyas') the text is false: the ārūpyas were just counted among the eight maula samāpattidravyas."
+      },
+      "ms_ref": [{"side": "8.5a", "line": 4}],
+      "witnesses": {"MS": "dhyānāny evāṅgavanti", "Tib": "bsam gtan rnams kho na yan lag dang ldan pa yin", "T1558": "靜慮攝支，非諸無色", "T1559": "唯四持訶那有分", "Yaś": "not commented"},
+      "rationale": "Pradhan's 'dhyānāny eva bhavanti, nārūpyāḥ' contradicts the preceding count, which puts the ārūpyas among the eight samāpattidravyas, and it leaves the following list of aṅgas without an introduction. The MS has evāṅgavanti, and all three translations say that only the dhyānas have limbs. Pradhan (or his copy) misread ṅga as bha."
+    },
+    {
+      "page": 439,
+      "pradhan": "nāstyeva caitasikaṃ sukhendriyaṃ triṣvapi hi dhyāneṣu /",
+      "proposed": "nāstyeva caitasikaṃ sukhendriyam / triṣvapi hi dhyāneṣu",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 8.6a line 2: '...punar āhuḥ / nāsty eva caitasikaṃ sukhendriyaṃ | triṣv api hi dhyāneṣu kāyikam eva sukham aṅgaṃ vyavasthāpitam iti /'. There is a stroke that looks like a daṇḍa after sukhendriyaṃ, and none after dhyāneṣu. MS punctuation is not strong evidence.",
+        "tib": "sems las byung ba'i bde ba'i dbang po ni med pa kho na ste / bsam gtan gsum char na yang lus kyi bde ba kho na yan lag tu rnam par gzhag go: the break is after sukhendriya, and 'in all three dhyānas' goes with the second clause.",
+        "xuanzang": "無有心受樂根，三靜慮中說樂支者，皆是身受所攝樂根: the same division as the Tibetan.",
+        "paramartha": "於前三定中，心地樂根皆悉不有，但安立身樂根以為彼分: puts 'in the three dhyānas' with the first clause (as Pradhan does).",
+        "yasomitra": "y35113-35115: 'nāsty eva caitasikaṃ sukheṃdriyaṃ triṣv api hi dhyāneṣu. kiṃ tarhi. kāyikam eva sukham aṃgavyavasthāpitaṃ': Yaśomitra's text divides as Pradhan does but has kiṃ tarhi, which the MS and the Tibetan do not have.",
+        "pradhan_fn": "fn 1 p. 439: Y. adds kiṃ tarhi.",
+        "other": "Without kiṃ tarhi, 'triṣv api hi dhyāneṣu' reads best as the opening of a reason: 'there is no mental sukhendriya at all, for even in the three dhyānas it is bodily sukha that is set up as the limb'. Pradhan follows Yaśomitra's division but drops the kiṃ tarhi that makes it work."
+      },
+      "ms_ref": [{"side": "8.6a", "line": 2}],
+      "witnesses": {"MS": "sukhendriyaṃ | triṣv api hi dhyāneṣu kāyikam eva", "Tib": "bde ba'i dbang po ni med pa kho na ste / bsam gtan gsum char na yang lus kyi bde ba kho na", "T1558": "無有心受樂根，三靜慮中說樂支者，皆是身受", "T1559": "於前三定中，心地樂根皆悉不有", "Yaś": "triṣv api hi dhyāneṣu. kiṃ tarhi. kāyikam eva"},
+      "rationale": "In the text Pradhan prints, without Yaśomitra's kiṃ tarhi, a daṇḍa after dhyāneṣu leaves 'kāyikam eva sukham aṅgaṃ vyavasthāpitam' without a connective and makes the hi awkward. The MS, the Tibetan and Xuanzang divide after sukhendriyam, so that 'triṣv api hi dhyāneṣu' gives the reason. Paramārtha and Yaśomitra support Pradhan's division, so the change is only possible."
+    },
+    {
+      "page": 439,
+      "pradhan": "adhyāropita eṣa pāṭhaḥ / kenāpi sarva nikāyāntareṣu",
+      "proposed": "adhyāropita eṣa pāṭhaḥ kenāpi / sarvanikāyāntareṣu",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 8.6a line 3 (end) and line 4 (start): '...adhyāropita eṣa pāṭhaḥ | kenāpi sa- / rvanikāyāntareṣu kāyikam ity eva pāṭhāt'. The MS has a daṇḍa before kenāpi, like Pradhan, so the MS punctuation is against the proposal.",
+        "tib": "tshig de ni 'ga' zhig gis sgro btags pa yin te / sde pa gzhan thams cad las lus kyi zhes bya ba kho na 'byung ba'i phyir: 'ga' zhig gis (= kenāpi) is the agent of sgro btags pa (adhyāropita).",
+        "xuanzang": "有餘於此增益心言，諸部經中唯說身故: 'someone (有餘) added the word citta here', so the agent goes with the addition.",
+        "paramartha": "此文不知何人所增加: 'it is unknown who (何人) added this text', so kenāpi goes with adhyāropita.",
+        "yasomitra": "y35127-35128: pratīka 'adhyāropita eṣa pāṭha iti', glossed 'yo 'yaṃ caitasikam iti pāṭhaḥ'. This does not decide the question.",
+        "pradhan_fn": "none",
+        "other": "'kenāpi ... pāṭhāt' (an instrumental pronoun with an ablative of reason) does not construe. 'adhyāropito ... kenāpi' (interpolated by someone) is natural."
+      },
+      "ms_ref": [{"side": "8.6a", "line": 3}, {"side": "8.6a", "line": 4}],
+      "witnesses": {"MS": "pāṭhaḥ | kenāpi sarvanikāyāntareṣu", "Tib": "'ga' zhig gis sgro btags pa yin te", "T1558": "有餘於此增益", "T1559": "不知何人所增加", "Yaś": "adhyāropita eṣa pāṭha iti"},
+      "rationale": "kenāpi is the agent of adhyāropita ('this reading has been interpolated by someone'), as all three translations show. Attached to the following reason clause, it has no construction. The daṇḍa therefore belongs after kenāpi, even though the MS also has one before it."
+    },
+    {
+      "page": 439,
+      "pradhan": "upekṣayaiva tadvṛddhiḥ/",
+      "proposed": "upekṣayaiva tadvṛddheḥ /",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 8.6a line 6: 'na / upekṣayaiva tadvṛddhiḥ / pūrvikābhyāṃ tadviśeṣāt'. The MS agrees with Pradhan's nominative.",
+        "tib": "btang snyoms kho nas de 'phel ba'i phyir ro: a causal 'phyir', which renders an ablative (tadvṛddheḥ).",
+        "xuanzang": "不爾，行捨增輕安故: 故, a reason clause.",
+        "paramartha": "是義不然，由捨彼增進故: 由...故, a reason clause.",
+        "yasomitra": "y35163-35166: 'na. upekṣayaiva tadvṛddheḥ. naitad evaṃ. upekṣayaiva tu tatra tṛtīye dhyāne praśrabdhisukhavṛddheḥ'.",
+        "pradhan_fn": "fn 6 p. 439: Y. tadvṛddheḥ.",
+        "other": "In the rest of this debate every refutation after 'na' is given as an ablative of reason (e.g. 'na / samādhijasya ... anukūlatvāt', 'na / prasrabdhivijñānasyotpatteḥ')."
+      },
+      "ms_ref": [{"side": "8.6a", "line": 6}],
+      "witnesses": {"MS": "tadvṛddhiḥ", "Tib": "de 'phel ba'i phyir", "T1558": "行捨增輕安故", "T1559": "由捨彼增進故", "Yaś": "upekṣayaiva tadvṛddheḥ"},
+      "rationale": "Yaśomitra's pratīka and all three translations have a reason clause (tadvṛddheḥ), which matches the ablatives used throughout this debate. The nominative of the MS and of Pradhan can be construed as a plain assertion, so the change is only possible."
+    },
+    {
+      "page": 439,
+      "pradhan": "pūrvikābhyastādviśeṣāt",
+      "proposed": "pūrvikābhyāṃ tadviśeṣāt",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 8.6a line 6: 'pūrvikābhyāṃ tadviśeṣāt / yasmin samaye...' is clearly written.",
+        "tib": "snga ma gnyis pas de khyad par du 'phags pas: 'because it is superior to the two earlier ones', where gnyis (two) renders the dual pūrvikābhyām.",
+        "xuanzang": "又彼輕安勝前二故: superior to the two earlier ones.",
+        "paramartha": "品類勝前二故",
+        "yasomitra": "y35169-35170: 'pūrvikābhyāṃ tadviśeṣād iti. pūrvikābhyāṃ hi prathamadvitīyadhyānapraśrabdhibhyāṃ tṛtīyadhyānapraśrabdhir viśiṣṭā'.",
+        "pradhan_fn": "none",
+        "other": "'pūrvikābhyasta-' is not a word."
+      },
+      "ms_ref": [{"side": "8.6a", "line": 6}],
+      "witnesses": {"MS": "pūrvikābhyāṃ tadviśeṣāt", "Tib": "snga ma gnyis pas de khyad par du 'phags pas", "T1558": "勝前二故", "T1559": "勝前二故", "Yaś": "pūrvikābhyāṃ tadviśeṣād iti"},
+      "rationale": "Pradhan's 'pūrvikābhyastād' is a non-word. The MS and Yaśomitra's pratīka both have pūrvikābhyāṃ tadviśeṣāt ('because it is superior to the two earlier [prasrabdhis]'), and the translations confirm the dual."
+    },
+    {
+      "page": 439,
+      "pradhan": "iṣṭe / bodhyaṅgānukūlatvāditi cet /)",
+      "proposed": "iṣṭe / (bodhyaṅgānukūlatvāditi cet /)",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 8.6b line 3: '...iti cet / kāyikaprasrabdhibodhyaṅgavacanād iṣṭe / bodhyaṅgānukūlatvād iti cet / anā-'. The MS joins vacanād iṣṭe, as Pradhan's fn 13 reports.",
+        "tib": "lus shin tu sbyangs pa yang dag byang chub kyi yan lag tu gsungs pas 'dod pa'i phyir ro / gal te byang chub kyi yan lag dang mthun pa'i phyir ro zhe na: 'dod pa (iṣṭe) closes the reply, and the objection starts with byang chub kyi yan lag dang mthun pa.",
+        "xuanzang": "許說身輕安是覺支攝故 / 若謂順彼故說覺支: 許 (iṣṭe) belongs to the reply, and the objection starts with 若謂順彼.",
+        "paramartha": "由說身輕安為覺分，是義可然 / 若汝言：由隨順覺分故說為覺分: 是義可然 (iṣṭe) goes with the reply.",
+        "yasomitra": "y35209 'kāyikapraśrabdhisaṃbodhyaṃgavacanād iṣṭe', y35213 'bodhyaṃgavacanād iṣṭe spraṣṭavyakāyavijñāne anāsrave iti', y35214 'bodhyaṃgānukūlatvād iti cet' (a separate pratīka).",
+        "pradhan_fn": "fn 13 p. 439: Ms. °nādiṣṭe.",
+        "other": "Pradhan encloses each opponent's objection in parentheses. Here the closing ')' after 'cet /' has no opening one, so the objection's start is left unmarked, and the daṇḍa after °vacanāt (with fn 13) detaches iṣṭe from its reason."
+      },
+      "ms_ref": [{"side": "8.6b", "line": 3}],
+      "witnesses": {"MS": "kāyikaprasrabdhibodhyaṅgavacanād iṣṭe / bodhyaṅgānukūlatvād iti cet", "Tib": "gsungs pas 'dod pa'i phyir ro / gal te byang chub kyi yan lag dang mthun pa'i phyir ro zhe na", "T1558": "許說身輕安是覺支攝故 / 若謂順彼故說覺支", "T1559": "是義可然 / 若汝言：由隨順覺分故", "Yaś": "kāyikapraśrabdhisaṃbodhyaṃgavacanād iṣṭe / bodhyaṃgānukūlatvād iti cet"},
+      "rationale": "iṣṭe ('the two [spraṣṭavya and kāyavijñāna] are indeed accepted as anāsrava') is the Siddhāntin's answer, with kāyikaprasrabdhibodhyaṅgavacanāt as its reason. The new objection starts only at bodhyaṅgānukūlatvāt. Pradhan's punctuation (a daṇḍa after °vacanāt, and no opening parenthesis before bodhyaṅga°) obscures this. MS, Yaśomitra and all three translations agree on the division 'vacanād iṣṭe / (bodhyaṅgānukūlatvād iti cet /)'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 437, "base": "anāsrava nāsti", "probably": "anāsravaṃ nāsti (MS 8.4b l.11 'anāsravaṃ nāsti'; Yaś y35030 'anāsravaṃ nāstīti')"},
+    {"page": 437, "base": "lokattaramanāsravam", "probably": "lokottaramanāsravam"},
+    {"page": 437, "base": "prathame bhāge, pañcāṅgāni", "probably": "prathame dhyāne, pañcāṅgāni (MS 8.5a l.4 'prathame' [hole] 'dhyāne pañcāṅgāni'; Tib bsam gtan dang po la). If Pradhan really printed bhāge, it is a misprint for dhyāne."},
+    {"page": 439, "base": "kenāpi sarva nikāyāntareṣu", "probably": "sarvanikāyāntareṣu"},
+    {"page": 439, "base": "vahivikṣepātsamādhibhraṃśa", "probably": "vahirvikṣepāt (MS 8.6a l.8 vahirvikṣepāt; Yaś bahirvikṣepāt). If Pradhan printed vahi-, it is a misprint."},
+    {"page": 439, "base": "(na cānāsrave kiṃcidaṅgaṃ sāsravaṃ kiṃcidanāsravaṃ syāditi cet/ ayaugapadyātko", "probably": "closing parenthesis missing after 'cet /' (Pradhan's objection brackets)"}
+  ],
+  "notes": "The MS covers the whole stretch on sides 8.4b, 8.5a, 8.5b, 8.6a and 8.6b, and these sides are legible. OCR line 1 of 8.5a and 8.6a and line 9 of 8.6a are loop noise: read the images. I considered and rejected: doṣāvacanācca (p. 439, kept; MS 8.6b l.7 clearly has doṣāvacanāc ca, and both Chinese versions render 'no fault is stated', while Tib nyes pa smos pa'i phyir and Yaś's main reading follow doṣavacanāt); prāthamadhyānikāni (a legitimate vṛddhi form, MS prāthama-); prasrabdhisukham ity uktam (G. prasrabdhiḥ, an equivalent sense); manaskāyena (Y. manaḥkāyena, sandhi only); the omission of 'sūtre' in the MS at p. 438 'sthitir iti sūtre vacanāt' (OCR only, and not needed); the abbreviated sūtra quotation 'yasmin samaye ... viharati' at p. 439, which Yaś (y35174-35177) completes with the five dharmas incl. prasrabdhi and sukha. Pradhan may have deliberately abbreviated it, so the editor might note it. The Tibetan alignment for s14509 and s14514 (D4091 lines) is off."
+}

@@ -1,0 +1,598 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  113,
+  126
+ ],
+ "pages_read": [
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126
+ ],
+ "notes_seen": 98,
+ "items": [
+  {
+   "jp_page": 113,
+   "printed_page": "189",
+   "note": "4",
+   "quote": "AKBh 312,9 (corrected): kleśo 'pi hi paryavasthānaṃ kāmarāgaparyavasthānapratyayaṃ duḥkham iti sūtre vacanāt.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh 312,9",
+   "old": "kleśā apīhi paryavasthānaṃ 'kāmarāgaparyavasthānapratyayaduḥkhamiti",
+   "new": "kleśo 'pi hi paryavasthānaṃ kāmarāgaparyavasthānapratyayaṃ duḥkham iti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Note (4) in the AKVy section (6) quotes the AKBh sentence at 312,9 in corrected form; duplicates p.125 notes (1) and (3) of section (12). Verified on image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 116,
+   "printed_page": "195",
+   "note": "1",
+   "quote": "°vicikitserṣyā mātsarya° は °vicikitserṣyāmātsarya° に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 309,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "vicikitserṣyā mātsaryasaṃyojanāni",
+   "new": "vicikitserṣyāmātsaryasaṃyojanāni",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 116,
+   "printed_page": "195",
+   "note": "2",
+   "quote": "evam anyāni. チベット訳は de bzhin du gzhan dag gzhan dag kyang となっている。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 309,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "evamanyāni yathāsaṃbhavaṃ",
+   "new": "evamanyānyapi yathāsaṃbhavaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "The book only reports that Tib has gzhan dag gzhan dag kyang (implying an added api / repeated anyāni) for Pradhan's evam anyāni; it proposes no Sanskrit reading. 'new' is a guess at what Tib implies.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 117,
+   "printed_page": "196",
+   "note": "4",
+   "quote": "samudayajñāne utpanne は AKVy により samudayajñāna utpanne に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 309,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "samudayajñāne utpanne",
+   "new": "samudayajñāna utpanne",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Sandhi -e u- > -a u- as in AKVy's citation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 117,
+   "printed_page": "196",
+   "note": "5",
+   "quote": "dṛṣṭisaṃprayojanaṃ は dṛṣṭisaṃyojanaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 309,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "dṛṣṭisaṃprayojanaṃ pṛthaguktaṃ",
+   "new": "dṛṣṭisaṃyojanaṃ pṛthaguktaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Inside Pradhan's bracketed (reconstructed) question.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 117,
+   "printed_page": "196",
+   "note": "6",
+   "quote": "°svabhāvena śeṣāiti はチベット訳、両漢訳により °svabhāve na śeṣā iti に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 309,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "parāmarśasvabhāvena śeṣā iti",
+   "new": "parāmarśasvabhāve na śeṣā iti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "202",
+   "note": "4",
+   "quote": "ata eva tāny avarabhāgīyāni はチベット訳では de'i phyir... であって de nyid kyi phyir... でないので、あるいは ata etāny... であったかも知れない。Cf. AKBh 310,2: kasmād etāny avarabhāgīyāny....",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 310,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "ata eva tānyavarabhāgīyānītyapare",
+   "new": "ata etānyavarabhāgīyānītyapare",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "202",
+   "note": "7",
+   "quote": "チベット訳および AKVy により ato を mūlaṃ の前に補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 310,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "pravartitā/7 mūlaṃ gṛhītamiti",
+   "new": "pravartitā/ ato mūlaṃ gṛhītamiti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 7: Y. adds ato. Our transcription has the stray footnote digit '7' after pravartitā/; new drops it and inserts ato.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "202",
+   "note": "8",
+   "quote": "trayontarāyāḥ は trayo 'ntarāyāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 311,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "eta eva trayontarāyāḥ",
+   "new": "eta eva trayo'ntarāyāḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 120,
+   "printed_page": "202",
+   "note": "9",
+   "quote": "mokṣavibhramaḥ は平川索引により mārgavibhramaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "mokṣavibhramaḥ / vicikitsayā",
+   "new": "mārgavibhramaḥ / vicikitsayā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 121,
+   "printed_page": "204",
+   "note": "1",
+   "quote": "°bhāmīyaṃ は平川索引により °bhāgīyaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "pañcadhaivordhvabhāgīyaṃ",
+   "new": "pañcadhaivordhvabhāgīyaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints °bhāmīyaṃ (kārikā 45a); our transcription already reads bhāgīyaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 121,
+   "printed_page": "204",
+   "note": "text",
+   "quote": "(45d) 受のゆえに三つの縛が〔説かれた〕。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "vidveṣād bandhanatrayam",
+   "new": "vedanāvaśād bandhanatrayam",
+   "already": false,
+   "evidence": [
+    "other: translation",
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "No note. The translation of kārikā 45d (受のゆえに三つの縛が) presupposes vedanāvaśāt (cf. bhāṣya trivedanāvaśāt trīṇi bandhanāni); Pradhan prints the corrupt vidvakṣād (our transcription vidveṣād). Exact Sanskrit wording of the book's kārikā not given.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 122,
+   "printed_page": "206",
+   "note": "1",
+   "quote": "svāsāṃtanikā° は svāsāṃtānikā° に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "svāsāṃtanikālambanato",
+   "new": "svāsāṃtānikālambanato",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 123,
+   "printed_page": "208",
+   "note": "1",
+   "quote": "yāvat はチベット訳により tāvat に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tatra ye yāvat kleśā",
+   "new": "tatra ye tāvat kleśā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 123,
+   "printed_page": "208",
+   "note": "2",
+   "quote": "yepyanye は平川索引により ye 'py anye に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 312,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "ye'pyanye caitasāḥ",
+   "new": "ye'pyanye caitasāḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 46a; our transcription already separates ye'pyanye.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 123,
+   "printed_page": "208",
+   "note": "5",
+   "quote": "ta upakleśās は AKVy およびチベット訳により ta upakleśā eva に訂正する。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 312,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "caitasikāsta upakleśāste punarye",
+   "new": "caitasikāsta upakleśā eva te punarye",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Tib",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (5) stands on the AKVy lemma 随煩悩であるとは, but the note corrects Pradhan's AKBh reading (ta upakleśās) by AKVy and Tib; Pradhan fn. 1: Y. upakleśā eva te.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "1",
+   "quote": "kleśā apīhi は MS. および AKVy 489,6-7 により kleśo 'pi hi と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "kleśā apīhi paryavasthānaṃ",
+   "new": "kleśo'pi hi paryavasthānaṃ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "3",
+   "quote": "AKVy 489,6-7 により kāmarāgaparyavasthānapratyayaduḥkham は kāmarāgaparyavasthānapratyayaṃ duḥkham に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "kāmarāgaparyavasthānapratyayaduḥkhamiti",
+   "new": "kāmarāgaparyavasthānapratyayaṃ duḥkhamiti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "5",
+   "quote": "rāganiḥṣyandāḥ は rāganiṣyandāḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 312,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "upakleśā rāganiḥṣyandāḥ",
+   "new": "upakleśā rāganiṣyandāḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "6",
+   "quote": "tṛṣṇāniḥṣyanda は tṛṣṇāniṣyanda と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "tṛṣṇāniḥṣyanda ityeke",
+   "new": "tṛṣṇāniṣyanda ityeke",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "7",
+   "quote": "avidyāniḥṣyanda は avidyāniṣyanda と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "avidyāniḥṣyanda ityapare",
+   "new": "avidyāniṣyanda ityapare",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "8",
+   "quote": "'vidyāniḥṣyandāḥ は 'vidyāniṣyandāḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "trayo'vidyāniḥṣyandāḥ",
+   "new": "trayo'vidyāniṣyandāḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "10",
+   "quote": "kodherṣye は平川索引により krodherṣye と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "kodherṣye pratighānvaye",
+   "new": "krodherṣye pratighānvaye",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari print as OCR'd already shows krodherṣye; our transcription has kodherṣye.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 125,
+   "printed_page": "212",
+   "note": "11",
+   "quote": "kleśaniḥṣyandā は kleśaniṣyandā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "daśa kleśaniḥṣyandā",
+   "new": "daśa kleśaniṣyandā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 126,
+   "printed_page": "214",
+   "note": "1",
+   "quote": "平川索引により mayā は māyā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "māyā śāṭhyaṃ madastathā",
+   "new": "māyā śāṭhyaṃ madastathā",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 49d; Pradhan prints mayā, our transcription already māyā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 126,
+   "printed_page": "214",
+   "note": "2",
+   "quote": "AKBh: vikṣipati; AKVy: kṣipati.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "nāviṣkaroti viddhipatyaparisphuṭaṃ",
+   "new": "nāviṣkaroti vikṣipatyaparisphuṭaṃ",
+   "already": false,
+   "evidence": [
+    "other: book's AKBh reading",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Book cites the AKBh reading as vikṣipati (translated うやむやにごまかし); Pradhan prints viddhipatya (fn. 2: Y. kṣipati).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 126,
+   "printed_page": "214",
+   "note": "5",
+   "quote": "vihisaṃne（誤植）は vihiṃsane と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "upanāhavihiṃsane",
+   "new": "upanāhavihiṃsane",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 50d; our transcription already reads vihiṃsane.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 126,
+   "printed_page": "214",
+   "note": "7",
+   "quote": "dṛṣṭiniḥṣyandaḥ は dṛṣṭiniṣyandaḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "śāṭhyaṃ dṛṣṭiniḥṣyandaḥ",
+   "new": "śāṭhyaṃ dṛṣṭiniṣyandaḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reader: re-read pp.113-126 (images of all pages with AKBh notes). Notes on p.113 (16)-(20), (1)-(3), p.115-117 (8)-(21), p.120 (10)-(22), p.122 (2)-(3), p.123 (4),(6)-(13), p.125 (9),(12)-(20), p.126 (8)-(9) concern AKVy, Tib, or sources and are excluded; p.113 (20) and p.125 (9) record AKBh readings identical to Pradhan."
+}

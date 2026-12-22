@@ -1,0 +1,581 @@
+{
+ "chunk": "p470-472",
+ "proposals": [
+  {
+   "page": 470,
+   "pradhan": "astyātmetyānanda śāśvatāya pareti",
+   "proposed": "astyātmetyānanda śāśvatāya paraiti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.9b line 4: 'śāśvatāya pa(r)eti'; the e/ai marks are hard to separate in the pṛṣṭhamātrā hand; Pradhan fn 3 reports Ms. paraitīti for the second occurrence",
+    "tib": "rtag pa'i mthar 'gyur ro: 'goes to the extreme', no help on form",
+    "xuanzang": "墮常邊, no help on form",
+    "paramartha": "墮常見, no help on form",
+    "yasomitra": "not commented here",
+    "pradhan_fn": "fn 3 (on the second occurrence): Ms. paraitīti",
+    "other": "Pradhan himself prints the same sūtra quotation on p. 471 as 'śāśvatāya paraiti ... ucchedāya paraitīti' (vātsyasūtre). parā+eti gives paraiti; 'pareti' is no correct form of parā-i"
+   },
+   "ms_ref": [
+    {
+     "side": "9.9b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "pareti (?)",
+    "Tib": "rtag pa'i mthar 'gyur",
+    "T1558": "墮常邊",
+    "T1559": "墮常見"
+   },
+   "rationale": "parā-√i 3sg. is paraiti; Pradhan's 'pareti' is not a correct form and conflicts with his own text of the same quotation on p. 471. The MS has paraiti at least in the second occurrence (fn 3)."
+  },
+  {
+   "page": 470,
+   "pradhan": "nāstyātmetyānandocchedāya paretīti",
+   "proposed": "nāstyātmetyānandocchedāya paraitīti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.9b line 4: second occurrence shows the ai-sign, 'paraitīti', as Pradhan fn 3 reports",
+    "tib": "chad pa'i mthar 'gyur ro, no help on form",
+    "xuanzang": "墮斷邊",
+    "paramartha": "墮斷見",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 3: Ms. paraitīti",
+    "other": "same quotation p. 471: 'ucchedāya paraitī'ti'"
+   },
+   "ms_ref": [
+    {
+     "side": "9.9b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "paraitīti",
+    "Tib": "chad pa'i mthar 'gyur ro"
+   },
+   "rationale": "Pradhan prints 'paretīti' against his own MS report (fn 3: paraitīti) and against his p. 471 text; parā+eti = paraiti."
+  },
+  {
+   "page": 470,
+   "pradhan": "pṛṣṭo vāstyeva nāvadat",
+   "proposed": "pṛṣṭo vātsyena nāvadat",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.9b line 10 (end): 'pṛṣṭo vāstyena nā[vadat]', final syllable clearly -na, not -va (metathesis of vātsyena), as Pradhan fn 10 reports",
+    "tib": "'di ltar gnas pas bdag yod dam med ces dri ba 'dri ba: 'gnas pas' = by Vatsa (the bhāṣya renders vatsasagotra as gnas pa dang rus mthun pa), i.e. vātsyena",
+    "xuanzang": "如是觀筏蹉 ... 彼問有無我: names Vatsa (筏蹉)",
+    "paramartha": "問有我無我，故不答我無: no name; no 'eva' either",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 10: Ms. vāstyena, G. vātsyena; Pradhan follows his guess from Paramārtha",
+    "other": "Meter: pṛ-ṣṭo-vā-tsye-na-nā-va-dat = 8. The verse sums up the Vatsagotra episode just quoted; 'asti eva' is not the question at issue"
+   },
+   "ms_ref": [
+    {
+     "side": "9.9b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vāstyena",
+    "Tib": "gnas pas",
+    "T1558": "筏蹉",
+    "T1559": "(none)"
+   },
+   "rationale": "The MS reads vāstyena, a simple metathesis of vātsyena, and the Tibetan (gnas pas) and Xuanzang (筏蹉) both have the questioner's name. Pradhan's 'vāstyeva' is a conjecture with no witness behind it."
+  },
+  {
+   "page": 471,
+   "pradhan": "tathāhi muktikaḥ parivrājaka",
+   "proposed": "tathāhi uktikaḥ parivrājaka",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.10a line 7: 'tathā hi uktikaḥ parivrājaka', no m- (Pradhan fn 2: Ms. uktikaḥ)",
+    "tib": "kun du rgyu smra byed: 'smra byed' ('speaker') translates Uktika (ukti 'speech')",
+    "xuanzang": "外道名嗢底迦 (Uttika/Uktika)",
+    "paramartha": "外道名郁胝柯 (Uttika/Uktika)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 2: Ms. uktikaḥ",
+    "other": "The wanderer of this dialogue is Uttiya in Pāli (AN 10.95); no witness has an initial m-"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "uktikaḥ",
+    "Tib": "smra byed",
+    "T1558": "嗢底迦",
+    "T1559": "郁胝柯"
+   },
+   "rationale": "All witnesses give the name without m-: the MS uktikaḥ, the Tibetan smra byed (a translation of Uktika), and both Chinese transcriptions. 'Muktika' is Pradhan's own invention and probably comes from the misdivision of 'tvam uktika' below."
+  },
+  {
+   "page": 471,
+   "pradhan": "yameva tvaṃ muktika tatprathamato",
+   "proposed": "yameva tvam uktika tatprathamato",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.10a line 9: 'yameva tvamuktika tatprathamato', i.e. tvam + uktika",
+    "tib": "smra byed khyod kyis: 'you, Uktika'",
+    "xuanzang": "告彼曰：汝 ... (no name)",
+    "paramartha": "郁胝柯！是義汝... (vocative Uktika)",
+    "yasomitra": "pratīka 'tvam evaitat pṛcchasīti' (y36947) has tvam",
+    "pradhan_fn": "fn 4: Y. adopts tvam",
+    "other": "The vocative is the same name as above"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "tvamuktika",
+    "Tib": "smra byed khyod",
+    "T1559": "郁胝柯"
+   },
+   "rationale": "The MS 'tvamuktika' should be divided 'tvam uktika', the vocative of the name Uktika (see the previous entry). Pradhan's 'tvaṃ muktika' gives a name that no witness has."
+  },
+  {
+   "page": 471,
+   "pradhan": "sa hi muktvāmānaṃ tathāgataṃ kṛtvā pṛṣṭavān",
+   "proposed": "sa hi muktātmānaṃ tathāgataṃ kṛtvā pṛṣṭavān",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 9.10a line 10 ends 'sa hi muktā', line 11 begins 'tmānaṃ tathāgataṃ kṛtvā pṛṣṭavān'",
+    "tib": "des ni bdag grol ba de bzhin 'ongs pa yin par bsams nas: bdag grol ba = muktātman",
+    "xuanzang": "妄計已解脫我名為如來",
+    "paramartha": "執已解脫我名如來",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "'muktvāmānaṃ' is not a word"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10a",
+     "line": 10
+    },
+    {
+     "side": "9.10a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "muktātmānaṃ",
+    "Tib": "bdag grol ba",
+    "T1558": "已解脫我",
+    "T1559": "已解脫我"
+   },
+   "rationale": "'muktvāmānaṃ' is a non-word. The MS and all three translations read muktātmānam, 'the liberated self'. (It may be a slip of the transcription rather than Pradhan's own misprint.)"
+  },
+  {
+   "page": 471,
+   "pradhan": "śāśvata doṣaprasaṅgaḥ",
+   "proposed": "śāśvatadoṣaprasaṅgāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "9.10a line 11 ends 'śāśvata'; image 9.10b line 2 begins 'doṣaprasaṅga', and the ending falls in a faded spot before '// idaṃ tarhi', illegible",
+    "tib": "rtag pa'i nyes par thal bar 'gyur ba'i phyir ro: phyir = ablative of reason",
+    "xuanzang": "彼言恐有墮常失故: 故 = reason",
+    "paramartha": "為離墮常過失故",
+    "yasomitra": "y36954 'śāśvatadoṣaprasaṃgād iti vātsiputrīyavacanaṃ'",
+    "pradhan_fn": "none",
+    "other": "It answers 'kiṃ kāraṇaṃ ... na vyākaroti', so an ablative of reason is expected. The space in 'śāśvata doṣa' is no more than a split compound"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10a",
+     "line": 11
+    },
+    {
+     "side": "9.10b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "śāśvata|doṣaprasaṅga[illegible]",
+    "Tib": "... thal bar 'gyur ba'i phyir ro",
+    "T1558": "恐有墮常失故",
+    "T1559": "為離墮常過失故",
+    "Yaś": "śāśvatadoṣaprasaṃgād iti"
+   },
+   "rationale": "The Vātsīputrīya answers the question 'kiṃ kāraṇam' with a reason, and Yaśomitra's pratīka (śāśvatadoṣaprasaṃgād) and all three translations have a causal ablative. Pradhan's nominative with a split compound loses the construction."
+  },
+  {
+   "page": 471,
+   "pradhan": "sarvajñatvaṃ śāsturutpāditaṃ bhavati",
+   "proposed": "sarvajñatvaṃ śāsturutsāditaṃ bhavati",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.10b line 4: 'śāstur ut-?āditaṃ'. The ligature after ut- is half-t plus a letter that I cannot tell apart as p/y/s in this hand. The OCR (and apparently Pradhan) read tpā",
+    "tib": "ston pa'i thams cad mkhyen pa nyid bsal ba yin no: bsal ba = removed, set aside",
+    "xuanzang": "則撥大師具一切智: 撥 = deny, reject",
+    "paramartha": "則撥大師一切智德",
+    "yasomitra": "y36956 'sārvajñam ity aṇ bhāvapratyayo' (Yaś reads sārvajñam, not sarvajñatvam); the verb is not commented",
+    "pradhan_fn": "fn 6: Y. seems to be sārvajñam",
+    "other": "The argument: if the Buddha does not see the parinirvṛta pudgala out of ignorance, his omniscience is destroyed. 'Is produced' (utpāditam) gives the opposite sense. ut-√sad caus. 'abolish, destroy' fits, and s/p confusion is common in this script"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "ut?āditaṃ (read utpāditaṃ by OCR)",
+    "Tib": "bsal ba",
+    "T1558": "撥",
+    "T1559": "撥"
+   },
+   "rationale": "The sentence must say that the Teacher's omniscience is denied (Tib. bsal ba, Chin. 撥 in both versions). 'utpāditaṃ' ('produced') contradicts the argument. 'utsāditaṃ' ('abolished') gives the needed sense and differs by one easily confused akṣara."
+  },
+  {
+   "page": 471,
+   "pradhan": "sarvajño vā na vā bhagavānna veti",
+   "proposed": "sarvajño vā bhagavānna veti",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 9.10b line 7: 'sarvajño vā na vā bhagavān na veti', so the MS has Pradhan's text",
+    "tib": "bcom ldan 'das thams cad mkhyen pa yin nam ma yin: one alternative only",
+    "xuanzang": "不可說佛是一切智非一切智: one alternative",
+    "paramartha": "佛世尊是一切智，不可言非一切智 (paraphrase)",
+    "yasomitra": "y36960 'sarvajño vā bhagavān na veti na vaktavyam' (gloss)",
+    "pradhan_fn": "none",
+    "other": "'X vā na vā ... na vā iti' doubles the alternative. The parallel just before is 'paśyati vā na veti'"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "sarvajño vā na vā bhagavān na veti",
+    "Tib": "thams cad mkhyen pa yin nam ma yin",
+    "Yaś": "sarvajño vā bhagavān na veti"
+   },
+   "rationale": "The disjunction is expressed twice ('vā na vā' and 'na vā iti'). Yaśomitra's paraphrase and the translations have it once, on the pattern of 'paśyati vā na veti' just before. The first 'na vā' looks like a dittography in the MS tradition, though the MS does have it."
+  },
+  {
+   "page": 471,
+   "pradhan": "tvetadantagrāhadṛṣṭi śāśvatocchedadṛṣṭisaṃgṛhītam",
+   "proposed": "tvetadantagrāhadṛṣṭiḥ śāśvatocchedadṛṣṭisaṃgṛhītam",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.10b line 9: 'antagrāhadṛṣṭiḥ śāśvatoccheda...' with a clear visarga (Pradhan fn 7: Ms. dṛṣṭiḥ)",
+    "tib": "'di gnyi ga yang mthar 'dzin pa yin te/ rtag pa dang chad par lta bas bsdus pa: two predicates, 'is antagrāha' + 'included in'",
+    "xuanzang": "俱邊見攝",
+    "paramartha": "此二皆是邊見，斷常二邊見所攝",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 7: Ms. dṛṣṭiḥ",
+    "other": "As printed, 'antagrāhadṛṣṭi' is a bare stem before a space"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "antagrāhadṛṣṭiḥ",
+    "Tib": "mthar 'dzin pa yin te / ... bsdus pa"
+   },
+   "rationale": "Pradhan prints a bare stem 'antagrāhadṛṣṭi' standing alone. The MS has the nominative dṛṣṭiḥ, and the Tibetan and Paramārtha construe two predicates: 'both are antagrāhadṛṣṭi, included in śāśvata- and ucchedadṛṣṭi'."
+  },
+  {
+   "page": 471,
+   "pradhan": "nahi saṃsāra eṣa saṃsaratīti yuktam",
+   "proposed": "nahi saṃsāra eva saṃsaratīti yuktam",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.10b line 11: 'na hi saṃsāre va saṃsaratīti yuktam', i.e. saṃsāra eva; the akṣara is va, not ṣa (Pradhan fn 12: may be read eva)",
+    "tib": "'khor ba nyid 'khor bar rig pa ma yin no: nyid = eva",
+    "xuanzang": "不應生死自流轉故: 自 'itself'",
+    "paramartha": "生死自往還，此義不可言",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 11: Ms. saṃsāre; fn 12: may be read eva also",
+    "other": "The point is that saṃsāra itself cannot be the one who transmigrates"
+   },
+   "ms_ref": [
+    {
+     "side": "9.10b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃsāre va (= saṃsāra eva)",
+    "Tib": "'khor ba nyid",
+    "T1558": "生死自流轉",
+    "T1559": "生死自往還"
+   },
+   "rationale": "The objection is that saṃsāra itself cannot transmigrate. The MS has eva (Pradhan's own fn 12), and the Tibetan nyid and the Chinese 自 render it. 'saṃsāra eṣa' ('this saṃsāra') is weak and has no support."
+  },
+  {
+   "page": 472,
+   "pradhan": "kṣaṇiko'gniḥ saṃtatyā saṃsaratītyucyate",
+   "proposed": "kṣaṇiko'gniḥ saṃtatyā saṃcaratītyucyate",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 9.11a line 2: the verb after saṃtatyā is not clearly legible to me; the OCR reads saṃsaratītyucyate, and Pradhan reports no MS variant",
+    "tib": "me skad cig ma yin yang rgyun gyis dro ['gro] ba: 'goes', contrasted with 'khor ro for the skandha group",
+    "xuanzang": "由相續說有流轉 (same verb for both)",
+    "paramartha": "由相續故說行: 行 'goes'",
+    "yasomitra": "y36978 'sa ca deśāṃtarotpattisaṃtatyā saṃcaratīty ucyate', then y36981 for the skandhas 'saṃtatyā saṃsaratīti'",
+    "pradhan_fn": "fn 1: Y. saṃcaratīty ucyate",
+    "other": "Fire 'moves' (saṃcarati, by arising in other places), the skandha group 'transmigrates' (saṃsarati)"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃsaratī° (OCR; not verified)",
+    "Tib": "rgyun gyis 'gro ba",
+    "T1559": "說行",
+    "Yaś": "saṃcaratīty ucyate"
+   },
+   "rationale": "Yaśomitra, the Tibetan and Paramārtha all have a verb of motion for the fire and keep 'saṃsarati' for the skandha group, which is what the comparison needs. The MS seems to repeat saṃsarati, so this rests on the indirect tradition."
+  },
+  {
+   "page": 472,
+   "pradhan": "vacanādātmagrāho'pyeṣāṃ skandheṣvadhikaṃ",
+   "proposed": "vacanādātmīyagrāho'pyeṣāṃ skandheṣvadhikaṃ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 9.11a line 7: '...vacanād ātmagrāho 'pyeṣāṃ skandheṣv adhikaṃ', so the MS agrees with Pradhan",
+    "tib": "de dag phung po rnams la bdag gir 'dzin pa lhag par 'byung: bdag gir 'dzin pa = ātmīyagrāha",
+    "xuanzang": "從斯我執我所執生 (ātmīya)",
+    "paramartha": "眾生於五陰中，生我所執: ātmīyagrāha",
+    "yasomitra": "y36993 'ātmātmīyākārā satkāyadṛṣṭiḥ'",
+    "pradhan_fn": "none",
+    "other": "The quoted sūtra says ātmani sati ātmīyaṃ bhavati, and the next sentence says 'ātmīyadṛṣṭau ca satyām ātmīyasnehaḥ', which presupposes that ātmīya-grasping has just been introduced. Grasping toward the skandhas (the 'mine') is ātmīyagrāha"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "ātmagrāho",
+    "Tib": "bdag gir 'dzin pa",
+    "T1558": "我所執",
+    "T1559": "我所執"
+   },
+   "rationale": "The sūtra quotation leads from ātman to ātmīya, and the next sentence speaks of ātmīyadṛṣṭi as already given. Tibetan and both Chinese versions have 'grasping as mine' here. The MS ātmagrāho may be a haplography of -īya-, but it is the only Sanskrit witness, so this stays possible."
+  },
+  {
+   "page": 472,
+   "pradhan": "saiṣā syātsatkāyadṛṣṭiḥ",
+   "proposed": "saiṣāṃ syātsatkāyadṛṣṭiḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.11a line 7: 'saiṣā(ṃ?) syāt satkāyadṛṣṭiḥ'. I see no clear anusvāra; the OCR reads saiṣā",
+    "tib": "de ni de dag gi 'jig tshogs la lta bar 'gyur ro: de dag gi = eṣāṃ",
+    "xuanzang": "no close rendering",
+    "paramartha": "是彼於五陰則成身見 (彼 = eṣāṃ)",
+    "yasomitra": "y36992-3 'saiṣāṃ syāt satkāyadṛṣṭir iti. saiṣāṃ tathāgatānām ...'",
+    "pradhan_fn": "fn 2: Y. saiṣāṃ",
+    "other": "The point is that the Tathāgatas themselves would have satkāyadṛṣṭi"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "saiṣā",
+    "Tib": "de dag gi",
+    "T1559": "是彼",
+    "Yaś": "saiṣāṃ syāt satkāyadṛṣṭir iti"
+   },
+   "rationale": "Yaśomitra quotes and explains 'saiṣāṃ' (= of the Tathāgatas), and the Tibetan de dag gi and Paramārtha 彼 render the genitive. The absurd consequence is that the Buddhas would have satkāyadṛṣṭi, so the genitive is essential. The MS may have lost the anusvāra."
+  },
+  {
+   "page": 472,
+   "pradhan": "dṛḍhatarātmātmīyasneha parisādita bandhanānāṃ",
+   "proposed": "dṛḍhatarātmātmīyasnehaparigāhitabandhanānāṃ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 9.11a line 9: '...snehapariyāditabandhanānāṃ', which I read as pariyādita; the third akṣara looks like yā, not sā",
+    "tib": "'ching ba shin tu dam pos glags pa: unclear (bonds made very firm)",
+    "xuanzang": "no direct rendering",
+    "paramartha": "以我所愛為堅實繫縛",
+    "yasomitra": "y36994 pratīka 'dṛḍhatarātmātmīyasnehaparigāhitabaṃdhanānām', glossed y36996 dṛḍhīkṛtabandhanānām",
+    "pradhan_fn": "fn 3: Y. parigāhita",
+    "other": "'parisādita' is unclear in this sense. Pradhan's spacing also breaks one compound"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "pariyādita",
+    "Yaś": "parigāhita",
+    "T1559": "堅實繫縛"
+   },
+   "rationale": "Pradhan's 'parisādita' is backed neither by the MS (pariyādita?) nor by Yaśomitra, whose pratīka reads parigāhita. Since Yaś quotes the compound whole, his reading is the best available, but the MS reading is hard to interpret, so this is only possible."
+  },
+  {
+   "page": 472,
+   "pradhan": "tīrthakārāsteṣāmeva mokṣābhāvadoṣo",
+   "proposed": "tīrthakārāsteṣāmeṣa mokṣābhāvadoṣo",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.11a line 11: 'teṣām eṣa mokṣābhāvadoṣo', with ṣa, not va (the OCR also reads eṣa)",
+    "tib": "de dag gi ltar na yang thar pa med pa'i nyes pa 'di g.yo ba med pa: 'yang' + ''di' = 'for them too, this fault'",
+    "xuanzang": "皆不能免無解脫過 (no help)",
+    "paramartha": "如此等人同不得解脫 'equally'",
+    "yasomitra": "not commented",
+    "pradhan_fn": "fn 5 concerns mokṣa(ā)bhāva only",
+    "other": "The fault of no liberation has just been shown for those with pudgala- and ātman-grasping. 'eṣa' refers back to it, and 'eva' ('only for them') would wrongly confine it to the tīrthikas"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "teṣām eṣa",
+    "Tib": "de dag gi ltar na yang ... nyes pa 'di"
+   },
+   "rationale": "The MS has eṣa, and the Tibetan ''di' (with 'yang') confirms 'this same fault applies to them too'. Pradhan's 'eva' would make the tīrthikas the only ones liable, against the argument just made."
+  },
+  {
+   "page": 472,
+   "pradhan": "smṛtirbhavatyanyasyāṃ sāmarthyādarśanāt",
+   "proposed": "smṛtirbhavatyanyasya sāmarthyādarśanāt",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "9.11b line 5: the OCR reads 'anyasyāṃ'; my look at the image was not conclusive, and Pradhan reports no MS variant, so the MS probably has anyasyāṃ",
+    "tib": "gzhan la ni de'i mthu ma mthong pa'i phyir ro (gzhan la is ambiguous)",
+    "xuanzang": "不見離此有功能故",
+    "paramartha": "不見餘物於念有功能故: 'in another thing'",
+    "yasomitra": "y37032 'anyasya cittaviśeṣād anyasya'",
+    "pradhan_fn": "fn 6: Y. anyasya",
+    "other": "There is no feminine noun for 'anyasyām' to agree with. The capacity of 'anything other than this cittaviśeṣa' is meant"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "anyasyāṃ (OCR)",
+    "T1559": "餘物",
+    "Yaś": "anyasya cittaviśeṣād anyasya"
+   },
+   "rationale": "Yaśomitra quotes and glosses 'anyasya' (= other than the cittaviśeṣa), and Paramārtha's 餘物 agrees. 'anyasyāṃ' has no feminine referent in the sentence."
+  },
+  {
+   "page": 472,
+   "pradhan": "smṛticittamanyadutpadyate / saṃtatipariṇatyā yathoktamiti ;",
+   "proposed": "smṛticittamanyadutpadyate saṃtatipariṇatyā yathoktamiti /",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "9.11b line 9: the OCR shows a daṇḍa after utpadyate; MS punctuation is not authoritative here",
+    "tib": "ji skad bshad pa ltar rgyud yongs su 'gyur ba'i tshul gyis mthong pa'i sems la dran pa'i sems gzhan skye'o zhes ... nyes pa ci zhig yod: one clause, the instrumental goes with skye",
+    "xuanzang": "謂如前說相續轉變差別力故生念何失",
+    "paramartha": "從見心有別憶念心生，由相續變異故，如前所說。若爾，有何失",
+    "yasomitra": "y37050 pratīka ends at '...anyad evotpadyata iti'",
+    "pradhan_fn": "fn 9: Y. anyad evotpadyate",
+    "other": "'saṃtatipariṇatyā yathoktam' is an adverbial instrumental of utpadyate, and 'iti' closes 'na ca brūmo ... api tu ...'"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "anyadutpadyate / saṃtatipariṇatyā",
+    "Tib": "ji skad bshad pa ltar rgyud yongs su 'gyur ba'i tshul gyis ... skye'o zhes",
+    "T1559": "心生，由相續變異故，如前所說"
+   },
+   "rationale": "Pradhan's daṇḍa leaves 'saṃtatipariṇatyā yathoktam iti' as a fragment without a verb. All three translations construe it with utpadyate, and the major break belongs before 'ka evaṃ sati doṣaḥ'."
+  },
+  {
+   "page": 472,
+   "pradhan": "asatyātmani ka eṣa smarati",
+   "proposed": "asatyātmani ka evaṃ smarati",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 9.11b line 10: 'asatyātmani ka eva[ṃ] smarati', with va, apparently followed by a nasal before sma-; there is no ṣa",
+    "tib": "bdag med na su zhig gis de ltar dran: de ltar = evam",
+    "xuanzang": "孰為能憶 (no help)",
+    "paramartha": "孰能憶 (no help)",
+    "yasomitra": "the parallel bhāṣya objection for vijñāna is quoted y37068-9: 'evaṃ ko vijānātīti ... asaty ātmani ka evaṃ vijānāti'",
+    "pradhan_fn": "none",
+    "other": "The same formula recurs with vijānāti (Yaś y37069 'ka evaṃ vijānāti')"
+   },
+   "ms_ref": [
+    {
+     "side": "9.11b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "ka eva(ṃ)",
+    "Tib": "su zhig gis de ltar",
+    "Yaś": "(parallel) asaty ātmani ka evaṃ vijānāti"
+   },
+   "rationale": "The MS has eva(ṃ), not eṣa, and the Tibetan de ltar renders evam. Yaśomitra's text of the parallel objection about vijñāna has 'ka evaṃ vijānāti'."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 470,
+   "base": "dṛṣṭidaṃṣṭrāvabhadaṃ",
+   "probably": "dṛṣṭidaṃṣṭrāvabhedaṃ (Yaś y36883 avabhedaṃ; MS line 9.9b/5 avabhed-; Pradhan fn 4 notes only draṃṣṭrā)"
+  },
+  {
+   "page": 472,
+   "base": "dṛṣṭacyarvudametasmin",
+   "probably": "dṛṣṭyarvudametasmin (MS 9.11a/10 dṛṣṭyarvudam; Xuanzang 見瘡皰)"
+  },
+  {
+   "page": 472,
+   "base": "yogo'yadanātmanyātmādhimokṣāt",
+   "probably": "yogo yadanātmanyātmādhimokṣāt (stray avagraha)"
+  },
+  {
+   "page": 472,
+   "base": "akārya kāraṇabhāvādyathaika saṃtānikayoḥ",
+   "probably": "akāryakāraṇabhāvādyathaikasaṃtānikayoḥ (spacing; MS and Yaś have -sāṃtānika-)"
+  },
+  {
+   "page": 471,
+   "base": "sa hi muktvāmānaṃ",
+   "probably": "muktātmānaṃ (also listed as a proposal, in case Pradhan printed it)"
+  }
+ ],
+ "notes": "All six sides (9.9a–9.11b) are well legible. Not proposed, noted for the editor: (1) p.471 'niryāti' vs Yaś pratīka 'niryāsyati' (y36950, Pradhan fn 3); the MS has niryāti, and both forms make sense. (2) p.471 'sarvajñatvaṃ' vs Yaś 'sārvajñam' (y36956); the MS has sarvajñatvaṃ. (3) p.471 sūtra 'avidyānivaraṇānāṃ sattvānāṃ saṃdhāvatāṃ saṃsaratām': both Chinese versions add tṛṣṇāsaṃyojanānāṃ (貪愛所繫/貪愛為縛), but the MS and the Tibetan lack it, so it is probably supplied from the standard formula. (4) p.472 'atha kiṃ pudgalaḥ / sa evāsau / śāśvato hi syāt': the Tibetan construes 'atha kiṃ pudgalaḥ sa evāsau', while the Chinese split after pudgalaḥ, so no change is proposed. (5) Pradhan fn 9 Y. 'anyad evotpadyate' (y37050); the MS lacks eva. The first lines of 9.10b and 9.11b ('samānānyam tatra caturtha mahā', 'iti tatra caturthaṃ puruṣasya sarvasya') are short marginal or overflow lines and not text of this stretch. The translation alignment is about one sentence off around s15499–s15503 and s15483–s15485."
+}

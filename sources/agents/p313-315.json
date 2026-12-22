@@ -1,0 +1,33 @@
+{
+  "chunk": "p313-315",
+  "proposals": [
+    {
+      "page": 314,
+      "pradhan": "svatantrāścaite pañcopakleśā adhimātrasaṃprayogitvāt",
+      "proposed": "svatantrāścaite pañcopakleśā avidyāmātrasaṃprayogitvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.28a line 3: 'svatantrāś caite pañcopakleśā avimātrasaṃprayogitvāt'. The akṣara after a- is a closed vi, not dhi; the MS has lost -dyā- (avi[dyā]mātra), and Pradhan read the corrupt avimātra as adhimātra.",
+        "tib": "D4090 251a-15 'ma rig pa tsam dang mtshungs par ldan pa'i phyir ro' (because they are associated with ignorance alone). D4095 178b-11 has the same: 'rang dbang / ma rig pa tsam dang mtshungs par ldan pa'i phyir'.",
+        "xuanzang": "唯與修斷他力無明共相應故，名自在起 (they are associated only with ignorance, so they are called independent)",
+        "paramartha": "此五小分惑，唯與無明相應 (these five are associated only with ignorance)",
+        "yasomitra": "y26019 'kaukṛtyam api svataṃtram avidyāmātrasaṃprayogāt'; y26247-8 'svataṃtrāś caite. na rāgādiparataṃtrā ity arthaḥ'",
+        "pradhan_fn": "none",
+        "other": "svatantra is defined as not depending on rāga etc., i.e. arising together with ignorance alone. 'Intensity' (adhimātra) has nothing to do with being svatantra. The Xianzong lun passage at s10868 makes the same argument (他力無明共相應故，名自在起)."
+      },
+      "ms_ref": [{"side": "5.28a", "line": 3}],
+      "witnesses": {"MS": "avimātrasaṃprayogitvāt", "Tib": "ma rig pa tsam dang mtshungs par ldan pa'i phyir", "T1558": "唯與…無明共相應故", "T1559": "唯與無明相應", "Yaś": "avidyāmātrasaṃprayogāt (y26019)"},
+      "rationale": "The five upakleśas are svatantra because they occur together with ignorance alone, not with rāga etc. Tibetan, both Chinese translations and Yaśomitra (avidyāmātrasaṃprayogāt) all give that reason. The MS has avimātra-, a haplography of avidyāmātra-, which Pradhan normalised to adhimātra-. That reading gives the wrong reason."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 313, "base": "viddhipatyaparisphuṭaṃ", "probably": "vikṣipatyaparisphuṭaṃ (MS 5.27b l.3 clearly vikṣipaty, checked on image; Pradhan's fn 'Y. kṣipati' implies he printed vikṣipati; Tib gtam rlung la bskur ba; Yaś y26229 kṣipati prerati). If Pradhan really printed viddhipatya-, emend to vikṣipaty aparisphuṭaṃ (certain)"},
+    {"page": 313, "base": "kodherṣye pratighānvaye", "probably": "krodherṣye pratighānvaye"},
+    {"page": 313, "base": "madastathā //46//", "probably": "madastathā //49// (verse number between 48 and 50)"},
+    {"page": 313, "base": "pradāśoyena", "probably": "pradāśo yena"},
+    {"page": 315, "base": "samānasiddhā dṛggheyā", "probably": "samānamiddhā dṛggheyā (MS 5.28a l.12 has samānamiddhā, checked on image; Tib nga rgyal bcas, gnyid; Xuanzang 慢眠). If Pradhan printed samānasiddhā, emend (certain)"},
+    {"page": 315, "base": "saha mānasiddhābhyāṃ", "probably": "saha mānamiddhābhyāṃ (MS mānamiddhābhyā[ṃ], 5.28a l.12; Yaś y26271 'mānamiddhe')"}
+  ],
+  "notes": "Sides 5.27a, 5.27b, 5.28a, 5.28b cover this stretch and are legible. (1) Pradhan prints [ka eṣāṃ kiṃ prahātavyaḥ /] (p.314) in brackets, as if he had supplied it. The MS has it (5.27b line 9, OCR 'ka eṣāṃ kiṃ prahātavyaḥ'), and Tibetan and both Chinese versions render it (de dag ci zhig gis spang bar bya; 此垢及纏為何所斷), so the brackets can go. The text itself does not change. (2) The daṇḍa after 'bhāvanāheyā eva' before 'īrṣyāmātsarya...mrakṣāḥ' is also in the MS (5.27b l.11). I left it. (3) p.315: MS kārikā 'dṛggheyā manobhūmikāḥ' is unmetrical. Pradhan's manovijñānabhūmikāḥ is right. (4) p.313 'vicikitsātaḥ': Pradhan follows the MS against Y.'s vicikitsājam (fn 1). Not recorded. (5) Alignment of translations is about one sentence off around s10846–s10849 and s10866–s10869 but does not affect the proposal."
+}

@@ -1,0 +1,61 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  148,
+  154
+ ],
+ "pages_read": [
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154
+ ],
+ "notes_seen": 7,
+ "items": [
+  {
+   "jp_page": 153,
+   "printed_page": "133",
+   "note": "1",
+   "quote": "註(1) vardhane ca は平川索引、AKVy により vivardhane 'pi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 345,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 345, 12 (section b)",
+   "old": "nirodhālambanavardhane 4 cāntyam",
+   "new": "nirodhālambanavivardhane'pyantyam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) on JP p.130 (PDF 150) at 「増進するとき滅〔諦〕を所縁とする場合も」. Pradhan fn 4 already reports Y. °vivardhane'pi. Audit: re-read from image; note (1) printed on PDF 153 (book p.133); marker in the 世親釈 section, so AKBh. Translation 「増進するとき滅〔諦〕を所縁とする場合も」 matches vivardhane 'pi.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 153,
+   "printed_page": "133",
+   "note": "2",
+   "quote": "(2) vardhane は平川索引により vivardhane に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 345,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 345, 12 (section b)",
+   "old": "trisatyālambanavardhane 5",
+   "new": "trisatyālambanavivardhane",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on JP p.130 at 「増進するとき三諦を所縁とする場合は」. Pradhan fn 5: Y. vivardhane and adds tu. Audit: re-read from image; correct.",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Notes (4)-(7) on PDF 154 (akāra delete, sambhavastas->sambhavatas per Shastri, Tib supplement, sadṛśya->sadṛśa) have markers inside the 称友疏 translation (PDF 151, 153) and concern AKVy, not AKBh: not recorded. Note (3) is a Vibhāṣā reference. Markers (1)-(3) on PDF 154 (section c, AKBh 345,20) have their notes on later pages, outside this range. ākaraṇa in parentheses (PDF 149) agrees with Pradhan ūṣmagatākaraṇe."
+}

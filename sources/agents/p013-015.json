@@ -1,0 +1,288 @@
+{
+ "chunk": "p013-015",
+ "proposals": [
+  {
+   "page": 13,
+   "pradhan": "asaṃskṛtaṃ tarhi na dhātuḥ syāt / cittacaittānāṃ tarhi jātivācako'yaṃ dhātuśabda ityapare /",
+   "proposed": "asaṃskṛtaṃ tarhi na dhātuḥ syāt / cittacaittānāṃ tarhi / jātivācako'yaṃ dhātuśabda ityapare /",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.10b line 6 checked: 'cittacaittānāṃ tarhi jātivācako...' is written continuously, with no daṇḍa after tarhi. So the MS gives no help on the boundary.",
+    "tib": "'dus ma byas khams ma yin par 'gyur ro zhe na/ 'o na ni sems dang sems las byung ba rnams yin no/ gzhan dag na re ... khams zhes bya ba'i sgra 'di ni rigs kyi tshig yin zhes zer ro: 'then they are [the ākaras] of citta and caittas' is a complete sentence, and 'others say' starts a new one.",
+    "xuanzang": "若爾，無為應不名界，心心所法生之本故。 有說：界聲表種類義: the citta-caitta answer is attached to the objection/reply, and 有說 opens a new opinion.",
+    "paramartha": "若爾，無為則非界。是義不然，此是心及心法同類因故。復有餘師說：界以種類義: the same division.",
+    "yasomitra": "y2337-2340: 'cittacaittānāṃ tarhīti. kiṃ. ākarā iti prakṛtaṃ. dvayaṃ pratītya vijñānasyotpattir iti sarvadhātavo vijñānasya ... ākarāḥ'. Yaśomitra comments on this as a separate pratīka, and comments separately on the apare view.",
+    "pradhan_fn": "fn 7 (Y. omits tarhi) concerns the preceding tarhi, not this one.",
+    "other": "The reply to the objection 'then the unconditioned would not be a dhātu' is 'then [they are ākaras] of citta and caittas'. The asaṃskṛta is an ālambana-pratyaya of mind. The jāti view of the apare is a different explanation of dhātu."
+   },
+   "ms_ref": [
+    {
+     "side": "1.10b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "cittacaittānāṃ tarhi jātivācako (no daṇḍa)",
+    "Tib": "'o na ni sems dang sems las byung ba rnams yin no/ gzhan dag na re",
+    "T1558": "心心所法生之本故。有說",
+    "T1559": "此是心及心法同類因故。復有餘師說",
+    "Yaś": "cittacaittānāṃ tarhīti. kiṃ. ākarā iti prakṛtaṃ"
+   },
+   "rationale": "Pradhan prints no break, so 'cittacaittānāṃ tarhi' reads as part of the apare's opinion, as if it were 'then dhātu means the jāti of citta-caittas'. Every translation and Yaśomitra take it as the answer to the asaṃskṛta objection, with ākarāḥ understood, and they start the apare view after it. A daṇḍa after tarhi restores this construal."
+  },
+  {
+   "page": 14,
+   "pradhan": "kiṃ punaḥ kāraṇaṃ caitasikā ekatra saṃskāraskandhanikṣiptā",
+   "proposed": "kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhanikṣiptā",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.11a line 11 checked: 'kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhanikṣiptā vedanāsaṃjñe ...' The word anye is clearly written (OCR: kāraṇam anye caitasikā).",
+    "tib": "yang ci'i phyir sems las byung ba gzhan rnams ni 'du byed kyi phung po gcig tu bsdus la (gzhan = anye; all three Tibetan versions).",
+    "xuanzang": "何緣世尊說餘心所總置行蘊 (餘 = anye)",
+    "paramartha": "一切所餘心法，佛世尊安置一行陰中 (所餘 = anye)",
+    "yasomitra": "y2510-2511: 'vedanāsaṃjñe eva tu saṃskāraskandhāt pṛthak skandhīkṛtaḥ. na punar anya iti kim atra kāraṇaṃ' (paraphrase with anya).",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra T1563: 何故世尊諸心所內別立受想. Without anye the sentence says that all caitasikas were put into saṃskāraskandha, which contradicts the second half (vedanā and saṃjñā made separate skandhas)."
+   },
+   "ms_ref": [
+    {
+     "side": "1.11a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "kāraṇam anye caitasikā",
+    "Tib": "sems las byung ba gzhan rnams",
+    "T1558": "餘心所",
+    "T1559": "一切所餘心法",
+    "Yaś": "na punar anya"
+   },
+   "rationale": "The MS, the Tibetan, both Chinese translations and Yaśomitra's paraphrase all have 'the other' caitasikas. Pradhan's text drops anye, and the question becomes self-contradictory, since vedanā and saṃjñā are caitasikas too. Restore anye."
+  },
+  {
+   "page": 14,
+   "pradhan": "etacca tredhopapādayiṣyāmaḥ",
+   "proposed": "etac ca tatraivopapādayiṣyāmaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.11b line 5 (end) checked, enlarged: after 'veditavyam /' the MS has 'etac ca trevopa-', continuing 'yādayiṣyāmaḥ' at the start of line 6. The akṣara before pa is va with the o-sign, not dha. The text is (ta)traivopa-, with e for ai and the first ta lost after ca (haplography). Pradhan's fn reports 'MS. त्रेधो', which I take to be a misreading of vo as dho.",
+    "tib": "de ni de nyid du bshad par bya'o (D4090) = 'we will explain it right there' (de nyid du = tatraiva). Nothing in the Tibetan corresponds to 'threefold'.",
+    "xuanzang": "其次第因，隣次當辯 ('will be explained next/in its place'). No 'three ways'.",
+    "paramartha": "此因立次第中當說 ('will be explained in [the section on] establishing the order').",
+    "yasomitra": "y2524-2525: 'kramakāraṇād iti. catvāri kāraṇāni skandhānukrame vakṣyante': the reasons for the order are four, not three, and are given in the skandhānukrama section.",
+    "pradhan_fn": "p.14 fn 6: MS. त्रेधो",
+    "other": "The bhāṣya on 1.22cd in fact gives four reasons for the order (audārika, saṃkleśa, bhājanādi, dhātu). So 'tredhā' is factually wrong, and 'tatraiva' (in the section on the order) fits the reference."
+   },
+   "ms_ref": [
+    {
+     "side": "1.11b",
+     "line": 5
+    },
+    {
+     "side": "1.11b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "etacca trevopa|yādayiṣyāmaḥ",
+    "Tib": "de ni de nyid du bshad par bya'o",
+    "T1558": "隣次當辯",
+    "T1559": "此因立次第中當說",
+    "Yaś": "catvāri kāraṇāni skandhānukrame vakṣyante"
+   },
+   "rationale": "'We shall explain it in three ways' contradicts the four reasons for the skandha order actually given at 1.22cd, and no translation has 'three'. The Tibetan de nyid du and both Chinese versions point to tatraiva. The MS, read on the image, gives trevo-, a defective writing of (ta)traivo-, not tredho-."
+  },
+  {
+   "page": 14,
+   "pradhan": "skaṃ dheṣvasaṃskṛtaṃ noktamarthāyogāt",
+   "proposed": "atha kasmād asaṃskṛtaṃ dhātvāyataneṣūktaṃ na tu skandheṣu / skandheṣvasaṃskṛtaṃ noktamarthāyogāt",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.11b lines 6-7 checked: '...yādayiṣyāmaḥ / atha kasmād asaṃskṛtaṃ dhātvāyataneṣ(v)oktaṃ' (row 5 L), then 'na tu skandheṣu // skandheṣv asaṃskṛtaṃ noktam arthāyogāt taddhi...' (row 5 R). The question is clearly written. The verb looks like -neṣvoktaṃ, probably for -neṣūktaṃ.",
+    "tib": "D4095 (one of the Tibetan witnesses): 'o na ci'i phyir skye mched dang khams dag tu ni 'dus ma byas bshad la/ phung po dag tu ni ma yin zhe na/ before the kārikā. D4090 as aligned begins directly with the kārikā.",
+    "xuanzang": "goes directly to 頌曰：蘊不攝無為 (no introductory question visible in the alignment).",
+    "paramartha": "no introductory question visible in the alignment.",
+    "yasomitra": "not commented (Yaśomitra's next pratīka is 'na tāvad eṣv evāntarnetuṃ śakyate', y2547).",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra T1563 (0785a21): 何故說無為在處界非蘊？ 頌曰… : the same question introducing the kārikā. The bhāṣya regularly introduces kārikās with such questions (cf. the two immediately preceding ones: kimarthaṃ bhagavān …, kiṃ punaḥ kāraṇaṃ …)."
+   },
+   "ms_ref": [
+    {
+     "side": "1.11b",
+     "line": 6
+    },
+    {
+     "side": "1.11b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "atha kasmād asaṃskṛtaṃ dhātvāyataneṣ(v)oktaṃ na tu skandheṣu //",
+    "Tib": "'o na ci'i phyir skye mched dang khams dag tu ni 'dus ma byas bshad la/ phung po dag tu ni ma yin zhe na/ (D4095)",
+    "T1563": "何故說無為在處界非蘊"
+   },
+   "rationale": "The MS and one Tibetan witness have an introductory question before kārikā 1.22ab, and Saṅghabhadra reproduces it. Pradhan omits it, and the omission falls exactly at a line break of the MS (row 5 L/R), where it could easily have been missed."
+  },
+  {
+   "page": 15,
+   "pradhan": "rūpaṃ hi sapratighatvātsaudārikam",
+   "proposed": "rūpaṃ hi sapratighatvāt sarvaudārikam",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.12a lines 1-2 checked: line 1 ends 'sapratighatvāt sa', and line 2 begins with rvau (repha + va + au-sign), then 'dārikam'. So the MS reads sa|rvaudārikam. The OCR 'sadhvaidārikam' misreads the same glyph.",
+    "tib": "gzugs ni thogs pa dang bcas pa'i phyir thams cad pas rags so (D4090; D4091 thams cad pas rags pa) = 'grosser than all'.",
+    "xuanzang": "色有對故諸蘊中麁 ('grossest among the skandhas').",
+    "paramartha": "色者有礙，一切中最麁 ('grossest of all').",
+    "yasomitra": "y2528 'rūpaṃ hi sapratighatvāt sarvaudārikaṃ'. y2572-2573 pratīka 'sarvaudārikam iti. sarvebhyo vedanādibhya audārikaṃ rūpaṃ'.",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra 五中最麁. The comparative scheme that follows (vedanā grossest among arūpins, saṃjñā grosser than two, saṃskāra than vijñāna) needs 'grossest of all' for rūpa."
+   },
+   "ms_ref": [
+    {
+     "side": "1.12a",
+     "line": 1
+    },
+    {
+     "side": "1.12a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "sa|rvaudārikam",
+    "Tib": "thams cad pas rags so",
+    "T1558": "諸蘊中麁",
+    "T1559": "一切中最麁",
+    "Yaś": "sarvaudārikam iti. sarvebhyo vedanādibhya audārikaṃ"
+   },
+   "rationale": "All witnesses read sarvaudārikam ('grossest of all'), and Yaśomitra quotes and glosses that exact word. Pradhan's saudārikam ('accompanied by grossness') loses the comparison on which the whole graded order of the skandhas rests. The error is a dropped -rv-, perhaps at the MS line break. If our transcription dropped it and Pradhan did not, this entry can be ignored."
+  },
+  {
+   "page": 15,
+   "pradhan": "bhājanabhojanavyañjanakartṛbhoktṛbhūtā hi rūpādayaḥ skandhāḥ",
+   "proposed": "bhājanabhojanavyañjanapaktṛbhoktṛbhūtā hi rūpādayaḥ skandhāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.12a line 6 checked: 'bhājanabhojanavyañjanakartṛbhoktṛ-'. The MS clearly has ka-rtṛ, so Pradhan follows the MS.",
+    "tib": "D4090 and D4095: snod dang zas dang tshod ma dang byan po dang za ba po = vessel, food, condiment, cook, eater (byan po = cook = paktṛ). D4091: byed pa po (= kartṛ), so a kartṛ reading was also known to the Tibetan tradition.",
+    "xuanzang": "或色如器、受類飲食、想同助味、行似厨人、識喻食者 (厨人 = cook).",
+    "paramartha": "如器食餚厨人噉者 (厨人 = cook).",
+    "yasomitra": "y2539 '...bhājanabhojanavyaṃjanapaktṛbhoktṛbhūtā hi rūpādayaḥ skandhā iti', and y2596 gloss 'cetanā paktṛbhūtā vipākavedanām abhisaṃskṛtya upanayanāt' (volition is the cook because it prepares the ripened feeling).",
+    "pradhan_fn": "p.15 fn 6: Y. one reading is पक्तृ.",
+    "other": "Saṅghabhadra 行似厨人. The simile is a meal: vessel, food, sauce, cook, eater. 'Agent' (kartṛ) breaks the image, and pa/ka confusion is an easy scribal slip in this script."
+   },
+   "ms_ref": [
+    {
+     "side": "1.12a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "kartṛ",
+    "Tib": "byan po (D4090, D4095); byed pa po (D4091)",
+    "T1558": "厨人",
+    "T1559": "厨人",
+    "Yaś": "paktṛbhūtā; cetanā paktṛbhūtā"
+   },
+   "rationale": "The bhojana simile needs a cook. Both Chinese translations, the main Tibetan versions and Yaśomitra's pratīka and gloss all have paktṛ. The MS kartṛ, followed by Pradhan, is a likely ka/pa error, although the variant was known early (D4091 byed pa po). So the emendation is probable rather than certain."
+  },
+  {
+   "page": 15,
+   "pradhan": "yata ete audārikatare saṃkleśānukramahetū bhājanavyañjanabhūte",
+   "proposed": "yata ete audārikatare saṃkleśānukramahetū bhojanavyañjanabhūte",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.12a line 10 checked: '...saṃkleśānukramahetū / bhojanavyañjanabhūte'. After the daṇḍa the akṣara carries the o-sign (bho), the same form as bhojana on line 6. OCR 'tojana' also shows the o.",
+    "tib": "zas dang tshod ma lta bu = 'like food and condiment' (D4090, D4091).",
+    "xuanzang": "類食同助 (like food and seasoning), in the summary at s552.",
+    "paramartha": "受想似食餚 ('vedanā and saṃjñā are like food and sauce').",
+    "yasomitra": "y2546 'yata ete audārikatare saṃkleśānukramahetū bhojanavyaṃjanabhūte tatprabhāvitaṃ ca dhātudvayam iti'.",
+    "pradhan_fn": "none",
+    "other": "By the simile just given (s545), rūpa is the vessel (bhājana), vedanā the food (bhojana), and saṃjñā the condiment (vyañjana). Vedanā and saṃjñā therefore are 'bhojana-vyañjana', never 'bhājana'."
+   },
+   "ms_ref": [
+    {
+     "side": "1.12a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "bhojanavyañjanabhūte",
+    "Tib": "zas dang tshod ma lta bu",
+    "T1558": "類食同助",
+    "T1559": "似食餚",
+    "Yaś": "bhojanavyaṃjanabhūte"
+   },
+   "rationale": "Vedanā and saṃjñā are the food and the condiment in the simile, not the vessel, which is rūpa. The MS, Yaśomitra, the Tibetan and both Chinese translations read bhojana-. Pradhan's bhājana- is a misprint or a misreading influenced by the preceding compound."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 14,
+   "base": "kāmānabhiṣvajante' viparītasaṃjñāvaśācca",
+   "probably": "kāmān abhiṣvajante viparītasaṃjñāvaśāc ca (stray pencil mark)"
+  },
+  {
+   "page": 14,
+   "base": "[kimarthaṃ bhagavān",
+   "probably": "kimarthaṃ bhagavān"
+  },
+  {
+   "page": 14,
+   "base": "[kiṃ punaḥ kāraṇaṃ",
+   "probably": "kiṃ punaḥ kāraṇaṃ"
+  },
+  {
+   "page": 14,
+   "base": "na śakyamevaṃ vi jñātum",
+   "probably": "na śakyam evaṃ vijñātum"
+  },
+  {
+   "page": 14,
+   "base": "skaṃ dheṣvasaṃskṛtaṃ",
+   "probably": "skandheṣv asaṃskṛtaṃ"
+  },
+  {
+   "page": 14,
+   "base": "paramāṇure kasya dhātorekasyāyatanasya",
+   "probably": "paramāṇur ekasya dhātor ekasyāyatanasya"
+  },
+  {
+   "page": 14,
+   "base": "paramāṇureko dhāture kamāyatanamekaḥ",
+   "probably": "paramāṇur eko dhātur ekam āyatanam ekaḥ"
+  },
+  {
+   "page": 13,
+   "base": "ākarā 6 statra gotrāṇyucyante",
+   "probably": "ākarās tatra gotrāṇy ucyante"
+  },
+  {
+   "page": 15,
+   "base": "bha-vitumarhatītyapare",
+   "probably": "bhavitum arhatīty apare"
+  },
+  {
+   "page": 15,
+   "base": "cakṣurādī-nāmanukramo",
+   "probably": "cakṣurādīnām anukramo"
+  },
+  {
+   "page": 15,
+   "base": "“rāśyartho hi skandhārtha “ityuktam",
+   "probably": "“rāśyartho hi skandhārtha” ity uktam"
+  },
+  {
+   "page": 13,
+   "base": "bhadanta āha \"audārikarūpaṃ pañcendriyagrāhyam",
+   "probably": "opening quotation mark with no matching close in the transcription; Bhadanta's view runs to 'pūrvavad iti //' (s456)"
+  }
+ ],
+ "notes": "All relevant MS sides (1.10a-1.12a) are well legible; all MS readings cited were checked on the images. Considered and rejected: the fn readings pitṛputra (Y.) vs pitāputra (both acceptable dvandva forms); MS vartta- vs Pradhan vārttamānārthyāt in kārikā 23a (Pradhan's vṛddhi form is the correct taddhita); MS 'skandhakair deyaṃ' agrees with Pradhan (image 1.10b l.10); MS 'vijñāpyate' (image 1.10b l.11) agrees with Pradhan; Y. yathaudārikaṃ vs MS/Pradhan yadaudārikataraṃ (not clearly better); the missing daṇḍas in 'bāhyam anyad āyatanato vā' and 'sūkṣmam apratigham āpekṣikaṃ vā' are minor (the Tibetan separates the alternative definitions, and MS has a daṇḍa after anyat on 1.10a l.5, not checked closely), so they are not recorded. Alignment: s520 Tibetan D4095 carries the introductory question; D4090 as aligned does not."
+}

@@ -1,0 +1,206 @@
+{
+  "chunk": "p307-309",
+  "proposals": [
+    {
+      "page": 308,
+      "pradhan": "kāmaparigrahaḥ kāmanandī",
+      "proposed": "kāmaparigardhaḥ kāmanandī",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.24a line 11 (left half): clearly कामपरिगर्द्धः, i.e. kāmaparigarddhaḥ (= parigardhaḥ), not parigrahaḥ.",
+        "tib": "The Tibetan list ('dod chags, 'dun pa, sred pa, dad che ba, brgyal ba, zhen pa, dga' ba, 'chums pa, lhag par chags pa) is shortened and does not map term by term; no help.",
+        "xuanzang": "欲貪、欲欲、欲親、欲愛、欲樂、欲悶、欲耽、欲嗜 ... : a list of craving terms (耽/嗜 = greed), nothing that means 'appropriation' (攝受).",
+        "paramartha": "欲著、欲遍著: 遍著 'clinging all round' renders pari-gardha (pari + gṛdh), not parigraha.",
+        "yasomitra": "not commented (y25843-25847 only abbreviates the sūtra).",
+        "pradhan_fn": "none",
+        "other": "The sūtra list is a series of synonyms of greed (kāmagṛddhaḥ immediately before). parigardha 'greed' fits the series; parigraha 'appropriation, possession' does not."
+      },
+      "ms_ref": [{"side": "5.24a", "line": 11}],
+      "witnesses": {"MS": "kāmaparigarddhaḥ", "T1558": "欲嗜 (in a list of greed terms)", "T1559": "欲遍著"},
+      "rationale": "The MS clearly reads parigarddhaḥ, the standard member of this sūtra's series of craving synonyms, and Paramārtha's 遍著 renders pari-gardha. Pradhan's parigrahaḥ looks like a normalization to the commoner word and breaks the series."
+    },
+    {
+      "page": 308,
+      "pradhan": "tadanyacittaṃ paryādāya tiṣṭhati",
+      "proposed": "tad asya cittaṃ paryādāya tiṣṭhati",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.24a line 11 (right half): तदस्य चित्तं पर्यादाय तिष्ठति. The स्य ligature is the same as in यो ऽस्य in the line above. The OCR 'tadanya' is a misreading.",
+        "tib": "des 'di'i sems yongs su gtugs te gnas pa: 'di'i = asya ('his mind'), des = tad.",
+        "xuanzang": "纏壓於心: no word for 'other'.",
+        "paramartha": "此欲變異眾生心住: 眾生心 = asya cittam.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sūtra opens with yo 'sya bhavati kāmeṣu kāmarāgaḥ ..., and asya is picked up by tad asya cittaṃ paryādāya tiṣṭhati. 'tad anyacittaṃ' (another mind) gives no sense."
+      },
+      "ms_ref": [{"side": "5.24a", "line": 11}],
+      "witnesses": {"MS": "tadasya cittaṃ", "Tib": "des 'di'i sems", "T1558": "纏壓於心", "T1559": "眾生心"},
+      "rationale": "The subject of the sūtra sentence is the person referred to by asya in 'yo 'sya bhavati'. The MS reads tad asya cittaṃ, and Tibetan 'di'i sems confirms it. 'anyacittaṃ' is a misreading of the स्य ligature."
+    },
+    {
+      "page": 308,
+      "pradhan": "evaṃ yāva- dbhavayogaḥ",
+      "proposed": "evaṃ yāvad dṛṣṭiyogaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 5.24a line 11 (end: एवं याव) and 5.24b line 1 (start: भवयोगः). The MS reads bhavayogaḥ, like Pradhan.",
+        "tib": "lta ba'i sbyor ba yang de dang 'dra ba'i bar gsungs so: 'up to the dṛṣṭiyoga, likewise'.",
+        "xuanzang": "not rendered in the aligned segment",
+        "paramartha": "not rendered (廣說如經)",
+        "yasomitra": "y25844-25847: 'evaṃ yāvad dṛṣṭiyoga iti. kathaṃ. dṛṣṭiyogaḥ katamaḥ. vistareṇa yāvad yo 'sya bhavati dṛṣṭiṣu dṛṣṭirāgo dṛṣṭicchando dṛṣṭisneha iti pūrvavat'",
+        "pradhan_fn": "none",
+        "other": "The yogas run kāma, bhava, dṛṣṭi, avidyā. yāvat 'up to' skips intervening items, so it does not fit bhavayoga, which follows kāmayoga directly. The argument (yoga = chandarāga only) extends to the yogas that have an object of craving, the last of which is the dṛṣṭiyoga."
+      },
+      "ms_ref": [{"side": "5.24a", "line": 11}, {"side": "5.24b", "line": 1}],
+      "witnesses": {"MS": "evaṃ yāva(d) bhavayogaḥ", "Tib": "lta ba'i sbyor ba ... bar", "Yaś": "evaṃ yāvad dṛṣṭiyoga iti ... dṛṣṭiyogaḥ katamaḥ"},
+      "rationale": "Yaśomitra's pratīka and his expansion of the sūtra (dṛṣṭiyogaḥ katamaḥ ... dṛṣṭirāgaḥ) and the Tibetan both have dṛṣṭiyoga. With yāvat, the reference has to reach past bhavayoga. The MS agrees with Pradhan, so this is an early error, but two independent witnesses against it make dṛṣṭiyogaḥ probable."
+    },
+    {
+      "page": 308,
+      "pradhan": "kāmā hyupādānamapi kāmādiṣu",
+      "proposed": "kāmādyupādānam api kāmādiṣu",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.24b line 1: विज्ञायते कामाद्युपादानम्, i.e. kāmādyupādānam, with a clear द्यु.",
+        "tib": "'dod pa la sogs pa la 'dun pa'i 'dod chags gang yin pa ni 'dod pa nye bar len pa la sogs pa yang yin par shes so: 'dod pa nye bar len pa la sogs pa = kāmādyupādāna.",
+        "xuanzang": "於欲等四所起欲貪名欲等取: 欲等取 = kāmādyupādāna.",
+        "paramartha": "是故知欲等取",
+        "yasomitra": "y25856 'tenocyate kāmādiṣu yaś chandarāga iti'; y25916-25918 'kāmādyupādānād iti ... tāni kāmādyupādānāni chandarāgātmakāni'",
+        "pradhan_fn": "none",
+        "other": "The conclusion has to cover all four upādānas (kāma-, dṛṣṭi-, śīlavrata-, ātmavāda-), matching 'kāmādiṣu'. 'kāmā hi upādānam' ('for desires are grasping') is not the point."
+      },
+      "ms_ref": [{"side": "5.24b", "line": 1}],
+      "witnesses": {"MS": "kāmādyupādānam api", "Tib": "'dod pa nye bar len pa la sogs pa yang", "T1558": "欲等取", "T1559": "欲等取"},
+      "rationale": "The MS, the Tibetan and both Chinese versions read 'kāmādi-upādāna', the upādānas beginning with kāma, which corresponds to 'kāmādiṣu chandarāgaḥ'. Pradhan's kāmā hy is a misreading of द्यु."
+    },
+    {
+      "page": 308,
+      "pradhan": "'lpakṛcchreṇānusrota udyata",
+      "proposed": "'lpakṛcchreṇānusrota uhyata",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.24b line 10 (right end): ...णानुस्रोत उह्यत इति सूत्र.... The akṣara after उ is a ह्य ligature (OCR 'dyu'), so the MS reads uhyata (= uhyate before iti).",
+        "tib": "tshegs chung ngus chu'i 'bab phyogs su 'khyer bar 'gyur ba: 'khyer bar 'gyur = is carried (uhyate).",
+        "xuanzang": "若放此船順流而去: goes downstream.",
+        "paramartha": "此船隨流而去則無復難",
+        "yasomitra": "not quoted at this word",
+        "pradhan_fn": "Ms. स्रोत (fn 8) only concerns anusrota",
+        "other": "The simile contrasts the boat being pulled (nīyate) upstream with its being carried (uhyate) downstream. The next sentence of the bhāṣya (tadvān uhyate) uses the same verb. udyata 'raised, ready' gives no sense."
+      },
+      "ms_ref": [{"side": "5.24b", "line": 10}],
+      "witnesses": {"MS": "anusrota uhyata iti", "Tib": "'bab phyogs su 'khyer bar 'gyur", "T1558": "順流而去", "T1559": "隨流而去"},
+      "rationale": "The boat is 'carried downstream' with little effort: uhyate, sandhi uhyata before iti. That is what the MS has, and the Tibetan 'khyer confirms it. Pradhan's udyata is a d/h misreading that makes no sense here."
+    },
+    {
+      "page": 308,
+      "pradhan": "tarhi tadvānuhyate tadanuvidhānāt",
+      "proposed": "tair hi tadvān uhyate tadanuvidhānāt",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.25a line 1: ...वेगत्वादोघाः । तर्हि तद्वानुह्यते तदनुविधानात्. The MS reads tarhi, like Pradhan.",
+        "tib": "de'i rjes su 'byed pa'i phyir de dag gis de dag dang ldan pa 'khyer bar 'gyur ro: de dag gis = taiḥ, de dag dang ldan pa = tadvān, 'khyer bar 'gyur = uhyate.",
+        "xuanzang": "謂諸有情若墜於彼，唯可隨順無能違逆: paraphrase, no help for the particle.",
+        "paramartha": "由此惑眾生漂逝唯得隨順: 由此惑 = 'by these [defilements]', which supports an instrumental agent.",
+        "yasomitra": "y25903-25904 comments only on 'tadanuvidhānād iti. rāgādyanuvidhānāt'",
+        "pradhan_fn": "none",
+        "other": "The sentence explains adhimātravegatvād oghāḥ: the oghas carry away the person who has them. An agent in the instrumental (taiḥ) is needed with uhyate. tarhi 'in that case' has no function after a definition. tair hi → tarhi is an easy haplography."
+      },
+      "ms_ref": [{"side": "5.25a", "line": 1}],
+      "witnesses": {"MS": "tarhi tadvānuhyate", "Tib": "de dag gis de dag dang ldan pa 'khyer bar 'gyur", "T1559": "由此惑眾生漂逝"},
+      "rationale": "The Tibetan translates an instrumental plural agent ('by them the one possessed of them is carried away'), and Paramārtha's 由此惑 points the same way. tarhi gives no proper sense as a connective here. The MS shares Pradhan's reading, so the emendation rests on the translations and the construction only."
+    },
+    {
+      "page": 309,
+      "pradhan": "saṃyuktastadālambanena dṛṣṭisaṃyojanenāsaṃyuktaḥ",
+      "proposed": "saṃyuktas tadālambanena / dṛṣṭisaṃyojanenāsaṃyuktaḥ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.25a line 9: तेष्वनुनयसंयोजनेन संयुक्तस्तदालम्बनेन दृष्टिसंयोजनेनासंयुक्त. The word order is as in Pradhan, with no daṇḍa.",
+        "tib": "rjes su chags pa'i kun du sbyor ba de la dmigs par ldan la lta ba'i kun du sbyor bas ni mi ldan te: 'de la dmigs pa' qualifies the anunaya-saṃyojana.",
+        "xuanzang": "彼為愛結為所緣繫非見結繫: 所緣 goes with 愛結.",
+        "paramartha": "彼法與隨順結相應，與見結不相應: no help for tadālambana.",
+        "yasomitra": "y25957-25962: 'teṣu hy anunayasaṃyojanena ... saṃyuktaḥ. kīdṛśena. tadālaṃbanena. ... tasmād ālaṃbanatas tena saṃyuktaḥ. dṛṣṭisaṃyojanenāsaṃyuktaḥ.'",
+        "pradhan_fn": "fn 2: Y. तेषु ह्यनुनय...",
+        "other": "Doctrinally the person is bound to those dharmas by craving that takes them as object, and is not bound by any dṛṣṭisaṃyojana at all. The following sentence says that no dṛṣṭisaṃyojana is either tadālambana or saṃprayogin. Read without a break, Pradhan's text attaches tadālambanena to dṛṣṭisaṃyojanena and so restricts the negation wrongly."
+      },
+      "ms_ref": [{"side": "5.25a", "line": 9}],
+      "witnesses": {"MS": "saṃyuktastadālambanena dṛṣṭisaṃyojanenāsaṃyukta", "Tib": "rjes su chags pa'i kun du sbyor ba de la dmigs par ldan la", "T1558": "為愛結為所緣繫非見結繫", "Yaś": "kīdṛśena. tadālaṃbanena."},
+      "rationale": "Yaśomitra explicitly construes tadālambanena with anunayasaṃyojanena ('by what kind [of anunaya]? by one having them as object'), and the Tibetan and Xuanzang do the same. A break after tadālambanena is needed so that it is not read with dṛṣṭisaṃyojanena."
+    },
+    {
+      "page": 309,
+      "pradhan": "tisro dṛṣṭayo dṛṣṭisaṃprayojanaṃ pṛthaguktaṃ",
+      "proposed": "tisro dṛṣṭayo dṛṣṭisaṃyojanaṃ pṛthaguktaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.25b line 2: दृष्टिसंप्रयोजनं पृथगुक्तं. The MS also has the extra pra.",
+        "tib": "lta ba gsum ni logs shig tu lta ba'i kun du sbyor bar bshad: kun du sbyor ba = saṃyojana.",
+        "xuanzang": "何緣三見別立見結: 見結 = dṛṣṭisaṃyojana.",
+        "paramartha": "合三見立為別見結",
+        "yasomitra": "not quoted here, but y25934 'dṛṣṭisaṃyojanaṃ tisro dṛṣṭaya iti'",
+        "pradhan_fn": "none",
+        "other": "The term throughout is dṛṣṭisaṃyojana: 'dṛṣṭisaṃyojanaṃ tisro dṛṣṭayaḥ' just above, and parāmarśasaṃyojanaṃ in the parallel clause. 'saṃprayojana' is no name of a fetter."
+      },
+      "ms_ref": [{"side": "5.25b", "line": 2}],
+      "witnesses": {"MS": "dṛṣṭisaṃprayojanaṃ", "Tib": "lta ba'i kun du sbyor ba", "T1558": "見結", "T1559": "見結"},
+      "rationale": "The question concerns the fetter called dṛṣṭisaṃyojana, as the parallel clause (parāmarśasaṃyojanaṃ) and all the translations show. The pra is a scribal intrusion, perhaps under the influence of the saṃprayukta/saṃprayoga in the preceding lines, which Pradhan took over from the MS."
+    },
+    {
+      "page": 309,
+      "pradhan": "ete ca dve parāmarśasvabhāvena śeṣā iti",
+      "proposed": "ete ca dve parāmarśasvabhāve na śeṣā iti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.25b line 3 (end): परामर्शस्वभावेन । and then line 4 शेषा इति. Scriptio continua, with a daṇḍa that shows the scribe too read 'svabhāvena'.",
+        "tib": "'di gnyis ni mchog tu 'dzin pa'i rang bzhin yin la/ lhag ma rnams ni ma yin pas: 'these two have the nature of parāmarśa, the rest do not'.",
+        "xuanzang": "三等所取，二等能取: paraphrase.",
+        "paramartha": "此二見以能取為性，所餘不爾: 所餘不爾 = na śeṣāḥ.",
+        "yasomitra": "y26004: 'na śeṣā iti dṛṣṭayaḥ': the pratīka begins with na.",
+        "pradhan_fn": "none",
+        "other": "parāmarśasvabhāve is the feminine dual of the bahuvrīhi, agreeing with ete dve (dṛṣṭī). The sentence contrasts the two parāmarśa views with the remaining three (na śeṣāḥ)."
+      },
+      "ms_ref": [{"side": "5.25b", "line": 3}, {"side": "5.25b", "line": 4}],
+      "witnesses": {"MS": "parāmarśasvabhāvena / śeṣā iti (undivided)", "Tib": "mchog tu 'dzin pa'i rang bzhin yin la/ lhag ma rnams ni ma yin", "T1559": "所餘不爾", "Yaś": "na śeṣā iti"},
+      "rationale": "Yaśomitra's pratīka 'na śeṣāḥ', the Tibetan and Paramārtha all show the negation belongs with śeṣāḥ: 'these two have parāmarśa as their nature, not the rest'. Pradhan's 'svabhāvena śeṣāḥ' leaves the sentence without its contrast."
+    },
+    {
+      "page": 309,
+      "pradhan": "īrṣyāmātsarye saṃyojane pṛthaksaṃyojanadvayamuktaṃ",
+      "proposed": "īrṣyāmātsarye saṃyojaneṣu pṛthaksaṃyojanadvayamuktaṃ",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.25b line 4: ...मात्सर्ये संयोजनेषु पृथक्संयोजनद्वयमुक्तं ना-. The MS clearly has saṃyojaneṣu.",
+        "tib": "kun tu sbyor ba dag tu phrag dog dang ser sna ni logs shig tu kun du sbyor ba gnyis su bshad: kun tu sbyor ba dag tu = locative plural saṃyojaneṣu.",
+        "xuanzang": "何故纏中嫉慳二種建立為結: no direct help.",
+        "paramartha": "云何嫉姤、慳悋於諸結中立為二結: 於諸結中 = saṃyojaneṣu.",
+        "yasomitra": "not quoted",
+        "pradhan_fn": "none",
+        "other": "Same construction as the preceding question 'saṃyojaneṣu tisro dṛṣṭayo dṛṣṭisaṃyojanaṃ pṛthaguktaṃ'. With saṃyojane (dual) the sentence is ill-formed beside saṃyojanadvayam."
+      },
+      "ms_ref": [{"side": "5.25b", "line": 4}],
+      "witnesses": {"MS": "saṃyojaneṣu", "Tib": "kun tu sbyor ba dag tu", "T1559": "於諸結中"},
+      "rationale": "The MS, the Tibetan and Paramārtha have 'among the fetters' (saṃyojaneṣu), exactly parallel to the preceding question about the views. Pradhan's saṃyojane drops the case ending and leaves the sentence garbled."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 307, "base": "ṣaḍdravyāṇi / karmadṛṣṭibhyo niṣkṛṣṭam /", "probably": "ṣaḍdravyāṇi / kasmād dṛṣṭibhyo niṣkṛṣṭam /. Pradhan fn 5 (D. kasmāt punaretat) shows he printed kasmād here. MS 5.24a lines 4-5 'ka|smād dṛṣṭibhyo niṣkṛṣṭaṃ' (checked on the image). Tib ci'i phyir lta ba rnams las phyung zhe na. If Pradhan really printed 'karma', it is a certain emendation."},
+    {"page": 307, "base": "[kiṃ kāraṇamavidyāṃ", "probably": "kiṃ kāraṇamavidyāṃ (stray '[')"},
+    {"page": 308, "base": "tasmādanuśayāḥ smṛtāḥ //36//", "probably": "//39// (kārikā V.39; OCR ३६/३९ confusion)"},
+    {"page": 308, "base": "evāsravaughayo gopādānasaṃśabditāḥ", "probably": "evāsravaughayogopādānasaṃśabditāḥ"},
+    {"page": 308, "base": "syātāsravatyebhiḥ", "probably": "syād āsravaty ebhiḥ"},
+    {"page": 308, "base": "nātimātra samudācāriṇo'pi", "probably": "nātimātrasamudācāriṇo'pi (one compound; Y. reads nādhimātra° ... hi)"},
+    {"page": 309, "base": "vicikitserṣyā mātsaryasaṃyojanāni", "probably": "vicikitserṣyāmātsaryasaṃyojanāni"},
+    {"page": 309, "base": "[kiṃ punaḥ kāraṇaṃ", "probably": "kiṃ punaḥ kāraṇaṃ (stray brackets)"}
+  ],
+  "notes": "MS sides 5.23b-5.25b are legible. The OCR is noisy (5.24a and 5.25b about 20%), and all readings used above were checked on the images. Pradhan p.309 fn 5 claims a passage is missing after 'ityapare' (a kārikā and a half-verse, commented on by Yaśomitra y26032-26054 and found in the Chinese). The MS (5.25b, row after 'yasyāṣṭau ... ubhayapraka-') runs straight on from 'rau / tasmān na bhavaty ayaṃ parihāra ity apare /' to 'punar anyatra bhagavatā saṃyojanam uktaṃ pañcadhāvarabhāgīyam', and the Tibetan (D4090 248b-25 to 248b-26) also has nothing in between. The aligned Chinese segments do skip 6 lines (T1558 108c18 to 108c24) and 8 lines (T1559 262a21 to 262a29), which I could not see. Yaśomitra attributes the first answer (abhīkṣṇasamudācāritvāt) to ācārya Saṅghabhadra, and then gives the 'atha vā alpeśākhyālpabhoga... mātsaryerṣye pṛthak kṛte' verse. So I did not propose an omission: the Sanskrit MS and the Tibetan agree with Pradhan's text. Minor points left aside: śuddhipratyāgamanāt (Tib. dag par yid ches pas might suggest °pratyaya-āgamanāt, but the MS and Yaś. y25834 agree with Pradhan); sūtravādānusārāt (MS 5.24b l.10 looks like sūtrapādānu°; Tib mdo'i tshig, T1559 經文句 could suggest sūtrapada°, but too uncertain); kāmagṛddhaḥ (gṛddhiḥ expected, MS appears to agree with Pradhan). In the dossier, the line labels of side 5.25b mix full rows and L/R half-rows, so line 3 = 'aṣṭādaśa ... parāmarśasvabhāvena', line 4 = 'śeṣā iti ... saṃyojaneṣu ...'."
+}

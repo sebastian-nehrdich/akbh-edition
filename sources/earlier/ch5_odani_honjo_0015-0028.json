@@ -1,0 +1,330 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  15,
+  28
+ ],
+ "pages_read": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "notes_seen": 64,
+ "items": [
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "1",
+   "quote": "tāni karmāṇy- はチベット訳と AKVy により tāni ca karmāṇy- に訂正。舟橋 [1975] 一三〇頁参照。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 277,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 277,1",
+   "old": "tāni karmāṇyanuśayavaśād",
+   "new": "tāni ca karmāṇyanuśayavaśād",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 1: Y. adds ca."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "3",
+   "quote": "mūlaṃ ca は AKVy により mūlaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 277,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh 277,1",
+   "old": "mūlaṃ ca dṛḍhīkaroti",
+   "new": "mūlaṃ dṛḍhīkaroti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 2: Y. omits ca."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "4",
+   "quote": "niḥṣyandam は AKVy により niṣyandam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh 277,1",
+   "old": "niḥṣyandaṃ nirvarttayati",
+   "new": "niṣyandaṃ nirvarttayati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "5",
+   "quote": "vyutkrāmati は AKVy を参考に vyutkrāmayati に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 277,1",
+   "old": "kuśalapakṣādvyutkrāmati",
+   "new": "kuśalapakṣādvyutkrāmayati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 3: Y. vyutkramayati."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "6",
+   "quote": "ṣaṭ はチベット訳、旧訳を参考に、また文脈から AK の語と考えて改行する。舟橋 [1975] 一三〇頁参照。 / (7) ṣaṭ は AKBh の語なので改行しない。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 277,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 277,1",
+   "old": "samāsena ṣaṭ / katame ṣaḍrāgaḥ pratighastathā",
+   "new": "samāsena / ṣaṭ / katame ṣaṭ / rāgaḥ pratighastathā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "other: context"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā boundary: the ṣaṭ after samāsena is kārikā 1b (printed as verse, set on its own line); the ṣaṭ after katame is bhāṣya and is not set as verse, so kārikā 1bcd = 'ṣaṭ / rāgaḥ pratighas tathā ...'. Pradhan prints 'samāsena ṣaṭ. katame ṣaṭ?' as prose and then 'ṣaḍ rāgaḥ pratighas tathā' as verse; our transcription has collapsed the second ṣaṭ ('katame ṣaḍrāgaḥ'). Notes 6 and 7 combined."
+  },
+  {
+   "jp_page": 21,
+   "printed_page": "5",
+   "note": "8",
+   "quote": "ºanuśayita° は名詞が要求される文脈から ºanuśāyitva° (anuśāyin+tva, AKBh 249,8 参照) に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 277,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 277,1",
+   "old": "ālambanānuśāyitajñāpanārtham",
+   "new": "ālambanānuśāyitvajñāpanārtham",
+   "already": false,
+   "evidence": [
+    "conjecture",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Book cites Pradhan's form as anuśayita; our transcription already has anuśāyita, still lacks -tva."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "14",
+   "note": "2",
+   "quote": "uttariniḥsaraṇam を平川索引によって uttare niḥsaraṇam と訂正する。See: Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-funden, Göttingen 1987, p. 352.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh 277,11",
+   "old": "kāmarāgaparyavasthānasyottariniḥsaraṇaṃ",
+   "new": "kāmarāgaparyavasthānasyottare niḥsaraṇaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Pradhan's own note",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 2: Y. uttara, uttare; D. uttare."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "14",
+   "note": "3",
+   "quote": "sthāmaśaḥ samyaktvasamavahatam は AKVy および Pradhan 本脚注 D 本 samyaksusaṃvahatam を参考に sthāmaśaḥ samyak susamavahatam と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 277,11",
+   "old": "sthāmaśaḥ samyaktvasamavahataṃ",
+   "new": "sthāmaśaḥ samyak susamavahataṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "14",
+   "note": "6",
+   "quote": "AKVy, そのチベット訳、TA (Pek. Tho230a4)、LA (Pek. Nyu110a2) すべて -arthāt である。玄奘訳（幷隨縛故）もそれを支持する。ただし真諦訳には「故」が見えない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh 277,11",
+   "old": "sānubandhamityarthaḥ",
+   "new": "sānubandhamityarthāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Xuanzang",
+    "Pradhan's own note",
+    "other: TA, LA"
+   ],
+   "stance": "emends",
+   "comment": "Translation adopts -arthāt (「…という意味だからである」); Pradhan fn 6: Y. ityarthāt. Paramārtha lacks 故."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "14",
+   "note": "7",
+   "quote": "samyuktā は samprayuktā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 277,11",
+   "old": "tasmātsaṃyuktā evānuśayāḥ",
+   "new": "tasmātsaṃprayuktā evānuśayāḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "15",
+   "note": "9",
+   "quote": "AKBh : nityaṃ saṃnihitatvāt; AKVy : nitya-saṃnihitatvāt. 後者を採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 278,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 277,11",
+   "old": "teṣāṃ nityaṃ saṃnihitatvāt",
+   "new": "teṣāṃ nityasaṃnihitatvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "15",
+   "note": "10",
+   "quote": "AKVy および韻律（アーリヤー調第二行）により atha を削除する。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 278,
+   "pradhan_line": 14,
+   "cited_ref": "AKBh 277,11",
+   "old": "viprayuktāḥ atha / ihānuśayāḥ",
+   "new": "viprayuktā ihānuśayāḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "metre",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 10: Y. omits atha. Verse = āryā second line."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "15",
+   "note": "17",
+   "quote": "haitau は平川索引により hetau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 279,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 277,11",
+   "old": "hetau vā tadupacāra",
+   "new": "hetau vā tadupacāra",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book says Pradhan prints haitau; our transcription already reads hetau."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "15",
+   "note": "18",
+   "quote": "uktas の前のダンダは除き後ろに置く。チベット訳は tasmāt から iti までを一文と見ている。両漢訳に従う。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 279,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 277,11",
+   "old": "tasmāt bhavarāgaḥ/ uktastayoḥ kila",
+   "new": "tasmāt bhavarāga uktaḥ/ tayoḥ kila",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Danda moved from before to after uktaḥ, following both Chinese translations (Tib takes tasmāt...iti as one sentence)."
+  },
+  {
+   "jp_page": 27,
+   "printed_page": "17",
+   "note": "1 (sec. 3)",
+   "quote": "yathā dṛṣṭisvabhāvāḥ は両漢訳、チベット訳により pañcādṛṣṭisvabhāvāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 279,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh 279,13",
+   "old": "yathā dṛṣṭisvabhāvāḥ rāgaḥ",
+   "new": "pañcādṛṣṭisvabhāvāḥ rāgaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "pañca adṛṣṭisvabhāvāḥ."
+  }
+ ]
+}

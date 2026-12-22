@@ -1,0 +1,222 @@
+{
+  "chunk": "c05_p339-341",
+  "proposals": [
+    {
+      "page": 339,
+      "pradhan": "anutpattidharmiṇī tu vyadhvālambanā",
+      "proposed": "anutpattidharmiṇī tu tryadhvālambanā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "side 6.10b line 9 (damaged negative): image checked, illegible; OCR noise",
+        "tib": "D4090-2 'mi skye ba'i chos can gyi yul ni dus gsum yin no' (D4091: dmigs pa dus gsum) = three times",
+        "xuanzang": "若不生法通緣三世 = tryadhva",
+        "paramartha": "若無生為法，緣三世為境 = tryadhva",
+        "yasomitra": "not commented directly; y27763-65 contrast yadadhvikā tadadhvikālambanā (svālambananiyatatvāt) with this case",
+        "pradhan_fn": "none",
+        "other": "The contrast with the preceding 'yadadhvikā tadadhvālambanā' (each time-period takes its own period) requires 'all three times' for the anutpattidharmiṇī, as in the standard Kośa treatment of non-arising dharmas (cf. cakṣurvijñāna doctrine)."
+      },
+      "rationale": "All three translations say the non-arising contemplation takes objects of the three times. 'vyadhva' (time-free) gives the wrong sense; the contrast with the preceding clause requires 'tryadhva'. त्र्य/व्य confusion is an easy misprint (it may also be a slip of the scan OCR, cf. vividha/trividha on p. 341)."
+    },
+    {
+      "page": 339,
+      "pradhan": "tasyāścāvadhāne sādhyatvāditi",
+      "proposed": "tasyāś cāvadhānasādhyatvād iti",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.11a line 7, image checked: MS reads °śvāvadhāne sādhyatvād iti (locative, as Pradhan)",
+        "tib": "D4090-2 'de yang gtad pas bsgrub par bya ba yin pa'i phyir' = 'to be accomplished BY attention' (instrumental, i.e. compound avadhānasādhya)",
+        "xuanzang": "此念於境專注故成 'this mindfulness is accomplished through concentration on the object'",
+        "paramartha": "此觀是定心所成 'accomplished by the concentrated mind'",
+        "yasomitra": "y27788 'tasyāś cānāpānasmṛter avadhānasādhyatvāt tābhyām asaṃprayoga iti'",
+        "pradhan_fn": "p. 339 fn 3: Y. अवधानसाध्यत्वात्",
+        "other": "The argument contrasts sukha/saumanasya as avadhāna-paripanthin with ānāpānasmṛti as accomplished by avadhāna; the compound gives the instrumental relation the argument needs."
+      },
+      "rationale": "Pradhan follows the MS's locative, but 'to be accomplished in attention' is weaker than the instrumental relation that Yaśomitra's pratīka-gloss, the Tibetan (gtad pas) and both Chinese versions express. The MS -e may be a scribal slip for the compound. Kept at 'possible' because the locative is construable."
+    },
+    {
+      "page": 340,
+      "pradhan": "tāvadyāvatsamādhi labhate",
+      "proposed": "tāvad yāvat samādhiṃ labhate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.11b line 5, image checked: MS writes yāvatsamādhi labhate without anusvāra",
+        "tib": "ji srid du ting nge 'dzin ma thob kyi bar du (samādhi as object)",
+        "xuanzang": "乃至得定",
+        "paramartha": "乃至得定",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "labhate requires an accusative object; samādhi- is a masculine i-stem (acc. samādhim)."
+      },
+      "rationale": "The bare stem 'samādhi' is ungrammatical as object of labhate; the MS has simply dropped the anusvāra (cf. the same omission at 'samādhilabdhā' p. 341). Pradhan reproduced the MS. If Pradhan actually printed samādhiṃ, this is a transcription slip instead."
+    },
+    {
+      "page": 340,
+      "pradhan": "niṣkrāmato vitastivyāmāntaraṃ yāvadvāyumaṇḍalaṃ vairambhāśca vāyava ityapare",
+      "proposed": "niṣkrāmato vitastivyāmāntaram / yāvad vāyumaṇḍalaṃ vairambhāś ca vāyava ity apare /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.11b line 9, image checked: vyāmāntaraṃ yāvad... with no clear daṇḍa visible (MS punctuation is sparse); the MS does not decide",
+        "tib": "D4090-2: ''byung ba na mtho gang dang 'dom gang gi bar du 'byung ngo // gzhan dag na re rlung gi dkyil 'khor dang rnam par 'thor byed kyi rlung gi bar du'o zhes zer te' — two sentences, 'others' only for the wind-circle part",
+        "xuanzang": "若念息出，離身為至一磔一尋…。有餘師說：息出極遠，乃至風輪或吠嵐婆 — same division",
+        "paramartha": "或一搩手或一尋，乃至風輪及鞞嵐婆風 — runs them together without attributing to others (no help)",
+        "yasomitra": "y27808 separate pratīka 'vitastivyāmāntaram iti' with its own gloss; y27810-13 'yāvad vāyumaṇḍalam … vairaṃbhāś ca vāyava' treated as the rejected view (tattvamanasikāratvān na yuktam etat … adhimuktimanaskārasyaiṣā kalpanā yujyeta)",
+        "pradhan_fn": "none",
+        "other": "The following 'tad etat … na yuktam' refutes only the wind-circle/vairambha claim, not the span/fathom distance, which is Vasubandhu's own statement."
+      },
+      "rationale": "Without a stop after vitastivyāmāntaram, 'ity apare' seems to cover the span/fathom statement, which is Vasubandhu's own. Tibetan, Xuanzang and Yaśomitra all separate the two, and the refutation that follows applies only to the 'others' view."
+    },
+    {
+      "page": 340,
+      "pradhan": "vāyvālambanāṃ vṛddhiṃ vivarttyottareṣu",
+      "proposed": "vāyvālambanāṃ buddhiṃ vivartya",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.12a line 2, image checked: °lambanāṃ [b/v]ddhiṃ vivartyottareṣu; the akṣara before ddhiṃ is compatible with bu (OCR read vṛ); not decisive",
+        "tib": "rlung la dmigs pa'i blo bsgyur te = 'turning the cognition (blo = buddhi) that has wind as object'",
+        "xuanzang": "轉謂移轉緣息風覺 (覺 = buddhi)",
+        "paramartha": "轉緣風境慧 (cognition/insight taking wind as object)",
+        "yasomitra": "not commented (only uttarottareṣu kuśalamūleṣu, y27820)",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 repeats 轉謂移轉緣息風覺. 'Growth having wind as object' has no sense; vivarta is the turning of the wind-object cognition toward the higher roots of good."
+      },
+      "rationale": "What is 'turned' (vivartya) in the fifth stage is the cognition with the wind as object, as all translations say (blo, 覺, 慧). 'vṛddhi' is meaningless here and is a ब/व + u/ṛ confusion. The MS akṣara is compatible with bu."
+    },
+    {
+      "page": 340,
+      "pradhan": "vivarttyottareṣu kuśalamūleṣu",
+      "proposed": "vivartyottarottareṣu kuśalamūleṣu",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.12a line 2, image checked: vivartyottareṣu (single uttara; Pradhan follows MS)",
+        "tib": "gong nas gong du dge ba'i rtsa ba rnams la = 'in ever higher roots of good' (uttarottara)",
+        "xuanzang": "安置後後勝善根中 (後後 = uttarottara)",
+        "paramartha": "安置此念於上上品善根處 (上上 = uttarottara)",
+        "yasomitra": "y27820 pratīka 'uttarottareṣu kuśalamūleṣv iti', glossed smṛtyupasthānoṣmagatādiṣu",
+        "pradhan_fn": "p. 340 fn 2: Y. उत्तरोत्तरेषु",
+        "other": "The sequence of progressively higher kuśalamūlas up to the agradharmas ('yāvad agradharmeṣu') calls for the iterative uttarottara."
+      },
+      "rationale": "Yaśomitra's pratīka and all three translations have the iterative 'uttarottareṣu'. The MS has lost the repeated syllables (haplography of -ttaro-), and Pradhan kept the MS reading."
+    },
+    {
+      "page": 340,
+      "pradhan": "sthānaṃ lakṣaṇā'rthavivarttanā",
+      "proposed": "sthānaṃ lakṣaṇā 'tha vivartanā",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.12a line 4, image checked: …sthāna lambanātha vivarttanā — 'tha' with no repha visible (MS lambanā for lakṣaṇā, Pradhan fn 5)",
+        "tib": "D4095 verse 'bgrang dang rjes 'gro 'jog pa dang / rtog pa dang ni sgyur ba dang / yongs dag…' — 'dang ni' = connective (atha/ca), no word for 'artha'",
+        "xuanzang": "lists 一數、二隨、三止、四觀、五轉、六淨 with nothing for artha",
+        "paramartha": "same six items, nothing for artha",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 340 fn 5: Ms. लम्बना",
+        "other": "The saṃgrahaśloka lists exactly the six stages (gaṇanā, anugama, sthāna, lakṣaṇā = upalakṣaṇā, vivartanā, pariśuddhi). 'artha-vivartanā' introduces an otherwise unknown 'artha'; 'atha' is a metrical filler (anuṣṭubh pāda: la-kṣa-ṇā-tha-vi-va-rta-nā, 8 syllables either way)."
+      },
+      "rationale": "The MS reads 'tha', not 'rtha', and none of the translations has anything for 'artha'. The verse lists the six stages joined by 'atha', so the text is 'lakṣaṇā 'tha vivartanā' (lakṣaṇā + atha, avagraha). Pradhan's 'rtha' is a misprint or misdivision."
+    },
+    {
+      "page": 340,
+      "pradhan": "iti saṃgrahaślokāḥ",
+      "proposed": "iti saṃgrahaślokaḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "6.12a line 6, image checked: …mateti saṃgrahaśloka, then the string hole; OCR (and the following akṣaras) suggest -ślokaḥ (singular); not fully certain",
+        "tib": "bsdu ba'i tshigs su bcad pa yin no (number unmarked)",
+        "xuanzang": "為攝六相故說頌言 (one verse quoted)",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Only one anuṣṭubh śloka (gaṇanānugamaḥ … smṛtir matā) is quoted."
+      },
+      "rationale": "A single verse is quoted, so the plural 'ślokāḥ' is wrong; the MS seems to have the singular. It could be a misprint in Pradhan or a slip of the transcription."
+    },
+    {
+      "page": 341,
+      "pradhan": "kāyopacayenānupacayāt",
+      "proposed": "kāyopacayenāpacayāt",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.12a line 14, image checked: kāyopacayenā[nu?]pacayāt; the akṣara is unclear but compatible with nu (OCR anu-), so the MS probably has anupacayāt as Pradhan",
+        "tib": "D4090-2 'lus rgyas pas 'grib par 'gyur ba'i phyir' = 'because they DECREASE with the growth of the body' (apacaya); D4091 'thung ngur 'gyur ba' likewise",
+        "xuanzang": "非所長養，身增長時彼損減故 = apacaya",
+        "paramartha": "若身增長，此不增長故非增長 = anupacaya (supports Pradhan)",
+        "yasomitra": "y27847 'kāyopacayenāpacayān naupacayikau'",
+        "pradhan_fn": "p. 341 fn 2: Y. अपचयात्",
+        "other": "Saṅghabhadra T1563: 身增長位息便損減，身損減時息增長故，非所長養 — breath decreases as the body grows."
+      },
+      "rationale": "Yaśomitra, the Tibetan, Xuanzang and Saṅghabhadra all say the breaths diminish when the body grows. That positive inverse relation is the argument against their being aupacayika. Only Paramārtha agrees with the MS/Pradhan 'anupacayāt', which is a weaker statement and an easy scribal change (a→anu)."
+    },
+    {
+      "page": 341,
+      "pradhan": "nādhareṇeryāpathika nairmāṇikena",
+      "proposed": "nādhareṇairyāpathikanairmāṇikena",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "6.12b line 1, image checked: nādhareṇa(r)yāpathikanairmāṇikena written continuously, no e-mātrā visible before -ryā-",
+        "tib": "D4090-2 ''og ma pa spyod lam pa dang sprul pa'i sems kyis mi rtogs so' — one instrumental for both minds",
+        "xuanzang": "非下地威儀，通果心境故",
+        "paramartha": "非下地心能緣，亦非威儀及變化等心能緣",
+        "yasomitra": "y27851 pratīka 'nādhareṇairyāpathikanairmāṇikeneti'; y27853 'nādharabhūmikābhyāṃ tābhyām'",
+        "pradhan_fn": "p. 341 fn 5: Y. नाधरेणैर्या°",
+        "other": "The standard Kośa term is airyāpathika (cf. Vyākhyā y5433 airyāpathikaśailpasthānikanairmāṇika°); Pradhan's sandhi presupposes a stem īryāpathika and leaves 'eryāpathika' uninflected as a separate word."
+      },
+      "rationale": "Pradhan's 'nādhareṇeryāpathika nairmāṇikena' leaves an uninflected stem standing alone and implies the non-standard form īryāpathika. Yaśomitra's pratīka and the MS show one dvandva instrumental, airyāpathika-nairmāṇikena, after adhareṇa."
+    },
+    {
+      "page": 341,
+      "pradhan": "tābhyāṃ tu samādhilabdhā",
+      "proposed": "tābhyāṃ tu samādhiṃ labdhvā",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.12b line 2, image checked: tābhyān tu samādhi labdhā (no anusvāra; -bdhā, no v visible)",
+        "tib": "de gnyis kyi ting nge 'dzin thob nas = 'having obtained samādhi through these two' (gerund)",
+        "xuanzang": "由此二門心便得定 (paraphrase)",
+        "paramartha": "由此二法門，若已得三摩提",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The subject of kuryāt (niṣpannaśamathaḥ) needs a preceding absolutive; a feminine 'samādhilabdhā' agrees with nothing."
+      },
+      "rationale": "'samādhilabdhā' (fem. sg.) has no noun to agree with and leaves the sentence without construction. The Tibetan 'thob nas' and Paramārtha require 'samādhiṃ labdhvā'. The MS has dropped both the anusvāra and the v, and Pradhan printed it as it stands."
+    },
+    {
+      "page": 341,
+      "pradhan": "vividhasmṛtyupasthānaṃ svabhāvasaṃsargālambanasmṛtyupasthānam",
+      "proposed": "trividhaṃ smṛtyupasthānaṃ svabhāvasaṃsargālambanasmṛtyupasthānam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "6.12b line 8, image checked: clearly त्रिविधं स्मृत्युपस्थानं (trividhaṃ smṛtyupasthānaṃ)",
+        "tib": "dran pa nye bar gzhag pa ni rnam pa gsum ste = threefold",
+        "xuanzang": "此四念住體各有三",
+        "paramartha": "念處有三",
+        "yasomitra": "the following discussion treats exactly three (svabhāva-, saṃsarga-, ālambana-smṛtyupasthāna, y27875-27891)",
+        "pradhan_fn": "none",
+        "other": "Exactly three kinds are then enumerated."
+      },
+      "rationale": "The MS clearly reads trividhaṃ, and all translations say 'threefold'. Exactly three kinds follow. 'vividha' is wrong and is either a misprint in Pradhan or a slip of the scan OCR (त्रि→वि; cf. vyadhva/tryadhva on p. 339)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 339, "base": "pañcabhūrvāyurgīcarā", "probably": "pañcabhūr vāyugocarā"},
+    {"page": 339, "base": "pañcasu bhūmiṣu~ triṣu", "probably": "pañcasu bhūmiṣu triṣu (stray mark)"},
+    {"page": 339, "base": "samāpannasyopekṣāmicchanti 'teṣāmaṣṭabhūmikā", "probably": "samāpannasyopekṣām icchanti teṣām aṣṭabhūmikā (stray pencil mark)"},
+    {"page": 339, "base": "pareṇāśvāsapraśvāsānamabhūmitvāt", "probably": "pareṇāśvāsapraśvāsānām abhūmitvāt"},
+    {"page": 339, "base": "idaṃdharmāṇāmeva /'", "probably": "idaṃdharmāṇām eva / (stray mark)"},
+    {"page": 340, "base": "nāsikāgre 5 yāvat", "probably": "nāsikāgre yāvat (stray line number)"},
+    {"page": 340, "base": "tadbhūmikāvetai", "probably": "tadbhūmikāv etau"},
+    {"page": 340, "base": "āśvāsa- 15 praśvāsā", "probably": "āśvāsapraśvāsā (line number in text)"},
+    {"page": 341, "base": "sāmāhitasya kila", "probably": "samāhitasya kila (MS samāhitasya)"},
+    {"page": 341, "base": "naiḥṣyandikau 1, ... anupacayāt 2 chinnānāṃ 3", "probably": "footnote numerals in the text"}
+  ],
+  "notes": "MS: side 6.10b (p. 339 start: yadadhvikā/vyadhvālambanā) is the damaged negative and illegible. Sides 6.11a–6.12b are legible, and I checked the images at each place a proposal depends on. Considered and not proposed: (a) Y y27763 reads 'tadadhvikālambanā' for Pradhan 'tadadhvālambanā' (different, not better). (b) Y 'kāyaṃ cittaṃ vādhyupekṣya' (fn 6) against ca (Tib 'dang'). (c) Y 'kṣayajñānādiviśuddhir' (fn 3), where Tib D4090-2 has rnam par dag pa; the MS clearly has śuddhir (6.12a l.4), so not decisive. (d) In 6.11b l.7 a small glyph stands between 'sarvaśarīravyāpina' and 'ekadeśacāriṇa'. It could be an abbreviated 'uta' or a mark; I could not resolve it. (e) Xuanzang and Saṅghabhadra add 除北俱盧 for ānāpānasmṛti and 眉間 in sthāpanā, and both Chinese versions add 眉間/隨所樂處. The Tibetan and the MS lack all of these, so they are not proposed. (f) The kārikā 6.13 reads '… sattvākhyāv anupāttakau'. Pradhan's '// anupāttakau,' should be checked for kārikā typography, which the transcription cannot show. Alignment: Tib D4091 and D4095 are commentaries embedding the bhāṣya and sometimes add glosses (e.g. 'dris pa at s11633); I relied on D4090-2. Two proposals (vyadhva, vividha) may be slips of the scan OCR rather than Pradhan misprints; the editor should check Pradhan's print."
+}

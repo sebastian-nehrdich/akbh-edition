@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="img/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhidharmakośabhāṣya, Pradhan with apparatus</title>
+<meta name="claude:search" content="A working edition of Vasubandhu's Abhidharmakośabhāṣya: Pradhan's text with a positive apparatus: emendations of earlier scholars in violet and the agents' new proposals in green. Each entry opens with the manuscript cut out at that place, the Tibetan and Chinese renderings, Yaśomitra and the argument. Kārikās in bold, optional Tibetan and Chinese columns for synoptic reading, TEI download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@400;600;700&family=Noto+Serif+SC&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1a1a1a;--mute:#6b6b6b;--line:#e6e6e6;--card:#fff;--acc:#972e3a;--acc-d:#75232d;--soft:#fff;--light:#faf4f3;
+--em:#3d6b4f;--emb:transparent;--emb2:transparent;--sup:#44587f;--pri:#6e5a8a;--prib:transparent;--del:#8a3b30;--sel:#f6efe9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.skt,.text,.lem{font-family:"Noto Serif",Georgia,serif}
+.zh{font-family:"Noto Serif SC","Noto Serif",serif}
+.appbar{background:#fff;height:64px;display:flex;align-items:center;gap:14px;padding:8px max(4vw,16px);box-shadow:0 1px 3px -1px rgb(0 0 0/.1),0 1px 2px -2px rgb(0 0 0/.1)}
+.appbar img{width:149px;height:auto;display:block}
+.appbar span{font-size:1.175rem;font-weight:500;padding-left:14px;border-left:1px solid var(--line);white-space:nowrap}
+@media(max-width:600px){.appbar img{width:120px}.appbar span{font-size:1rem}}
+a{color:var(--acc)}
+header.top{padding:28px max(4vw,16px) 8px;max-width:1500px;margin:0 auto}
+.foot{max-width:1500px;margin:24px auto 0;padding:32px max(4vw,16px) 40px;display:flex;gap:18px;align-items:flex-start;border-top:1px solid var(--line);color:#424242;font-size:.9rem}
+.foot p{margin:0;max-width:760px}
+h1{font:500 clamp(26px,3.4vw,36px)/1.2 "Noto Sans",system-ui,sans-serif;margin:0 0 10px}
+.lede{max-width:78ch;margin:0 0 6px}
+.mute{color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1500px;margin:0 auto;padding:8px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{min-width:44px;min-height:40px;padding:4px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:600 15px "Noto Sans",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tabs button{border-radius:20px}.tabs button:hover{background:var(--light)}
+.tog{display:flex;gap:10px;flex-wrap:wrap;font-size:14px}
+.tog label{display:flex;align-items:center;gap:5px;min-height:40px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--acc)}
+.bar input[type=number]{width:6.5em;font:15px "Noto Sans";padding:7px 8px;min-height:40px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.bar a.dl{margin-left:auto;font-size:14px;color:var(--acc);font-weight:600}
+main{max-width:1500px;margin:0 auto;padding:0 max(4vw,16px) 80px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.bar{position:static}.text{font-size:17px}.page{grid-template-columns:2.4em minmax(0,1fr);gap:0 8px}}
+.chead{margin:26px 0 4px}
+.chead h2{font:500 clamp(22px,2.4vw,28px)/1.2 "Noto Sans",sans-serif;margin:0}
+.chead p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.page{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:0 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pno{font:600 13px "Noto Sans";color:var(--mute);padding-top:4px;text-align:right}
+.text{font-size:18px;line-height:1.75;overflow-wrap:anywhere;max-width:72ch}
+.e{color:var(--em);background:var(--emb2);border-bottom:2px solid var(--em);cursor:pointer;border-radius:2px;padding:0 1px}
+.e.c3{background:var(--emb)}
+.e.c1{border-bottom-style:dashed;background:none}
+.e.pr{color:var(--pri);background:var(--prib);border-bottom-color:var(--pri)}
+.e.pr.on{box-shadow:0 0 0 2px var(--pri)}
+.pn{border-bottom:2px dotted var(--pri);cursor:pointer}
+.app .lemp{color:var(--pri);font-weight:600}
+.cred{font-size:13.5px;margin:8px 0;padding:8px 10px;background:var(--prib);border-radius:8px}
+.cred b{color:var(--pri)}.cred .q{display:block;color:var(--mute);font-size:12.8px;margin-top:2px}
+.e:hover,.e:focus-visible{background:var(--sel);outline:none}
+.e.on{background:var(--sel);box-shadow:0 0 0 2px var(--em)}
+.t{border-bottom:1px dotted var(--mute);cursor:pointer}
+.t:hover{background:var(--card)}
+.text p{margin:0 0 .7em}.text p:empty{display:none}
+.text p.vs{font-weight:600;margin:.5em 0 .8em 1.6em;line-height:1.6}
+.j{border-bottom:2px solid var(--sup);cursor:pointer;border-radius:2px;padding:0 1px}
+.j.ag{background:light-dark(#e8edf9,#1b2340)}
+.j:hover,.j:focus-visible{background:var(--sel);outline:none}.j.on{background:var(--sel);box-shadow:0 0 0 2px var(--sup)}
+.app .lemj{color:var(--sup);font-weight:600}
+.syn .text{max-width:none}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:0 18px;padding:6px 0;border-top:1px dashed var(--line)}
+.row:first-child{border-top:none}
+.row.nb{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nz{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nb.nz{grid-template-columns:minmax(0,1fr)}
+.row .bo,.row .zc{font-size:15px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
+.row .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif}
+.row .zc{font-family:"Noto Serif SC","Noto Serif",serif}
+.row .w{display:block;font:600 11px "Noto Sans";color:var(--mute);margin-top:2px}
+.row .w:first-child{margin-top:0}
+@media(max-width:1000px){.row,.row.nb,.row.nz{grid-template-columns:minmax(0,1fr)}.row .bo,.row .zc{padding-left:10px;border-left:3px solid var(--line)}}
+details.princ{max-width:78ch;margin:8px 0 0;font-size:14.5px}
+details.princ summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
+details.princ li{margin:4px 0}
+.ipb{font:600 11.5px "Noto Sans";color:var(--mute);vertical-align:super}
+.app{grid-column:2;margin-top:10px;font-size:13.8px;line-height:1.5;color:var(--ink);border-top:1px solid var(--line);padding-top:8px;max-width:80ch}
+.app span.ent{cursor:pointer}
+.app span.ent:hover .lem{text-decoration:underline}
+.app b.n{font:600 11.5px "Noto Sans";color:var(--mute);margin-right:2px}
+.app .lem{color:var(--em);font-weight:600}
+.app .rdg{font-style:italic}
+.app .sig{font-size:12.5px;color:var(--mute)}
+aside.panel{position:sticky;top:64px;border-radius:12px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+@media(max-width:1000px){aside.panel{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:62vh;margin:0;border-radius:14px 14px 0 0;z-index:20;box-shadow:0 -8px 30px rgba(0,0,0,.25);display:none}aside.panel.open{display:block}}
+.panel h3{font:600 13px "Noto Sans";color:var(--acc);margin:0 0 6px;text-transform:none}
+.panel .lemma{font:600 19px/1.4 "Noto Serif",serif;color:var(--em);overflow-wrap:anywhere}
+.panel .prr{font:17px/1.4 "Noto Serif",serif;overflow-wrap:anywhere;margin-top:4px}
+.panel .prr del{color:var(--del)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--line);color:var(--ink)}
+.tag.c-certain{background:var(--em);color:var(--bg)}
+.tag.c-probable{background:var(--emb);color:var(--em)}
+.crop{margin:10px 0 4px}
+.crop .img{width:100%;background-repeat:no-repeat;border-radius:4px;border:1px solid var(--line);filter:light-dark(none,invert(.9) sepia(.2))}
+.crop{cursor:zoom-in}.crop.zoom{cursor:zoom-out;overflow-x:auto}.crop.zoom .img{width:var(--nw);max-width:none}
+.crop figcaption{font-size:12.5px;color:var(--mute)}
+.wit{display:grid;grid-template-columns:5em minmax(0,1fr);gap:6px 10px;font-size:14px;margin:12px 0}
+.wit dt{font-weight:600;color:var(--acc);font-size:13px;padding-top:2px}
+.wit dd{margin:0;overflow-wrap:anywhere}
+.wit .rd{font-family:"Noto Serif",serif;display:block}
+.wit .nt{color:var(--mute);font-size:13.2px}
+.why{font-size:14.5px;border-top:1px solid var(--line);padding-top:8px}
+.close{float:right;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;font-size:15px}
+@media(min-width:1001px){.close{display:none}}
+.empty{color:var(--mute);font-size:14.5px}
+.help{font-size:14px;color:var(--mute);max-width:78ch;margin:4px 0 0}
+.legend{display:inline-flex;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-top:6px}
+.unpl{margin-top:30px;font-size:14.5px}
+.unpl summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+:focus-visible{outline:2px solid var(--sup);outline-offset:2px}
+
+/* understated overrides */
+body{font-size:16px}
+.e,.e.c3,.e.c2{color:var(--em);background:none;border-bottom:1px solid var(--em);padding:0;border-radius:0}
+.e.c1{border-bottom:1px dashed var(--em)}
+.e.pr{color:var(--pri);background:none;border-bottom:1px solid var(--pri)}
+.j{border-bottom:1px solid var(--sup);padding:0;border-radius:0}.j.ag{background:none;border-bottom:3px double var(--sup)}
+.pn{border-bottom:1px dotted var(--pri)}
+.e:hover,.e:focus-visible,.j:hover,.j:focus-visible,.pn:hover,.e.on,.j.on,.e.pr.on{background:var(--sel);box-shadow:none;outline:none}
+.t{border-bottom:1px dotted #aaa}
+.tabs button{background:#fff;border:1px solid var(--line);border-radius:4px;font-weight:500;min-width:40px}
+.tabs button:hover{background:var(--light)}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--acc);border-color:var(--acc);font-weight:700}
+.bar{background:#fff;backdrop-filter:none}
+aside.panel{background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.tag,.tag.c-certain,.tag.c-probable{background:none;border:1px solid var(--line);color:var(--mute);font-weight:500;border-radius:3px;padding:1px 7px}
+.cred{background:none;border-left:2px solid var(--pri);border-radius:0;padding:2px 0 2px 10px}
+.cred b{color:var(--ink);font-weight:600}
+.app{color:#333}.app .lem,.app .lemj,.app .lemp{font-weight:500}
+.panel .lemma{font-weight:500}
+.legend{gap:16px}
+.text p.vs{font-weight:600}
+.row{border-top:1px solid #f0f0f0}
+.crop .img{border-color:var(--line)}
+details.princ summary{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"><span>MITRA Editions</span></div>
+<header class="top">
+  <h1>Abhidharmakośabhāṣya: a working edition with apparatus</h1>
+  <p class="lede">The text is Pradhan's edition (1967), with every emendation that earlier scholars and our agents have proposed. Violet marks a reading first proposed by an earlier scholar (Ejima, Hirakawa, Sakurabe, Funahashi, Odani and others), green one first proposed by our agents. Every entry names everyone who proposed the reading, earliest first. Click a reading for its apparatus entry. Kārikās are set in bold. Switch on the Tibetan and Chinese columns to read the text synoptically. <a href="stats.html">What this edition contributes, in numbers</a>.</p>
+  <details class="princ"><summary>Editorial principles</summary><ol>
+    <li>Base text. Pradhan's edition (1967), as transcribed. His page numbers are given throughout.</li>
+    <li>Our proposals. They are marked in the text with their confidence (certain, probable, possible). The agents read the Sāṅkṛtyāyana manuscript photographs, the Tibetan translation (D4090), Xuanzang (T1558), Paramārtha (T1559), Saṅghabhadra (T1563) and Yaśomitra's Vyākhyā. No editor has reviewed them yet.</li>
+    <li>Earlier scholarship. Ejima's critical edition of chapter 1 (1989) was compared with Pradhan's text word by word, and every departure was checked against his printed text and apparatus. The corrigenda of Hirakawa's Index (1973), the notes of the Japanese annotated translations (Yamaguchi and Funahashi, Sakurabe, Funahashi, Odani and Honjō, Sakurabe and Odani, Murakami, Nasu), the kārikā studies edited by Fukuhara, and Lee's edition of chapter 9 were read in full by AI agents, each page twice. Every correction they make to Pradhan's text is credited in the entry, earliest first. A correction the scholar states as an emendation is taken into the text, also where our agents did not propose it. Where the agents propose a different reading at the same place, theirs is kept only if they rated it certain, and the other reading goes to the apparatus. Readings a scholar only suggests or doubts are shown with a dotted violet underline and recorded in the apparatus.</li>
+    <li>Not recorded. Gemination, daṇḍa variants and other orthographic habits of the manuscript.</li>
+    <li>Transcription fixes. Dotted underlines mark places where our transcription of Pradhan's print was wrong, as confirmed by two independent OCRs of the print. They are not emendations.</li>
+    <li>Layout. Kārikās were located by matching the kārikā text of DharmaNexus. Paragraphs follow Pradhan's double daṇḍas. The Tibetan and Chinese columns come from automatic sentence alignment (MITRA-parallel) and can be off by a sentence.</li>
+  </ol></details>
+  <p class="help">Apparatus under each page: reading in the text ] source or confidence, witnesses quoted for it (MS manuscript, Tib Tibetan, Xz Xuanzang, Pm Paramārtha, Sbh Saṅghabhadra, Yś Yaśomitra), then Pradhan's reading (Pr).</p>
+  <div class="legend"><span><span class="e pr">first proposed by earlier scholars</span></span><span><span class="pn">suggested by earlier scholars</span></span><span><span class="e c3">certain</span></span><span><span class="e c2">probable</span></span><span><span class="e c1">possible</span></span><span><span class="t">transcription fix</span></span></div>
+</header>
+<div class="bar"><div class="in">
+  <div class="tabs" id="tabs" role="group" aria-label="Kośasthāna"></div>
+  <div class="tog" role="group" aria-label="Show">
+    <label><input type="checkbox" data-c="certain" checked>certain</label>
+    <label><input type="checkbox" data-c="probable" checked>probable</label>
+    <label><input type="checkbox" data-c="possible" checked>possible</label>
+    <label><input type="checkbox" data-c="prior" checked>earlier scholars</label>
+    <input type="checkbox" id="showej" checked hidden>
+  </div>
+  <div class="tog" role="group" aria-label="Parallel translations">
+    <label><input type="checkbox" id="pbo">Tibetan</label>
+    <label><input type="checkbox" id="pzh">Xuanzang</label>
+    <label><input type="checkbox" id="ppm">Paramārtha</label>
+  </div>
+  <label class="tog"><span class="mute">page</span><input type="number" id="go" min="1" max="479" placeholder="1–479" aria-label="Go to Pradhan page"></label>
+  <a class="dl" id="teidl" href="tei/akbh-edition.tei.xml" target="_blank" rel="noopener">TEI file</a>
+</div></div>
+<main>
+  <div id="ed"><p class="empty">Loading…</p></div>
+  <aside class="panel" id="panel" aria-live="polite"><p class="empty">Click a coloured reading to see its apparatus entry.</p></aside>
+</main>
+<footer class="foot"><img src="img/dm-logo-1x1.png" alt="" width="44" height="44"><p><b>MITRA Editions</b>. A working edition of the Abhidharmakośabhāṣya, made with AI agents that read the manuscript, the Tibetan and Chinese translations and Yaśomitra, with credit to earlier scholarship. Not reviewed by an editor yet.</p></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CR={certain:3,probable:2,possible:1};
+const SIGN={MS:'MS',Tib:'Tib','T1558':'Xuanzang','T1559':'Paramārtha','T1563':'Saṅghabh.','Yaś':'Yaśomitra','Pr fn':'Pradhan fn',Other:'Note'};
+let META=null,CH=null,cur=0;const APPS=new Map(),TAPPS=new Map();
+const show=()=>new Set([...document.querySelectorAll('.tog input[data-c]')].filter(i=>i.checked).map(i=>i.dataset.c));
+function zh(s){return /[\u4e00-\u9fff]/.test(s)?`<span class="zh">${esc(s)}</span>`:esc(s)}
+const SHORT={MS:'MS',Tib:'Tib',T1558:'Xz',T1559:'Pm',T1563:'Sbh','Yaś':'Yś'};
+function sigla(a){return a.wit.filter(w=>SHORT[w.sig]).map(w=>SHORT[w.sig]).join(' ')}
+const cites=a=>(a.prior||[]).map(c=>c.cite).filter((c,i,x)=>x.indexOf(c)===i).join(', ');
+function credHtml(a){return (a.prior||[]).map(c=>`<div class="cred"><b>${esc(c.cite)}</b>, ${esc(c.ref)}${c.stance&&c.stance!=='emends'?` <span class="mute">(${esc(c.stance)})</span>`:''}${c.quote?`<span class="q">${zh(c.quote)}</span>`:''}</div>`).join('')}
+const EJ=new Map();let PAR={},PARCH=0;
+const synOn=()=>$('pbo').checked||$('pzh').checked||$('ppm').checked;
+function vtext(t,inV){let h=esc(t);return inV?h.replace(/([^/])\/(?!\/)\s*/g,'$1/<br>'):h}
+function render(){
+  const vis=show(),ejOn=$('showej').checked,syn=synOn();APPS.clear();TAPPS.clear();EJ.clear();
+  const pages=[];let pg=null,unit=null,inV=false;
+  const newUnit=seg=>{unit={seg,html:[inV?'<p class="vs">':'<p>']};pg.units.push(unit)};
+  for(const it of CH.items){
+    if(it&&it.pb!==undefined){pg={n:it.pb,units:[],app:[]};pages.push(pg);newUnit(null);continue}
+    if(!pg){pg={n:0,units:[],app:[]};pages.push(pg);newUnit(null)}
+    if(typeof it==='string'){unit.html.push(vtext(it,inV));continue}
+    if(it.seg!==undefined){if(syn)newUnit(it.seg);continue}
+    if(it.vs!==undefined){inV=!!it.vs;unit.html.push(inV?'</p><p class="vs">':'</p><p>');continue}
+    if(it.br){unit.html.push(inV?'':'</p><p>');continue}
+    if(it.ej){
+      const e=it.ej;EJ.set(e.id,e);pg.app.push({ejE:e});
+      const ag=e.agents.some(a=>a.rel==='agree'&&a.src!=='prior');
+      unit.html.push(ejOn?`<span class="j${ag?' ag':''}" tabindex="0" role="button" data-j="${esc(e.id)}" title="Pradhan: ${esc(e.pr)}">${vtext(e.lem,inV)}</span>`:vtext(e.lem,inV));
+      continue}
+    if(it.note){const a=it.note;APPS.set(a.id,a);if(vis.has('prior')){pg.app.push(a);unit.html.push(`<span class="pn" tabindex="0" role="button" data-a="${esc(a.id)}" title="${esc(cites(a))}: ${esc(a.lem)}">${vtext(it.base,inV)}</span>`)}else unit.html.push(vtext(it.base,inV));continue}
+    if(it.app&&it.corr===undefined){
+      const a=it.app;APPS.set(a.id,a);
+      if(vis.has(a.src==='prior'?'prior':a.conf)){pg.app.push(a);unit.html.push(`<span class="e ${a.src==='prior'?'pr':'c'+(CR[a.conf]||1)}" tabindex="0" role="button" data-a="${esc(a.id)}" title="${a.ej!==undefined?'Ejima: '+esc(a.ej)+' Pradhan: '+esc(a.pr):'Pradhan: '+esc(it.base)}">${esc(a.lem)}</span>`)}
+      else unit.html.push(vtext(it.base,inV));
+    }else if(it.corr!==undefined){if(it.app)TAPPS.set(it.app.id,it.app);unit.html.push(`<span class="t" tabindex="0" role="button" data-t="${esc(it.base)}" data-c="${esc(it.corr)}"${it.app?` data-ta="${esc(it.app.id)}"`:''}>${esc(it.corr)}</span>`)}
+  }
+  const cols=[['pbo','D4090','bo','Tibetan'],['pzh','T1558','zc','Xuanzang'],['ppm','T1559','zc','Paramārtha']].filter(c=>$(c[0]).checked);
+  const hasBo=cols.some(c=>c[2]==='bo'),hasZh=cols.some(c=>c[2]==='zc');
+  const cell=(u,kind)=>{if(u.seg==null)return '';const r=PAR[u.seg]||{};return cols.filter(c=>c[2]===kind).map(c=>(r[c[1]]||[]).length?`<span class="w">${c[3]}</span>${(r[c[1]]).map(esc).join(' ')}`:'').join('')};
+  const unitHtml=u=>{const sk=u.html.join('')+'</p>';if(!syn)return sk;
+    return `<div class="row${hasBo?'':' nb'}${hasZh?'':' nz'}"><div class="text">${sk}</div>${hasBo?`<div class="bo">${cell(u,'bo')}</div>`:''}${hasZh?`<div class="zc">${cell(u,'zc')}</div>`:''}</div>`};
+  const appEnt=(a,i)=>a.ejE?`<span class="ent" data-j="${esc(a.ejE.id)}"><b class="n">${i+1}</b> <span class="lemj">${esc(a.ejE.lem)}</span> ] <span class="sig">Ej${a.ejE.agents.some(x=>x.rel==='agree')?', also agents':''}${a.ejE.agents.some(x=>x.rel==='alt')?', agents propose '+esc(a.ejE.agents.filter(x=>x.rel==='alt').map(x=>x.lem).join(' / ')):''}</span> ; <span class="rdg">${esc(a.ejE.pr)}</span> <span class="sig">Pr</span></span>`
+    :a.conf==='prior-note'?`<span class="ent" data-a="${esc(a.id)}"><b class="n">${i+1}</b> <span class="lemp">${esc(a.lem)}</span> <span class="sig">suggested by ${esc(cites(a))}, not in the text</span></span>`
+    :`<span class="ent" data-a="${esc(a.id)}"><b class="n">${i+1}</b> <span class="${a.src==='prior'?'lemp':'lem'}">${esc(a.lem)}</span> ] <span class="sig">${a.src==='prior'?esc(cites(a)):(cites(a)?esc(cites(a))+'; agents ':'agents ')+esc(a.conf)+(sigla(a)?', cf. '+esc(sigla(a)):'')}</span> ;${(a.prior_alt||[]).map(x=>` <span class="rdg">${esc(x.reading)}</span> <span class="sig">${esc(x.credits.map(c=>c.cite).join(', '))}</span> ;`).join('')}${(a.agents_alt||[]).map(x=>` <span class="rdg">${esc(x.lem)}</span> <span class="sig">${cites(x)?esc(cites(x))+'; ':''}agents</span> ;`).join('')} ${a.ej!==undefined?`<span class="rdg">${esc(a.ej)}</span> <span class="sig">Ej</span> ; `:''}<span class="rdg">${esc(a.pr)}</span> <span class="sig">Pr</span></span>`;
+  const nE=CH.items.filter(x=>x&&x.ej&&!x.ej.conj).length;
+  $('ed').className=syn?'syn':'';
+  $('ed').innerHTML=`<div class="chead"><h2>Kośasthāna ${CH.ch}: ${esc(CH.name)}</h2><p>Pradhan pp. ${pages[0]?.n}–${pages.at(-1)?.n}. ${CH.ch===1&&nE?`Text of Ejima, ${nE} departures from Pradhan, `:''}${[...APPS.values()].filter(a=>a.src==='prior'&&a.conf!=='prior-note').length} emendations of earlier scholars and ${[...APPS.values()].filter(a=>a.src!=='prior').length} of the agents in the text, ${[...APPS.values()].filter(a=>(a.prior||[]).length&&a.src!=='prior').length} of the latter proposed before by someone else.</p></div>`+
+    pages.map(p=>`<section class="page" id="p${p.n}"><div class="pno">${p.n}</div><div class="${syn?'':'text'}">${p.units.map(unitHtml).join('')}</div>${p.app.length?`<div class="app">${p.app.map(appEnt).join(' &nbsp;‖ ')}</div>`:''}</section>`).join('');
+}
+async function ensurePar(){if(!synOn()||PARCH===cur)return;PAR=await (await fetch(`data/par${cur}.json`)).json();PARCH=cur}
+function cropHtml(c){
+  const pct=c.H>c.h?c.y/(c.H-c.h)*100:0;
+  return `<figure class="crop" style="--nw:${c.w}px" title="Click to enlarge"><div class="img" role="img" aria-label="Manuscript ${esc(c.side)}, line ${c.line}" style="aspect-ratio:${c.w}/${c.h};background-image:url('${esc(c.sheet)}');background-size:${c.W/c.w*100}% auto;background-position:0 ${pct}%"></div><figcaption>MS ${esc(c.side)}, line ${c.line}${c.located?'':' (whole line; the place was not located automatically)'}</figcaption></figure>`;
+}
+function open(id){
+  const a=APPS.get(id);if(!a)return;
+  document.querySelectorAll('.e.on,.j.on').forEach(e=>e.classList.remove('on'));
+  const el=document.querySelector(`.e[data-a="${CSS.escape(id)}"]`);el&&el.classList.add('on');
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${a.page}</h3>
+  <div class="lemma">${esc(a.lem)}</div>${a.ej!==undefined?`<div class="prr"><del>${esc(a.ej)}</del> <span class="mute" style="font:13px 'Noto Sans'">Ejima</span></div>`:''}<div class="prr"><del>${esc(a.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
+  <div class="tags"><span class="tag c-${esc(a.conf)}">${esc(a.src==='prior'?(a.conf==='prior-note'?'suggestion, not in the text':'earlier emendation'):a.conf)}</span>${a.src==='prior'?'':`<span class="tag">${esc(a.type)}</span>`}<span class="tag">${esc(a.id)}</span></div>
+  ${a.print==='print-has-pradhan'?'<p class="nt mute" style="font-size:13px;margin:0">Checked against a second OCR of the 1967 print: Pradhan prints the rejected reading.</p>':a.print==='print-has-proposed'?'<p class="nt" style="font-size:13px;margin:0;color:var(--del)">Check the print: a second OCR of the 1967 print reads the proposed text here. This may be a slip in our transcription rather than in Pradhan, or the OCR may have read a pencil correction in the scanned copy.</p>':''}
+  ${(a.prior||[]).length?`<h3 style="margin-top:12px">${a.src==='prior'?'Proposed by':'Proposed before the agents by'}</h3>${credHtml(a)}`:''}
+  ${(a.prior_alt||[]).map(x=>`<div class="why"><b>Different reading proposed by ${esc(x.credits.map(c=>c.cite).join(', '))}:</b> <span class="skt">${esc(x.reading)}</span></div>${credHtml({prior:x.credits})}`).join('')}
+  ${(a.agents_alt||[]).map(x=>`<div class="why"><b>The agents proposed instead:</b> <span class="skt">${esc(x.lem)}</span> <span class="tag c-${esc(x.conf)}">${esc(x.conf)}</span></div>${(x.prior||[]).length?`<div class="why"><b>Proposed before by:</b></div>${credHtml(x)}`:''}${x.crops.map(cropHtml).join('')}${wl(x)}<div class="why"><b>Argument.</b> ${esc(x.why)}</div>`).join('')}
+  ${a.crops.map(cropHtml).join('')}
+  <dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>
+  ${a.src==='prior'?'':`<div class="why"><b>Argument.</b> ${esc(a.why)}</div>`}`;
+  $('panel').classList.add('open');$('panel').scrollTop=0;
+  history.replaceState(null,'','#'+id);
+}
+function wl(a){return `<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>`}
+function openJ(id){
+  const e=EJ.get(id);if(!e)return;
+  document.querySelectorAll('.e.on,.j.on').forEach(x=>x.classList.remove('on'));
+  const el=document.querySelector(`.j[data-j="${CSS.escape(id)}"]`);el&&el.classList.add('on');
+  const ag=e.agents.filter(a=>a.rel==='agree'),alt=e.agents.filter(a=>a.rel==='alt');
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${e.page}, ${e.conj?'agents (Ejima reads the same letters)':'Ejima'}</h3>
+  <div class="lemma" style="color:var(--sup)">${esc(e.lem)}</div><div class="prr"><del>${esc(e.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
+  <div class="tags"><span class="tag">Ejima 1989</span>${ag.some(a=>a.src!=='prior')?'<span class="tag c-certain">agents found it independently</span>':''}${alt.length?'<span class="tag">agents propose otherwise</span>':''}</div>
+  ${!e.agents.length?'<p class="why mute">Ejima\'s reading, established from the manuscript. Our agents made no proposal here.</p>':''}
+  ${e.agents.filter(a=>a.src==='prior').map(a=>`<h3 style="margin-top:12px">${a.rel==='agree'?'Proposed also by':'A different reading proposed by'}</h3>${a.rel==='agree'?'':`<div class="lemma" style="font-size:16px;color:var(--pri)">${esc(a.lem)}</div>`}${credHtml(a)}`).join('')}
+  ${e.agents.filter(a=>a.src!=='prior').map(a=>`${credHtml(a)}<div class="why"><b>${a.rel==='agree'?'The agents proposed the same reading':'The agents proposed instead'}:</b> <span class="skt">${esc(a.lem)}</span> <span class="tag c-${esc(a.conf)}">${esc(a.conf)}</span></div>${a.crops.map(cropHtml).join('')}${wl(a)}<div class="why"><b>Argument.</b> ${esc(a.why)}</div>`).join('')}`;
+  $('panel').classList.add('open');$('panel').scrollTop=0;history.replaceState(null,'','#'+id);
+}
+function openT(el){
+  document.querySelectorAll('.e.on').forEach(e=>e.classList.remove('on'));
+  const a=TAPPS.get(el.dataset.ta);
+  if(a){$('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix, Pradhan p. ${a.page}</h3><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">An agent proposed this as an emendation, but a second OCR of the 1967 print shows that Pradhan already prints it. So the error was in our transcription, not in Pradhan. The agent's evidence follows.</p>${a.crops.map(cropHtml).join('')}<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl><div class="why"><b>Argument.</b> ${esc(a.why)}</div>`;$('panel').classList.add('open');$('panel').scrollTop=0;return}
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix</h3><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">Our transcription of Pradhan's print misread this place. An agent flagged it, and two independent OCRs of the print confirm Pradhan's wording. This is not an emendation of Pradhan.</p>`;
+  $('panel').classList.add('open');
+}
+async function load(ch,then){
+  cur=ch;for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(+b.dataset.ch===ch));
+  $('ed').innerHTML='<p class="empty">Loading…</p>';
+  CH=await (await fetch(`data/ch${ch}.json`)).json();await ensurePar();render();then&&then();
+}
+function chOfPage(p){return (META.chapters.findLast(c=>c.pages.length&&p>=c.pages[0])||META.chapters[0]).ch}
+function goPage(p){const ch=chOfPage(p);const f=()=>{const el=$('p'+p);el&&el.scrollIntoView({block:'start'})};ch===cur?f():load(ch,f)}
+function goApp(id){
+  const p=parseInt(id.slice(id.startsWith('ej')?2:1,id.startsWith('ej')?5:4),10);const ch=chOfPage(p);
+  const f=()=>{if(id.startsWith('ej')){const el=document.querySelector(`.j[data-j="${CSS.escape(id)}"]`);el&&el.scrollIntoView({block:'center'});openJ(id);return}
+    const el=document.querySelector(`.e[data-a="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({block:'center'});open(id)}};
+  ch===cur?f():load(ch,f);
+}
+document.addEventListener('click',e=>{
+  const j=e.target.closest('[data-j]');if(j){openJ(j.dataset.j);if(j.classList.contains('ent')){const t=document.querySelector(`.j[data-j="${CSS.escape(j.dataset.j)}"]`);t&&t.scrollIntoView({block:'center'})}return}
+  const a=e.target.closest('[data-a]');if(a){open(a.dataset.a);if(a.classList.contains('ent')){const t=document.querySelector(`.e[data-a="${CSS.escape(a.dataset.a)}"]`);t&&t.scrollIntoView({block:'center'})}return}
+  const cr=e.target.closest('.crop');if(cr){cr.classList.toggle('zoom');return}
+  const t=e.target.closest('.t');if(t){openT(t);return}
+  if(e.target.closest('.close'))$('panel').classList.remove('open');
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.e,.t,.j')){e.preventDefault();e.target.click()}if(e.key==='Escape')$('panel').classList.remove('open')});
+document.querySelectorAll('.tog input[data-c],#showej').forEach(i=>i.addEventListener('change',render));
+['pbo','pzh','ppm'].forEach(k=>$(k).addEventListener('change',async()=>{await ensurePar();render()}));
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^p\d{3}-\d{3}-\d+$/.test(h)||/^ej\d{3}-/.test(h))goApp(h);else if(/^p\d+$/.test(h))goPage(+h.slice(1))});
+$('go').addEventListener('change',e=>{const p=+e.target.value;if(p>=1&&p<=479)goPage(p)});
+addEventListener('claude:export',e=>{if(!CH)return;const rows=[];for(const it of CH.items)if(it&&it.app){const a=it.app;rows.push({Page:a.page,Proposed:a.lem,Pradhan:a.pr,Confidence:a.conf,Type:a.type,Witnesses:sigla(a),Argument:a.why,Id:a.id})}e.detail.setRows('#ed',rows)});
+(async()=>{
+  try{META=await (await fetch('data/meta.json')).json()}catch(e){$('ed').innerHTML='<p class="empty">Could not load the data.</p>';return}
+  $('tabs').innerHTML=META.chapters.map(c=>`<button type="button" data-ch="${c.ch}" title="${esc(c.name)}: ${Object.values(c.apps).reduce((x,y)=>x+y,0)} proposals">${c.ch}</button>`).join('');
+  $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');b&&load(+b.dataset.ch)});
+  const h=location.hash.slice(1);
+  if(/^p\d{3}-\d{3}-\d+$/.test(h)||/^ej\d{3}-/.test(h))goApp(h);else if(/^p\d+$/.test(h))goPage(+h.slice(1));else load(1);
+})();
+}
+</script>
+<script>
+(async()=>{const a=document.getElementById('teidl');let dl=null;try{dl=await window.claude?.use?.("downloads")}catch(e){}
+if(!dl)return;a.addEventListener('click',async ev=>{ev.preventDefault();try{const t=await (await fetch('tei/akbh-edition.tei.xml')).text();await dl.save({filename:'akbh-edition.tei.xml',data:t})}catch(e){window.open(a.href,'_blank')}})})();
+</script>
+</body>
+</html>

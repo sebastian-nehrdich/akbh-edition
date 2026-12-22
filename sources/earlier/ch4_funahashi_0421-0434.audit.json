@@ -1,0 +1,216 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  421,
+  434
+ ],
+ "pages_read": [
+  420,
+  421,
+  422,
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434,
+  435
+ ],
+ "notes_seen": 28,
+ "items": [
+  {
+   "jp_page": 425,
+   "printed_page": "四〇九",
+   "note": "1",
+   "quote": "註(1) チベット訳を参考にして、ityeke. pare を ityeke 'pare. と見る。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 254,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "maulenetyeke / pare /",
+   "new": "maulenetyeke 'pare /",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (1) is in the AKBh translation on PDF p. 420 (printed 404, 「或る他の人びとは」); the note text is printed on p. 425 (409). Read eke 'pare 'some others' instead of a sentence break between eke and pare.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 425,
+   "printed_page": "四〇九",
+   "note": "2",
+   "quote": "(2) 梵文 māritam を māritaḥ または mārita と訂正する。『称友疏』荻原本四二〇頁二行目参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 254,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "māritamojo nāśitam",
+   "new": "mārita ojo nāśitam",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on PDF p. 420 (「殺され(2)」) in the AKBh translation; note text on p. 425. māritaḥ (sandhi mārita before ojo), cf. Vyākhyā Wogihara 420.2.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 429,
+   "printed_page": "四一三",
+   "note": "2",
+   "quote": "(2) チベット訳には「……身・語〔二〕業は邪語と邪業とである」とあり、漢訳二本も同様である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 255,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "dveṣamohajau tu kāyavākkarmāntau",
+   "new": "dveṣamohajaṃ tu kāyavākkarma mithyāvākkarmāntau",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Marker on 「身・語〔二〕業(2)があり」 (PDF p. 426). The book only reports that Tib and both Chinese versions say 'the bodily and verbal action born of hatred and delusion is wrong speech and wrong action'; it does not print a Sanskrit form. The 'new' reading is our reconstruction of what Tib/Chinese imply (Pradhan's print kāyavākkarmmantau looks garbled).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 430,
+   "printed_page": "四一四",
+   "note": "3",
+   "quote": "(3) 「在家によっては」の梵語は gṛhiṇāṃ であるが、諸訳を参考にしてこれを gṛhiṇā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 255,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "gṛhiṇāṃ dṛṣṭi",
+   "new": "gṛhiṇā dṛṣṭi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Verse quoted after k. 86ab (marker on PDF p. 427). Pradhan prints dṛṣṭir nityaṃ; our transcription reads dṛṣṭinityaṃ. Audit: verified gṛhiṇā on the page image (OCR gives gṛhiṇa). Notes 3-14 on p. 425, 6-11 on p. 430 and 4-7 on p. 435 concern Yaśomitra's Vyākhyā (Wogihara ed.) and are not recorded; note 1 on p. 429 (Tib 'not other, but that itself') matches Pradhan's tadeva tu and implies no change.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 430,
+   "printed_page": "四一四",
+   "note": "4",
+   "quote": "(4) 「住する」の梵語は、荻原本では dṛṣṭinā であるが、シャーストリ本及び荻原本『称友疏』の所引によって、これを vṛttinā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 255,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "pareṣvāyattadṛṣṭine",
+   "new": "pareṣvāyattavṛttine",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on 「依属して住する(4)」 in the AKBh verse (PDF p. 427). The note says 「荻原本では dṛṣṭinā」, apparently meaning the edited bhāṣya text (Pradhan reads āyattadṛṣṭinā); corrected to āyattavṛttinā after Shastri and the Vyākhyā quotation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 430,
+   "printed_page": "四一四",
+   "note": "5",
+   "quote": "(5) 「邪」はチベット訳によって補った。但し漢訳二本は「非資命故」「不立為命資糧」と訳していて、「邪」はないようである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 255,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "nṛttagītādi ājīvayoga",
+   "new": "nṛttagītādi mithyājīvayoga",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「〔邪〕命としてはふさわしくない」 (PDF p. 427) supplies 邪 (mithyā) from Tib; the book notes both Chinese versions lack it. Sanskrit form of the insertion is our inference.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 434,
+   "printed_page": "四一八",
+   "note": "1",
+   "quote": "註(1) 梵文は prahāṇaṃ（断ぜられた）であるが、諸訳すべて sa-phalaṃ（果を有している）となっているので、訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 255,
+   "pradhan_line": 15,
+   "cited_ref": "梵文二五五頁一五行",
+   "old": "katibhiḥ phalaiḥ prahāṇam",
+   "new": "katibhiḥ phalaiḥ saphalam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on 「どれだけの果(1)を、いかなる業が有しているか」 (PDF p. 431).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 434,
+   "printed_page": "四一八",
+   "note": "2",
+   "quote": "(2) 梵文は adhimukti-（勝解）であるが、『称友疏』四二二頁二〇行の同じ文によって、vimukti-（解脱）と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 255,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "tadyathā'dhimuktimārga",
+   "new": "tadyathā vimuktimārga",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on 「解脱(2)道」 (PDF p. 431). Pradhan's print reads dharmastvanyathā'dhimukti...; our transcription has tadyathā'dhimuktimārga.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 434,
+   "printed_page": "四一八",
+   "note": "3",
+   "quote": "(3) チベット訳はここに関係代名詞を入れている。『阿毘達磨燈論』一七九頁一三行の同じ意味の文章では、二つの関係代名詞を用いている。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 256,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "prahāṇamārgādanyadanāsravaṃ karma avyākṛtaṃ ca karma",
+   "new": "prahāṇamārgādanyad yad anāsravaṃ karma yac cāvyākṛtaṃ karma",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "doubts",
+   "comment": "Marker at start of 「(3)断道以外の他の無漏なる業と、及び無記なる業とは」 (PDF p. 432); note runs onto p. 435. The book only reports a relative pronoun in Tib and two relative pronouns in the Abhidharmadīpa parallel (p. 179.13); no explicit correction. 'new' is our illustration of the implied reading.",
+   "audit": "kept"
+  }
+ ]
+}

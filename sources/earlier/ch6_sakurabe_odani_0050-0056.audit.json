@@ -1,0 +1,61 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  50,
+  56
+ ],
+ "pages_read": [
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 52,
+   "printed_page": "32",
+   "note": "2",
+   "quote": "(2) duḥkhā は AKVy に従って sukhā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 330,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh, 330, 9 (section head of the 世親釈 passage; note marker (2) in 楽受は苦と見らるべきである)",
+   "old": "duḥkhā 5 vedanā duḥkhato",
+   "new": "sukhā vedanā duḥkhato",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Sūtra quotation 'sukhā vedanā duḥkhato draṣṭavyā'. Pradhan's own fn 6 records Y. sukhā. The '5' in old is Pradhan's footnote marker in our transcription.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 55,
+   "printed_page": "35",
+   "note": "2",
+   "quote": "(2) naivālpakāle を平川索引（Ⅲ）に従って vairāgyakāle に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 330,
+   "pradhan_line": 23,
+   "cited_ref": "AKBh, 330, 19 (section head of the 世親釈 passage; marker (2) at 聖者らの離染の際には)",
+   "old": "bhavatyāryāṇāṃ naivālpakāle",
+   "new": "bhavatyāryāṇāṃ vairāgyakāle",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Hirakawa Index vol. III. Translated 聖者らの離染の際には却って望ましからぬものとなる.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reading: p.50 n.2 (tathā tat: delete tat per Tib) and p.55 n.4 (anabhiprītam -> anabhipretam), p.56 n.8 (-kebhya visaṃvādaḥ -> -kebhyo 'visaṃvādaḥ per Tib) all belong to 称友疏 (Yaśomitra) sections, so not recorded. Pradhan's print 330.12 snāna- vs our pāna-: translation 飲み物 agrees with our text, no note in the book."
+}

@@ -1,0 +1,112 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  386,
+  392
+ ],
+ "pages_read": [
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392
+ ],
+ "notes_seen": 15,
+ "items": [
+  {
+   "jp_page": 390,
+   "printed_page": "370",
+   "note": "3",
+   "quote": "tacchrutādimātram は西蔵訳、両漢訳により tac chubhādimātram に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 375,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "asti ca tacchatādimātraṃ yatra",
+   "new": "asti ca tac chubhādimātraṃ yatra",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints tacchrutādimātraṃ; our transcription has the typo tacchatādimātraṃ. Note text printed on p.370 of the book, refers to the bhāṣya translation of AKBh 374-375 on earlier pages.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 390,
+   "printed_page": "370",
+   "note": "4",
+   "quote": "-leśo 'pi は AKVy により -leśo 'pi asti に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 375,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "na tvātmādileśo'pi /",
+   "new": "na tvātmādileśo'pyasti /",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints -leṣo'pi (our transcription already -leśo'pi). Line corrected to 6 (dileṣo'pi stands on Pradhan's printed line 6).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 390,
+   "printed_page": "370",
+   "note": "5",
+   "quote": "upapattir は AKVy により utpattir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 375,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "ātmadṛṣṭyādīnāmupapattiryujyate",
+   "new": "ātmadṛṣṭyādīnāmutpattiryujyate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 390,
+   "printed_page": "370",
+   "note": "15",
+   "quote": "AKBh, darśanaheyakleśaprahāṇāt, AKVy, 西蔵訳、玄奘訳、darśanaheyaprahāṇāt.",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 375,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "nāsti darśanaheyakleśaprahāṇātpari",
+   "new": "nāsti darśanaheyaprahāṇātpari",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "doubts",
+   "comment": "Note 15 is attached to the Yaśomitra (AKVy) section (p.370 of the book), where AKVy quotes the AKBh sentence. It only records that AKBh reads darśanaheyakleśaprahāṇāt while AKVy, Tib and Xuanzang have darśanaheyaprahāṇāt. Since Xuanzang (and the Tib) translate the AKBh, this implies the AKBh may lack kleśa, but the book makes no explicit emendation. Sibling notes 7 (ātmano -> ātmanā), 10 (grahanāt -> grahaṇāt), 13 (manaāpāmanaāp'ādilakṣaṇam -> vastu manaāpāmanaāpalakṣaṇam, corrected by AKBh and Tib) and 14 (AKVy tasmād avastukā vs AKBh tasmād apy avastukā) concern the AKVy text and are not recorded.",
+   "audit": "kept"
+  }
+ ],
+ "audit_pages_read": [
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392
+ ]
+}

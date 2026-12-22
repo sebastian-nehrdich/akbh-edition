@@ -1,0 +1,542 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  127,
+  140
+ ],
+ "pages_read": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "notes_seen": 170,
+ "items": [
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "1",
+   "quote": "catuskandhā は平川索引により catuḥskandhā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "\"catuskandhā\" iti",
+   "new": "\"catuḥskandhā\" iti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at the quotation of 2c 「四蘊を有する」 at the start of the 本論 section (AKBh 434,11).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "1",
+   "quote": "catuskandhā は平川索引により catuḥskandhā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "catuskandhāḥ anuparivarti",
+   "new": "catuḥskandhāḥ anuparivarti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: duplicate. The kārikā occurrence (434,3) is the subject of note 1 on printed p.215 (PDF 121), already recorded in the 0113-0126 audit. Note 1 on p.229 is attached to the quotation at 434,11 (item above).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "3",
+   "quote": "チベット訳（ma yin te）両漢訳（不爾、是義不然）により na を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 434,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "anāsravasaṃvaravaccet/ sāsravabhūtasadbhāvāt",
+   "new": "anāsravasaṃvaravaccet/ na, sāsravabhūtasadbhāvāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 〔それはそうでは〕ない。〔無漏律儀の場合は、所依の〕有漏の〔大〕種が現にあるからである。",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "4",
+   "quote": "tadīṣadrūpā はチベット訳と AKVy により ta īṣadrūpā に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 434,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "kathaṃ tadīṣadrūpā iṣyante",
+   "new": "kathaṃ ta īṣadrūpā iṣyante",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "12",
+   "quote": "saṃpradhāryam はチベット訳、両漢訳、AKVy により saṃpradhāryatvāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "na/ saṃpradhāryaṃ tāvadetad",
+   "new": "na/ saṃpradhāryatvāt/ tāvadetad",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 〔そうではない。〔次のことが〕考察されなければならないからである。まず...",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "15",
+   "quote": "nāma は AKVy により eva に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 434,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "kāmarūpāvacaraṃ nāma saṃdhāyokta",
+   "new": "kāmarūpāvacaram eva saṃdhāyokta",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 欲・色〔界〕繋〔の名色〕に関してのみ説かれたのか.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "16",
+   "quote": "pratyayam uktam は pratyaya uktam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "nāmarūpasya pratyayamuktam",
+   "new": "nāmarūpasya pratyaya uktam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 128,
+   "printed_page": "229 (marker on 216-219, PDF 122-123)",
+   "note": "19",
+   "quote": "nāmāśritatvam はチベット訳、AKVy により vijñānāśritatvam を採る。玄奘：外名色依識。真諦：外色應依止名。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "rūpasya nāmāśritatvam",
+   "new": "rūpasya vijñānāśritatvam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's fn. 4: Y. adopts vijñānāśritatvam. Paramārtha supports nāma.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 129,
+   "printed_page": "230 (marker on 216-219, PDF 122-123)",
+   "note": "27",
+   "quote": "ārūpya- は AKVy により ārūpyatva- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "niḥsaraṇatvādārūpyaprasaṅgaḥ",
+   "new": "niḥsaraṇatvādārūpyatvaprasaṅgaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's fn. 6: Y. ārūpyatva.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 129,
+   "printed_page": "230 (marker on 216-219, PDF 122-123)",
+   "note": "28",
+   "quote": "-vedanāniḥsaraṇāt はチベット訳、両漢訳、AKVy により -vedanādiniḥsaraṇāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "adhobhūmikavedanāniḥsaraṇāt",
+   "new": "adhobhūmikavedanādiniḥsaraṇāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 129,
+   "printed_page": "230 (marker on 216-219, PDF 122-123)",
+   "note": "32",
+   "quote": "kavaḍīkārāntareṇa は平川索引とチベット訳により kavaḍīkārāhāreṇa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 435,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "kavaḍīkārāntareṇā'pi",
+   "new": "kavaḍīkārāhāreṇā'pi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "237",
+   "note": "1",
+   "quote": "eva はチベット訳により evaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 436,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "kiṃcidityeva manasikurvāṇasteṣu",
+   "new": "kiṃcidityevaṃ manasikurvāṇasteṣu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「いかなるものもない」とこのように考えながら (AKBh 436,5).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "237",
+   "note": "2",
+   "quote": "saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ はそれぞれ合成語とはせず saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 436,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ",
+   "new": "saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 想は病であり、想は腫物であり、想は箭である.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 132,
+   "printed_page": "237",
+   "note": "3",
+   "quote": "āsaṃjñikasaṃmohaḥ は āsaṃjñikaṃ saṃmohaḥ に訂正。AKVy, asaṃjñakaḥ saṃmoham.",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 436,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "āsaṃjñikasaṃmohaḥ",
+   "new": "āsaṃjñikaṃ saṃmohaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's Devanagari print reads आसंज्ञिकं संमोहः (fn. 3 Ms. āsaṃjñaikaṃ, Y. adopts āsaṃjñikaḥ; fn. 4 Y. saṃmoham); our transcription has the compound āsaṃjñikasaṃmohaḥ, which is what the book corrects.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 134,
+   "printed_page": "240",
+   "note": "2",
+   "quote": "'lobhādi śuddha- は 'lobhādiśuddha- と合成語にする。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 437,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "ucyate'lobhādi śuddhadharmayogāt",
+   "new": "ucyate'lobhādiśuddhadharmayogāt",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "242",
+   "note": "1",
+   "quote": "dhyānāny eva bhavanti は両漢訳、写本（Pradhan, 437, n.2）を参考に dhyānāny evāṅgavanti に訂正する。チベット訳からすれば dhyānāny evāṅgasamāyuktāni bhavanti の可能性もある。AKBh, 433, 9 をも参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 437,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "dhyānānyeva bhavanti",
+   "new": "dhyānānyevāṅgavanti",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "MS",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Alternative from Tib: dhyānāny evāṅgasamāyuktāni bhavanti. Pradhan fn. 2: Ms. looks like 'nveṣāṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 135,
+   "printed_page": "242",
+   "note": "2",
+   "quote": "bhāge はチベット訳と真諦訳（持訶那中）によって dhyāne に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 437,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "prathame bhāge",
+   "new": "prathame dhyāne",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "246",
+   "note": "3",
+   "quote": "ataevocyate は ata evocyate に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 438,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "ataevocyate",
+   "new": "ata evocyate",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 137,
+   "printed_page": "246",
+   "note": "4",
+   "quote": "vedanāsukhaṃ は vedanā sukhaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 438,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "yasmāttadvedanāsukhaṃ",
+   "new": "yasmāttad vedanā sukhaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: その〔第三静慮の〕楽は受であるが.",
+   "audit": "kept"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "cited_ref": "",
+   "stance": "emends",
+   "audit": "added",
+   "jp_page": 128,
+   "printed_page": "229 (marker on 217, PDF 122)",
+   "note": "5",
+   "quote": "チベット訳により補う。",
+   "kind": "insert",
+   "pradhan_page": 434,
+   "pradhan_line": 19,
+   "old": "āyurūṣmaṇoḥ saṃsṛṣṭavacanān",
+   "new": "āyurūṣmaṇor dvayoḥ saṃsṛṣṭavacanān",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Marker after 寿と煖と〔の二〕が合する. Note says only 'チベット訳により補う'; the supplied words are a bracket in the translation and the Sanskrit is not printed, so the 'new' form is my reconstruction. The dual already implies 'two', so probably no real Sanskrit difference is intended."
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "cited_ref": "",
+   "stance": "emends",
+   "audit": "added",
+   "jp_page": 128,
+   "printed_page": "229 (marker on 217, PDF 122)",
+   "note": "13",
+   "quote": "チベット訳により補う。",
+   "kind": "insert",
+   "pradhan_page": 434,
+   "pradhan_line": 22,
+   "old": "yadidamāyurūṣmaṇoḥ saṃsṛṣṭatvamuktam",
+   "new": "yadidamāyurūṣmaṇor dvayoḥ saṃsṛṣṭatvamuktam",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Marker after まず、寿と煖と〔の二〕が合する. Note says only 'チベット訳により補う'; the supplied words are a bracket in the translation and the Sanskrit is not printed, so the 'new' form is my reconstruction. As with note 5, the dual already implies 'two'."
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "cited_ref": "",
+   "stance": "emends",
+   "audit": "added",
+   "jp_page": 128,
+   "printed_page": "229 (marker on 217, PDF 122)",
+   "note": "17",
+   "quote": "チベット訳により補う。",
+   "kind": "insert",
+   "pradhan_page": 435,
+   "pradhan_line": 2,
+   "old": "nāmarūpaṃ vijñānapratyayamiti",
+   "new": "nāmarūpaṃ vijñānapratyayamuktamiti",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Marker after あるいはすべての名色が識を縁とすると〔説かれたの〕か; the supplied verb 'was said' is from the Tibetan. Note says only 'チベット訳により補う'; the supplied words are a bracket in the translation and the Sanskrit is not printed, so the 'new' form is my reconstruction. (Our transcription reads 'āhosvitsava' for sarvaṃ just before.)"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "cited_ref": "",
+   "stance": "emends",
+   "audit": "added",
+   "jp_page": 128,
+   "printed_page": "229 (marker on 218, PDF 123)",
+   "note": "18",
+   "quote": "チベット訳により補う。",
+   "kind": "insert",
+   "pradhan_page": 435,
+   "pradhan_line": 3,
+   "old": "āhosvit ekenāpīti",
+   "new": "āhosvit ekenāpīti saṃpradhāryam",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Marker after あるいは一つがなくても〔そうなの〕か、と〔考察されなければならない〕; the bracketed 'must be examined' is supplied from the Tibetan. Note says only 'チベット訳により補う'; the supplied words are a bracket in the translation and the Sanskrit is not printed, so the 'new' form is my reconstruction."
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "cited_ref": "",
+   "stance": "suggests",
+   "audit": "added",
+   "jp_page": 135,
+   "printed_page": "242",
+   "note": "1",
+   "quote": "チベット訳からすれば dhyānāny evāṅgasamāyuktāni bhavanti の可能性もある。",
+   "kind": "replace",
+   "pradhan_page": 437,
+   "pradhan_line": 13,
+   "old": "dhyānānyeva bhavanti",
+   "new": "dhyānānyevāṅgasamāyuktāni bhavanti",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Alternative reading offered in the same note that adopts dhyānāny evāṅgavanti (separate item above); overlaps it."
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "cited_ref": "",
+   "stance": "doubts",
+   "audit": "added",
+   "jp_page": 132,
+   "printed_page": "237 (marker on 236)",
+   "note": "14",
+   "quote": "このように言えば、AKVy では想は「腫物、箭」にのみ喩えられていることになる。AKBh においては「病、腫物、箭」に喩えられている。称友の見た本論には「腫物、病、箭」とあったか。",
+   "kind": "transposition",
+   "pradhan_page": 436,
+   "pradhan_line": 9,
+   "old": "saṃjñārogaḥ saṃjñāgaṇḍaḥ",
+   "new": "saṃjñāgaṇḍaḥ saṃjñārogaḥ",
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "comment": "Note in the AKVy section: the authors wonder whether Yaśomitra's AKBh text had the order gaṇḍa, roga, śalya. No emendation of AKBh proposed; recorded as a doubt about the order (combine with the word-division item for note 2)."
+  }
+ ]
+}

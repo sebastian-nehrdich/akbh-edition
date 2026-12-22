@@ -1,0 +1,9 @@
+{"tag": "ch6_sakurabe_odani", "pages": [246, 252], "pages_read": [245, 246, 247, 248, 249, 250, 251, 252], "notes_seen": 12,
+ "items": [
+  {"jp_page": 251, "printed_page": "233", "note": "2",
+   "quote": "Pradhan本、Shastri本には ekavīciko の語があるが、西蔵訳にも両漢訳にもない。",
+   "target": "AKBh", "kind": "delete", "pradhan_page": 358, "pradhan_line": 11, "cited_ref": "(note to translation of AKBh 357,16ff., printed p. 229)",
+   "old": "tṛtīyaphalapratipannakaścaikavīciko veditavyaḥ", "new": "tṛtīyaphalapratipannakaśca veditavyaḥ", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "suggests",
+   "comment": "Note marker on PDF p. 249 (printed 229) after 「第三果向（不還果向）であると知るべきである」; the translation omits ekavīcika here, following Tib and both Chinese versions. Pradhan's fn 2 on this word records an extra prati in the MS margin."}
+ ]}

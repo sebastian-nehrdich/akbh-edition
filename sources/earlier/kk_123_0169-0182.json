@@ -1,0 +1,22 @@
+{"tag": "kk_123", "pages": [169, 182], "pages_read": [169,170,171,172,173,174,175,176,177,178,179,180,181,182], "notes_seen": 16,
+ "remarks": "Lokanirdeśa kārikās III.5-18 (printed pp. 326-353), one kārikā per PDF page (two printed pages). Their kārikā text is collated from A (LVP fragments), B (Gokhale), C (Shastri mūla), D (Pradhan), E (Shastri bhāṣya), G/H/I (Vyākhyā); D listed in the Skt apparatus = Pradhan differs from their text. Three such places (III.8, III.10, III.17). All other kārikās agree with our e-text (only verse-internal sandhi differences where Pradhan splits the verse). The 註 notes on these pages concern Paramārtha/Xuanzang/Saṃghabhadra, not the Sanskrit.",
+ "items": [
+  {"jp_page": 172, "printed_page": "332", "note": "Skt 2",
+   "quote": "vijñānaṃ na sthitiḥ proktam¹ catuṣkoṭis² tu saṃgrahe³ / ... 2 B, C, D, E ºkoṭi",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 118, "pradhan_line": 16, "cited_ref": "[D] pp.117-119; kārikā III.8b",
+   "old": "catuṣkoṭi tu saṃgrahe", "new": "catuṣkoṭis tu saṃgrahe", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Their kārikā text reads catuṣkoṭis against B, C, D (Pradhan), E, which all read catuṣkoṭi; A is the only other cited source here and has only ºhaḥ for saṃgrahe. No source named for the -s; presumably grammatical normalisation (nom. sg. fem. catuṣkoṭiḥ)."},
+  {"jp_page": 174, "printed_page": "336", "note": "Skt 1",
+   "quote": "mṛtyūpapattibhavayor antarābhavatīha¹ yaḥ / ... 1 C, D, E antarā bhavaº",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 120, "pradhan_line": 7, "cited_ref": "[D] p.120; kārikā III.10a",
+   "old": "antarā bhavatīha yaḥ", "new": "antarābhavatīha yaḥ", "already": false,
+   "evidence": ["other: A/B (LVP fragments, Gokhale) as implied by the apparatus"], "stance": "emends",
+   "comment": "Only a difference of word division (C, D, E print antarā bhavatīha). Their own Japanese translation (死[有]と生有との中間に存在する) still construes antarā + bhavati, so the change is typographic/word-division only and does not affect sense."},
+  {"jp_page": 181, "printed_page": "350", "note": "Skt 1",
+   "quote": "garbhāvakrāntayas tisraś cakravartisvayaṃbhuvām¹ / ... 1 D, E cakravarttiº; A ºsvayaṃbhuvau",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 128, "pradhan_line": 24, "cited_ref": "[D] pp.128-129; kārikā III.17a",
+   "old": "garbhāvakrāntayastisraścakravartisvayaṃbhuvām", "new": "garbhāvakrāntayastisraścakravartisvayaṃbhuvām", "already": true,
+   "evidence": ["other: A, B, C"], "stance": "emends",
+   "comment": "Pradhan prints cakravartti- (geminated t after r) in the kārikā (Devanagari line 24); our IAST transcription already normalises to cakravarti-, which is what the book reads. Orthographic only."}
+ ]}

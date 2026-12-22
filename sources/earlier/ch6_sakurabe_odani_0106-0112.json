@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [106, 112], "pages_read": [106, 107, 108, 109, 110, 111, 112], "notes_seen": 10,
+ "items": [
+  {"jp_page": 107, "printed_page": "87", "note": "1",
+   "quote": "では、見られるものとは何か(1)。顕〔色〕と形〔色〕である。 / 註(1) dṛśyavastu- は平川索引では dṛśyavarṇa- とするが、dṛśyaṃ varṇa- に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 338, "pradhan_line": 22, "cited_ref": "",
+   "old": "kiṃ punardṛśyavastusaṃsthātī", "new": "kiṃ punar dṛśyaṃ varṇasaṃsthātī", "already": false,
+   "evidence": ["Hirakawa index", "conjecture"], "stance": "emends",
+   "comment": "Note marker is on p.106 (printed 86) in the bhāṣya translation of 11cd; note text printed on p.107. Pradhan's dṛśyavastu- is corrected to dṛśyaṃ varṇa- (Hirakawa's index has dṛśyavarṇa-, which the book rejects in favour of separating dṛśyaṃ). Translation: 'what is the visible? colour and shape'. The ending -saṃsthātī (Pradhan's print, probably for -saṃsthānau / -saṃsthāne) is not discussed by the book and left untouched in new."},
+  {"jp_page": 111, "printed_page": "91", "note": "1",
+   "quote": "入出息念は(1)慧であり、(2)五地においてあり、(3)風を縁じ(1)、(4)欲〔界〕を所依とする。(12abc) / 註(1) vāyur gocarā は vāyugocarā に訂正。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 339, "pradhan_line": 5, "cited_ref": "",
+   "old": "pañcabhūrvāyurgīcarā", "new": "pañcabhūr vāyugocarā", "already": false,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Kārikā 12b. Note marker on p.108 (printed 88), note text on p.111. The book reads Pradhan as 'vāyur gocarā' and corrects to the compound vāyugocarā. Our transcription has 'vāyurgīcarā' (additional ī for o misprint/OCR error); the Devanagari OCR of Pradhan's line shows वायुगोचरा."},
+  {"jp_page": 111, "printed_page": "91", "note": "3",
+   "quote": "こ〔の仏陀の教え〕を〔正〕法とする人々に(3)のみ〔この念は〕あって、 / 註(3) idaṃ dharmāṇām は idaṃdharmāṇām と compound にする。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 339, "pradhan_line": 13, "cited_ref": "",
+   "old": "idaṃdharmāṇāmeva", "new": "idaṃdharmāṇām eva", "already": true,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Note marker on p.109 (printed 89). Pradhan prints इदं- at line end and धर्माणामेव on line 14 (line break), which the book took as two words; our transcription already joins them as a compound."}
+ ]}

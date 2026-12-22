@@ -1,0 +1,1393 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  211,
+  223
+ ],
+ "pages_read": [
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223
+ ],
+ "notes_seen": 82,
+ "items": [
+  {
+   "jp_page": 212,
+   "printed_page": "四二一",
+   "note": "table",
+   "quote": "p. 2, l. 9-10. pratyabhimukho dharma ity- → pratimukha ity-",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 2,
+   "pradhan_line": 9,
+   "cited_ref": "p. 2, l. 9-10",
+   "old": "vā pratyabhimukho dharma ityabhidharmaḥ",
+   "new": "vā pratimukha ityabhidharmaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 212,
+   "printed_page": "四二一",
+   "note": "table",
+   "quote": "p. 3, l. 20. kiṃ kāraṇam を除く,",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 3,
+   "pradhan_line": 20,
+   "cited_ref": "p. 3, l. 20",
+   "old": "cānāsravā dharmāḥ/ kiṃ kāraṇam/ nahi",
+   "new": "cānāsravā dharmāḥ/ nahi",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "second occurrence on the page (line 20)"
+  },
+  {
+   "jp_page": 212,
+   "printed_page": "四二一",
+   "note": "table",
+   "quote": "p. 4, l. 13. rūpāṇi → rūpāntarāṇi",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 4,
+   "pradhan_line": 13,
+   "cited_ref": "p. 4, l. 13",
+   "old": "yāni rūpāṇi śabdagandha",
+   "new": "yāni rūpāntarāṇi śabdagandha",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 212,
+   "printed_page": "四二一",
+   "note": "table",
+   "quote": "p. 5, l. 1. dugdhendhanavat → dugdhavat",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 1,
+   "cited_ref": "p. 5, l. 1",
+   "old": "avirodho dugdhendhanavat",
+   "new": "avirodho dugdhavat",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 5, l. 16. lakṣyata → lujyata",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 16,
+   "cited_ref": "p. 5, l. 16",
+   "old": "lakṣyata iti lokaḥ",
+   "new": "lujyata iti lokaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 9, l. 18. na prāpnoti → rūpaṃ na prāpnoti",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 9,
+   "pradhan_line": 18,
+   "cited_ref": "p. 9, l. 18",
+   "old": "avijñaptistarhi na prāpnoti",
+   "new": "avijñaptistarhi rūpaṃ na prāpnoti",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "line 18 = the avijñapti sentence"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 10, l. 23. parihāṇe → prahāṇe",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 10,
+   "pradhan_line": 23,
+   "cited_ref": "p. 10, l. 23",
+   "old": "parijñāparihāṇe",
+   "new": "parijñāprahāṇe",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 11, l. 21. tanmanodhātur- → tattanmanodhātur-",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 11,
+   "pradhan_line": 21,
+   "cited_ref": "p. 11, l. 21",
+   "old": "tanmanodhāturityucyeta",
+   "new": "tattanmanodhāturityucyeta",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 12, l. 8. boddhavyaḥ → boddhanīyaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 12,
+   "pradhan_line": 8,
+   "cited_ref": "p. 12, l. 8",
+   "old": "saṃgraho boddhavyaḥ",
+   "new": "saṃgraho boddhanīyaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 17, l. 18. satvānām → sattvānām",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 17,
+   "pradhan_line": 18,
+   "cited_ref": "p. 17, l. 18",
+   "old": "caritasahasrāṇi sattvānām",
+   "new": "caritasahasrāṇi sattvānām",
+   "already": true,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints satvānām; our transcription already has sattvānām"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 18, l. 18. rūpasyetyapare → rūpasyāghasāmāntakam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 18,
+   "pradhan_line": 18,
+   "cited_ref": "p. 18, l. 18",
+   "old": "cānyasya rūpasyetyapare",
+   "new": "cānyasya rūpasyāghasāmantakam",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "book prints 'rūpasyāghasāmāntakam' (sic, with ā in sāmānta-); intended aghasāmantaka. The correction also removes 'ityapare'"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 24, l. 2. teṣām → teṣāṃ ca",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 24,
+   "pradhan_line": 2,
+   "cited_ref": "p. 24, l. 2",
+   "old": "teṣāṃ 2 spraṣṭavyatvāt",
+   "new": "teṣāṃ ca spraṣṭavyatvāt",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "'2' in our text is a footnote marker"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 25, l. 19. īhātaḥ → īhataḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 25,
+   "pradhan_line": 19,
+   "cited_ref": "p. 25, l. 19",
+   "old": "īhātaḥ pravṛtteḥ",
+   "new": "īhataḥ pravṛtteḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 31, l. 9. cakṣuḥ saṃprāptam → cakṣuḥsaṃprāptam",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 31,
+   "pradhan_line": 9,
+   "cited_ref": "p. 31, l. 9",
+   "old": "cakṣuḥ saṃprāptaṃ cakṣurvijñānānubhūtaṃ",
+   "new": "cakṣuḥsaṃprāptaṃ cakṣurvijñānānubhūtaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 32, l. 16. niruttara → nirantara",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 32,
+   "pradhan_line": 16,
+   "cited_ref": "p. 32, l. 16",
+   "old": "niruttaraprāptyā",
+   "new": "nirantaraprāptyā",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 32, l. 17. niruttaratvam → nirantaratvam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 32,
+   "pradhan_line": 17,
+   "cited_ref": "p. 32, l. 17",
+   "old": "tadevaiṣāṃ niruttaratvaṃ",
+   "new": "tadevaiṣāṃ nirantaratvaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 33, l. 21. savem → sarve",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 33,
+   "pradhan_line": 21,
+   "cited_ref": "p. 33, l. 21",
+   "old": "kadācit sarve sabhāgā",
+   "new": "kadācit sarve sabhāgā",
+   "already": true,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "misprint in Pradhan; our transcription already reads sarve"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 35, l. 7-8. kāmāvacāraś → kāmāvacaraś",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 35,
+   "pradhan_line": 7,
+   "cited_ref": "p. 35, l. 7-8",
+   "old": "kāyaḥ kāmāvacaraścakṣur",
+   "new": "kāyaḥ kāmāvacaraścakṣur",
+   "already": true,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints kāmāva-cāraś; our transcription already has kāmāvacaraś"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 36, l. 18. koṣasthāna → kośasthāna",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 36,
+   "pradhan_line": 18,
+   "cited_ref": "p. 36, l. 18",
+   "old": "koṣasthāna etadākhyāyiṣyate",
+   "new": "kośasthāna etadākhyāyiṣyate",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 39, l. 2. samādhīyate → samādīyata ityuktaṃ sūtre",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 39,
+   "pradhan_line": 2,
+   "cited_ref": "p. 39, l. 2",
+   "old": "cittaṃ samādhīyate",
+   "new": "cittaṃ samādhīyata ityuktaṃ sūtre",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "book prints 'samādīyata' (sic, without h), evidently samādhīyata; the correction adds ityuktaṃ sūtre"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 42, l. 12. kṣayānutpādijñāna → kṣayānutpādajñāna",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 42,
+   "pradhan_line": 12,
+   "cited_ref": "p. 42, l. 12",
+   "old": "kṣayānutpādijñānalābhāt",
+   "new": "kṣayānutpādajñānalābhāt",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 44, l. 4. sthāpanārtham → sthāpanam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 44,
+   "pradhan_line": 4,
+   "cited_ref": "p. 44, l. 4",
+   "old": "sthāpanārthamutsarjanaṃ",
+   "new": "sthāpanamutsarjanaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 46, l. 24-25. nedaṃ sthānaṃ vidyate を除く.",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 46,
+   "pradhan_line": 24,
+   "cited_ref": "p. 46, l. 24-25",
+   "old": "kārayiṣyati / nedaṃ sthānaṃ vidyate / sthānametat",
+   "new": "kārayiṣyati / sthānametat",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 47, l. 17. vipāko → vipākau",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 47,
+   "pradhan_line": 17,
+   "cited_ref": "p. 47, l. 17",
+   "old": "kāmeṣvādau vipāko dve",
+   "new": "kāmeṣvādau vipākau dve",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "kārikā 2.14a"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 47, l. 17. labhyate → labhyete",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 47,
+   "pradhan_line": 17,
+   "cited_ref": "p. 47, l. 17",
+   "old": "dve labhyate//",
+   "new": "dve labhyete//",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "kārikā 2.14a"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 49, l. 18. yeneva → yenaiva",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 49,
+   "pradhan_line": 18,
+   "cited_ref": "p. 49, l. 18",
+   "old": "navabhiryenaiva",
+   "new": "navabhiryenaiva",
+   "already": true,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints yeneva; our transcription already has yenaiva"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 51, l. 16. ājñātendriyena → ājñendriyena",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 51,
+   "pradhan_line": 16,
+   "cited_ref": "p. 51, l. 16",
+   "old": "ya ājñātendriyeṇa sa-manvāgataḥ",
+   "new": "ya ājñendriyeṇa samanvāgataḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 51, l. 24. vedanādibhiḥ → vedanābhiḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 51,
+   "pradhan_line": 24,
+   "cited_ref": "p. 51, l. 24",
+   "old": "catasṛbhirvedanābhiḥ",
+   "new": "catasṛbhirvedanābhiḥ",
+   "already": true,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "our transcription already reads vedanābhiḥ"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 52, l. 23. nānyataro → nālpataro",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 52,
+   "pradhan_line": 23,
+   "cited_ref": "p. 52, l. 23",
+   "old": "yato nānyataro vijñāyeta",
+   "new": "yato nālpataro vijñāyeta",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 53, l. 10. sūcītūnī → sūcītūlī",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 53,
+   "pradhan_line": 10,
+   "cited_ref": "p. 53, l. 10",
+   "old": "sūcītūnīkalāpa",
+   "new": "sūcītūlīkalāpa",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 53, l. 15. saṃspandato → saṃsargato",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 53,
+   "pradhan_line": 15,
+   "cited_ref": "p. 53, l. 15",
+   "old": "saṃspandato gandhagrahaṇāt",
+   "new": "saṃsargato gandhagrahaṇāt",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 54, l. 1. punaryatsa → punaryatna",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 54,
+   "pradhan_line": 1,
+   "cited_ref": "p. 54, l. 1",
+   "old": "kaḥ punaryatsa evaṃ",
+   "new": "kaḥ punaryatna evaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 55, l. 7. nikāyāntarītāḥ → nikāyāntarīyāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 55,
+   "pradhan_line": 7,
+   "cited_ref": "p. 55, l. 7",
+   "old": "nikāyāntarītāḥ sūtre",
+   "new": "nikāyāntarīyāḥ sūtre",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 56, l. 11. paṭhyante. のあとに na cātra styānaṃ paṭhyate を加える.",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 56,
+   "pradhan_line": 11,
+   "cited_ref": "p. 56, l. 11",
+   "old": "kleśamahābhūmikāḥ paṭhyante -",
+   "new": "kleśamahābhūmikāḥ paṭhyante na cātra styānaṃ paṭhyate -",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "book says 'after paṭhyante.'; by sense the insertion may belong after the quoted list (…pramādaśce\"ti) rather than before it"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 58, l. 12. citte aite → citta ete",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 58,
+   "pradhan_line": 12,
+   "cited_ref": "p. 58, l. 12",
+   "old": "saṃprayukte citte ete ca",
+   "new": "saṃprayukte citta ete ca",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints 'citte aite'; our transcription has 'citte ete' (partly corrected); book wants sandhi 'citta ete'"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 59, l. 16. nānākāraṇam → nānākaraṇam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 59,
+   "pradhan_line": 16,
+   "cited_ref": "p. 59, l. 16",
+   "old": "ca kiṃ nānākāraṇam",
+   "new": "ca kiṃ nānākaraṇam",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "line 16; same form also on line 15 (tantravihitaṃ nānākāraṇaṃ) not listed"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 61, l. 19. citaṃ → citram",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 61,
+   "pradhan_line": 19,
+   "cited_ref": "p. 61, l. 19",
+   "old": "citaṃ śubhā-",
+   "new": "citraṃ śubhā-",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 64, l. 3. paripṛṣṭaṃ → paripuṣṭaṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 64,
+   "pradhan_line": 3,
+   "cited_ref": "p. 64, l. 3",
+   "old": "anupahataṃ paripṛṣṭaṃ",
+   "new": "anupahataṃ paripuṣṭaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 68, l. 19. kiṃ punastenaiva → kiṃ punaste naiva",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 68,
+   "pradhan_line": 19,
+   "cited_ref": "p. 68, l. 19",
+   "old": "kiṃ punastenaiva kadācit",
+   "new": "kiṃ punaste naiva kadācit",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 69, l. 12. dṛṣṭadharmaparyāya- → dṛṣṭadharmāparaparyāya",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 69,
+   "pradhan_line": 12,
+   "cited_ref": "p. 69, l. 12",
+   "old": "na dṛṣṭadharmaparyāyavedanīyā",
+   "new": "na dṛṣṭadharmāparaparyāyavedanīyā",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 73, l. 23. yadvaśādibhavau → yadvaśāditarau",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 73,
+   "pradhan_line": 23,
+   "cited_ref": "p. 73, l. 23",
+   "old": "yadvaśādibhavau",
+   "new": "yadvaśāditarau",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 74, l. 16. ca samāpannānāṃ → vāsamāpannānāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 16,
+   "cited_ref": "p. 74, l. 16",
+   "old": "nirodhasamāpatti ca samāpannānāṃ",
+   "new": "nirodhasamāpatti vāsamāpannānāṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 75, l. 9. kvacidādisaṃpratyayaḥ を除く.",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 75,
+   "pradhan_line": 9,
+   "cited_ref": "p. 75, l. 9",
+   "old": "/ kvacidādisaṃpratyayaḥ kvacidādinā",
+   "new": "/ kvacidādinā",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 77, l. 21. tasyāvisadṛśatvaṃ → tasyā visadṛśatvaṃ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 77,
+   "pradhan_line": 21,
+   "cited_ref": "p. 77, l. 21",
+   "old": "tasyāvisadṛśatvaṃ",
+   "new": "tasyā visadṛśatvaṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 78, l. 13. kṣityādayaḥ → sthityādayaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 78,
+   "pradhan_line": 13,
+   "cited_ref": "p. 78, l. 13",
+   "old": "varttamānāḥ kṣityādayaḥ",
+   "new": "varttamānāḥ sthityādayaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 79, l. 19. sūkṣmā api → sūkṣmā hi",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 79,
+   "pradhan_line": 19,
+   "cited_ref": "p. 79, l. 19",
+   "old": "sūkṣmā api dharmaprakṛtayaḥ",
+   "new": "sūkṣmā hi dharmaprakṛtayaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 79, l. 19. saṃvidyante → na saṃvidyante",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 79,
+   "pradhan_line": 19,
+   "cited_ref": "p. 79, l. 19",
+   "old": "dharmaprakṛtayaḥ saṃvidyante",
+   "new": "dharmaprakṛtayaḥ na saṃvidyante",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 81, l. 11. bhāgaśa → bhāgata",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 81,
+   "pradhan_line": 11,
+   "cited_ref": "p. 81, l. 11",
+   "old": "bhāgaśa utpādo",
+   "new": "bhāgata utpādo",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 81, l. 15. vāgviśiṣṭaprājñā → vāgviśiṣṭaṃ prājñā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 81,
+   "pradhan_line": 15,
+   "cited_ref": "p. 81, l. 15",
+   "old": "vāgviśiṣṭaprajñā apyavahita",
+   "new": "vāgviśiṣṭaṃ prājñā apyavahita",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "book's lemma reads -prājñā; our transcription has -prajñā"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 81, l. 21. nāmnā → nāmnāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 81,
+   "pradhan_line": 21,
+   "cited_ref": "p. 81, l. 21",
+   "old": "nāma nāmnā 12 ca",
+   "new": "nāma nāmnāṃ ca",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "'12' is a footnote marker in our text"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 83, l. 9. sarvaṃ dharmahetavo → sarve dharmā hetavo",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 83,
+   "pradhan_line": 9,
+   "cited_ref": "p. 83, l. 9",
+   "old": "cetsarvaṃ dharmahetavo",
+   "new": "cetsarve dharmā hetavo",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 83, l. 12. cakṣurvijñānam → cakṣurvijñāne",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 83,
+   "pradhan_line": 12,
+   "cited_ref": "p. 83, l. 12",
+   "old": "nirvāṇasyāpi cakṣurvi-jñānam",
+   "new": "nirvāṇasyāpi cakṣurvijñāne",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 84, l. 15. caivam → caiva",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 84,
+   "pradhan_line": 15,
+   "cited_ref": "p. 84, l. 15",
+   "old": "anulakṣaṇāni caivaṃ",
+   "new": "anulakṣaṇāni caiva",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 85, l. 23. evamatīte を除く.",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 85,
+   "pradhan_line": 23,
+   "cited_ref": "p. 85, l. 23",
+   "old": "naiva sabhāgahetuḥ / evamatīte /",
+   "new": "naiva sabhāgahetuḥ /",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 88, l. 6. 'nutpannasyāsravasya → 'nutpannasyānāsravasya",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 6,
+   "cited_ref": "p. 88, l. 6",
+   "old": "'nutpannasyāsravasya",
+   "new": "'nutpannasyānāsravasya",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 88, l. 19. vedanādīnāmeva → vedanādīnāmevaṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 19,
+   "cited_ref": "p. 88, l. 19",
+   "old": "vedanādīnāmeva yāvan",
+   "new": "vedanādīnāmevaṃ yāvan",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 89, l. 5. hetutvādeṣāṃ → hetutvāt. eṣāṃ",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 89,
+   "pradhan_line": 5,
+   "cited_ref": "p. 89, l. 5",
+   "old": "hetutvā-deṣāṃ hi",
+   "new": "hetutvāt / eṣāṃ hi",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "sentence boundary after hetutvāt"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 89, l. 13. yāṃ → yaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 89,
+   "pradhan_line": 13,
+   "cited_ref": "p. 89, l. 13",
+   "old": "parihīyamāṇo yāṃ tatprathamataḥ",
+   "new": "parihīyamāṇo yaḥ tatprathamataḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 90, l. 4. pratyayastaj- → prāptayastaj-",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 90,
+   "pradhan_line": 4,
+   "cited_ref": "p. 90, l. 4",
+   "old": "ekaphalaḥ pratyayastajjātyādayaśca",
+   "new": "ekaphalaḥ prāptayastajjātyādayaśca",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 90, l. 18. ekameka- → evameka-",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 90,
+   "pradhan_line": 18,
+   "cited_ref": "p. 90, l. 18",
+   "old": "ekamekakṣaṇikasya",
+   "new": "evamekakṣaṇikasya",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 92, l. 15. tadutpannāyāṃ → ta utpannāyāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 92,
+   "pradhan_line": 15,
+   "cited_ref": "p. 92, l. 15",
+   "old": "tadutpannāyāṃ pratisaṃkhyāyāṃ",
+   "new": "ta utpannāyāṃ pratisaṃkhyāyāṃ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 93, l. 23. svalpasya → khalvasya",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 93,
+   "pradhan_line": 23,
+   "cited_ref": "p. 93, l. 23",
+   "old": "yat svalpasya duḥkhasyāśeṣa",
+   "new": "yat khalvasya duḥkhasyāśeṣa",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 96, l. 8. nānā karaṇam → nānākaraṇam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 96,
+   "pradhan_line": 8,
+   "cited_ref": "p. 96, l. 8",
+   "old": "kiṃ nānā kāraṇam",
+   "new": "kiṃ nānākaraṇam",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "our transcription has 'nānā kāraṇam'"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 99, l. 9. ceti → veti",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 99,
+   "pradhan_line": 9,
+   "cited_ref": "p. 99, l. 9",
+   "old": "dhyānamabhijñāṃ ceti",
+   "new": "dhyānamabhijñāṃ veti",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 102, l. 2. anantarabhedāyāḥ → anantabhedāyāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 102,
+   "pradhan_line": 2,
+   "cited_ref": "p. 102, l. 2",
+   "old": "anantarabhedāyāḥ",
+   "new": "anantabhedāyāḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari print OCR suggests Pradhan has anantabhedikāyāḥ; our transcription anantarabhedāyāḥ"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 102, l. 25. puruṣakāraphalād を除く.",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 102,
+   "pradhan_line": 25,
+   "cited_ref": "p. 102, l. 25",
+   "old": "bhūtānuvidhāyitvāt puruṣakāraphalādācāryādi",
+   "new": "bhūtānuvidhāyitvāt ācāryādi",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 103, l. 5. vākkarmaṇaś → kāyavākkarmaṇaś",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 103,
+   "pradhan_line": 5,
+   "cited_ref": "p. 103, l. 5",
+   "old": "yasya vākkarmaṇaścakṣurādayo",
+   "new": "yasya kāyavākkarmaṇaścakṣurādayo",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 104, l. 2. caittāni → caitāni",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 108,
+   "pradhan_line": 2,
+   "cited_ref": "p. 104, l. 2",
+   "old": "vāhitvāccaittāni na",
+   "new": "vāhitvāccaitāni na",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe's 原文訂正表 (no source stated)"
+   ],
+   "stance": "emends",
+   "comment": "cited as p.104 l.2, but caittāni is not on p.104; it is on p.108 l.2 (anabhisaṃskāravāhitvāc caittāni) where caitāni = ca etāni fits: the book's '104' is evidently a misprint for 108"
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 56, l. 18. muṣitasmṛtyādayaḥ を除く（「索引」訂正表）必要はない.",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 56,
+   "pradhan_line": 18,
+   "cited_ref": "p. 56, l. 18",
+   "old": "tṛtīyā muṣitasmṛtyādayaḥ",
+   "new": "tṛtīyā muṣitasmṛtyādayaḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "doubts",
+   "comment": "NOT an emendation: Rejects the deletion of muṣitasmṛtyādayaḥ proposed in the errata of Hirakawa's Index: keep Pradhan's text."
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二二",
+   "note": "table",
+   "quote": "p. 59, l. 15. tantravihitaṃ を訂正する（「索引」訂正表）必要はない.",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 59,
+   "pradhan_line": 15,
+   "cited_ref": "p. 59, l. 15",
+   "old": "caittānāṃ tantravihitaṃ",
+   "new": "caittānāṃ tantravihitaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "doubts",
+   "comment": "NOT an emendation: Rejects the Index (Hirakawa) correction of tantravihitaṃ: keep Pradhan's text."
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 88, l. 20. indriyakṣaṇo を訂正する（「索引」訂正表）必要はない.",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 20,
+   "cited_ref": "p. 88, l. 20",
+   "old": "yāvanmanaḥindriyakṣaṇo",
+   "new": "yāvanmanaḥindriyakṣaṇo",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "doubts",
+   "comment": "NOT an emendation: Rejects the Index (Hirakawa) correction of indriyakṣaṇo: keep Pradhan's text."
+  },
+  {
+   "jp_page": 213,
+   "printed_page": "四二三",
+   "note": "table",
+   "quote": "p. 94, l. 1. 「索引」訂正表に見える二つの訂正の必要はない.",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 94,
+   "pradhan_line": 1,
+   "cited_ref": "p. 94, l. 1",
+   "old": "sandhiranutpādo'prādurbhāvaḥ",
+   "new": "sandhiranutpādo'prādurbhāvaḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "doubts",
+   "comment": "NOT an emendation: Rejects the two corrections on p.94 l.1 in the Index (Hirakawa) errata, which are not specified here: keep Pradhan's text. old = start of line 1 only as anchor."
+  }
+ ]
+}

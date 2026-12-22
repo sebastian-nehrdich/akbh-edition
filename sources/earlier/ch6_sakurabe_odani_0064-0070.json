@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [64, 70], "pages_read": [61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "notes_seen": 8,
+ "items": [
+  {"jp_page": 66, "printed_page": "46", "note": "1",
+   "quote": "註(1) 〔諸〕行の変壊〔性〕・無常性、西蔵訳と両漢訳にない。",
+   "target": "AKBh", "kind": "delete", "pradhan_page": 332, "pradhan_line": 1, "cited_ref": "世親釈 note (1) (section AKBh 331ff.; marker on printed p. 41)",
+   "old": "saṃskāravipariṇāmānityatāṃ saṃdhāyabhāṣitavacanāt", "new": "saṃdhāyabhāṣitavacanāt", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"],
+   "stance": "doubts",
+   "comment": "The book only observes that 'saṃskāravipariṇāmānityatāṃ' (translated 〔諸〕行の変壊〔性〕・無常性を念頭に置いて説いた) has no counterpart in the Tibetan or either Chinese translation. It does not explicitly delete it, and it translates the phrase. Recorded as a doubt. 'new' shows what the versions imply."}
+ ]}

@@ -1,0 +1,211 @@
+{
+  "chunk": "p097-099",
+  "proposals": [
+    {
+      "page": 97,
+      "pradhan": "yāstāvat dadāti pratigṛhṇātyapi saḥ",
+      "proposed": "yastāvad dadāti pratigṛhṇātyapi saḥ",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.52a line 3 checked: after paścātpādakaḥ // the MS has ya-stāvad dadāti (short ya, no ā-stroke).",
+        "tib": "re zhig 'byin pa gang yin pa ni 'dzin pa yang yin no: 'whatever gives also takes' (singular relative, no plural).",
+        "xuanzang": "no direct rendering of this koṭi (paraphrase 謂與果時必亦取果).",
+        "paramartha": "若因能與果必能取果: singular cause.",
+        "yasomitra": "y11798 'yas tāvad dadāti pratigṛhṇāty api saḥ' (pratīka); y11796 'yo 'nivṛtāvyākṛtaḥ sabhāgahetuḥ ...'.",
+        "pradhan_fn": "none",
+        "other": "Correlative with masc. sg. saḥ (the sabhāgahetu) needs yaḥ; fem./pl. yāḥ cannot construe."
+      },
+      "ms_ref": [{"side": "2.52a", "line": 3}],
+      "witnesses": {"MS": "yastāvad dadāti", "Tib": "'byin pa gang yin pa", "T1559": "若因能與果", "Yaś": "yas tāvad dadāti pratigṛhṇāty api saḥ"},
+      "rationale": "The relative must agree with saḥ (the anivṛtāvyākṛta sabhāgahetu). MS, Yaśomitra's pratīka and the translations all have the singular yaḥ. yāḥ is a misprint, unless it is a slip of our transcription."
+    },
+    {
+      "page": 97,
+      "pradhan": "yathā rūpāvacarasya ci-ttasya nirmāṇam",
+      "proposed": "yathā rūpāvacaramārgasya cittasya nirmāṇam",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images checked: 2.52a line 11 ends 'yathā rū pā va ca' + two akṣaras + '-sya ci', and 2.52b line 2 starts 'ttasya nirmāṇam'. So cittasya is in the MS. Between -ca- and -sya there is one more akṣara group than Pradhan's -carasya needs. It may be -ramārga- (a dot or hook over the second sign could be the repha of rga), but I cannot read it with certainty. The OCR's 'rāṇāṃ' does not make sense before -sya.",
+        "tib": "gzugs na spyod pa'i lam gyi sprul pa'i sems: 'the nirmāṇa-mind of the rūpāvacara PATH' (lam = mārga).",
+        "xuanzang": "化心等為諸靜慮果: the fruit of the dhyānas (plural), no word for path.",
+        "paramartha": "色界道變化為果: rūpāvacara-mārga (道).",
+        "yasomitra": "not commented beyond y11870 (bhāvanāyāḥ phalam).",
+        "pradhan_fn": "none",
+        "other": "Two independent translations (Tib lam, Param 道) have mārga, and the MS line seems to have room for it."
+      },
+      "ms_ref": [{"side": "2.52a", "line": 11}, {"side": "2.52b", "line": 2}],
+      "witnesses": {"MS": "rūpāvaca?-?-sya ci|ttasya nirmāṇam (one akṣara group more than -carasya)", "Tib": "gzugs na spyod pa'i lam gyi sprul pa'i sems", "T1558": "化心等為諸靜慮果", "T1559": "色界道變化"},
+      "rationale": "Tibetan and Paramārtha both read 'path of the rūpāvacara' as what bhāvanā fructifies in, and the manuscript seems to have an extra akṣara group at this point. Pradhan's rūpāvacarasya lacks the head noun. Because the MS letters are uncertain, the proposal stays possible."
+    },
+    {
+      "page": 97,
+      "pradhan": "etattu puruṣakārādhipatiphalayorantarbhūtam",
+      "proposed": "etat tu sarvaṃ puruṣakārādhipatiphalayorantarbhūtam",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.52b line 2 checked: 'nirmāṇam / etat tu puruṣakārādhipatiphalayor antarbhūtam //'. The MS has no sarvam.",
+        "tib": "'di thams cad ni skyes bu byed pa dang bdag po'i 'bras bu dag gi khongs su 'dus so: 'di thams cad = etat sarvam.",
+        "xuanzang": "如是四果皆是士用、增上果攝: 皆 'all'.",
+        "paramartha": "此四種果，屬增上果功力果攝: no 'all'.",
+        "yasomitra": "y11871 'etat tu sarvam iti vistaraḥ' (pratīka with sarvam); y11872 'etac caturvidhaṃ phalaṃ ...'.",
+        "pradhan_fn": "fn 3: Y. adds sarvaṃ.",
+        "other": "sarvam marks that all four extra fruits, not only the last named, belong to the two fruits."
+      },
+      "ms_ref": [{"side": "2.52b", "line": 2}],
+      "witnesses": {"MS": "etat tu puruṣakārā...", "Tib": "'di thams cad", "T1558": "如是四果皆", "T1559": "此四種果", "Yaś": "etat tu sarvam iti vistaraḥ"},
+      "rationale": "Yaśomitra's pratīka and the Tibetan (with Xuanzang's 皆) read sarvam, so it was in the text known to Yaśomitra and the Tibetan translators. Our MS omits it, perhaps by eye-skip. Possible only, since the text is intelligible without it."
+    },
+    {
+      "page": 97,
+      "pradhan": "dharmāstathaivotpadyante yathā",
+      "proposed": "dharmāstathaivotpadyante yathā cittacaittāḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.52b line 11 checked: '... tathaivotpadyante / yathā cittacaittāḥ / tatra kliṣṭāś caturbhyo ...'. The MS writes only kliṣṭās there. There may be an insertion mark with a marginal addition below the line, which I did not resolve.",
+        "tib": "sems dang sems las byung ba rnams ji lta ba de bzhin du skye ste: 'arise just as the citta-caittas do'.",
+        "xuanzang": "如心心所所除因外...",
+        "paramartha": "如心心法如此生",
+        "yasomitra": "y11925 '... tathaivotpadyante yathā cittacaittāḥ'.",
+        "pradhan_fn": "none",
+        "other": "Without cittacaittāḥ, yathā has no correlate. The base text breaks the page between yathā [p. 98] and tatra, so the loss may be at Pradhan's page turn, or our transcription may have dropped it."
+      },
+      "ms_ref": [{"side": "2.52b", "line": 11}],
+      "witnesses": {"MS": "yathā cittacaittāḥ", "Tib": "sems dang sems las byung ba rnams ji lta ba", "T1558": "如心心所", "T1559": "如心心法", "Yaś": "tathaivotpadyante yathā cittacaittāḥ"},
+      "rationale": "The comparison 'tathaiva ... yathā' needs its object. The MS, all translations and Yaśomitra have yathā cittacaittāḥ. Pradhan's text (as transcribed) breaks off at yathā."
+    },
+    {
+      "page": 98,
+      "pradhan": "tadetanna vatsyate",
+      "proposed": "tadetanna vartsyate",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.53b line 9 checked: 'tad etan na va-rtsya-te', with a repha hook over a ts(y) conjunct. The OCR has 'vartmate'.",
+        "tib": "de skad du ni mi brjod do: 'that is not said'. It is a free rendering and does not confirm the verb.",
+        "xuanzang": "彼說非善: 'their statement is not good'.",
+        "paramartha": "今不弘此執: 'we do not propagate this view'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "vatsyate (future of vas, 'will dwell') does not fit. vartsyate (future of vṛt, 'this will not hold') is the idiom for rejecting a position."
+      },
+      "ms_ref": [{"side": "2.53b", "line": 9}],
+      "witnesses": {"MS": "na vartsyate", "Tib": "de skad du ni mi brjod do", "T1558": "彼說非善", "T1559": "今不弘此執"},
+      "rationale": "Pradhan's vatsyate gives no sense in a refutation formula. The MS has the repha: vartsyate, 'this will not hold', which all three translations paraphrase as a rejection. It is probably a dropped repha in Pradhan, or in our transcription."
+    },
+    {
+      "page": 99,
+      "pradhan": "utpanno 'dharmādvā dharmaḥ",
+      "proposed": "utpanno dharmād vā dharmaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.54a line 2 checked: 'evaṃjātīyako vipākaḥ / utpanno dharmād vā dharmaḥ / idaṃ cā-'. The MS writes no avagraha, so it does not decide this by itself.",
+        "tib": "chos las chos skyes so: 'a dharma arose from a dharma'.",
+        "xuanzang": "是法無間生如是法: 'from this dharma such a dharma arises'.",
+        "paramartha": "從法法生亦爾: 'from dharma, dharma arises'.",
+        "yasomitra": "not commented (y12035 only 'atītaṃ kilādhvānaṃ paśyatīti vistaraḥ').",
+        "pradhan_fn": "none",
+        "other": "The topic is the samanantara order of dharmas (what follows what), not merit and demerit. 'adharmād dharmaḥ' (dharma from adharma) does not fit the argument."
+      },
+      "ms_ref": [{"side": "2.54a", "line": 2}],
+      "witnesses": {"MS": "utpanno dharmād vā dharmaḥ", "Tib": "chos las chos skyes so", "T1558": "是法無間生如是法", "T1559": "從法法生"},
+      "rationale": "Pradhan's avagraha turns the phrase into adharmād vā dharmaḥ. All three translations read 'dharma from dharma', the parallel to karma-vipāka in the general sequence of dharmas. The MS, written without avagraha, is compatible. The avagraha should go."
+    },
+    {
+      "page": 99,
+      "pradhan": "utpatsyate 'dharmādvā dharma' iti",
+      "proposed": "utpatsyate dharmād vā dharma iti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.54a line 3 checked: 'vipāka utpatsyate / dharmād vā dharma iti jānāti'. There is a daṇḍa after utpatsyate, so dharmād begins a new phrase.",
+        "tib": "chos las chos skye bar 'gyur ro: 'a dharma will arise from a dharma'.",
+        "xuanzang": "此法無間此法應生",
+        "paramartha": "從法法生亦爾 (in s3654)",
+        "yasomitra": "y12037 'idaṃ cāpi saṃpraty evaṃjātīyakam iti vistaraḥ' (no further help).",
+        "pradhan_fn": "none",
+        "other": "This is the same phrase as in the preceding sentence (atīta case), here for the future."
+      },
+      "ms_ref": [{"side": "2.54a", "line": 3}],
+      "witnesses": {"MS": "utpatsyate / dharmād vā dharma iti", "Tib": "chos las chos skye bar 'gyur", "T1558": "此法無間此法應生", "T1559": "從法法生"},
+      "rationale": "This is the same error as in the preceding sentence. The translations read 'dharma from dharma', and the MS daṇḍa before dharmād shows that no sandhi joins it with utpatsyate into 'dharmād."
+    },
+    {
+      "page": 99,
+      "pradhan": "nacānyat jñānamānumānikaṃ bhavati",
+      "proposed": "na cāsya taj jñānam ānumānikaṃ bhavati",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.54a line 3 checked: 'jānāti / na cā-(n?)ya ta-d jñānam ānumānikaṃ bhavati /'. There is a ta plus one more consonant sign (most likely d, cf. dvā in the same line) before jñānam, which Pradhan lacks. The conjunct before it looks more like nya than sya, but n/s confusion is easy in this hand.",
+        "tib": "de'i mkhyen pa de yang rjes su dpag pa las byung ba yang ma yin te: 'and that knowledge of his is not inferential' = na ca tasya/asya taj jñānam ānumānikam.",
+        "xuanzang": "雖如是知而非比智: 'although he knows thus, it is not inferential knowledge'.",
+        "paramartha": "是如來願智非比智",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'And no other knowledge is inferential' (Pradhan) does not fit the argument. The point is that the Buddha's knowledge reached by this route is still not anumāna, because he sees the future dharmas directly (pratyakṣam īkṣitvā)."
+      },
+      "ms_ref": [{"side": "2.54a", "line": 3}],
+      "witnesses": {"MS": "na cā(n/s)ya tad jñānam", "Tib": "de'i mkhyen pa de yang", "T1558": "雖如是知而非比智", "T1559": "非比智"},
+      "rationale": "Pradhan's 'na cānyat jñānam' has no clear sense. The MS has an extra 'tad' before jñānam, and the Tibetan 'de'i mkhyen pa de' points to 'asya tad jñānam', 'that knowledge of his'. Reading asya for the MS's apparent anyat restores the argument. Possible only, because the MS conjunct is ambiguous."
+    },
+    {
+      "page": 99,
+      "pradhan": "āśrayabhāvapratibhāvitaṃ mano",
+      "proposed": "āśrayabhāvaprabhāvitaṃ mano",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.54b line 4 checked: the MS really has 'āśrayabhāvapratibhāvitaṃ mano na kāritraprabhāvitam'. Pradhan follows the MS.",
+        "tib": "yid ni rten gyi dngos pos rab tu phye ba yin gyi byed pas rab tu phye ba ni ma yin: the same verb (rab tu phye ba = prabhāvita) is used for both members.",
+        "xuanzang": "意是依所顯非作用所顯: 所顯 used for both members.",
+        "paramartha": "意依止性所顯，非功能所顯: 所顯 for both.",
+        "yasomitra": "y12060 'āśrayabhāvaprabhāvitaṃ mana iti' (pratīka); y12064 'na kāritraprabhāvitam'.",
+        "pradhan_fn": "none",
+        "other": "This is a contrast pair, 'X-prabhāvita, not Y-prabhāvita', taken up again in s3675 'kāritraprabhāvitas tu samanantarapratyayaḥ'."
+      },
+      "ms_ref": [{"side": "2.54b", "line": 4}],
+      "witnesses": {"MS": "āśrayabhāvapratibhāvitaṃ", "Tib": "rten gyi dngos pos rab tu phye ba", "T1558": "依所顯", "T1559": "依止性所顯", "Yaś": "āśrayabhāvaprabhāvitaṃ mana iti"},
+      "rationale": "The sentence contrasts two kinds of prabhāvita ('established by'). Yaśomitra's pratīka and all three translations use the same verb for both members. The MS's pratibhāvita is a scribal slip that Pradhan kept."
+    },
+    {
+      "page": 99,
+      "pradhan": "na śakyaṃ pratibandhuṃ",
+      "proposed": "na śakyaḥ pratibandhuṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.54b line 7 checked: '... sarvaprāṇibhir vā na śakyaḥ prati-' (visarga clearly written). The OCR's 'śabdāḥ' is wrong.",
+        "tib": "mi nus so: no help for the form.",
+        "xuanzang": "無能為障礙 (paraphrase).",
+        "paramartha": "無能遮礙: no help.",
+        "yasomitra": "y12071 'sa sarvair api dharmair ... na śakyaḥ pratibanddhuṃ yathā notpadyeta'.",
+        "pradhan_fn": "none",
+        "other": "With the subject sa (dharmaḥ), the personal construction śakyaḥ is the regular one."
+      },
+      "ms_ref": [{"side": "2.54b", "line": 7}],
+      "witnesses": {"MS": "na śakyaḥ prati-", "Yaś": "na śakyaḥ pratibanddhuṃ"},
+      "rationale": "Both the MS and Yaśomitra's pratīka have śakyaḥ agreeing with sa (yo dharmaḥ). Pradhan's impersonal śakyaṃ departs from both without a note. The impersonal use is tolerated in Buddhist Sanskrit, so this is possible only."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 97, "base": "eko'tītaḥ prayacchati // 56 //", "probably": "eko'tītaḥ prayacchati // 59 // (kārikā II.59, between nos. up to 58 and 60, 61 on these pages)"},
+    {"page": 97, "base": "vipākajā sarvatragahetuṃ", "probably": "vipākajāḥ sarvatragahetuṃ"},
+    {"page": 97, "base": "rūpāvacarasya ci-ttasya", "probably": "rūpāvacarasya cittasya (hyphen from line break)"},
+    {"page": 98, "base": "kuśalākuśalāvyā-kṛteṣu", "probably": "kuśalākuśalāvyākṛteṣu"},
+    {"page": 99, "base": "[kathaṃ tarhi bhagavān", "probably": "kathaṃ tarhi bhagavān"},
+    {"page": 99, "base": "yāvadvajro-pamānantaraṃ", "probably": "yāvadvajropamānantaraṃ"},
+    {"page": 99, "base": "aṅkurādayo 'vināpi", "probably": "aṅkurādayo vināpi"},
+    {"page": 99, "base": "kasmādarhataścaramāśrittacaittā", "probably": "kasmādarhataścaramāścittacaittā"},
+    {"page": 99, "base": "mano 'na kāritraprabhāvitam", "probably": "mano na kāritraprabhāvitam"},
+    {"page": 99, "base": "samāpattervyutthāna cittaṃ", "probably": "samāpattervyutthānacittaṃ"},
+    {"page": 99, "base": "sacittakāyāścāvasthāyā' jātyādayaḥ", "probably": "sacittakāyāścāvasthāyā jātyādayaḥ"},
+    {"page": 99, "base": "koṭi'0dvitīyādīnāṃ", "probably": "koṭirdvitīyādīnāṃ"},
+    {"page": 99, "base": "[ye dharmāścittasamanantarāḥ 'samāpattinirantarā api te?]", "probably": "ye dharmāścittasamanantarāḥ samāpattinirantarā api te?"}
+  ],
+  "notes": "MS sides 2.52a to 2.54b are clear. The OCR rows 1 and 9 of 2.52a/2.52b/2.54a/2.55a (e.g. 'tatra trayo mahā nirmitāni', 'samānānyam tadyathā kāmasya', 'samyaksaṃbodhi manuṣyam') are marginal lines or OCR loops, not bhāṣya text. The crop of 2.52a line 12 is blank. Pradhan's 'yathā [p.98] tatra': cittacaittāḥ is missing at the page turn. Check the printed page to see whether Pradhan omitted it or our transcription dropped it. Not proposed: p.97 bījabhāvopagamāt (Y. -gamanāt; Y. notes the phrase is missing in some MSS; Xuanzang adds a definition of 'giving'); p.98 katame dharmāḥ ... utpadyanta (MS katamo dharmaḥ ... utpadyata; merely different); p.99 yathā notpadyate (Y. notpadyeta, MS notpadyate); p.99 'acintyo hi buddhānāṃ buddhiviṣaya': the MS seems to have buddhiviṣaya (OCR acintyā ... buddhir viṣaya; the image shows no repha), Tib has only 'sangs rgyas rnams kyi yul', and Xuanzang has 諸佛德用、諸佛境界. An editor might consider buddhaviṣayaḥ (the canonical acintya), but the witnesses do not force it. p.98 santānasabhāgika quotation: Tib ('zhes zer te' after vyutthānacittasyeti) and Yaś (vyavasthāpayanti) show that the 'yadā tv akliṣṭānantaram ...' sentence still reports the Sāntānasabhāgikas. Pradhan's quotation marks close after 'eve\"ti vistaraḥ', which does not by itself misattribute the sentence, so no proposal. Alignment: s3636/3637 and s3643-3645 are shifted by one segment in Xuanzang and Paramārtha."
+}

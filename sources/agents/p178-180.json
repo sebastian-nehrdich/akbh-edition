@@ -1,0 +1,334 @@
+{
+ "chunk": "p178-180",
+ "proposals": [
+  {
+   "page": 178,
+   "pradhan": "narakavedanīyaṃ karma mriyate",
+   "proposed": "narakavedanīyaṃ karma dhriyate",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 3.57b line 7: after karmma the akṣara is dhri (closed dha-form with ra, i-mātrā), i.e. dhriyate; OCR also reads dhriyate.",
+    "tib": "D4090 'las yod pa' (karma exists/is held); D3897 'las 'dzin pa' (holds karma): both render dhṛ, nothing to do with dying.",
+    "xuanzang": "諸有地獄定受業者 ('those who have karma to be experienced definitely in hell'): implies possession of karma.",
+    "paramartha": "若眾生有定業 ('if a being has fixed karma'): possession.",
+    "yasomitra": "y17467, in his expansion of the parallel tiryaksaṃvartanī: 'yasya tadānīṃ niyataṃ tiryagvedanīyaṃ karma dhriyate'.",
+    "pradhan_fn": "none",
+    "other": "mriyate ('dies') cannot have karma as subject; dhriyate ('is retained, still exists') is the standard idiom."
+   },
+   "ms_ref": [
+    {
+     "side": "3.57b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "karmma dhriyate",
+    "Tib": "las yod pa / las 'dzin pa",
+    "T1558": "定受業者",
+    "T1559": "有定業",
+    "Yaś": "karma dhriyate (y17467, parallel)"
+   },
+   "rationale": "Pradhan's mriyate ('dies') makes karma the subject of dying, which is nonsense. The MS, Yaśomitra's verbatim reuse of the sentence for animals and all translations ('has/holds karma') give dhriyate. This is a misreading of dh as m."
+  },
+  {
+   "page": 178,
+   "pradhan": "taireva sārdhaṃ bhavanti",
+   "proposed": "taireva sārdham / bhavati",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 3.57b line 9: 'taireva sārddhaṃ bhavati sakālo yanmanuṣyeṣv anyatamaḥ', singular bhavati directly before sa kālo, no daṇḍa visible between.",
+    "tib": "s6404 'mi dang lhan cig rgyu ba rnams ni de dag mi dang lhan cig tu'o' (nominal sentence, no verb); s6405 'gang mi rnams ... de lta bu'i dus kyang yod de' = bhavati sa kālo yad ...",
+    "xuanzang": "s6405 starts 若時人趣… (no direct help for bhavati).",
+    "paramartha": "s6405 '復有如此時' = bhavati sa kālaḥ, exactly as at s6396.",
+    "yasomitra": "not commented on the verb; y17470 glosses manuṣyasahacariṣṇava only.",
+    "pradhan_fn": "fn 4: MS. bhavati (Pradhan changed it to bhavanti and attached it to the preceding sentence).",
+    "other": "Exact parallel at the start of the section (s6396): 'bhavati sa kālo yan narakeṣu sattvāś cyavante'. The new episode (the first dhyāna attained by a human) is introduced with the same formula."
+   },
+   "ms_ref": [
+    {
+     "side": "3.57b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "sārddhaṃ bhavati sa kālo",
+    "Tib": "... lhan cig tu'o / ... de lta bu'i dus kyang yod de",
+    "T1559": "復有如此時",
+    "Yaś": "not commented"
+   },
+   "rationale": "The MS bhavati is not a slip for bhavanti but the first word of the formula 'bhavati sa kālo yad ...', which opens the new episode as at s6396. Tibetan leaves the previous sentence verbless ('... together with them') and renders bhavati sa kālo with 'de lta bu'i dus kyang yod', and Paramārtha has 復有如此時. Pradhan's correction to bhavanti and his punctuation should be undone."
+  },
+  {
+   "page": 179,
+   "pradhan": "tasmādevaṃ prajvalitādarcirvāyunā",
+   "proposed": "tasmādeva prajvalitādarcirvāyunā",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 3.58b line 3: 'tasmād evaṃ prajvalitād arci...' with an anusvāra over ve, so the MS has evaṃ like Pradhan.",
+    "tib": "s6425 'rab tu 'bar ba de nyid las' ('from that very blazing [fire]') = tasmād eva; s6428 'de nyid las zhes bshad de' repeats the pratīka as 'from that very'.",
+    "xuanzang": "paraphrase; no help.",
+    "paramartha": "從此猛火 'from this fierce fire'; no evaṃ.",
+    "yasomitra": "y17498: 'yady evaṃ kim idam ucyate, tasmād eva ceti' quotes the phrase as tasmād eva (ca).",
+    "pradhan_fn": "fn 2: Y. seems to be tasmādeva ca.",
+    "other": "The whole following discussion (tatsaṃbaddhasaṃbhūtatvāt tasmād ity uktam) is about the emphatic claim that the flame comes 'from that very' kāmāvacara fire. evaṃ ('thus') has no function here."
+   },
+   "ms_ref": [
+    {
+     "side": "3.58b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "tasmād evaṃ",
+    "Tib": "de nyid las",
+    "T1559": "從此猛火",
+    "Yaś": "tasmād eva ca (y17498)"
+   },
+   "rationale": "The objection that follows only makes sense if the text said the flame comes 'from that very' burning fire (tasmād eva), which is why Vasubandhu must explain that a flame of the first dhyāna can be said to arise from the kāmāvacara fire. Both Yaśomitra's pratīka and the Tibetan 'de nyid las' read eva. The MS's evaṃ is an easy anusvāra slip. Yaśomitra also has ca ('tasmād eva ca'), which the Tibetan does not render, so it is left out here."
+  },
+  {
+   "page": 179,
+   "pradhan": "yāvat bhājanānāṃ saṃkṣaya eṣa kālaḥ //",
+   "proposed": "yāvat bhājanānāṃ saṃkṣaya eṣa kālaḥ saṃvarttakalpa ityucyate //",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 3.58b line 6: '... saṃkṣaya eṣa kālaḥ saṃvarttakalpa ity ucyate / vivarttakalpaḥ prāg vāyor yāvan naraka-' (OCR the same).",
+    "tib": "s6431 '... snod rnams zad pa'i bar gyi dus de ni 'jig pa'i bskal pa zhes bya'o' = eṣa kālaḥ saṃvartakalpa ity ucyate.",
+    "xuanzang": "如是始從地獄漸減乃至器盡，總名壞劫 ('is called the kalpa of destruction').",
+    "paramartha": "經如此時說名壞劫 ('this time is called the kalpa of destruction').",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Exact parallel immediately after, for the vivarta: 'eṣa kālo vivartakalpa ity ucyate'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.58b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "eṣa kālaḥ saṃvarttakalpa ity ucyate",
+    "Tib": "dus de ni 'jig pa'i bskal pa zhes bya'o",
+    "T1558": "總名壞劫",
+    "T1559": "說名壞劫"
+   },
+   "rationale": "Pradhan's sentence breaks off at 'eṣa kālaḥ' with no predicate. The MS, all three translations and the parallel definition of the vivartakalpa that follows all have 'saṃvarttakalpa ity ucyate'. The words were evidently dropped in Pradhan's copy."
+  },
+  {
+   "page": 179,
+   "pradhan": "tathā saṃvṛtte hi loka ākāśamātrāvaśeṣaściraṃ kālaṃ tiṣṭhati",
+   "proposed": "tathā hi saṃvṛtto loka ākāśamātrāvaśeṣaściraṃ kālaṃ tiṣṭhati",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 3.58b line 7: 'tathā saṃvṛtte hi loka ākāśamātrāvaśeṣaś ciraṃ kā-', so the MS agrees with Pradhan.",
+    "tib": "'de ltar 'jig rten zhig pa ni nam mkha' tsam lus par yun ring du gnas so': 'the world, thus destroyed, remains long with only space left'. The world is the subject (nominative + ni), not a locative absolute.",
+    "xuanzang": "謂此世間災所壞已…唯有虛空: ambiguous.",
+    "paramartha": "世間如此已壞，唯空為餘，於長時住: world as subject of 住.",
+    "yasomitra": "y17518 'tathā hi samvṛtto loka iti vistaraḥ. tatheti yathā varṇitaṃ.'",
+    "pradhan_fn": "fn 6: Y. tathā hi saṃvṛtto.",
+    "other": "With the locative, tiṣṭhati lacks an expressed subject (ākāśamātrāvaśeṣaḥ must then be the subject, 'the remainder of mere space'), which is awkward. With saṃvṛtto loka the sentence is regular: the world, thus destroyed, with only space left, remains a long time."
+   },
+   "ms_ref": [
+    {
+     "side": "3.58b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "tathā saṃvṛtte hi loka",
+    "Tib": "de ltar 'jig rten zhig pa ni",
+    "T1559": "世間如此已壞",
+    "Yaś": "tathā hi samvṛtto loka (y17518)"
+   },
+   "rationale": "Yaśomitra's pratīka reads 'tathā hi saṃvṛtto loka', and the Tibetan and Paramārtha both make the destroyed world the subject of 'remains'. The MS locative saṃvṛtte leaves tiṣṭhati without a natural subject. The MS reading is construable, so this is only possible."
+  },
+  {
+   "page": 179,
+   "pradhan": "mandamandā vāyavaḥ syandante",
+   "proposed": "mandamandā vāyavaḥ spandante",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 3.58b line 8: 'mandamandā vāyavaḥ s?andante'. The conjunct looks more like sya than spa, but the two are very similar in this hand and I cannot decide.",
+    "tib": "'rlung 'jam po 'jam po dag ldang ste' ('gentle winds arise'): does not decide.",
+    "xuanzang": "空中漸有微細風生: does not decide.",
+    "paramartha": "有微細風漸漸而動 ('slight winds gradually move'): closer to spand- 'stir'.",
+    "yasomitra": "y17521 quotes the clause: 'yadākāśe mandamandā vāyavaḥ spandante'.",
+    "pradhan_fn": "none",
+    "other": "spand- 'stir, quiver' suits gentle winds beginning to move; syand- 'flow, trickle' is normally said of liquids."
+   },
+   "ms_ref": [
+    {
+     "side": "3.58b",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "s?andante (sya/spa unclear)",
+    "Tib": "ldang",
+    "T1559": "漸漸而動",
+    "Yaś": "vāyavaḥ spandante (y17521)"
+   },
+   "rationale": "Yaśomitra repeats the clause with spandante, and Paramārtha's 動 'move' fits 'stir' better than 'flow'. sya and spa are easily confused in the script, so Pradhan's syandante may be a misreading. The MS is not decisive, hence only possible."
+  },
+  {
+   "page": 179,
+   "pradhan": "yadviṃśatimantarakalpān vivarttaḥ sthāsyati",
+   "proposed": "yadviṃśatimantarakalpān vivṛttaḥ sthāsyati",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 3.59a line 8: 'vivarttaḥ sthāsyati', with a repha, so the MS agrees with Pradhan.",
+    "tib": "'chags nas bar gyi bskal pa nyi shur 'dug par 'gyur ba' ('having evolved, will remain for twenty intermediate kalpas'): past participle.",
+    "xuanzang": "此後復有二十中劫名成已住 ('having been formed, abides'): participle sense.",
+    "paramartha": "更二十別劫，世間應住: no decisive help.",
+    "yasomitra": "y17547 glosses 'tad upayātaṃ bhavati' as 'ārabdhaṃ vivṛttāvasthānam', i.e. the remaining of the evolved world.",
+    "pradhan_fn": "none",
+    "other": "Parallel formulas in the same section: 'yad ayaṃ loko viṃśatim antarakalpān vivṛtto 'sthāt' (p. 178), 'saṃvṛtto 'sthāt' (p. 179), and later 'viṃśatim antarakalpān vivṛttas tiṣṭhati' (p. 180)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.59a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "vivarttaḥ sthāsyati",
+    "Tib": "chags nas ... 'dug par 'gyur ba",
+    "T1558": "成已住",
+    "Yaś": "vivṛttāvasthānam (y17547)"
+   },
+   "rationale": "The noun vivartaḥ ('evolution') cannot be what 'will remain twenty intermediate kalpas'. The world, having evolved (vivṛttaḥ), will remain, as in the fixed formula vivṛtto 'sthāt / vivṛttas tiṣṭhati. The Tibetan 'chags nas' and Yaśomitra's vivṛttāvasthāna confirm the participle. The MS error is a simple ṛ/ar confusion."
+  },
+  {
+   "page": 180,
+   "pradhan": "aparimitāyuṣāmeva kramatāṃ yāvaddaśavarṣāyuṣo bhavanti",
+   "proposed": "aparimitāyuṣāmeva hrasatāṃ yāvaddaśavarṣāyuṣo bhavanti",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 3.59b line 2: 'aparimitāyuṣām eva kramatāṃ yāvad daśa-', so the MS agrees with Pradhan.",
+    "tib": "D4090 157a-19 'tshe dpag tu med pa nas 'grib pa na tshe lo bcu pa'i bar du 'gyur te'; D4091 'tshe lo dpag tu med pa nyid nas 'grib ste': 'grib = decrease (hras-).",
+    "xuanzang": "not aligned here; the kārikā has 減至壽唯十 ('decreasing to only ten').",
+    "paramartha": "此無量壽眾生，壽命漸減乃至十歲 ('their lifespan gradually decreases down to ten years').",
+    "yasomitra": "y17553 'aparimitāyuṣām eva hrasatāṃ yāvad daśavarṣāyuṣām eko vivṛttāvasthāntarakalpaḥ'.",
+    "pradhan_fn": "fn 2: Y. hrasatāṃ.",
+    "other": "The point is the first antarakalpa, which consists only of a decrease (apakarṣa) from an immeasurable lifespan down to ten years. kramatām ('proceeding/walking') gives no direction."
+   },
+   "ms_ref": [
+    {
+     "side": "3.59b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "kramatāṃ",
+    "Tib": "'grib pa na / 'grib ste",
+    "T1559": "壽命漸減",
+    "Yaś": "hrasatāṃ (y17553)"
+   },
+   "rationale": "The first intermediate kalpa is defined by the decrease of lifespan from immeasurable to ten years. Yaśomitra quotes the phrase with hrasatāṃ, and the Tibetan ('grib) and Paramārtha (減) both translate 'decrease'. The MS/Pradhan kramatāṃ is semantically empty here and probably a corruption (Paramārtha's 漸 may reflect a lost krama-)."
+  },
+  {
+   "page": 180,
+   "pradhan": "viṃśatitama utkarṣa evamapakarṣaḥ/",
+   "proposed": "viṃśatitama utkarṣa eva nāpakarṣaḥ/",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 3.59b line 7: 'viṃśatitama utkarṣa eva nāpakarṣaḥ /' with a clear na before pakarṣaḥ (OCR: eva nāyakarṣaḥ).",
+    "tib": "D4090 157a-30 'bar gyi bskal pa nyi shu pa gcig ni yar skye ba kho na yin gyi mar 'grib pa ni ma yin no'; D4091 '... yar skye ba nyid de mar 'grib pa ni ma yin no' = utkarṣa eva, nāpakarṣaḥ.",
+    "xuanzang": "於十八後，從十歲增極至八萬歲，名第二十劫: only an increase.",
+    "paramartha": "最後一上別劫，即住劫第二十別劫: 'one final ascending kalpa'.",
+    "yasomitra": "not commented (y17559 only quotes the kārikā 'utkarṣa eka').",
+    "pradhan_fn": "fn 5: MS. evam.apakarṣaḥ (Pradhan's report of the MS is evidently wrong; the image shows nā).",
+    "other": "The kārikā says 'utkarṣa ekaḥ', and the prose that follows describes only the rise from ten to eighty thousand years. The first and last kalpas balance (prathamasyāpakarṣakālaḥ paścimasya cotkarṣakālaḥ), so the twentieth has no decrease."
+   },
+   "ms_ref": [
+    {
+     "side": "3.59b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "utkarṣa eva nāpakarṣaḥ",
+    "Tib": "yar skye ba kho na yin gyi mar 'grib pa ni ma yin no",
+    "T1558": "從十歲增極至八萬歲",
+    "T1559": "最後一上別劫"
+   },
+   "rationale": "Pradhan's 'evam apakarṣaḥ' would make the twentieth kalpa also a decrease, which contradicts the kārikā (utkarṣa ekaḥ) and the argument that the last kalpa's increase balances the first's decrease. The MS clearly reads eva nāpakarṣaḥ, and both Tibetan versions translate 'only an increase, not a decrease'."
+  },
+  {
+   "page": 180,
+   "pradhan": "daśavarṣāyuṣkebhyo yāvadaśītivarṣāyuṣāṃ manuṣyāṇāmiti",
+   "proposed": "daśavarṣāyuṣkebhyo yāvadaśītivarṣasahasrāyuṣāṃ manuṣyāṇāmiti",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 3.59b line 7: 'yāvad aśītivarṣāyuṣāṃ manu-', with no sahasra, so the MS agrees with Pradhan.",
+    "tib": "D4090 157a-31 'mi rnams kyi tshe lo bcu pa dag las tshe lo brgyad khri pa'i bar du 'gyur ro' (brgyad khri = 80,000).",
+    "xuanzang": "從十歲增極至八萬歲 (80,000).",
+    "paramartha": "如此若下從八萬乃至十歲 (80,000).",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Same section: 'krameṇāśītivarṣasahasrāyuṣo bhavanti' (s6458) and the kārikā 'te 'śītisahasrād yāvad āyuṣaḥ'. Eighty years is never the upper limit."
+   },
+   "ms_ref": [
+    {
+     "side": "3.59b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "aśītivarṣāyuṣāṃ",
+    "Tib": "tshe lo brgyad khri pa",
+    "T1558": "八萬歲",
+    "T1559": "八萬"
+   },
+   "rationale": "The sentence states the range of the twentieth (ascending) kalpa, from ten years to eighty thousand, as the preceding prose (aśītivarṣasahasrāyuṣaḥ) and the kārikā (aśītisahasrāt) say. All three translations have 80,000. The omission of sahasra, shared by MS and Pradhan, gives a wrong figure (80 years)."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 178,
+   "base": "antarakalpo saṃvarttakalpo",
+   "probably": "antarakalpaḥ saṃvarttakalpo (MS 3.57a l.12 reads antarakalpaḥ)"
+  },
+  {
+   "page": 178,
+   "base": "paranirmitavaśavartisaṃvartnyo",
+   "probably": "paranirmitavaśavartisaṃvartanyo"
+  },
+  {
+   "page": 178,
+   "base": "saṃvṛtto bhavati 4 ⟦s6401⟧ yaduta",
+   "probably": "stray footnote digit; fn 4 belongs to 'bhavanti' below"
+  },
+  {
+   "page": 179,
+   "base": "yāvannaraka saṃbhavaḥ",
+   "probably": "yāvannarakasaṃbhavaḥ"
+  },
+  {
+   "page": 179,
+   "base": "appaṇḍalaṃ",
+   "probably": "abmaṇḍalaṃ / apmaṇḍalaṃ"
+  },
+  {
+   "page": 179,
+   "base": "vivarttaḥ sthāsyati tadupayātaṃ bhavati // ⟦s6450⟧ antaḥkalpo'mitāt yāvaddaśavarṣāyuṣaḥ",
+   "probably": "kārikā number missing after daśavarṣāyuṣaḥ"
+  },
+  {
+   "page": 180,
+   "base": "nātaḥ pareṇa vardhante yāvāneva",
+   "probably": "nātaḥ pareṇa vardhante / yāvāneva"
+  }
+ ],
+ "notes": "MS sides 3.57a–3.60a are legible for this stretch, and every proposal was checked on the image. Kārikā numbers in the transcription (86, 90, 61, 62) look inconsistent; I have not proposed anything on them. Several Pradhan footnotes record Yaśomitra variants that are not improvements (viṃśatim for viṃśaty-, yathāsaṃbhavam, omission of mahā/dvīpāḥ, ekonna-) and were not taken up. Also not proposed: 'tatsaṃbaddhasaṃbhūtatvāt tasmāt tad ity uktam' (the MS 3.58b l.4–5 agrees with Pradhan; Tib 'de nyid las zhes bshad' might point to 'tasmād eva ity uktam'); 'vivartate 'tha' in the kārikā (MS 'tha; Yaś y17322 quotes 'vivartate ca'). Tibetan alignment for s6445/s6446 is merged, and Xuanzang is offset by one sentence in places (e.g. s6391, s6438)."
+}

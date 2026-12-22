@@ -1,0 +1,186 @@
+{
+  "chunk": "p181-183",
+  "proposals": [
+    {
+      "page": 181,
+      "pradhan": "aṣṭakaṃ madhyādvistṛtam",
+      "proposed": "aṣṭakaṃ madhyād vismṛtam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 3.61a line 4: after '...ṇyasaṃkhyaṃ ||' the MS reads 'aṣṭakaṃ madhyād vismṛtaṃ ||' (vi + smṛ clearly, no -st-). OCR 'mahādhyādhisṛtaṃ' is noise.",
+        "tib": "bar gyi gnas brgyad ni ma rnyed do 'the eight intermediate places are not found' = lost, not 'extended'.",
+        "xuanzang": "於此數中忘失餘八 'eight are forgotten'.",
+        "paramartha": "間中有八處忘失 'eight places in between are forgotten'.",
+        "yasomitra": "y17567 pratīka 'aṣṭkaṃ madhyād vismṛtam iti', glossed y17568 'aṣṭau sthānāni ... pramuṣitatvāt na paṭhitāni'.",
+        "pradhan_fn": "fn 5: Y. विस्मृतम्.",
+        "other": "The list gives only 52 names, so 8 of the 60 places are missing; 'forgotten' is what the argument needs."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 4}],
+      "witnesses": {"MS": "madhyād vismṛtaṃ", "Tib": "ma rnyed do", "T1558": "忘失餘八", "T1559": "八處忘失", "Yaś": "aṣṭkaṃ madhyād vismṛtam iti"},
+      "rationale": "'vistṛtam' ('extended') makes no sense: the point is that eight of the sixty numerical places have dropped out of the list. MS, Yaśomitra's pratīka and all three translations agree on vismṛtam."
+    },
+    {
+      "page": 182,
+      "pradhan": "natu naiva parisaṃkhyātuṃ śakyanta iti",
+      "proposed": "na tu naiva sarvathā parisaṃkhyātuṃ śakyanta iti",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.61a lines 5-6: line 5 ends 'na tu naiva sarvathā', line 6 begins 'parisaṃkhyātuṃ śakya(n)ta iti'. 'sarvathā' is clearly written (the OCR also reads it).",
+        "tib": "rnam pa thams cad du yongs su bgrang bar mi nus pas ni ma yin no: 'rnam pa thams cad du' = sarvathā.",
+        "xuanzang": "非諸算計不能數知 ('not that no counting at all can count them'): 諸 broadly reflects 'at all'.",
+        "paramartha": "非一切方便所不能數 '一切' reflects sarvathā.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 非諸算計不能數知 likewise."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 5}, {"side": "3.61a", "line": 6}],
+      "witnesses": {"MS": "na tu naiva sarvathā parisaṃkhyātuṃ śakyanta iti", "Tib": "rnam pa thams cad du yongs su bgrang bar mi nus pas ni ma yin", "T1558": "非諸算計不能數知", "T1559": "非一切方便所不能數"},
+      "rationale": "The MS has sarvathā, and Tibetan (rnam pa thams cad du) and Paramārtha (一切) render it. Vasubandhu's point is that 'asaṃkhyeya' does not mean 'absolutely uncountable'; Pradhan dropped the word."
+    },
+    {
+      "page": 182,
+      "pradhan": "kintu khalu kālaprakarṣeṇaiva",
+      "proposed": "kiṃ nu khalu kālaprakarṣeṇaiva",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.61a line 6: after 'śakyanta iti |' the MS has 'ki(ṃ) nu khalu kālaprakarṣeṇaiva'. The second akṣara is nu (as the OCR reads), not tu, though the image is not perfectly sharp.",
+        "tib": "'o na yang byang chub sems dpa' ... 'tshang rgya bar 'gyur ram zhe na: a question (ram zhe na).",
+        "xuanzang": "何緣菩薩發願長時精進修行方期佛果？ (a question)",
+        "paramartha": "云何復須此最長時修行，方得無上菩提？ (a question)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The reply 'kim etad eva(ṃ) bhaviṣyati / mahatā hi ...' answers a question. 'kintu' ('but') gives no sense after the preceding sentence."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 6}],
+      "witnesses": {"MS": "kiṃ nu khalu", "Tib": "... 'gyur ram zhe na", "T1558": "何緣...？", "T1559": "云何...？"},
+      "rationale": "The sentence is the opponent's question ('Is it really only after such a long time that bodhisattvas awaken?'), as all translations show. kiṃ nu khalu is the usual interrogative opener and is what the MS has. kintu is a misreading."
+    },
+    {
+      "page": 182,
+      "pradhan": "kimetadeva bhaviṣyati",
+      "proposed": "kim etad evaṃ bhaviṣyati",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 3.61a line 7: 'kim etad eva bhaviṣyati'. No anusvāra is visible on va. The MS often omits anusvāra.",
+        "tib": "ci de de ltar 'gyur ram: 'de ltar' = evam ('will this be so?').",
+        "xuanzang": "no direct rendering",
+        "paramartha": "如此事云何不應有？ ('how should such a thing not be?'): 如此 suggests evam.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'kim etad evaṃ bhaviṣyati' is idiomatic: 'Will it [not] be so?' 'etad eva' adds no point here."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 7}],
+      "witnesses": {"MS": "kim etad eva bhaviṣyati", "Tib": "ci de de ltar 'gyur ram", "T1559": "如此事云何不應有"},
+      "rationale": "Tibetan de ltar and Paramārtha's 如此 point to evam. The MS's 'eva' is easily explained by a lost anusvāra. Uncertain, because 'etad eva' can just be construed."
+    },
+    {
+      "page": 182,
+      "pradhan": "mahatāṃ hi puṇyajñānasaṃbhāreṇa",
+      "proposed": "mahatā hi puṇyajñānasaṃbhāreṇa",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 3.61a line 7, end: 'mahatā' with no anusvāra; line 8 continues 'hi puṇyajñānasaṃbhāreṇa'.",
+        "tib": "bsod nams dang ye shes kyi tshogs chen po: chen po qualifies tshogs (saṃbhāra).",
+        "xuanzang": "修大福德智慧資糧: 大 qualifies the equipment.",
+        "paramartha": "由大福德智慧資糧行",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The genitive plural mahatāṃ has nothing to agree with. The instrumental singular agrees with saṃbhāreṇa."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 7}],
+      "witnesses": {"MS": "mahatā hi", "Tib": "tshogs chen po", "T1558": "大福德智慧資糧", "T1559": "大福德智慧資糧"},
+      "rationale": "mahatā must agree with puṇyajñānasaṃbhāreṇa ('by a great equipment of merit and knowledge'). Pradhan's mahatāṃ is an ungrammatical genitive plural. The MS has mahatā."
+    },
+    {
+      "page": 182,
+      "pradhan": "idānīmetacchraddhāsyate",
+      "proposed": "ka idānīm etac chraddhāsyate",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 3.61a line 12: '...syābhimatatvāt | ka idānīm etac chraddhāsyate | satyaṃ duḥśraddhānam...': the akṣara ka before i is clearly written.",
+        "tib": "da ni su zhig 'di la dad par 'gyur zhe na: su zhig = kaḥ.",
+        "xuanzang": "誰信菩薩有如是事？ 誰 = kaḥ",
+        "paramartha": "君此事今何人能信？ 何人 = kaḥ",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The 3rd-person future needs a subject. The reply ('it is hard to believe for the selfish ... but believed by the compassionate') answers 'who will believe this?'."
+      },
+      "ms_ref": [{"side": "3.61a", "line": 12}],
+      "witnesses": {"MS": "ka idānīm etac chraddhāsyate", "Tib": "su zhig 'di la dad par 'gyur", "T1558": "誰信", "T1559": "何人能信"},
+      "rationale": "The objection is 'Who will believe this now?'. The interrogative ka is in the MS, and all three translations render it. Without it the sentence has no subject, and the reply about who does and does not believe loses its point."
+    },
+    {
+      "page": 182,
+      "pradhan": "kiṃ punarutkarṣā buddhā utpadyante 'āhosvidapakarṣāḥ",
+      "proposed": "kiṃ punar utkarṣe buddhā utpadyante āhosvid apakarṣe",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.61b line 7: 'kiṃ punar utkarṣā buddhā utpadyante | āhosvid apakarṣā hi śatād yāvat tadudbhavaḥ ||'. So the MS has -ā in both places and only one 'apakarṣ-' (a haplography of 'apakarṣe | apakarṣe hi'). Pradhan follows the MS's -ā.",
+        "tib": "yar skye ba'i tshe 'byung ngam / 'on te mar 'grib pa'i tshe 'byung: locative of time ('at the time of increase / decrease'), in both D4090 and D4091.",
+        "xuanzang": "為劫增時、為劫減位？ (time)",
+        "paramartha": "為於劫上時諸佛出世、為於劫下時諸佛出世？ (time)",
+        "yasomitra": "Not commented directly, but for the parallel case of pratyekabuddhas y17656: 'utkarṣe 'pi teṣām utpattir na virudhyate'.",
+        "pradhan_fn": "fn 7: MS. आहोस्विदपकर्षा हि; G. Y. तु in place of हि.",
+        "other": "Kārikā 94 'utkarṣe 'py apakarṣe 'pi' (pratyekabuddhas), the answer 'apakarṣe ... tadudbhavaḥ' and the follow-up 'kasmān notkarṣakāle' all use the locative of time."
+      },
+      "ms_ref": [{"side": "3.61b", "line": 7}],
+      "witnesses": {"MS": "utkarṣā buddhā utpadyante āhosvid apakarṣā hi", "Tib": "yar skye ba'i tshe ... mar 'grib pa'i tshe", "T1558": "劫增時、劫減位", "T1559": "劫上時 ... 劫下時", "Yaś": "utkarṣe 'pi (of pratyekabuddhas)"},
+      "rationale": "utkarṣa/apakarṣa are nouns ('period of increase/decrease') and cannot be nominative plural predicates of buddhāḥ. The question asks when buddhas arise, as the locative answer, Tibetan and both Chinese versions show. The MS's -ā is a scribal error, helped by the following buddhā and by the haplography 'apakarṣe | apakarṣe hi' > 'apakarṣā hi'."
+    },
+    {
+      "page": 182,
+      "pradhan": "aśītivarṣaśatāyuṣi prajāyāmapakarṣe ārabdhe",
+      "proposed": "aśītivarṣasahasrāyuṣi prajāyām apakarṣe ārabdhe",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 3.61b line 7, end: the MS clearly reads 'aśītivarṣaśatāyuṣi prajāyām apa-'. So Pradhan follows the MS, and the error is older than the MS.",
+        "tib": "skye dgu rnams kyi tshe lo brgyad khri ba mar 'grib pa nas brtsams pa nas: brgyad khri = 80,000.",
+        "xuanzang": "從此洲人壽八萬歲，漸減乃至壽極百年 (80,000)",
+        "paramartha": "世間人壽八萬歲時，壽減正發 (80,000)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "In the same text the maximum human lifespan, from which the decrease starts, is 80,000 years. The following cakravartin passage has 'nādho 'śītisahasrakāt' and 'yāvad aśītisahasrake' (MS 3.62b lines 10-11), and Xuanzang's kārikā has 減八萬至百."
+      },
+      "ms_ref": [{"side": "3.61b", "line": 7}],
+      "witnesses": {"MS": "aśītivarṣaśatāyuṣi", "Tib": "tshe lo brgyad khri ba", "T1558": "壽八萬歲", "T1559": "人壽八萬歲"},
+      "rationale": "The period of decrease begins when the lifespan is 80,000 years, not 8,000 (aśīti-varṣa-śata). Tibetan and both Chinese translations read 80,000, and the cosmology of the chapter requires it. The MS's śata probably comes from the following 'varṣaśatāyuṣo'."
+    },
+    {
+      "page": 183,
+      "pradhan": "pramāṇarūpārogyabalavṛddhismṛtivīryadhairyabhraṃsāt",
+      "proposed": "pramāṇarūpārogyabalabuddhismṛtivīryadhairyabhraṃsāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 3.62a line 5: '-māṇarūpārogyabalabuddhismṛtivīryadhairya-': the akṣara is clearly bu with u below, then ddhi, i.e. buddhi, not vṛddhi.",
+        "tib": "bong tshod dang / gzugs dang / nad med pa dang / stobs dang / blo dang / dran pa dang / brtson 'grus dang / brtan pa: blo = buddhi.",
+        "xuanzang": "身量色力念智勤勇及無病: 智 = buddhi.",
+        "paramartha": "身量，色無病力智念正勤不動: 智.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'Growth' (vṛddhi) is not a personal quality that degenerates alongside strength, memory and energy. Intelligence is."
+      },
+      "ms_ref": [{"side": "3.62a", "line": 5}],
+      "witnesses": {"MS": "balabuddhismṛti", "Tib": "stobs dang / blo dang / dran pa", "T1558": "力念智", "T1559": "力智念"},
+      "rationale": "The list names faculties of the person that decline. The MS has buddhi, rendered blo and 智 by all translators. vṛddhi is a misreading of the b/v + u akṣara."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 181, "base": "daśa mahāvāhanāni titibhaḥ", "probably": "daśa mahāvāhanāni tiṭibhaḥ (cf. tiṭibhā, mahātiṭibhaḥ immediately after)"},
+    {"page": 182, "base": "utpadyante 'āhosvidapakarṣāḥ", "probably": "utpadyante āhosvid... (stray ')"},
+    {"page": 183, "base": "kasmā-nna śatāt", "probably": "kasmān na śatāt"},
+    {"page": 183, "base": "abhyutsadā bhavanti +", "probably": "abhyutsadā bhavanti / (stray +)"},
+    {"page": 183, "base": "khaḍgaḥ kalpaśatānvayaḥ //64//", "probably": "khaḍgaḥ kalpaśatānvayaḥ // 94 //"},
+    {"page": 183, "base": "caritaḥ khaḍgaṃ viṣāṇakalpo bhavati", "probably": "caritaḥ khaḍgaviṣāṇakalpo bhavati"},
+    {"page": 182, "base": "kecidabhyasta- nairghṛṇyā", "probably": "kecid abhyastanairghṛṇyā"}
+  ],
+  "notes": "All relevant sides (3.60a-3.62b) are on a good negative and legible. Places checked and left alone: (1) 'duḥsamudvejāḥ' (p.182, MS 3.61b l.8): the MS has something like 'duḥsa(ṃ)veyājāḥ/-jñāḥ' (Pradhan fn 8 'duḥsadvegāṃjāḥ'), and Tib skyo bar dka' points to a form of saṃ-vij ('hard to stir to saṃvega', cf. Yaś y17659 'na punaḥ saṃvejanīyāḥ'). Pradhan's samudvejāḥ is probably a conjecture, but I cannot read the MS form securely enough to propose one; an editor may want to consider duḥsaṃvejyāḥ. (2) 'apakarṣe hi śatād' (kārikā): Pradhan fn 7 reports G. and Y. with 'tu'. Not pursued. (3) 'kiṭabhūtatvāt' (Y. kiṭṭa-) is a gemination variant. (4) 'kasmān na śatāt' (MS 3.62a l.2 starts with an unclear 'śtā' with an interlinear correction): Tib brgya las mar 'grib pa'i tshe and Xuanzang 減百 fit 'śatāt' as it stands. The alignment of section 4 is about a sentence off around s6551-s6563 and s6584-s6597, but the Tibetan wording is unambiguous."
+}

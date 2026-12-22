@@ -1,0 +1,290 @@
+[
+ {
+  "id": "h025-0117",
+  "page": 25,
+  "pradhan": "tulyaṃ ca",
+  "reading": "tulyaṃ ceti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 86",
+  "quote": "25. 4 tulyaṃ ca/ tulyaṃ ceti/ 39.11",
+  "others": [],
+  "n": 92
+ },
+ {
+  "id": "h025-0118",
+  "page": 25,
+  "pradhan": "naiṣyandikā",
+  "reading": "naiḥṣyandikāḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 86",
+  "quote": "25. 6 naiḥṣyandikā naiḥṣyandikāḥ 39.13",
+  "others": [],
+  "n": 93
+ },
+ {
+  "id": "h025-0119",
+  "page": 25,
+  "pradhan": "kati dravayuktāḥ",
+  "reading": "kati dravyayuktāḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 86",
+  "quote": "H 25. 6 dravayuktāḥ dravyayuktāḥ 39.14",
+  "others": [
+   "Sakurabe 1969",
+   "Hirakawa 1973"
+  ],
+  "n": 94
+ },
+ {
+  "id": "p025-027-01",
+  "page": 25,
+  "pradhan": "bhavatu phalahetau phalopacāro",
+  "reading": "bhavatu vā hetau phalopacāro",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 86",
+  "quote": "25.12 bhavatu phalahetau bhavatu vā hetau 39.20",
+  "others": [],
+  "n": 95
+ },
+ {
+  "id": "h025-0123",
+  "page": 25,
+  "pradhan": "mahābhūtāni",
+  "reading": "bhūtāni",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 86",
+  "quote": "25.21 mahābhūtāni bhūtāni 40.14",
+  "others": [],
+  "n": 96
+ },
+ {
+  "id": "p025-027-04",
+  "page": 27,
+  "pradhan": "cittasyāśrayabhāvena pratyāsannatvāt",
+  "reading": "cittasyāśrayabhāvena pratyāsannabhāvāt",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 66, n. 11",
+  "quote": "Ms:pratyāsannabhāvāt·/, PR:pratyāsannatvāt/.",
+  "others": [],
+  "n": 97
+ },
+ {
+  "id": "h027-0128",
+  "page": 27,
+  "pradhan": "vā, evaṃ 3 sa",
+  "reading": "vā sa",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 27)",
+  "quote": "",
+  "others": [],
+  "n": 98
+ },
+ {
+  "id": "p028-030-01",
+  "page": 28,
+  "pradhan": "yad dṛṣṭvā rūpāṇi niruddhaṃ nirudhyate",
+  "reading": "yad adṛṣṭvā rūpāṇi niruddhaṃ nirudhyate",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 67, n. 8",
+  "quote": "Ms: sic, PR: yad dṛṣṭvā rūpāṇi. T: gzugs rnams ma mthoṅ bar ... gaṅ yin pa; Z(170a",
+  "others": [
+   "Sakurabe 1969",
+   "Hirakawa 1973"
+  ],
+  "n": 99
+ },
+ {
+  "id": "h028-0130",
+  "page": 28,
+  "pradhan": "nyāyya",
+  "reading": "nyāyaḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 28)",
+  "quote": "",
+  "others": [],
+  "n": 100
+ },
+ {
+  "id": "h028-0131",
+  "page": 28,
+  "pradhan": "atideśa",
+  "reading": "evātideśaḥ",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 28)",
+  "quote": "",
+  "others": [],
+  "n": 101
+ },
+ {
+  "id": "p028-030-05",
+  "page": 29,
+  "pradhan": "tatsamanvāgataṃ rūpaṃ kāyavākkarma",
+  "reading": "tatsamanvāgamāt / rūpaṃ kāyavākkarma",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 29)",
+  "quote": "",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 102
+ },
+ {
+  "id": "p028-030-06",
+  "page": 29,
+  "pradhan": "pañca satkāryadṛṣṭyādikā dṛṣṭayaḥ",
+  "reading": "pañca satkāyadṛṣṭyādikā dṛṣṭayaḥ",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 29)",
+  "quote": "",
+  "others": [],
+  "n": 103
+ },
+ {
+  "id": "h029-0135",
+  "page": 29,
+  "pradhan": "sameghāmegharātridivarūpadarśanavat",
+  "reading": "sameghāmegharātriṃdivarūpadarśanavat",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 29)",
+  "quote": "",
+  "others": [],
+  "n": 104
+ },
+ {
+  "id": "p028-030-08",
+  "page": 29,
+  "pradhan": "santīrikā hi dṛṣṭirupadhyāna pravṛttatvāt",
+  "reading": "santīrikā hi dṛṣṭirupanidhyānapravṛttatvāt",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 29)",
+  "quote": "",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 105
+ },
+ {
+  "id": "h030-0137",
+  "page": 30,
+  "pradhan": "",
+  "reading": "tasmād asau na",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 30)",
+  "quote": "",
+  "others": [],
+  "n": 106
+ },
+ {
+  "id": "p028-030-10",
+  "page": 30,
+  "pradhan": "paśyatīti śakyamavijñātum",
+  "reading": "paśyatīti śakyamavasātum",
+  "in_text": true,
+  "src": null,
+  "ref": "text (Pradhan p. 30)",
+  "quote": "",
+  "others": [],
+  "n": 107
+ },
+ {
+  "id": "h030-0140",
+  "page": 30,
+  "pradhan": "rāśrayeṇaikaviṣaya",
+  "reading": "rāśrayeṇa sahaikaviṣaya",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 30)",
+  "quote": "",
+  "others": [
+   "Hirakawa 1973"
+  ],
+  "n": 108
+ },
+ {
+  "id": "h030-0142",
+  "page": 30,
+  "pradhan": "tatropapadyata",
+  "reading": "tatrotpadyata",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 30)",
+  "quote": "",
+  "others": [],
+  "n": 109
+ },
+ {
+  "id": "h030-0143",
+  "page": 30,
+  "pradhan": "vijānāti",
+  "reading": "vijñānāti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 72",
+  "quote": "Ejima's text: na ca mano dharmān vijñānāty atītatvāt",
+  "others": [],
+  "n": 110
+ },
+ {
+  "id": "p028-030-13",
+  "page": 30,
+  "pradhan": "cakṣurjñeyāni rūpāṇīṣṭāni",
+  "reading": "cakṣurvijñeyāni rūpāṇīṣṭāni",
+  "in_text": true,
+  "src": null,
+  "ref": "p. 72, n. 4",
+  "quote": "Ms: cakṣurjñeyāni. T(P 52a6; D 48a7): mig gi rnam par śes pas (“rnam par śes pas” omitted in P) śes par bya baḥi (= cakṣurvijñānavijñeyāni; or = cakṣurvijñeyāni, if P is correct); Z(171a3) and X(11a13): 眼所識 (= cakṣurvijñeyāni). SM(144a2), PV(100b8) and YM(81.25): mig gi rnam par śes par bya baḥi, or cakṣurvijñeyāni). Logically suffices “cakṣurvijñeyāni”. See the next note.",
+  "others": [],
+  "n": 111
+ },
+ {
+  "id": "h031-0145",
+  "page": 31,
+  "pradhan": "vijānātītyapi",
+  "reading": "vijānātītyapīti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 72, n. 11",
+  "quote": "Ms: vi⟨jña⟩jānatīty=apīti/.",
+  "others": [],
+  "n": 112
+ },
+ {
+  "id": "h031-0146",
+  "page": 31,
+  "pradhan": "vaktavyam",
+  "reading": "vaktavyamiti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "p. 72, n. 12",
+  "quote": "“iti” is added by the present editor.",
+  "others": [],
+  "n": 113
+ },
+ {
+  "id": "h031-0147",
+  "page": 31,
+  "pradhan": "",
+  "reading": "iti",
+  "in_text": true,
+  "src": "prior",
+  "ref": "text (Pradhan p. 31)",
+  "quote": "",
+  "others": [],
+  "n": 114
+ }
+]

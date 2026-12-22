@@ -1,0 +1,243 @@
+{
+  "chunk": "p238-240",
+  "proposals": [
+    {
+      "page": 238,
+      "pradhan": "vāgduścaritamapi yadeva praśādaṃ tatkarmapatha uktaṃ",
+      "proposed": "vāgduścaritam api yad eva pragāḍhaṃ tat karmapatha uktaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.39a line 7 (row 5 L), start of the line: '...deva pragāḍhaṃ tatkarmapatha uktaṃ'. I read pra-gā-ḍhaṃ (gā, then ḍha with anusvāra). There is no śa akṣara. The OCR 'puṇādaṃ' is noise.",
+        "tib": "ngag gi nyes par spyad pa yang tshabs po che gang yin pa de kho na ... las kyi lam du bshad: 'only the vocal misconduct that is grave/severe'. tshabs po che = pragāḍha.",
+        "xuanzang": "語惡業道於語惡行，不攝加行後起及輕: the light (輕) ones are excluded, so the included ones are the grave ones.",
+        "paramartha": "no help (sentence not rendered separately)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563: 若語惡行過失尤重，說為業道 ('vocal misconduct whose fault is especially heavy'). The parallel sentence about bodily misconduct selects the most gross (audārika) kind. 'praśāda' gives no sense here."
+      },
+      "ms_ref": [{"side": "4.39a", "line": 7}],
+      "witnesses": {"MS": "pragāḍhaṃ", "Tib": "tshabs po che", "T1558": "(excludes 輕)", "T1563": "過失尤重"},
+      "rationale": "Only the grave forms of vocal misconduct are counted as karmapathas. 'praśādaṃ' makes no sense. The MS has pragāḍhaṃ, and Tibetan tshabs po che and Saṅghabhadra's 過失尤重 translate exactly that."
+    },
+    {
+      "page": 238,
+      "pradhan": "manoduścaritasya ca pradeśacetanā",
+      "proposed": "manoduścaritasya ca pradeśaś cetanā",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.39a line 8 (row 5 R), beginning: 'sya ca pradeśa cetanā /'. No visarga or ś is visible after pradeśa. The MS has dropped the sandhi consonant and has not written a compound.",
+        "tib": "yid kyi nyes par spyad pa'i phyogs sems pa yang ma bsdus so: 'a part of mental misconduct, [namely] cetanā, is not included'. phyogs and sems pa are in apposition.",
+        "xuanzang": "意惡業道於意惡行，不攝惡思及輕貪等: the part not included is 惡思 (cetanā).",
+        "paramartha": "於惡行別立意惡行一分名故意: 'one part (pradeśa) of mental misconduct, namely 故意 (cetanā)'",
+        "yasomitra": "y21118 'manoduścaritasya ca pradeśaś cetanā. na saṃgṛhīteti vartate.'",
+        "pradhan_fn": "fn 4 'Y. pradeśaḥ' (its marker is misplaced after bandhanādiḥ in our transcription, but it belongs here)",
+        "other": "This parallels 'kāyaduścaritasya pradeśo na saṃgṛhītaḥ' just before and 'manaḥsucaritasya cetanā' just after: pradeśa is the subject and cetanā names it. In 'pradeśacetanā' the compound gives a wrong analysis ('the cetanā of a part')."
+      },
+      "ms_ref": [{"side": "4.39a", "line": 8}],
+      "witnesses": {"MS": "pradeśa cetanā", "Tib": "phyogs sems pa", "T1559": "一分名故意", "Yaś": "pradeśaś cetanā (y21118)"},
+      "rationale": "The excluded portion of mental misconduct is cetanā itself, as the apposition in Tibetan, Paramārtha and Yaśomitra's verbatim pratīka show. Pradhan's compound pradeśacetanā misanalyses it. Pradhan's own footnote records Y.'s pradeśaḥ."
+    },
+    {
+      "page": 239,
+      "pradhan": "paryavasthānena pramādena vā ghanarasena",
+      "proposed": "paryavasthānena prasādena vā ghanarasena",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.39b line 7 (row 5 L): 'di tīvreṇa paryavasthānena prasādena vā ghanarasena prayo-'. The akṣara is sā, not mā. The OCR also reads prasādena.",
+        "tib": "kun nas dkris pa drag po'am / rab tu dang ba lhur len pa chen pos: rab tu dang ba = prasāda",
+        "xuanzang": "若猛利纏淳淨心起則有無表: 淳淨心 = intense pure (prasāda) mind, contrasted with 猛利纏",
+        "paramartha": "若最重上心、惑所污惑蜜味心，清淨作方便加行: 清淨 = prasāda",
+        "yasomitra": "y21157-60 glosses paryavasthāna (āhrīkyādi) and ghanarasa (ghanavega) only",
+        "pradhan_fn": "none",
+        "other": "The sāmantakas belong to both bad and good karmapathas. Intense paryavasthāna covers the bad ones and prasāda the good ones. 'pramāda' (heedlessness) does not form this pair and would not produce avijñapti."
+      },
+      "ms_ref": [{"side": "4.39b", "line": 7}],
+      "witnesses": {"MS": "prasādena", "Tib": "rab tu dang ba", "T1558": "淳淨心", "T1559": "清淨"},
+      "rationale": "The preparatory act produces avijñapti only when it is undertaken with intense defilement (for the bad paths) or with strong faith/clarity (for the good ones). The MS and all three translations have prasāda. Pradhan's pramādena is a misreading."
+    },
+    {
+      "page": 239,
+      "pradhan": "yadā tāvadiha kaścit paśuṃ hantukāmo",
+      "proposed": "yathā tāvad iha kaścit paśuṃ hantukāmo",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.39b line 10 (row 7), middle: '...vyavasthānaṃ yathā tāvad iha kaścit paśuṃ'. The second akṣara is a clear tha, not da (the OCR also has yathā).",
+        "tib": "'di ltar re zhig 'di na kha cig ... = yathā tāvad iha kaścit",
+        "xuanzang": "且不善中最初殺業，如屠羊者...: 如 = yathā",
+        "paramartha": "譬如有人欲殺禽獸: 譬如 = yathā",
+        "yasomitra": "y21172 applies the same pattern to theft and opens 'yathā tāvad iha kaścit parasvaṃ hartukāmo maṃcād utthiṣṭhati...'",
+        "pradhan_fn": "none",
+        "other": "The sentence is an illustration answering 'atha kuto yāvad eṣāṃ ... vyavasthānam'. The correlative 'yāvan na ... tāvat prayogaḥ' follows inside it, so 'yadā' has no correlative of its own."
+      },
+      "ms_ref": [{"side": "4.39b", "line": 10}],
+      "witnesses": {"MS": "yathā tāvad", "Tib": "'di ltar re zhig", "T1558": "如", "T1559": "譬如", "Yaś": "yathā tāvad iha kaścit (y21172)"},
+      "rationale": "The passage introduces an example, and the MS, all translations and Yaśomitra's model sentence have yathā. With Pradhan's yadā the clause would need a tatā/tadā correlative that is not there."
+    },
+    {
+      "page": 240,
+      "pradhan": "vaibhāṣikī yo 'rthavirodho",
+      "proposed": "vaibhāṣikīyo 'rthavirodho",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.40b line 1 (row 1), right half: '...prayogaśabdenoktam iti vaibhāṣikīyo 'rthavirodho 'maulasyaiva tadānīm aviruddhatvāt'. The script is continuous, so the MS does not settle the word division by itself.",
+        "tib": "... zhes bya ba bye brag tu smra ba'i don ni 'gal te: 'the Vaibhāṣika interpretation is contradicted'",
+        "xuanzang": "又應違害毘婆沙師釋本論中加行未息",
+        "paramartha": "此文句與毘婆沙義相違",
+        "yasomitra": "y21199-21203: 'vaibhāṣikair asya śāstravākyasyaivam artho vyākhyātaḥ ... asyārthasya virodhaḥ'. He explains 'the meaning given by the Vaibhāṣikas' and its 'virodha'.",
+        "pradhan_fn": "fn 2 (MS has śabda extra, cancelled) and fn 3 (MS ...maviruddhatvāt) concern the neighbouring words",
+        "other": "Pradhan's 'vaibhāṣikī yo' leaves a stray feminine nominative and a relative pronoun without a correlative. vaibhāṣikīya is a regular adjective ('of the Vaibhāṣikas')."
+      },
+      "ms_ref": [{"side": "4.40b", "line": 1}],
+      "witnesses": {"MS": "vaibhāṣikīyo 'rthavirodho", "Tib": "bye brag tu smra ba'i don ni 'gal", "T1559": "與毘婆沙義相違", "Yaś": "vaibhāṣikair ... artho vyākhyātaḥ ... asyārthasya virodhaḥ"},
+      "rationale": "The sense is 'the Vaibhāṣikas' interpretation (that pṛṣṭha is meant by the word prayoga) is in contradiction, since the maula is not yet ceased then'. That needs the single adjective vaibhāṣikīyaḥ. Pradhan's division into 'vaibhāṣikī yo' yields no grammatical sentence."
+    },
+    {
+      "page": 240,
+      "pradhan": "tadubhayaṃ karmapathaḥ syāt karmapatho'pyanyasya prayogaḥ pṛṣṭhaṃ ca bhavati",
+      "proposed": "tad ubhayaṃ karmapathaḥ syāt / karmapatho 'py anyasya prayogaḥ pṛṣṭhaṃ ca bhavati",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.40b line 4 (row 3 R): 'tad ubhayaṃ karmapathaḥ syāt karmapatho 'py anyasya prayogaḥ / pṛṣṭhaṃ ca bhavati /'. There is no daṇḍa after syāt (written in sandhi syātkarma-).",
+        "tib": "de'i phyir sbyor ba'i 'bras bu yongs su rdzogs pa'i tshe gnyi ga las kyi lam yin no / las kyi lam gzhan gyi sbyor ba'am mjug las kyi lam gzhan yin pa yang yod dam zhe na / yod de: two sentences",
+        "xuanzang": "此二俱成根本業道。 又諸業道展轉相望，容有互為加行後起: new sentence with 又",
+        "paramartha": "此二成業道。 業道者，有時是餘業道前分，或是餘業道後分: new sentence",
+        "yasomitra": "y21231-32 ends the first sentence with syāt: 'tad ubhayaṃ ... karmapathaḥ syād yujyetety arthaḥ'",
+        "pradhan_fn": "none",
+        "other": "The first clause concludes the debate on maula vijñapti/avijñapti. The second opens a new topic, that one karmapatha can be the preparation or sequel of another, which the next sentences illustrate ('prāṇātipātasya daśāpi karmapathāḥ prayogaḥ')."
+      },
+      "ms_ref": [{"side": "4.40b", "line": 4}],
+      "witnesses": {"MS": "syāt karmapatho 'py (no daṇḍa)", "Tib": "... yin no / las kyi lam gzhan gyi ...", "T1558": "此二俱成根本業道。又諸業道...", "T1559": "此二成業道。業道者...", "Yaś": "karmapathaḥ syād yujyeta"},
+      "rationale": "Without a stop, the conclusion of the debate runs into the start of a new topic. All three translations and Yaśomitra's gloss (which ends the first sentence at syāt) place a sentence boundary after syāt."
+    },
+    {
+      "page": 240,
+      "pradhan": "baliṃ kuryāt parakīyaṃ kṛtvā",
+      "proposed": "baliṃ kuryāt parakīyaṃ hṛtvā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.40b line 6 (row 4 R): 'paśunā baliṃ kuryāt para[string-hole gap]kīyaṃ ?ṛtvā'. The akṣara before -tvā is blurred, and k- and h- with ṛ are hard to tell apart here. It looks more like kṛ, so the MS probably agrees with Pradhan. Uncertain.",
+        "tib": "gzhan gyi nor 'phrogs nas phyugs kyis gtor ma byed pa: 'having stolen another's property, makes an offering with an animal'. 'phrogs = hṛ.",
+        "xuanzang": "或盜他物以資殺事: theft",
+        "paramartha": "或由偷他物: theft",
+        "yasomitra": "y21234, applying the bhāṣya's example to theft: 'parakīyaṃ hṛtvā tena paśunā baliṃ kuryāt'",
+        "pradhan_fn": "none",
+        "other": "The passage shows that all ten paths can be the prayoga of killing, each named in turn: prāṇātipāta (paśunā baliṃ), adattādāna (parakīyaṃ hṛtvā), kāmamithyācāra (dāreṣu...), the four vocal paths, abhidhyā, vyāpāda, mithyādṛṣṭi. With 'kṛtvā' theft drops out of the list."
+      },
+      "ms_ref": [{"side": "4.40b", "line": 6}],
+      "witnesses": {"MS": "parakīyaṃ kṛtvā (?; blurred)", "Tib": "gzhan gyi nor 'phrogs nas", "T1558": "盜他物", "T1559": "偷他物", "Yaś": "parakīyaṃ hṛtvā (y21234)"},
+      "rationale": "The list must include adattādāna as a preparation of killing. Tibetan, both Chinese versions and Yaśomitra's reworking of this very sentence have 'having stolen'. 'parakīyaṃ kṛtvā' is a k/h confusion that removes the theft."
+    },
+    {
+      "page": 240,
+      "pradhan": "abhidhyāṃ ca tatsva kuryāttatraiva",
+      "proposed": "abhidhyāṃ ca tatsve kuryāt tatraiva",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.40b line 8 (row 5 R): '...kalperan / abhidhyāṃ ca tatsva kuryāt tatraiva ca vyāpādaṃ'. I see no e-mātrā on sva, so the MS reads tatsva, as Pradhan reports.",
+        "tib": "de'i nor la brnab sems byed pa: 'covets his property'. The locative la gives the object of covetousness.",
+        "xuanzang": "或於彼財心生貪著",
+        "paramartha": "或於彼起不平貪",
+        "yasomitra": "y21238 'abhidhyāṃ ca tatsve kuryāt'",
+        "pradhan_fn": "fn 6 'Y. tatsve'",
+        "other": "The parallel 'tatraiva ca vyāpādaṃ' also uses a locative for the object. 'tatsva' as a stem form gives no construction."
+      },
+      "ms_ref": [{"side": "4.40b", "line": 8}],
+      "witnesses": {"MS": "tatsva", "Tib": "de'i nor la", "T1558": "於彼財", "Yaś": "tatsve"},
+      "rationale": "The object of covetousness must be in the locative ('toward his property'), parallel to 'tatraiva ca vyāpādam'. Yaśomitra has tatsve, and Tibetan and Xuanzang render a locative. The MS's tatsva has lost the final -e."
+    },
+    {
+      "page": 240,
+      "pradhan": "krītārthaṃ ca prāṇinaṃ",
+      "proposed": "krīḍārthaṃ ca prāṇinaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.41a line 2 (row 2): '...taccharīrāvayavārtham arthārthaṃ krīḍārthaṃ ca prāṇinaṃ jīvitād vyaparopayati'. The akṣara after krī is ḍā (the curled ḍa), not tā.",
+        "tib": "rtsed mo'i phyir ram: 'for sport'",
+        "xuanzang": "或為戲樂",
+        "paramartha": "為戲樂等事",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 also has 或為戲樂. 'krītārtham' ('for the sake of what is bought') is not a motive in this list of greed-born killings."
+      },
+      "ms_ref": [{"side": "4.41a", "line": 2}],
+      "witnesses": {"MS": "krīḍārthaṃ", "Tib": "rtsed mo'i phyir", "T1558": "戲樂", "T1559": "戲樂", "T1563": "戲樂"},
+      "rationale": "One kills out of greed for the body parts, for wealth, or for sport. Every translation has 'sport', and the MS has krīḍārthaṃ. Pradhan's krītārthaṃ is a ḍ/t misreading."
+    },
+    {
+      "page": 240,
+      "pradhan": "jīvitādvyaparopayati ātmasuhṛtparitrāṇāya /",
+      "proposed": "jīvitād vyaparopayati ātmasuhṛtparitrāṇāya vā /",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.41a line 2 (row 2): 'ātmasuhṛtparitrāṇāya vā //', with vā clearly written before the double daṇḍa.",
+        "tib": "bdag gam mdza' bo yongs su bskyab pa'i phyir: the 'am/ram series continues, so this is one more alternative",
+        "xuanzang": "或為拔濟親友自身: 或",
+        "paramartha": "或為救濟自身及自眷屬: 或",
+        "yasomitra": "y21278 in the parallel for the vocal paths: 'ātmasuhṛtparitrāṇārthaṃ vā'",
+        "pradhan_fn": "none",
+        "other": "Without vā, 'ātmasuhṛtparitrāṇāya' hangs after the verb as an unconnected purpose clause. With vā it is the fourth alternative motive."
+      },
+      "ms_ref": [{"side": "4.41a", "line": 2}],
+      "witnesses": {"MS": "ātmasuhṛtparitrāṇāya vā", "Tib": "... phyir (series with 'am)", "T1558": "或為拔濟親友自身", "T1559": "或為救濟自身", "Yaś": "ātmasuhṛtparitrāṇārthaṃ vā (y21278)"},
+      "rationale": "Protecting oneself or friends is a separate, alternative motive for killing. The MS's vā marks this, and all the translations render it with 'or'. Pradhan has dropped the particle."
+    },
+    {
+      "page": 240,
+      "pradhan": "dveṣajo yathā vairanipīḍanārtham",
+      "proposed": "dveṣajo yathā vairaniryātanārtham",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.41a line 2 (row 2), right half: 'dveṣajo yathā vairaniryātanārtham /'. I read nir-yā-ta-nā. The OCR has 'vairaniryatinārtham'. On 4.41b line 3 (p. 241, for kāmamithyācāra) the MS again has vairaniryātanārtham.",
+        "tib": "khon las nges par 'byung bar bya ba'i phyir: 'in order to discharge (niryātana) enmity'",
+        "xuanzang": "如為除怨",
+        "paramartha": "如為報怨: 'to requite enmity'",
+        "yasomitra": "y21279, giving the dveṣaja motive for the vocal paths 'pūrvavat' (i.e. as for killing): 'dveṣajāḥ vairaniryātanārthaṃ'",
+        "pradhan_fn": "none",
+        "other": "vairaniryātana ('requital of enmity, revenge') is the standard expression. vairanipīḍana is unattested."
+      },
+      "ms_ref": [{"side": "4.41a", "line": 2}],
+      "witnesses": {"MS": "vairaniryātanārtham", "Tib": "khon las nges par 'byung bar bya ba'i phyir", "T1558": "為除怨", "T1559": "為報怨", "Yaś": "vairaniryātanārthaṃ (y21279)"},
+      "rationale": "The MS, Tibetan (nges par 'byung ba = niryātana), Paramārtha and Yaśomitra's reference back to this passage all have 'requital of enmity'. The same correction applies to 'yadvairanipīḍanārtham' on p. 241 (4.41a line 9)."
+    },
+    {
+      "page": 240,
+      "pradhan": "manuṣyāṇāmupaghātāpakā hantavyāḥ",
+      "proposed": "manuṣyāṇām upatāpakā hantavyāḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.41a line 6 (row 4 R): 'manuṣyāṇām upaghātāyakā(?) hantavyāḥ'. I see u-pa-ghā-tā followed by an akṣara that is ya or pa (not distinguishable in this hand) and kā. The MS thus has the same overlong form as Pradhan.",
+        "tib": "mi rnams la gdung bar byed pa yin pas gsad par bya'o: gdung bar byed pa = upatāpaka ('tormenting')",
+        "xuanzang": "為人毒害",
+        "paramartha": "恒能傷害人",
+        "yasomitra": "not commented (y21252 only glosses tryambukāḥ)",
+        "pradhan_fn": "none",
+        "other": "'upaghātāpaka' is not a word. It looks like a conflation of upatāpaka (supported by Tibetan) and upaghātaka (closer to the Chinese 害). Either repair gives the needed sense of 'harmful to humans'."
+      },
+      "ms_ref": [{"side": "4.41a", "line": 6}],
+      "witnesses": {"MS": "upaghātā?akā", "Tib": "gdung bar byed pa", "T1558": "為人毒害", "T1559": "傷害人"},
+      "rationale": "Pradhan prints, after the MS, a non-word. Tibetan gdung bar byed pa points to upatāpakāḥ. upaghātakāḥ is the alternative. Either way the transmitted form needs correcting, but which word to choose is uncertain."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 238, "base": "ka thaṃ samyagdṛṣṭi", "probably": "kathaṃ samyagdṛṣṭi"},
+    {"page": 238, "base": "kāmamithyācā- ro", "probably": "kāmamithyācāro"},
+    {"page": 239, "base": "gacchatyāmṛśa-ti", "probably": "gacchatyāmṛśati"},
+    {"page": 239, "base": "tata ūrdhvaṃ mavijñaptikṣaṇāḥ", "probably": "tata ūrdhvamavijñaptikṣaṇāḥ (footnote 8 marker lost)"},
+    {"page": 240, "base": "jīvitādvya- paropito", "probably": "jīvitādvyaparopito"},
+    {"page": 240, "base": "dharmapāṭhakaprāmāṇyāddhisatām", "probably": "dharmapāṭhakaprāmāṇyāddhiṃsatām (anusvāra lost; MS per fn 9 ...diṃśatām)"},
+    {"page": 240, "base": "dharmabuddhyā' rājñāṃ", "probably": "dharmabuddhyā rājñāṃ (stray mark)"}
+  ],
+  "notes": "Sides 4.38b–4.41a are legible; I checked the readings that matter on the images. (1) tatkṣaṇikā vā 'vijñaptir (p. 239 and the quotation on p. 240): the MS (4.40a line 3) has vā like Pradhan. Yaś's paraphrases (y21179, y21196) and the Tibetan (dang) have ca, which fits the later 'tad ubhayaṃ karmapathaḥ' better. I did not propose a change because the MS supports vā and Yaś himself uses vā in the parallel at y21302. (2) yāvac ca taṃ paśuṃ (p. 239): the MS (4.40a line 4) appears to read yāvad dhataṃ paśuṃ, as Pradhan's fn 11 reports for D. Tibetan phyugs de'i supports taṃ, so I left it. kuṣṇāti is sound: it is root kuṣ, 'to tear out', and Yaś has koṣaṇaṃ at y21163. (3) kliṣṭaś cānyo 'pi bandhanādiḥ: Yaś glosses vadhabandhanādi (y21115), but that is his gloss, and the MS has bandhanādi. No change. (4) The same vairanipīḍana → vairaniryātana correction recurs on p. 241. (5) The translation alignment is roughly right but often one sentence off around s8539–s8547 (s8539 is missing)."
+}

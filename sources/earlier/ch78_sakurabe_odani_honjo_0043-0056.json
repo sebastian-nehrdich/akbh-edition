@@ -1,0 +1,296 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  43,
+  56
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 102,
+ "items": [
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "1 (sec. 2)",
+   "quote": "draṣyataḥ は平川索引により dravyataḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 400,
+   "pradhan_line": 1,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "dravyataḥ ṣoḍaśākārāḥ",
+   "new": "dravyataḥ ṣoḍaśākārāḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints draṣyataḥ (Devanagari OCR shows द्रष्टव्यतः); our transcription already reads dravyataḥ."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "2 (sec. 2)",
+   "quote": "tat は tatra に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 400,
+   "pradhan_line": 2,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "tatpratyayādhīnatvāt anityam",
+   "new": "tatra pratyayādhīnatvāt anityam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker is in the 本論 translation of AKBh 400,2 (first explanation of the 16 ākāras)."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "4 (sec. 2)",
+   "quote": "agni- チベット訳と真諦訳により agnitraya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 400,
+   "pradhan_line": 6,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "agninirvāpaṇāt śāntaḥ",
+   "new": "agnitrayanirvāpaṇāt śāntaḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription reads agninirvāpaṇāt; the Devanagari OCR of Pradhan's page shows अभिनिर्वापणात्. AKVy (note 22, 三火が消える) supports agnitraya-."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "10 (sec. 2)",
+   "quote": "api tu は平川索引により api nu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 401,
+   "pradhan_line": 4,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "apitu syām apītthaṃ",
+   "new": "api nu syām apītthaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Sūtra quotation (tṛṣṇāvicarita)."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "14 (sec. 2)",
+   "quote": "心・心所相応義における「体平等」の原則による。prajñāntarāsaṃyogāt は prajñāntarāsaṃprayogāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 401,
+   "pradhan_line": 18,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "prajñāntarāsaṃyogāt",
+   "new": "prajñāntarāsaṃprayogāt",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Doctrinal argument (dravyasamatā principle of saṃprayoga)."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "66",
+   "note": "15 (sec. 2)",
+   "quote": "ālambanā は平川索引により anālambanā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 402,
+   "pradhan_line": 4,
+   "cited_ref": "本論 (AKBh, 399,19) section 2 十智とその行相",
+   "old": "/ ālambanā ākāryanta eveti",
+   "new": "/ anālambanā ākāryanta eveti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 所縁を有せぬ〔諸法〕は、ただ、行相として取られるのみである."
+  },
+  {
+   "jp_page": 46,
+   "printed_page": "69",
+   "note": "56 (sec. 2)",
+   "quote": "根品第六四頌cd参照。ただし AKBh, 101, 18f を jāyante/ yathā-vihitebhya eva hetu-pratyayebhyo bhāvā... īśvara-puruṣa-pradhānâdi ekaṃ kāraṇam/ のように訂正せねばならない。それに基づいて櫻部『倶舎論の研究』四〇〇頁一二〜一六行訳文も次のように訂正する必要がある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 101,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh, 101, 18f",
+   "old": "yathāvihitameva/ āha tu pratyayebhyo bhāvā",
+   "new": "yathāvihitebhya eva hetupratyayebhyo bhāvā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note in the AKVy section, but it explicitly corrects AKBh 101,18f (sentence boundary moved: jāyante / yathāvihitebhya eva hetupratyayebhyo bhāvā upajāyante ... kāraṇam / iti ko 'tra hetuḥ). Pradhan prints 'yathāvihitameva / yadi tu pratyayebhyo'; our transcription has 'āha tu' for Pradhan's 'yadi tu'. The book's reading drops 'yadi tu' and joins yathāvihita- with hetupratyayebhyaḥ."
+  },
+  {
+   "jp_page": 46,
+   "printed_page": "69",
+   "note": "56 (sec. 2)",
+   "quote": "根品第六四頌cd参照。ただし AKBh, 101, 18f を jāyante/ yathā-vihitebhya eva hetu-pratyayebhyo bhāvā... īśvara-puruṣa-pradhānâdi ekaṃ kāraṇam/ のように訂正せねばならない。それに基づいて櫻部『倶舎論の研究』四〇〇頁一二〜一六行訳文も次のように訂正する必要がある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 101,
+   "pradhan_line": 19,
+   "cited_ref": "AKBh, 101, 18f",
+   "old": "īśvarapuruṣapradhānādikaṃ kāraṇamiti",
+   "new": "īśvarapuruṣapradhānādi ekaṃ kāraṇam iti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Second part of the same correction of AKBh 101,18f: pradhānādikaṃ -> pradhānādi ekaṃ, with a daṇḍa after kāraṇam."
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "72",
+   "note": "1 (sec. 3(1))",
+   "quote": "eṣāṃ はチベット訳と両漢訳により eṣāṃ daśānāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 402,
+   "pradhan_line": 5,
+   "cited_ref": "本論 (AKBh, 402,5) section 3(1)",
+   "old": "parameṣāṃ jñānānāṃ",
+   "new": "parameṣāṃ daśānāṃ jñānānāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on 十智 in 次に、これら十智の善等の別を説明しよう."
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "72",
+   "note": "2 (sec. 3(1))",
+   "quote": "paracittajñānaṃ dharmajñānanirmuktam は paracittajñānadharmajñānanirmuktam に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 403,
+   "pradhan_line": 7,
+   "cited_ref": "本論 (AKBh, 402,5) section 3(1)",
+   "old": "paracittajñānaṃ dharmajñānanirmuktam",
+   "new": "paracittajñānadharmajñānanirmuktam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 他心智と法智とを除く〔八智〕."
+  },
+  {
+   "jp_page": 49,
+   "printed_page": "75",
+   "note": "1 (sec. 3(3)a)",
+   "quote": "-paracita- は -paracitta- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 404,
+   "pradhan_line": 5,
+   "cited_ref": "本論 (AKBh, 403,16) section 3(3)a",
+   "old": "saṃvṛtiparacittajñāne ālambanam",
+   "new": "saṃvṛtiparacittajñāne ālambanam",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker on 世俗と他心の二智 (AKBh 404,5). Pradhan's print evidently has paracita-; our transcription already reads paracitta-."
+  },
+  {
+   "jp_page": 51,
+   "printed_page": "79",
+   "note": "1 (sec. 3(3)b)",
+   "quote": "-tvād iti. saṃnikṛṣṭatvāc ca. は -tvād atisaṃnikṛṣṭatvāc ca. に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 405,
+   "pradhan_line": 3,
+   "cited_ref": "本論 (AKBh, 404,10) section 3(3)b",
+   "old": "ekālambanatvāditi saṃnikṛṣṭatvācca",
+   "new": "ekālambanatvād atisaṃnikṛṣṭatvācca",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote 1 records Y. अतिसंनिकृष्टत्वाच्च. Translation: あまりに近接しているから."
+  },
+  {
+   "jp_page": 51,
+   "printed_page": "79",
+   "note": "2 (sec. 3(3)b)",
+   "quote": "bhāvanāmayam は平川索引により na bhāvanāmayam に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 405,
+   "pradhan_line": 5,
+   "cited_ref": "本論 (AKBh, 404,10) section 3(3)b",
+   "old": "śrutamayam bhāvanāmayam",
+   "new": "śrutamayam na bhāvanāmayam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 修所成であることはない."
+  },
+  {
+   "jp_page": 53,
+   "printed_page": "82",
+   "note": "1 (sec. 4)",
+   "quote": "ūrdhvas は ūrdhvaṃs に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 405,
+   "pradhan_line": 13,
+   "cited_ref": "本論 (AKBh, 405,7) section 4, kārikā 19cd",
+   "old": "ūrdhvastu catuṣvekekavṛddhimān",
+   "new": "ūrdhvaṃstu catuṣvekekavṛddhimān",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 19cd; marker on 上の者は in the 本論. The Devanagari OCR of Pradhan shows ऊर्ध्वंस्तु, so the print may already have the anusvāra; our IAST transcription lacks it. PDF pp. 53 and 54 are duplicate scans of the same spread (printed pp. 82-83)."
+  }
+ ]
+}

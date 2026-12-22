@@ -1,0 +1,232 @@
+{
+ "tag": "ch9_sakurabe1959",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 31,
+ "items": [
+  {
+   "jp_page": 64,
+   "printed_page": "八四",
+   "note": "4",
+   "quote": "④ ゴーカレ本では aprāpya saṁvṛtiṁ であるが、西藏譯は kun rdzob rtog par ma gyur nas. また明瞭義には aprāpya saṁvṛti-gatiṁ とあるので、それを採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "kuryādaprāpya saṃvṛtimi",
+   "new": "kuryādaprāpya saṃvṛtigatimi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Verse quoted from Bhadanta (Kumāralāta), translated 世俗〔を了解する〕に至らずしては. Sakurabe's base is Gokhale's text (= Pradhan aprāpya saṃvṛtim); he adopts saṃvṛtigatim from the Sphuṭārthā (Yaśomitra) supported by Tib rtog par. Note: the adopted reading is hypermetrical in the śloka pāda.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "八四",
+   "note": "6",
+   "quote": "⑥ ゴーカレ本には āśrayā' pekṣaya とあるが āśraya は āśaya である。西藏譯 bsam pa la bltos.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "āśayāpekṣayā 11 praṣṭuḥ",
+   "new": "āśayāpekṣayā 11 praṣṭuḥ",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Correction of Gokhale's āśrayāpekṣayā to āśaya-; Pradhan already prints āśayāpekṣayā (his fn. 11 records G. āśrayāpekṣayā). '11' in our transcription is Pradhan's footnote marker. Audit: 'new' now keeps the footnote marker so that only the (already present) reading is asserted.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "八四",
+   "note": "3",
+   "quote": "③ 原文は rgyal ba (=jina) となつている。今はゴーカレ本に従つた。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 470,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "deśayanti jinā dharmaṃ",
+   "new": "deśayanti buddhā dharmaṃ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale's text"
+   ],
+   "stance": "suggests",
+   "comment": "Note on 諸佛は〔この無我の〕法を説き給う. The Tibetan has rgyal ba (= jina); Sakurabe follows Gokhale's text instead, which implies Gokhale reads a word other than jinā (translated 諸佛, presumably buddhā). The 'new' form is inferred from the translation; the note does not quote Gokhale's word. Pradhan's apparatus records no G. variant here.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "八四",
+   "note": "8",
+   "quote": "⑧ 原文に gñi ga ltar とあるも、dvayavat であろうか。心髓燈では gñis ka となつている。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "ubhayathātve niyamata",
+   "new": "dvayavattve niyamata",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note on ⓒ〔世間が常・無常の〕二を具するならば. Sakurabe (without the Sanskrit prose) guesses the original behind Tib gñi ga ltar was dvayavat; Pradhan reads ubhayathātve. The exact form of the 'new' word is a guess (dvayavat-). Later (p.69 note ③, II.H.1, 'この二を具すれば', Pradhan 472 ubhayathā tu samartha) he refers back to this note. Audit: verified on image; 原文 here = the Tibetan translation (Sakurabe translates from Tib).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "八三",
+   "note": "text",
+   "quote": "同様に、遊行者ウクティカも亦、この四句を問うて、「一切世間が此の道によつて出離するのであるか、一部の世間が〔出離する〕のであるか」と問い",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "tathāhi muktikaḥ parivrājaka",
+   "new": "tathā hyuktikaḥ parivrājaka",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Translation only, no note: the wanderer is called ウクティカ (Uktika), the reading of the MS recorded in Pradhan fn. 2 (Ms. uktikaḥ), against Pradhan's muktikaḥ; Xuanzang 嗢底迦. Sakurabe translates from the Tibetan, so this may reflect the Tib transcription rather than a deliberate Sanskrit emendation. Exact sandhi of 'new' is my reconstruction.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "八三",
+   "note": "text",
+   "quote": "長老阿難は「ウクティカよ、汝は世尊にはじめに問いを問うたかの同じき〔問い〕を、今は他の異門をもつて問うのであるか、」と答えた。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "tvaṃ muktika tatprathamato",
+   "new": "tvam uktika tatprathamato",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Second occurrence of the name (vocative); see the item for line 5. Translation only.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 59,
+   "printed_page": "七九",
+   "note": "text",
+   "quote": "この結び目は又先師らによつて既に解かれている。ミリンダ王が長老龍軍の所へ来て、",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 469,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "nāgasenaḥ kaliṅge na rājñopasaṃkramyoktaḥ",
+   "new": "nāgasenaḥ milindena rājñopasaṃkramyoktaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation only, no note: the king is ミリンダ王 (Milinda), whereas Pradhan prints kaliṅge na (= kaliṅgena) rājñā. Xuanzang has 彌鄰陀王. Sakurabe translates from Tib/Chinese; the Sanskrit form of 'new' is my reconstruction. Note also our transcription splits 'kaliṅge na'.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 64,
+   "printed_page": "八四",
+   "note": "text",
+   "quote": "若し又、「世尊は先にはプドガラを見給いしも、般涅槃後は見給わぬのであつて、〔従つて〕知らぬから記せられぬのである」、と言うならば、〔それは〕大師〔世尊〕の一切智を具することを撥無することである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "śāsturutpāditaṃ bhavati",
+   "new": "śāsturapoditaṃ bhavati",
+   "already": false,
+   "evidence": [
+    "other: translation 撥無"
+   ],
+   "stance": "suggests",
+   "comment": "Not a proposal of the book: its translation 撥無 ('denied') presupposes apodita/apavādita. Our transcription reads utpāditaṃ, while the Devanagari print (OCR शास्तुरपादाितं) seems to read apoditaṃ; probably an error of our e-text, not a disagreement with Pradhan. Check Pradhan's print.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "八三",
+   "note": "text",
+   "quote": "か〔の問者〕は已解脱の我を如來であると考えて、〔この〕問を問う〔からである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 471,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "sa hi muktvāmānaṃ tathāgataṃ",
+   "new": "sa hi muktamātmānaṃ tathāgataṃ",
+   "already": false,
+   "evidence": [
+    "other: translation 已解脱の我"
+   ],
+   "stance": "suggests",
+   "comment": "Not a proposal of the book: translation 已解脱の我 = muktam ātmānam, which is what Pradhan's print has (मुक्तमात्मानं); our transcription 'muktvāmānaṃ' is corrupt. Flag for e-text correction.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 69,
+   "printed_page": "八九",
+   "note": "3",
+   "quote": "③ II、G、9註⑧參照。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 472,
+   "pradhan_line": 18,
+   "cited_ref": "II, G, 9 註⑧",
+   "old": "ubhayathā tu samartha",
+   "new": "dvayavat tu samartha",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "doubts",
+   "comment": "Note on 'この二を具すれば' (p.68), referring back to note ⑧ of II.G.9 (Tib gñi ga ltar, perhaps dvayavat). Implicitly extends the same doubt about ubhayathā to this place; 'new' is only a guess modelled on that note.",
+   "audit": "added"
+  }
+ ]
+}

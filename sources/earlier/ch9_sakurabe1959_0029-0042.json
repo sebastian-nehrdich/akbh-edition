@@ -1,0 +1,185 @@
+{
+ "tag": "ch9_sakurabe1959",
+ "pages": [
+  29,
+  42
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "notes_seen": 30,
+ "items": [
+  {
+   "jp_page": 35,
+   "printed_page": "五五",
+   "note": "text ③ (cf. 56 note ③)",
+   "quote": "（立者）この意味の明かでない盲〔の如き〕言葉は理解できない。に因つてというのは如何なることか。(1)もし此の〔語〕の意味は諸蘊を緣じて ālambya ということであるというならば、すなわちその同じき〔諸蘊〕においてプドガラを施設すること、例へば色等を緣じてその同じき色等において乳を施設し… / 註③ この語の名詞形 ālambana は、六根に對してその對境たる六境を言う語であるから、skandhān ālambya とは、諸蘊が識の對境となって…明瞭義ではこの語を gṛhītva, apekṣya で言い換えている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "yadyayamarthaḥ skandhānāṃ lakṣyate",
+   "new": "yady ayam arthaḥ skandhān ālambyeti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Tib",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Sakurabe (1959, before Pradhan) gives the Sanskrit as skandhān ālambya (Yaśomitra glosses it with gṛhītvā, apekṣya), parallel to the following 'skandhān pratītyeti' and to 'rūpādīn ālambya'. Pradhan prints the corrupt 'skandhānāṃ lakṣyate'."
+  },
+  {
+   "jp_page": 36,
+   "printed_page": "五六",
+   "note": "text ④",
+   "quote": "語〕の意味は、諸蘊に緣つて pratītya ということであるというならば、諸蘊はプドガラを施設する因であるから、〔プドガラは假有であるという〕かの同じき失がある。 / 註④ この語の名詞形 pratyaya (緣)は ālambana よりも意味が廣く…したがつて skandhān pratītya とは、廣く、諸蘊が因となつてプドガラが施設されることを意味するのであろう。…明瞭義ではこの語を、prāpya で言い換えている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "skandhān pratīyeti",
+   "new": "skandhān pratītyeti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Sakurabe reads pratītya (skandhān pratītya); Pradhan has the misprint pratīyeti."
+  },
+  {
+   "jp_page": 39,
+   "printed_page": "五九",
+   "note": "③",
+   "quote": "次下の文意は上文と直接には結びつかない。そこで玄奘譯は「理則應許『若諸蘊無、補特伽羅體亦非有、如薪非有、火體亦無』、而不許然、故〔汝〕釋非理」と語を補う。おそらくこれに従うべきであろう。眞諦譯「復次若陰滅、人應卽滅」だけでは如何なる關係に譯者が原文を理解したか明らかでない。佛譯は全く玄奘譯の如く譯している。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 462,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "tadabhāve ca pudgalābhāvaḥ prāpnoti",
+   "new": "tadabhāve ca pudgalābhāvaḥ prāpnoti [+ words corresponding to Xuanzang 理則應許…而不許然、故釋非理]",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Sakurabe suggests following Xuanzang, who supplies 'it would follow that... but you do not admit this, so your explanation is wrong'; no Sanskrit wording is proposed, so it may be only an interpretive supplement. Note also: our transcription reads 'indhanabhāva ivāgnyabhāvaḥ' where Pradhan prints indhanābhāva (our typo); Sakurabe's 薪無き時 agrees with indhanābhāva."
+  },
+  {
+   "jp_page": 40,
+   "printed_page": "六〇",
+   "note": "②",
+   "quote": "原文に de lta bas na don tha dad pa ñid yin na ñes pa med do. とあるも、梵文 ato anyatve na doṣaḥ を採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 462,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "sidhyatyauṣṇyayogāditi nāstyanyatve doṣaḥ",
+   "new": "sidhyaty auṣṇyayogāt / ato 'nyatve na doṣaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Sakurabe adopts the Sanskrit 'ato anyatve na doṣaḥ' (known to him presumably from Yaśomitra's citation) against the Tibetan 'don tha dad pa'. The 'ato' agrees with Tib de lta bas na; Pradhan reads 'iti nāsty anyatve doṣaḥ'. Mainly a choice against the Tibetan, recorded because the wording differs from Pradhan."
+  },
+  {
+   "jp_page": 41,
+   "printed_page": "六一",
+   "note": "①",
+   "quote": "若しまた、この〔プドガラ〕が諸蘊と別であると〔も別でないとも〕言われるべきでないならば… / 註① 玄奘譯「補特伽羅與蘊一異倶不可説」によつて補う。眞諦譯は「不可説人與陰異」でチベット譯に等しいが、後に「過去等より第五であるのでもなく、又第五でないのでもない」という記述がある所を見れば玄奘譯を採るべきである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 463,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "cāyamanyaḥ skandhebhyo na vaktavyaḥ",
+   "new": "cāyam anyo 'nanyo vā skandhebhyo na vaktavyaḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Supplied from Xuanzang against Tib and Paramārtha, because the following 'naiva hi tad atītādibhyaḥ pañcamaṃ nāpañcamaṃ vaktavyam' requires both alternatives. Sanskrit wording of the insertion is our reconstruction."
+  },
+  {
+   "jp_page": 42,
+   "printed_page": "六二",
+   "note": "① (D)",
+   "quote": "dmigs nas であるから、前の用例からいえば ālambya であろうと思われるが、眞諦譯「觀」、玄奘譯「托」、佛譯は upādaya に對すると同じ譯語を用いる。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tāvatskandhānupalabhya prajñapyate",
+   "new": "tāvat skandhān ālambya prajñapyate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "suggests",
+   "comment": "A retroversion guess from Tib dmigs nas, made without the Sanskrit; Pradhan reads upalabhya, which dmigs nas also renders. Probably not a real emendation."
+  },
+  {
+   "jp_page": 42,
+   "printed_page": "六二",
+   "note": "②",
+   "quote": "snaṅ ba = ābhāsa (?) 光、明るさの意。眞諦譯「光明」。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "cakṣurmanaskārālokeṣu",
+   "new": "cakṣurmanaskārābhāseṣu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Only a queried Sanskrit equivalent of Tib snaṅ ba; Pradhan's āloka fits the same meaning (光、明るさ). Almost certainly not intended as an emendation."
+  },
+  {
+   "jp_page": 42,
+   "printed_page": "六二",
+   "note": "② (E; note printed on p.63 = PDF 43)",
+   "quote": "prativibhāvayati チベット譯は dmigs par byed である。明瞭義は upalakṣyati の語でこれを説明している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "pudgalaṃ pratibhāvayati",
+   "new": "pudgalaṃ prativibhāvayati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Sakurabe gives prativibhāvayati for the first occurrence (marker ② at 了知する in the cakṣurvijñeyāni clause); Pradhan has pratibhāvayati with footnote 'Y. prativibhāvayati', and prativibhāvayati in the following parallel sentence."
+  }
+ ]
+}

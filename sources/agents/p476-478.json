@@ -1,0 +1,241 @@
+{
+  "chunk": "p476-478",
+  "proposals": [
+    {
+      "page": 476,
+      "pradhan": "svasaṃtativiṣayaṃ sāvadyaṃ cittam",
+      "proposed": "svasaṃtativiṣayaṃ sāvidyaṃ cittam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.15a line 3 (right half): I read सविद्यं (sa-vi-dyaṃ), i.e. sāvidyaṃ written with short a, as Pradhan's own fn. 1 says ('Ms. looks like savidyaṃ'); OCR 'saridyaṃ'.",
+        "tib": "rang gi rgyud kyi yul can ma rig pa dang bcas pa'i sems = 'mind having its own series as object, accompanied by ignorance' = sāvidyam; nothing for sāvadya ('kha na ma tho ba dang bcas pa').",
+        "xuanzang": "緣自相續有垢染心: 'defiled' mind; does not decide between the two.",
+        "paramartha": "緣自相續為境界，有垢穢心: same, not decisive.",
+        "yasomitra": "not commented here; but Yaś uses sāvidya as a technical term elsewhere (y14999 sparśo 'pi sāvidya eva; y15002 sāvidyasparśapratyayā vedanā).",
+        "pradhan_fn": "p. 476 fn. 1: Ms. looks like सविद्यं.",
+        "other": "The cause of the ahaṃkāra is the mind associated with ignorance (satkāyadṛṣṭi rests on avidyā); 'blameworthy' (sāvadya) is the wrong category, since satkāyadṛṣṭi in Kāmadhātu is nivṛtāvyākṛta, not sāvadya/akuśala."
+      },
+      "ms_ref": [{"side": "9.15a", "line": 3}],
+      "witnesses": {"MS": "savidyaṃ", "Tib": "ma rig pa dang bcas pa'i sems", "T1558": "有垢染心", "T1559": "有垢穢心"},
+      "rationale": "The manuscript reads (s)āvidyaṃ and the Tibetan translates 'accompanied by ignorance'. Pradhan normalised to sāvadyaṃ, but the self-view behind the I-notion is not akuśala (sāvadya) in the Abhidharma system, whereas its being sāvidya is exactly the point. Restore sāvidyaṃ."
+    },
+    {
+      "page": 476,
+      "pradhan": "karteti ka eṣa vāhyārthaḥ",
+      "proposed": "karteti ka eṣa vācyārthaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 9.15a line 5 (left half, after the hole-free part): क एष वा + a conjunct ending in -य + ार्थः; the conjunct is unclear (ह्य or च्य/घ्य); Pradhan fn. 3 'Ms. It looks like vāhyārthaḥ'; OCR 'vāghnārthaḥ'.",
+        "tib": "no rendering of this question (Tib passes from the question 'who is the agent/enjoyer' to the definition).",
+        "xuanzang": "作謂能作，受謂受者 (only the answer).",
+        "paramartha": "only the answer rendered.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "p. 476 fn. 3: Ms. It looks like वाह्यार्थः.",
+        "other": "The reply 'karotīti kartā, bhuṅkta iti bhoktā' is dismissed as 'paryāya ucyate nārthaḥ', so the question must ask for the meaning of the word kartṛ. bāhyārtha 'external object' makes no sense here; vācyārtha 'the meaning denoted' fits, and च्य/ह्य are close in this script."
+      },
+      "ms_ref": [{"side": "9.15a", "line": 5}],
+      "witnesses": {"MS": "ka eṣa vā?yārthaḥ (conjunct unclear)"},
+      "rationale": "'What external object is this?' does not fit a question that is answered with a verbal definition and then criticised for giving a synonym instead of the artha. A question about the denoted meaning of 'kartā' is required; vācyārthaḥ (or vākyārthaḥ) is the nearest reading to the MS letters."
+    },
+    {
+      "page": 477,
+      "pradhan": "tadāhitaṃ hi tat parayāpuṣpe sāmarthyam",
+      "proposed": "tadāhitaṃ hi tat paraṃparayā puṣpe sāmarthyam",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.16a line 2 (end) to line 3: तदाहितं हि तत्परयापु|ष्पे; the MS has the same short 'parayā' (haplography of -raṃpa-).",
+        "tib": "des brgyud pas me tog la de'i nus pa bskyed pas so: brgyud pas = paraṃparayā 'successively'.",
+        "xuanzang": "由種展轉引起花中生果功能: 展轉 = paraṃparayā.",
+        "paramartha": "由轉轉於花中生果功能: 轉轉 = paraṃparayā.",
+        "yasomitra": "y37487–88 tadāhitaṃ hi tad iti. tena bījenāhitaṃ tat sāmarthyam (does not quote the next word).",
+        "pradhan_fn": "none",
+        "other": "parayā alone ('by the highest'?) gives no sense; the argument is that the seed's capacity reaches the flower via the sprout–stem–leaf series."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 2}, {"side": "9.16a", "line": 3}],
+      "witnesses": {"MS": "tat parayā pu|ṣpe", "Tib": "des brgyud pas", "T1558": "展轉", "T1559": "轉轉"},
+      "rationale": "All three translations render paraṃparayā 'mediately, through the series', which is what the argument needs (the seed is gone; its capacity is placed in the flower through the intermediate stages). parayā is a haplography shared by the MS. Read paraṃparayā puṣpe."
+    },
+    {
+      "page": 477,
+      "pradhan": "uttarottaracittapravasaḥ",
+      "proposed": "uttarottaracittaprasavaḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 9.16a line 5 (beginning): रचित्तप्रसवः, prasavaḥ (OCR also 'prasavaḥ').",
+        "tib": "las sngon du 'gro ba'i sems phyir zhing 'byung ba: 'byung ba = prasava (arising).",
+        "xuanzang": "後色心起，中無間斷: 起 = arising.",
+        "paramartha": "以業為先後後心生: 生.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "pravasa 'sojourn abroad' is meaningless here; prasava 'production, flow' is the usual word in cittaprasava."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 5}],
+      "witnesses": {"MS": "cittaprasavaḥ", "Tib": "sems phyir zhing 'byung ba", "T1558": "後色心起", "T1559": "後後心生"},
+      "rationale": "pravasaḥ is a metathesis of prasavaḥ, the reading of the MS and of all translations ('arising'). It may be a misprint in Pradhan or a slip of the transcription; either way the text should read prasavaḥ."
+    },
+    {
+      "page": 477,
+      "pradhan": "sa punaryo'ntaraṃ phalotpādanasamarthaḥ",
+      "proposed": "sa punar yo 'nantaraṃ phalotpādanasamarthaḥ",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 9.16a line 5 (right half): सपुनर्योनन्तरं फलोत्पादनसमर्थः, yo 'nantaraṃ (OCR 'yonantaraṃ').",
+        "tib": "de'i mjug thogs su 'bras bu skyed nus pa: mjug thogs su = anantaram.",
+        "xuanzang": "有勝功能無間生果: 無間 = anantaram.",
+        "paramartha": "若有轉異無間最能生果: 無間.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "Compare 'nāpy anantaram eva' just above: the fruit arises neither from the destroyed act nor immediately from it, but from the final transformation, which immediately precedes the fruit."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 5}],
+      "witnesses": {"MS": "yo 'nantaraṃ", "Tib": "de'i mjug thogs su", "T1558": "無間生果", "T1559": "無間最能生果"},
+      "rationale": "The distinctive transformation is the one capable of producing the fruit immediately (anantaram). antaram gives no sense; the MS and all translations have anantaram. The loss of na may be a misprint or a transcription slip."
+    },
+    {
+      "page": 477,
+      "pradhan": "so'ntapariṇāmaviśiṣṭatvāt pariṇāmaviśeṣaḥ",
+      "proposed": "so 'nyapariṇāmaviśiṣṭatvāt pariṇāmaviśeṣaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.16a line 5 (right half): सोन्यपरिणामविशिष्टत्वात्, I read so 'nya- (OCR 'sontya-').",
+        "tib": "yongs su 'gyur ba gzhan las khyad par du 'phags pa'i phyir: 'because it is superior to the other transformations' = anyapariṇāmaviśiṣṭatvāt.",
+        "xuanzang": "勝餘轉變，故名差別: 勝餘轉變 = anyapariṇāmaviśiṣṭa (XZ also adds 於最後時, his gloss).",
+        "paramartha": "此於餘轉異最勝故: 餘 = anya.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "The word viśeṣa is being etymologised: it is a 'distinct' transformation because it is distinguished from (excels) the other transformations."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 5}],
+      "witnesses": {"MS": "so 'nyapariṇāma-", "Tib": "yongs su 'gyur ba gzhan las khyad par du 'phags pa", "T1558": "勝餘轉變", "T1559": "於餘轉異最勝"},
+      "rationale": "The explanation of pariṇāmaviśeṣa is that this transformation is distinguished from other transformations; Tibetan and both Chinese have 'other'. 'antapariṇāma' is not what the MS shows and makes the explanation circular. Read anyapariṇāma-."
+    },
+    {
+      "page": 477,
+      "pradhan": "trividhakarmapūrvakatve'pi",
+      "proposed": "vividhakarmapūrvakatve'pi",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 9.16a line 6: the akṣara just before the string hole looks like त्रि, then विधकर्म्मपूर्व्वकत्वेपि after the hole; so the MS = trividha (supports Pradhan).",
+        "tib": "las rnam pa sna tshogs pa sngon du 'gro ba nyid yin yang: rnam pa sna tshogs = vividha / nānāvidha, not rnam pa gsum.",
+        "xuanzang": "雖帶眾多感後有業所引熏習: 'many'.",
+        "paramartha": "雖以種種業為先: 種種 = vividha.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "Nothing in the context explains what a 'threefold' karma would be (the three criteria guru/āsanna/abhyasta are what selects among the preceding acts, not the acts themselves). tri/vi are easily confused in this script."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 6}],
+      "witnesses": {"MS": "trividha-", "Tib": "las rnam pa sna tshogs pa", "T1558": "眾多…業", "T1559": "種種業"},
+      "rationale": "All three translations independently read 'various acts' (vividha/nānāvidha) preceding the dying mind, which is what the argument needs: among many acts only the heavy, near or habitual one manifests its capacity. The MS has tri-, so the emendation rests on the translations alone."
+    },
+    {
+      "page": 477,
+      "pradhan": "bhavatyāsannamabhyastaṃ vā yatkṛtaṃ sāmarthyaṃ",
+      "proposed": "bhavatyāsannamabhyastaṃ vā tatkṛtaṃ sāmarthyaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.16a line 6 (right part): …स्तं वा तत्कृतं सामा(र्थ्यं)…; the akṣara before त्कृतं looks like त, not य (OCR '-tvā tkṛtaṃ').",
+        "tib": "las gang lci ba'am … goms pa yin pa des byas pa'i nus pa: des = tena/tat-, correlative of gang.",
+        "xuanzang": "而重近起數習所引明了: correlative sense ('that which is produced by the heavy …').",
+        "paramartha": "若業重最近數習，是三所生功能此中明了顯現: 是三所生 = tatkṛtaṃ.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "p. 477 fn. 4 (sāmārthyaṃ) and fn. 5 (dyotyate doubtful) concern the following words.",
+        "other": "The relative clause 'yat karma guru vā bhavati …' needs a correlative; a second yat leaves the sentence without a main clause."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 6}],
+      "witnesses": {"MS": "staṃ vā tatkṛtaṃ", "Tib": "des byas pa'i nus pa", "T1559": "是三所生功能"},
+      "rationale": "'yat karma … tatkṛtaṃ sāmarthyaṃ dyotyate' is the required relative–correlative construction, attested by the Tibetan des and Paramārtha's 是三. Pradhan's yat leaves the relative clause without a main clause."
+    },
+    {
+      "page": 477,
+      "pradhan": "yaccābhyastaṃ kṛtaṃ ca yat",
+      "proposed": "yaccābhyastaṃ kṛtaṃ ca yat pūrvam",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 9.16a line 7: …कृतं च यत्पूर्व्वं पूर्व्वं पूर्व्वं विपच्यते कर्म्मसंसारे; the MS has only three pūrvaṃ, like Pradhan (haplography).",
+        "tib": "sngon byas gang yin de las ni / snga ma snga ma rnam smin 'gyur: sngon byas = pūrvaṃ kṛtam, then the repeated pūrvaṃ.",
+        "xuanzang": "數習先所作 / 前前前後熟: 先所作 = kṛtaṃ … pūrvam, plus 前前前 = three pūrvaṃ.",
+        "paramartha": "及昔作諸業 / 先先先後熟: 昔作 = pūrvakṛta, plus 先先先 = three pūrvaṃ.",
+        "yasomitra": "y37492–97: four karmas in one series, 'guru āsannam abhyastaṃ pūrvakṛtaṃ ca'; each of the first three ripens pūrvaṃ (before three, two, one others).",
+        "pradhan_fn": "p. 477 fn. 6: Y. adds पूर्वम्.",
+        "other": "Metre (āryā): with pūrvam the first half has 30 mātrās and 'pūrvaṃ pūrvaṃ pūrvaṃ vipacyate karma saṃsāre' 27; without it the first half has only 26."
+      },
+      "ms_ref": [{"side": "9.16a", "line": 7}],
+      "witnesses": {"MS": "kṛtaṃ ca yat pūrvaṃ pūrvaṃ pūrvaṃ", "Tib": "sngon byas gang yin … snga ma snga ma", "T1558": "數習先所作 / 前前前後熟", "T1559": "及昔作諸業 / 先先先後熟", "Yaś": "guru āsannam abhyastaṃ pūrvakṛtaṃ ca"},
+      "rationale": "The verse lists four kinds of karma (heavy, near, habitual, done earlier) and then says that each ripens before the next, hence 'kṛtaṃ ca yat pūrvam / pūrvaṃ pūrvaṃ pūrvaṃ'. The āryā metre, Yaśomitra (as Pradhan notes) and both Chinese versions require the fourth pūrvam, lost by haplography in the MS."
+    },
+    {
+      "page": 478,
+      "pradhan": "yo hi tatra bhūtaprakārāṅkuraṃ nirvartayati",
+      "proposed": "yo hi tatra bhūtaprakāro'ṅkuraṃ nirvartayati",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.16b line 2 (right half): भूतप्रकाराङ्कुरं, the MS = Pradhan (faulty sandhi).",
+        "tib": "de la 'byung ba'i rnam pa myu gu 'grub par byed pa yod pa gang yin pa de ni de'i sa bon: 'the kind of elements that produces the sprout': 'byung ba'i rnam pa is the subject, myu gu the object.",
+        "xuanzang": "paraphrase (謂於後時即前種果遇水土等諸熟變緣…), no help.",
+        "paramartha": "此中四大種類能生芽等，是果種子非餘: 四大種類 subject, 芽 object.",
+        "yasomitra": "y37508–12: yo hi tatra bhūtaprakāraṅkuraṃ nivartayati. sa tasya bījam iti. tasyāṃkurasya bījaṃ. nānyo bhūtaprakāraḥ. na pūrvabījāvastho bhūtaprakāra ity arthaḥ: the gloss makes bhūtaprakāra the subject (nānyo bhūtaprakāraḥ = Bhāṣya nānyaḥ).",
+        "pradhan_fn": "none",
+        "other": "With the compound, yaḥ has no noun and 'nānyaḥ' has no antecedent; with bhūtaprakāro 'ṅkuraṃ the sentence is complete."
+      },
+      "ms_ref": [{"side": "9.16b", "line": 2}],
+      "witnesses": {"MS": "bhūtaprakārāṅkuraṃ", "Tib": "'byung ba'i rnam pa myu gu 'grub par byed pa", "T1559": "四大種類能生芽", "Yaś": "nānyo bhūtaprakāraḥ"},
+      "rationale": "The subject of yo … nirvartayati and of nānyaḥ is the bhūtaprakāra, the particular state of the elements, and the object is the sprout. Yaśomitra's gloss 'nānyo bhūtaprakāraḥ' and the Tibetan and Paramārtha make this explicit. Read bhūtaprakāro 'ṅkuraṃ."
+    },
+    {
+      "page": 478,
+      "pradhan": "tasmātpunarvikārāntaramutpadyate",
+      "proposed": "tasmātpunarvipākāntaramutpadyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 9.16b line 5 (left half, end): तस्मात्पुनर्व्विपाका, continued on line 6 न्तरमुत्पद्यते: vipākāntaram.",
+        "tib": "de las ni rnam par smin pa gzhan skye'i gzhan du ni ma yin pas: rnam par smin pa gzhan = vipākāntaram.",
+        "xuanzang": "從此差別後異熟生，非從餘生: 異熟.",
+        "paramartha": "從此更生別果報: 別果報 = vipākāntaram.",
+        "yasomitra": "y37522 tasmād tadvipākāntaram utpadyate; y37527–29 evaṃ na vipākād eva vipākāntaram utpadyate. kiṃ tarhi. cittavikāraviśeṣād.",
+        "pradhan_fn": "none",
+        "other": "The question was why vipāka does not produce vipākāntara; the answer is that a further vipāka arises only from a new cittavikāra. 'vikārāntara' inverts the point."
+      },
+      "ms_ref": [{"side": "9.16b", "line": 5}, {"side": "9.16b", "line": 6}],
+      "witnesses": {"MS": "punarvipākā|ntaram", "Tib": "rnam par smin pa gzhan skye", "T1558": "後異熟生", "T1559": "更生別果報", "Yaś": "tasmād tadvipākāntaram utpadyate"},
+      "rationale": "The MS, all translations and Yaśomitra read vipākāntaram: from the newly arisen mental modification a further retribution arises, and not otherwise. Pradhan's vikārāntaram is an error that breaks the answer to the question 'kasmād vipākād vipākāntaraṃ notpadyate'."
+    },
+    {
+      "page": 478,
+      "pradhan": "svasāmarthyavisarpaṇa iti",
+      "proposed": "svasāmarthyavisarpiṇa iti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.17b line 5: विसर्प्पण इति, visarpaṇa (MS = Pradhan).",
+        "tib": "rang gi mthu yis rnam 'phel ba'i / dug la: 'of the poison that spreads by its own power': an adjective agreeing with dug.",
+        "xuanzang": "free rendering (為開智者慧毒門), no help.",
+        "paramartha": "free rendering, no help.",
+        "yasomitra": "y37633 vraṇadeśo viṣasyeva svasāmarthyavisarpiṇa; y37637 svasāmarthyavisarpitvād.",
+        "pradhan_fn": "p. 478 fn. 8: G. Y. ॰सर्पिणः.",
+        "other": "The compound must agree with viṣasya (gen. sg.): -visarpiṇaḥ, with sandhi -visarpiṇa iti. visarpaṇa (action noun, no case ending fitting) is ungrammatical."
+      },
+      "ms_ref": [{"side": "9.17b", "line": 5}],
+      "witnesses": {"MS": "visarppaṇa iti", "Tib": "rang gi mthu yis rnam 'phel ba'i dug", "Yaś": "svasāmarthyavisarpiṇa; svasāmarthyavisarpitvād"},
+      "rationale": "The adjective qualifies viṣasya ('like an incision for poison that spreads by its own power') and must be the genitive visarpiṇaḥ, as Yaśomitra's pratīka and gloss show and the Tibetan construes. The MS visarpaṇa is a scribal slip followed by Pradhan."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 477, "base": "yadi hi tatpūrvikānnabhaviṣyat", "probably": "yadi hi tatpūrvikā nābhaviṣyat (MS 9.16a l.3 reads तत्पूर्व्विका नाभविष्य-)"},
+    {"page": 478, "base": "utpadyate'tasmātpunar", "probably": "utpadyate / tasmātpunar (stray mark)"},
+    {"page": 478, "base": "tathāgatādityavacoṃ'śubhāsvatīm", "probably": "tathāgatādityavaco'ṃśubhāsvatīm"},
+    {"page": 477, "base": "na kartā 1 yujyate", "probably": "na kartā yujyate (footnote digit)"},
+    {"page": 478, "base": "vijñātavyam +", "probably": "vijñātavyam /"}
+  ],
+  "notes": "MS witnesses: 9.14b, 9.15a, 9.15b, 9.16a, 9.16b, 9.17b, all legible. Checked on the images but not proposed: (1) p.476 'sāmānādhikaraṇyāttu': OCR has -cca, and Tib/Paramārtha coordinate the two reasons ('and'), but the final akṣara on 9.14b l.5 looks more like त्तु, so I left it. (2) p.476 'yathā ya evāyaṃ sa evāhaṃ sa evāyaṃ me bhṛtya iti': the MS (9.14b l.9) has this text. The translations render one formula only (Tib 'bdag gang yin pa de nyid bdag gi bran 'di', XZ 臣等即是我身), but that is not enough to delete anything. (3) The MS has trividha (9.16a l.6). The vividha proposal rests on the translations only. (4) The Tibetan has 'lus dang ngag gi las' for kāyakarmaṇi (p.476). This is the translator's expansion: the MS and Yaś agree with Pradhan. (5) p.477 'tasmātsa evamapi na kartā': Y. kartā na (fn. 1). Not needed. The alignment in this stretch is good, with occasional one-sentence shifts in Xuanzang (e.g. s15743 includes the start of s15744)."
+}

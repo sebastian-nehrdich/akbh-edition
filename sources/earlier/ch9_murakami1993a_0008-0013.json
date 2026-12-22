@@ -1,0 +1,507 @@
+{
+ "tag": "ch9_murakami1993a",
+ "pages": [
+  8,
+  13
+ ],
+ "pages_read": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "notes_seen": 50,
+ "items": [
+  {
+   "jp_page": 9,
+   "printed_page": "287",
+   "note": "1",
+   "quote": "dravyataḥ | sambhinna-svabhāvatvāt (p.461¹⁷). Read dravyataḥ *saṃ bhinna-svabhāvatvāt (*Y p.699¹⁸ omits saṃ; E reads sa).",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 461,
+   "pradhan_line": 17,
+   "cited_ref": "p.461¹⁷",
+   "old": "dravyataḥ, saṃbhinnasvabhāvatvāt",
+   "new": "dravyataḥ saṃ bhinnasvabhāvatvāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "suggests",
+   "comment": "Book removes Pradhan's daṇḍa after dravyataḥ (our transcription has a comma) and divides saṃ | bhinna-svabhāvatvāt, i.e. the point is bhinna-svabhāvatvāt 'because of a different nature'; marks saṃ with asterisk: Y omits it, Ejima reads sa."
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "287",
+   "note": "2",
+   "quote": "skandhānāṃ lakṣyate (p.461²²). Read skandhān ālambyeti (= Y p.699³⁰ = E). Tib.: phuṅ-po-rnams-la dmigs-nas shes-bya-ba (D. 82b³).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 22,
+   "cited_ref": "p.461²²",
+   "old": "skandhānāṃ lakṣyate",
+   "new": "skandhān ālambyeti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 9,
+   "printed_page": "287",
+   "note": "3",
+   "quote": "pratīyeti (p.461²⁴). Read pratītyeti (= Y p.699³³ = E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 461,
+   "pradhan_line": 24,
+   "cited_ref": "p.461²⁴",
+   "old": "skandhān pratīyeti",
+   "new": "skandhān pratītyeti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "5",
+   "quote": "ki tāvat (p.463³). Read kiṃ tāvat (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 3,
+   "cited_ref": "p.463³",
+   "old": "ki tāvatskandhān",
+   "new": "kiṃ tāvatskandhān",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "6",
+   "quote": "pratibhāvayati (p.463¹²). Read prativibhāvayati (= Y p.701⁸ = E). Tib.: dmigs-par byed-na (D.83b⁷).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 12,
+   "cited_ref": "p.463¹²",
+   "old": "pudgalaṃ pratibhāvayati",
+   "new": "pudgalaṃ prativibhāvayati",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "7",
+   "quote": "kṣīram vibhāvayaty udakaṃ vā (p.463¹⁵⁻¹⁶). Read kṣīraṃ prativibhāvayaty udakaṃ ca (= Y p.701¹¹ ≒ E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 15,
+   "cited_ref": "p.463¹⁵⁻¹⁶",
+   "old": "kṣīraṃ vibhāvayatyudakaṃ 5 vā 6,",
+   "new": "kṣīraṃ prativibhāvayatyudakaṃ ca,",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Two changes: vibhāvayati -> prativibhāvayati and vā -> ca. Our transcription carries Pradhan's footnote numbers 5 and 6 inside this stretch."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "8",
+   "quote": "bhavatîti (p.463²¹). Read bhavantîti (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 21,
+   "cited_ref": "p.463²¹",
+   "old": "kāraṇaṃ bhavatīti",
+   "new": "kāraṇaṃ bhavantīti",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "9",
+   "quote": "pudgalaḥ katham idaṃ gamyate (p.463²⁷). Read pudgala iti katham idaṃ paricchidyate (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 463,
+   "pradhan_line": 27,
+   "cited_ref": "p.463²⁷",
+   "old": "pudgalaḥ 12 kathamidaṃ gamyate",
+   "new": "pudgala iti kathamidaṃ paricchidyate",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription has Pradhan's footnote number 12 after pudgalaḥ."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "10",
+   "quote": "pratijñāyate (p.464²). Read pratijñāyeta (= E). Tib.: dam-bcaḥ-bar zad-do (D.84b²).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 464,
+   "pradhan_line": 2,
+   "cited_ref": "p.464²",
+   "old": "tasyāstitvaṃ pratijñāyate",
+   "new": "tasyāstitvaṃ pratijñāyeta",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "The second pratijñāyate on the page (line 2), not kathamidaṃ pratijñāyate of line 1."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "15",
+   "quote": "catur-vijñāna- (p.464¹⁹). Read cakṣur-vijñāna- (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 464,
+   "pradhan_line": 19,
+   "cited_ref": "p.464¹⁹",
+   "old": "caturvijñānavijñeyatvāc",
+   "new": "cakṣurvijñānavijñeyatvāc",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "288",
+   "note": "18",
+   "quote": "tad-ādhipatyâdhyākṛtam atra mano-vijñānendriyaṃ kṛtvôktam (p.465¹⁻²). Read tad-ādhipatyâdhyāhṛtam atra mano-vijñānam indriyaṃ kṛtvôktam (= E ≒ Y p.704⁴).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 1,
+   "cited_ref": "p.465¹⁻²",
+   "old": "tadādhipatyādhyākṛta 2 matra manovijñānendriyaṃ 3 kṛtvoktam",
+   "new": "tadādhipatyādhyāhṛtamatra manovijñānamindriyaṃ kṛtvoktam",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Two changes: adhyākṛta -> adhyāhṛta, manovijñānendriyaṃ -> manovijñānam indriyaṃ. Our transcription carries footnote numbers 2 and 3 and splits 'ta matra'."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "19",
+   "quote": "mana-ādhipatyâdhyākṛtam (p.465²). Read mana-ādhipatyâdhyāhṛtam (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 2,
+   "cited_ref": "p.465²",
+   "old": "manaādhipatyādhyākṛtaṃ",
+   "new": "manaādhipatyādhyāhṛtaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "20",
+   "quote": "naivam (p.465³). Read naiva (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 3,
+   "cited_ref": "p.465³",
+   "old": "manovijñānaṃ naivaṃ tadanyeṣāṃ",
+   "new": "manovijñānaṃ naiva tadanyeṣāṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "21",
+   "quote": "sarvâbhijñeyam vo bhikṣavo dharma-paryāyam (p.465³⁻⁴). Read sarvâbhijñeya-parijñeyaṃ ….",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 3,
+   "cited_ref": "p.465³⁻⁴",
+   "old": "sarvābhijñeyaṃ vo bhikṣavo",
+   "new": "sarvābhijñeyaparijñeyaṃ vo bhikṣavo",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "No source given; the sūtra's own conclusion a few lines later reads sarvābhijñeyaparijñeyo dharmaparyāyaḥ."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "23",
+   "quote": "sukhaṃ vā (p.465⁵). Read sukhaṃ duḥkhaṃ vā (= E).",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 465,
+   "pradhan_line": 5,
+   "cited_ref": "p.465⁵",
+   "old": "veditaṃ suḥkhaṃ vā aduḥkhāsukhaṃ",
+   "new": "veditaṃ sukhaṃ vā duḥkhaṃ vā aduḥkhāsukhaṃ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": "Book inserts duḥkhaṃ vā. Our transcription also has the typo 'suḥkhaṃ' where the book quotes Pradhan as sukhaṃ; corrected in new as well. Whether the second vā is intended by the book is implied by 'sukhaṃ duḥkhaṃ vā' followed by Pradhan's 'vā aduḥkhāsukhaṃ'; book's literal reading is 'sukhaṃ duḥkhaṃ vā', so possibly only one vā: new could be 'sukhaṃ duḥkhaṃ vā aduḥkhāsukhaṃ'."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "25",
+   "quote": "pratijñeyaṃ cêty avardhāryate (p.465⁷). Read parijñeyaṃ cêty avadhāryate (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 7,
+   "cited_ref": "p.465⁷",
+   "old": "pratijñeyaṃ cetyavardhāryate",
+   "new": "parijñeyaṃ cetyavadhāryate",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "26",
+   "quote": "paśyanta (p.465⁹). Read paśyantaḥ (= E = 1st ed.).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 9,
+   "cited_ref": "p.465⁹",
+   "old": "paśyanta paudgalikā",
+   "new": "paśyantaḥ paudgalikā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed. 1967"
+   ],
+   "stance": "emends",
+   "comment": "Book uses Pradhan 2nd ed. 1975; the 1st ed. reads paśyantaḥ, so a misprint of the 2nd ed."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "27",
+   "quote": "catvāro rūpiṇaḥ (p.465¹²). Read catvāro 'rūpiṇaḥ (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 12,
+   "cited_ref": "p.465¹²",
+   "old": "catvāro 'rūpiṇaḥ",
+   "new": "catvāro 'rūpiṇaḥ",
+   "already": true,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "28",
+   "quote": "ceti tāḥ (p.465¹⁸). Read cetitāḥ (= E).",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 465,
+   "pradhan_line": 18,
+   "cited_ref": "p.465¹⁸",
+   "old": "saṃskṛtāśceti tāḥ",
+   "new": "saṃskṛtāścetitāḥ",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "30",
+   "quote": "dvādaśâyanānîti (p.465¹⁹). Read dvādaśâyatanānîti (= E = 1st ed.).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 19,
+   "cited_ref": "p.465¹⁹",
+   "old": "dvādaśāyanānī",
+   "new": "dvādaśāyatanānī",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "other: Pradhan 1st ed. 1967"
+   ],
+   "stance": "emends",
+   "comment": "Misprint of the 2nd ed.; 1st ed. correct."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "33",
+   "quote": "tvātrātmā (p.465²⁴). Read tv atra ātmā (= E). cf. na câtrâsty ātmā (R. Gnoli ed., The Gilgit Manuscript of the Saṅghabhedavastu, I, p.158⁸).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 465,
+   "pradhan_line": 24,
+   "cited_ref": "p.465²⁴",
+   "old": "na tvātrā tmā vā",
+   "new": "na tvatrātmā vā",
+   "already": false,
+   "evidence": [
+    "Ejima",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription splits 'tvātrā tmā'."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "36",
+   "quote": "sattveti (p.466¹). Read sattvo 'sti.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 1,
+   "cited_ref": "p.466¹",
+   "old": "kiṃ nu sattveti",
+   "new": "kiṃ nu sattvo'sti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "38",
+   "quote": "Kṣadrake (1st ed.: Kṣudrake) 'pi câgame daridra-brāhmaṇam adhikṛtyôktam (p.466⁵). Read Kṣudrake 'pi câgame Bādariṃ brāhmaṇam … (= H ≠ E). 底本のままだと「貧しいバラモン」の意。玄奘訳は婆羅門婆陀梨、真諦訳は波遮利婆羅門。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 5,
+   "cited_ref": "p.466⁵",
+   "old": "kṣadrake'pi",
+   "new": "kṣudrake'pi",
+   "already": false,
+   "evidence": [
+    "other: Pradhan 1st ed. 1967"
+   ],
+   "stance": "emends",
+   "comment": "Misprint of the 2nd ed.; 1st ed. reads Kṣudrake."
+  },
+  {
+   "jp_page": 10,
+   "printed_page": "289",
+   "note": "38",
+   "quote": "Kṣadrake (1st ed.: Kṣudrake) 'pi câgame daridra-brāhmaṇam adhikṛtyôktam (p.466⁵). Read Kṣudrake 'pi câgame Bādariṃ brāhmaṇam … (= H ≠ E). 底本のままだと「貧しいバラモン」の意。玄奘訳は婆羅門婆陀梨、真諦訳は波遮利婆羅門。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 5,
+   "cited_ref": "p.466⁵",
+   "old": "daridrabrāhmaṇamadhikṛtyoktaṃ",
+   "new": "bādariṃ brāhmaṇamadhikṛtyoktaṃ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "other: Honjō (H)"
+   ],
+   "stance": "emends",
+   "comment": "Book follows Honjō against Ejima; Xuanzang 婆羅門婆陀梨 and Paramārtha 波遮利婆羅門 give a proper name; Pradhan's daridra- would mean 'poor brahmin'. Continued note on PDF p.11."
+  },
+  {
+   "jp_page": 11,
+   "printed_page": "290",
+   "note": "39",
+   "quote": "svādare (p. 466⁶). Read Bādare (= E).",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 466,
+   "pradhan_line": 6,
+   "cited_ref": "p.466⁶",
+   "old": "śṛṇu tvaṃ svādare",
+   "new": "śṛṇu tvaṃ bādare",
+   "already": false,
+   "evidence": [
+    "Ejima"
+   ],
+   "stance": "emends",
+   "comment": ""
+  }
+ ]
+}

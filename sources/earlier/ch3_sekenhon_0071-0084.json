@@ -1,0 +1,18 @@
+{"tag": "ch3_sekenhon", "pages": [71, 84], "pages_read": [71,72,73,74,75,76,77,78,79,80,81,82,83,84,85], "notes_seen": 13,
+ "remarks": "pp.71-73 bhāṣya transl. (from Tibetan) of III.7-8 vijñānasthiti (Pradhan 117-118); pp.73-77 Yaśomitra; pp.78-79 notes 1-13 of §5. Notes 1-5 compare Tib/Xuanzang/Paramārtha translations only (n.3: Yaśomitra's lemma lacks iti, Tib has it, Pradhan already has iti; n.4 cites 'sādhutara' from Yaśomitra's quotation where Pradhan has sādhīyāṃso, no position taken on the AKBh; n.5: extra sentence only in Xuanzang, agrees with Pradhan). Notes 6-13 correct Wogihara's Vyākhyā (excluded). pp.80-84 §6 four yonis (Pradhan 118-119) and Yaśomitra; its note markers 1)-3) have their notes after p.85 (outside range). Sanskrit in parentheses on p.80 'upapādane sādhukāritvāt' matches Pradhan's print; our transcription has the typo 'upapadne' (p.119) - fix in e-text, not an emendation. Two items recorded as uncertain: implicit readings of the translation (no note).",
+ "items": [
+  {"jp_page": 72, "printed_page": "56", "note": "text",
+   "quote": "七識住は五蘊を自性となす、3)と言へる、そは亦如何ぞ。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 118, "pradhan_line": 5, "cited_ref": "",
+   "old": "pañcaskandhasaṃgṛhītā”2 iti", "new": "pañcaskandhasvabhāvā” iti", "already": false,
+   "evidence": ["Tib", "Yaśomitra", "Xuanzang", "Paramārtha"],
+   "stance": "suggests",
+   "comment": "Implicit only: the translation (from Tib) and Yaśomitra's lemma on p.75 (七識住は五蘊を自性となす) read svabhāva, as do Xuanzang 五蘊爲體 and Paramārtha 五陰爲性 quoted in n.3; Pradhan fn.2 records Y. pañcaskandhasvabhāvāḥ. No explicit emendation in the book."},
+  {"jp_page": 82, "printed_page": "66", "note": "text",
+   "quote": "〔即ち〕諸人と餘の諸の者がそれら〔舍利界〕に對して供養をなすとき、千遍、天と解脱とを得ればなり。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 119, "pradhan_line": 24, "cited_ref": "",
+   "old": "prajāṃ vijñāya", "new": "pūjāṃ vidhāya", "already": false,
+   "evidence": ["Tib"],
+   "stance": "suggests",
+   "comment": "Implicit only: the translation from Tib renders 'having made worship' (供養をなす), implying pūjāṃ vidhāya against Pradhan's prajāṃ vidhāya (our transcription has 'vijñāya', printed OCR reads vidhāya). No note in the book."}
+ ]}

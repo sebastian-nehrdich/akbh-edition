@@ -1,0 +1,478 @@
+{
+ "chunk": "p145-147",
+ "proposals": [
+  {
+   "page": 145,
+   "pradhan": "tadevedaṃ jāte dharme dharmasya nāstīti",
+   "proposed": "tadevedaṃ jāte dharme dharmasya sāmarthyaṃ nāstīti",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.32a line 2 (checked): 'tad eva idaṃ jāte dharme dharmasya sāmarthyaṃ nāstīti', sāmarthyaṃ clearly written.",
+    "tib": "chos skyes zin pa la ni chos kyi nus pa med do (s5344): nus pa = sāmarthya.",
+    "xuanzang": "於已生法餘法無能 (s5343, restating the reason) has 能.",
+    "paramartha": "謂於已生法餘法無復能 (s5344) has 能.",
+    "yasomitra": "y15920 'jāte hi janye dharme dharmasya janakasya nāsti sāmarthyam' (gloss of the reason being restated).",
+    "pradhan_fn": "none at this place",
+    "other": "The sentence restates the reason given just before, 'jāte dharme dharmasya nāsti sāmarthyaṃ', to show it equals the thesis; without sāmarthyaṃ the restatement says 'the dharma does not exist', which is not the reason."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "dharmasya sāmarthyaṃ nāstīti",
+    "Tib": "chos kyi nus pa med do",
+    "T1558": "餘法無能",
+    "T1559": "餘法無復能",
+    "Yaś": "dharmasya janakasya nāsti sāmarthyam (y15920)"
+   },
+   "rationale": "The bhāṣya shows that the reason 'jāte dharme dharmasya nāsti sāmarthyam' is no different from the thesis, so it must repeat that reason verbatim. Pradhan's text drops sāmarthyaṃ, which turns the reason into 'the dharma does not exist'. The MS, the Tibetan and both Chinese versions have the word."
+  },
+  {
+   "page": 145,
+   "pradhan": "\"cakṣuḥsaṃsparśa pratītya utpadyate",
+   "proposed": "\"cakṣuḥsaṃsparśaṃ pratītyotpadyate",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Pradhan fn 3 records MS saṃsparśaṃ; image 3.32a line 4 (checked) shows an anusvāra in this word group ('cakṣuḥsaṃsparśaṃ pratītya...').",
+    "tib": "mig gi 'dus te reg pa la brten nas: object of brten nas = pratītya + accusative.",
+    "xuanzang": "眼觸為緣 (no formal help)",
+    "paramartha": "緣眼觸 (no formal help)",
+    "yasomitra": "y15938 'cakṣuḥsaṃsparśaṃ pratītyotpadyate cakṣuḥsaṃsparśajā vedaneti'.",
+    "pradhan_fn": "fn 3: MS. saṃsparśaṃ",
+    "other": "pratītya governs the accusative; the bare stem 'cakṣuḥsaṃsparśa' is not a form here (at the end of the quotation the nominative 'cakṣuḥsaṃsparśa iti' is correct sandhi, but not before pratītya)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "cakṣuḥsaṃsparśaṃ pratītya (per Pradhan fn 3)",
+    "Tib": "mig gi 'dus te reg pa la brten nas",
+    "T1558": "眼觸為緣",
+    "T1559": "緣眼觸",
+    "Yaś": "cakṣuḥsaṃsparśaṃ pratītyotpadyate (y15938)"
+   },
+   "rationale": "pratītya requires an accusative object; Pradhan prints the stem. The MS (as Pradhan himself reports) and Yaśomitra's pratīka both have cakṣuḥsaṃsparśaṃ."
+  },
+  {
+   "page": 145,
+   "pradhan": "anyathā paraṃparāpekṣatvāt kāryakāraṇayoḥ",
+   "proposed": "anyathā parasparāpekṣatvāt kāryakāraṇayoḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.32a line 9 (checked): 'anyathā parasparāpekṣatvāt kāryakāraṇayoḥ' (OCR 'parasyarā...' = paraspara-, the OCR regularly reads spa as sya).",
+    "tib": "not in the aligned translation (s5353 not covered)",
+    "xuanzang": "not covered",
+    "paramartha": "not covered",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The argument: if the producer were not earlier, then, since cause and effect are defined relative to each other (paraspara-apekṣa), everything would arise at once or never. paraṃparā 'series, succession' makes no sense in a reductio against simultaneity."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "parasparāpekṣatvāt"
+   },
+   "rationale": "The MS reads parasparāpekṣatvāt 'because cause and effect depend on each other', which is the premise the reductio needs. Pradhan's paraṃparāpekṣatvāt ('dependent on a succession') is a misreading of the same letters and would presuppose the very succession being argued for."
+  },
+  {
+   "page": 145,
+   "pradhan": "sarvaṃ vā yugapadutpadyate na vā kadācit",
+   "proposed": "sarvaṃ vā yugapadutpadyeta na vā kadācit",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.32a line 9 (checked): 'yugapad utpadyeta vā' with e before ta.",
+    "tib": "not covered",
+    "xuanzang": "not covered",
+    "paramartha": "not covered",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Unreal consequence after anyathā: optative is the expected mood."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "yugapadutpadyeta"
+   },
+   "rationale": "In a reductio introduced by anyathā the consequence is hypothetical ('everything would arise at once or never'); the MS has the optative utpadyeta, which Pradhan normalised or misread as the indicative."
+  },
+  {
+   "page": 145,
+   "pradhan": "\"indriyārthau hi pūrvānto vijñānam",
+   "proposed": "\"indriyārthau hi pūrvaṃ tato vijñānam",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.32b line 3 (checked): 'indriyārtho hi pūrvānto vijñānaṃ'; the MS agrees with Pradhan.",
+    "tib": "dbang po dang don dag ni snga la de'i 'og tu rnam par shes pa (s5360): snga la = pūrvam, de'i 'og tu = tataḥ.",
+    "xuanzang": "根境為先，次有識起: 先 ... 次.",
+    "paramartha": "先有根塵次有識: 先 ... 次.",
+    "yasomitra": "y15944 glosses 'prathamakṣaṇotpannāv indriyārthau vijñānaṃ tu dvitīye kṣaṇa', i.e. first ... then; no pratīka.",
+    "pradhan_fn": "fn 6 (MS indriyārtho) concerns the first word only",
+    "other": "'pūrvāntaḥ' (singular, 'former limit') cannot be the predicate of the dual indriyārthau; the sentence sets out a sequence of moments (indriya-artha, then vijñāna, then vedanā in the third moment)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "pūrvānto",
+    "Tib": "snga la de'i 'og tu",
+    "T1558": "為先，次",
+    "T1559": "先 ... 次"
+   },
+   "rationale": "All three translations have 'first ... then': pūrvaṃ tato. pūrvānto, shared by MS and Pradhan, is best explained as a haplography of pūrvan-tato; as it stands it is a singular noun that does not construe with the dual subject."
+  },
+  {
+   "page": 145,
+   "pradhan": "sarve ca sparśāḥ sarvavedanakāḥ",
+   "proposed": "sarve ca sparśāḥ savedanakāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.32b line 6 (checked): 'sarve ca sparśāḥ sarvavedanakāḥ' with repha; the MS agrees with Pradhan.",
+    "tib": "reg pa thams cad kyang tshor ba dang bcas pa yin no: dang bcas pa = sa-.",
+    "xuanzang": "故諸觸時皆悉有受 'every sparśa has a vedanā'.",
+    "paramartha": "not covered (only the preceding clause)",
+    "yasomitra": "y15968 'te ca sparśāḥ savedanakā iti'.",
+    "pradhan_fn": "fn 11: Y. saṃvedanakāḥ [sic, = savedanakāḥ]",
+    "other": "The same passage uses savedanakaṃ / avedanakam of vijñāna (p. 146 'vijñānam avedanakam', 'vijñānaṃ savedanakaṃ'); the claim is that each sparśa is accompanied by a vedanā, not by all vedanās."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "sarvavedanakāḥ",
+    "Tib": "tshor ba dang bcas pa",
+    "T1558": "皆悉有受",
+    "Yaś": "savedanakāḥ (y15968)"
+   },
+   "rationale": "The reply must establish that every sparśa has a feeling (savedanaka), matching the terms avedanaka/savedanaka of the next paragraph. sarvavedanaka 'having all feelings' is meaningless here; it is an anticipation of the preceding sarve, shared by the MS."
+  },
+  {
+   "page": 146,
+   "pradhan": "tanna sparśaḥ / pratyayavaidhuryādityevaṃ sati ko doṣaḥ",
+   "proposed": "tanna sparśaḥ pratyayavaidhuryāt / ityevaṃ sati ko doṣaḥ",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.32b line 10 (checked): 'tan na sparśaḥ' then a daṇḍa then 'pratyayavaidhuryād ity e[vaṃ]', continuing on line 11; the MS puncts like Pradhan.",
+    "tib": "de ni reg pa ma yin te rkyen ma tshang ba'i phyir ro/ de lta yin na nyes pa ci zhig yod: the reason is attached to 'it is not sparśa'.",
+    "xuanzang": "於此位前有識有受而體非觸，緣差故然。斯有何過: 緣差 belongs to the preceding clause.",
+    "paramartha": "not covered",
+    "yasomitra": "y16011 'kiṃcic ca na sparśaḥ pratyayavaidhuryāt' joins the reason to na sparśaḥ.",
+    "pradhan_fn": "none",
+    "other": "The ablative gives the reason why the earlier vijñāna is not sparśa; 'evaṃ sati ko doṣaḥ' is the closing challenge."
+   },
+   "ms_ref": [
+    {
+     "side": "3.32b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "tannasparśaḥ / pratyayavaidhuryādityevaṃ",
+    "Tib": "reg pa ma yin te rkyen ma tshang ba'i phyir ro",
+    "T1558": "而體非觸，緣差故然",
+    "Yaś": "na sparśaḥ pratyayavaidhuryāt (y16011)"
+   },
+   "rationale": "Pradhan's daṇḍa separates the reason 'pratyayavaidhuryāt' from the clause it justifies ('that is not sparśa'). Yaśomitra's paraphrase and the Tibetan and Xuanzang attach it to that clause, with 'ity evaṃ sati ko doṣaḥ' as a separate question."
+  },
+  {
+   "page": 146,
+   "pradhan": "pāṭhaprasaṅge nāsaṅjitāḥ",
+   "proposed": "pāṭhaprasaṅgenāsaṅjitāḥ",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.33a line 7 (checked): 'akuśalamahābhūmikās tu pāṭhaprasaṃgenāsaṃjitāḥ' (pāṭha written with circular ṭha); scriptio continua, so it supports either division, but the letters -enā- are there.",
+    "tib": "mi dge ba'i sa mang po pa rnams ni 'don pa'i zhar la de khong nas drangs: 'brought in incidentally in the recitation', positive.",
+    "xuanzang": "因誦引來，是今所增益，非本所誦: 'brought in by recitation, an addition'.",
+    "paramartha": "由應文句，是故被引 'were drawn in'.",
+    "yasomitra": "y16073-16076 'pāṭhaprasaṃgenāsaṃhitā iti ... pāṭhaprasaṃgenāsaṃhitāḥ. adhyāropitāḥ paścād ity arthaḥ': read as pāṭhaprasaṅgena āsaṃhitāḥ = added later.",
+    "pradhan_fn": "fn 2: Y. ...nāsaṃhitāḥ",
+    "other": "The point is that the akuśalamahābhūmikas were added in passing to the recited list; Pradhan's 'pāṭhaprasaṅge na āsaṅjitāḥ' says the opposite ('were not attached')."
+   },
+   "ms_ref": [
+    {
+     "side": "3.33a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "pāṭhaprasaṃgenāsaṃjitāḥ",
+    "Tib": "'don pa'i zhar la de khong nas drangs",
+    "T1558": "因誦引來",
+    "T1559": "是故被引",
+    "Yaś": "pāṭhaprasaṃgenāsaṃhitāḥ ... adhyāropitāḥ paścāt (y16073-6)"
+   },
+   "rationale": "The divided text means the akuśalamahābhūmikas were not attached, which contradicts the following 'they were not recited before'. Read pāṭhaprasaṅgena āsaṅjitāḥ 'they were attached in the course of recitation', as Yaśomitra's gloss (adhyāropitāḥ paścāt) and all three translations require."
+  },
+  {
+   "page": 146,
+   "pradhan": "nāsaṅjitāḥ / idānīṃ pūrvaṃ na paṭhyante sma",
+   "proposed": "nāsaṅjitā idānīm / pūrvaṃ na paṭhyante sma",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.33a line 7 (checked): '...nāsaṃjitāḥ / idānīṃ pūrvaṃ na', daṇḍa before idānīṃ as in Pradhan.",
+    "tib": "'don pa'i zhar la de khong nas drangs kyi sngon ni ma bstan to: contrast 'added' vs 'formerly (sngon) not taught'.",
+    "xuanzang": "是今所增益，非本所誦: 今 goes with 增益 (added now), 本 with 非所誦.",
+    "paramartha": "今說先不說: 今 with the first clause, 先 with the second.",
+    "yasomitra": "y16076-7 'adhyāropitāḥ paścād ity arthaḥ. pūrvaṃ na paṭhyaṃte sma': paścāt answers idānīm and pūrvam begins the next pratīka.",
+    "pradhan_fn": "none",
+    "other": "'idānīṃ pūrvaṃ na paṭhyante sma' joins two contradictory time adverbs; the contrast is idānīm (added now) vs pūrvam (not recited before)."
+   },
+   "ms_ref": [
+    {
+     "side": "3.33a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "nāsaṃjitāḥ / idānīṃ pūrvaṃ na",
+    "Tib": "... drangs kyi sngon ni ma bstan to",
+    "T1558": "是今所增益，非本所誦",
+    "T1559": "今說先不說",
+    "Yaś": "adhyāropitāḥ paścāt ... pūrvaṃ na paṭhyaṃte sma"
+   },
+   "rationale": "idānīm belongs to the preceding clause: they were attached now, they were not recited before. Pradhan (following the MS daṇḍa) puts idānīm with pūrvaṃ, producing 'now ... before'. Yaśomitra's pratīka begins at pūrvaṃ and all translations pair 'now' with the addition."
+  },
+  {
+   "page": 146,
+   "pradhan": "sahajātā ityucyate na sparśasahajātā",
+   "proposed": "sahajātā ityucyante na sparśasahajātā",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.33a line 9 (checked): 'sahajātā ity ucyante na sparśasahajātā iti'.",
+    "tib": "lhan cig skyes pa zhes gsungs so (number not marked)",
+    "xuanzang": "但言俱起 (no help)",
+    "paramartha": "說俱生 (no help)",
+    "yasomitra": "y16079 'sahajātā ity ucyante. na sparśasahajātā iti'.",
+    "pradhan_fn": "none",
+    "other": "Subject is vedanā, saṃjñā, cetanā (plural), as Yaśomitra explains (y16081 'ete vedanādayaḥ parasparasahajātāḥ')."
+   },
+   "ms_ref": [
+    {
+     "side": "3.33a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "ityucyante",
+    "Yaś": "sahajātā ity ucyante (y16079)"
+   },
+   "rationale": "The MS and Yaśomitra's pratīka agree on the plural: vedanā, saṃjñā and cetanā 'are called co-arisen', not co-arisen with sparśa. Pradhan's impersonal singular is possible Sanskrit but has no witness."
+  },
+  {
+   "page": 146,
+   "pradhan": "nāsti vedanābhirasaṃsṛṣṭaṃ",
+   "proposed": "nāsti vedanādibhirasaṃsṛṣṭaṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.33b line 2 (checked): 'ity ato nāsti vedanādibhir asaṃsṛṣṭaṃ vijñānam'.",
+    "tib": "tshor ba la sogs pa dag kyang ma 'dres pa'i rnam par shes pa ni med do: la sogs pa = ādi.",
+    "xuanzang": "故無有識離於受等: 等 = ādi.",
+    "paramartha": "是故無識與受不相雜 (受 only).",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The sūtra quoted lists vedanā, saṃjñā, cetanā and vijñāna as conjoined; the conclusion is about vijñāna with all of them."
+   },
+   "ms_ref": [
+    {
+     "side": "3.33b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "vedanādibhir",
+    "Tib": "tshor ba la sogs pa dag",
+    "T1558": "受等",
+    "T1559": "受"
+   },
+   "rationale": "The quoted sūtra conjoins vijñāna with feeling, perception and volition, so the conclusion speaks of 'feeling etc.'. The MS has vedanādibhir, supported by the Tibetan and Xuanzang; Pradhan's vedanābhir loses -ādi-."
+  },
+  {
+   "page": 147,
+   "pradhan": "saumanasyadaurmanasyopekṣāvicārāḥ",
+   "proposed": "saumanasyadaurmanasyopekṣopavicārāḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.34a line 2 (checked): 'saumanasyadaurmanasyopekṣopavicārāḥ'.",
+    "tib": "yid bde ba dang yid mi bde ba dang btang snyoms kyi nye bar rgyu ba dag: nye bar rgyu ba = upavicāra.",
+    "xuanzang": "喜憂捨三 (no help)",
+    "paramartha": "喜、憂、捨分別行: 分別行 = upavicāra.",
+    "yasomitra": "y16144 'saumanasyadaurmanasyopekṣopavicārā na syāt'.",
+    "pradhan_fn": "none",
+    "other": "The technical term throughout is upavicāra; 'vicāra' alone is a different dharma."
+   },
+   "ms_ref": [
+    {
+     "side": "3.34a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "saumanasyadaurmanasyopekṣopavicārāḥ",
+    "Tib": "... btang snyoms kyi nye bar rgyu ba dag",
+    "T1559": "喜、憂、捨分別行",
+    "Yaś": "saumanasyadaurmanasyopekṣopavicārā (y16144)"
+   },
+   "rationale": "The three classes are saumanasya-, daurmanasya- and upekṣā-upavicāras; Pradhan's -upekṣāvicārāḥ drops upa and yields the wrong term. MS, Tibetan, Paramārtha and Yaśomitra all have upavicārāḥ. (This could also be a slip of our transcription.)"
+  },
+  {
+   "page": 147,
+   "pradhan": "rūpāṇyupavicarantītyevamādiḥ",
+   "proposed": "rūpāṇyupavicaratītyevamādiḥ",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.34a line 8 (checked): 'rūpāṇy upavicaratīty evamādiḥ' (no -nti-).",
+    "tib": "gzugs rnams la nye bar rgyu'o (number not marked)",
+    "xuanzang": "起喜近行 (no help)",
+    "paramartha": "即分別行 (no help)",
+    "yasomitra": "y16129 'cakṣuṣā rūpāṇi dṛṣṭvā saumanasyasthānīyāni rūpāṇi upavicarati'.",
+    "pradhan_fn": "fn 8: Y. upavicarati",
+    "other": "The agent of dṛṣṭvā and upavicarati is the single practitioner; cf. below 'yo 'pi rūpāṇi dṛṣṭvā śabdān upavicarati'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.34a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "upavicaratīti",
+    "Yaś": "upavicarati (y16129)"
+   },
+   "rationale": "The sūtra formula has a singular agent ('having seen forms with the eye, he ranges over forms that occasion gladness'), as the MS, Yaśomitra's citation and the bhāṣya's own paraphrase below (yo 'pi ... upavicarati) show. The plural has no subject."
+  },
+  {
+   "page": 147,
+   "pradhan": "manobhūmikā hyete",
+   "proposed": "manobhūmikāstvete",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.34a line 8 (checked): 'etad uktaṃ manobhūmikās tv ete tadyathā aśubhā' (OCR 'sthete' = stv ete).",
+    "tib": "... la dgongs te gsungs par zad kyi 'di dag ni yid kyi sa pa yin te: kyi = adversative 'but'.",
+    "xuanzang": "not directly covered",
+    "paramartha": "若實判十八，皆以意識為地 ('in reality', adversative)",
+    "yasomitra": "y16185 'manobhūmikās tv ete'.",
+    "pradhan_fn": "fn 4: Y. ...stv ete",
+    "other": "'It was said with reference to their being produced by the five vijñānakāyas, but they belong to the mental level' requires tu, not hi."
+   },
+   "ms_ref": [
+    {
+     "side": "3.34a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "manobhūmikāstvete",
+    "Tib": "gsungs par zad kyi 'di dag ni yid kyi sa pa yin",
+    "T1559": "若實判 ... 皆以意識為地",
+    "Yaś": "manobhūmikās tv ete (y16185)"
+   },
+   "rationale": "The clause contrasts with what was said with reference to the five sense consciousnesses, so it needs adversative tu. The MS, Yaśomitra's pratīka and the Tibetan (kyi) all have it; hi would wrongly make it the reason."
+  },
+  {
+   "page": 147,
+   "pradhan": "\"dṛṣṭvā yāvat spṛṣṭve\"ti vacanāt / acodyamevaitat",
+   "proposed": "\"dṛṣṭvā yāvat spṛṣṭve\"ti vacanādacodyamevaitat",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.34b line 3 (checked): '...spṛṣṭveti vacanāt' with final t, followed by a daṇḍa per OCR; the MS punctuates like Pradhan.",
+    "tib": "mthong nas zhes bya ba nas reg nas zhes bya ba'i bar du gsungs pa'i phyir de ni klan kar mi rung ba nyid do: one sentence, reason + conclusion.",
+    "xuanzang": "又彼經言眼見色已乃至廣說，故不應難: one sentence.",
+    "paramartha": "由此言說故，不可為難: one sentence.",
+    "yasomitra": "y16190 'cakṣuṣā rūpāṇi dṛṣṭvā yāvat kāyena spraṣṭavyāni spṛṣṭveti vacanād acodyam etat'.",
+    "pradhan_fn": "none",
+    "other": "The ablative vacanāt has no main clause in Pradhan's punctuation; acodyam evaitat is its conclusion."
+   },
+   "ms_ref": [
+    {
+     "side": "3.34b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "vacanāt / acodyamevaitat",
+    "Tib": "gsungs pa'i phyir de ni klan kar mi rung ba nyid do",
+    "T1558": "故不應難",
+    "T1559": "由此言說故，不可為難",
+    "Yaś": "spṛṣṭveti vacanād acodyam etat (y16190)"
+   },
+   "rationale": "Pradhan's daṇḍa leaves 'api tu ... vacanāt' as a reason without a main clause. Yaśomitra cites the two as one sentence and all three translations join them: because the sūtra says 'having seen ... having touched', the objection does not hold."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 145,
+   "base": "prāpnoti' na ca",
+   "probably": "prāpnoti na ca"
+  },
+  {
+   "page": 145,
+   "base": "[ atha kiṃ",
+   "probably": "atha kiṃ (stray bracket; also stray '[' and ']' elsewhere on p.145)"
+  },
+  {
+   "page": 146,
+   "base": "śāstrapramā-ṇakāḥ",
+   "probably": "śāstrapramāṇakāḥ"
+  },
+  {
+   "page": 146,
+   "base": "ceta-nā",
+   "probably": "cetanā"
+  },
+  {
+   "page": 146,
+   "base": "saiba caitasikī",
+   "probably": "saiva caitasikī"
+  },
+  {
+   "page": 146,
+   "base": "punarāṣṭadaśa",
+   "probably": "punaraṣṭādaśa (MS punaraṣṭādaśa)"
+  },
+  {
+   "page": 146,
+   "base": "aṣṭādadhā bhidyate",
+   "probably": "aṣṭādaśadhā bhidyate (MS aṣṭādaśadhā, Pradhan fn 9); if Pradhan really printed aṣṭādadhā it is a misprint"
+  },
+  {
+   "page": 147,
+   "base": "evāśritā 'nāpyupavicārikā'vikalpakatvād",
+   "probably": "evāśritā nāpyupavicārikā 'vikalpakatvād"
+  }
+ ],
+ "notes": "All MS places checked on sides 3.31b-3.34b, which are clear. Pradhan's footnote numerals in the transcription are displaced by about one position on p.145 (e.g. fn 3 'MS saṃsparśaṃ' belongs to cakṣuḥsaṃsparśa pratītya, fn 2 'Y adds hi' to jāte dharme). Places considered and not proposed: 'jāte hi' (Y only, MS lacks hi); 'sparśavedanayor api' (Y and Tib kyang, MS lacks api); 'pūrvasparśahetukottarasya' vs Y uttaratra (both construe); 'yā ca saṃjñā yā ca cetanā' order (Y and Tib vedanā-cetanā-saṃjñā, but MS and Xuanzang agree with Pradhan); 'saṃnipāto na ca sparśa iti' (Tib, Xuanzang and Yaś y16121 read a disjunction 'or the saṃnipāta is there but not sparśa', but the MS on 3.33b line 6-7 has 'saṃnipāto na ca sparśa iti' like Pradhan; editors may consider saṃnipāto vā na sparśaḥ); 'indriyārthasya vyavacchedataḥ' vs Y indriyārthavyavacchedataḥ (MS supports Pradhan); niyamayya (valid causative gerund, MS supports). The Tibetan at s5347 reads 'mi 'dod pa', apparently a corruption; the Sanskrit iṣṭam is confirmed by Xuanzang and Paramārtha."
+}

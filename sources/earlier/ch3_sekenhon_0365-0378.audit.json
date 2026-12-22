@@ -1,0 +1,217 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  365,
+  378
+ ],
+ "pages_read": [
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370,
+  371,
+  372,
+  373,
+  374,
+  375,
+  376,
+  377,
+  378
+ ],
+ "notes_seen": 31,
+ "items": [
+  {
+   "jp_page": 369,
+   "printed_page": "361",
+   "note": "text",
+   "quote": "かくの如くして、大諾健那（Mahānagna）の金剛〔vajra 杵〕をもつてするも損壞すべからざる程に、固きところのものなり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 158,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "yanmahālagno'pi vajreṇa",
+   "new": "yanmahānagno'pi vajreṇa",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "emends",
+   "comment": "Translation glosses the name as Mahānagna (大諾健那); Pradhan prints mahālagno (MS/print error, Devanagari shows महालग्रग्नो). Audit: checked on image p.369 (Mahānagna); kept.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 370,
+   "printed_page": "362",
+   "note": "text",
+   "quote": "或る人（kaścit）は曰く、諸の有情の業の増上〔力〕による。譬へば、食せられ飲まれたる食〔物〕と飲〔物〕との未だ消化せざるものは、熟藏〔pakvāśaya 即ち腸〕に墮せざるが如し、と。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 158,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "pakvāśayamāpatatītyeke",
+   "new": "pakvāśayamāpatatīti kaścit",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The book glosses the opinion-holder as kaścit where Pradhan has eke; probably a back-rendering of Tib kha-cig, so not necessarily a claim about the Sanskrit. Audit: image p.370 confirms (kaścit) at the head of the opinion; kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 373,
+   "printed_page": "365",
+   "note": "text",
+   "quote": "持軸〔山 Īṣādhara〕と擔木〔山 Khadiraka〕と、",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 158,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "īśādhāraḥ khadirakaḥ",
+   "new": "īṣādharaḥ khadirakaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 48 name gloss Īṣādhara vs Pradhan īśādhāraḥ (Pradhan's footnote: G. ईषाधरः). Pradhan p.160 l.7 prints ईषाधर but our transcription there has īśādhara. Audit: image p.373 reads Īṣādhara; kept.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 373,
+   "printed_page": "365",
+   "note": "text",
+   "quote": "馬耳〔山 Aśvakarṇa〕と象耳〔山 Vinataka〕と",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "aśvakarṇo vinitako",
+   "new": "aśvakarṇo vinatako",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 49 name gloss Vinataka vs Pradhan vinitako (Pradhan has a footnote on this word). Audit: image p.373 reads Vinataka; kept.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 375,
+   "printed_page": "367",
+   "note": "text",
+   "quote": "此は彼そのものにして、而も此は彼の如くならず、といふかかる語の理趣（vāco-yukti）は、未だ曾つてなければなり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "apūrvaiṣā vāyo yuktiḥ",
+   "new": "apūrvaiṣā vāco yuktiḥ",
+   "already": false,
+   "evidence": [
+    "misprint",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Image p.375: (vāco-yukti). Pradhan prints वायो (vāyo); the book's Yaśomitra section (p.377) has the lemma かかる語の理趣. Audit: kept, comment clarified.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 375,
+   "printed_page": "367",
+   "note": "text",
+   "quote": "〔有法（dharmin）が〕常住なるとき、其〔の有法〕につきて諸法の差別が分別せらるるが如き、〔かくの如き〕有法そのものはなし。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "yasyāvasthitasya dharmāṇāṃ",
+   "new": "yasyāvasthitasya dharmāṇāṃ",
+   "already": true,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation implies avasthitasya ('常住なるとき'); Pradhan's print reads यस्यानवस्थितस्य, our transcription already has yasyāvasthitasya. Implicit only, no note. Audit: image p.375 confirms 常住なるとき; kept.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 367,
+   "printed_page": "359",
+   "note": "text",
+   "quote": "また彼等は、極七返有(sapta-kṛtvo-bhava-parama)等の如く時の決定によりて(kāla-niyamena)正性定〔聚〕なるには非ざればなり。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 157,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "yathā saptakṛtvaḥparamādayaḥ",
+   "new": "yathā saptakṛtvobhavaparamādayaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation (image: sapta-kṛtvo-bhava-parama), with bhava, where Pradhan has saptakṛtvaḥparama- (MS ...kṛtva). Probably the standard term supplied by the authors (Tib/Xuanzang 極七返有), not a deliberate textual claim. Audit: added.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 373,
+   "printed_page": "365",
+   "note": "text",
+   "quote": "これら八大山は金輪に依止し、妙高山(Sumeru)は中央にあり。餘の諸〔山〕によりて妙高山は圍まれて住す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "sumeruparicāyāvasthitāḥ",
+   "new": "sumeruṃ parivāryāvasthitāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Implicit only: the translation (from Tib) says Sumeru is surrounded by the other mountains, i.e. parivārya 'surrounding', against Pradhan's corrupt sumeruparicāyyāvasthitāḥ (our transcription paricāyā-). No note; the Sanskrit in 'new' is a reconstruction of the sense, not printed in the book. Audit: added.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 374,
+   "printed_page": "366",
+   "note": "text",
+   "quote": "金(suvarṇa)を自性とすると、銀(rūpya)を自性とすると、吠瑠璃(vaiḍūrya)を自性とすると、頗胝迦(sphaṭika)を自性とするとにして、四面において次第の如し。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 159,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "vaidūryamayaḥ sphaṭikamayaśca",
+   "new": "vaiḍūryamayaḥ sphaṭikamayaśca",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in the translation"
+   ],
+   "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses (image: vaiḍūrya, retroflex ḍ) where Pradhan prints वैदूर्य (also twice in ll.13-14: vaidūryamayaṃ). Orthographic variant only; probably not a deliberate textual claim. Audit: added.",
+   "audit": "added"
+  }
+ ],
+ "audit_note": "Notes on pp.365-366 (nn.4-21 of ch.3 sec.3) concern Chinese/Tibetan translations or Yaśomitra's Vyākhyā text (n.9-11, 20: '梵文テキスト' = Wogihara/Poussin Vyākhyā); pp.368 nn.1-6 concern Xuanzang, Saṃghabhadra-type commentaries and the Vyākhyā; p.378 n.1 (image: śastraka, short a) agrees with Pradhan's śastrakaḥ and only faults Wogihara for printing it as verse (Pradhan also has prose); nn.2-4 are about Tib/Chinese. None recorded."
+}

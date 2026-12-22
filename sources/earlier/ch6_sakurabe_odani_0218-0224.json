@@ -1,0 +1,21 @@
+{"tag": "ch6_sakurabe_odani", "pages": [218, 224], "pages_read": [217, 218, 219, 220, 221, 222, 223, 224, 225], "notes_seen": 14,
+ "items": [
+  {"jp_page": 223, "printed_page": "1103", "note": "1",
+   "quote": "sambarddhitānām は平川索引と称友疏とにより samvarddhitānām に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 355, "pradhan_line": 19, "cited_ref": "AKBh, 355, 1 (section ref)",
+   "old": "bahukālasaṃvarddhitānāṃ", "new": "bahukālasaṃvarddhitānāṃ", "already": true,
+   "evidence": ["Hirakawa index", "Yaśomitra"], "stance": "emends",
+   "comment": "Note marker (1) on PDF p.221 in the AKBh translation (長時に亙って〔身内に〕増広した). The book reports Pradhan as printing sambarddhitānām (b for v); our transcription already reads saṃvarddhitānāṃ."},
+  {"jp_page": 223, "printed_page": "1103", "note": "2",
+   "quote": "trivrtkarsavat は平川索引と称友疏とにより trivrtkarsaniskarsanavat に訂正。矢野道雄『インド医学概論』朝日出版社、三一八頁参照。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 355, "pradhan_line": 19, "cited_ref": "AKBh, 355, 1 (section ref)",
+   "old": "doṣāṇāṃ trivṛtkarṣavat", "new": "doṣāṇāṃ trivṛtkarṣaniṣkarṣaṇavat", "already": false,
+   "evidence": ["Hirakawa index", "Yaśomitra"], "stance": "emends",
+   "comment": "Note marker (2) on PDF p.221 at トリヴリット〔薬〕. Pradhan fn. 5 gives Y. trivṛtkarṣaṇaniṣkarṣaṇavat and says Ms. seems to drop niṣkarṣa. The book prints trivṛtkarṣaniṣkarṣaṇavat (diacritics restored from the dotted print)."},
+  {"jp_page": 223, "printed_page": "1103", "note": "3",
+   "quote": "upaghātavacya は平川索引とマヌスクリプトとにより upaghātavac ca に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 355, "pradhan_line": 19, "cited_ref": "AKBh, 355, 1 (section ref)",
+   "old": "kṣaṇikālpapradīpamahātamopaghātavacca", "new": "kṣaṇikālpapradīpamahātamopaghātavacca", "already": true,
+   "evidence": ["Hirakawa index", "MS"], "stance": "emends",
+   "comment": "Note marker (3) on PDF p.221 (大きな闇が瞬時の小灯火によって破られる). The book reports Pradhan as upaghātavacya; our transcription already reads upaghātavacca (= upaghātavac ca)."}
+ ]}

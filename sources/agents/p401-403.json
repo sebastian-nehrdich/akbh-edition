@@ -1,0 +1,53 @@
+{
+  "chunk": "p401-403",
+  "proposals": [
+    {
+      "page": 402,
+      "pradhan": "ākārayantyākāryante ca / ālambanā ākāryanta eveti",
+      "proposed": "ākārayantyākāryante ca / anālambanā ākāryanta eveti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 7.9b line 4 (start of row 4 L): after ākāryante ca there is an extra akṣara before (la)mbanā, consistent with ca anālambanā / cānālambanā; the image is blurred here and I cannot read the negative prefix with full certainty. OCR gives 'cā ālambanā'.",
+        "tib": "D4090 50b: dmigs pa med pa rnams ni gzung bar bya ba kho na yin no = 'the things without an object are only ākārya'; D4091 likewise dmigs pa med pa ni bcad par bya ba'i rnam pa 'ba' zhig: anālambanāḥ.",
+        "xuanzang": "諸餘有法唯是所行 ('all other existents are only objects of ākāra'), i.e. the dharmas that are not sālambana.",
+        "paramartha": "若無境界法，但是取差別所觀 = anālambanā dharmāḥ ākāryanta eva.",
+        "yasomitra": "not commented at this word (y32917–32927 comment on evaṃ tu yuktaṃ syāt and sālambāḥ).",
+        "pradhan_fn": "none",
+        "other": "The sentence is a threefold classification: prajñā (ākāra, ākārayati, ākāryate), the other sālambana dharmas (ākārayanti, ākāryante), and the rest, which can only be ākārya. 'ālambanā' would contradict the preceding 'anye sālambanā ākārayanti' and kārikā 13d sarvam ākāryate tu sat."
+      },
+      "ms_ref": [{"side": "7.9b", "line": 4}],
+      "witnesses": {"MS": "ākāryante ca (a)nālambanā ākāryanta eveti (prefix blurred)", "Tib": "dmigs pa med pa rnams ni gzung bar bya ba kho na", "T1558": "諸餘有法唯是所行", "T1559": "若無境界法，但是取差別所觀"},
+      "rationale": "The third member of the classification must be the dharmas without an object (anālambana), which are only ākārya; 'ālambanā' gives the opposite of the required sense and makes the sentence repeat/contradict the preceding clause on the sālambana dharmas. All translations have the negative. If Pradhan printed anālambanā, this is a slip of the base transcription rather than of Pradhan."
+    },
+    {
+      "page": 403,
+      "pradhan": "kiṃ punaranyat? paracittajñānaṃ dharmajñānanirmuktam",
+      "proposed": "kiṃ punaranyat? paracittajñānadharmajñānanirmuktam",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 7.10a lines 2–3: line 2 ends 'kiṃ punar anyat / paracitta', line 3 begins 'jñāna(?) dharmajñānanirmuktaṃ kṛto bhūmyāśraya...'. The akṣara after jñā at the head of line 3 could be na or ne; there is no clear anusvāra separating paracittajñānaṃ as an independent word (the OCR's 'paracittaṃ' is uncertain). The MS does not support a separate nominative paracittajñānaṃ with certainty.",
+        "tib": "D4090: gzhan gang zhe na (answer not aligned); D4095 (Pūrṇavardhana/upāyikā tradition): pha rol gyi sems dang chos shes pa ma gtogs pa khams gsum du mngon sum du byed do = 'excepting paracittajñāna and dharmajñāna' — both excluded.",
+        "xuanzang": "not aligned here; the kārikā rendering 餘八通三界 implies eight remaining knowledges.",
+        "paramartha": "何者為餘智？ (answer not aligned in the dossier).",
+        "yasomitra": "not commented at this place.",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563: 餘八智現起，通依三界身 ('the remaining eight knowledges'). The preceding kārikā lines treat paracittajñāna (kāmarūpāśraya) and dharmajñāna (kāmāśraya) separately, so 'anyat' = the eight knowledges other than these two. Pradhan's 'paracittajñānaṃ dharmajñānanirmuktam' would wrongly say that 'the other' is paracittajñāna."
+      },
+      "ms_ref": [{"side": "7.10a", "line": 2}, {"side": "7.10a", "line": 3}],
+      "witnesses": {"MS": "paracitta | jñāna(?) dharmajñānanirmuktaṃ", "Tib": "pha rol gyi sems dang chos shes pa ma gtogs pa (D4095)", "T1563": "餘八智"},
+      "rationale": "The question 'what is the other (anyat)?' asks which knowledges have a support in all three dhātus; the answer must exclude both paracittajñāna and dharmajñāna, just treated. A dvandva compound paracittajñāna-dharmajñāna-nirmuktam gives this; Pradhan's word division makes paracittajñāna itself the answer, contradicting kārikā 15a-c."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 402, "base": "kāmadhātau yāvadbhavagre", "probably": "kāmadhātau yāvadbhavāgre (MS 7.9b l7 has bhavāgre as far as legible; Tib srid pa'i rtse mo)"},
+    {"page": 401, "base": "apyanyathā syāmi-tyasya bhavati", "probably": "apyanyathā syāmityasya bhavati (line-break hyphen)"},
+    {"page": 401, "base": "cittacaittānā-mālambanagrahaṇaprakāra", "probably": "cittacaittānām ālambanagrahaṇaprakāra (line-break hyphen)"},
+    {"page": 403, "base": "saṃ-mukhīkriyate", "probably": "saṃmukhīkriyate (line-break hyphen)"},
+    {"page": 403, "base": "anyattraidhātukāśrayam // 15////", "probably": "anyattraidhātukāśrayam //15//"},
+    {"page": 401, "base": "pratipannairyāṇikākārā iti // [ ⟦", "probably": "stray '[' pencil mark"},
+    {"page": 403, "base": "smṛtyupasthānāni// [", "probably": "stray '[' pencil mark"}
+  ],
+  "notes": "MS sides 7.8b–7.10a cover the stretch and are legible but blurred in places. Checked on images: nirduḥkhatvāc chāntaḥ (7.9a l1, agrees with Pradhan, Tib sdug bsngal med pa); buddhipūrvakadṛṣṭi (7.9a l5, MS agrees with Pradhan against Yaś's gloss buddhipūrvakṛta, y32911; Tib blo sngar btang ba supports Pradhan, so no change); duḥkho mokṣa iti (7.9a l7, agrees). In the Dhammapada quotation the MS (7.9a l2) appears to read 'eva mārgo hi' for Pradhan's 'eṣa mārgo hi'; not recorded (eṣa is metrical and matches Pāli eso). 'ślokādau bhavatvād ādyam' is odd but confirmed by Yaś y32930 and the MS. Pradhan fn 1 p.401 (Ms. śūnyātmākārāḥ) already corrected in Pradhan's text. Yaśomitra's commentary on this stretch is at y32896–32955, not in the dossier's §5 range."
+}

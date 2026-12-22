@@ -1,0 +1,432 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  85,
+  98
+ ],
+ "pages_read": [
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "notes_seen": 75,
+ "items": [
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "2",
+   "quote": "sarva- は平川索引により pūrva- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 415,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "sarva puṇyajñānasaṃbhārasamudāgamataḥ",
+   "new": "pūrvapuṇyajñānasaṃbhārasamudāgamataḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 5: Y. pūrva. Note belongs to the AKBh section on the 18 āveṇika dharmas (marker before p.85); AKVy lemma 先の徳と智なる資糧 confirms line 14."
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "3",
+   "quote": "tīvrapremagauravaṃ は tīvraṃ prema gauravaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 415,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "tīvrapremagauravaṃ cotpādayituṃ",
+   "new": "tīvraṃ prema gauravaṃ cotpādayituṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "4",
+   "quote": "-sugati pratiṣṭhāpana- は -sugatipratiṣṭhāpana- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 415,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "yānatrayasugatipratiṣṭhāpanasaṃpadvā",
+   "new": "yānatrayasugatipratiṣṭhāpanasaṃpadvā",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print breaks the compound across lines 21-22; our transcription already joins it. (Our 'saṃpadvā' vs print 'saṃpadā' not addressed by the note.)"
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "5",
+   "quote": "-bahutvapraveśana vaśitva- は -bahupraveśavaśitva- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 416,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "ālpabahutvapraveśana vaśitvasaṃpat",
+   "new": "ālpabahupraveśavaśitvasaṃpat",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 3: Y. °bahupraveśa."
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "6",
+   "quote": "-sārāsthi-saṃpat は平川索引により -sārāsthi-śarīratā-saṃpat に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 416,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "vajrasārāsthisaṃpat",
+   "new": "vajrasārāsthiśarīratāsaṃpat",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 4: Y. vajrasārāsthiśarīratāsaṃpat."
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "7",
+   "quote": "ekāntike nbhi- は ekāntikenbhi- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 416,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "ekāntike nābhiprasannā",
+   "new": "ekāntikenābhiprasannā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Book's quotation drops the ā (printed as 'nbhi')."
+  },
+  {
+   "jp_page": 87,
+   "printed_page": "146",
+   "note": "8",
+   "quote": "'nyān は平川索引により 'lpān に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 416,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "ye'nyānāpi jine",
+   "new": "ye'lpān api jine",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Verse (Divyāvadāna p.166, note 9); translation たとえ僅かでも. Our transcription has 'nyānāpi; book addresses 'nyān only, the api follows."
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "150",
+   "note": "3",
+   "quote": "チベット訳では「起こすようなことがあってはならない (skye bar ma gyur cig)」となっている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 417,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "nāpareṣāṃ kleśa",
+   "new": "mā pareṣāṃ kleśa",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "MS"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 他の人々に煩悩が生ずることなかれ renders a prohibitive; note cites Tib. Pradhan fn. 4: Ms. māpareṣāṃ (print sāparoṣāṃ). The book does not state an explicit emendation."
+  },
+  {
+   "jp_page": 89,
+   "printed_page": "151",
+   "note": "4",
+   "quote": "-svabhūmyālambana tvāt は -svabhūmyālambanatvāt に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 417,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "sakalasvabhūmyālambana tvāt",
+   "new": "sakalasvabhūmyālambanatvāt",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "153",
+   "note": "1",
+   "quote": "niṣpanna- は平川索引により niṣyanda- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "niṣpannacaritaviśeṣāt",
+   "new": "niṣyandacaritaviśeṣāt",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 2: Y. niṣyanda."
+  },
+  {
+   "jp_page": 90,
+   "printed_page": "153",
+   "note": "2",
+   "quote": "sarvas tat- は AKVy により yāvāṃs tat- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "jānāti sarvastatsamādhiviṣayaḥ",
+   "new": "jānāti yāvāṃstatsamādhiviṣayaḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn. 4: Y. yāvāṃstat."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "2",
+   "quote": "arthavācitā は arthavāci tā に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 418,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "kāyeṣvarthavācitā",
+   "new": "kāyeṣvarthavāci tā",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "3",
+   "quote": "avivartyajñānaṃ は AKVy により avivartyaṃ jñānaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 418,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "avivartyajñānaṃ dharmārtha",
+   "new": "avivartyaṃ jñānaṃ dharmārtha",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "4",
+   "quote": "pratibhānasaṃvit は平川索引および AKVy により pratibhānapratisaṃvit に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 418,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "jñānaṃ pratibhānasaṃvit",
+   "new": "jñānaṃ pratibhānapratisaṃvit",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "5",
+   "quote": "-ālambanasvabhāvatvāt は -ālambanatvāt に訂正。名身等については根品第四七頌ab、櫻部『倶舎論の研究』三四六頁参照。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 419,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "vāgālambanasvabhāvatvāt",
+   "new": "vāgālambanatvāt",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "6",
+   "quote": "-kāyābhāt は平川索引により -kāyābhāvāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "nāmakā-yābhāvāt",
+   "new": "nāmakā-yābhāvāt",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan's print as -kāyābhāt; our transcription already reads -kāyābhāvāt."
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "7",
+   "quote": "eva nirdeśaḥ は evaṃnirdeśaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "pratisaṃvidāmeva nirdeśaḥ",
+   "new": "pratisaṃvidām evaṃnirdeśaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "8",
+   "quote": "dharmāvipratisaṃvida は平川索引により dharmādipratisaṃvida に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "dharmāvipratisaṃvida",
+   "new": "dharmādipratisaṃvida",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": ""
+  },
+  {
+   "jp_page": 93,
+   "printed_page": "159",
+   "note": "10",
+   "quote": "ity ebamādi は ity evamādi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 419,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "rūpamityevamādi",
+   "new": "rūpamityevamādi",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan's print as 'ebamādi'; our transcription reads evamādi."
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "162",
+   "note": "1",
+   "quote": "pragātantakoṭir は平川索引と AKVy により pragatāntā koṭir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 420,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "pragatā'ntakoṭirasyeti",
+   "new": "pragatāntā koṭirasyeti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan as 'pragātantakoṭir'; our transcription reads pragatā'ntakoṭir."
+  },
+  {
+   "jp_page": 95,
+   "printed_page": "163",
+   "note": "1 (e)",
+   "quote": "buddhaguṇāḥ は平川索引により ṣaḍguṇāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 420,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "ete punaḥ buddhaguṇāḥ",
+   "new": "ete punaḥ ṣaḍguṇāḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation また、これら六つの諸徳性は (41d)."
+  }
+ ]
+}

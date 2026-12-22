@@ -1,0 +1,367 @@
+{
+ "chunk": "p220-222",
+ "proposals": [
+  {
+   "page": 220,
+   "pradhan": "natu saṃvarakāle vartamānāḥ karmapathāḥ santīti",
+   "proposed": "na tu saṃvaralābhakāle vartamānāḥ karmapathāḥ santīti",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 4.24b line 9: clearly नतुसम्बरलाभकाले (saṃvaralābhakāle).",
+    "tib": "sdom pa 'thob pa'i tshe na = 'at the time of obtaining the saṃvara': renders -lābha-kāle.",
+    "xuanzang": "非於正得善律儀時: 得 = lābha.",
+    "paramartha": "not covered by the alignment here",
+    "yasomitra": "y20109 pratīka: na tu saṃvaralābhakāle vartamānāḥ karmapathāḥ saṃtīti.",
+    "pradhan_fn": "none relevant",
+    "other": "The point is that at the moment the vow is obtained the karmapathas are not present; 'saṃvarakāle' blurs this."
+   },
+   "ms_ref": [
+    {
+     "side": "4.24b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃvaralābhakāle",
+    "Tib": "sdom pa 'thob pa'i tshe",
+    "T1558": "正得善律儀時",
+    "Yaś": "na tu saṃvaralābhakāle vartamānāḥ karmapathāḥ saṃtīti"
+   },
+   "rationale": "MS, Yaśomitra's pratīka, the Tibetan and Xuanzang all have 'lābha' in the compound. Pradhan's text dropped it (eye-skip saṃvara-lābha-kāle), so the four witnesses agree against the print."
+  },
+  {
+   "page": 220,
+   "pradhan": "sarvasattvebhya eva saṃvaro labhyate kebhyaścit aṅgebhyastu vibhāṣā",
+   "proposed": "sarvasattvebhya eva saṃvaro labhyate na kebhyaścit / aṅgebhyastu vibhāṣā",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 4.25a line 1: लभ्यते केभ्यश्चित अंगेभ्यस्तु, no 'na' and no daṇḍa. MS agrees with Pradhan.",
+    "tib": "sems can thams cad las 'thob pa nyid de 'ga' las ma yin no = 'only from all beings, not from some': explicit negation.",
+    "xuanzang": "律儀定從一切有情得。無少分理: 'there is no principle of [getting it from] a part'.",
+    "paramartha": "護從一切眾生得，不從一分眾生得: explicit negation.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p. 220 fn 2: 'D. adds न (supported by Chinese). In that case one full stop or comma is required after केभ्यश्चित्.'",
+    "other": "Without 'na', 'kebhyaścit' contradicts 'sarvasattvebhya eva' and the kārikā 'saṃvaraḥ sarvasattvebhyaḥ' (the restriction applies to aṅgas and kāraṇas only)."
+   },
+   "ms_ref": [
+    {
+     "side": "4.25a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "labhyate kebhyaścit aṃgebhyastu",
+    "Tib": "'ga' las ma yin no",
+    "T1558": "無少分理",
+    "T1559": "不從一分眾生得"
+   },
+   "rationale": "All three translations negate 'from some (beings)', and the 'eva' together with the kārikā requires it. The MS (and so Pradhan) lost 'na' before kebhyaścit. A daṇḍa is then needed before aṅgebhyastu."
+  },
+  {
+   "page": 220,
+   "pradhan": "pañca niyamā n kurvan prātimokṣasaṃvaraṃ pratilabhate",
+   "proposed": "pañca niyamān akurvan prātimokṣasaṃvaraṃ pratilabhate",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked: 4.25a line 10 ends पञ्च नियमा, and 4.25b line 2 begins नकुर्व्वन् प्रातिमोक्ष..., i.e. niyamā|n akurvan (the 'a' of akurvan written after the n).",
+    "tib": "nges pa lnga po ... mi byed na so sor thar pa'i sdom pa 'thob = 'if one does not make the five restrictions, one obtains the prātimokṣa vow'.",
+    "xuanzang": "若人不作五種定限，方可受得別解律儀: 不作 = akurvan.",
+    "paramartha": "若人不作五種定分別，乃得波羅提木叉護.",
+    "yasomitra": "y20162 tathā gṛhṇata iti, paṃcaniyamakriyayā gṛhṇataḥ: whoever takes it *with* the five restrictions gets only sucarita, so the vow is had without them.",
+    "pradhan_fn": "none",
+    "other": "The next sentences say that taking it with such restrictions yields only sucaritamātra, so the positive 'kurvan' contradicts the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "4.25a",
+     "line": 10
+    },
+    {
+     "side": "4.25b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "pañca niyamā | nakurvan (= niyamān akurvan)",
+    "Tib": "nges pa lnga po ... mi byed na",
+    "T1558": "不作五種定限",
+    "T1559": "不作五種定分別",
+    "Yaś": "paṃcaniyamakriyayā gṛhṇataḥ (gloss of the opposite case)"
+   },
+   "rationale": "As printed (niyamān kurvan) the sentence says the vow is obtained by making the five restrictions, the opposite of the argument and of all witnesses. The MS read across the line break is niyamān akurvan. If the base's odd spacing is only a transcription artefact of 'niyamānakurvan', this is a transcription matter, but the printed words as given need the negative."
+  },
+  {
+   "page": 221,
+   "pradhan": "tasmātpūrvaka eva parihāraḥ sādhuḥ",
+   "proposed": "tasmātpūrvaka eva hetuḥ sādhuḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked, 4.25b line 11: तस्मात्पूर्व्वक एव परिहारः । साधुः: the MS reads parihāraḥ, as Pradhan does.",
+    "tib": "de lta bas na gtan tshigs snga ma nyid bzang ngo: gtan tshigs = hetu.",
+    "xuanzang": "前所說因於理為善: 因 = hetu.",
+    "paramartha": "前言義則為善 (neutral: 'the earlier statement').",
+    "yasomitra": "y20200 pratīka: tasmāt pūrvaka eva hetuḥ sādhur iti, then y20201 quotes the earlier reason sarvasattvajīvitānupaghātādhyāśayenābhyupagamād iti.",
+    "pradhan_fn": "p. 221 fn 6: Y. हेतुः.",
+    "other": "What is called 'pūrvaka' is the ablative reason sarvasattva...abhyupagamāt (s7906), a hetu. The MS's 'parihāraḥ' may echo the immediately preceding 'naiṣa yuktaḥ parihāraḥ'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.25b",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "pūrvaka eva parihāraḥ / sādhuḥ",
+    "Tib": "gtan tshigs snga ma nyid bzang",
+    "T1558": "前所說因於理為善",
+    "T1559": "前言義則為善",
+    "Yaś": "tasmāt pūrvaka eva hetuḥ sādhur iti"
+   },
+   "rationale": "Yaśomitra's pratīka, the Tibetan and Xuanzang independently read 'hetu', and the earlier statement meant is a reason clause (…abhyupagamāt). The MS reading 'parihāraḥ' is intelligible but looks like perseveration from the preceding 'naiṣa yuktaḥ parihāraḥ'. Possible only, because the MS is against it."
+  },
+  {
+   "page": 221,
+   "pradhan": "sarveṣāṃ sattvebhyo lābhāt",
+   "proposed": "sarveṣāṃ sarvasattvebhyo lābhāt",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image checked, 4.26a line 2: सर्व्वेषां सत्त्वेभ्यो लाभात्: MS agrees with Pradhan.",
+    "tib": "thams cad kyis sems can thams cad las 'thob pa'i phyir: 'because all obtain it from all beings'.",
+    "xuanzang": "以一切佛別解律儀，皆從一切有情處得.",
+    "paramartha": "從一切眾生得故.",
+    "yasomitra": "y20207 gloss: sarveṣāṃ buddhānāṃ ... aviśeṣeṇa sarvasattvebhyo lābhāt.",
+    "pradhan_fn": "none",
+    "other": "The whole section turns on 'sarvasattvebhyaḥ' (s7873ff., s7906); 'sattvebhyaḥ' alone does not answer the objection about the beings who have already reached parinirvāṇa."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "sarveṣāṃ sattvebhyo lābhāt",
+    "Tib": "thams cad kyis sems can thams cad las",
+    "T1558": "皆從一切有情處得",
+    "T1559": "從一切眾生得",
+    "Yaś": "aviśeṣeṇa sarvasattvebhyo lābhāt (gloss)"
+   },
+   "rationale": "All three translations and Yaśomitra's paraphrase have 'all beings'. 'sarveṣāṃ sarvasattvebhyo' invites haplography (sarve-/sarva-). Possible only, because the MS agrees with Pradhan and 'sattvebhyaḥ' can be read generically."
+  },
+  {
+   "page": 221,
+   "pradhan": "āryībhūtānāṃ ca punaḥ paśu bhavituṃ nāstyavakāśa",
+   "proposed": "āryībhūtānāṃ ca punaḥ paśūbhavituṃ nāstyavakāśa",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 4.26b line 2: पुनः पशु?र्भवितुं. After śu there is a stroke that may be repha (paśur bhavituṃ) or ū (paśūbhavituṃ). It is not certain which, but it is not a bare stem plus a separate word.",
+    "tib": "phyugs su gyur pa'i go skabs med: 'no occasion to become animals'.",
+    "xuanzang": "聖必無作羊等理.",
+    "paramartha": "成聖人更為畜生，無有是處.",
+    "yasomitra": "y20245: kiṃ cāryībhūtānāṃ punaḥ paśūbhavituṃ nāsty avakāśaḥ.",
+    "pradhan_fn": "p. 221 fn 19: Y. पश्व्भवितुं (= paśūbhavituṃ, garbled in the footnote).",
+    "other": "Same cvi-formation as urabhrībhūtān, āryībhūtānām, putrībhūtān in the same passage."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "paśu(r/ū)bhavituṃ",
+    "Tib": "phyugs su gyur pa",
+    "Yaś": "paśūbhavituṃ"
+   },
+   "rationale": "'paśu bhavituṃ' (bare stem followed by a separate infinitive) is not grammatical. Yaśomitra's pratīka gives the cvi compound paśūbhavituṃ, which matches the -ī-bhūta forms all around it, and the MS has a long vowel or repha here."
+  },
+  {
+   "page": 221,
+   "pradhan": "syādurabhrādīnapi te putrībhūtāt sarvathā na hanyuriti",
+   "proposed": "syādurabhrādīnapi te putrībhūtān sarvathā na hanyuriti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 4.26b line 3: पुत्रीभूतान्सर्व्वथा: putrībhūtān.",
+    "tib": "de dag lug bur gyur pa rnams kyang gtan mi gsod pas: the sheep that have become sons are the object of 'not kill'.",
+    "xuanzang": "羊等於未來世，亦有至親...無損害心 (paraphrase).",
+    "paramartha": "羊等於未來應成兒等 (paraphrase).",
+    "yasomitra": "y20249: urabhrān api te aurabhrikāḥ putrībhūtān anāgate janmani sarvathā na hanyur iti.",
+    "pradhan_fn": "none",
+    "other": "putrībhūta- must agree with the accusative object urabhrādīn of hanyuḥ. Compare mātrādīn ... urabhrībhūtān hanyuḥ (s7935)."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "putrībhūtān",
+    "Tib": "lug bur gyur pa rnams",
+    "Yaś": "putrībhūtān"
+   },
+   "rationale": "The ablative 'putrībhūtāt' has no construction. The participle qualifies the accusative object urabhrādīn, as the MS and Yaśomitra's pratīka show. It may be a misprint of न् as त् (or a transcription slip)."
+  },
+  {
+   "page": 222,
+   "pradhan": "yaścaurabhriko janmanāpyādatte svadāraparituṣṭo",
+   "proposed": "yaścaurabhriko janmanāpy adattaṃ nādatte svadāraparituṣṭo",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image checked, 4.26b lines 4–5: line 4 ends यश्चौरभ्रिको जन्म-, line 5 begins नाप्यदत्ते स्वदारपरितुष्टो, i.e. janmanāpy adatte (short a, as Pradhan's fn 1 says).",
+    "tib": "shan pa gang zhig tsher yang ma byin par mi len: 'even for a lifetime does not take what is not given'.",
+    "xuanzang": "於一生中不與不取.",
+    "paramartha": "於一生中不與不取.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p. 222 fn 1: MS. ...प्यदत्ते.",
+    "other": "The example lists a butcher who abstains from the other bodily and verbal aṅgas (stealing, sexual misconduct, speech), so the question 'katham asya sarvāṅgebhyo 'saṃvaraḥ' arises. Pradhan's 'janmanāpy ādatte' ('takes even for a lifetime') inverts the sense."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26b",
+     "line": 4
+    },
+    {
+     "side": "4.26b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "janmanāpyadatte",
+    "Tib": "tsher yang ma byin par mi len",
+    "T1558": "於一生中不與不取",
+    "T1559": "於一生中不與不取"
+   },
+   "rationale": "All translations have 'does not take what is not given for his whole life'. The MS 'janmanāpy adatte' is the remnant of 'adattaṃ nādatte', lost by eye-skip from adatt- to (n)ādatte. Pradhan's ā-reading makes the man a thief and destroys the point of the example. The sense is certain. The exact restoration is 'probable'."
+  },
+  {
+   "page": 222,
+   "pradhan": "kathamasya pūrvaṅgebhyo'saṃvaraḥ syāt",
+   "proposed": "kathamasya sarvāṅgebhyo'saṃvaraḥ syāt",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 4.26b line 5: कथमस्य ?र्व्वाङ्गेभ्यो: the first akṣara is blotchy (OCR read pū). The rest is -rvāṅgebhyo with long ā, so not 'pūrvaṅge-'.",
+    "tib": "ji ltar na de yan lag thams cad las sdom pa ma yin par 'gyur: yan lag thams cad = sarvāṅga.",
+    "xuanzang": "如何彼亦得具支不律儀 (具支 = all aṅgas).",
+    "paramartha": "云何由一切分得不護.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The kārikā has asaṃvaras tu sarvebhyaḥ sarvāṅgebhyaḥ (4.36cd), and the bhāṣya says nāsti hi vikalenāsaṃvareṇāsaṃvarikaḥ."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "?rvāṅgebhyo (first akṣara unclear, s/p)",
+    "Tib": "yan lag thams cad las",
+    "T1558": "具支",
+    "T1559": "由一切分"
+   },
+   "rationale": "'pūrvaṅgebhyaḥ' is not a word, and the question is whether such a man gets asaṃvara from all aṅgas, as the kārikā requires. All translations render sarvāṅga. स and प are easily confused."
+  },
+  {
+   "page": 222,
+   "pradhan": "āśayasyāvipannatvāt",
+   "proposed": "āśayasya vipannatvāt",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image checked, 4.26b line 5: आशयस्य विपन्नत्वात्, short -sya with no ā-stroke, i.e. āśayasya vipannatvāt.",
+    "tib": "bsam pa log par zhugs pa'i phyir = 'because his intention is perverted' (cf. avipannāśayānām above = log par ma zhugs pa'i bsam pa can).",
+    "xuanzang": "彼遍損善阿世耶故: his good intention is damaged.",
+    "paramartha": "善故意壞故.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "This is the answer to how the abstaining butcher still has asaṃvara from all aṅgas: his āśaya is corrupted. 'avipannatvāt' gives the opposite and would support the objection."
+   },
+   "ms_ref": [
+    {
+     "side": "4.26b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "āśayasya vipannatvāt",
+    "Tib": "bsam pa log par zhugs pa'i phyir",
+    "T1558": "遍損善阿世耶故",
+    "T1559": "善故意壞故"
+   },
+   "rationale": "The answer must state that the butcher's intention is corrupted, which all three translations say. The MS has 'āśayasya vipannatvāt'. Pradhan's division 'āśayasyāvipannatvāt' turns the answer into its opposite."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 220,
+   "base": "natu",
+   "probably": "na tu"
+  },
+  {
+   "page": 220,
+   "base": "upāsakovāsaśrāmaṇerasaṃvaraṃ",
+   "probably": "upāsakopavāsaśrāmaṇerasaṃvaraṃ (MS 4.25a l.6 and the parallel at s7894 have -opavāsa-)"
+  },
+  {
+   "page": 221,
+   "base": "saṃvarahlāso",
+   "probably": "saṃvarahrāso (cf. vṛddhihrāsau above; ह्र/ह्ल OCR confusion)"
+  },
+  {
+   "page": 221,
+   "base": "mṛdutrevāsaṃvareṇa",
+   "probably": "mṛdunaivāsaṃvareṇa (Yaś y20214 mṛdunaivāsaṃvareṇa; MS 4.26a l.5 mṛdu-naivā-)"
+  },
+  {
+   "page": 221,
+   "base": "te'pya bhaviṣyaṃstebhyo'pi",
+   "probably": "te'pyabhaviṣyaṃstebhyo'pi"
+  },
+  {
+   "page": 221,
+   "base": "pra- saj‍yeta",
+   "probably": "prasajyeta"
+  },
+  {
+   "page": 222,
+   "base": "tanmātraśīla dauḥśīlyapratibandhāt",
+   "probably": "tanmātraśīladauḥśīlyapratibandhāt (Yaś y20264)"
+  },
+  {
+   "page": 222,
+   "base": "tithi māsārdhamāsabhaktāni",
+   "probably": "tithimāsārdhamāsabhaktāni"
+  },
+  {
+   "page": 222,
+   "base": "tatkulī-naiḥ",
+   "probably": "tatkulīnaiḥ"
+  },
+  {
+   "page": 222,
+   "base": "pratyākhyānadāśayataḥ",
+   "probably": "pratyākhyānādāśayataḥ (MS 4.27a l.10)"
+  },
+  {
+   "page": 222,
+   "base": "yugapadu bhayavyañjanaprādurbhāvāt",
+   "probably": "yugapadubhayavyañjanaprādurbhāvāt"
+  },
+  {
+   "page": 222,
+   "base": "samādānaviruddhavijñaptyutpādā-dāśrayatyāgād",
+   "probably": "samādānaviruddhavijñaptyutpādādāśrayatyāgād"
+  }
+ ],
+ "notes": "Footnote digits on p. 220 are missing from the transcription; the p. 220 footnotes (D. readings) were used only by content. All MS places used were checked on the images (4.24b, 4.25a, 4.25b, 4.26a, 4.26b, 4.27a; all legible). Places considered and not proposed: (1) s7913 'ko nv atra viśeṣo na vā bhaved asatsu tṛṇādiṣu saṃvaras tadvad aśakyo vā bhavet'. The MS (4.25b l.10) reads 'viśeṣo na trā(?) bhaved' (Pradhan fn 2 'MS looks na trā'), and the Tibetan ('di la de ltar mi nus par gyur pa dang zad par ci zhig yod pa) seems to reflect a different wording. The passage is probably corrupt, but no secure fix. (2) s7937 'iti tebhyaḥ kathaṃ syāt'. Yaś y20247, Tib, Xuanzang and Paramārtha all name the asaṃvara ('tebhyaḥ katham asaṃvaraḥ syāt'). The MS (4.26b l.2–3) has 'tebhyo' at the line end and a visarga-like sign at the start of l.3 before 'kathaṃ syāt', perhaps the trace of a lost '(a)saṃvaraḥ'. The ellipsis is tolerable, so this is not proposed. (3) s7961 'ādareṇa tadrūpeṇa'. Yaś pratīka y20278 has 'ādareṇa vā tadrūpeṇa' (parallel to kṣetraṃ vā ... athavā ...). The MS (4.27a l.4) has no vā, so this is not proposed. (4) s7929 'asaṃvare bhavatvāt tatrasthatayā' is confirmed by the MS (4.26a l.9–10) and left as is. (5) s7938 'vartamānād asaṃvṛtaḥ syāt' (MS the same) vs Yaś gloss 'asaṃvaraḥ syāt' is not proposed. (6) s7948/49: the MS and Pradhan put 'iti sautrāntikāḥ' before 'tanmātraśīladauḥśīlyapratibandhāt'. The Tibetan includes the reason inside the Sautrāntika statement, but no change is needed. Alignment: s7913/s7914 Tibetan and Chinese are shifted by one segment."
+}

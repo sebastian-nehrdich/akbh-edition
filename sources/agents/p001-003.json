@@ -1,0 +1,69 @@
+{
+  "chunk": "p001-003",
+  "proposals": [
+    {
+      "page": 1,
+      "pradhan": "tasmai namaskāramārabhate ya iti / buddhaṃ bhagavantamadhikṛtyāha",
+      "proposed": "tasmai namaskāramārabhate / ya iti buddhaṃ bhagavantamadhikṛtyāha",
+      "type": "punctuation",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 1.1b line 3: '...namaskāramārabhate / ya iti buddha(ṃ) bhagavantamadhikṛtyāha / hatamasyāndhakāram...': daṇḍa after ārabhate, none between 'ya iti' and 'buddhaṃ'.",
+        "tib": "gang zhig ces bya ba ni sangs rgyas bcom ldan 'das kyi dbang du byas nas smras pa'o: 'ya iti' is the subject of 'buddhaṃ bhagavantam adhikṛtyāha' (all three Tib. versions).",
+        "xuanzang": "諸言所表謂佛世尊: the word 諸 (= yaḥ) refers to the Buddha, one sentence.",
+        "paramartha": "此偈但依佛世尊說: no explicit pratīka, does not decide.",
+        "yasomitra": "not commented on the boundary",
+        "pradhan_fn": "none",
+        "other": "'ya iti' is a pratīka introducing the gloss; with Pradhan's daṇḍa it hangs on the end of the previous sentence ('he begins the salutation: ya iti'), and 'buddhaṃ bhagavantam adhikṛtyāha' has no subject."
+      },
+      "ms_ref": [{"side": "1.1b", "line": 3}],
+      "witnesses": {"MS": "ārabhate / ya iti buddhaṃ bhagavantam adhikṛtyāha", "Tib": "gang zhig ces bya ba ni sangs rgyas bcom ldan 'das kyi dbang du byas nas smras pa'o", "T1558": "諸言所表謂佛世尊", "T1559": "此偈但依佛世尊說"},
+      "rationale": "'ya iti' quotes the first word of the verse and is the subject of the gloss 'buddhaṃ bhagavantam adhikṛtyāha' ('\"who\" is said with reference to the Buddha'). The MS puts the daṇḍa before 'ya iti', and Tibetan and Xuanzang construe it this way. Pradhan's daṇḍa attaches the pratīka to the wrong sentence."
+    },
+    {
+      "page": 2,
+      "pradhan": "katamacchāstramityāha abhidharmakośam",
+      "proposed": "kiṃ śāstramityāha abhidharmakośam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image checked, 1.2a line 2: 'śiṣyaśāsanācchāstraṃ m ityāha abhidharmakośam': the question is missing, clearly by eye-skip from śāstram to śāstram (the stray 'm' after 'śāstraṃ' is the end of the second śāstram). So the MS does not support Pradhan's 'katamat'. It is a conjecture.",
+        "tib": "bstan bcos gang zhe na: 'gang' renders either kim or katamat, so no help.",
+        "xuanzang": "其論者何: neutral.",
+        "paramartha": "別名云何: asks for the name, which agrees with Yaśomitra's explanation of kiṃ.",
+        "yasomitra": "y342: 'kiṃ śāstram iti kiṃ nāmadheyam ity abhiprāyaḥ': pratīka with kiṃ.",
+        "pradhan_fn": "none at this place (Pradhan does not mark the MS omission)",
+        "other": "The omission 'śāstraṃ [kiṃ śāstra]m ity āha' accounts exactly for the MS's stray 'm'."
+      },
+      "ms_ref": [{"side": "1.2a", "line": 2}],
+      "witnesses": {"MS": "śiṣyaśāsanācchāstraṃ m ityāha (question omitted)", "Tib": "bstan bcos gang zhe na", "T1558": "其論者何", "T1559": "別名云何", "Yaś": "kiṃ śāstram iti (y342)"},
+      "rationale": "The MS has lost the question by saut du même au même. Pradhan restored it as 'katamac chāstram' without a source. Yaśomitra's pratīka shows that the bhāṣya read 'kiṃ śāstram', and he glosses it as a question about the name ('kiṃ nāmadheyam'). The translations are compatible with either wording, so the restoration should follow the only Sanskrit witness."
+    },
+    {
+      "page": 2,
+      "pradhan": "sa cāśrayo'syetyabhidharmakośam//2//",
+      "proposed": "sa vāśrayo'syetyabhidharmakośam//2//",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image checked, 1.2a line 10 (start of row 7): 'sa vāśrayo 'syetyabhidharmakośaṃ //': the second akṣara is vā, not cā.",
+        "tib": "'dir de don du yang dag chud phyir ram / 'di yi gnas de yin pas: 'ram' (= vā) makes the two pādas alternatives.",
+        "xuanzang": "攝彼勝義依彼故: two reasons joined, does not mark the alternative.",
+        "paramartha": "Puts the second half of the verse after 復次 (alternatively/further) as a separate explanation: 復次偈曰：論依對法名俱舍.",
+        "yasomitra": "y455 'atha vā so 'bhidharmo jñānaprasthānādir etasya ... śāstrasyāśrayabhūtaḥ', and y451 vs y459 give two different compound analyses (ṣaṣṭhītatpuruṣa vs bahuvrīhi) for the two explanations.",
+        "pradhan_fn": "p. 2 fn 4: 'G. vā'",
+        "other": "The bhāṣya itself presents the second explanation with 'athavā so 'bhidharma etasyāśrayabhūtaḥ'. The two explanations are alternative etymologies of the title, not cumulative reasons."
+      },
+      "ms_ref": [{"side": "1.2a", "line": 10}],
+      "witnesses": {"MS": "sa vāśrayo 'syety abhidharmakośaṃ", "Tib": "... chud phyir ram / 'di yi gnas de yin pas", "T1558": "攝彼勝義依彼故", "T1559": "復次偈曰：論依對法名俱舍", "Yaś": "atha vā so 'bhidharmo ... āśrayabhūtaḥ (y455)"},
+      "rationale": "The kārikā gives two alternative explanations of the name: the Abhidharma is contained in this work, or it is the work's source. The bhāṣya marks the second with 'athavā', and Yaśomitra analyses the title differently for each. The MS reads vā, Pradhan's own footnote reports vā from G., and the Tibetan 'ram' confirms it. 'ca' is a misreading of the MS."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 1, "base": "yuktastasmai nama skṛtyeti", "probably": "yuktastasmai namaskṛtyeti"},
+    {"page": 2, "base": "etasyā-śrayabhūtaḥ", "probably": "etasyāśrayabhūtaḥ"},
+    {"page": 2, "base": "lokastaddhe torata uditaḥ", "probably": "lokastaddhetorata uditaḥ"},
+    {"page": 3, "base": "bhadanta-dharmatrātodānavargīyakaraṇavad", "probably": "bhadantadharmatrātodānavargīyakaraṇavad"}
+  ],
+  "notes": "Sides 1.1b–1.3b are well legible. Places checked and NOT proposed: (1) p. 1 'ativiprakṛṣṭadeśakāleṣu artheṣu cānantaprabhedeṣu': Yaśomitra (y172) and Pradhan fn 1 have 'ativiprakṛṣṭadeśakāleṣu cārtheṣu anantaprabhedeṣu ca', but the MS (1.1b l. 6, image checked) agrees with Pradhan and so does the Tibetan order ('dus shin tu bskal pa dang / don rab tu dbye ba mtha' yas pa). Left as printed. (2) p. 3 'udānavargīyakaraṇavat': Yaśomitra paraphrases with 'vargīkṛtā', and 'udānavargīkaraṇavat' might be better. But the MS (1.2b l. 8, image checked) clearly has 'vargīyakaraṇa', so not proposed. (3) 'tatrāvamagnaṃ' (MS 1.1b l. 8) and 'sāṃketikastu' (1.2a l. 5) were confirmed on the image despite the OCR noise. (4) 'yato na vinā ... asti' vs Yaś's 'yato vinā ... nāsti' (fn 7): the MS (1.2b l. 3) agrees with Pradhan and the sense is the same. (5) Footnote digits '2', '4' on p. 3 are Pradhan's markers and were not treated as text."
+}

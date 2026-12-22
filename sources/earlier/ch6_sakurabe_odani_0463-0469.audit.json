@@ -1,0 +1,12 @@
+{"tag": "ch6_sakurabe_odani", "pages": [463, 469], "pages_read": [463, 464, 465, 466, 467, 468, 469], "notes_seen": 6,
+ "items": [
+  {"jp_page": 466, "printed_page": "446", "note": "text",
+   "quote": "証浄（avetyaprasāda）とはいかなる意味か。ありのままに〔四〕諦を覚知して（avabuddhya = avetya）〔仏・法・僧・戒の四に〕信依する（sampratyaya = prasāda）のが証浄である。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 387, "pradhan_line": null, "cited_ref": "AKBh, 386, 12 (section)",
+   "old": "yathābhūtasatyānyavabudhya saṃpratyayo", "new": "yathābhūtasatyānyavabuddhya saṃpratyayo", "already": false,
+   "evidence": ["other: form quoted in parentheses in the translation"], "stance": "suggests",
+   "comment": "The translation quotes avabuddhya where Pradhan prints avabudhya (correct gerund of ava-budh). No note; most likely a misprint in the Japanese book rather than an intended emendation. Recorded only because the quoted Sanskrit form differs from Pradhan.",
+   "audit": "added"}
+ ],
+ "remarks": "First reader found no items. Re-read all 7 pages: notes 1-6 on PDF 465 belong to the AKVy (604,26) section and concern Yasomitra's text (note 1 merely contrasts AKBh samyaksamkalpa with AKVy samkalpa; note 4 cites AKBh 341,13 as a parallel only); confirmed none are AKBh emendations. AKBh 386,12-387 translation (PDF 465-467) has markers 1-4 and AKVy 605,15 (467-469) markers 5-13, all with note texts on PDF 470 (outside range). Added one uncertain item: translation quotes (avabuddhya = avetya) vs Pradhan avabudhya at 387, probably a misprint in the book."
+}

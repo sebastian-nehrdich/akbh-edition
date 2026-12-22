@@ -1,0 +1,9 @@
+{"tag": "ch12_genten", "pages": [183, 196], "pages_read": [183,184,185,186,187,188,189,190,191,192,193,194,195,196], "notes_seen": 19,
+ "items": [
+  {"jp_page": 194, "printed_page": "190", "note": "7",
+   "quote": "原文… sāmantakaṁ cânyasya rūpasyetyapare は … sāmantakaṁ cânyasya rūpasyâghasāmāntakam ityapare とあるべきところであることはチベット訳および Yaś p. 57, l. 23 から見て知られる。",
+   "target": "AKBh", "kind": "insert", "pradhan_page": 18, "pradhan_line": null, "cited_ref": "(一・二八b) bhāṣya; Yaś p. 57, l. 23",
+   "old": "sāmantakaṃ cānyasya rūpasyetyapare", "new": "sāmantakaṃ cānyasya rūpasyāghasāmantakam ityapare", "already": false,
+   "evidence": ["Tib", "Yaśomitra"], "stance": "emends",
+   "comment": "Second explanation of aghasāmantaka (the 'apare'): insert aghasāmantakam after rūpasya. The book prints 'rūpasyâghasāmāntakam' (long ā in -sāmāntakam, presumably a misprint for -sāmantakam). Translation on PDF p.191 renders '隣阿伽色（隣なる阿伽色）という'."}
+ ]}

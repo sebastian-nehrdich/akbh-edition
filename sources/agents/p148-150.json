@@ -1,0 +1,127 @@
+{
+  "chunk": "p148-150",
+  "proposals": [
+    {
+      "page": 149,
+      "pradhan": "kliṣṭenaivālābhī rūpāvacarasya kuśalasya cittasyāvītarāgaḥ",
+      "proposed": "kliṣṭenaiva / lābhī rūpāvacarasya kuśalasya cittasyāvītarāgaḥ",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 3.35b line 8 (looked): kliṣṭenaiva, then a short vertical stroke (daṇḍa or ā-sign, not clearly separable), then lābhī rūpāvacarasya kuśalasya vītarāgaḥ (cittasya omitted, as Pradhan fn. 2 notes). OCR reads 'kliṣṭenaiva / lābhī'.",
+        "tib": "gzugs na spyod pa'i dge ba'i sems thob pa 'dod chags dang ma bral ba ni ... (thob pa = lābhī, 'who has obtained')",
+        "xuanzang": "若已獲得色界善心未離欲貪，成欲一切 (已獲得 = lābhī)",
+        "paramartha": "若人得色界心未得離欲 (得 = lābhī)",
+        "yasomitra": "y16310 pratīka 'kliṣṭenaiveti' ends the first case; y16312 the next pratīka is 'lābhī rūpāvacarasyeti vistaraḥ'; y16313 glosses 'kāmadhātūpapanna eva lābhī rūpāvacarasya kuśalasya cittasya... avītarāgaḥ'",
+        "pradhan_fn": "p.149 fn.2: 'MS. seems to drop cittasyā. All support the reading of cittasyāvītarāgaḥ.'",
+        "other": "Saṅghabhadra T1563: 若已獲得色界善心未離欲貪. The argument sets the case of one who has not obtained (alābhī) the rūpāvacara kuśala citta against one who has obtained it but is not yet free from kāma-passion; the second case has 10 first-dhyāna upavicāras incl. 6 kuśala anāgamya upekṣopavicāras, which only a lābhī can have."
+      },
+      "ms_ref": [{"side": "3.35b", "line": 8}],
+      "witnesses": {"MS": "kliṣṭenaiva(/?) lābhī rūpāvacarasya kuśalasya vītarāgaḥ", "Tib": "dge ba'i sems thob pa 'dod chags dang ma bral ba", "T1558": "若已獲得色界善心未離欲貪", "T1559": "若人得色界心未得離欲", "Yaś": "kliṣṭenaiveti ... lābhī rūpāvacarasyeti vistaraḥ"},
+      "rationale": "Pradhan's kliṣṭenaivālābhī (kliṣṭena eva alābhī) makes the second case again a non-obtainer, which repeats the first case and contradicts what follows (kuśala anāgamya upekṣopavicāras). Yaśomitra's two separate pratīkas, the Tibetan thob pa and both Chinese 獲得/得 show that the first case ends at kliṣṭenaiva and the second begins lābhī."
+    },
+    {
+      "page": 149,
+      "pradhan": "paścāt prativedayiṣyāmaḥ",
+      "proposed": "paścāt pravedayiṣyāmaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 3.35b line 3 (looked): clearly paścātpravedayiṣyāmaḥ // with no -ti-.",
+        "tib": "'og nas 'chad do / bshad par bya'o: 'will explain later', does not distinguish the preverb",
+        "xuanzang": "不緣下義如後當辯: no help on the form",
+        "paramartha": "此義後當顯說: no help on the form",
+        "yasomitra": "y16282 pratīka 'paścāt pravedayiṣyāmīti'; the same formula 'paścāt pravedayiṣyāma iti' at y20722, y23529, y26419",
+        "pradhan_fn": "none",
+        "other": "paścāt pravedayiṣyāmaḥ is the Bhāṣya's standing cross-reference formula; prativedayiṣyāmaḥ has no witness."
+      },
+      "ms_ref": [{"side": "3.35b", "line": 3}],
+      "witnesses": {"MS": "paścātpravedayiṣyāmaḥ", "Tib": "'og nas 'chad do", "T1558": "如後當辯", "T1559": "後當顯說", "Yaś": "paścāt pravedayiṣyāmīti"},
+      "rationale": "MS and Yaśomitra's pratīka both read pravedayiṣyāmaḥ, the usual formula of the text; Pradhan's prati- is unsupported and looks like a misprint or slip."
+    },
+    {
+      "page": 149,
+      "pradhan": "yeṣāṃ punaḥ paripiṇḍatālambanaṃ",
+      "proposed": "yeṣāṃ punaḥ paripiṇḍitālambanaṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Images 3.35a line 10 end and 3.35b line 1 start (looked): line 10 ends 'yeṣāṃ punaḥ paripi' followed by a conjunct with i-sign (most likely ṇḍi), line 1 of 3.35b begins 'tālambanaṃ teṣāṃ'; i.e. paripiṇḍi|tālambanaṃ. The OCR ('paripiṇḍa' / 'bhālambanaṃ') is unreliable here.",
+        "tib": "de dag bzlums te dmigs pa: 'taking them together/compounded as object' (participial, = paripiṇḍita)",
+        "xuanzang": "唯總緣下 'only collectively takes the lower as object'",
+        "paramartha": "若人執合第四定為境界 '合' = taken together",
+        "yasomitra": "y16271 'yeṣām ācāryāṇāṃ matena paripiṇḍitālambanam eva tad ākāśānantyāyatanasāmantakaṃ'",
+        "pradhan_fn": "none on this word (fn.1 on the following saṃbhinnālambano: Y. saṃmiśrā...)",
+        "other": "paripiṇḍita- 'massed together' is the participle required in a bahuvrīhi parallel to vyavacchinnālambanam; *paripiṇḍatā- is not a word."
+      },
+      "ms_ref": [{"side": "3.35a", "line": 10}, {"side": "3.35b", "line": 1}],
+      "witnesses": {"MS": "paripiṇḍi|tālambanaṃ (line break)", "Tib": "bzlums te dmigs pa", "T1558": "總緣", "T1559": "合...為境界", "Yaś": "paripiṇḍitālambanam"},
+      "rationale": "The contrast is vyavacchinnālambana (separate objects) vs paripiṇḍitālambana (objects massed together); Yaśomitra glosses with paripiṇḍitālambanam and the MS, as far as legible at the line break, has -piṇḍi-tālambanaṃ. Pradhan's paripiṇḍatā- is a non-word (possibly a misprint; could also be a slip of our transcription)."
+    },
+    {
+      "page": 148,
+      "pradhan": "ārūpyo 3 dvayoḥ",
+      "proposed": "ārūpyā dvayoḥ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.35a line 4 (looked): 'hitvā / ārūpyā dvayor dharmopavicārayor ālambanam' — ārūpyā clearly with ā.",
+        "tib": "gzugs med pa gnyis kyi: number not marked, no help",
+        "xuanzang": "二緣無色: no help on the form",
+        "paramartha": "偈曰：無色二: no help on the form",
+        "yasomitra": "y16257 kārikā pratīka 'ārūpyā dvayor iti'",
+        "pradhan_fn": "p.148 fn.3: 'Y. ārūpyā. N. D. adopts ārūpyaṃ.'",
+        "other": "ārūpyā(ḥ) dvayoḥ = 'the formless [spheres] are [the object] of two'; grammatical as a plural. Pradhan's ārūpyo (masc. sg., matching dhātuḥ in rūpī and uttaraḥ of kārikā 33) is a normalisation against both Sanskrit witnesses."
+      },
+      "ms_ref": [{"side": "3.35a", "line": 4}],
+      "witnesses": {"MS": "ārūpyā dvayor", "Tib": "gzugs med pa gnyis kyi", "T1559": "無色二", "Yaś": "ārūpyā dvayor iti"},
+      "rationale": "MS and Yaśomitra agree on ārūpyā (= ārūpyāḥ before d-), which construes well; Pradhan's ārūpyo has no witness and appears to be his own normalisation. The transmitted reading should be restored, though the sense is not affected."
+    },
+    {
+      "page": 150,
+      "pradhan": "tasyaiva pratiṣedho lakṣyata iti",
+      "proposed": "tasyaiṣa pratiṣedho lakṣyata iti",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.36a line 9 (looked): 'upavicārabhūtaṃ tasyaiṣa pratiṣedho na lakṣyata iti' — tasyaiṣa (ṣa, not va).",
+        "tib": "'di ni ... de dgag pa: 'this is the prohibition of that' ('di = eṣa)",
+        "xuanzang": "但為遮止雜染近行故作是說 (但 'only' could reflect eva, ambiguous)",
+        "paramartha": "若有染污為分別行，應知此法門為對治 (此法門 = 'this teaching', closer to eṣa)",
+        "yasomitra": "y16402 'tasyaiṣa pratiṣedho lakṣyate'; cf. y16399 'na tasyaiṣa pratiṣedho yujyate'",
+        "pradhan_fn": "p.150 fn.10: 'MS. pratiṣedho na lakṣyate, but na seems to be mistake.' (no note on tasyaiva)",
+        "other": "eṣa pratiṣedhaḥ refers back to the sūtra statement just quoted (naiva sumanā bhavati...)."
+      },
+      "ms_ref": [{"side": "3.36a", "line": 9}],
+      "witnesses": {"MS": "tasyaiṣa pratiṣedho na lakṣyata", "Tib": "'di ni ... de dgag pa", "T1558": "但為遮止雜染近行", "T1559": "此法門為對治", "Yaś": "tasyaiṣa pratiṣedho lakṣyate"},
+      "rationale": "MS and Yaśomitra both read tasyaiṣa: 'this [sūtra] prohibition is seen to concern that [defiled saumanasya]'. Pradhan's footnote reports the MS at this place without mentioning a difference in tasyai-, so tasyaiva may be an OCR slip (ष/व) of our base text rather than Pradhan's reading; check the print."
+    },
+    {
+      "page": 148,
+      "pradhan": "kathametat gamyate ? evametat gamyata iti /",
+      "proposed": "\"katham etad gamyate, evam etad gamyata\" iti /",
+      "type": "quotation boundary",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 3.35a line 2 not decisive (OCR: 'kathametadgamyate / evametadgamyata iti /'); punctuation of the MS is not authoritative here.",
+        "tib": "'di ji ltar 'gro zhe na / 'di ni 'di ltar 'gro'o zhes bya ba lta bu'o: 'like [saying] \"how does this go (= how is this understood)?\" \"it goes thus\"' — explicitly an illustrative example",
+        "xuanzang": "not translated",
+        "paramartha": "not translated (云何如此？ belongs to the preceding)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The sentence justifies kāmaga = kāmālambana by the use of gam- in the sense of grasping/understanding; the two clauses are the illustration of that usage, closed by iti."
+      },
+      "ms_ref": [{"side": "3.35a", "line": 2}],
+      "witnesses": {"MS": "kathametadgamyate / evametadgamyata iti", "Tib": "'di ji ltar 'gro zhe na / 'di ni 'di ltar 'gro'o zhes bya ba lta bu'o"},
+      "rationale": "Pradhan's question mark makes 'kathametat gamyate?' read as an objector's question ('how is this known?') answered by 'evametat gamyata iti', which is meaningless in context. Both clauses are a quoted example of gam- = 'grasp/understand' (as the Tibetan 'zhes bya ba lta bu'o' shows) and should be printed as one quotation closed by iti."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 149, "base": "tṛtīyacaturthadhyānā rūpyabhūmikaiḥ", "probably": "tṛtīyacaturthadhyānārūpyabhūmikaiḥ (one compound; MS 3.35b l.10 has it continuous)"},
+    {"page": 150, "base": "puna- rnocyante", "probably": "punar nocyante (line-break hyphen)"},
+    {"page": 148, "base": "kāmadhātumālambanta ityarthaḥ 1,", "probably": "kāmadhātum ālambanta ity arthaḥ / (stray '1,' — Pradhan's fn.1 on this page belongs to rūpadhātur)"},
+    {"page": 148, "base": "uktāḥ kāmapratisaṃyuktāḥ '/", "probably": "uktāḥ kāmapratisaṃyuktāḥ / (stray mark)"},
+    {"page": 150, "base": "tasyaiva pratiṣedho", "probably": "tasyaiṣa pratiṣedho (ṣ/v OCR confusion possible; also entered as a proposal)"}
+  ],
+  "notes": "MS sides 3.34a–3.36b are legible (good negative). (1) p.149 'dvitīyadhyānabhūmikairaṣṭābhiḥ / tṛtīyacaturthadhyānārūpyabhūmikaiḥ pūrvavat': the MS (3.35b l.10, OCR) and Saṅghabhadra (成二定八，三四靜慮、無色如前) agree with Pradhan, but Yaśomitra (y16327 'dvitīyatṛtīyacaturthadhyānārūpyajaiḥ pūrvavad iti', Pradhan fn.4–5), the Tibetan (bsam gtan gnyis pa dang gsum pa dang bzhi pa dang gzugs med pa las skyes pa rnams dang ni snga ma bzhin) and Paramārtha (第二第三第四定及無色界...如前) attest a shorter recension without 'bhūmikair aṣṭābhiḥ' and with -jaiḥ. Both are coherent, so not proposed; the editor may want to record it as a recensional variant. (2) '[kaḥ katibhiḥ samanvāgataḥ ?]' is bracketed in the base, but the MS has it (3.35b l.4) and Tib/Xuanzang/Paramārtha translate it: the brackets should go if they mark it as editorial. (3) 'prāk jñāpitam' (p.150) is supported by MS (prākjñāpitam, OCR 3.36b l.5), Tib sngar and Paramārtha 前已顯, against Yaś prajñāpitam; keep Pradhan. (4) 'cā pratisaṃkhyāya' = cāpratisaṃkhyāya (Yaś apratisaṃkhyāya, Tib so sor ma brtags pa); Pradhan's spacing is only typographic. (5) Kārikā 34 'ekasyālambanaṃ paraḥ' OCR noise ('ekasyāvastunasyaraḥ') not checked further; no translation suggests a different text. (6) Segment s5471 is absent from the anchors; the Tibetan alignment for s5466–s5470 is offset by about one sentence."
+}

@@ -1,0 +1,15 @@
+{"tag": "ch2_nasu2007", "pages": [1, 7], "pages_read": [1, 2, 3, 4, 5, 6, 7], "notes_seen": 29,
+ "items": [
+  {"jp_page": 6, "printed_page": "87", "note": "23",
+   "quote": "「まさにこのゆえに、… とアビダルマのなかに説かれていると伝承されている」 Text ではこの箇所は、\"ata eva hi coktam abhidharme\" (p.62.22) とある。AKBh, MS をみると \"ata eva kiloktam abhidharme\" とある (20b. 4B. I,l.5)。また AKBh(Tib) には zhes grag go とある (D. ku, 70b4, P. gu, 79b5)。よって Text を \"ata eva kiloktam abhidharme\" に訂正して読む。この訂正は AKTA が \"kila\" の語を註釈していることからも支持されよう。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 62, "pradhan_line": 22, "cited_ref": "p.62.22",
+   "old": "ata eva hi coktamabhidharme", "new": "ata eva kiloktamabhidharme", "already": false,
+   "evidence": ["MS", "Tib", "other: Sthiramati AKTA comments on kila"], "stance": "emends",
+   "comment": "MS fol. 20b4 (Nasu cites '20b. 4B. I, l.5') reads kiloktam; Tib zhes grag go; translation renders 伝承されている (kila). AKTA (p.7 of the PDF) explains kila as expressing the author's dissatisfaction (*arucisūcanārtha)."},
+  {"jp_page": 6, "printed_page": "87", "note": "text",
+   "quote": "〔欲界の修惑を一品も断じておらずに、〕全ての束縛（全ての煩悩）を有したまま〔見道の〕初刹那に住している〔聖者〕を除いた (sakalabandhanādisthavarjyāḥ) あらゆる聖者と、ある異生たちは、択滅を成就する。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 62, "pradhan_line": 23, "cited_ref": "Pradhan, p.62.20-63.2",
+   "old": "sakalabandhanādikṣaṇasthavarjyāḥ", "new": "sakalabandhanādisthavarjyāḥ", "already": false,
+   "evidence": ["other: form quoted in the translation, no note"], "stance": "suggests",
+   "comment": "The translation of the AKBh quotes the compound as sakalabandhanādisthavarjyāḥ (also twice in the AKV section, p.88), while Pradhan reads sakalabandhanādikṣaṇasthavarjyāḥ; but the AKV analysis on p.88 explains ādikṣaṇastha(ḥ). No note discusses it, so it may be an abbreviation or slip rather than an adopted reading."}
+ ]}

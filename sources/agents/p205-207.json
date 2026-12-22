@@ -1,0 +1,124 @@
+{
+  "chunk": "p205-207",
+  "proposals": [
+    {
+      "page": 205,
+      "pradhan": "evaṃ vaktavyam anyavyavahitaṃ",
+      "proposed": "evaṃ tu vaktavyam anyavyavahitaṃ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.13a line 5 (start of line): 'evaṃ tu vaktavyam anyavyavahitaṃ hetusamutthānaṃ saṃdhāyoktam iti'. The tu is written in the MS (OCR 'evaṃ tu vacchavyam').",
+        "tib": "D4090 176a-6 '... brjod par mi bya'i 'di skad du ... brjod par bya'o'. The contrast 'should not be said, but rather this' is expressed with the adversative -'i, which fits tu.",
+        "xuanzang": "但應說言 ('one should rather say'). 但 matches tu.",
+        "paramartha": "若爾，應說如此 ... Loose rendering, no particle for tu.",
+        "yasomitra": "y19273 pratīka 'evaṃ tu vaktavyam iti vistaraḥ'; y19274 'evaṃ tu vaktavyam anyavyavahitaṃ bhāvanāheyavyavahitaṃ ...'",
+        "pradhan_fn": "p.205 fn 3: 'Y. adds tu'",
+        "other": "The sentence contrasts with the preceding 'na tarhīdaṃ vaktavyam ...'. The adversative tu is idiomatic in this 'not X, but say Y' pattern."
+      },
+      "ms_ref": [{"side": "4.13a", "line": 5}],
+      "witnesses": {"MS": "evaṃ tu vaktavyam", "Tib": "... mi bya'i 'di skad du ... brjod par bya'o", "T1558": "但應說言", "T1559": "應說如此", "Yaś": "evaṃ tu vaktavyam iti vistaraḥ"},
+      "rationale": "Both the MS and Yaśomitra's pratīka read 'evaṃ tu vaktavyam', and Xuanzang's 但 reflects the adversative particle. Pradhan dropped tu against his own MS, recording it only as Yaśomitra's reading. The particle is needed to contrast the correct formulation with the rejected one ('na tarhīdaṃ vaktavyam')."
+    },
+    {
+      "page": 205,
+      "pradhan": "bhāvanā heyāntaritatvāt",
+      "proposed": "bhāvanāheyenāntaritatvāt",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.13a line 3: 'yathā darśanaprahātavyam / bhāvanāheyenāntaritatvāt / yadi nānuvartaka-'. The heyena is clearly written (OCR 'avānā heyenāntaritatvāt').",
+        "tib": "D4090 176a-4 'bsgom pas spang bar bya bas bar du gcod pa'i phyir'. The instrumental 'bya bas' renders an instrumental bhāvanāheyena (antarita).",
+        "xuanzang": "修斷轉心為間隔故. This does not decide between compound and instrumental.",
+        "paramartha": "修道所滅心為隔故. This does not decide either.",
+        "yasomitra": "y19264 'bhāvanāheyenāntaritatvāt'; y19265 'yasmāt tatpravartakaṃ darśanaprahātavyaṃ bhāvanāheyena pravartakenāntaritaṃ'",
+        "pradhan_fn": "p.205 fn 2: 'MS. bhāvanā...' (Pradhan signals that the MS differs here)",
+        "other": "Pradhan's compound is grammatical, but no witness has it."
+      },
+      "ms_ref": [{"side": "4.13a", "line": 3}],
+      "witnesses": {"MS": "bhāvanāheyenāntaritatvāt", "Tib": "bsgom pas spang bar bya bas bar du gcod pa'i phyir", "T1558": "修斷轉心為間隔故", "T1559": "修道所滅心為隔故", "Yaś": "bhāvanāheyenāntaritatvāt"},
+      "rationale": "The MS, Yaśomitra's pratīka and the Tibetan instrumental all agree on 'bhāvanāheyena antaritatvāt'. Pradhan's compound 'bhāvanāheyāntaritatvāt' looks like an editorial normalisation that no witness supports. The sense does not change, so the confidence is only possible, but the transmitted form should stand."
+    },
+    {
+      "page": 207,
+      "pradhan": "viṣamakarmaṇāṃ viratisamādānācchīlam",
+      "proposed": "viṣamakarmaṇāṃ samāpādanācchīlam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.14b line 6 (end) and line 7 (start): 'viṣamakarmaṇāṃ virati- | samādānāc chīlaṃ'. The MS agrees with Pradhan.",
+        "tib": "D4090 177b-4 'las mi mnyam pa can rnams yang dag par 'jog par byed pas na tshul khrims so'. Here 'yang dag par 'jog par byed pa' means 'setting right, making even', i.e. samāpādana. D4091 has 'mnyam par 'jog pa'i phyir'. Only D4095 (a commentary) has 'las mi mnyam pa las log pa yang dag par blangs pas' = viratisamādāna.",
+        "xuanzang": "能平險業故名尸羅 ('because it levels uneven actions'), i.e. samāpādana.",
+        "paramartha": "能平不平等事故名尸羅. Also 'making even'.",
+        "yasomitra": "y19348 '(IV.18) samāpādanād iti'; y19349 'pratisaṃsthāpanād ity arthaḥ'; y19350 'pāpakarmaṇo hi sattveṣu viṣamaṃ saṃpravartate'",
+        "pradhan_fn": "p.207 fn 2: 'Y. seems to read samāpādanāt, but notes viratisamādānāt MSS.'",
+        "other": "The genitive viṣamakarmaṇāṃ is the object of a verbal noun ('making even of uneven actions'). With virati one would expect an ablative (viṣamakarmabhyo virati-). The MS reading looks like an echo of 'viratisamādānāt' four lines above (bhikṣur ity ucyate)."
+      },
+      "ms_ref": [{"side": "4.14b", "line": 6}, {"side": "4.14b", "line": 7}],
+      "witnesses": {"MS": "viṣamakarmaṇāṃ viratisamādānāc chīlaṃ", "Tib": "las mi mnyam pa can rnams yang dag par 'jog par byed pas na", "T1558": "能平險業", "T1559": "能平不平等事", "Yaś": "samāpādanād iti. pratisaṃsthāpanād ity arthaḥ"},
+      "rationale": "Yaśomitra's pratīka, the Tibetan of D4090/D4091 and both Chinese translations all read the 'levelling, making even' explanation of śīla (samāpādanāt). That is also what the genitive viṣamakarmaṇāṃ requires. The MS (and Pradhan) 'viratisamādānāt' repeats the formula of the preceding lines. It is ungrammatical with the genitive and does not explain the word śīla."
+    },
+    {
+      "page": 207,
+      "pradhan": "sukhaśīlasamādānaṃ kāyo na paridahyata",
+      "proposed": "sukhaṃ śīlasamādānaṃ kāyo na paridahyata",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.14b line 7 (end, before the string hole): 'niruktiḥ / sukhaṃ śīla(ṃ)', continued on line 8 'samādānaṃ kāyo na paridahyata iti gāthāvacanāt'. An anusvāra after sukha is visible, so the MS separates sukhaṃ.",
+        "tib": "D4090 177b-6ff 'lus las yongs su gdung med pas / tshul khrims yang dag blangs pa bde'. D4091 has 'tshul khrims yang dag blangs pa bde / lus la yongs su gdung ba med'. Both render 'the undertaking of śīla is pleasant (bde)', with sukham as predicate.",
+        "xuanzang": "受持戒樂，身無熱惱 ('undertaking the precepts is pleasant')",
+        "paramartha": "受持戒最樂，名色無燒熱",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "A compound sukhaśīla- ('pleasant śīla') does not make sense of the verse. The point is that undertaking śīla is pleasant because the body is not burnt, which explains the nirukti śītalatvāt."
+      },
+      "ms_ref": [{"side": "4.14b", "line": 7}, {"side": "4.14b", "line": 8}],
+      "witnesses": {"MS": "sukhaṃ śīla(ṃ) samādānaṃ", "Tib": "tshul khrims yang dag blangs pa bde", "T1558": "受持戒樂", "T1559": "受持戒最樂", "Yaś": "not commented"},
+      "rationale": "All three translations take sukham as the predicate of śīlasamādānam ('undertaking śīla is pleasant, the body is not burnt'), and the MS writes sukhaṃ as a separate word. Pradhan's compound 'sukhaśīlasamādānaṃ' is a misdivision that loses the predicate the verse needs."
+    },
+    {
+      "page": 207,
+      "pradhan": "pāpasya tena prātimokṣaṇādutsarjanādityarthaḥ",
+      "proposed": "pāpasya tena pratimokṣaṇādutsarjanādityarthaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.14a line 2 (end) and line 3 (start): 'pāpasya tena prāti- | mokṣaṇād utsarjanād ity arthaḥ'. The MS seems to have prāti- (long ā), with a correction mark above the akṣara at the line end, so it agrees with Pradhan.",
+        "tib": "D4090 177b-24 'des sdig pa las so sor thar pa'i phyir te / spang ba'i phyir'. This does not distinguish prati/prāti.",
+        "xuanzang": "Not rendered as a separate sentence.",
+        "paramartha": "解脫者，棄捨為義. No help on the form.",
+        "yasomitra": "y19369 'pāpasya tena pratimokṣaṇād iti'; y19370 'prathamenaiva kṣaṇena pāpaṃ pratimokṣate'; y19372 'pratimokṣa iti prāpte prātimokṣa iti vacanaṃ svārthe vṛddhividhānāt'",
+        "pradhan_fn": "p.207 fn 3: 'Y. pratimokṣaṇāt'",
+        "other": "The next sentence 'svārthe vṛddhividhānād vaikṛtavaiśasavat' only makes sense if the etymon has short prati- (pratimokṣaṇa) and the vṛddhi of prāti-mokṣa is then explained as a svārthika formation. The same text a few lines later (p.208) has 'pāpasya pratimokṣaṇāya saṃvartate'."
+      },
+      "ms_ref": [{"side": "4.14a", "line": 2}, {"side": "4.14a", "line": 3}],
+      "witnesses": {"MS": "prātimokṣaṇād (apparently)", "Tib": "sdig pa las so sor thar pa'i phyir", "T1559": "解脫者，棄捨為義", "Yaś": "pāpasya tena pratimokṣaṇād iti"},
+      "rationale": "The etymology derives prātimokṣa from pratimokṣaṇa and then explains the long ā as a svārthika vṛddhi (like vaikṛta < vikṛta). With 'prātimokṣaṇāt' the vṛddhi explanation would have nothing to explain. Yaśomitra's pratīka gives pratimokṣaṇāt, and the MS long ā is an assimilation to the headword."
+    },
+    {
+      "page": 207,
+      "pradhan": "karmapatha ityucyate",
+      "proposed": "karmapatha ityapyucyate",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.14a line 3: 'kāyavāksaṃvaraṇāt / karmapatha ity ucyate / maulasaṃgṛ-'. No api, so the MS agrees with Pradhan.",
+        "tib": "D4090 177b-28 'las kyi lam zhes kyang bya'o'; D4091 163a-21 'las kyi lam zhes kyang bya'o'. kyang = api.",
+        "xuanzang": "亦得名為根本業道 (亦 = api)",
+        "paramartha": "Does not render this clause clearly.",
+        "yasomitra": "y19381 pratīka 'karmapatha ity apy ucyata iti'; y19382 'maulaḥ karmapatha ity arthaḥ'",
+        "pradhan_fn": "p.207 fn 4: 'Y. adds api'",
+        "other": "Parallel with the preceding 'prātimokṣasaṃvara ity api': the first moment is called prātimokṣa, also prātimokṣasaṃvara, and also karmapatha."
+      },
+      "ms_ref": [{"side": "4.14a", "line": 3}],
+      "witnesses": {"MS": "karmapatha ity ucyate", "Tib": "las kyi lam zhes kyang bya'o", "T1558": "亦得名為根本業道", "Yaś": "karmapatha ity apy ucyata iti"},
+      "rationale": "The first-moment vijñapti and avijñapti are given a series of further names, each marked with api. Yaśomitra's pratīka, both Tibetan versions (kyang) and Xuanzang (亦) have the particle for karmapatha too. The MS lacks it, so the change is possible rather than certain."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 207, "base": "pāsakasaṃvarastho bha-vati", "probably": "bhavati (the page-initial 'pāsakasaṃvarastho' repeats the last word of p.206 and is a scan or catchword artefact)"},
+    {"page": 206, "base": "[ya upāsakasaṃvarācchrāmaṇerasaṃvaraṃ", "probably": "ya upāsakasaṃvarācchrāmaṇerasaṃvaraṃ (stray '[')"}
+  ],
+  "notes": "MS sides 4.12b–4.15a are well legible for this stretch. 4.13a line 4: the OCR's 'tatra' after 'vijñaptir iti' is not supported by the image. 4.13b line 4 reads 'prātimokṣasaṃvaras tu dravyataḥ' as Pradhan does, so it was not proposed. At p.206 the MS 'sakalā jāyante' / 'pṛthaglakṣaṇā jāyante' disagrees with Yaś's 'upajāyante' (Pradhan fn 3). That is not an improvement, so it was not recorded. The Tibetan sometimes comes from D4091/D4095 (commentaries) rather than D4090: D4095's 'las log pa yang dag par blangs pas' at s7448 reflects viratisamādāna, while D4090 has samāpādana."
+}

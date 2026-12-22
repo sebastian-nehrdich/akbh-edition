@@ -1,0 +1,209 @@
+{
+  "chunk": "p280-282",
+  "proposals": [
+    {
+      "page": 281,
+      "pradhan": "ātmadṛṣṭirātmīyadṛṣṭirvā satkāryadṛṣṭiḥ",
+      "proposed": "ātmadṛṣṭirātmīyadṛṣṭirvā satkāyadṛṣṭiḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.4b line 10 (looked): satkāyadṛṣṭiḥ, no r.",
+        "tib": "'jig tshogs la lta ba = satkāyadṛṣṭi",
+        "xuanzang": "薩迦耶見",
+        "paramartha": "身見",
+        "yasomitra": "satkāya throughout (y23922 satkāya iti; y24125 satkāyadṛṣṭer ātmadṛṣṭiḥ)",
+        "pradhan_fn": "none",
+        "other": "The gloss that follows (sīdatīti sat, cayaḥ kāyaḥ) explains sat + kāya. Pradhan himself prints satkāyadṛṣṭi on p. 280 (s9828, s9830, s9836). 'satkārya' is the Sāṃkhya term and makes no sense here."
+      },
+      "ms_ref": [{"side": "5.4b", "line": 10}],
+      "witnesses": {"MS": "satkāyadṛṣṭiḥ", "Tib": "'jig tshogs la lta ba", "T1558": "薩迦耶見", "T1559": "身見"},
+      "rationale": "The term defined here is satkāyadṛṣṭi, and the bhāṣya goes on to analyse it as sat + kāya. 'satkārya' is a misprint. It recurs at three more places on pp. 281–282 (listed separately)."
+    },
+    {
+      "page": 281,
+      "pradhan": "saccāyaṃ kāyaśceti satkāryaḥ",
+      "proposed": "saccāyaṃ kāyaśceti satkāyaḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.4b line 10, right half (looked): satkāyaḥ.",
+        "tib": "'jig pa yang yin la tshogs kyang yin pas 'jig tshogs = sat + kāya",
+        "xuanzang": "迦耶即薩名薩迦耶",
+        "paramartha": "此法亦壞亦聚，故名滅身",
+        "yasomitra": "not commented verbatim",
+        "pradhan_fn": "none",
+        "other": "This is the karmadhāraya analysis sat ca ayaṃ kāyaś ca; it can only yield satkāya."
+      },
+      "ms_ref": [{"side": "5.4b", "line": 10}],
+      "witnesses": {"MS": "satkāyaḥ", "Tib": "'jig tshogs", "T1558": "薩迦耶", "T1559": "滅身"},
+      "rationale": "The compound being analysed is sat + kāya. 'satkāryaḥ' is a misprint, the same one as in the preceding sentence."
+    },
+    {
+      "page": 281,
+      "pradhan": "satkāye dṛṣṭiḥ satkāryadṛṣṭiḥ",
+      "proposed": "satkāye dṛṣṭiḥ satkāyadṛṣṭiḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.4b line 11 (looked, partly blurred): satkāye dṛṣṭiḥ satkāyadṛṣṭiḥ.",
+        "tib": "'jig tshogs la lta bas na 'jig tshogs la lta ba",
+        "xuanzang": "緣薩迦耶而起此見，故標此見名薩迦耶",
+        "paramartha": "於滅及身不如，執說名身見",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "A tatpuruṣa analysis: satkāye dṛṣṭiḥ = satkāyadṛṣṭiḥ. The first member is printed correctly as satkāye in the same sentence."
+      },
+      "ms_ref": [{"side": "5.4b", "line": 11}],
+      "witnesses": {"MS": "satkāyadṛṣṭiḥ", "Tib": "'jig tshogs la lta ba", "T1558": "薩迦耶見"},
+      "rationale": "The analysis 'satkāye dṛṣṭiḥ' has to give 'satkāyadṛṣṭiḥ'. 'satkārya' is the recurring misprint."
+    },
+    {
+      "page": 281,
+      "pradhan": "ātmātmīyadṛṣṭireva tu satkāryadṛṣṭiruktā",
+      "proposed": "ātmātmīyadṛṣṭireva tu satkāyadṛṣṭiruktā",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.5a line 2 (looked): satkāyadṛṣṭiruktā.",
+        "tib": "bdag dang bdag gir lta ba kho na 'jig tshogs (la lta ba) ... bshad",
+        "xuanzang": "佛但於我我所執摽此名",
+        "paramartha": "但立我我所見名滅身見",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "Same term as above."
+      },
+      "ms_ref": [{"side": "5.5a", "line": 2}],
+      "witnesses": {"MS": "satkāyadṛṣṭiruktā", "Tib": "'jig tshogs la lta ba", "T1559": "滅身見"},
+      "rationale": "This is the same misprint of satkāya as 'satkārya'. The point is that only the view of self and mine is called satkāyadṛṣṭi."
+    },
+    {
+      "page": 282,
+      "pradhan": "atiśayavattvāt, durgandhakṣatavat",
+      "proposed": "atiśayavattvāt, durgandhaghṛtavat",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.5a line 6 (looked, right half): °vattvād durgandhaghṛtavat //. The akṣara after ndha is clearly gha with ṛ, not kṣa (the OCR's 'mṛtavat' is a misreading of ghṛtavat).",
+        "tib": "mar drang ba bzhin du: 'like [rancid] butter/ghee'. mar = ghṛta.",
+        "xuanzang": "如說臭酥: 'like what is called stinking ghee'",
+        "paramartha": "譬如臭酥 (及惡旃陀羅): 'like stinking ghee'",
+        "yasomitra": "not commented (yas.py: no hit for durgandha/ghṛtavat here)",
+        "pradhan_fn": "none",
+        "other": "The simile: rancid ghee is still ghee, but only it is called 'bad ghee' because its fault is extreme. In the same way all wrong views are 'mithyā', but only the view that denies is called mithyādṛṣṭi. A 'foul-smelling wound' does not fit the argument."
+      },
+      "ms_ref": [{"side": "5.5a", "line": 6}],
+      "witnesses": {"MS": "durgandhaghṛtavat", "Tib": "mar drang ba bzhin du", "T1558": "臭酥", "T1559": "臭酥"},
+      "rationale": "The MS reads durgandhaghṛtavat, and all three translations render 'stinking ghee' (Tib. mar, Chin. 酥). kṣata is a misreading of ghṛta. Only 'ghee' gives the needed simile: something that keeps the generic name but is singled out as 'bad' because its fault is extreme."
+    },
+    {
+      "page": 282,
+      "pradhan": "satyakāraṇe kāraṇadṛṣṭiḥ śīlavrataparāmarśaḥ,",
+      "proposed": "yadyakāraṇe kāraṇadṛṣṭiḥ śīlavrataparāmarśaḥ,",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.5b line 1 (looked): veditavyāḥ / yadyakāraṇe kāraṇadṛṣṭiḥ śīlavrataparāmarśaḥ kasmād ayaṃ na ...",
+        "tib": "gal te rgyu ma yin pa la rgyur lta ba tshul khrims dang brtul zhugs mchog tu 'dzin pa yin na (D4091). gal te = yadi.",
+        "xuanzang": "若於非因起是因見，此見何故非見集斷？ (若 = yadi)",
+        "paramartha": "若非因中起因見，云何此見非見集所滅",
+        "yasomitra": "y23947 kasmād ayaṃ na samudayadarśanaprahātavya iti (only the question is quoted)",
+        "pradhan_fn": "none",
+        "other": "The objection takes up the definition just given (ahetau hetudṛṣṭiḥ ... śīlavrataparāmarśaḥ): 'if śīlavrataparāmarśa is seeing a cause in what is not a cause, why is it not abandoned by seeing the origin?' 'satya-kāraṇe' (in a true cause) inverts the sense."
+      },
+      "ms_ref": [{"side": "5.5b", "line": 1}],
+      "witnesses": {"MS": "yadyakāraṇe", "Tib": "gal te rgyu ma yin pa la", "T1558": "若於非因", "T1559": "若非因中"},
+      "rationale": "The objection is conditional and repeats the definition 'seeing a cause in a non-cause'. The MS has yady akāraṇe, and all translations have 'if ... non-cause'. 'satyakāraṇe' (in a real cause) contradicts the definition."
+    },
+    {
+      "page": 282,
+      "pradhan": "sarveṣāṃ sāsravālambanānāṃ duḥkhe vipratipannatvāt",
+      "proposed": "atiprasaṅgaḥ / sarveṣāṃ sāsravālambanānāṃ duḥkhe vipratipannatvāt",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.5b line 10 (looked): duḥkhe vipratipannatvāt / atiprasaṅgaḥ / sarveṣāṃ sāsravālambanānāṃ duḥkhe vipratipannatvāt /",
+        "tib": "zag pa dang bcas pa la dmigs pa thams cad sdug bsngal la log par zhugs pa'i phyir ha cang thal bar 'gyur ro (ha cang thal bar 'gyur = atiprasaṅga)",
+        "xuanzang": "迷苦諦故有太過失，緣有漏惑皆迷苦故 (太過失 = atiprasaṅga)",
+        "paramartha": "於苦乖違故，此執太過為失。一切緣有流境，或於苦乖違。",
+        "yasomitra": "y23959–23963: duḥkhe vipratipannatvād iti vaibhāṣikāḥ ... atiprasaṃga iti vistareṇācāryaḥ. sarveṣāṃ sāsravālaṃbanānāṃ ... duḥkhe vipratipannatvāt",
+        "pradhan_fn": "none",
+        "other": "Without the word, the second 'duḥkhe vipratipannatvāt' clause is a mere repetition. With it, the clause becomes Vasubandhu's reductio of the Vaibhāṣika answer."
+      },
+      "ms_ref": [{"side": "5.5b", "line": 10}],
+      "witnesses": {"MS": "atiprasaṅgaḥ", "Tib": "ha cang thal bar 'gyur ro", "T1558": "有太過失", "T1559": "太過為失", "Yaś": "atiprasaṃga iti vistareṇācāryaḥ"},
+      "rationale": "The MS, all three translations and Yaśomitra's pratīka all have atiprasaṅgaḥ. This word marks the master's objection: the Vaibhāṣika reason would make every view with an impure object abandonable by seeing duḥkha. Pradhan dropped it, which leaves a pointless repetition."
+    },
+    {
+      "page": 282,
+      "pradhan": "yo mārgadarśanaprahātavyālambanaḥ ?",
+      "proposed": "yo mārgadarśanaprahātavyālambanaḥ /",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.6a line 2 (looked): vyaḥ / yo mārgadarśanaprahātavyālambanaḥ / so 'pi hi nāma ...: a daṇḍa, a plain statement.",
+        "tib": "lam mthong bas spang bar bya ba la dmigs pa gang yin pa'o: a statement (answer)",
+        "xuanzang": "諸緣見道所斷法生，彼亦應名迷苦諦故 (folded into the objection)",
+        "paramartha": "緣見道所滅法為境，此於苦亦乖違 (statement)",
+        "yasomitra": "y23970–23974: vaibhāṣika āha. yo mārgadarśanaprahātavyālaṃbana iti ... so 'pi hi nāma duḥkhe vipratipanna ity ācāryaḥ",
+        "pradhan_fn": "none",
+        "other": "Dialogue: Vasubandhu asks 'what other śīlavrataparāmarśa is abandoned by seeing the path?' The Vaibhāṣika answers 'the one that has as object what is abandoned by seeing the path.' Vasubandhu replies 'that one too is wrong about duḥkha.'"
+      },
+      "ms_ref": [{"side": "5.6a", "line": 2}],
+      "witnesses": {"MS": "°ālambanaḥ /", "Tib": "... gang yin pa'o", "T1559": "緣見道所滅法為境", "Yaś": "vaibhāṣika āha. yo mārgadarśanaprahātavyālaṃbana iti"},
+      "rationale": "The clause is the Vaibhāṣika's answer to the preceding question, not a second question. Yaśomitra assigns it explicitly to the Vaibhāṣika and the next sentence to the ācārya, and the MS and the Tibetan have a statement. Pradhan's question mark gives the wrong construal of the exchange."
+    },
+    {
+      "page": 282,
+      "pradhan": "mārgālambanā mithyādṛṣṭivicikitsā vā'sti'",
+      "proposed": "mārgālambanā mithyādṛṣṭirvicikitsā vā'sti",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.6a line 2, right half (looked): mārgālambanā mithyādṛṣṭirvicikitsā vāsti, with a clear repha over vi.",
+        "tib": "lam la dmigs pa log par lta ba'am/ the tshom yod pa: two separate nouns, 'or'",
+        "xuanzang": "緣道諦邪見及疑",
+        "paramartha": "緣道起邪見及疑",
+        "yasomitra": "y23980 mārgālaṃbanā mithyādṛṣṭir asti vicikitsā vā; y24073 (Saṅghabhadra quoting) mithyādṛṣṭir vicikitsā vāsti",
+        "pradhan_fn": "none",
+        "other": "With 'vā' the two items are alternatives, each in the nominative singular. A compound 'mithyādṛṣṭivicikitsā' (feminine singular) followed by vā is ungrammatical as a dvandva. The following 'paśyan vicikitsan vā' also takes up the two items separately."
+      },
+      "ms_ref": [{"side": "5.6a", "line": 2}],
+      "witnesses": {"MS": "mithyādṛṣṭirvicikitsā vāsti", "Tib": "log par lta ba'am the tshom", "T1558": "邪見及疑", "Yaś": "mithyādṛṣṭir asti vicikitsā vā"},
+      "rationale": "The MS and Yaśomitra (twice) read mithyādṛṣṭir vicikitsā vā: two alternatives, each in the nominative. Pradhan's compound cannot stand with vā. The loss of r may be a printer's or transcription slip, but the corrected text is certain."
+    },
+    {
+      "page": 282,
+      "pradhan": "śīlavratena vā śuddhiṃ so'pi duḥkhadarśanaprahātavya eva",
+      "proposed": "śīlavratena vā śuddhim? so'pi duḥkhadarśanaprahātavya eva",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.5b lines 5–6 (looked): śīlavratena vā śuddhiṃ so 'pi duḥkha°, no daṇḍa. The MS gives no help.",
+        "tib": "'o na gang ... 'dag par lta ba ji lta bu yin/ de yang sdug bsngal mthong bas spang bar bya ba yin te: a question, then the answer",
+        "xuanzang": "若爾，有執投水火等...或執但由受持戒禁等便得清淨，不應見苦斷。然本論說...: an objection, then the reply from the śāstra",
+        "paramartha": "若人由入火水等方便起生天執...此執亦見苦所滅，阿毘達磨藏文言如此 (one sentence)",
+        "yasomitra": "y23953–23959: yas tarhi ... śuddhim iti. nāyaṃ tatkṛtaḥ kāraṇābhiniveśaḥ. kathaṃ duḥkhadarśanāt prahīyate ... ity abhiprāyāḥ. vaibhāṣika āha. so 'pi duḥkhadarśanaprahātavya iti",
+        "pradhan_fn": "none",
+        "other": "'yas tarhi' introduces an objection: views on bathing in fire or water are not caused by the belief in a permanent self. 'so 'pi ... eva, eṣa hi śāstrapāṭhaḥ' is the Vaibhāṣika answer with its proof-text."
+      },
+      "ms_ref": [{"side": "5.5b", "line": 5}, {"side": "5.5b", "line": 6}],
+      "witnesses": {"MS": "śuddhiṃ so 'pi (no punctuation)", "Tib": "ji lta bu yin/ de yang ...", "T1558": "不應見苦斷。然本論說", "Yaś": "śuddhim iti ... vaibhāṣika āha. so 'pi"},
+      "rationale": "Yaśomitra, the Tibetan and Xuanzang divide this into an objection (yas tarhi ... śuddhim) and a Vaibhāṣika reply (so 'pi ... eva, with the śāstra quotation). Pradhan prints one continuous correlative sentence, which hides the change of speaker. Paramārtha and the MS do not mark the break, hence 'possible'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 281, "base": "[ ya ime darśanaprahātavyānuśayā", "probably": "ya ime darśanaprahātavyānuśayā"},
+    {"page": 281, "base": "pṛ-thagjanānāṃ", "probably": "pṛthagjanānāṃ"},
+    {"page": 281, "base": "yathā gamyeta - [p. 282] riyaṃ' nātmani", "probably": "yathā gamyeta satkāyadṛṣṭiriyaṃ nātmani (the words 'satkāyadṛṣṭi' were lost across the page break; MS 5.5a line 2 has them, image checked)"},
+    {"page": 282, "base": "dṛṣṭirmithyādṛṣṭiḥ' ekaiva", "probably": "dṛṣṭirmithyādṛṣṭiḥ / ekaiva"},
+    {"page": 282, "base": "svargasya' tāṃśca", "probably": "svargasya / tāṃśca"},
+    {"page": 282, "base": "mokṣasya 'tāṃśca", "probably": "mokṣasya / tāṃśca"},
+    {"page": 282, "base": "kāraṇaṃ paśyati' sa", "probably": "kāraṇaṃ paśyati sa"},
+    {"page": 282, "base": "svargopapattiṃ paśyati' śīlavratena", "probably": "svargopapattiṃ paśyati śīlavratena"},
+    {"page": 282, "base": "eṣa hi śāstrapāṭhaḥ +", "probably": "eṣa hi śāstrapāṭhaḥ"},
+    {"page": 282, "base": "mārgadarśanaprahāta-vyaḥ", "probably": "mārgadarśanaprahātavyaḥ"},
+    {"page": 282, "base": "vā'sti' sa", "probably": "vā'sti sa"}
+  ],
+  "notes": "All relevant MS places are on good sides (5.4b, 5.5a, 5.5b, 5.6a) and were checked on the images. The four 'satkārya' proposals are one recurring misprint (satkāya on p. 280 is correct). The base transcription has no footnote digits on p. 280, so Pradhan's p. 280 notes (Y. °darśanaheyāḥ, Ms. drops na, Y. catuḥsatyaṃ) cannot be placed exactly. None of them points to an improvement. The p. 282 notes (Y. ārya[prahīṇatvāt]; Y. adds ca before amārge; Ms. nā) are minor and not proposed. Āryaiḥ (Tib. 'phags pa rnams kyis) is acceptable, and Yaś's 'amārge ca' is supported by the Tibetan 'dang' but makes no difference to the sense. Considered and rejected: (a) adding niryāti after mucyate in the gośīla sūtra quotation. Tib (nges par 'byung bar 'gyur), Xuanzang and Paramārtha (出離) all have it, but on 5.5b line 8 the MS has only one blurred akṣara between mucyate and sukhaduḥkhaṃ, not niryāti. It may be a translators' expansion from the full sūtra. (b) The order 'maheśvaro na heturlokānām / taṃ ca hetuṃ paśyati prajāpatimanyaṃ vā' differs from the Tibetan, but the MS (5.5a line 10) and Paramārtha have Pradhan's order. (c) 'atrāpi kilādiśabdalopaḥ kṛta ityetāstāḥ': the Tibetan takes iti as closing the kila-report (zhes grag go), and a daṇḍa after iti would be clearer, but this is not a real error. The Tibetan alignment for s9852 (D4091) wrongly reads 'drug cu rtsa brgyad'. That is a Tib variant only."
+}

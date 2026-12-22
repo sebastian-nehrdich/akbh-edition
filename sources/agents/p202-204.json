@@ -1,0 +1,220 @@
+{
+ "chunk": "p202-204",
+ "proposals": [
+  {
+   "page": 203,
+   "pradhan": "mithyā vāgmithyākarmānta”mityevamādi",
+   "proposed": "mithyā vāṅ mithyākarmānta” ityevamādi",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 4.11b lines 5-6: line 5 ends 'mithyā vāṅmi-', line 6 begins 'thyākarmānta ityevamādi' (the akṣara after -karmā- is the nt-ligature followed directly by the initial i- of ityevamādi; no m before iti). MS has the nominative.",
+    "tib": "log par rtog pa dang log pa'i ngag dang log pa'i las kyi mtha' 'byung bar 'gyur ro: all three members are subjects of 'byung, i.e. nominative.",
+    "xuanzang": "由邪見故起邪思惟、邪語、邪業及邪命等: subjects of 起.",
+    "paramartha": "從邪見邪覺觀，生邪語邪業等: subjects of 生.",
+    "yasomitra": "y19096 'mithyāvāk vijñaptisvabhāvā mithyākarmāntaś ca tatsvabhāva evety uktam'; y19216 'mithyādṛṣṭer mithyāsaṃkalpo yāvat mithyākarmānta iti' (nominative).",
+    "pradhan_fn": "fn. 2: 'Y. ...karmāntiḥ' (presumably for -karmāntaḥ), i.e. Pradhan himself records the nominative from Y.",
+    "other": "In the sūtra sentence mithyāsaṃkalpaḥ, mithyāvāk and mithyākarmāntaḥ are coordinated subjects of prabhavati; an accusative -karmāntam has no construction."
+   },
+   "ms_ref": [
+    {
+     "side": "4.11b",
+     "line": 5
+    },
+    {
+     "side": "4.11b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "mithyāvāṅmithyākarmānta ityevamādi",
+    "Tib": "log pa'i las kyi mtha' 'byung bar 'gyur",
+    "T1558": "邪業及邪命等",
+    "T1559": "生邪語邪業等",
+    "Yaś": "mithyākarmāntaś ca (y19096); mithyākarmānta iti (y19216)"
+   },
+   "rationale": "The quoted sūtra coordinates mithyāsaṃkalpaḥ, mithyā vāk and mithyākarmāntaḥ as subjects of prabhavati, so Pradhan's accusative -karmāntam is ungrammatical. The MS reads -karmānta ity- (= -karmāntaḥ iti), Yaśomitra twice has the nominative, and all translations construe it as subject."
+  },
+  {
+   "page": 204,
+   "pradhan": "āmnāyamānā hi buddhānāṃ deśaneti",
+   "proposed": "amlāyamānā hi buddhānāṃ deśaneti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 4.12b line 4: '...taṃ bhavati / (a)mlāyamānā hi buddhānāṃ deśaneti / nāsti'. The conjunct is clearly ml, not mn; the initial vowel sign is hard to separate from the preceding daṇḍa (OCR takes it as ā).",
+    "tib": "D4091 sangs rgyas rnams kyi ston pa ni nam yang zhum par 'gyur ba ma yin no ('the Buddhas' teaching never flags'); D4090 stobs ni dman par 'gyur ba ma yin: negated 'decline', i.e. a-mlāyamāna.",
+    "xuanzang": "心或增長無萎歇故: 'without withering'.",
+    "paramartha": "諸佛正說，無時萎歇: 'never withers'.",
+    "yasomitra": "y19226-27 pratīka 'amlāyamāneti', glossed 'ahīyamānā'.",
+    "pradhan_fn": "fn. 4: 'Y. amlāyamānā'.",
+    "other": "āmnāyamāna ('being handed down as tradition') gives no sense as the reason why a Buddha's anuvartaka citta cannot be avyākṛta while the pravartaka is kuśala; the argument needs 'the Buddhas' teaching does not flag'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.12b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "(ā/a)mlāyamānā",
+    "Tib": "zhum par 'gyur ba ma yin / dman par 'gyur ba ma yin",
+    "T1558": "無萎歇",
+    "T1559": "無時萎歇",
+    "Yaś": "amlāyamāneti ... ahīyamānā"
+   },
+   "rationale": "The reason given is that the Buddhas' teaching never flags, so the anuvartaka mind cannot drop to avyākṛta; this is a-mlāyamānā 'not withering'. Yaśomitra's pratīka and gloss, the negated 'decline/wither' of the Tibetan and both Chinese versions, and the ml of the MS all point to amlāyamānā; āmnāyamānā is a wrong lexeme (if Pradhan actually printed the MS's āmlāyamānā, that too has the wrong, non-negated sense)."
+  },
+  {
+   "page": 202,
+   "pradhan": "auṣadha pānīyasaṃbhūtadhātrī kṣīravat",
+   "proposed": "auṣadhapānīyasaṃbhūtakṣīravat",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 4.11a line 2: '...samutthānena kuśalā auṣadhapānīyasaṃbhūtadhātrīkṣīravat //'. The MS has dhātrī (Pradhan follows it).",
+    "tib": "sman dang sbyar ba'i btung ba las byung ba'i 'o ma bzhin (D4090, D4095); D4091 sman dang btung ba las byung ba'i 'o ma: 'milk arisen from medicated drink', no nurse.",
+    "xuanzang": "如良藥汁所引生乳: no nurse.",
+    "paramartha": "譬如煮良藥汁所成乳: no nurse.",
+    "yasomitra": "y19013-15 pratīka 'auṣadhipānīyasaṃbhūtakṣīravad iti', glossed 'pītauṣadhapānīyāyā gor yat kṣīraṃ' (milk of a cow that has drunk medicated water); in the akuśala counterpart y19046 'apathyauṣadhapānīyasaṃbhūtakṣīreṇa'.",
+    "pradhan_fn": "fn. 4 'Y. auṣadhi', fn. 5 'Y. omits dhātrī'.",
+    "other": "Saṅghabhadra (T1563) likewise 如良藥汁所引生乳."
+   },
+   "ms_ref": [
+    {
+     "side": "4.11a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "auṣadhapānīyasaṃbhūtadhātrīkṣīravat",
+    "Tib": "sman dang sbyar ba'i btung ba las byung ba'i 'o ma",
+    "T1558": "良藥汁所引生乳",
+    "T1559": "煮良藥汁所成乳",
+    "Yaś": "auṣadhipānīyasaṃbhūtakṣīravad iti ... gor yat kṣīraṃ"
+   },
+   "rationale": "Only the MS has dhātrī; Yaśomitra's pratīka lacks it and his gloss explicitly makes the milk a cow's, which excludes a wet-nurse, and the Tibetan and both Chinese translations have plain 'milk'. dhātrī looks like an explanatory intrusion in the MS tradition; the reading without it is supported by every other witness."
+  },
+  {
+   "page": 203,
+   "pradhan": "visabhāgabhūmikatvāditi kathaṃ tasyāḥ kuśalatvam",
+   "proposed": "visabhāgatvāditi kathaṃ tasyāḥ kuśalatvam",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 4.11b line 3: '...tasyāḥ samutthāpakaṃ visabhāgabhūmikatvād iti kathaṃ tasyāḥ kuśalatvaṃ' — the MS clearly has -bhūmika-.",
+    "tib": "mnyam par ma bzhag pa'i sems ni skal ba mi mnyam pa'i phyir: skal ba mi mnyam pa = visabhāga only, nothing for bhūmi (sa).",
+    "xuanzang": "不同類故: visabhāga only.",
+    "paramartha": "非同類故: visabhāga only.",
+    "yasomitra": "y19079 'visabhāgatvāt visadṛśatvāt bhūmito 'samādhānād vā': quotes visabhāgatvāt and gives two explanations, 'dissimilar' or 'by level, i.e. non-concentration' — the second would be redundant if the text already said -bhūmika-.",
+    "pradhan_fn": "fn. 1: 'Y. seems to be visabhāgatvād bhūmito vā'.",
+    "other": "The added -bhūmika- looks like Yaśomitra's second explanation absorbed into the text."
+   },
+   "ms_ref": [
+    {
+     "side": "4.11b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "visabhāgabhūmikatvād iti",
+    "Tib": "skal ba mi mnyam pa'i phyir",
+    "T1558": "不同類故",
+    "T1559": "非同類故",
+    "Yaś": "visabhāgatvāt visadṛśatvāt bhūmito 'samādhānād vā"
+   },
+   "rationale": "Tibetan, Xuanzang and Paramārtha all render only visabhāga, and Yaśomitra reads visabhāgatvāt and offers 'by level' merely as one interpretation of it. -bhūmika- in the MS is probably a gloss that entered the text; the sense is unaffected, so the case is only possible."
+  },
+  {
+   "page": 204,
+   "pradhan": "sūtre paṭhanānnāsti virodhaḥ",
+   "proposed": "sūtre vacanānnāsti virodhaḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 4.12a lines 7-8: line 7 ends '...adhikṛtya sūtre vaca-', line 8 begins 'nānnāsti virodhaḥ'. The akṣara after sūtre is v (no ṭh/ṭha loop), so MS = vacanāt.",
+    "tib": "mdo las rgyu'i kun nas slong ba'i dbang du mdzad nas gsungs pa'i phyir (D4090) / gsungs pas (D4091): gsungs = 'spoken' (vacana/ukta), not 'recited' (paṭhana would be 'don pa/bklags pa).",
+    "xuanzang": "彼經但據前因等起而作是說: 'spoke thus', neutral.",
+    "paramartha": "於經中說: 'said in the sūtra', neutral but favours vacana.",
+    "yasomitra": "y19215 pratīka 'ato hetusamutthānam iti vistaraḥ' only; does not quote the word.",
+    "pradhan_fn": "none",
+    "other": "sūtre vacanāt is the usual formula of the Bhāṣya for 'because the sūtra says so with reference to ...'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.12a",
+     "line": 7
+    },
+    {
+     "side": "4.12a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "sūtre vacanān nāsti",
+    "Tib": "mdo las ... gsungs pa'i phyir",
+    "T1558": "作是說",
+    "T1559": "於經中說"
+   },
+   "rationale": "The MS clearly reads vacanāt, and the Tibetan gsungs (said by the Buddha) matches vacana rather than paṭhana. Pradhan's paṭhanāt has no witness; the sense is close, hence only possible."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 202,
+   "base": "[kiṃ khalu",
+   "probably": "kiṃ khalu"
+  },
+  {
+   "page": 202,
+   "base": "svato mūlahya patrapāḥ //8//",
+   "probably": "svato mūlahryapatrapāḥ //8//"
+  },
+  {
+   "page": 202,
+   "base": "hrīścāpatrapyaṃ ca",
+   "probably": "hrīścāpatrāpyaṃ ca (MS 4.10b l.10 has -trāpyaṃ; if Pradhan really printed -trapyaṃ it is a misprint)"
+  },
+  {
+   "page": 202,
+   "base": "anyasaṃprayogasamutthanānapekṣatvāt",
+   "probably": "anyasaṃprayogasamutthānānapekṣatvāt"
+  },
+  {
+   "page": 202,
+   "base": "kuśalamūlahya patrāpyaiḥ",
+   "probably": "kuśalamūlahryapatrāpyaiḥ"
+  },
+  {
+   "page": 202,
+   "base": "auṣadha pānīyasaṃbhūtadhātrī kṣīravat",
+   "probably": "auṣadhapānīyasaṃbhūtadhātrīkṣīravat (spacing)"
+  },
+  {
+   "page": 203,
+   "base": "paramāvyākṛte dhruve // 6 //",
+   "probably": "paramāvyākṛte dhruve //9//"
+  },
+  {
+   "page": 203,
+   "base": "vijñapteḥ prava-rtakam",
+   "probably": "vijñapteḥ pravartakam"
+  },
+  {
+   "page": 203,
+   "base": "vijñapterasamutthāpakamiti, /",
+   "probably": "vijñapterasamutthāpakamiti /"
+  },
+  {
+   "page": 204,
+   "base": "ku- śale pravartake",
+   "probably": "kuśale pravartake"
+  },
+  {
+   "page": 204,
+   "base": "śubhaṃ yāvat",
+   "probably": "śubhaṃ vā tat (MS 4.12b l.3 reads 'śubhaṃ vā tat/tta'; Pradhan's fn. 3 'G. vā'tha' implies he printed something other than vā'tha, most likely vā tat; Tib D4091 'thub pa'i 'dra ba'am / de dge ba' = tulyaṃ muneḥ, śubhaṃ vā tat). If Pradhan actually printed yāvat, emend to śubhaṃ vā tat (kārikā 12c)."
+  }
+ ],
+ "notes": "All relevant sides (4.10b, 4.11a, 4.11b, 4.12a, 4.12b) are legible. Checked on the images but not proposed: 'samupasthāpitāḥ' (p.202, s7278) — the MS (4.11a l.1-2 'samu|pasthāpitāḥ') agrees with Pradhan although Tib kun nas slong ba would suggest samutthāpitāḥ; 'vicikitsayā kuśalamūlapratisaṃdhānaṃ' — MS has -naṃ, Yaś y19019 paraphrases with locative -pratisaṃdhāne (gloss, not pratīka), not enough to emend. 'āmnāyamānā' and 'śubhaṃ yāvat' may be OCR slips of Pradhan's āmlāyamānā / vā tat; the amlāyamānā proposal holds in either case because the a- privative is required. The MS 'kuśalaikasaṃtānā' (fn. 5) is inferior to Pradhan's kuśalaikatānā (= Yaś pratīka). Tibetan segment alignment around s7282-s7287 is sparse (no Tib for s7282)."
+}

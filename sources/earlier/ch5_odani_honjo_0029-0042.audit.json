@@ -1,0 +1,112 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  29,
+  42
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "notes_seen": 87,
+ "items": [
+  {
+   "jp_page": 32,
+   "printed_page": "26",
+   "note": "text",
+   "quote": "というのは、『大分別業経』において〔離染した外道たちに、欲界を所縁とする誤った見解が現起すると説かれているからであり、『梵網経』においてもまた、〕離染した、過去世（前際）を考察して、「〔我や世間は〕常住である」「一部は常住である」「原因なくして生起する」と主張する〔外道〕たちに、欲界を所縁とする〔誤った〕見解が現起すると説かれているからである。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 281,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 281,1ff. (本論 section (5))",
+   "old": "tathāhi mahākarmavibhāgasūtre pūrvāntakalpakānāṃ",
+   "new": "tathāhi mahākarmavibhāgasūtre vītarāgāṇāṃ bāhyakānāṃ kāmadhātvālambanānāṃ dṛṣṭīnāṃ samudācāra uktaḥ brahmajālasūtre ca pūrvāntakalpakānāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "No note: the translation supplies in square brackets a clause after 'mahākarmavibhāgasūtre' and assigns the pūrvāntakalpaka/śāśvatavādin/ahetusamutpattika views to the Brahmajāla (『梵網経』), following Yaśomitra's commentary (AKVy 447f., translated pp. 28-31), which explains the Mahākarmavibhāga passage and then the Brahmajāla passages separately. Pradhan's text lacks the sūtra name Brahmajāla; the 'ca' after pūrvāntakalpakānāṃ hints at the lacuna. The Sanskrit 'new' is our reconstruction of the bracketed Japanese, not printed in the book; the book may intend only an explanatory supplement, hence target uncertain.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 41,
+   "printed_page": "45",
+   "note": "1",
+   "quote": "satyakāraṇe を両漢訳、チベット訳により yady akāraṇe と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 282,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 282,11 (section heading)",
+   "old": "satyakāraṇe kāraṇadṛṣṭiḥ",
+   "new": "yady akāraṇe kāraṇadṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note mark (1) is in the 本論 translation on PDF p. 37 (printed 37): 【難】もし戒禁取が、原因でないものを原因とする見解であるなら(1). Pradhan prints सत्याकारणे (satyākāraṇe); our transcription has satyakāraṇe; the book's note quotes it as satyakāraṇe. Audit: verified on image p.41 (printed 45) note 1 'satyakāraṇe を両漢訳、チベット訳により yady akāraṇe と訂正する'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 41,
+   "printed_page": "45",
+   "note": "2",
+   "quote": "tad yasmāt を真諦訳（是故）、チベット訳（de lta bas na）により tasmāt と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 282,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 282,11ff.",
+   "old": "kartāramabhiniviśya / tadyasmāt sa",
+   "new": "kartāram abhiniviśya / tasmāt sa",
+   "already": false,
+   "evidence": [
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note mark (2) at そこで、その on PDF p. 37, just before kārikā V.8. Our transcription inserts a '/' that is not in Pradhan's print (कर्तारमभिनिविश्य । तद्यस्मात् स). Audit: verified on image p.41 note 2. The book's kārikā (8) begins with 自在天等 (īśvarādiṣu), so 'tasmāt sa' stays outside the kārikā as in Pradhan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 41,
+   "printed_page": "45",
+   "note": "4",
+   "quote": "チベット訳（ha cang thal bar 'gyur ro）、玄奘訳（有太大過失）、真諦訳（此執太過爲失）、AKVy によって atiprasaṅgaḥ を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 282,
+   "pradhan_line": 22,
+   "cited_ref": "AKBh 282,11ff.",
+   "old": "duḥkhe vipratipannatvāt / sarveṣāṃ sāsravālambanānāṃ",
+   "new": "duḥkhe vipratipannatvāt / atiprasaṅgaḥ / sarveṣāṃ sāsravālambanānāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Note mark (4) on PDF p. 38 (printed 38): 【難】〔では規定〕濫用の過失を犯すことになろう(4)。有漏〔法〕を所縁とする〔随眠〕は、すべて、苦〔諦〕を誤認するものだからである. Insertion between the answer duḥkhe vipratipannatvāt and the objection sarveṣāṃ ... (Pradhan line 21-22). Audit: verified on image p.41 note 4 and mark (4) on p.38.",
+   "audit": "kept"
+  }
+ ]
+}

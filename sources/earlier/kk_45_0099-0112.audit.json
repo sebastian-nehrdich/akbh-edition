@@ -1,0 +1,353 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  99,
+  112
+ ],
+ "pages_read": [
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes_seen": 46,
+ "items": [
+  {
+   "jp_page": 99,
+   "printed_page": "188",
+   "note": "text (kārikā 38a, no note)",
+   "quote": "yathoktā eva sāvidyā dvidhā dṛṣṭivivecanāt /",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 307,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "yathoktā eva sā'vidyā",
+   "new": "yathoktā eva sāvidyā",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)",
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.38a. Book reads sāvidyā (= sa-avidyā, 'together with ignorance'; Tib ma rig bcas, Paramārtha 共癡) where Pradhan prints साऽविद्या (sā avidyā). No apparatus note.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 99,
+   "printed_page": "189",
+   "note": "Skt 1-2",
+   "quote": "anubadhnanti yasmāc ca tasmād anuśayā¹ matāḥ² // — 1. A, Di anuśayāḥ 2. A, Di smṛtāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": null,
+   "cited_ref": "A, Di anuśayāḥ / smṛtāḥ",
+   "old": "tasmādanuśayāḥ smṛtāḥ",
+   "new": "tasmād anuśayā matāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.39cd (Pradhan numbers it //36//). Book prints anuśayā matāḥ; its apparatus gives A (Pradhan) and Di (Abhidharmadīpa) anuśayāḥ smṛtāḥ.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 101,
+   "printed_page": "193",
+   "note": "Skt 1",
+   "quote": "pañcadhāvarabhāgīyaṃ¹ dvābhyāṃ kāmānatikramaḥ / — 1. A paścadhā°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 310,
+   "pradhan_line": null,
+   "cited_ref": "A paścadhā°",
+   "old": "pañcadhā'varabhāgīyaṃ",
+   "new": "pañcadhā'varabhāgīyaṃ",
+   "already": true,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.43a. Pradhan prints paścadhā° (misprint); our transcription already reads pañcadhā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 102,
+   "printed_page": "194",
+   "note": "text (kārikā 44a, no note)",
+   "quote": "agantukāmatā mārgavibhramo mārgasaṃśayaḥ /",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 310,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "agantukāmatāmārgavibhramo",
+   "new": "agantukāmatā mārgavibhramo",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.44a. Pradhan prints agantukāmatāmārgavibhramo as one word; book separates agantukāmatā (nom.) from mārgavibhramo, as Pradhan's own bhāṣya at 311.1 does. Minor.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 102,
+   "printed_page": "195",
+   "note": "text (kārikā 45d, no note)",
+   "quote": "auddhatyamānamohāś ca vidvaśād bandhanatrayam //",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 311,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "vidveṣād bandhanatrayam",
+   "new": "vidvaśād bandhanatrayam",
+   "already": false,
+   "evidence": [
+    "other: Pradhan print",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 5.45d. Book reads vidvaśād (vid = vedanā; Tib tshor baḥi dbaṅ gis, bhāṣya trivedanāvaśāt). Pradhan's print apparently has विद्वशाद् (Devanagari OCR विद्वक्षाद्); our e-text has vidveṣād. Probably an e-text transcription error rather than a book emendation.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 104,
+   "printed_page": "199",
+   "note": "text (kārikā 49b, no note)",
+   "quote": "kaukṛtyaṃ vicikitsātaḥ¹ krodherṣye pratighānvaye /",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 313,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "kodherṣye pratighānvaye",
+   "new": "krodherṣye pratighānvaye",
+   "already": false,
+   "evidence": [
+    "other: Pradhan print"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 5.49b. Not a correction by the book: Pradhan's print reads क्रोधेर्ष्ये (313, line 6) like the book; our e-text has the typo kodherṣye. E-text transcription error, not a book emendation.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 105,
+   "printed_page": "201",
+   "note": "Skt (no note)",
+   "quote": "tatrāhrīkyānapatrāpyastyānamiddhoddhavā dvidhā //",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "tatrāhlīkyānapatrāpyastyānamiddhoddhavā",
+   "new": "tatrāhrīkyānapatrāpyastyānamiddhoddhavā",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 5.51d. Book reads āhrīkya without apparatus note; our transcription has āhlīkya (Pradhan's spelling or e-text error).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 106,
+   "printed_page": "202",
+   "note": "Skt 1",
+   "quote": "kāme 'śubhās trayo dve vā¹ pareṇāvyākṛtās tataḥ // — 1. A dvidhā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 314,
+   "pradhan_line": null,
+   "cited_ref": "A dvidhā",
+   "old": "tatrāpi trayo dvidhā",
+   "new": "tatrāpi trayo dve vā",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.52c. Book reads trayo dve vā (with Gokhale) for Pradhan's trayo dvidhā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 107,
+   "printed_page": "204",
+   "note": "text (kārikā 54a, no note)",
+   "quote": "samānamiddhā dṛggheyā manovijñānabhūmikāḥ /",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 315,
+   "pradhan_line": null,
+   "cited_ref": "",
+   "old": "samānasiddhā dṛggheyā",
+   "new": "samānamiddhā dṛggheyā",
+   "already": false,
+   "evidence": [
+    "other: Pradhan print"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 5.54a. Pradhan's kārikā line prints समानमिद्धा (315, line 12) like the book; our e-text has samānasiddhā (transcription error). Pradhan's bhāṣya right after has सह मानसिद्धाभ्यां (prob. misprint for mānamiddhābhyāṃ), which the book does not address.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "209",
+   "note": "Skt 1",
+   "quote": "kāme nīvaraṇāny¹ ekavipakṣāhārakṛtyataḥ / — 1. A, C nivaraṇāny",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": null,
+   "cited_ref": "A, C nivaraṇāny",
+   "old": "kāme nivaraṇāni nānyatra",
+   "new": "kāme nīvaraṇāni nānyatra",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.59a. Book spells nīvaraṇa with long ī; Pradhan and Wogihara's Vyākhyā nivaraṇa. Orthographic.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "209",
+   "note": "text (kārikā 59c, no note)",
+   "quote": "dvyekatā pañcatā skandhavighātavicikitsanāt //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 318,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "+ dvayekatā dvayorekatā",
+   "new": "+ dvyekatā dvayorekatā",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)",
+    "metre"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.59c. Book reads dvyekatā (metre requires 8 syllables: dvye-ka-tā pañ-ca-tā skan-dha); our e-text (Pradhan) dvayekatā. Pradhan's Devanagari for the gloss is द्वयेकता; the same form recurs in the gloss right after ('dvayorekatā dvayekatā'), which the book does not address.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "211",
+   "note": "Skt 1",
+   "quote": "prahāṇādhāradūratvadūṣaṇākhyaś¹ caturvidhaḥ / — 1. A °bhūtatva",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 320,
+   "pradhan_line": null,
+   "cited_ref": "A °bhūtatva",
+   "old": "prahāṇādhārabhūtatva'dūṣaṇākhyaścaturvidhaḥ",
+   "new": "prahāṇādhāradūratvadūṣaṇākhyaścaturvidhaḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.61a. Book reads °dūratva° (dūrībhāva-pratipakṣa, cf. bhāṣya) for Pradhan's °bhūtatva°.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "211",
+   "note": "Skt 2",
+   "quote": "pratipakṣaḥ prahātavyaḥ kleśa ālambanān² mataḥ // — 2. A ālambanāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 320,
+   "pradhan_line": null,
+   "cited_ref": "A ālambanāt",
+   "old": "kleśa ālambanāt mataḥ",
+   "new": "kleśa ālambanān mataḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)",
+    "other: sandhi"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.61d. Sandhi only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 111,
+   "printed_page": "213",
+   "note": "Skt 1",
+   "quote": "sakṛt kṣayo visaṃyogalābhas tv eṣāṃ¹ punaḥ punaḥ / — 1. A °lābhas teṣām",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 321,
+   "pradhan_line": null,
+   "cited_ref": "A °lābhas teṣām",
+   "old": "visaṃyogalābhasteṣāṃ punaḥ punaḥ",
+   "new": "visaṃyogalābhas tv eṣāṃ punaḥ punaḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.63b.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "214",
+   "note": "Skt 1",
+   "quote": "ekā dvayoḥ kṣayo¹ dve te tathordhvaṃ tisra eva tāḥ // — 1. A kṣaye",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 322,
+   "pradhan_line": null,
+   "cited_ref": "A kṣaye",
+   "old": "dvayoḥ kṣaye dve te",
+   "new": "dvayoḥ kṣayo dve te",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.64c.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "215",
+   "note": "text (kārikā 65a, no note)",
+   "quote": "anyā avarabhāgīyarūpasarvāsravakṣayāḥ /",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 323,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "anyā avarabhāgīya rūpasarvāsravakṣayāḥ",
+   "new": "anyā avarabhāgīyarūpasarvāsravakṣayāḥ",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (based on Gokhale's kārikā text, collated with A = Pradhan, C = Wogihara Vyākhyā, Di = Abhidharmadīpa)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.65a. Book prints one dvandva compound; Pradhan separates avarabhāgīya from rūpa°. Spacing only.",
+   "audit": "added"
+  }
+ ]
+}

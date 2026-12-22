@@ -1,0 +1,21 @@
+{"tag": "ch4_funahashi", "pages": [85, 98], "pages_read": [85,86,87,88,89,90,91,92,93,94,95,96,97,98], "notes_seen": 30,
+ "items": [
+  {"jp_page": 85, "printed_page": "69", "note": "44",
+   "quote": "梵文 bhidyād は bhindyād の誤。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 199, "pradhan_line": 9, "cited_ref": "",
+   "old": "śikṣāṃ bhindyāt", "new": "śikṣāṃ bhindyāt", "already": true,
+   "evidence": ["misprint"], "stance": "emends",
+   "comment": "Note belongs to the preceding section whose notes 35-40 concern the Vyākhyā (Wogihara). Pradhan already prints bhindyāt (his fn. 2: Y. bhidyāt), so the correction most likely targets the Vyākhyā's quotation of this AKBh sentence; recorded as uncertain."},
+  {"jp_page": 89, "printed_page": "73", "note": "4",
+   "quote": "梵文 saparivartamānasya を saṁparivartamānasya と訂正する。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 199, "pradhan_line": 19, "cited_ref": "梵文一九九頁一三行 (section start)",
+   "old": "bhūmau saparivartamānasya", "new": "bhūmau saṃparivartamānasya", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Note marker on p. 87 (Japanese p. 71) after the wheel simile. Pradhan's print, per the Devanagari OCR, may read su-parivartamānasya; our e-text has saparivartamānasya, which is what Funahashi cites as the Sanskrit."},
+  {"jp_page": 97, "printed_page": "81", "note": "3",
+   "quote": "梵文は原写本に ttāni とあるのを、citta-cai を直前に加えて「citta-caittāni 諸の（心・心所）」と訂正して読んでいるが、恐らく誤りであって、upā を加えて upāttāni（有執受〔の四大種〕に）と訂正すべきである。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 200, "pradhan_line": 7, "cited_ref": "梵文二〇〇頁一行 (section start)",
+   "old": "bhūtānyupādāya cittacaittāni copādāyā", "new": "bhūtānyupādāya upāttāni copādāyā", "already": false,
+   "evidence": ["MS", "parallel", "conjecture"], "stance": "emends",
+   "comment": "MS reads ...ttāni; Pradhan supplied citta-cai (his fn. 3). Funahashi restores upāttāni in line with kārikā 5c niṣyandopāttabhūtajā. Sandhi of the result (bhūtānyupādāyopāttāni) left unnormalised."}
+ ]}

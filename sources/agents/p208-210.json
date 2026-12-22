@@ -1,0 +1,127 @@
+{
+  "chunk": "p208-210",
+  "proposals": [
+    {
+      "page": 208,
+      "pradhan": "sāmantakamadhyatra dhyānaṃ kṛtvocyate",
+      "proposed": "sāmantakam apy atra dhyānaṃ kṛtvocyate",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "not on the sides available: 4.15a (image checked) ends in the upāsaka discussion of p. 207 and 4.15b begins with '...ne dvau saṃvarau', so the opening of p. 208 is not covered",
+        "tib": "'dir ni nyer bsdogs kyang bsam gtan du byas nas brjod do: 'kyang' renders api",
+        "xuanzang": "諸靜慮邊亦名靜慮 ('also called dhyāna'): 亦 = api",
+        "paramartha": "此中近分定立為定 (no particle)",
+        "yasomitra": "y19403 pratīka 'sāmantakam apy atra dhyānaṃ kṛtvocyata iti'; y19406 'apiśabdān maulam api gṛhyata eva' explicitly comments on the api",
+        "pradhan_fn": "none",
+        "other": "'madhyatra' is not a word; the parallel example that follows has 'grāmasāmantakam api grāma ity ucyate'"
+      },
+      "ms_ref": [],
+      "witnesses": {"Tib": "nyer bsdogs kyang", "T1558": "諸靜慮邊亦名靜慮", "Yaś": "sāmantakam apy atra dhyānaṃ kṛtvocyata iti"},
+      "rationale": "Pradhan's 'sāmantakamadhyatra' is a non-word. Yaśomitra quotes 'sāmantakam apy atra' and explains the force of the api (the maula dhyāna is of course also included); Tibetan kyang and Xuanzang 亦 confirm. The base may simply be an OCR confusion of प्य/ध्य, in which case this belongs among transcription slips."
+    },
+    {
+      "page": 209,
+      "pradhan": "āryastu pudgalo'pyevamanāsravayā",
+      "proposed": "āryapudgalo'pyevamanāsravayā",
+      "type": "addition",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "image 4.16a line 10 checked: '...āryastu prathame nābhyatītayā / āryapudgalo 'py evam anāsravayā /' : the bhāṣya has āryapudgalo without tu",
+        "tib": "'phags pa'i gang zag kyang zag pa med pa dang de bzhin du ldan la: 'phags pa'i gang zag = āryapudgala, kyang = api; no contrastive particle",
+        "xuanzang": "一切聖者無漏律儀，過去未來亦恒成就 (paraphrase, no particle)",
+        "paramartha": "若聖人與無流護亦爾",
+        "yasomitra": "y19474-19475 'ata evāha. āryapudgalo 'py evam anāsravayeti'",
+        "pradhan_fn": "none",
+        "other": "the 'tu' is carried over from the kārikā 'āryas tu prathame nābhyatītayā' immediately before; in the gloss it is superfluous next to 'api' (tu ... api clash)"
+      },
+      "ms_ref": [{"side": "4.16a", "line": 10}],
+      "witnesses": {"MS": "āryapudgalo 'pyevam anāsravayā", "Tib": "'phags pa'i gang zag kyang", "T1559": "若聖人...亦爾", "Yaś": "āryapudgalo 'py evam anāsravayeti"},
+      "rationale": "The bhāṣya glosses the kārikā word ārya with the compound āryapudgala, as the MS and Yaśomitra's pratīka both show. Pradhan's 'āryastu pudgalo' imports the tu of the verse and breaks the compound, producing 'tu ... api' in one clause."
+    },
+    {
+      "page": 210,
+      "pradhan": "vartamānā hyavijñaptiratītānāgatayormadhyād /",
+      "proposed": "vartamānā hyavijñaptiratītānāgatayormadhyā /",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "image 4.16b line 4 checked: '...tayor madhyād ūrdhvaṃ dvikālayā' written continuously (madhyād + ūrdhvaṃ, no daṇḍa); the MS d is a hiatus/sandhi spelling before ūrdhvaṃ rather than an ablative",
+        "tib": "da ltar gyi rnam par rig byed ma yin pa ni 'das pa dang ma 'ongs pa gnyis kyi bar ma yin no: 'is the middle one (bar ma) of past and future' = nominative predicate madhyā",
+        "xuanzang": "然現在世處過未中，故以成中說成現在: the present is 'the middle', explaining kārikā madhyayā",
+        "paramartha": "此現世在過去未來中故名中",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 2: MS ...ध्याद्धू (i.e. the MS joins madhyād with the following ūrdhvaṃ)",
+        "other": "the sentence explains why the kārikā calls the present avijñapti 'madhyā' (madhyayā); an ablative madhyād with a daṇḍa after it leaves the sentence without predicate"
+      },
+      "ms_ref": [{"side": "4.16b", "line": 4}],
+      "witnesses": {"MS": "madhyād ūrdhvaṃ (continuous)", "Tib": "gnyis kyi bar ma yin no", "T1558": "現在世處過未中", "T1559": "故名中"},
+      "rationale": "The clause defines the term madhyā of the verse: 'the present avijñapti is the middle one between past and future'. That needs the nominative madhyā as predicate, as all three translations render it. The MS's madhyād is due to the following ūrdhvaṃ (Pradhan's own note shows MS 'madhyād ūrdhvaṃ' written together); Pradhan kept the d but put the daṇḍa before ūrdhvaṃ, leaving an ablative without construction."
+    },
+    {
+      "page": 210,
+      "pradhan": "kimasaṃvarasthaḥ kadācitkuśalayā vijñaptyā samanvāgato bhavati",
+      "proposed": "kimasaṃvarasthaḥ kadācitkuśalayā'vijñaptyā samanvāgato bhavati",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "image 4.16b line 5 (row 4 L): 'kadācit kuśalayāvijñaptyā' in scriptio continua; the MS does not distinguish -ayā vijñaptyā from -ayā 'vijñaptyā",
+        "tib": "res 'ga' sdom pa ma yin pa la gnas pa dge ba'i rnam par rig byed ma yin pa dang ldan par 'gyur ba'am: rnam par rig byed ma yin pa = avijñapti",
+        "xuanzang": "亦有成惡善無表不: 無表 = avijñapti",
+        "paramartha": "與善無教相應不: 無教 = avijñapti",
+        "yasomitra": "y19538-19539 introduces the question only generally ('kim asaṃvarastha iti vistaraḥ')",
+        "pradhan_fn": "none",
+        "other": "the answering kārikā 22 reads 'avijñaptyānvito yāvat prasādakleśavegavān', the commentary speaks of 'kuśalā'vijñaptir utpadyate', and the section closes 'avijñaptyadhikāraḥ samāptaḥ'; vijñapti is only taken up in kārikā 23"
+      },
+      "ms_ref": [{"side": "4.16b", "line": 5}],
+      "witnesses": {"MS": "kuśalayāvijñaptyā (undivided)", "Tib": "dge ba'i rnam par rig byed ma yin pa", "T1558": "善無表", "T1559": "善無教"},
+      "rationale": "The question belongs to the avijñapti section and is answered by a kārikā about avijñapti; all translations have 'non-informative'. The MS string kuśalayāvijñaptyā must be divided kuśalayā 'vijñaptyā; Pradhan's division gives 'informative act', which contradicts the answer and the section heading."
+    },
+    {
+      "page": 210,
+      "pradhan": "saṃvarastho vā punarakuśalayā bhavati / bhavan kadā",
+      "proposed": "saṃvarastho vā punarakuśalayā ? bhavati / bhavan kadā",
+      "type": "punctuation",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "image 4.16b line 6 checked: 'saṃvarastho vā punar akuśalayā bhavati / bhavan kadā'; MS punctuation as Pradhan, no sign separating the answer",
+        "tib": "...mi dge ba'i rnam par rig byed ma yin pa la gnas par 'gyur ram zhe na/ 'gyur ro/ nam zhig dus ji srid cig tu 'gyur zhe na: the question closes with zhe na and 'gyur ro is a separate affirmative answer",
+        "xuanzang": "亦有成惡善無表不。設有成就，為經幾時: 設有 'if there is' presupposes the affirmative",
+        "paramartha": "...相應不？ 若相應，復幾時？",
+        "yasomitra": "not commented beyond 'kim asaṃvarastha iti vistaraḥ'",
+        "pradhan_fn": "none",
+        "other": "'bhavan' ('when it is so') picks up an affirmative answer 'bhavati'; the first half of the question already has its own 'samanvāgato bhavati'"
+      },
+      "ms_ref": [{"side": "4.16b", "line": 6}],
+      "witnesses": {"MS": "punar akuśalayā bhavati / bhavan", "Tib": "'gyur ram zhe na/ 'gyur ro/", "T1559": "相應不？ 若相應"},
+      "rationale": "The Tibetan shows that the final 'bhavati' is the answer 'it does' to the double question, which 'bhavan kadā...' then takes up. Pradhan prints it as part of the question. A question mark after akuśalayā gives the intended question-answer-follow-up structure; the Sanskrit could also be read as an elliptical question, hence only possible."
+    },
+    {
+      "page": 210,
+      "pradhan": "stavavandanādikriyāṃ",
+      "proposed": "stūpavandanādikriyāṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "image 4.16b line 9 checked: 'utpadyate / stūpavandanādikriyāṃ kurvataḥ' (स्तूप clearly written)",
+        "tib": "mchod rten la phyag 'tshal ba la sogs pa'i bya ba = 'saluting a caitya/stūpa'",
+        "xuanzang": "作禮佛等諸勝善業 (paraphrase: 'saluting the Buddha')",
+        "paramartha": "作禮塔等事 = 'saluting a stūpa'",
+        "yasomitra": "y19537 'ādiśabdena stūpavandanākhaṭacapeṭādikriyāvijñaptir gṛhyate' (on the same examples)",
+        "pradhan_fn": "none",
+        "other": "'stava' (praise) is not attested by any witness"
+      },
+      "ms_ref": [{"side": "4.16b", "line": 9}],
+      "witnesses": {"MS": "stūpavandanādikriyāṃ", "Tib": "mchod rten la phyag 'tshal ba", "T1559": "禮塔", "Yaś": "stūpavandanā"},
+      "rationale": "The MS, Tibetan (mchod rten), Paramārtha (塔) and Yaśomitra's gloss all have 'stūpa-vandanā', 'saluting a stūpa'. Pradhan's 'stava-' ('praise') has no support and is probably a misreading or misprint."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 208, "base": "sahabhūhetāvucyamā- ne", "probably": "sahabhūhetāvucyamāne"},
+    {"page": 208, "base": "iti /, yaccoktaṃ", "probably": "iti / yaccoktaṃ"},
+    {"page": 209, "base": "smṛtisaṃprajñānasvabhāva iti /' indriyasaṃvaro'pi", "probably": "smṛtisaṃprajñānasvabhāva iti / indriyasaṃvaro'pi"},
+    {"page": 209, "base": "nityamatyāgā dvartamānayā /3", "probably": "nityamatyāgādvartamānayā /"},
+    {"page": 210, "base": "bhavatyanyeṣvatotayā'pi", "probably": "bhavatyanyeṣvatītayā'pi"}
+  ],
+  "notes": "The opening of p. 208 (bāhyakānāṃ ... sahabhūhetāv ucyamā-) is not on any side supplied: 4.15a (checked on the image) ends in the upāsaka discussion of p. 207 and 4.15b begins '...ne dvau saṃvarau'; 4.15a's OCR is unmatched. Pp. 208 (from sahabhūhetau) to 210 are on 4.15b, 4.16a and 4.16b, which are legible. Considered and not proposed: fn 1 p. 208 (MS dhyānataḥ) and 'dhyānāddhyāne vā' (Tib 'bsam gtan las bsam gtan gyis' could point to dhyānena, but Paramārtha 於定生 and Xuanzang 依靜慮 support the locative); 'labhete' (MS labhate: the dual is right); sāsravo in the first koṭi (Y. omits, but Tib, Xuanzang, Saṅghabhadra have 有漏/zag bcas); one 'sādhu' dropped in the MS verse (metre needs both); 'atyāgād' vs 'ātyāgād' in kārikā 19 (MS has both forms, as Pradhan notes); 'naiva saṃvare nāsaṃvare' vs Y. 'naivasaṃvaranāsaṃvare' (MS supports Pradhan; both acceptable); 'manaḥsaṃvaro'pi ... iti / indriyasaṃvaro'pi' (MS has iti as Pradhan). Alignment of section 4 is reasonable here; at s7533/s7543 the Tibetan is split across neighbouring segments."
+}

@@ -1,0 +1,46 @@
+{
+ "tag": "kk_45",
+ "pages": [
+  113,
+  126
+ ],
+ "pages_read": [
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126
+ ],
+ "notes_seen": 9,
+ "items": [
+  {
+   "jp_page": 113,
+   "printed_page": "216",
+   "note": "text",
+   "quote": "〔Skt〕anāgamyaphalaṃ sarvā dhyānānāṃ pañca vātha vā / aṣṭau sāmantakasyaikā maulārūpyatrayasya ca //",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 324,
+   "pradhan_line": 1,
+   "cited_ref": "随眠品第66頌 (AKBh V.66d)",
+   "old": "maulā rūpyatrayasya ca",
+   "new": "maulārūpyatrayasya ca",
+   "already": false,
+   "evidence": [
+    "other: kārikā text of the book (collated from Pradhan, Gokhale, Wogihara, Jaini); metre and sense (maulā + ārūpyatrayasya)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 5.66d. Pradhan prints मौला रूप्यत्रयस्य with a space, i.e. 'maulā rūpya-', which hides the sandhi maulā + ārūpya-; the book prints maulārūpyatrayasya (the bhāṣya itself glosses maulānāṃ ... ārūpyāṇām). No note; difference only in the kārikā text. Other kārikās in range (5.67-70) agree with Pradhan; the book's apparatus note on 67d '1. C vā' records Wogihara/Yaśomitra's vā for ca, while the book keeps Pradhan's ca. 67a sarvā dve vs Pradhan's pausal sarvāḥ (kārikā split by commentary) is sandhi only, not recorded. PDF pp. 116-126 are the concordance tables (AK. page/line columns are concordances only, no readings). Audit: checked on the image (PDF p.113 top, left page, printed 216): 'maulārūpyatrayasya ca' confirmed. Other kārikās 5.66-70 re-collated against images: 66b 'pañca vātha vā' vs our 'vāthavā' is the same letters (Pradhan fn: Ms. vā athavā), not recorded; 68 'bhavāgravikalīkṛteḥ' agrees with Pradhan; 69, 70 agree; colophon 'anuśayanirdeśo nāma pañcamaṃ kośasthānam' after 70 is the kārikā-text colophon, not a bhāṣya reading.",
+   "audit": "kept"
+  }
+ ]
+}

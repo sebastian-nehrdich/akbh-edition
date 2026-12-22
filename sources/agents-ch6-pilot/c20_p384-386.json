@@ -1,0 +1,154 @@
+{
+  "chunk": "c20_p384-386",
+  "proposals": [
+    {
+      "page": 384,
+      "pradhan": "ṛddhiṃ ca vo bhikṣavo darśayiṣyāmi ṛddhipādāṃśca",
+      "proposed": "ṛddhiṃ ca vo bhikṣavo deśayiṣyāmi ṛddhipādāṃśca",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.42a line 12 (crop 0.30-0.55): after 'bhikṣavo' the MS has de-śa-yi-ṣyā-mi (e-mātrā on d, then ś); OCR also reads 'deśayiṣyāmi'.",
+        "tib": "s12986 'rdzu 'phrul yang bshad la rdzu 'phrul gyi rkang pa rnams kyang bshad do': bshad = teach/expound (deśayiṣyāmi), not 'show' (ston/bstan).",
+        "xuanzang": "s12986 吾今為汝說神足等: 說 = teach.",
+        "paramartha": "s12986 我今為汝說如意及如意足: 說.",
+        "yasomitra": "not commented (only 'bahudhā bhavatīti vistara iti', y31613).",
+        "pradhan_fn": "none",
+        "other": "deśayiṣyāmi is the usual opening formula of a sūtra in which the Buddha announces a teaching (… vo bhikṣavo deśayiṣyāmi); the sūtra then defines ṛddhi and ṛddhipādas, so 'teach' is what is meant, not 'display' a supernormal power."
+      },
+      "rationale": "The MS reads deśayiṣyāmi and all three translations render it 'teach/expound'. Pradhan's darśayiṣyāmi ('I will show') does not fit a sūtra that goes on to define ṛddhi and the ṛddhipādas verbally."
+    },
+    {
+      "page": 384,
+      "pradhan": "aparihāṇīyakuśalamūlapraveśatvāt mūrdhaṣvṛddhipādāḥ",
+      "proposed": "aparihāṇīyakuśalamūlapraveśatvāt mūrdhasvṛddhipādāḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.42b line 7 (right end): '…praveśatvān mūrdhasv ṛ…'. The sibilant is not clear enough to tell s from ṣ with certainty. Pradhan fn5 reports Ms. '°tvāsmū°'.",
+        "tib": "s13001 rtse mo dag ni (loc. pl. of mūrdhan): no help on the spelling.",
+        "xuanzang": "頂法位中: no help on the spelling.",
+        "paramartha": "於頂位: no help on the spelling.",
+        "yasomitra": "y31680 'mūrdhasv ṛddhipādā vyavasthāpyaṃte' (also pratīka y31672 'mūrdheṣv iti').",
+        "pradhan_fn": "fn5 Ms. ॰त्वास्मू॰ (concerns the sandhi before mū-).",
+        "other": "Locative plural of mūrdhan is mūrdhasu. After a there is no retroflex ṣ, so 'mūrdhaṣu' is not a Sanskrit form."
+      },
+      "rationale": "'mūrdhaṣv' is a non-word. The locative plural of mūrdhan is mūrdhasu, which is what Yaśomitra reads (y31680). This may be a slip in our transcription rather than in Pradhan's print. Either way the text needs mūrdhasv."
+    },
+    {
+      "page": 384,
+      "pradhan": "gamanaprabhāvitvāddarśanamārge mārgāṅgāni",
+      "proposed": "gamanaprabhāvitatvāddarśanamārge mārgāṅgāni",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.42b line 9 (crop 0.75-1.00): after '…bodhyaṅgāni |' the MS reads ga-ma-na-pra-bhā-vi-ta-tvā-d …, with ta before tvā. OCR also reads 'gamanaprabhāvitatvād'.",
+        "tib": "s13005 ''gro bas rab tu phye ba'i phyir' = 'because distinguished (prabhāvita) by going'. rab tu phye ba renders prabhāvita, as in kārikā 70 (s12997 'rab tu phye' = prabhāvitāḥ).",
+        "xuanzang": "s13005 速疾而轉，通行勝故: a paraphrase, no help on the form.",
+        "paramartha": "s13005 由發行所顯故: 所顯 = 'manifested by' (past participle), which supports prabhāvita.",
+        "yasomitra": "y31695 pratīka 'gamanaprabhāvitatvād iti'. Gloss y31696 'mārgo hi loke gamanaprabhāvitaḥ', y31700 'darśanamārgaś cātiśayena gamanaprabhāvito'.",
+        "pradhan_fn": "none",
+        "other": "In the parallel reasons the text uses the participle of the kārikā's prabhāvitāḥ (prabhāvyante)."
+      },
+      "rationale": "The reason is that the darśanamārga is 'marked out by going' (gamanaprabhāvita), the participle of the verb used in the kārikā. Yaśomitra's pratīka and glosses, the MS, and the Tibetan rab tu phye ba all have the participle. Pradhan's -prabhāvitvāt (as if from prabhāvin) has no support."
+    },
+    {
+      "page": 384,
+      "pradhan": "kramaṃ bodhipakṣyāṇāṃ mānupūrvī varṇayanti",
+      "proposed": "kramaṃ bodhipakṣyāṇām ānupūrvīṃ varṇayanti",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.43a line 2 (crop 0.45-1.00): '…pakṣyāṇām ānupūrvīvvarṇayanti'. The anusvāra is written as doubling of v before varṇayanti. There is no separate 'mā'. OCR has 'bodhipakṣyāṇānānupūrvāmbarṇayanti'.",
+        "tib": "s13009 'byang chub kyi phyogs dang mthun pa rnams bzhin du brjod do': the order (ānupūrvī) of the bodhipakṣyas is the object of 'describe'. Loose rendering.",
+        "xuanzang": "s13009 不破契經所說次第立念住等: 次第 (ānupūrvī) as the object.",
+        "paramartha": "s13009 不破此次第，說助覺法次第: 說…次第 = 'they explain the sequence'.",
+        "yasomitra": "y31708 'tathā tam abhittvā bodhipakṣāṇām ānupūrvīṃ varṇayaṃti'.",
+        "pradhan_fn": "fn7 Y. ॰पक्षाणां (only the stem, which is orthographic).",
+        "other": "varṇayanti needs an accusative object. 'mānupūrvī' is not a word: the m is the final of the genitive plural -ṇām, and ānupūrvī needs the accusative -īṃ."
+      },
+      "rationale": "Pradhan's division gives a non-word 'mānupūrvī' in the nominative where varṇayanti needs an object. The correct reading is bodhipakṣyāṇām ānupūrvīṃ ('they describe the sequence of the bodhipakṣyas'). Yaśomitra quotes it in this form, and the MS supports it."
+    },
+    {
+      "page": 385,
+      "pradhan": "āryāṣṭāṅge khalu mārge bhāvanāparipūri gacchati",
+      "proposed": "āryāṣṭāṅge khalu mārge bhāvanāparipūriṃ gacchati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.43a line 8 right/line 9 left: '…tathā hy uktam āryāṣṭāṅge khalu mā|rge bhāvanāparipūriṃ gacchati | catvāri smṛtyupasthānāni bhāvanāparipūriṃ gacchanti'. The anusvāra over ri is visible in both places.",
+        "tib": "s13018 ''phags pa'i lam yan lag brgyad pa bsgom pa yongs su rdzogs par gyur na' = 'when the noble eightfold path has gone to completion of cultivation' (locative absolute + accusative goal).",
+        "xuanzang": "s13018 於八道支修圓滿者: paraphrase.",
+        "paramartha": "s13018 於八分聖道中…至修圓滿: paraphrase.",
+        "yasomitra": "y31743 'bhāvanayā paripūrir bhāvanāparipūriḥ tāṃ gacchaty āryāṣṭāṃgo mārgaḥ': tāṃ shows the accusative goal of gacchati.",
+        "pradhan_fn": "a footnote marker '4' stands after gacchati in the transcription. The footnote text (Ms. सम्यक्) seems to belong elsewhere.",
+        "other": "The next clause in the same quotation reads 'bhāvanāparipūriṃ gacchanti', with the accusative."
+      },
+      "rationale": "gacchati needs the accusative of the goal (bhāvanāparipūriṃ), exactly as in the next clause. The stem form 'paripūri' gives no construction. Possibly a dropped anusvāra in our transcription, but as it stands the form is wrong."
+    },
+    {
+      "page": 385,
+      "pradhan": "anye bodhipakṣāḥ sāsravāḥ //",
+      "proposed": "anye bodhipakṣāḥ sāsravānāsravāḥ //",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.43b line 3 (crop 0.00-0.55): '…dvidhetare | anye bodhipakṣāḥ sāsravānāsravāḥ | kasyāṃ bhūmau…'. The 'nāsravāḥ' is clearly written. OCR also reads 'sāsravānāsravāḥ'.",
+        "tib": "s13031 'byang chub kyi phyogs dang mthun pa gzhan dag ni zag pa dang bcas pa dang zag pa med pa yang yin no' = 'the other bodhipakṣas are both sāsrava and anāsrava'.",
+        "xuanzang": "s13030 所餘皆通有漏、無漏 = 'the rest are both impure and pure'.",
+        "paramartha": "s13031 所餘覺助法，有有流、有無流.",
+        "yasomitra": "y31761 glosses itare only ('smṛtyupasthānādayo balaparyantāḥ'). The verse word dvidhā = both kinds.",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya explains the kārikā's 'dvidhā' ('of two kinds'). Saying only sāsravāḥ contradicts the verse and the doctrine that smṛtyupasthāna…bala occur in both kinds."
+      },
+      "rationale": "The bhāṣya explains 'dvidhetare' ('the others are of two kinds'). Pradhan's 'sāsravāḥ' alone says the opposite of the verse. The MS, the Tibetan and both Chinese translations have 'sāsravānāsravāḥ'."
+    },
+    {
+      "page": 386,
+      "pradhan": "trisatyadarśane śīladharmāvityaprasādayoḥ",
+      "proposed": "trisatyadarśane śīladharmāvetyaprasādayoḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "OCR of 6.43b line 11 reads 'śīladharmāvetyaprasādayo'. I did not crop this line.",
+        "tib": "s13050 'shes nas dad pa' = avetyaprasāda.",
+        "xuanzang": "證淨 (avetyaprasāda).",
+        "paramartha": "正解淨信.",
+        "yasomitra": "y31792 'catvāro 'vetyaprasādāḥ'.",
+        "pradhan_fn": "none",
+        "other": "Everywhere else in the passage it is spelled avetya- (ava-√i, gerund). 'āvitya' is not a word."
+      },
+      "rationale": "'-āvitya-' is a non-word for 'avetya-' (śīla-dharma-avetya-prasāda). It may be a Pradhan misprint or a slip in our transcription."
+    },
+    {
+      "page": 386,
+      "pradhan": "dharmeṣu śaikṣāyāśaikṣeṣu ca saṃghakarakeṣu",
+      "proposed": "dharmeṣu śaikṣāśaikṣeṣu ca saṃghakarakeṣu",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.44a line 3 end and line 4 start: '…dharmeṣu śaikṣā|śaikṣeṣu ca saṃghakarakeṣu prasādaḥ'. There is no 'yā' between the two words. OCR has 'śaikṣāśaikṣibru'.",
+        "tib": "s13054 'dge 'dun du byed pa'i chos slob pa dang mi slob pa rnams la' = 'in the dharmas, both of the śaikṣa and the aśaikṣa, that make the Saṅgha'.",
+        "xuanzang": "s13053 成聲聞僧學無學法.",
+        "paramartha": "s13054 於能成僧有學無學法中.",
+        "yasomitra": "y31807 (verse) 'buddhasaṃghakarān dharmān aśaikṣān ubhayāṃś ca': the Saṅgha-making dharmas are of both kinds, śaikṣa and aśaikṣa.",
+        "pradhan_fn": "none",
+        "other": "'śaikṣāyāśaikṣeṣu' does not parse. It has to be a dvandva, śaikṣāśaikṣeṣu, matching aśaikṣyeṣu buddhakarakeṣu."
+      },
+      "rationale": "The intended contrast is aśaikṣa dharmas making the Buddha against śaikṣa and aśaikṣa dharmas making the Saṅgha. 'śaikṣāyā-' is an intrusive syllable that the MS does not have, and all translations render the dvandva."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 384, "base": "pratya-nubhavati", "probably": "pratyanubhavati (line-break hyphen)"},
+    {"page": 384, "base": "kleśānavamardanīyatvādgradharmeṣu", "probably": "kleśānavamardanīyatvādagradharmeṣu (MS OCR and Yaś y31690 agradharma-)"},
+    {"page": 385, "base": "darśanamārge bodhyaṅgāni 3", "probably": "footnote numeral, not text"},
+    {"page": 385, "base": "bhāvanāparipūri gacchati 4", "probably": "footnote numeral, not text (see proposal on paripūriṃ)"},
+    {"page": 385, "base": "samyagdṛṣṭyādayaḥ santi ?,", "probably": "samyagdṛṣṭyādayaḥ santi, (stray mark)"},
+    {"page": 385, "base": "kasmādanāgamye prītyabhāvaḥ 1", "probably": "kasmādanāgamye prītyabhāvaḥ? (stray numeral or misread '?')"},
+    {"page": 385, "base": "prativinodanāye\"ti sūtre vacanāt", "probably": "the opening quotation mark is missing in the transcription. The quoted sūtra probably starts at 'cetasa upanibaddhāni' or at 'yāvadeva'."},
+    {"page": 386, "base": "samyak‌saṃkalpavarjyāḥ", "probably": "samyaksaṃkalpavarjyāḥ (zero-width joiner)"},
+    {"page": 386, "base": "triṣvarupiṣu", "probably": "triṣvarūpiṣu (MS OCR arūpiṣu)"},
+    {"page": 386, "base": "lābho'mārgābhisamaye", "probably": "lābho mārgābhisamaye. The avagraha would mean 'non-path'. Yaś y31827 and MS OCR have 'lābho mārgābhisamaye', so it is probably a stray pencil mark. If Pradhan printed the avagraha it needs removing."}
+  ],
+  "notes": "MS sides 6.42a–6.44a are legible. I checked the proposals on the images: 6.42a l.12, 6.42b l.7 and l.9, 6.43a l.2, l.8 and l.9, 6.43b l.3, 6.44a l.3 and l.4. Things I looked at and did not propose: (1) 'tatpratiṣṭhatvāt' (fn2 Y. pratiṣṭhitatvāt, Yaś y31603). The MS image 6.42a l.11 clearly has tatpratiṣṭhatvāt, and Pradhan's text makes good sense ('because the accomplishment of all qualities has it as basis'), so I left it. (2) 'iti bhikṣo āryāṣṭāṅgasya' after 'iti bhikṣavaś' in the same quotation. The MS also has bhikṣo, so I left it. (3) Pradhan's footnote numbers on p.385 seem garbled in the OCR. Markers 3 and 4 stand after bodhyaṅgāni and gacchati, but the footnotes read 'Ms. Y. °mārgāṅgāni' and 'Ms. samyak', and I could not place them. (4) Kārikā numbering jumps from //66// to //70//, and after 'mārgābhāvāt' there is '//' with no number. This is Pradhan's numbering and not emended. The automatic alignment is generally correct here. s12984/85 lacks a Tibetan line, and the Tibetan for s12988 includes the clause 'mdo dang yang 'gal lo' that belongs to s12985."
+}

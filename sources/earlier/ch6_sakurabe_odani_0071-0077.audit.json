@@ -1,0 +1,106 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  71,
+  77
+ ],
+ "pages_read": [
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77
+ ],
+ "notes_seen": 27,
+ "items": [
+  {
+   "jp_page": 71,
+   "printed_page": "五一",
+   "note": "1",
+   "quote": "kāmavasthāṃ を平川索引によって kāyāvasthāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 332,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "yāṃ kā mavasthāṃ",
+   "new": "yāṃ kāyāvasthāṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the 世親釈 translation (marker on an earlier page, before 称友疏 starts on PDF p.69). Pradhan prints 'yāṃ kā mavasthāṃ' (fn 8: Ms. yāṃ kāvasthāṃ); our transcription keeps the stray space and footnote marker 8 after the word.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "五一",
+   "note": "2",
+   "quote": "asvāda を AKVy に従って asvādu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 332,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "sa evāsvādapākahetuḥ",
+   "new": "sa evāsvādupākahetuḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on PDF p.68 in the 世親釈 translation (まずく煮える因ともなる). The Devanagari OCR of Pradhan's page shows अस्वादु, but our IAST transcription has asvāda; the book says Pradhan reads asvāda.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "五一",
+   "note": "6",
+   "quote": "bhāva を平川索引によって bhāra と訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 332,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "bhāvasaṃcāre'pi",
+   "new": "bhārasaṃcāre'pi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (6) on PDF p.68 at 荷物を〔一方の肩から他方の肩へ〕移すときに. Pradhan's Devanagari print seems to read भावसंचारोऽपि; our transcription bhāvasaṃcāre'pi.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 71,
+   "printed_page": "五一",
+   "note": "8",
+   "quote": "antardhīyate を Shastri 本、西蔵訳、両漢訳に従って nāntardhīyate に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 332,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "tādṛśī kāyāvasthā'ntardhīyate",
+   "new": "tādṛśī kāyāvasthā nāntardhīyate",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker (8) on PDF p.68: その身体のそのような…位態が失われない限り. Footnote marker 12 follows in our transcription.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reader: notes 1-9 of the section on PDF 71-72 have markers in the 世親釈 translation (PDF 66-68); notes 10-12 (yā->yām, kim eva->kim iva, evam->eva) have markers in the 称友疏 translation (PDF 69, 71) and correct AKVy, so excluded. Notes on PDF 77: 1-6 sutra references for the 世親釈 (AKBh 333); 7-15 belong to the 称友疏 (AKVy 522,12 ff.): note 8 duḥkhaṃ samudayo not a compound (Vyākhyā quoting AK I.8c; Pradhan p.5 already uncompounded), note 9 tatra-tara->tatra-tatra (sutra quote in AKVy), note 12 yāvat->gāthāyām per Bhāṣya (corrects AKVy), note 14 iti sūtrāt vs Bhāṣya iti sūtre vacanāt (AKVy reading); all excluded. No new AKBh items."
+}

@@ -1,0 +1,281 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  491,
+  504
+ ],
+ "pages_read": [
+  491,
+  492,
+  493,
+  494,
+  495,
+  496,
+  497,
+  498,
+  499,
+  500,
+  501,
+  502,
+  503,
+  504,
+  488,
+  489,
+  490,
+  505
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "printed_page": "489",
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "comment": "The note corrects the lemma in Yaśomitra's Vyākhyā (marker 8 is in the 稱友疏 on p.486 of the book; '梵文' = Wogihara's Vyākhyā, Poussin's 1918 edition of ch.3 the same). The book's bhāṣya translation (PDF p.486-487) also gives tat-saṃbaddha-saṃvartanīya, against Pradhan's tatsaṃbandha saṃvartanīyaṃ (Pradhan fn 2-3 notes Y. saṃbaddha). Bears on the AKBh by implication only.",
+   "jp_page": 491,
+   "note": "8",
+   "quote": "梵文〔プーサン氏校訂本も同じ〕には、tat-sambandha-jātīyam（彼との繋屬に類する〔業〕）とあるけれども、西藏譯 de-daṅ ḥbrel-bar ḥgyur-ba に據つて tat-sambaddha-saṃvartanīyam と訂正する。",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "old": "tatsaṃbandha saṃvartanīyaṃ",
+   "new": "tatsaṃbaddhasaṃvartanīyaṃ"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "emends",
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "printed_page": "494",
+   "evidence": [
+    "other: Poussin's edition (Vasubandhu und Yaçomitra, 1918)"
+   ],
+   "comment": "Marker 6 is on the lemma 色界繫の者の如くあり in Yaśomitra's commentary (PDF p.494), so the correction is to the Vyākhyā lemma (梵文テキスト = Wogihara's Vyākhyā). The bhāṣya translation (p.492) also has 如くあり. Pradhan's AKBh reads ivāsan; recorded as an implied reading for the AKBh.",
+   "jp_page": 496,
+   "note": "6",
+   "quote": "梵文テキストには「如く住しつつ (iv' āsan)」とあるけれども、プーサン氏校訂本に據つて「如くあり (iva santi)」と訂正した。",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "old": "rūpāvacarā ivāsan",
+   "new": "rūpāvacarā iva santi"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "printed_page": "490",
+   "evidence": [
+    "Tib",
+    "other: kārikā form given in parentheses without note (cf. Gokhale's kārikā text bhāgādaiḥ)"
+   ],
+   "comment": "Kārikā 3.98b. The translation of the kārikā gives bhāgādaiḥ ('by those who take shares') where Pradhan prints sāgrahaiḥ. No note.",
+   "jp_page": 492,
+   "note": "text",
+   "quote": "〔自己の〕分けまへに執著する人人によりて(bhāgādaiḥ)、田を守る者(kṣetrapa)が雇はれたり。",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "old": "sāgrahaiḥ kṣetrapo bhṛtaḥ",
+   "new": "bhāgādaiḥ kṣetrapo bhṛtaḥ"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "printed_page": "490",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Kārikā 3.98a. Book glosses 貯藏 as saṃgraha; Pradhan saṃnidhiṃ. Probably only a back-gloss from the Tibetan, not a deliberate reading.",
+   "jp_page": 492,
+   "note": "text",
+   "quote": "懶惰(ālasya)との故に、貯藏(saṃgraha)がなされて、",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "old": "ālasyātsaṃnidhiṃ kṛtvā",
+   "new": "ālasyātsaṃgrahaṃ kṛtvā"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "printed_page": "490",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Book glosses 地味 as pṛthivī-rasa; Pradhan bhūmirasaḥ. Likely a back-gloss only.",
+   "jp_page": 492,
+   "note": "text",
+   "quote": "かくの如くに生じたる彼等より、蜜の如き甘味ある地味(pṛthivī-rasa)が生じ",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "old": "bhūmirasaḥ prādurbhūto",
+   "new": "pṛthivīrasaḥ prādurbhūto"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "printed_page": "491",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Book glosses 地皮餅 as pṛthivī-parpaṭaka; Pradhan bhūmiparpaṭakaṃ. Likely a back-gloss only.",
+   "jp_page": 493,
+   "note": "text",
+   "quote": "その地味が再び次第に隱れて、地皮餅(pṛthivī-parpaṭaka)が生ずるに至れり。",
+   "kind": "replace",
+   "pradhan_page": 187,
+   "old": "bhūmiparpaṭakaṃ",
+   "new": "pṛthivīparpaṭakaṃ"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "printed_page": "494",
+   "evidence": [
+    "conjecture"
+   ],
+   "comment": "The translation (p.492 of the book) reads 「守田者(kṣetrapa)、守田者」〔即ち〕「刹帝利、刹帝利」, against Tib, Paramārtha and Xuanzang (all 'lord of the fields' = Pradhan's kṣetrāṇām adhipatiḥ). The note presents it as an interpretation from the kārikā (kṣetrapo bhṛtaḥ) and context, not explicitly as a text change; 'new' is only an approximation of what the translation implies.",
+   "jp_page": 496,
+   "note": "4",
+   "quote": "西藏譯には zhiṅ-rnams-kyi dpon-po〔kṣetra-pati 田主の意〕とあり、眞諦譯にも「差多羅渉末〔kṣetra-svāmin 田主の意〕」とあり、玄奘譯にも「田主」とあるが、所釋の頌及び前後の文意より見て、和譯のやうに理解した。",
+   "kind": "replace",
+   "pradhan_page": 187,
+   "old": "tasya kṣetrāṇāmadhipatiḥ kṣatriyaḥ",
+   "new": "tasya kṣetrapaḥ kṣatriyaḥ"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "printed_page": "495",
+   "evidence": [
+    "Tib",
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Translation (from the Tibetan) has antara-kalpa where Pradhan reads kalpasya. Yaśomitra's lemma as translated by the book (p.497: 更に劫の終末時には) has kalpa, so this may be only the Tibetan wording.",
+   "jp_page": 497,
+   "note": "text",
+   "quote": "更に、中劫(antara-kalpa)の終末(niryāṇa)時には、〔上述せる〕それら同じ過失(doṣa)によりて、諸の非人(a-manuṣya)が",
+   "kind": "insert",
+   "pradhan_page": 188,
+   "old": "punaḥ kalpasya niryāṇakāle",
+   "new": "punar antarakalpasya niryāṇakāle"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "printed_page": "496",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Book glosses 聚集 with samudgaka where Pradhan reads samavāyaḥ; the following sentence (チャンチャがチャンチュと言はる) also differs from Pradhan's samudgo'pi cañcuḥ (our transcription cañcaḥ; Pradhan's print has cañcuḥ). Possibly just a confused back-gloss; notes 2-3 (p.500) discuss only the Chinese and Tibetan renderings.",
+   "jp_page": 498,
+   "note": "text",
+   "quote": "今時の聚集(samudgaka)なるものは、彼時のチャンチャ(cañca)と言はる。而して、チャンチャがチャンチュと言はるるなり。",
+   "kind": "replace",
+   "pradhan_page": 188,
+   "old": "idānīṃ samavāyaḥ",
+   "new": "idānīṃ samudgakaḥ"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "printed_page": "496",
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "comment": "Pradhan prints samudreṣu ('in the oceans'); the book translates 'in small boxes' (小篋, glossed cañcu), which presupposes samudgeṣu (cf. samudgo'pi cañcuḥ just before). Implied by the translation only; no note.",
+   "jp_page": 498,
+   "note": "text",
+   "quote": "また、未來の諸の生類を攝益せんがために、諸の小篋（cañcu）の中に諸の種子を置く。",
+   "kind": "replace",
+   "pradhan_page": 188,
+   "old": "samudreṣu cānāgata",
+   "new": "samudgeṣu cānāgata"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "printed_page": "499",
+   "evidence": [
+    "Tib"
+   ],
+   "comment": "Translation 無因にして生ずる requires abījakaḥ ('without seed/cause'); our transcription bhūdbījakaḥ (Pradhan's print मा भूद्बीजकः) lacks the a-. May be only a matter of sandhi/word division in Pradhan's print. No note.",
+   "jp_page": 501,
+   "note": "text",
+   "quote": "何故に彼等はかくの如く許すか。諸の麁大なる (sthūla) ものが無因にして生ずるは理に非ず、と考ふるなり。",
+   "kind": "replace",
+   "pradhan_page": 189,
+   "old": "mā bhūdbījakaḥ sthūlānāṃ",
+   "new": "mā bhūd abījakaḥ sthūlānāṃ"
+  },
+  {
+   "target": "AKBh",
+   "already": false,
+   "stance": "suggests",
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "printed_page": "502",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Book reads pratijñāyante ('are maintained/asserted') where Pradhan prints prajñāyante. No note; source not stated (probably the Vyākhyā lemma or Poussin's edition).",
+   "jp_page": 504,
+   "note": "text",
+   "quote": "また〔それら地等は〕眼と觸(sparśana)との所取(grāhya)なりと許さる(pratijñāyante)。",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "old": "cakṣuḥsparśanagrāhyāṇi ca prajñāyante",
+   "new": "cakṣuḥsparśanagrāhyāṇi ca pratijñāyante"
+  },
+  {
+   "target": "uncertain",
+   "already": false,
+   "stance": "doubts",
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "printed_page": "502",
+   "evidence": [
+    "other: Sanskrit form in parentheses, no note"
+   ],
+   "comment": "Book glosses 頂 as sīman in the question, Pradhan has śīrṣaṃ; in the kārikā on the next page (PDF 505) the book itself gives śīrṣa. Likely a loose gloss; 'new' is only approximate.",
+   "jp_page": 504,
+   "note": "text",
+   "quote": "またそれら壞（saṃvartanī）の頂（sīman）は何ぞ。",
+   "kind": "replace",
+   "pradhan_page": 190,
+   "old": "katamacchīrṣaṃ bhavati",
+   "new": "katamā sīmā bhavati"
+  }
+ ]
+}

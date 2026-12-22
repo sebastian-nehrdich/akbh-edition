@@ -1,0 +1,206 @@
+{
+  "chunk": "p085-087",
+  "proposals": [
+    {
+      "page": 85,
+      "pradhan": "parasparaṃ tu katham / ata evāha evaṃ tarhyavinirbhāviṇo",
+      "proposed": "parasparaṃ tu katham / ata eva / āha / evaṃ tarhyavinirbhāviṇo",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.40a line 9 (right part) checked: 'katham / ata evāha evaṃ tarhy a-' (line continues 'vi' / line 10 'nirbhāviṇo'). The MS has the same words and no daṇḍa after 'ata eva'.",
+        "tib": "'re zhig lhan cig 'byung ba rnams ni rung na phan tshun du go ji ltar rung / de nyid kyi phyir ro/ / de lta na 'o na ni ...': 'ata eva' is a separate answer sentence ('for that very reason'), and the objection 'evaṃ tarhi' starts a new sentence. There is no verb of saying.",
+        "xuanzang": "no 'ata eva'. The objection starts 若爾 'evaṃ tarhi'.",
+        "paramartha": "由此義。若爾... : 'ata eva' then 'evaṃ tarhi'",
+        "yasomitra": "y10134 parasparaṃ tu kathaṃ ... y10136 āha. y10137 ata eva kāraṇād bhāvābhāvayos tadvattvād ity arthaḥ: 'ata eva' is the Vaibhāṣika's answer to 'parasparaṃ tu katham', justified by the bhāvābhāva rule. Then y10139 'evaṃ tarhīti vistaraḥ' starts the next point.",
+        "pradhan_fn": "none on the punctuation",
+        "other": "Pradhan's 'ata evāha evaṃ tarhi' reads as 'that is why he says: evaṃ tarhi...', which makes the objection the consequence of the answer. In fact 'ata eva' is the answer itself, and 'evaṃ tarhi' is the opponent's reply to it."
+      },
+      "ms_ref": [{"side": "2.40a", "line": 9}],
+      "witnesses": {"MS": "ata evāha evaṃ tarhy a-", "Tib": "de nyid kyi phyir ro/ / de lta na 'o na ni", "T1559": "由此義。若爾", "Yaś": "āha. ata eva kāraṇād ... ity arthaḥ"},
+      "rationale": "'ata eva' is the Vaibhāṣika's complete answer to 'how [can they be cause and effect] mutually?' (Yaś glosses it as a reason, and Tib and Paramārtha end a sentence there). 'evaṃ tarhi ...' is the opponent's rejoinder. A daṇḍa is needed after 'ata eva', with 'āha' marking the change of speaker. The order of 'āha' is uncertain: the MS has it after 'ata eva', while Yaś's 'āha' comes before it."
+    },
+    {
+      "page": 85,
+      "pradhan": "evaṃ tarhyavinirbhāviṇo 'pyupādāya rūpasyānyonyameṣa prasaṅgaḥ",
+      "proposed": "evaṃ tarhyavinābhāvino 'pyupādāyarūpasyānyonyameṣa prasaṅgaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.40a lines 9–10 checked: '...tarhy avi' / 'nirbhāviṇo 'pyupādāya rūpasyānyonyam eṣa prasaṃga'. The MS has (a)vinirbhāviṇo like Pradhan.",
+        "tib": "'rgyur byas pa'i gzugs med na mi 'byung ba phan tshun': 'med na mi 'byung ba' ('not arising without [each other]') is the standard rendering of avinābhāvin. avinirbhāga(-vartin) would normally be dbyer med pa.",
+        "xuanzang": "造色互不相離: 'mutually not apart from each other', which fits either word",
+        "paramartha": "所造有礙色定不相離: fits either word",
+        "yasomitra": "y10143 'kāme 'ṣṭadravyaka ity avinābhāvino 'pi rūparasagandhaspraṣṭavyasvabhāvasyopādāyarūpasyānyonyam eṣa prasaṃgaḥ'. The gloss repeats the bhāṣya with avinābhāvinaḥ.",
+        "pradhan_fn": "fn 1: MS. vinirbhāvinī, Y. avinābhāvino",
+        "other": "'avinirbhāvin' is not an attested Abhidharma term. The usual terms are avinābhāvin and avinirbhāga/avinirbhāgin. The MS form could equally be a corruption of avinirbhāgino (g/v)."
+      },
+      "ms_ref": [{"side": "2.40a", "line": 9}, {"side": "2.40a", "line": 10}],
+      "witnesses": {"MS": "avinirbhāviṇo 'pyupādāya rūpasyānyonyam eṣa prasaṃga", "Tib": "med na mi 'byung ba", "T1558": "互不相離", "T1559": "定不相離", "Yaś": "avinābhāvino 'pi ... upādāyarūpasyānyonyam eṣa prasaṃgaḥ"},
+      "rationale": "Pradhan prints the MS's 'avinirbhāviṇo', which is a doubtful formation. Yaśomitra's restatement and the Tibetan 'med na mi 'byung ba' both point to avinābhāvinaḥ, 'inseparable'. Since the MS supports Pradhan's consonants, the fix is uncertain: avinirbhāginaḥ is the alternative."
+    },
+    {
+      "page": 85,
+      "pradhan": "kiṃ punaḥ sarve sadṛśānāṃ sabhāgahetuḥ",
+      "proposed": "kiṃ punaḥ sarve sadṛśāḥ sadṛśānāṃ sabhāgahetuḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.40b line 11 (start) checked: 'sarve sadṛśāḥ sadṛśānāṃ sabhāgahetuḥ / netyāha'. 'kiṃ punaḥ' is at the end of line 10. The MS has the question unbracketed and with sadṛśāḥ.",
+        "tib": "'ci 'dra ba thams cad 'dra ba thams cad kyi skal ba mnyam pa'i rgyu yin nam' (D4090), 'ci 'dra ba thams cad 'dra ba rnams kyi' (D4091): 'dra ba = sadṛśāḥ is present",
+        "xuanzang": "not rendered as a question",
+        "paramartha": "only 說非 (netyāha) is aligned",
+        "yasomitra": "y10210 'yadi sadṛśāḥ sadṛśānāṃ sabhāgahetuḥ ...': the paraphrase of the issue keeps the subject sadṛśāḥ",
+        "pradhan_fn": "none. Pradhan brackets the whole question as if it were supplied.",
+        "other": "The question picks up the definition 'sadṛśā dharmāḥ sadṛśānāṃ dharmāṇāṃ sabhāgahetuḥ'. The point is whether all similar dharmas are sabhāgahetu of the similar ones, and the answer restricts the subject (svanikāyabhuvaḥ, agrajāḥ)."
+      },
+      "ms_ref": [{"side": "2.40b", "line": 10}, {"side": "2.40b", "line": 11}],
+      "witnesses": {"MS": "kiṃ punaḥ sarve sadṛśāḥ sadṛśānāṃ sabhāgahetuḥ", "Tib": "ci 'dra ba thams cad 'dra ba ... kyi", "Yaś": "sadṛśāḥ sadṛśānāṃ"},
+      "rationale": "Without 'sadṛśāḥ' the subject 'sarve' is unqualified ('are all [dharmas] sabhāgahetu of similar ones?'). The question is about whether all similar dharmas are such causes, which the answer then restricts. The MS (seen on the image) and the Tibetan both have 'sadṛśāḥ'. The question itself is in the MS, so it need not be bracketed."
+    },
+    {
+      "page": 86,
+      "pradhan": "utpadya-mānāvasthāyāḥ pūrvaṃ sabhāgaheturbhūtvā paścāt bhavati",
+      "proposed": "utpadyamānāvasthāyāḥ pūrvaṃ sabhāgaheturabhūtvā paścāt bhavati",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.41b line 2 checked: 'mānāvasthāyāḥ pūrvaṃ sabhāgahetur abhūtvā paścād bhavati' (clearly रभूत्वा)",
+        "tib": "'chos de skye ba'i gnas skabs kyi sngon rol nas skal ba mnyam pa'i rgyu ma yin pa las phyis yin pas so': 'not having been a sabhāgahetu before, it is one afterwards'",
+        "xuanzang": "以未來法正生位前非同類因，後方成故",
+        "paramartha": "由此法於正生位前未作同類因，後方成因",
+        "yasomitra": "y10239 'yasmāt sa dharma utpadyamānāvasthāyāḥ pūrvaṃ sabhāgahetur abhūtvā paścād bhavati. y10240 na nityaṃ sabhāgahetur ity arthaḥ'",
+        "pradhan_fn": "none",
+        "other": "The argument is that the dharma is not always a cause ('na nityam'), so it falls under 'kadācin na hetuḥ'. 'having been a cause before, it becomes one afterwards' makes no sense."
+      },
+      "ms_ref": [{"side": "2.41b", "line": 2}],
+      "witnesses": {"MS": "sabhāgahetur abhūtvā paścād bhavati", "Tib": "skal ba mnyam pa'i rgyu ma yin pa las phyis yin", "T1558": "非同類因，後方成", "T1559": "未作同類因，後方成因", "Yaś": "pūrvaṃ sabhāgahetur abhūtvā paścād bhavati"},
+      "rationale": "The refutation depends on the dharma not being a sabhāgahetu before the utpadyamāna state and becoming one only then. So it is sometimes not a cause, which contradicts 'na kadācin na hetuḥ'. The MS, Yaś's pratīka and all three translations have the negative 'abhūtvā'."
+    },
+    {
+      "page": 86,
+      "pradhan": "ityakauśalamevātra śāstrakārasyaiva saṃbhāvyeta",
+      "proposed": "ityakauśalamevātra śāstrakārasyaivaṃ saṃbhāvyeta",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.41b line 4 (end) and line 5 (start) checked: '...kārasyaiva saṃbhāvyeta'. No anusvāra is visible on va, so the MS agrees with Pradhan.",
+        "tib": "'de lta na 'dir bstan bcos byed pa mi mkhas pa kho nar yid ches par 'gyur ro': 'de lta na' (evam) + 'dir' (atra) + 'kho nar' (a single eva)",
+        "xuanzang": "唯顯論主非善於文: a single 唯 (eva)",
+        "paramartha": "若爾，此文顯法主非聰慧人: 若爾 = evam",
+        "yasomitra": "y10281 '... ity akauśalam evātra śāstrakārasyaivaṃ saṃbhāvyate'",
+        "pradhan_fn": "fn 3: Y. ...syaivaṃ saṃbhāvyate",
+        "other": "Pradhan's text has two 'eva's ('akauśalam eva ... śāstrakārasyaiva'). Tib, Paramārtha and Yaś show one eva plus 'evam' ('in this way'). Dropping an anusvāra before s- is a trivial scribal slip."
+      },
+      "ms_ref": [{"side": "2.41b", "line": 4}, {"side": "2.41b", "line": 5}],
+      "witnesses": {"MS": "śāstrakārasyaiva saṃbhāvyeta", "Tib": "de lta na 'dir ... mi mkhas pa kho nar", "T1559": "若爾，此文顯法主非聰慧人", "Yaś": "śāstrakārasyaivaṃ saṃbhāvyate"},
+      "rationale": "Yaśomitra reads 'śāstrakārasyaivaṃ', and the Tibetan and Paramārtha both render an 'evam' ('if so, then the author would be thought clumsy'). Pradhan's text instead has a redundant second 'eva'. The MS does not show the anusvāra, so this rests on Yaś and the translations."
+    },
+    {
+      "page": 86,
+      "pradhan": "yattarhīdamuktam \"anāgatānāṃ satkāyadṛṣṭiṃ tatsaṃprayuktaṃ ca duḥkhasatyaṃ",
+      "proposed": "yattarhīdamuktam \"anāgatāṃ satkāyadṛṣṭiṃ tatsaṃprayuktaṃ ca duḥkhasatyaṃ",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.41b line 5 (end) checked: '... yattarhīdam uktam / anāgatānāṃ'. The MS agrees with Pradhan.",
+        "tib": "''jig tshogs la lta ba ma 'ongs pa dang / de dang mtshungs par ldan pa'i sdug bsngal gyi bden pa ma gtogs pa': ma 'ongs pa is an attribute of 'jig tshogs la lta ba (anāgatāṃ satkāyadṛṣṭim)",
+        "xuanzang": "除未來有身見及彼相應苦諦",
+        "paramartha": "除未來身見及身見相應苦諦",
+        "yasomitra": "y10315 'vinaṣṭako hy ayam anāgatāṃ satkāyadṛṣṭim iti pāṭhaḥ' (Yaś quotes the reading verbatim), and y10299 'kasmād anāgatā satkāyadṛṣṭiḥ sthāpitā'",
+        "pradhan_fn": "none",
+        "other": "The Vaibhāṣika's correction 'anāgatasatkāyadṛṣṭisaṃprayuktaṃ duḥkhasatyaṃ sthāpayitvā' assumes that the quoted text had anāgata as an attribute of satkāyadṛṣṭi."
+      },
+      "ms_ref": [{"side": "2.41b", "line": 5}],
+      "witnesses": {"MS": "anāgatānāṃ", "Tib": "'jig tshogs la lta ba ma 'ongs pa", "T1558": "未來有身見", "T1559": "未來身見", "Yaś": "anāgatāṃ satkāyadṛṣṭim iti pāṭhaḥ"},
+      "rationale": "Yaśomitra quotes the passage explicitly as 'anāgatāṃ satkāyadṛṣṭim', and all translations take 'future' as an attribute of satkāyadṛṣṭi. Pradhan's and the MS's 'anāgatānāṃ' can be kept only as an awkward partitive genitive ('of future dharmas, excepting...'). The MS supports Pradhan, hence only 'possible'."
+    },
+    {
+      "page": 86,
+      "pradhan": "karttavyamarthato'pi caivaṃ boddhavyamiti",
+      "proposed": "karttavyamarthato vaivaṃ boddhavyamiti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.41b line 9 (end) checked: '...kartavyam arthato 'pi caivaṃ bo' (line 10 'ddhavyam iti'). The MS agrees with Pradhan.",
+        "tib": "'de ni 'di skad du ... zhes brjod par bya ba'am / yang na don gyis na de ltar go bar bya'o': '-'am / yang na' = vā, 'or else understand it so by sense'",
+        "xuanzang": "彼文應說，除未來有身見相應苦諦。設有如彼說，由義應知非: a concessive alternative ('if it does read so...')",
+        "paramartha": "應作如此文句。若不作，由義應憶知如此文句: 'if not done, by sense it should be understood' (alternative)",
+        "yasomitra": "y10319 'arthato vaivaṃ boddhavyaṃ yady evaṃ na kriyate pāṭhaḥ'",
+        "pradhan_fn": "fn 6: Y. omits api and reads vaivaṃ",
+        "other": "There are two alternative answers: either emend the wording, or, if the wording is kept, understand it so. 'api ca' ('and also') turns them into two cumulative requirements, which spoils the argument."
+      },
+      "ms_ref": [{"side": "2.41b", "line": 9}, {"side": "2.41b", "line": 10}],
+      "witnesses": {"MS": "arthato 'pi caivaṃ bo[ddhavyam]", "Tib": "brjod par bya ba'am / yang na don gyis na de ltar go bar bya'o", "T1558": "設有如彼說，由義應知", "T1559": "若不作，由義應憶知", "Yaś": "arthato vaivaṃ boddhavyaṃ"},
+      "rationale": "The Vaibhāṣika offers an alternative: the Prakaraṇa wording should be corrected, or else it must be read in this sense. Yaś (who explicitly adds 'yady evaṃ na kriyate pāṭhaḥ'), the Tibetan ('am / yang na) and Paramārtha (若不作) all show 'vā'. The MS 'arthato 'pi caivaṃ' (seen on the image) is probably an easy misreading of 'arthato vaivaṃ'."
+    },
+    {
+      "page": 86,
+      "pradhan": "nanu caivaṃ sati sabhāgaheturbhūtvā he-turbhavatīti prāptam",
+      "proposed": "nanu caivaṃ sati sabhāgaheturabhūtvā heturbhavatīti prāptam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.41b line 11 (end) checked: 'nanu caivaṃ sati sabhāgahetur abhūtvā he-' (रभूत्वा), and 2.42a line 2 'turbhavatīti prāptam'",
+        "tib": "'de lta na skal ba mnyam pa'i rgyu ma yin pa las rgyu yin par 'gyur ba ma yin nam': 'having not been a cause, it becomes a cause'",
+        "xuanzang": "若爾，同類因應本無而有",
+        "paramartha": "若爾，同類因先未成因，後方成因，此義自至",
+        "yasomitra": "y10339 'nanu caivaṃ sati sabhāgahetur abhūtvā anāgatāvasthāyāṃ hetur bhavati vartamānāvasthāyām iti prāptaṃ'",
+        "pradhan_fn": "none",
+        "other": "The objection is that something becomes a cause after not having been one ('abhūtvā bhāva'), which the answer 'iṣyata evāvasthāṃ prati na dravyam' accepts for the state only. The same error occurs on this page at 'pūrvaṃ sabhāgaheturbhūtvā paścāt bhavati'."
+      },
+      "ms_ref": [{"side": "2.41b", "line": 11}, {"side": "2.42a", "line": 2}],
+      "witnesses": {"MS": "sabhāgahetur abhūtvā hetur bhavatīti", "Tib": "skal ba mnyam pa'i rgyu ma yin pa las rgyu yin par 'gyur", "T1558": "本無而有", "T1559": "先未成因，後方成因", "Yaś": "sabhāgahetur abhūtvā ... hetur bhavati"},
+      "rationale": "The objection only makes sense as 'not having been a sabhāgahetu, it becomes a cause', since the reply concedes a change of state but not of substance. 'having been a cause, it becomes a cause' is empty. The MS image, Yaś's pratīka and all three translations agree on 'abhūtvā'."
+    },
+    {
+      "page": 86,
+      "pradhan": "[sa eva hi phaladānagrahaṇakriyāsamarthastasyaiva grahaṇādadoṣaḥ",
+      "proposed": "ya eva hi phaladānagrahaṇakriyāsamarthastasyaiva grahaṇādadoṣaḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Images 2.42a lines 2–3 checked: end of line 2 '...sabhāgahetuḥ syāt / sa e-', line 3 'va hi phaladānagrahaṇakriyāsamarthas tasyaiva grahaṇād adoṣaḥ'. The MS seems to read 'sa' like Pradhan ('śāstre tasya grahaṇaṃ syāt' is added in the top margin).",
+        "tib": "''bras bu 'byin pa dang 'dzin par byed nus pa gang yin pa de kho na smos pa'i phyir nyes pa med do': 'gang yin pa de kho na' = relative + correlative (ya eva ... tasyaiva)",
+        "xuanzang": "本論唯說能取與果諸同類因，故無有失: a single relative-type construction",
+        "paramartha": "是同類因有功能，能取果與果。此因於阿毘達磨中顯現非餘",
+        "yasomitra": "y10356 'ya eva hīti vistaraḥ', y10359 'ya eva hi phaladānagrahaṇakriyāsamarthaḥ ...', y10360 'tasyaiva sabhāgahetoḥ atītasya vartamānasya ca grahaṇāt'",
+        "pradhan_fn": "fn 7: Y. ya",
+        "other": "'tasyaiva' needs a relative antecedent. With 'sa' the demonstrative has no referent in the preceding sentence ('śāstre tasya grahaṇaṃ syāt' refers to the future cause, which is exactly not the one meant)."
+      },
+      "ms_ref": [{"side": "2.42a", "line": 2}, {"side": "2.42a", "line": 3}],
+      "witnesses": {"MS": "sa eva hi (apparently)", "Tib": "nus pa gang yin pa de kho na smos pa'i phyir", "Yaś": "ya eva hi phaladānagrahaṇakriyāsamarthaḥ"},
+      "rationale": "The reply is a relative-correlative sentence: '[the Śāstra] mentions only the one that is able to give and grasp the fruit, so there is no fault'. Yaśomitra's pratīka 'ya eva hi' and the Tibetan 'gang yin pa de kho na' both show this. 'sa' would wrongly point back to the future cause just named ('tasya grahaṇaṃ'). The MS seems to read sa, and y/s confusion is easy, so this is only 'possible'."
+    },
+    {
+      "page": 87,
+      "pradhan": "bhinnalakṣaṇātvāddhetuphalayoḥ",
+      "proposed": "bhinnalakṣaṇatvāddhetuphalayoḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 2.42a line 10 checked: 'bhinnalakṣaṇatvād dhetuphalayoḥ'",
+        "tib": "'rgyu dang 'bras bu dag mtshan nyid tha dad pa'i phyir ro'",
+        "xuanzang": "no direct rendering at this point",
+        "paramartha": "因果相異故",
+        "yasomitra": "y10403 'kasmāt bhinnalakṣaṇatvād dhetuphalayoḥ'",
+        "pradhan_fn": "none",
+        "other": "'lakṣaṇātva' is a non-word."
+      },
+      "ms_ref": [{"side": "2.42a", "line": 10}],
+      "witnesses": {"MS": "bhinnalakṣaṇatvād dhetuphalayoḥ", "Tib": "mtshan nyid tha dad pa'i phyir", "T1559": "因果相異故", "Yaś": "bhinnalakṣaṇatvād dhetuphalayoḥ"},
+      "rationale": "'bhinnalakṣaṇātvāt' is not a possible form. The abstract of 'bhinnalakṣaṇa' is 'bhinnalakṣaṇatva', as in the MS and Yaś's pratīka. This may be a slip of the transcription rather than of Pradhan."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 85, "base": "ekaikāpahnāsenaikasminnikāyasabhāge", "probably": "ekaikāpahrāsenaikasminnikāyasabhāge (Yaś y10192 ekaikāpahrāsena; ह्र/ह्न OCR confusion)"},
+    {"page": 85, "base": "kliṣṭānā mavyākṛtā", "probably": "kliṣṭānāmavyākṛtā"},
+    {"page": 85, "base": "(sadṛśā dharmāḥ", "probably": "unclosed parenthesis, stray mark"},
+    {"page": 85, "base": "āha + ⟦s3124⟧ śāstrāt", "probably": "āha / śāstrāt (stray '+')"},
+    {"page": 86, "base": "\"anāgatānāṃ satkāyadṛṣṭiṃ ... satkāyadṛṣṭeśca heturiti/", "probably": "closing quotation mark missing after 'heturiti'"},
+    {"page": 87, "base": "saṃprasajyate 3, /", "probably": "saṃprasajyate / (stray comma)"},
+    {"page": 87, "base": "'śaikṣyamārgāstridvecakeṣām", "probably": "'śaikṣamārgāstridvyekeṣām (Yaś y10460 darśanabhāvanāśaikṣamārgās tridvyekeṣām; MS image/OCR 2.42b l.5 '...śaikṣamārgās tridvyekeṣāṃ')"},
+    {"page": 87, "base": "duḥkhedharmajñānakṣāntistasyā", "probably": "duḥkhe dharmajñānakṣāntistasyā (word spacing)"}
+  ],
+  "notes": "Sides 2.40a–2.43a are clear and were checked on the images for every proposal. (1) p.85 'anāgatā naiva sabhāgahetuḥ / evamatīte / [kuta etat / āha śāstrāt /]': the MS (2.41a ll.6–7, image) has 'evam atī|te / kuta etat / āha / śāstrāt', so Pradhan's brackets mark words that the MS actually has. 'evam atīte' is not rendered by any translation, and its sense is unclear (the Tibetan alignment here is garbled: '... zhes bya ba 'di dag las smras pa / bstan bcos las te'). I make no proposal. (2) p.85 '[kiṃ punaḥ sarve ...]' and '[sabhāgahetuḥ katamaḥ /]' are bracketed by Pradhan, but both are in the MS. (3) p.87 'kimeṣa niyamaḥ sarvasya sāsravasyaiṣa niyamaḥ': Pradhan has no daṇḍa between question and answer. The MS (2.42a l.11) may read 'sāsravasyaiva' (ṣ/v is not clearly distinguishable on the image), which would give 'kim eṣa niyamaḥ sarvasya / sāsravasyaiva niyamaḥ'. This is not proposed. (4) p.87 'na tveva vipākahetor vinā': Yaś (y10400 'na tv evaṃ vipākahetuḥ') and Tib ('de ltar') suggest 'na tv evaṃ', but the MS image shows 'na tveva' without anusvāra, and 'na tv eva' is idiomatic. Not proposed. (5) p.87 'cottarottara hetūpacitatarāḥ' (Y. cottarottare) is left as is, since a compound reading is possible."
+}

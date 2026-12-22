@@ -1,0 +1,81 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  295,
+  301
+ ],
+ "pages_read": [
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 298,
+   "printed_page": "278",
+   "note": "3",
+   "quote": "śaikṣās は śikṣās に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 363,
+   "pradhan_line": 20,
+   "cited_ref": "AKBh 363 (text marker (3) on printed p. 275)",
+   "old": "anāsravāstisraḥ śaikṣāstatphalaṃ ca",
+   "new": "anāsravāstisraḥ śikṣāstatphalaṃ ca",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 無漏なる〔戒・定・慧の〕三学とその果. The three trainings (śikṣā), not the trainees (śaikṣa). Note marker (3) in the AKBh translation on PDF p. 295; note text on PDF p. 298. Verified from image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 298,
+   "printed_page": "278",
+   "note": "4",
+   "quote": "nirodhasamāpattiś ca naiva śaikṣā nāśikṣā phalam は平川索引（Ⅲ）により nirodhasamāpattiśca naiva śikṣā na śikṣā-phalam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 363,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh 363 (text marker (4) on printed p. 275)",
+   "old": "nirodhasamāpattiśca naivaśaikṣānāśikṣā phalam",
+   "new": "nirodhasamāpattiśca naiva śikṣā na śikṣāphalam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 滅尽定は学でもなく学の果でもない. Pradhan prints naivaśaikṣānāśaikṣā phalam; our transcription has naivaśaikṣānāśikṣā phalam. Note marker (4) on PDF p. 295; note text on PDF p. 298. Verified from image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 303,
+   "printed_page": "283",
+   "note": "1",
+   "quote": "catuḥṣaṣṭāny aṣṭau śatāni は catuḥṣaṣṭyāny aṣṭau śatāni か。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 364,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh translation section (AKBh 363,21), note marker (1) on PDF p. 299 (printed 279) at 八百六十四",
+   "old": "catuḥṣaṣṭānyaṣṭau śatāni",
+   "new": "catuḥṣaṣṭyānyaṣṭau śatāni",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Marker (1) is in the AKBh translation on PDF p. 299 (in range); the note text itself is printed in the endnotes on PDF p. 303, so the next chunk may record it too (deduplicate). Note (3)-(7) of this section concern AKVy (dvānavatāni, bhūmibhedāc/ś, punas) and are not AKBh emendations.",
+   "audit": "added"
+  }
+ ]
+}

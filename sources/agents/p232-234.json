@@ -1,0 +1,166 @@
+{
+  "chunk": "p232-234",
+  "proposals": [
+    {
+      "page": 232,
+      "pradhan": "tīvrakleśaprasādānāṃ sātatyaṃ ca",
+      "proposed": "tīvrakleśaprasādatāṃ sātatyaṃ ca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.34b line 1: after antareṇāpi the MS reads tīvrakleśaprasāda-tāṃ (clear anusvāra over tā) followed by sātatyaṃ ca; no -ānāṃ. OCR 'praṇādatā sāitya' is consistent.",
+        "tib": "nyon mongs pa dang (rab tu) dang ba drag po dang / rgyun du byed pa med par yang: two separate conditions, intensity of kleśa/prasāda AND continuity, both governed by 'without' (med par).",
+        "xuanzang": "雖無重惑及淳淨心亦非常行: absence of strong kleśa or pure mind, and also not constant practice: two separate conditions.",
+        "paramartha": "若無重惑心及重善心 ... 若恒所行亦爾: also separates the two.",
+        "yasomitra": "Not quoted here, but at y20278-9 he glosses the same notion with abstract nouns: tīvrakleśatayā, tīvraprasādatayā.",
+        "pradhan_fn": "none",
+        "other": "The kārikā (4.34a l.10, Pradhan p.231) names two conditions: tīvrakleśaprasādena sātatyena ca. antareṇa governs the accusative."
+      },
+      "ms_ref": [{"side": "4.34b", "line": 1}],
+      "witnesses": {"MS": "tīvrakleśaprasādatāṃ sātatyaṃ", "Tib": "nyon mongs pa dang dang ba drag po dang rgyun du byed pa med par yang", "T1558": "雖無重惑及淳淨心亦非常行", "T1559": "若無重惑心及重善心", "Yaś": "(cf. y20278) tīvrakleśatayā tīvraprasādatayā"},
+      "rationale": "Pradhan's genitive 'continuity of intense kleśas and prasādas' merges the kārikā's two conditions into one and gives antareṇa no proper accusative object. The MS has tīvrakleśaprasādatāṃ sātatyaṃ ca, two accusatives governed by antareṇa ('even without intensity of kleśa or faith, and without continuity'). This matches the kārikā and all the translations."
+    },
+    {
+      "page": 232,
+      "pradhan": "yathā saṃghastrīvādasamudācārādvyañjanaparivṛttiḥ",
+      "proposed": "yathā bhikṣoḥ saṃghastrīvādasamudācārādvyañjanaparivṛttiḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.34b line 3: 'bhavati / yathā bhikṣoḥ saṃ-' before the string hole, then 'ghastrīvādasamudācārād...' after it. OCR also has bhikṣoḥ.",
+        "tib": "dper na dge slong zhig gis dge 'dun la bud med do zhes ... mtshan gyur to (D4090), dben na dge slong gi dge 'dun la ... (other version): the monk is named.",
+        "xuanzang": "聞有苾芻於僧眾中作女人語，彼於現世轉作女人: the bhikṣu is named.",
+        "paramartha": "如傳說，有一比丘於大眾中行女人言故: the bhikṣu is named.",
+        "yasomitra": "y20751-2: pratīka saṃghastrīvādasamudācārād iti; gloss bhikṣuṇā kila kenacid ... saṃghaḥ striyo yūyam iti samudācaritaḥ. The pratīka starts at the compound, so it neither confirms nor excludes bhikṣoḥ before it.",
+        "pradhan_fn": "none",
+        "other": "Without a genitive, vyañjanaparivṛttiḥ has no subject. Whose sex changed is left unsaid."
+      },
+      "ms_ref": [{"side": "4.34b", "line": 3}],
+      "witnesses": {"MS": "yathā bhikṣoḥ saṃghastrīvāda...", "Tib": "dge slong zhig gis dge 'dun la", "T1558": "聞有苾芻於僧眾中", "T1559": "有一比丘於大眾中", "Yaś": "saṃghastrīvādasamudācārād iti (y20751); bhikṣuṇā kila kenacid (y20752)"},
+      "rationale": "The MS reads bhikṣoḥ, and Tibetan, Xuanzang and Paramārtha all name the monk whose sex changed. Pradhan's text leaves vyañjanaparivṛttiḥ without a subject. Yaś's pratīka begins with the compound, so it does not count against the word."
+    },
+    {
+      "page": 233,
+      "pradhan": "syāt kāyikyeva na caitasikī syādityāha",
+      "proposed": "syāt kāyikyeva na caitasikī / syādityāha",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 4.35b line 2: '...caitasikī syād ity āha / kuśalasyāvitarkasya'. No clear daṇḍa between caitasikī and syāt (the MS punctuates sparingly).",
+        "tib": "lus kyi kho na yin la sems kyi ma yin pa yang yod dam zhe na / smras pa / yod de: the question ends with zhe na, and the answer 'yod (de)' = syāt.",
+        "xuanzang": "或招身受非心受耶？亦有。云何？: question, then the answer 亦有 = syāt.",
+        "paramartha": "有業但以身受為果報非心受不？說有。: question, then 說有 = syād ity āha.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The two questions are both introduced by syāt. The final syāt is the answer, introduced by ity āha, not part of the second question."
+      },
+      "ms_ref": [{"side": "4.35b", "line": 2}],
+      "witnesses": {"MS": "caitasikī syād ity āha", "Tib": "sems kyi ma yin pa yang yod dam zhe na / smras pa / yod de", "T1558": "非心受耶？亦有", "T1559": "非心受不？說有", "Yaś": "not commented"},
+      "rationale": "Pradhan runs the answer into the second question, so the text reads as if 'syāt' closed the question. All translations have a question ending at 'not mental' followed by the answer 'there is' (syāt). A daṇḍa before syād ity āha gives the right construal."
+    },
+    {
+      "page": 233,
+      "pradhan": "tathā puṇyakṣetraṃ bhavati",
+      "proposed": "tathā puṇyakṣetraṃ bhavanti",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 4.35a lines 9-10: '...iti na te tathā puṇyakṣetra(ṃ) bhava-' at the end of line 9, then 'ti /' at the start of line 10. So the MS has bhavati, like Pradhan.",
+        "tib": "de dag ni de ltar bsod nams kyi zhing ma yin no: plural subject (de dag). The Tibetan does not mark verb number.",
+        "xuanzang": "故彼相續非勝福田: no help on number.",
+        "paramartha": "是故彼不及前人福田: no help.",
+        "yasomitra": "y20814: na te tadvyutthitās tathā puṇyakṣetraṃ bhavaṃti.",
+        "pradhan_fn": "p.233 fn.3: Y. भवंति",
+        "other": "The subject is te (= tadvyutthitāḥ), plural. A predicate noun in the singular (puṇyakṣetram) does not change the verb's number."
+      },
+      "ms_ref": [{"side": "4.35a", "line": 9}, {"side": "4.35a", "line": 10}],
+      "witnesses": {"MS": "bhavati", "Tib": "de dag ni ... ma yin no", "Yaś": "na te tadvyutthitās tathā puṇyakṣetraṃ bhavaṃti (y20814)"},
+      "rationale": "With the plural subject te, the verb should be bhavanti, which is what Yaśomitra reads. The MS has bhavati, which may have been attracted to the singular puṇyakṣetram. Since the MS supports Pradhan, the change rests on grammar and Yaś only."
+    },
+    {
+      "page": 233,
+      "pradhan": "sa caiṣa cittakṣepaḥ sattvānāṃ karmajaḥ",
+      "proposed": "sa caiṣa cittakṣepaḥ sattvānāṃ karmavipākajaḥ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 4.35b line 9: '...cittakṣepaḥ sattvānāṃ karmajaḥ //'. So the MS agrees with Pradhan.",
+        "tib": "g.yeng ba'i sems de ni sems can rnams kyi las kyi rnam par smin pa las skyes pa yin te (D4090), with a parallel in the other version: = karmavipākaja.",
+        "xuanzang": "一由有情業異熟起: = karmavipāka.",
+        "paramartha": "此心癲亂，從眾生業報生: = karmavipāka (業報).",
+        "yasomitra": "y20895-7: ata eva sa ca karmavipākaja ity uktaṃ, na tūktaṃ sa ca karmaja iti. Yaś stresses that the text says karmavipākaja and not karmaja. This refers to the kārikā, but it fits poorly with a gloss that itself says karmajaḥ.",
+        "pradhan_fn": "none",
+        "other": "The objection that follows (s8347 karmavipākajaś ca cittakṣepaḥ) and the reply (tasmāj jātam ato vipākajam) both depend on the word vipāka."
+      },
+      "ms_ref": [{"side": "4.35b", "line": 9}],
+      "witnesses": {"MS": "sattvānāṃ karmajaḥ", "Tib": "sems can rnams kyi las kyi rnam par smin pa las skyes pa", "T1558": "由有情業異熟起", "T1559": "從眾生業報生", "Yaś": "sa ca karmavipākaja ity uktaṃ, na tūktaṃ sa ca karmaja iti (y20895-7)"},
+      "rationale": "All three translations render the gloss as 'born from the ripening of the beings' karma'. Yaśomitra insists that the text says karmavipākaja and not karmaja. The MS and Pradhan have karmajaḥ, which may be a scribal shortening. The argument that follows turns on vipāka, so the fuller form is probably original, but the MS is against it."
+    },
+    {
+      "page": 234,
+      "pradhan": "nahi brūmastadeva cittavipāka ityapi",
+      "proposed": "nahi brūmastadeva cittaṃ vipāka ityapi",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 4.36a line 4: '...na hi brūmas tad eva citta(ṃ?) vipāka ity api tu yo mahābhūtānāṃ...'. Too blurred to tell whether an anusvāra stands over tta. The OCR reads citta vipāka.",
+        "tib": "sems de nyid rnam par smin pa yin no zhes ni mi zer ro: 'we do not say that that very mind is retribution'. sems is the subject and rnam par smin pa the predicate.",
+        "xuanzang": "不說心狂是業異熟: 'mind-madness is retribution': subject and predicate are separate.",
+        "paramartha": "我等不說此心是果報: 'this mind is retribution'.",
+        "yasomitra": "y20892-4: mahābhūtānāṃ prakopo vipāka iti ... tasmāj jātam ato vipākajaṃ cittam. citta is the subject, vipāka/vipākaja the predicate.",
+        "pradhan_fn": "none",
+        "other": "tad eva cittavipākaḥ ('that very thing is mind-retribution') makes no sense in reply to the objection that the citta would be vipāka. The parallel clause is 'yo mahābhūtānāṃ prakopaḥ sa vipākaḥ'."
+      },
+      "ms_ref": [{"side": "4.36a", "line": 4}],
+      "witnesses": {"MS": "tad eva citta(ṃ?) vipāka", "Tib": "sems de nyid rnam par smin pa yin no", "T1558": "心狂是業異熟", "T1559": "此心是果報", "Yaś": "vipākajaṃ cittam (y20894)"},
+      "rationale": "The sentence contrasts 'we do not say the mind itself is vipāka' with 'the disturbance of the elements is the vipāka'. That needs cittaṃ (subject) and vipākaḥ (predicate), as all translations construe it. Pradhan's compound cittavipāka obscures this. The MS may simply omit the anusvāra, which this scribe often does."
+    },
+    {
+      "page": 234,
+      "pradhan": "kṣiptaṃ tāvanna kṣiptaṃ vikṣiptacittasya / kliṣṭaṃ cittaṃ vikṣiptaṃ na kṣiptaṃ",
+      "proposed": "kṣiptaṃ tāvanna vikṣiptaṃ kṣiptacittasyākliṣṭaṃ cittam / vikṣiptaṃ na kṣiptaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.36a line 8: 'vistaraḥ / kṣiptaṃ tāvan n(a) vikṣiptaṃ kṣiptacittasyā(kli)ṣṭaṃ cittaṃ vikṣiptaṃ na kṣiptaṃ svasthaci-'. The OCR has 'tāvanni rvikṣiptaṃ kṣiptacittasyākṣiptaṃ cittaṃ', with kli misread as kṣi. Pradhan fn.4 (MS tāvanni) refers to this spot.",
+        "tib": "re zhig g.yengs la rnam par ma g.yengs pa ni sems nyon mongs pa can ma yin pa'o: 'mad but not distracted = the undefiled mind (of a madman)'.",
+        "xuanzang": "狂非亂者，謂諸狂者不染污心。亂非狂者，謂不狂者諸染污心。",
+        "paramartha": "狂亂非散亂者，心不自在無染污。散亂非狂亂者，心自在有染污。",
+        "yasomitra": "y20901: ubhayaṃ kṣiptacittasya kliṣṭaṃ cittam. This is the third koṭi, which shows the pattern X-cittasya (a)kliṣṭaṃ cittam.",
+        "pradhan_fn": "p.234 fn.4: MS. तावन्नि",
+        "other": "The tetralemma has just been introduced as 'asti cittaṃ kṣiptaṃ na vikṣiptam iti vistaraḥ'. The first koṭi must therefore be kṣiptaṃ na vikṣiptam, and its example must contrast with the second koṭi (svasthacittasya kliṣṭam) and the third (kṣiptacittasya kliṣṭam): kṣiptacittasyākliṣṭam."
+      },
+      "ms_ref": [{"side": "4.36a", "line": 8}],
+      "witnesses": {"MS": "kṣiptaṃ tāvan na vikṣiptaṃ kṣiptacittasyākliṣṭaṃ cittaṃ", "Tib": "g.yengs la rnam par ma g.yengs pa ni sems nyon mongs pa can ma yin pa", "T1558": "狂非亂者，謂諸狂者不染污心", "T1559": "狂亂非散亂者，心不自在無染污", "Yaś": "ubhayaṃ kṣiptacittasya kliṣṭaṃ cittam (y20901)"},
+      "rationale": "Pradhan's first koṭi ('mad, not mad: of the distracted mind') is self-contradictory. It also shifts 'kliṣṭaṃ cittaṃ' into the second koṭi, where it duplicates svasthacittasya kliṣṭam. The MS, the Tibetan and both Chinese versions give 'kṣiptaṃ na vikṣiptaṃ kṣiptacittasyākliṣṭaṃ cittam', which completes the four koṭis symmetrically."
+    },
+    {
+      "page": 234,
+      "pradhan": "nopaghātena / manuṣyaprakopakāraṇasyāprāsādikasyākaraṇāt",
+      "proposed": "nopaghātena / amanuṣyaprakopakāraṇasyāprāsādikasyākaraṇāt",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 4.36b lines 3-4: '...samatikramāt / nopaghātenāmanuṣyapra(ko)-' at the end of line 3, then '-pakāraṇasyāprāsādikasyākaraṇāt' in line 4. The MS has sandhi -enā + manuṣya = nopaghātena amanuṣya-.",
+        "tib": "mi ma yin pa 'khrugs pa'i rgyu mi mdzes pa mi byed pa'i phyir ro: 'because they do not do unseemly things that cause anger in NON-humans'.",
+        "xuanzang": "以諸聖者無非人等憎嫌事故: 非人 = amanuṣya.",
+        "paramartha": "永無惡行能生鬼神憎恚心故: 鬼神 = amanuṣya.",
+        "yasomitra": "y20923-4: aprasādikasyeti, aprasadanīyasya karmaṇaḥ (does not quote the first member).",
+        "pradhan_fn": "none",
+        "other": "Upaghāta was defined just before (p.233-234): amanuṣyā eva kupitā manuṣyāṇāṃ marmasu praharanti. The provoked beings are non-humans."
+      },
+      "ms_ref": [{"side": "4.36b", "line": 3}, {"side": "4.36b", "line": 4}],
+      "witnesses": {"MS": "nopaghātenāmanuṣyaprakopakāraṇasyā...", "Tib": "mi ma yin pa 'khrugs pa'i rgyu", "T1558": "無非人等憎嫌事", "T1559": "能生鬼神憎恚心", "Yaś": "aprasādikasyeti (y20923)"},
+      "rationale": "Injury (upaghāta) comes from angry non-humans, as the bhāṣya defined it a few lines earlier. The MS's sandhi nopaghātenāmanuṣya- must be divided as nopaghātena amanuṣya-. Pradhan's split produced 'manuṣya', which contradicts the definition and all three translations."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 232, "base": "tadbhū myatyantavairāgyāt", "probably": "tadbhūmyatyantavairāgyāt"},
+    {"page": 232, "base": "nirodhāraṇāmaitrīdarśanāītphalotthitāḥ", "probably": "nirodhāraṇāmaitrīdarśanārhatphalotthitāḥ"},
+    {"page": 232, "base": "apramāṇasattvāraṇā hitādhyāśayānugatā", "probably": "apramāṇasattvāraṇāhitādhyāśayānugatā"},
+    {"page": 233, "base": "kathaṃ tāva-dbhayena", "probably": "kathaṃ tāvadbhayena"},
+    {"page": 233, "base": "kathamupaghātena /9 amanuṣyā", "probably": "kathamupaghātena / amanuṣyā (9 = footnote number)"},
+    {"page": 234, "base": "punaḥ karma caturvidham // 56 //", "probably": "punaḥ karma caturvidham // 59 // (kārikā 4.59; ५९ misread as ५६)"}
+  ],
+  "notes": "All sides for this stretch (4.34a-4.36b) are on good negatives, but 4.36a is blurry in places. In particular I could not decide anusvāra in 4.36a l.4 (cittaṃ vipāka) or the reading at 4.36a l.5-6 (karmajena hi dhātunā vaiṣamyeṇa). The MS appears to agree with Pradhan's dhātunā vaiṣamyeṇa, although the translations ('disturbance of karma-born elements') would suit dhātuvaiṣamyeṇa. I did not propose it. I also considered and rejected: Pradhan's yathā tathā vā vs Y. ca (already footnoted, no change of sense); savitarkavicāra vs Y. savitarkasavicāra (same sense); paribhāvanā vs Y. paribhāvitā (MS supports Pradhan; footnoted). The Tibetan alignment mixes D4090 with commentary lines (D4091, D4095); I used only the lines that match the bhāṣya."
+}

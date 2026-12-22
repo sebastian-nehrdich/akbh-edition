@@ -1,0 +1,573 @@
+{
+ "chunk": "p112-114",
+ "proposals": [
+  {
+   "page": 112,
+   "pradhan": "nahyarūpiṇāṃ sthānamasti",
+   "proposed": "nahyarūpiṇāṃ dharmāṇāṃ sthānamasti",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.2a l.6 (row 4 R): clearly 'nahyarūpiṇāṃ dharmāṇāṃ sthānamasti //'.",
+    "tib": "D4090 109a: 'chos gzugs can ma yin pa rnams la ni gnas med de' - chos = dharmāṇām (D4091 lacks chos).",
+    "xuanzang": "以無色法無有方所 - 法 present.",
+    "paramartha": "無色法無有處 - 法 present.",
+    "yasomitra": "not commented (y13136-13138 jump to the next sentence)",
+    "pradhan_fn": "none",
+    "other": "The next sentence continues with '...arūpiṇo hi dharmā adeśasthāḥ', which picks up 'arūpiṇāṃ dharmāṇām'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.2a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "nahyarūpiṇāṃ dharmāṇāṃ sthānam asti",
+    "Tib": "chos gzugs can ma yin pa rnams la ni gnas med",
+    "T1558": "無色法無有方所",
+    "T1559": "無色法無有處"
+   },
+   "rationale": "The MS, the main Tibetan version and both Chinese translations have 'dharmāṇām' ('immaterial dharmas have no location'). Without it 'arūpiṇām' could be read as 'immaterial beings', which is not the point. The next sentence ('arūpiṇo hi dharmā') resumes the word."
+  },
+  {
+   "page": 112,
+   "pradhan": "atītānāgatāvijñaptarūpiṇo hi dharmā ādeśasthā",
+   "proposed": "atītānāgatāvijñaptyarūpiṇo hi dharmā adeśasthā",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.2a l.7 (row 5 L): 'atītānāgatāvijñaptyarūpiṇo hi dharmmā adeśasthā i[ti]'. The conjunct 'ptya' and the short initial a- of 'adeśasthā' are clear.",
+    "tib": "'das pa dang ma 'ongs pa dang rnam par rig byed ma yin pa dang chos gzugs can ma yin pa rnams ni yul na mi gnas' - four members (past, future, avijñapti, immaterial), and 'not located' (mi gnas).",
+    "xuanzang": "過去未來無表無色不住方所",
+    "paramartha": "過去未來有教等無色法不住於處",
+    "yasomitra": "y13138 pratīka 'atītānāgatāvijñaptyarūpiṇo hi dharmā adeśasthā iti'. y13139-13141 explain each member: past and future rūpa, avijñapti, and arūpiṇo vedanādayaḥ, are all 'adeśasthāḥ'.",
+    "pradhan_fn": "none",
+    "other": "'avijñapta-rūpiṇaḥ' is not a meaningful compound. The dvandva atīta-anāgata-avijñapti-arūpiṇaḥ is needed. '(ā)deśasthā' must be the negative 'adeśasthāḥ'. The long ā may be a slip of our transcription, but it is wrong in any case."
+   },
+   "ms_ref": [
+    {
+     "side": "3.2a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "atītānāgatāvijñaptyarūpiṇo hi dharmmā adeśasthā",
+    "Tib": "rnam par rig byed ma yin pa dang ... gzugs can ma yin pa ... yul na mi gnas",
+    "T1558": "無表無色不住方所",
+    "T1559": "有教等無色法不住於處",
+    "Yaś": "atītānāgatāvijñaptyarūpiṇo hi dharmā adeśasthā iti"
+   },
+   "rationale": "Yaśomitra's pratīka and gloss, the MS and the Tibetan all have a four-member dvandva ending in 'arūpiṇaḥ' (avijñapti + arūpin), and the predicate 'adeśasthāḥ', 'not located'. Pradhan's 'avijñaptarūpiṇo' and 'ādeśasthā' destroy both points."
+  },
+  {
+   "page": 112,
+   "pradhan": "deśakṛtamauttarādharyaṃ bhidyate",
+   "proposed": "deśakṛtamauttarādharyaṃ vidyate",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.2a l.10 (row 6 R): '...deśakṛtam auttarādharyyaṃ vidyate / yatraiva hi de-'. The akṣara before 'dya' is 'vi', not 'bhi'.",
+    "tib": "'de dag la yul gyis byas pa'i bla 'og ni med do' - 'there is no spatial high and low' = vidyate with na.",
+    "xuanzang": "此四非由處有上下",
+    "paramartha": "此四不由處立為高下差別",
+    "yasomitra": "y13152 'na tv eṣāṃ deśakṛtam anuttarādharyam ity adeśasthatvāt' (verb not quoted)",
+    "pradhan_fn": "none",
+    "other": "The claim is existential (the formless spheres have no spatial hierarchy because they have no location). 'na ... bhidyate' ('is not split') makes poor sense."
+   },
+   "ms_ref": [
+    {
+     "side": "3.2a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vidyate",
+    "Tib": "bla 'og ni med do",
+    "T1558": "非由處有上下",
+    "T1559": "不由處立為高下"
+   },
+   "rationale": "The MS reads 'vidyate', and the Tibetan 'med do' renders exactly 'na ... vidyate'. The argument (no location, hence no spatial up and down) needs an existential verb. 'bhidyate' is a bh/v misreading."
+  },
+  {
+   "page": 112,
+   "pradhan": "cittasantateranyaṃ niśraya iti",
+   "proposed": "cittasantateranyo niśraya iti",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.2b l.8-9 (row 6, string hole between): L half ends 'cittasantater anyo', R half begins 'nyaṃ niśraya iti sautrāntikāḥ', i.e. the MS reads 'anyonyaṃ niśraya' (or 'anyo' with a dittography). Pradhan's 'anyaṃ' is not what the MS shows.",
+    "tib": "'sems kyi rten gzhan ni med do' - 'no other support'; does not decide gender.",
+    "xuanzang": "心等相續無別有依",
+    "paramartha": "心相續無別依止",
+    "yasomitra": "y13188 'kiṃ punaḥ samānaṃ anyonyaniśrayatvaṃ' glosses the preceding 'cittacaitteṣu vā', not this sentence.",
+    "pradhan_fn": "none",
+    "other": "niśraya is masculine, so 'anyaṃ niśrayaḥ' is ungrammatical. 'anyo niśraya iti' is the smallest correction. The MS 'anyonyaṃ' looks like a corruption of 'anyo', perhaps influenced by 'anyonyam' just before."
+   },
+   "ms_ref": [
+    {
+     "side": "3.2b",
+     "line": 8
+    },
+    {
+     "side": "3.2b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "cittasantater anyo | nyaṃ niśraya iti",
+    "Tib": "rten gzhan ni med do",
+    "T1558": "無別有依",
+    "T1559": "無別依止"
+   },
+   "rationale": "'niśraya' is masculine, so the adjective must be 'anyo'. All translations mean 'no other support'. The MS has 'anyo' followed by 'nyaṃ' at the string hole, which fits 'anyo' better than Pradhan's 'anyaṃ'."
+  },
+  {
+   "page": 112,
+   "pradhan": "ākṣepaheturvītatṛṣṇo rūpe tasyāḥ saha rūpeṇa",
+   "proposed": "ākṣepaheturavītatṛṣṇo rūpe tasyāḥ saha rūpeṇa",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.2b l.9 (row 6 R): '...yasyāś cittasantater ākṣepahetur avītatṛṣṇo rūpe' - 'heturavīta' with the 'ra' and the 'vī' clearly separate.",
+    "tib": "''phen pa'i rgyu gzugs la sred pa dang ma bral ba de ni gzugs dang lhan cig 'byung ba'i phyir' - ma bral ba = a-vīta.",
+    "xuanzang": "若有因未離色愛引起心等，所引心等與色俱生依色而轉",
+    "paramartha": "因於色未離愛欲，此心相續必與色共起",
+    "yasomitra": "y13196-13199: 'vigatā tṛṣṇāsyeti vītatṛṣṇaḥ. na vītatṛṣṇo 'vītatṛṣṇaḥ. kva. rūpe.' He explains avītatṛṣṇa as the word of the text.",
+    "pradhan_fn": "none",
+    "other": "The sentence contrasts two cases: a cause not free from craving for rūpa gives a series that arises with rūpa. A cause free from it ('yasyās tu hetur vītatṛṣṇo rūpe') gives one that does not depend on rūpa. Pradhan has vītatṛṣṇa in both clauses, which makes the contrast nonsense."
+   },
+   "ms_ref": [
+    {
+     "side": "3.2b",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "ākṣepahetur avītatṛṣṇo rūpe",
+    "Tib": "gzugs la sred pa dang ma bral ba",
+    "T1558": "未離色愛",
+    "T1559": "於色未離愛欲",
+    "Yaś": "na vītatṛṣṇo 'vītatṛṣṇaḥ. kva. rūpe"
+   },
+   "rationale": "The first clause must read 'avītatṛṣṇaḥ', as the second ('yasyās tu hetur vītatṛṣṇo rūpe ... anapekṣya rūpam') shows. The MS, Yaśomitra's gloss, the Tibetan and both Chinese versions all have the negative. Pradhan lost the a- in sandhi."
+  },
+  {
+   "page": 112,
+   "pradhan": "kāmānāṃ dhātuḥ kāmadhātuḥ",
+   "proposed": "kāmānāṃ vā dhātuḥ kāmadhātuḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.3a l.4 (row 3): 'kāmānāṃ dhātuḥ kāmadhātuḥ / kāmān yo dadhāti' - no vā. Pradhan follows the MS.",
+    "tib": "'yang na 'dod pa rnams kyi khams ni 'dod pa'i khams te' - yang na = vā.",
+    "xuanzang": "又欲之界名為欲界 - 又 marks an alternative.",
+    "paramartha": "復次此界是欲界家",
+    "yasomitra": "y13220 'kāmānāṃ vā dhātur iti ṣaṣṭhīsamāsenaiva sādhayati vināpi pratisaṃyuktaśabdalopena'.",
+    "pradhan_fn": "p.112 fn 7: 'Y. adds vā'.",
+    "other": "This is a second derivation (genitive tatpuruṣa) after the first (madhyapadalopa: kāmapratisaṃyukto dhātuḥ). Yaśomitra explicitly contrasts the two."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "kāmānāṃ dhātuḥ kāmadhātuḥ",
+    "Tib": "yang na 'dod pa rnams kyi khams",
+    "T1558": "又欲之界",
+    "T1559": "復次",
+    "Yaś": "kāmānāṃ vā dhātur iti"
+   },
+   "rationale": "This is an alternative explanation of 'kāmadhātu', set against the madhyapadalopa explanation just given. Yaśomitra's pratīka (noted by Pradhan), the Tibetan 'yang na' and both Chinese translations mark it with 'or'. The MS has lost 'vā'."
+  },
+  {
+   "page": 113,
+   "pradhan": "kāmami\"ti",
+   "proposed": "chandami\"ti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.3a l.7 (row 5 L): '...tra dhīrā vi(n)ayanti chandam iti gāthābhidhānāt'. The 'cha' with 'nda' is clear (OCR 'kṛtvamiti' is wrong).",
+    "tib": "''on kyang brtan rnams 'di la 'dun pa 'dul' - 'dun pa = chanda (kāma is rendered 'dod pa in the same verse).",
+    "xuanzang": "智者於中已除欲 - 欲 can render either word.",
+    "paramartha": "智人於中唯除欲",
+    "yasomitra": "not quoted",
+    "pradhan_fn": "p.113 fn 2: 'MS. कन्दमिति' (= the MS has -ndam iti, i.e. chandam).",
+    "other": "The verse is the well-known one in the Pāli canon (AN 6.63: 'athettha dhīrā vinayanti chandaṃ'). Pradhan replaced the MS reading with 'kāmam' from line 2 of the verse."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3a",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "vinayanti chandam iti",
+    "Tib": "'dun pa 'dul",
+    "T1558": "已除欲",
+    "T1559": "唯除欲"
+   },
+   "rationale": "The MS (as Pradhan's own footnote records) and the Tibetan ''dun pa', as distinct from ''dod pa' for kāma, both give 'chandam'. This is also the wording of the canonical verse. Pradhan's 'kāmam' is a normalising conjecture."
+  },
+  {
+   "page": 113,
+   "pradhan": "nirmāyakacitto'pi rāgaḥ",
+   "proposed": "nirmāpakacitte 'pi rāgaḥ",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.3b l.6 (row 4 R): 'nirmāṇavaśena vā nirmmāyakacitte 'pi rāgaḥ' - locative 'citte' is clear. 'ya' for 'pa' is a common slip of this scribe.",
+    "tib": "'sprul pa'i dbang gis sprul pa byed pa'i sems la yang 'dod chags so' - sems la = locative; sprul pa byed pa = nirmāpaka.",
+    "xuanzang": "於彼化心生貪愛故",
+    "paramartha": "隨變化於能變化人心上欲 (locative)",
+    "yasomitra": "y13336 'nirmāpake citte nirmāpakasya vā citte rāgaḥ'.",
+    "pradhan_fn": "p.113 fn 4: 'Y. निर्मापक'.",
+    "other": "'rāga' can only arise towards (locative) the creating mind. A nominative 'nirmāyakacittaḥ' cannot be construed with 'rāgaḥ'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "nirmmāyakacitte 'pi rāgaḥ",
+    "Tib": "sprul pa byed pa'i sems la yang 'dod chags",
+    "T1558": "於彼化心生貪愛",
+    "Yaś": "nirmāpake citte"
+   },
+   "rationale": "The MS has the locative 'citte', and the Tibetan, Paramārtha and Yaśomitra all construe the creating mind as the object of rāga. Yaśomitra confirms 'nirmāpaka'. 'nirmāyaka' is the MS's y/p confusion, and Pradhan's 'citto' is a non-construable nominative."
+  },
+  {
+   "page": 113,
+   "pradhan": "gandharasanirmāṇādvā / tasya kāmāvacaratvam",
+   "proposed": "gandharasanirmāṇādvā tasya kāmāvacaratvam",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.3b l.6 (row 4 R) to l.7: 'śabda(sic)rasanirmmāṇād vā tasya kāmā|vacaratvaṃ rūpāvacareṇa tayor anirmmāṇāt' - no daṇḍa after vā. (The MS has 'śabda' for 'gandha', which is a scribal error. Tib dri, Chinese 香, Yaś gandha.)",
+    "tib": "'yang na dri dang ro sprul pa'i phyir na de 'dod pa na spyod pa nyid yin te' - one sentence: 'or, because it creates smell and taste, it is kāmāvacara'.",
+    "xuanzang": "若心能化香味二法，此能化心是欲界繫",
+    "paramartha": "復次若變化為香味，即是欲界相應",
+    "yasomitra": "y13337 pratīka 'gandharasanirmāṇād veti', then y13338-13340 argue for the kāmāvacara status of the mind that creates kāmāvacara things.",
+    "pradhan_fn": "none",
+    "other": "Pradhan's daṇḍa leaves 'gandharasanirmāṇād vā' without a main clause, and leaves 'tasya kāmāvacaratvam' as a separate, unmotivated assertion."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3b",
+     "line": 6
+    },
+    {
+     "side": "3.3b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "-nirmmāṇād vā tasya kāmāvacaratvaṃ",
+    "Tib": "dri dang ro sprul pa'i phyir na de 'dod pa na spyod pa nyid yin",
+    "T1558": "若心能化香味二法，此能化心是欲界繫",
+    "T1559": "若變化為香味，即是欲界相應"
+   },
+   "rationale": "'gandharasanirmāṇād vā' is the reason for 'tasya kāmāvacaratvam', a third answer to how the nirmāṇacitta is kāmāvacara. The MS has no daṇḍa, and the Tibetan and both Chinese translations make it one sentence."
+  },
+  {
+   "page": 113,
+   "pradhan": "tāvanto dhātavaḥ",
+   "proposed": "tāvallokadhātavaḥ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.3b l.8 (row 5 R): 'yāvad ākāśaṃ tāval lokadhātavaḥ / ata e-'. The 'llo' ligature and 'ka' are clearly readable (OCR 'ṭāvargo 'ka' is wrong).",
+    "tib": "'nam mkha' ji tsam pa 'jig rten gyi khams dag kyang de tsam mo' - 'jig rten gyi khams = lokadhātavaḥ.",
+    "xuanzang": "三界無邊如虛空量 (paraphrase, no help)",
+    "paramartha": "譬如虛空，三界亦爾 (paraphrase)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The context moves from the three dhātus to the world-systems (lokadhātu), which are named in the next questions ('katham avasthānaṃ lokadhātūnām'). 'yāvad ākāśaṃ tāvanto dhātavaḥ' would wrongly suggest more than three dhātus."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3b",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "yāvad ākāśaṃ tāval lokadhātavaḥ",
+    "Tib": "nam mkha' ji tsam pa 'jig rten gyi khams dag kyang de tsam mo"
+   },
+   "rationale": "The MS has 'lokadhātavaḥ', and so does the Tibetan. 'As far as space extends, so far are the world-systems' is the point, and the sequel speaks of lokadhātus. Pradhan seems to have read the MS 'tāvallo-' as 'tāvanto' and dropped 'loka'."
+  },
+  {
+   "page": 113,
+   "pradhan": "tiryaksūtra uktaṃ",
+   "proposed": "tiryak / sūtra uktaṃ",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.3b l.10 (row 7): 'tiryak sūtra uktaṃ tadyathā īṣādhāre...' - no daṇḍa visible after 'tiryak', but the MS rarely marks such breaks.",
+    "tib": "'mdo las dper na...' - Tib renders only 'sūtra uktam' (no word for tiryak at this point).",
+    "xuanzang": "當言傍住，故契經言 - 'tiryak' is an answer of its own ('they are arranged horizontally'), then the sūtra is cited.",
+    "paramartha": "經中說 - no tiryak.",
+    "yasomitra": "y13355 (after 'na tūktam ūrdhvam adhaś ceti'): 'ato lokadhātūnāṃ tiryag evāvasthānam iti darśayati' - tiryak is the answer about arrangement.",
+    "pradhan_fn": "none",
+    "other": "Written together, 'tiryaksūtra' reads like the title of a sūtra ('in the Tiryak-sūtra'). In fact 'tiryak' answers 'katham avasthānaṃ lokadhātūnām?', and the sūtra is then quoted as proof. Our transcription may have merged a space that Pradhan printed. The construal is wrong in any case without a break."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "tiryak sūtra uktaṃ",
+    "Tib": "mdo las",
+    "T1558": "當言傍住，故契經言",
+    "T1559": "經中說",
+    "Yaś": "tiryag evāvasthānam"
+   },
+   "rationale": "'tiryak' is the answer to 'how are the world-systems arranged?', as Xuanzang and Yaśomitra show. It is not part of a sūtra title. A break after it gives the right construal."
+  },
+  {
+   "page": 113,
+   "pradhan": "antarīkṣāddhāridhārāṇāṃ",
+   "proposed": "antarīkṣādvāridhārāṇāṃ",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.3b l.10 (row 7): 'antarīkṣād vāridhārāṇāṃ prapatantīnām' - 'dvā', not 'ddhā'.",
+    "tib": "'bar snang las chu'i rgyun 'bab pa rnams' - chu'i rgyun = vāridhārā.",
+    "xuanzang": "滴如車軸...從空下澍 (no word for water)",
+    "paramartha": "水渧從上空落 - 水 = vāri.",
+    "yasomitra": "not commented on this word",
+    "pradhan_fn": "none",
+    "other": "'dhāridhārā' is not a word."
+   },
+   "ms_ref": [
+    {
+     "side": "3.3b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "antarīkṣād vāridhārāṇāṃ",
+    "Tib": "chu'i rgyun",
+    "T1559": "水渧"
+   },
+   "rationale": "'dhāri-' is a non-word. The MS has 'vāridhārāṇām', 'streams of water (falling) from the sky', which the Tibetan 'chu'i rgyun' and Paramārtha's 水渧 render."
+  },
+  {
+   "page": 113,
+   "pradhan": "vivarttamānāṃ ca",
+   "proposed": "vivarttamānānāṃ ca",
+   "type": "misprint",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.4a l.2 (row 2): 'lokadhātūnāṃ saṃvartta(m/n)ānānāṃ vivartta(m/n)ānānāṃ ca' - full genitive-plural ending in both words.",
+    "tib": "''chags pa dang 'jig pa rnams kyi' (plural genitive)",
+    "xuanzang": "或壞或成",
+    "paramartha": "正壞正成",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "It must agree with 'lokadhātūnāṃ' and 'saṃvarttamānānāṃ'. 'vivarttamānāṃ' is a haplography (-nā- lost). This may be a slip of our transcription."
+   },
+   "ms_ref": [
+    {
+     "side": "3.4a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "vivarttamānānāṃ ca",
+    "Tib": "'jig pa rnams kyi"
+   },
+   "rationale": "The participle must be genitive plural like its partner 'saṃvarttamānānāṃ' and 'lokadhātūnāṃ'. The MS has the full form. Pradhan's text has lost one syllable."
+  },
+  {
+   "page": 114,
+   "pradhan": "prathamadhyānasaṃniśrayāddhi utpādayati",
+   "proposed": "prathamadhyānasaṃniśrayādṛddhimutpādayati",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 3.4a l.4-5 (row 4): L half ends '...prathamadhyānasaṃniśrayād ṛddhim u-' (ligature 'dṛ' then 'ddhi'; OCR 'tadviṣa' is wrong), R half continues 'tpādayati sa yatra lokadhātau...'.",
+    "tib": "'bsam gtan dang po la brten pa'i rdzu 'phrul skyed par byed pa' - rdzu 'phrul = ṛddhi.",
+    "xuanzang": "依初靜慮起通慧時，所發神通但能往至...",
+    "paramartha": "依初定起通慧",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "'-āddhi utpādayati' has no object. 'ddhi' is what is left of 'ṛddhim' after the ṛ was lost."
+   },
+   "ms_ref": [
+    {
+     "side": "3.4a",
+     "line": 4
+    },
+    {
+     "side": "3.4a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "-saṃniśrayād ṛddhim utpādayati",
+    "Tib": "bsam gtan dang po la brten pa'i rdzu 'phrul",
+    "T1558": "起通慧...所發神通",
+    "T1559": "起通慧"
+   },
+   "rationale": "'utpādayati' needs an object. The Tibetan rdzu 'phrul and the Chinese 神通/通慧 show that it is ṛddhi, and the MS reads '-āśrayād ṛddhim'. Pradhan's 'āddhi' is a mangled 'ād ṛddhim'."
+  },
+  {
+   "page": 114,
+   "pradhan": "brahmalokamupāgacchati",
+   "proposed": "brahmalokaṃ tayā gacchati",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.4a l.5 (row 4 R): 'tatratyam eva brahmalokan tayā gacchati nānyaṃ'.",
+    "tib": "'de ni des ... tshangs pa'i 'jig rten gyi bar du 'gro'i gzhan du ni ma yin no' - des = tayā (instrumental, 'by it', the ṛddhi).",
+    "xuanzang": "所發神通但能往至自所生界梵世非餘",
+    "paramartha": "由此通慧得往自世界梵王處 - 由此通慧 = tayā.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "p.114 fn 1: 'MS looks like नत्या गच्छति' - Pradhan saw '-n tyā/tayā gacchati' and conjectured 'upāgacchati'.",
+    "other": "'tayā' refers back to the ṛddhi just restored: by that supernormal power he goes only to the Brahmaloka of his own world-system."
+   },
+   "ms_ref": [
+    {
+     "side": "3.4a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "brahmalokan tayā gacchati",
+    "Tib": "des ... 'gro",
+    "T1558": "所發神通但能往至",
+    "T1559": "由此通慧得往"
+   },
+   "rationale": "The MS reading, which Pradhan reports in his footnote, is 'brahmalokan tayā gacchati'. The instrumental is confirmed by the Tibetan 'des' and Paramārtha's 由此通慧. 'upāgacchati' is Pradhan's conjecture and has no support."
+  },
+  {
+   "page": 114,
+   "pradhan": "prajñaptisūktaṃ",
+   "proposed": "prajñaptiṣūktaṃ",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 3.4a l.11 (row 8): 'prajñaptiṣūktaṃ' (ṣ, not s; OCR 'ṣṭhantam').",
+    "tib": "'btags pa las kyang' - 'in the Prajñapti too'",
+    "xuanzang": "施設足論作如是說",
+    "paramartha": "假名論中說",
+    "yasomitra": "y13376 'prajñaptiṣūktam iti vistaraḥ'",
+    "pradhan_fn": "p.114 fn 4: 'Y. one reading is प्रज्ञप्त्याम्'.",
+    "other": "'prajñaptiṣu uktam' (stated in the Prajñapti treatises) is grammatical. 'prajñapti-sūktam' is not the sense. It may be a slip of our transcription."
+   },
+   "ms_ref": [
+    {
+     "side": "3.4a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "prajñaptiṣūktaṃ",
+    "Tib": "btags pa las kyang",
+    "T1558": "施設足論作如是說",
+    "Yaś": "prajñaptiṣūktam"
+   },
+   "rationale": "The MS and Yaśomitra's pratīka have 'prajñaptiṣūktam' = prajñaptiṣu uktam, 'it is said in the Prajñapti'. With dental s the word does not divide correctly."
+  },
+  {
+   "page": 114,
+   "pradhan": "sahāgamanāścoktāḥ",
+   "proposed": "sagamanāścoktāḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 3.4b l.6 (row 5 L): 'sahetukāḥ sa[?]gamanāś coktā-' - after 'sa' one akṣara is blotted (perhaps a scribal deletion), then 'gamanā'. Not decisive.",
+    "tib": "''gro ba lnga po rgyu dang bcas pa dang 'gro ba dang bcas par bshad do' - 'with cause and with going' = sahetuka, sagamana.",
+    "xuanzang": "說五趣及因并趣方便 (方便 = the going/approach)",
+    "paramartha": "五道共因共行 - 共行 = sa-gamana.",
+    "yasomitra": "y13377-13380: 'sahetukāḥ sagamanā iti. hetuḥ karmabhavaḥ. gamanam antarābhavaḥ. gamyate 'neneti kṛtvā.'",
+    "pradhan_fn": "p.114 fn 7: 'Y सगमनाः'.",
+    "other": "The sūtra lists the five gatis together with karmabhava (their cause) and antarābhava (the 'going' to them), so 'sa-gamana' is the needed term. 'sahāgamana' ('with coming') does not fit Yaśomitra's gloss 'gamyate 'nena'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.4b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "sa[blot]gamanāś coktā-",
+    "Tib": "'gro ba dang bcas pa",
+    "T1558": "趣方便",
+    "T1559": "共行",
+    "Yaś": "sahetukāḥ sagamanā iti"
+   },
+   "rationale": "Yaśomitra quotes 'sagamanāḥ' and explains gamana as antarābhava, 'that by which one goes'. The Tibetan ''gro ba dang bcas pa' and Paramārtha's 共行 agree. Pradhan's 'sahāgamanāḥ' has no clear support in the blotted MS place."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 112,
+   "base": "nikāyasabhā gaṃ",
+   "probably": "nikāyasabhāgaṃ"
+  },
+  {
+   "page": 112,
+   "base": "madhyapadalopā- dvajravālakavat 6",
+   "probably": "madhyapadalopād vajravālakavat (line-break hyphen and footnote number)"
+  },
+  {
+   "page": 112,
+   "base": "tatredānīṃ kena balavattvam 2/",
+   "probably": "tatredānīṃ kena balavattvam/ (footnote number)"
+  },
+  {
+   "page": 112,
+   "base": "dhātu rūpadhāturmadhyapadalopā",
+   "probably": "dhātū rūpadhāturmadhyapadalopā"
+  },
+  {
+   "page": 113,
+   "base": "kavaḍīkārāhāra maithunopasaṃhito",
+   "probably": "kavaḍīkārāhāramaithunopasaṃhito"
+  },
+  {
+   "page": 113,
+   "base": "ajīvaka āryaśāriputraṃ",
+   "probably": "ājīvaka āryaśāriputraṃ (MS ājīva-, Yaś ājīvakena)"
+  },
+  {
+   "page": 113,
+   "base": "kiṃ punaryye kecana",
+   "probably": "kiṃ punarye kecana"
+  },
+  {
+   "page": 113,
+   "base": "dhyānā rūpyeṣu",
+   "probably": "dhyānārūpyeṣu"
+  },
+  {
+   "page": 113,
+   "base": "a-ntarikā vā lokadhātūnāṃ",
+   "probably": "antarikā vā lokadhātūnāṃ"
+  },
+  {
+   "page": 114,
+   "base": "kāmadhāto catasro",
+   "probably": "kāmadhātau catasro"
+  },
+  {
+   "page": 114,
+   "base": "saṃgṛhī-tā",
+   "probably": "saṃgṛhītā"
+  },
+  {
+   "page": 114,
+   "base": "kāyavāṅmanodoṣakaṣāyāṇā narakeṣu",
+   "probably": "kāyavāṅmanodoṣakaṣāyāṇāṃ narakeṣu"
+  }
+ ],
+ "notes": "All six sides (3.2a-3.4b) are legible, and every reading cited was checked on the images. The OCR is badly wrong at several key places (e.g. 'tāvallokadhātavaḥ' read as 'ṭāvargo 'ka', 'chandam' as 'kṛtva', 'ṛddhim' as 'tadviṣa'). Not proposed: (1) at s4205 Yaśomitra (y13374) has a pratīka-like 'na bhājanasvabhāvā iti' before 'na cāntarābhavasvabhāvā iti'. Neither the MS (3.4a l.11), the Tibetan nor Xuanzang has 'na bhājanasvabhāvāḥ' there, so it is probably Yaśomitra's gloss on 'sattvākhyā eva'. (2) At s4173 the MS reads 'śabdarasa-' for 'gandharasa-'. That is a scribal error, and Pradhan is right. (3) At s4210, 'devyo' (MS also 'devyo') may stand for 'daivyo', but it was left alone. (4) At p.113 s4171-4175 the Tibetan/Chinese alignment is off by one segment in places."
+}

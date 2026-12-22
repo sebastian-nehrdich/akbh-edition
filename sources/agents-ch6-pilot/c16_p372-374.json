@@ -1,0 +1,188 @@
+{
+  "chunk": "c16_p372-374",
+  "proposals": [
+    {
+      "page": 372,
+      "pradhan": "phaladvayasya tāvadvītarāgaprāpyatvādūrdhvamaprāptiryuktā",
+      "proposed": "phaladvayasya tāvad avītarāgaprāpyatvād ūrdhvam aprāptir yuktā",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.34a line 3 (image): reads tāvadavītarāgaprāpya- (a clear syllable da before vī); OCR also 'tā u da vī ta rā ga'.",
+        "tib": "s12610: 'bras bu gnyis ni 'dod chags dang ma bral bas thob par bya ba yin pa'i phyir = obtainable by one NOT free from desire (avītarāga).",
+        "xuanzang": "s12610: 前之二果未離欲故 = because [obtained] while not yet free from desire.",
+        "paramartha": "s12610: 此前二果，未離欲人所得故 = obtained by persons not free from desire.",
+        "yasomitra": "not commented directly (y30528 discusses only the third fruit).",
+        "pradhan_fn": "none",
+        "other": "Doctrinal: beings in the upper realms are already kāmavītarāga, so the first two fruits, which require not being free from kāma-desire, cannot be obtained there; that is why only the third needs an explanation (tṛtīyasya tu kasmād aprāptiḥ)."
+      },
+      "rationale": "As printed ('obtainable by one free from desire') the argument is inverted: it would explain why the fruits ARE available above. The MS, all three translations and the logic of the following question require avītarāga-. If the base's missing a is only a slip of our transcription, it should be checked against the print, but the corrected reading is in any case certain."
+    },
+    {
+      "page": 372,
+      "pradhan": "samāpattisukhasaṅgā duḥkhavedanābhāvācca na saṃvijante",
+      "proposed": "samāpattisukhasaṅgād duḥkhavedanābhāvāc ca na saṃvijante",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 6.34a line 8 (right half): ...sukhasaṃgā followed by a vertical stroke (daṇḍa or the d-stroke, unclear) then duḥkhavedanābhā-; cannot confirm a d.",
+        "tib": "s12619: snyoms par 'jug pa'i bde ba la chags pa'i phyir dang / sdug bsngal gyi tshor ba med pa'i phyir = two coordinated causes ('because of attachment ... and because of the absence ...'), i.e. two ablatives.",
+        "xuanzang": "s12619/12620: 又無苦受不生厭故 gives only the second cause; no help.",
+        "paramartha": "s12619: 由愛著三摩跋提樂，由無苦受故 = two parallel causal clauses.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "The particle ca after duḥkhavedanābhāvāt naturally links two ablatives; with saṅgāḥ as a nominative adjective the coordination is lopsided."
+      },
+      "rationale": "Tibetan and Paramārtha render two coordinated reasons, which is what the 'ca' after the second ablative suggests. Reading saṅgād (ablative) gives the expected parallel 'because of attachment ... and because of the absence of painful feeling'. The MS image does not settle it, hence only possible."
+    },
+    {
+      "page": 372,
+      "pradhan": "na ca vinā saṃgenāryamārgaḥ śakto labdhum",
+      "proposed": "na ca vinā saṃvegenāryamārgaḥ śakto labdhum",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.34a line 9 (left half): the MS itself reads vinā saṃgenārya- (no ve visible); OCR saṃgenārthamārgaḥ. So the error is in the MS, which Pradhan followed.",
+        "tib": "s12620: skyo ba med par yang 'phags pa'i lam thob par mi 'gyur te = 'without world-weariness (saṃvega) the noble path is not obtained'.",
+        "xuanzang": "s12619: 非無有厭能得見道 = without disgust (厭 = saṃvega) one cannot obtain the path of seeing.",
+        "paramartha": "s12620: 若離厭惡，無別道理能引生聖道 = without disgust (saṃvega) the noble path cannot arise.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "none",
+        "other": "The kārikā gives the reason as asaṃvegāt, and the preceding sentence says na saṃvijante; the conclusion must be about saṃvega. 'Without attachment (saṅga) the noble path cannot be obtained' is absurd."
+      },
+      "rationale": "The argument (kārikā asaṃvegāt; na saṃvijante) requires saṃvega, and all three translations have 'world-weariness/disgust'. saṃgena is an eye-skip/haplography of saṃ(ve)gena already in the MS, perhaps influenced by -saṅgā just before."
+    },
+    {
+      "page": 373,
+      "pradhan": "samayāpekṣāścaite'dhimuktāśceti samayavimuktā madhyapadalopāt",
+      "proposed": "samayāpekṣāś caite vimuktāś ceti samayavimuktā madhyapadalopāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.34b line 3 (right end): samayāpekṣāś cete vimuktāś ceti, with a clear vi; no dhi.",
+        "tib": "s12634: dus la ltos pa yang yin la rnam par grol ba yang yin pas = 'both dependent on time and liberated (vimukta)'.",
+        "xuanzang": "no direct correspondent in the aligned segment.",
+        "paramartha": "s12634: 由除觀字故，說時解脫 = the compound is 時解脫 after dropping 觀 (apekṣā): presupposes samaya-[apekṣa]-vimukta.",
+        "yasomitra": "y30578: madhyagatasyāpekṣaśabdasya lopāt samayāpekṣāś caite vimuktāś ceti samayavimuktāḥ.",
+        "pradhan_fn": "none",
+        "other": "The madhyapadalopa etymology only works if the last member is vimukta: samaya-(apekṣa)-vimukta > samayavimukta; adhimukta would yield *samayādhimukta."
+      },
+      "rationale": "The analysis must contain vimukta to produce samayavimukta by dropping the middle word; MS, Yaśomitra's verbatim quotation and the Tibetan all have vimuktāś. 'dhimuktāś is a wrong word (perhaps influenced by śraddhādhimukti- just above)."
+    },
+    {
+      "page": 373,
+      "pradhan": "eṣāṃ hi samayāpekṣāsamādhisaṃmukhībhāva 'upakaraṇā rogyadeśaviśeṣāpekṣatvāt",
+      "proposed": "eṣāṃ hi samayāpekṣaḥ samādhisaṃmukhībhāva upakaraṇārogyadeśaviśeṣāpekṣatvāt",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.34b line 5 (row 4 right, left half): samayāpekṣaḥ samādhisaṃmukhībhāva upakaraṇārogya- ; a visarga-like mark after -kṣa, though the image is somewhat smudged (OCR: samayāyekṣā samādhi...).",
+        "tib": "s12635: 'di dag gi ting nge 'dzin mngon sum du gyur pa ni yo byad dang nad med pa dang yul gyi bye brag la ltos pa'i phyir dus la ltos pa yin no = 'their bringing samādhi to presence is time-dependent (samayāpekṣa), because it depends on requisites, health, place'. samayāpekṣa is predicate of samādhisaṃmukhībhāva.",
+        "xuanzang": "s12635: 由此待時方能入定，謂待資具無病處等 — same sense, time-dependence of entering samādhi.",
+        "paramartha": "s12635: 彼人現前修三摩提，必觀時成 — same construal.",
+        "yasomitra": "y30998 (in the later discussion of sāmayikī vimukti) has the phrase as pratīka: samayāpekṣaḥ samādhisaṃmukhībhāva iti; y30560 glosses samaya as upakaraṇārogyadeśaviśeṣādilakṣaṇa.",
+        "pradhan_fn": "none",
+        "other": "upakaraṇa-ārogya-deśa-viśeṣa is one compound ('requisites, health, place'); the split 'upakaraṇā rogya' and the stray quote are probably transcription artefacts."
+      },
+      "rationale": "The sentence is a predication: 'for their entering samādhi is dependent on time, since it depends on the particular requisites, health and place'. A feminine samayāpekṣā compounded or juxtaposed with masculine -bhāvaḥ gives no construal. MS, Tibetan and Yaśomitra's pratīka give samayāpekṣaḥ."
+    },
+    {
+      "page": 373,
+      "pradhan": "ata evāsamayavimukti ucyate",
+      "proposed": "ata evāsamayavimukta ucyate",
+      "type": "form",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.34b line 7 (right half): ata evāsamayavimukta/-ā ucya- ; the akṣara is kta (OCR vimuktā), not kti.",
+        "tib": "s12640: de nyid kyi phyir de ni dus dang mi sbyor bar rnam par grol ba zhes bya ba ste = 'therefore he is called asamayavimukta' (a person).",
+        "xuanzang": "s12639: 亦說名為不時解脫 — name of the person.",
+        "paramartha": "s12639: 是故說此人不依時解脫 — 'this person' is called...",
+        "yasomitra": "y30588: atyantavimuktyāsamayavimukta ity ucyate (same phrase with vimukta).",
+        "pradhan_fn": "none",
+        "other": "The subject is the person (asau, sa); the kārikā just said asamayamukto 'sau. vimukti ucyate is ungrammatical (no sandhi of -i before u, and the noun does not agree with a masculine person)."
+      },
+      "rationale": "The bhāṣya glosses the kārikā's asamayamuktaḥ with the full name of the person, asamayavimuktaḥ; vimukti 'liberation' cannot be predicated of the arhat and violates sandhi. MS, Tibetan and Yaśomitra's parallel phrase all have vimukta."
+    },
+    {
+      "page": 373,
+      "pradhan": "sa hyasamayāpekṣāvimuktiśca",
+      "proposed": "sa hy asamayāpekṣo vimuktaś ca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.34b line 8 (left half): ...samayāpekṣo(?) vimuktaś ca; the final akṣara is clearly kta-śca (OCR vimuktaścā), not kti; the vowel of -kṣ- is blurred (o or ā).",
+        "tib": "s12641: de ni 'dod dgur ting nge 'dzin mngon sum du gyur pa'i phyir dus la mi ltos par rnam par grol ba yin no = 'he is liberated without depending on time'.",
+        "xuanzang": "s12639: 以不待時及解脫故 = 'because he does not depend on time and is liberated' — two coordinated predicates exactly as in the proposal.",
+        "paramartha": "s12641: 此人不觀時，恒解脫 — same.",
+        "yasomitra": "not quoted here, but y30578 gives the parallel analysis samayāpekṣāś caite vimuktāś ceti.",
+        "pradhan_fn": "none",
+        "other": "Exact mirror of the samayavimukta etymology above (samayāpekṣāś caite vimuktāś ca): the person is asamayāpekṣaḥ and vimuktaḥ, hence asamayavimuktaḥ."
+      },
+      "rationale": "The sentence gives the vigraha of asamayavimukta parallel to that of samayavimukta, so it needs two masculine predicates 'not dependent on time and liberated'; Xuanzang renders precisely 不待時及解脫. Pradhan's feminine -āpekṣā plus vimuktiḥ does not agree with sa. The MS has vimuktaś."
+    },
+    {
+      "page": 373,
+      "pradhan": "dṛṣṭiprāptānanvayaśca saḥ",
+      "proposed": "dṛṣṭiprāptānvayaś ca saḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.34b line 10 (left half): dṛṣṭiprāptānvayaś ca saḥ //, no extra na.",
+        "tib": "s12644: de ni mthong thob rgyu las byung = 'he arises from the lineage/cause of the dṛṣṭiprāpta' (anvaya, positive).",
+        "xuanzang": "s12643: 此從學位見至性生 — 'he comes from the dṛṣṭiprāpta nature in the śaikṣa stage'.",
+        "paramartha": "s12644: 此先見至類 — positive anvaya.",
+        "yasomitra": "y30589: dṛṣṭiprāptānvayaś ca sa iti.",
+        "pradhan_fn": "none",
+        "other": "Metre: pāda dṛ-ṣṭi-prā-ptā-nva-yaś-ca-saḥ is 8 syllables; with -ānanvaya- it is 9. The bhāṣya paraphrase is dṛṣṭiprāptapūrvako veditavyaḥ."
+      },
+      "rationale": "anan-vaya ('not following') inverts the meaning and breaks the metre; MS, Yaśomitra and all translations have anvaya. If the extra syllable is only a slip of our transcription, it belongs among transcription suspects, but the correct reading is not in doubt."
+    },
+    {
+      "page": 373,
+      "pradhan": "balavantamantareṇānurakṣannapi sthātuṃ bhavyo",
+      "proposed": "balavantam antareṇānanurakṣann api sthātuṃ bhavyo",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.35a line 3 (right half): balavantam antareṇānanurakṣann api sthātuṃ bhavyo; OCR ṇānanvarakṣannapi shows the extra na.",
+        "tib": "s12654: yongs su nyams par 'gyur ba'i rkyen stobs dang ldan pa med na rjes su ma bsrungs kyang gnas par 'gyur ba'i skal ba can = 'even without guarding (ma bsrungs kyang) he is able to remain'.",
+        "xuanzang": "s12654: 離勝退緣雖不自防亦能不退 = 'even though he does not guard himself'.",
+        "paramartha": "s12654: 雖不恒守，必定應住 = 'although not constantly guarding'.",
+        "yasomitra": "y30632–30635: ananurakṣann apīty anenānurakṣaṇādharmaṇo viśinaṣṭi / sa hy anurakṣann eva na parihīyeta / ayaṃ tv ananurakṣann apīti; y30929 tasmād ananurakṣann api na kaṃpyate.",
+        "pradhan_fn": "none",
+        "other": "The phrase distinguishes the sthitākampya from the anurakṣaṇādharman, who stays only by guarding; 'even while guarding' would erase the distinction."
+      },
+      "rationale": "The sthitākampya differs from the anurakṣaṇādharman precisely in that he stays put even WITHOUT guarding. MS, Yaśomitra (who quotes and explains ananurakṣann api) and all three translations have the negative; Pradhan's anurakṣann api has lost the na (haplography after antareṇa)."
+    },
+    {
+      "page": 374,
+      "pradhan": "prativedhanābhavyo yo'kopyaḥ prativeddhuṃ bhavyaḥ",
+      "proposed": "prativedhanābhavyo yo 'kopyāṃ prativeddhuṃ bhavyaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.35a lines 4 end / 5 start: yo ko | pyā prativeddhuṃ bhavyaḥ; the akṣara pyā has a long ā, no visarga; an anusvāra is not visible (Pradhan's fn 1 also reports Ms. yo kopyā).",
+        "tib": "s12655: rtogs pa'i skal pa can ni mi g.yo ba rtogs par 'gyur ba'i skal pa can gang yin pa'o = 'one capable of penetrating the unshakeable' (mi g.yo ba is the object of rtogs).",
+        "xuanzang": "not in the aligned output for this segment.",
+        "paramartha": "not in the aligned output for this segment.",
+        "yasomitra": "y30641 sa hi vinā apy abhiyogena prativeddhuṃ bhavya iti; y30549–30550 glosses prativedhanābhavya as indriyasaṃcārabhavya (one who can reach the akopya by transfer of faculties). Not quoted verbatim.",
+        "pradhan_fn": "p. 374 fn 1: Ms. yo kopyā.",
+        "other": "The akopyā vimuktiḥ was just defined (akopyadharmaṇas tv akopyā vimuktiḥ); prativeddhum needs an object. The definition parallels the others (cetayituṃ bhavyaḥ, anurakṣituṃ bhavyaḥ)."
+      },
+      "rationale": "As printed, the prativedhanābhavya himself is called akopya, which contradicts the next definition (the akopyadharman is a different, sixth type) and leaves prativeddhum without an object. The MS's kopyā points to the accusative akopyāṃ (scil. vimuktim), and the Tibetan has 'penetrate the unshakeable' as object."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 372, "base": "vidhā hi mārgārambho' nirvāṇopāyatvāt", "probably": "vidhā hi mārgārambho nirvāṇopāyatvāt"},
+    {"page": 372, "base": "\"yadyakopyaḥ kṣayajñānādanutpādamati\" riti", "probably": "\"yady akopyaḥ kṣayajñānād anutpādamatir\" iti"},
+    {"page": 372, "base": "anu-rakṣaṇādharmā sthitākampyaḥ 1", "probably": "anurakṣaṇādharmā sthitākampyaḥ (1 = footnote mark)"},
+    {"page": 373, "base": "'upakaraṇā rogyadeśaviśeṣāpekṣatvāt", "probably": "upakaraṇārogyadeśaviśeṣāpekṣatvāt"},
+    {"page": 373, "base": "[kiṃ punarete ṣaḍarhanta", "probably": "kiṃ punar ete ṣaḍ arhanta"},
+    {"page": 374, "base": "dhātutraye'piṣaḍa̱rhanto", "probably": "dhātutraye 'pi ṣaḍ arhanto"},
+    {"page": 374, "base": "tayoḥparihāṇicetanendriyasaṃcārābhāvāt", "probably": "tayoḥ parihāṇicetanendriyasaṃcārābhāvāt"},
+    {"page": 374, "base": "ce tanādharmādīnāṃ", "probably": "cetanādharmādīnāṃ"},
+    {"page": 374, "base": "laukikalokattarābhyāṃ", "probably": "laukikalokottarābhyāṃ"},
+    {"page": 374, "base": "tadgotra 5 viśeṣa lābhād", "probably": "tadgotraviśeṣalābhād (5 = footnote mark)"}
+  ],
+  "notes": "All relevant MS sides (6.34a–6.35b) are legible; images checked for every proposal. Considered and rejected: (1) p.372 kārikā śraddhādhimuktijāḥ and p.373 śraddhādhimuktipūrvakāḥ, where Yaśomitra (y30555–30558) reads -muktajāḥ / -muktapūrvakāḥ; the MS (6.34b l.2, checked) has -mukti- in both and the sense is acceptable, so not proposed, though the editor may prefer Y.'s person-name parallel to dṛṣṭiprāptapūrvaka. (2) p.373 na cetanādidharmā: MS (6.35a l.2) and Y. (y30614, y30617) read na ca cetanādidharmā; trivial, not proposed. (3) p.374 prathamānāṃ nāsti parihāṇiḥ: Y. (y30773) quotes prathamāt phalān nāsti parihāṇiḥ, but the MS (6.35b l.11, checked) has prathamānāṃ like Pradhan and the plural fits Y.'s own gloss (first fruit = srotaāpatti, sakṛdāgāmi or anāgāmi), so left. (4) p.374 śaikṣobhūtas: Y. y30757/30766 śaikṣībhūtaḥ; MS image ambiguous; both grammatical. (5) p.373 samayāsamaye vimuktatvaṃ: Y. paraphrases samayavimuktatvam/asamayavimuktitvam; MS samaye; left. The Tibetan alignment is good; Xuanzang segments are frequently shifted by one (e.g. s12619 holds the s12620 sentence)."
+}

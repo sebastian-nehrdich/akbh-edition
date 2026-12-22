@@ -1,0 +1,152 @@
+{
+  "chunk": "p256-258",
+  "proposals": [
+    {
+      "page": 258,
+      "pradhan": "karmanirdeśaprasaṅge nedamapi paripraṣṭavyate",
+      "proposed": "karmanirdeśaprasaṅgenedam api paripṛcchyate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.54a line 9 (right part): karmanirdeśaprasaṅgenedam api paripṛcchyate / śāstreṣu ... (OCR 'pariprajyate'). The verb is a passive -pṛcchyate, no -ṣṭavya-.",
+        "tib": "las bstan pa'i skabs su 'di yang yongs su dri/bri bar bya ste: 'in connection with the exposition of karma this too is to be asked'. It does not render a negation.",
+        "xuanzang": "因辯諸業應復問言: 'since karma is being discussed, one should also ask'. No negation.",
+        "paramartha": "此業體相亦應問: also no negation.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "paripraṣṭavyate is not a word: it mixes a gerundive with a passive ending. Pradhan's division 'prasaṅge nedam' brings in a negation 'na' that none of the witnesses has. The normal idiom is instrumental prasaṅgena ('by way of the topic')."
+      },
+      "ms_ref": [{"side": "4.54a", "line": 9}],
+      "witnesses": {"MS": "karmanirdeśaprasaṅgenedam api paripṛcchyate", "Tib": "las bstan pa'i skabs su 'di yang yongs su dri bar bya", "T1558": "因辯諸業應復問言", "T1559": "此業體相亦應問"},
+      "rationale": "Pradhan's paripraṣṭavyate is a non-word. Read with his spacing, the sentence also gets a negation that the argument and all the translations rule out: the question about the three kinds of karma is in fact raised next. The MS has the regular passive paripṛcchyate after prasaṅgena (+ idam)."
+    },
+    {
+      "page": 258,
+      "pradhan": "bhoktavyaṃ pravicaritavyamityevamādi",
+      "proposed": "bhoktavyaṃ prāvaritavyam ityevamādi",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.54b line 1 (0.55–0.80): bhoktavyaṃ pra-vi-ca-ri-tavyam ity evamādi. As far as I can read it, the MS has the same text as Pradhan, so it does not support the change.",
+        "tib": "D4090: 'gro bar bya ba dang / gnas par bya ba dang / bza' bar bya ba dang / bgo bar bya ba: 'to be worn (clothes)'. D4091: gos bgo ba 'wearing robes'.",
+        "xuanzang": "應如是行、應如是住、應如是說、應如是著衣、應如是食: 'wearing robes'.",
+        "paramartha": "應如此行、應如此住、應如此噉食、應如此著衣: 'wearing robes', in the same place in the list as the Sanskrit's fourth item.",
+        "yasomitra": "y22516–18 comments only on yena yathā gantavyaṃ.",
+        "pradhan_fn": "none",
+        "other": "This is the stock list of proper conduct (going, standing, eating, putting on the robe). prāvaritavya- (pra-ā-√vṛ) is the usual verb for putting on robes. pravicaritavya ('to be wandered about') adds nothing after gantavyam."
+      },
+      "ms_ref": [{"side": "4.54b", "line": 1}],
+      "witnesses": {"MS": "pravicaritavyam (apparently)", "Tib": "bgo bar bya ba / gos bgo ba", "T1558": "應如是著衣", "T1559": "應如此著衣"},
+      "rationale": "All three translations independently have 'how one should wear (the robe)' in this place in the list. pravicaritavyam merely repeats gantavyam. The MS seems to agree with Pradhan, so the corruption would go back to the transmission. That is why this is only 'possible'."
+    },
+    {
+      "page": 258,
+      "pradhan": "tathā kimekamapi karmaikaṃ janmākṣipatyathānekam",
+      "proposed": "tathā kim anekam api karmaikaṃ janmākṣipaty athānekam",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.54b line 3 (end) to line 4 (start): tathā kim ane | kam api karmaikaṃ janmākṣipaty athānekam. 'kimane' is clearly written at the end of line 3 (the OCR also reads 'kimanakamapi').",
+        "tib": "D4090: de bzhin du las du mas kyang skye ba gcig 'phen tam / 'on te du ma kho na zhig 'phen: 'likewise, do many karmas too project one birth, or only many?' (du mas kyang = anekam api).",
+        "xuanzang": "又為一生但一業引、為多業引: the second question is whether a single birth is projected by many karmas.",
+        "paramartha": "復次為多業引一生、為一業引一生: 'many karmas projecting one birth'.",
+        "yasomitra": "not commented directly. The answer (y13812, kārikā ekaṃ janmākṣipaty ekam) and the bhāṣya answer 'ekam eva ca karma nānekam' address many karmas for one birth.",
+        "pradhan_fn": "none",
+        "other": "With Pradhan's 'kim ekam api karma' the second question only repeats the first (s9144, about one karma). The bhāṣya's answer ('ekam eva ca karma, nānekam' and 'nānekenāpy ekam ākṣipyate') answers the question about many karmas."
+      },
+      "ms_ref": [{"side": "4.54b", "line": 3}, {"side": "4.54b", "line": 4}],
+      "witnesses": {"MS": "kim anekam api karmaikaṃ janmākṣipaty athānekam", "Tib": "las du mas kyang skye ba gcig 'phen tam", "T1558": "又為一生但一業引、為多業引", "T1559": "為多業引一生"},
+      "rationale": "The passage asks two questions: whether one karma projects one or many births, and whether one birth is projected by one or many karmas. Pradhan's 'ekam api' turns the second into a repeat of the first. The MS reads 'anekam api', and the Tibetan and both Chinese versions agree with it."
+    },
+    {
+      "page": 258,
+      "pradhan": "ekameva ca karma nānekaṃ janmeti nikāyasabhāgasyākhyā",
+      "proposed": "ekameva ca karma nānekam / janmeti nikāyasabhāgasyākhyā",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "OCR 4.54b line 5: ... karma nānekaṃ janmeti nikā | (line 6) yasabhāgasyākhyā; no daṇḍa. I did not check it on the image, and MS punctuation is not decisive here.",
+        "tib": "D4090: las gcig kho nas skye ba gcig kho na 'phen gyi du ma ni ma yin no / skye ba zhes bya ba ni ris mthun pa la bya ste: a sentence break after 'not many', and a new sentence defines 'birth'.",
+        "xuanzang": "此一生言顯一同分 (new sentence).",
+        "paramartha": "不能引多生。 生者是聚同分名 (new sentence).",
+        "yasomitra": "y22525: pratīka 'janmeti nikāyasabhāgasyākhyeti' begins with janmeti.",
+        "pradhan_fn": "none",
+        "other": "Without a break the text reads 'nānekaṃ janma', so that nānekam seems to qualify janma. In fact it means 'not many [karmas]', and janma-iti begins the gloss."
+      },
+      "ms_ref": [{"side": "4.54b", "line": 5}],
+      "witnesses": {"Tib": "du ma ni ma yin no / skye ba zhes bya ba ni", "T1559": "不能引多生。 生者是聚同分名", "Yaś": "janmeti nikāyasabhāgasyākhyeti"},
+      "rationale": "Yaśomitra's pratīka and all the translations begin a new sentence at 'janmeti', which glosses the kārikā word janma. Pradhan runs 'nānekaṃ janmeti' together, which suggests the wrong construal 'not many births'."
+    },
+    {
+      "page": 258,
+      "pradhan": "etahyrādye śākyakule",
+      "proposed": "etarhy āḍhye śākyakule",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.54b line 8 (0.25–0.47): yāvad etarhy āḍhye śākya-; the akṣara after rhyā looks like ḍhye rather than dye (the OCR 'dye' does not tell the two apart).",
+        "tib": "da ltar shAkya phyug po'i rigs su: 'now in a rich Śākya family' (phyug po = āḍhya).",
+        "xuanzang": "最後生在大釋迦家豐足珍財: 'a great Śākya family, abounding in wealth'.",
+        "paramartha": "乃至今猶於大富釋迦家生: 'a greatly rich Śākya family'.",
+        "yasomitra": "y22530/34 quote only so 'haṃ tasyeti vistareṇa.",
+        "pradhan_fn": "none",
+        "other": "ādya ('first') makes no sense for the family. āḍhya 'rich' fits Aniruddha's point that one alms-gift brought wealth (cf. samṛddhiṃ labdhvā in the next sentence)."
+      },
+      "ms_ref": [{"side": "4.54b", "line": 8}],
+      "witnesses": {"MS": "etarhy āḍhye śākyakule", "Tib": "shAkya phyug po'i rigs su", "T1558": "大釋迦家豐足珍財", "T1559": "大富釋迦家"},
+      "rationale": "Every translation says 'rich' (Tib phyug po, Chinese 豐足珍財/大富), and the MS appears to read āḍhye. The next sentence (samṛddhiṃ labdhvā) and the dīnāra simile both depend on the wealth motif. Our base also garbles etarhy here. Pradhan may have printed āḍhye, so this should be checked against the printed page."
+    },
+    {
+      "page": 258,
+      "pradhan": "anekenāpyeka- mākṣipyate",
+      "proposed": "anekenāpy ekaṃ nākṣipyate",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.54b line 10 (end): ... parigṛhītam iti / anekenāpy ekaṃ | 4.55a line 1 (start, by the string hole): nākṣipyate / mā bhūt khaṇḍaśo ... The MS has the negation: ekaṃ nākṣipyate.",
+        "tib": "D4090: ris mthun pa dum bur 'phen par 'gyur du 'ongs pas du mas kyang gcig 'phen pa ma yin gyi: 'one is not projected by many either, because the projection would be piecemeal'.",
+        "xuanzang": "亦無一生多業所引。勿眾同分分分差別。",
+        "paramartha": "不得多業感一生，勿分分所引聚同分",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "'mā bhūt khaṇḍaśo ... ākṣepa iti' gives the reason for a negative claim. The siddhānta just stated is ekam eva ca karma, nānekam."
+      },
+      "ms_ref": [{"side": "4.54b", "line": 10}, {"side": "4.55a", "line": 1}],
+      "witnesses": {"MS": "anekenāpy ekaṃ nākṣipyate", "Tib": "du mas kyang gcig 'phen pa ma yin", "T1558": "亦無一生多業所引", "T1559": "不得多業感一生"},
+      "rationale": "Without the 'na' the sentence says the opposite of the doctrine: that one birth is projected by many karmas. The purpose clause 'lest the projection be piecemeal' only fits a denial. The MS and all the translations have the negation."
+    },
+    {
+      "page": 258,
+      "pradhan": "ekena tu karmaṇā kliṣṭasya",
+      "proposed": "ekena tu karmaṇākṣiptasya",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.55a line 1 (0.30–0.50): ekena tu karmaṇākṣi[pta]sya nikāyasabhāgasyeṣyate (OCR 'karmaṇākṣipyasya'). The akṣara is kṣi, not kli.",
+        "tib": "D4090: las gcig gis 'phangs pa'i ris mthun pa la las yongs rdzogs byed pa du ma; D4091: las gcig 'ba' zhig gis 'phangs pa'i ris mthun pa la ('projected', = ākṣipta).",
+        "xuanzang": "雖但一業引一同分，而彼圓滿許由多業: 'projected (引) by one karma'.",
+        "paramartha": "由一業所引許餘業: 'projected (所引) by one karma'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The point is that the class-existence (nikāyasabhāga) projected (ākṣipta) by one karma is completed by many karmas. Defilement (kliṣṭa) plays no part here, and a defiled nikāyasabhāga would make no doctrinal sense."
+      },
+      "ms_ref": [{"side": "4.55a", "line": 1}],
+      "witnesses": {"MS": "karmaṇākṣiptasya", "Tib": "las gcig gis 'phangs pa'i", "T1558": "一業引一同分", "T1559": "由一業所引"},
+      "rationale": "The ākṣepaka/paripūraka contrast needs 'projected by one karma'. The MS has karmaṇākṣiptasya, and all three translations render 'projected'. Pradhan's 'kliṣṭasya' is a misreading of kṣipta."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 256, "base": "kuśalasya śubhādayaḥ // 88 //", "probably": "verse number misread (Pradhan's running kārikā number, probably 58)"},
+    {"page": 256, "base": "caite śubhādayaḥ // 86 //", "probably": "verse number misread (probably 59)"},
+    {"page": 256, "base": "avyākṛtayordṛṣṭyoniḥṣyandaphalam", "probably": "avyākṛtayor dṛṣṭyor niḥṣyandaphalam"},
+    {"page": 257, "base": "dṛgdheyasya", "probably": "dṛggheyasya (k+h sandhi; ग्घ misread as ग्ध)"},
+    {"page": 257, "base": "bhāvanāheyā dve puruṣakārā-", "probably": "the page-initial 'dhipatiphale /' of p. 258 (puruṣakārā-dhipatiphale) was lost in transcription. The MS (4.54a l. 8) has it."},
+    {"page": 258, "base": "kaṃ janmākṣipatyekam ... // 94 //", "probably": "the verse number after 'vidhibhraṣṭaṃ ca kecana' is misread (probably 64)"},
+    {"page": 258, "base": "eṣa hi siddhāntaḥ +", "probably": "eṣa hi siddhāntaḥ / (stray mark)"},
+    {"page": 258, "base": "yāvadetahyrādye", "probably": "yāvad etarhy ... (see the proposal on āḍhye)"},
+    {"page": 258, "base": "jāta” iti, /", "probably": "jāta” iti / (stray comma)"},
+    {"page": 258, "base": "ekena dīnāreṇāhamaitadīśvaryaṃ", "probably": "ekena dīnāreṇāham etad aiśvaryaṃ"},
+    {"page": 258, "base": "kiṃ tarhi /5", "probably": "kiṃ tarhi / (footnote digit 5)"}
+  ],
+  "notes": "MS sides 4.53a–4.55a are legible. Readings I checked on the images: 4.54a l.9 (paripṛcchyate), 4.54b l.1–4, 8–10, 4.55a l.1–2. Places considered and rejected: (1) s9085 duḥkhadarśanādiheyā vs Y. duḥkhādidarśanaheyāḥ: the MS OCR supports Pradhan, both compounds are acceptable, and Yaś's gloss 'pañcanaikāyikāḥ' fits Pradhan's analysis just as well. (2) s9142 ubhābhyām vs Y. tadubhābhyām: the MS agrees with Pradhan, so it is merely a variant. (3) s9154 nirviśya (MS = Pradhan) vs Y. nirvartya (glossed viṭhapitvā): BHS nirviśati 'earns' is acceptable, so I record no proposal. Tib 'stong du bsgyur' is closer to nirvartya. (4) s9161 'tulye mānuṣye': Yaś (y22537) and Tib 'mod kyi' / Xz 雖 suggest 'tulye 'pi', but the image of 4.55a l.2 shows tathā hi tulye mānuṣye with no 'pi, so I make no proposal. (5) s9141: the MS reads yogavihitam avidhibhraṣṭaṃ cety apare, as Pradhan does. Tib and Xz divide this into two views (kuśala = yogavihita; others add avidhibhraṣṭa), which would only need a comma. The Tibetan alignment is mostly good. D4095 rows are Saṅghabhadra/Upāyikā-type paraphrases and are occasionally misaligned (e.g. s9088)."
+}

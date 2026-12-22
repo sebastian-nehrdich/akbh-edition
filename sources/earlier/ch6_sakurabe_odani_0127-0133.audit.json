@@ -1,0 +1,39 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  127,
+  133
+ ],
+ "pages_read": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 132,
+   "printed_page": "112",
+   "note": "1",
+   "quote": "註(1) evaṃ は eṣāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 343,
+   "pradhan_line": 2,
+   "cited_ref": "世親釈 (AKBh, 342, 15; Pek, 14, b, 6; 玄奘, 119, a, 16; 真諦, 271, b, 4); note marker on 「それらの中で(1)三は不雑縁であり」 (p. 110)",
+   "old": "evaṃ ca trīṇyasaṃbhinnālambanāni",
+   "new": "eṣāṃ ca trīṇyasaṃbhinnālambanāni",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation 「それらの中で三は不雑縁であり」 reflects eṣāṃ. No source named in the note. Pradhan p. 343 second text line (pr.py numbers it 4 because the running head takes lines 0-2). The other corrections on these pages (p.129 notes 6-7, p.132 notes 2-7, p.133 note 3) concern the Vyākhyā (称友疏 sections, AKVy 530,20 / 531,14 / 532,10) and are not recorded. Audit: re-read all 7 pages from images; note markers (1) on p.130 (AKBh 342,15 section) confirmed. Notes on p.128-129 (1-7) are Vibhāṣā/sūtra refs and Vyākhyā supplements (別の, kāya eva smṛtyupasthānaṃ...), p.132 notes 2-7 (sva-saṃtaty-ālambanāt, prakāra->pracāra, -smṛtyupasthānām, khams for dharma, dharmāṃś ca->cittāṃś ca) and p.133 note 3 (-vedana-citta-) are all in 称友疏 sections and concern AKVy; p.133 notes 1-2 (法宣) are not textual. Line: Pradhan text line 2 (pr.py index 4).",
+   "audit": "kept"
+  }
+ ]
+}

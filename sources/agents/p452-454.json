@@ -1,0 +1,304 @@
+{
+ "chunk": "p452-454",
+ "proposals": [
+  {
+   "page": 452,
+   "pradhan": "ataścaturbhya evāha",
+   "proposed": "ataścaturtha evāha",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 8.13b line 4 (right half): clearly अतश्चतुर्थ एवाह, 'ataścaturtha evāha'.",
+    "tib": "de'i phyir bsam gtan bzhi pa kho nar gsungs/bka' stsal (D4091; D4090-2 bsam gtan bzhi kho nar): 'therefore he spoke only of the fourth dhyāna'.",
+    "xuanzang": "而契經但說第四靜慮者: 'the sūtra speaks only of the fourth dhyāna'.",
+    "paramartha": "由依第四定: 'because of relying on the fourth dhyāna'.",
+    "yasomitra": "y35810-11: yasmāc caivam ātmopanāyikā dharmadeśanā. ataś caturtha eva.",
+    "pradhan_fn": "none",
+    "other": "The preceding sentence says the vajropama-samādhi (the fourth samādhibhāvanā) is in the fourth dhyāna; the point is why the sūtra names only the fourth dhyāna. 'caturbhyaḥ' (dat./abl. pl. 'from/for four') gives no sense."
+   },
+   "ms_ref": [
+    {
+     "side": "8.13b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "ataścaturtha evāha",
+    "Tib": "bsam gtan bzhi pa kho nar",
+    "T1558": "但說第四靜慮",
+    "T1559": "依第四定",
+    "Yaś": "ataś caturtha eva"
+   },
+   "rationale": "The argument is that the Buddha mentioned only the fourth dhyāna because the teaching reflects his own experience (he destroyed the āsravas in the fourth dhyāna). MS, Yaśomitra's pratīka, Tibetan and both Chinese versions all have 'fourth'; Pradhan's caturbhya is a misreading or misprint."
+  },
+  {
+   "page": 452,
+   "pradhan": "nirdeśakāla iti vyākhyāyante",
+   "proposed": "nirdeśakāla iti te vyākhyāyante",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 8.13b line 5: निर्देशकाल इति ते व्याख्यायन्ते, 'iti te vyākhyāyante', te clearly written.",
+    "tib": "D4091: de dag bshad par bya'o ('they will be explained'), with de dag = te; D4090-2 just bshad par bya ste.",
+    "xuanzang": "當辯依定所起功德: no pronoun, no help.",
+    "paramartha": "是故今說: no help.",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "te picks up guṇānāṃ as the subject of vyākhyāyante; without it the plural verb has no expressed subject."
+   },
+   "ms_ref": [
+    {
+     "side": "8.13b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "iti te vyākhyāyante",
+    "Tib": "de dag bshad par bya'o (D4091)"
+   },
+   "rationale": "The MS has te, and one Tibetan version renders it with de dag. It supplies the subject (the guṇas) of the plural vyākhyāyante. A small point, but Pradhan's omission is not supported by any witness."
+  },
+  {
+   "page": 453,
+   "pradhan": "kimapramāṇairapi kleśagrahaṇaṃ bhavati",
+   "proposed": "kimapramāṇairapi kleśaprahāṇaṃ bhavati",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 8.14b line 2: किमप्रमाणैरपि क्लेशप्रहाणं भवति । न तैः प्रहाणं, 'kleśaprahāṇaṃ', clear.",
+    "tib": "ci tshad med pa rnams kyis kyang nyon mongs pa spong ba yin nam / spong bar 'gyur ram: 'is there abandoning of the kleśas by the apramāṇas too?'",
+    "xuanzang": "而不能令諸惑得斷: 'cannot make the defilements be cut off' (斷 = prahāṇa).",
+    "paramartha": "為由彼惑得滅不: 'are the defilements extinguished through them?'",
+    "yasomitra": "y35890-93 explains the answer in terms of prahāṇa: na hi śuddhakair mauladhyānaiḥ kleśāḥ prahīyante ... na taiḥ prahāṇam.",
+    "pradhan_fn": "none",
+    "other": "The answer in the same sentence is 'na taiḥ prahāṇam', which presupposes a question about prahāṇa, not grahaṇa ('grasping')."
+   },
+   "ms_ref": [
+    {
+     "side": "8.14b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "kleśaprahāṇaṃ bhavati",
+    "Tib": "nyon mongs pa spong ba",
+    "T1558": "諸惑得斷",
+    "T1559": "惑得滅",
+    "Yaś": "kleśāḥ prahīyante / na taiḥ prahāṇam"
+   },
+   "rationale": "The question asks whether the apramāṇas also abandon the kleśas, and the answer 'na taiḥ prahāṇam' requires prahāṇa. MS, Tibetan and both Chinese agree. grahaṇa is a misprint (or misreading of pra as gra)."
+  },
+  {
+   "page": 454,
+   "pradhan": "prahāṇa dūrīkaraṇācca",
+   "proposed": "prahīṇadūrīkaraṇācca",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 8.14b line 4: प्रहाणदूरीकरणाच्च, the MS reads 'prahāṇa' like Pradhan.",
+    "tib": "D4090-2 spangs pa thag sring bar byed pa'i phyir; D4091 spangs zin pa thag sring bar byed pa'i phyir: 'because they make what has already been abandoned far removed' (spangs zin pa = prahīṇa).",
+    "xuanzang": "或此能令已斷更遠故: 'or because they make what is already cut off still more distant' (已斷 = prahīṇa).",
+    "paramartha": "not clearly covered by the aligned segments.",
+    "yasomitra": "y35901: prahīṇadūrīkaraṇāc ceti (pratīka), explained y35902 as the kleśas being 'made far' (dūrīkriyante) by the mārgas.",
+    "pradhan_fn": "fn 1 (attached here): Y. prahīṇa....",
+    "other": "dūrīkaraṇa is the dūrībhāva-pratipakṣa function, which applies to defilements already abandoned. 'Making the abandonment far' (prahāṇa-dūrīkaraṇa) gives no sense."
+   },
+   "ms_ref": [
+    {
+     "side": "8.14b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "prahāṇadūrīkaraṇācca",
+    "Tib": "spangs (zin) pa thag sring bar byed pa",
+    "T1558": "已斷更遠",
+    "Yaś": "prahīṇadūrīkaraṇāc ca"
+   },
+   "rationale": "The second reason why the apramāṇas are called antidotes is that they make the already abandoned defilements more distant. Yaśomitra's pratīka, the Tibetan (spangs zin pa) and Xuanzang (已斷) all read prahīṇa. The MS prahāṇa is an easy ā/ī confusion; Pradhan followed it despite citing Y. in his note."
+  },
+  {
+   "page": 454,
+   "pradhan": "tato vītarāgāvasthāyāṃ maulāpramāṇalābhāt / balavatpratyaya lābhe'pi tairanādhṛṣyo bhavati",
+   "proposed": "tato vītarāgāvasthāyāṃ maulāpramāṇalābhād balavatpratyayalābhe'pi tairanādhṛṣyo bhavati",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 8.14b lines 6-7: मौलाप्रमाणलाभाद् बल(वत्)प्रत्य | यलाभेऽपि तैरनाधृष्यो भवति. I see no daṇḍa between lābhāt and bala-; Pradhan's fn 2 records MS balapratyaya.",
+    "tib": "One sentence: de nas 'dod chags dang bral ba'i gnas skabs na ni dngos gzhi'i tshad med pa rnyed pa'i phyir rkyen stobs dang ldan pa rnyed kyang de dag gis mi brdzi ba yin no: 'because the basic apramāṇas are obtained, one is not overcome even when strong conditions arise'.",
+    "xuanzang": "方得根本四種無量。於此後位雖遇強緣，而非瞋等之所蔽伏: continuous argument; the second clause depends on the first.",
+    "paramartha": "次於離欲位中，由得根本無量定故。若得定強力緣時，非復彼所能逼故: split into two 故 clauses; ambiguous.",
+    "yasomitra": "y35909-10: balavatpratyayalābhe 'pīti ... taiḥ kleśair anādhṛṣyo bhavati: treats the two as one statement.",
+    "pradhan_fn": "fn 2: Ms. balapratyaya.",
+    "other": "With the daṇḍa, 'tato ... maulāpramāṇalābhāt' is an ablative clause with no main verb. Its verb is anādhṛṣyo bhavati."
+   },
+   "ms_ref": [
+    {
+     "side": "8.14b",
+     "line": 6
+    },
+    {
+     "side": "8.14b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "maulāpramāṇalābhād bala(vat)pratyayalābhe'pi (no daṇḍa)",
+    "Tib": "dngos gzhi'i tshad med pa rnyed pa'i phyir rkyen stobs dang ldan pa rnyed kyang ... mi brdzi ba",
+    "T1558": "方得根本四種無量。於此後位雖遇強緣，而非...蔽伏",
+    "Yaś": "balavatpratyayalābhe 'pi ... anādhṛṣyo bhavati"
+   },
+   "rationale": "The ablative maulāpramāṇalābhāt gives the reason why one is later not overcome by the defilements even under strong conditions. Pradhan's daṇḍa leaves it without a verb. The Tibetan construes it as one sentence, and the MS shows no break."
+  },
+  {
+   "page": 454,
+   "pradhan": "maitryā sphurati",
+   "proposed": "maitryā spharati",
+   "type": "form",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 8.15a line 2 (right end): लोकं मैत्र्या स्फरति, with no u-sign visible under pha. The OCR also reads 'parati'.",
+    "tib": "byams pa rgyas par byed do: no help on the form.",
+    "xuanzang": "與樂行相無不遍滿: 'pervades', no help on the form.",
+    "paramartha": "由慈無量心周普無餘: no help on the form.",
+    "yasomitra": "y35915-16: spharatīti. vyāpnoti.",
+    "pradhan_fn": "none",
+    "other": "spharati is the regular verb of the apramāṇa formula ('ekāṃ diśaṃ spharitvā'). sphurati also occurs in BHS, so this is a choice between attested forms rather than a correction of a non-word."
+   },
+   "ms_ref": [
+    {
+     "side": "8.15a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "spharati",
+    "Tib": "rgyas par byed",
+    "T1558": "遍滿",
+    "Yaś": "spharatīti"
+   },
+   "rationale": "Both the MS and Yaśomitra's pratīka read spharati, the standard form of the pervasion formula. Pradhan's sphurati is not attested by any witness here."
+  },
+  {
+   "page": 454,
+   "pradhan": "pūrvaṃ puṇyāpuṇyaphalasaṃdarśanāt",
+   "proposed": "pūrvapuṇyāpuṇyaphalasaṃdarśanāt",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 8.15a line 3 (right half): दोषग्राहिणा पूर्व्वपुण्यापुण्यफलसंदर्शनात्, 'pūrvva' joined to puṇyā-, with no anusvāra visible.",
+    "tib": "sngon gyi bsod nams dang bsod nams ma yin pa'i 'bras bu snang ba'i sgo nas: 'through the appearance of the fruits of former merit and demerit', so sngon gyi qualifies puṇya/apuṇya.",
+    "xuanzang": "先福罪果現可見故 (in the parallel at T1563 and T1558 s14956): 'because the fruits of former merit and demerit are visible', with 先 qualifying 福罪.",
+    "paramartha": "由能顯昔福非福果故: 昔 qualifies 福非福.",
+    "yasomitra": "y35917-18: pūrvapuṇyāphalasaṃdarśanād iti ... pūrvapuṇyaphalasaṃdarśanāt, with pūrva compounded.",
+    "pradhan_fn": "fn 8: Y. pūrva....",
+    "other": "The point is that the good looks of someone who has cut off his roots of good show his former merit, and the defects of a pratyekabuddha his former demerit. pūrva belongs in the compound, not as a free adverb 'previously'."
+   },
+   "ms_ref": [
+    {
+     "side": "8.15a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "pūrvvapuṇyāpuṇyaphalasaṃdarśanāt",
+    "Tib": "sngon gyi bsod nams dang bsod nams ma yin pa'i 'bras bu",
+    "T1558": "先福罪果",
+    "T1559": "昔福非福果",
+    "Yaś": "pūrvapuṇyāphalasaṃdarśanāt"
+   },
+   "rationale": "All witnesses take 'former' with merit and demerit: MS, Yaśomitra's pratīka, Tibetan and both Chinese. Pradhan's separate pūrvaṃ makes it an adverb ('previously') and spoils the sense."
+  },
+  {
+   "page": 454,
+   "pradhan": "apyevātipramoderannityadhimucyamāna'",
+   "proposed": "apyevābhipramoderannityadhimucyamānaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 8.15a line 5: अप्येवा(भि)प्रमोदे धिमुच्यमान: the akṣara after evā is the Nepālākṣarā bhi/ti shape, closer to bhi, and the OCR reads 'bhi'. As Pradhan notes, the MS lacks 'r(ann it)ya'.",
+    "tib": "mngon par dga' bar gyur kyang ci ma rung: mngon par = abhi-.",
+    "xuanzang": "便深欣慰: no help on the prefix.",
+    "paramartha": "願彼眾生恒得歡喜: no help.",
+    "yasomitra": "y35921: apy evābhipramoderann ity adhimucyamāno muditāyāṃ prayujyate.",
+    "pradhan_fn": "fn 9: Y. ... apy evābhipramoderan; Ms. drops र.",
+    "other": "abhipramodate is the usual verb, and ati-pramud is unusual. The final -mānaḥ (nom. sg. with prayujyate) is also given by Yaś; the base's 'adhimucyamāna'' looks like a transcription slip."
+   },
+   "ms_ref": [
+    {
+     "side": "8.15a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "apyevā(bhi)pramode[rann it]dhimucyamāna",
+    "Tib": "mngon par dga' bar gyur",
+    "Yaś": "apy evābhipramoderann ity adhimucyamānaḥ"
+   },
+   "rationale": "Yaśomitra's pratīka and the Tibetan mngon par point to abhi-, and the MS most likely has bhi as well. Pradhan's ati- has no support."
+  },
+  {
+   "page": 454,
+   "pradhan": "apyevaṃ duḥkhādvimucyeran'",
+   "proposed": "apyeva duḥkhādvimucyeran",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 8.15a line 5: अप्येवं दुःखाद्विमुच्येरन्, so the MS has evaṃ like Pradhan.",
+    "tib": "sdug bsngal las myur du thar kyang ci ma rung: 'would that they were freed', the optative-wish idiom (= apy eva), with no 'thus'.",
+    "xuanzang": "便願令彼皆得解脫: a wish, no 'thus'.",
+    "paramartha": "願彼解脫眾苦: a wish, no 'thus'.",
+    "yasomitra": "y35920: api eva duḥkhād vimucyerann ity adhimucyamānaḥ karuṇāyāṃ prayujyate.",
+    "pradhan_fn": "fn 9 'Y. °dvā°' may refer to this place.",
+    "other": "It parallels the next clause, apy evābhipramoderan, where all witnesses have apy eva. 'apy eva + optative' is the wish idiom; evaṃ adds nothing and is an easy anusvāra slip."
+   },
+   "ms_ref": [
+    {
+     "side": "8.15a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "apyevaṃ duḥkhādvimucyeran",
+    "Tib": "thar kyang ci ma rung",
+    "T1558": "願令彼皆得解脫",
+    "T1559": "願彼解脫眾苦",
+    "Yaś": "api eva duḥkhād vimucyeran"
+   },
+   "rationale": "The two wishes of karuṇā and muditā are parallel 'apy eva + optative' clauses, and Yaśomitra quotes the first as api eva. The MS evaṃ is probably a stray anusvāra. Since the MS supports Pradhan, the change stays possible."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 452,
+   "base": "apramāṇasattvā lambanatvāt",
+   "probably": "apramāṇasattvālambanatvāt"
+  },
+  {
+   "page": 452,
+   "base": "evaṃ tu yujyate +",
+   "probably": "evaṃ tu yujyate"
+  },
+  {
+   "page": 452,
+   "base": "muditā sumanaskatā //26//",
+   "probably": "muditā sumanaskatā //29//"
+  },
+  {
+   "page": 453,
+   "base": "anāgamye dhyānāntaredhyāneṣu ca",
+   "probably": "anāgamye dhyānāntare dhyāneṣu ca"
+  },
+  {
+   "page": 454,
+   "base": "labhate'tata udāsīnapakṣe",
+   "probably": "labhate, tata udāsīnapakṣe"
+  },
+  {
+   "page": 454,
+   "base": "ityadhimucyamāna'",
+   "probably": "ityadhimucyamānaḥ"
+  }
+ ],
+ "notes": "MS sides 8.13b, 8.14a, 8.14b and 8.15a are clear and cover the whole stretch. (1) Pradhan prints two sentences in square brackets, '[aśubhopekṣayoḥ kāmarāgapratipakṣatve ko viśeṣaḥ?]' (p. 452) and '[kathaṃ vyāpādapratipakṣaḥ/]' (p. 452). If his brackets mean 'not in Ms.', that is wrong: both are written in the MS (8.13b line 7: kāmarāgapratipakṣatve, which the OCR misreads as pratibaddhatve; 8.14a line 2). They are also confirmed by Yaś y35821 and the Tibetan, so the brackets should go. (2) p. 454 'yāvadekāṃ diśaṃ': Pradhan fn 4 says Ms. 'sukhādhimokṣo dekāṃ'. On 8.15a line 2 the MS has '°mokṣo dekāṃ diśaṃ yāvat sarvaṃ', with a marginal note above line 2 (OCR 'ādiśa'), perhaps a correction. The Tibetan ('khyim dang grong dang yul 'khor gyi bar du ... phyogs gcig nas 'jig rten thams cad kyi bar du) suggests an ablative structure ('from one direction up to the whole world'). Not proposed. (3) p. 454 'buddhabodhisattvāryaśrāvakān': both Chinese versions add pratyekabuddhas (獨覺), but the MS and the Tibetan ('phags pa) agree with Pradhan. Not proposed. (4) p. 453 'kuśalamūlatvād vyāpādādipratipakṣatvāc ca': Yaś (y35871-73) and the Tibetan make the second reason justify the first, which suggests reading without ca. But the MS has ca (8.14a line 6, where the cca ligature looks like tta), so this is not proposed. (5) In the Tibetan alignment, D4091 and D4095 are mixed in with D4090; the main D4090-2 line is the reliable one."
+}

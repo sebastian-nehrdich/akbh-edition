@@ -1,0 +1,373 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 133,
+ "items": [
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "1",
+   "quote": "yat tat- は yas tat- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 406,
+   "pradhan_line": 22,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "lābho yattatsaṃmukhībhāva",
+   "new": "lābho yas tatsaṃmukhībhāva",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker in the AKBh translation (p.55 of PDF, printed 84). Pradhan's own fn records Y. yas tatsaṃmukhībhāva...; the reading continues on p.407 (-śrayalābhaḥ). Audit: book names no source; agrees with Pradhan's fn 1 (Y.).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "2",
+   "quote": "gotre hi labdhe は gotre 'bhilabdhe に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 1,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "gotre hi labdhe",
+   "new": "gotre 'bhilabdhe",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Agrees with Pradhan's fn 2 (Y. gotrebhilabdhe). Our transcription has a stray footnote numeral '2' after labdhe. Audit: the book names no source; agrees with Pradhan's fn 2 (Y. gotrebhilabdhe).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "4",
+   "quote": "eva tu は AKVy により evaṃ tu に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 1,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "eva tu necchanti",
+   "new": "evaṃ tu necchanti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari OCR of Pradhan's print shows एवं तु; our IAST transcription has 'eva tu', which is what the book reports for Pradhan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "5",
+   "quote": "ānāgamya- は平川索引により anāgamya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 4,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "ānāgamyabhūmikaścedbhavati",
+   "new": "anāgamyabhūmikaścedbhavati",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Devanagari OCR of the print already shows अनागम्य; our transcription has ā-.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "6",
+   "quote": "tatra は tat に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 7,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "tatra punaḥ kati smṛtyupasthānāni",
+   "new": "tat punaḥ kati smṛtyupasthānāni",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 次に、その〔世俗智〕はいくばくの念住であるか。",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 58,
+   "printed_page": "90",
+   "note": "8",
+   "quote": "ālambanasya はチベット訳、AKVy により ālambanam asya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 12,
+   "cited_ref": "本論 AKBh 405,17ff.",
+   "old": "tadākāravacanādālambanasya",
+   "new": "tadākāravacanād ālambanam asya",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on PDF p.56 (printed 86) at それの所縁は同じその諦であると説かれている.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 62,
+   "printed_page": "99",
+   "note": "1",
+   "quote": "Pradhan 本は dve jñāne pratyutpanne, mārgajñānamārgānvayajñāne であるが、テキストに二系統がある。第一は、mārga 以下を欠くもので、チベット訳本論、真諦訳、安慧説、称友疏梵本、称友疏チベット訳がこれにあたる。第二は、mārga 以下を有するもので、Pradhan 梵本、Vinitabhadra 抄本チベット訳…がこれに該当する。…両者の見たテキストには mārga 以下がなかったか、あるいは mārgānvayajñāne とのみあったかいずれかであると推測できるのである。第二の系統の読みでは二智が「道智・道類智」となって設問に答えておらず、不自然と思われる。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 407,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 407,16",
+   "old": "pratyutpanne mārgajñānamārgānvayajñāne",
+   "new": "pratyutpanne mārgānvayajñāne",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Yaśomitra",
+    "other: Sthiramati"
+   ],
+   "stance": "suggests",
+   "comment": "The book translates 道智と類智とである (= mārgānvayajñāne as dvandva). Alternative per the note: omit mārgajñānamārgānvayajñāne entirely (Tib, Paramārtha, Sthiramati, Yaśomitra Skt and Tib). Note continues on p.63.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "2",
+   "quote": "punarāgatāni は平川索引により anāgatāni に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 407,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh, 407,16",
+   "old": "purāgatāni ṣaṭ bhāvyante",
+   "new": "anāgatāni ṣaṭ bhāvyante",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book reports Pradhan as punarāgatāni; our transcription reads purāgatāni (print पुरोगतानि per Devanagari OCR).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "3",
+   "quote": "-bhāvanā mārge は -bhāvanāmārge に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 408,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 407,16",
+   "old": "sarāgabhāvanā mārge",
+   "new": "sarāgabhāvanāmārge",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 22c; marker at 有染なる者の修道においては七〔智〕.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "9",
+   "quote": "saṃyṛti- は平川索引により saṃvṛti- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 408,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh, 407,16",
+   "old": "saṃvṛtijñānasyāpyubhayoriti",
+   "new": "saṃvṛtijñānasyāpyubhayoriti",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「両者に世俗智の〔修習〕もある」 (24ab commentary). Our transcription already reads saṃvṛti-.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "10",
+   "quote": "kāmavairāgye は平川索引により kāmadhātuvairāgye に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 409,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 407,16",
+   "old": "kāmavairāgye navamo",
+   "new": "kāmadhātuvairāgye navamo",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "12",
+   "quote": "23abc で除外。-mārgāḥ は -mārgaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 409,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 407,16",
+   "old": "vimuktimārgaḥ akopya",
+   "new": "vimuktimārgaḥ akopya",
+   "already": true,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker after (2)七地より離染するとき通によって雑修された〔諸静慮〕の中の諸解脱道と (409,16). Our transcription already reads vimuktimārgaḥ; Devanagari OCR of the print suggests मार्गे, the book's base had -mārgāḥ. Audit: old/new no longer delete the stray footnote numeral '2' (not a book correction).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 63,
+   "printed_page": "100",
+   "note": "13",
+   "quote": "-prativedho は -prativedhe に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 409,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh, 407,16",
+   "old": "akopyaprativedho'ṣṭau",
+   "new": "akopyaprativedhe'ṣṭau",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "(3)不動に通達するときの八解脱道.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 67,
+   "printed_page": "108",
+   "note": "1",
+   "quote": "cādhaś ca は vādhaś ca に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 410,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 410,3",
+   "old": "tatra cādhaśca bhāvyate",
+   "new": "tatra vādhaśca bhāvyate",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 26b. Pradhan's fn 4 records G. वाधश्च. Audit: the book names no source; agrees with Pradhan's fn 4 (G. vādhaśca).",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 67,
+   "printed_page": "108",
+   "note": "7",
+   "quote": "adhirājyaprāptau は adhirājye prāptau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 410,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 410,3",
+   "old": "pratyudgamanādādhirājyaprāptau",
+   "new": "pratyudgamanād adhirājye prāptau",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 大王の位を得たときには. Pradhan fn 8: Y. आधिराज्ये. Book writes adhi- (short a); our text has ādhi-. Audit: the book names no source (evidence changed from Yaśomitra); Pradhan prints दाधिराज्य, the book quotes Pradhan as adhirājyaprāptau and corrects to adhirājye prāptau.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 69,
+   "printed_page": "112",
+   "note": "2",
+   "quote": "kleśā は平川索引により keśā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 411,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh, 410,17",
+   "old": "santyasminkāye kle-śā",
+   "new": "santyasminkāye keśā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation: この身体には髪があり. Our transcription has a hyphen from the folio break.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 69,
+   "printed_page": "112",
+   "note": "4",
+   "quote": "-nirdhāva- は平川索引により -nirdhāvana- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 411,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 410,17",
+   "old": "pratipakṣanirdhāva bhāvanāntarbhūte",
+   "new": "pratipakṣanirdhāvanabhāvanāntarbhūte",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 対治〔修〕・除遣修の中に含まれる.",
+   "audit": "kept"
+  }
+ ]
+}

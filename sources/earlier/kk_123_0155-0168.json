@@ -1,0 +1,84 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 163,
+   "printed_page": "314",
+   "note": "text",
+   "quote": "Skt vipākajairyāpathikaśailpasthānikanairmitam / caturdhāvyākṛtaṃ kāme rūpe śilpavivarjitam¹ // 1 B śilpa°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕pp. 106—109",
+   "old": "śailyasthānikanairmitam",
+   "new": "śailpasthānikanairmitam",
+   "already": false,
+   "evidence": [
+    "other: kārikā editions (LVP fragments A, Gokhale B, Shastri)",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.72a. The book's kārikā text reads śailpa- where Pradhan prints śailya- (also śailyasthānikaṃ twice in the following bhāṣya, not addressed by the book). No apparatus note records Pradhan's (D) śailya, so the book silently treats it as a misprint."
+  },
+  {
+   "jp_page": 163,
+   "printed_page": "314",
+   "note": "text",
+   "quote": "Skt vipākajairyāpathikaśailpasthānikanairmitam / caturdhāvyākṛtaṃ kāme rūpe śilpavivarjitam¹ //",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕pp. 106—109",
+   "old": "vipākajaryāpathika",
+   "new": "vipākajairyāpathika",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's printed Devanagari"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 2.72a. Pradhan's print (विपाकजैर्यापथिक...) already reads vipākajairyāpathika like the book; the missing i is an error in our e-text transcription, not in Pradhan."
+  },
+  {
+   "jp_page": 165,
+   "printed_page": "318",
+   "note": "text (Skt apparatus 1)",
+   "quote": "Skt nārakapretatiryañco¹ manuṣyāḥ² ṣaḍ divaukasaḥ / kāmadhātuḥ sa narakadvīpabhedena viṃśatiḥ // 1 B, C, D, E, G, H, I naraka° 2 A, C mānuṣāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 111,
+   "pradhan_line": 5,
+   "cited_ref": "〔D〕p.111",
+   "old": "narakapretatiryañco",
+   "new": "nārakapretatiryañco",
+   "already": false,
+   "evidence": [
+    "other: LVP kārikā fragments (siglum A)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.1a. The book adopts nāraka- (inhabitants of hell; Skt和 地獄の罪人) from LVP's fragment edition (A) against Gokhale (B), Shastri (C, E), Pradhan (D) and the Vyākhyā editions (G, H, I), which all read naraka-. Variant 2 (A, C mānuṣāḥ) is not adopted; Pradhan and the book both read manuṣyāḥ."
+  }
+ ]
+}

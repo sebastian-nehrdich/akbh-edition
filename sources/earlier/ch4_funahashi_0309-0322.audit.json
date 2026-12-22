@@ -1,0 +1,92 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  309,
+  322
+ ],
+ "pages_read": [
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 309,
+   "printed_page": "295",
+   "note": "1",
+   "quote": "註(1) 梵文は kuśala (善)であるが、漢訳二本及びチベット訳に拠って、異本の śukla (白)を採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 235,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "ekāntakuśalā ekāntānavadyā",
+   "new": "ekāntaśuklā ekāntānavadyā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "other: variant reading (Pradhan's fn. 19: D. śuklā)"
+   ],
+   "stance": "emends",
+   "comment": "Note marker is in the translation on PDF p. 307 (Mahāśūnyatā quotation: 例外なしに白であり); note printed on p. 309. Adopts D's reading śuklā, matching the context (śuklatā of anāsrava dharmas).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 317,
+   "printed_page": "303",
+   "note": "1",
+   "quote": "註(1) 梵文は virati-svabhāvena であるが、これを virati-svabhāve と訂正して訳した。なおチベット訳には spoṅ baḥi raṅ bṣin yin gyi（遠離の自性であるが）とある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 237,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "kāyavākkarmaṇī viratisvabhāvena na manaskarma",
+   "new": "kāyavākkarmaṇī viratisvabhāve na manaskarma",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note marker in translation on p. 315 (身・語〔の無表〕業は遠離（virati）を自性とするものであるが); note printed on p. 317. Pradhan prints viratisvabhāvene with fn. 6; our transcription has viratisvabhāvena.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 321,
+   "printed_page": "307",
+   "note": "2",
+   "quote": "(2)チベット訳には「悪行の煩悩の垢」とあり、玄奘訳にも「悪行煩悩垢」とある。真諦訳は「悪行及惑汚」と訳して、諸訳みな「煩悩」の語を有している。無いのは梵文の本論と『称友疏』とだけであって、『称友疏』のチベット訳にもある。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 237,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "duścaritamalāpakarṣaṇāt",
+   "new": "duścaritakleśamalāpakarṣaṇāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Book does not emend (its translation keeps 悪行の垢), but notes that all translations (Tib, Xuanzang, Paramārtha, and Tib of Yaśomitra) have kleśa; only the Sanskrit AKBh and Vyākhyā lack it. Exact form of the insertion is our reconstruction. Note marker (2) is on PDF p. 318 (悪行(2)の垢を暫時に), note printed on pp. 321-322.",
+   "audit": "kept"
+  }
+ ]
+}

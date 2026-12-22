@@ -1,0 +1,17 @@
+{"tag": "ch78_sakurabe_odani_honjo", "pages": [1, 14], "pages_read": [1,2,3,4,5,6,7,8,9,10,11,12,13,14], "notes_seen": 2,
+ "items": [
+  {"jp_page": 14, "printed_page": "5", "note": "1",
+   "quote": "(1) dṛṣṭiḥ はチベット訳と両漢訳により samyagdṛṣṭiḥ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 391, "pradhan_line": 4, "cited_ref": "AKBh, 391,2 (section reference)",
+   "old": "samyagjñānaṃ ca na dṛṣṭiḥ", "new": "samyagjñānaṃ ca na samyagdṛṣṭiḥ", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha"], "stance": "emends",
+   "comment": "Note marker (1) in the translation on PDF p.12 (printed p.1) at 正智は正見でないのか; note text verified on image of PDF p.14 (printed p.5).",
+   "audit": "kept"},
+  {"jp_page": 13, "printed_page": "2", "note": "7",
+   "quote": "(7) prajñādṛṣṭiḥ は prajñā dṛṣṭiḥ に訂正。",
+   "target": "AKBh", "kind": "word-division", "pradhan_page": 391, "pradhan_line": 15, "cited_ref": "",
+   "old": "laukikī prajñādṛṣṭiḥ anyā", "new": "laukikī prajñā dṛṣṭiḥ anyā", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Note marker (7) is in the AKBh translation on PDF p.13 (printed p.2) after これら六種の世間的な慧は見である; the note text itself is printed on PDF p.15 (printed p.6), verified on the image. May duplicate an item of the chunk that starts at p.15.",
+   "audit": "added"}
+ ]}

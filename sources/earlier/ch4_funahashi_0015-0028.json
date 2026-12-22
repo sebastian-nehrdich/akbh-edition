@@ -1,0 +1,9 @@
+{"tag": "ch4_funahashi", "pages": [15, 28], "pages_read": [15,16,17,18,19,20,21,22,23,24,25,26,27,28], "notes_seen": 6,
+ "items": [
+  {"jp_page": 20, "printed_page": "四", "note": "2",
+   "quote": "平川索引のように、プラダン本には evaṁjātīyāti とあるが、シャーストリ本によって evaṁjātīyāni と訂正する。「そのような種類の」とは、瘡の如き身を引くにふさわしい不善業と、愛楽すべき財物を引くにふさわしい善業とを指すのであろう。なおチベット訳は「雑ぜて造った諸の有情の、まさしくそのような種類のそれら諸業によって」と訳している。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 192, "pradhan_line": 7, "cited_ref": "",
+   "old": "tānyevaṃjātīyāni vyāmiśrakāriṇāṃ", "new": "tānyevaṃjātīyāni vyāmiśrakāriṇāṃ", "already": true,
+   "evidence": ["Hirakawa index", "Shastri"], "stance": "emends",
+   "comment": "Funahashi reports Pradhan's print as evaṁjātīyāti (OCR of the book's own note; the Devanagari OCR of Pradhan line 7 shows तान्येवंजातीयानि); our transcription already reads evaṃjātīyāni."}
+ ]}

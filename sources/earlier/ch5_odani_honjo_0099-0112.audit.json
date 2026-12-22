@@ -1,0 +1,613 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  99,
+  112
+ ],
+ "pages_read": [
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes_seen": 98,
+ "items": [
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "1",
+   "quote": "ṣoḍaśa etāny は AKVy により ṣoḍaśâitāny に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 302,
+   "pradhan_line": 7,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "ṣoḍaśa etānyeva",
+   "new": "ṣoḍaśaitānyeva",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "sandhi; marker on 心も、この同じ十六〔種〕 in the 本論 translation (PDF p.94-95).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "2",
+   "quote": "rūprāptaṃ は平川索引により rūpāptaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 302,
+   "pradhan_line": 11,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "ekaṃ ca tadrūpāptaṃ ca ekarūpāptam",
+   "new": "ekaṃ ca tadrūpāptaṃ ca ekarūpāptam",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reads rūprāptaṃ (misprint in Pradhan print per the book); our transcription already has rūpāptaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "4",
+   "quote": "rūpārūpyāvacarāṇi は rūpārūpyāvacarāḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 5,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "evaṃ rūpārūpyāvacarāṇi",
+   "new": "evaṃ rūpārūpyāvacarāḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "5",
+   "quote": "dvādaśadharmasya はチベット訳、平川索引により dvādaśavidhasya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 18,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "dvādaśadharmasya vijñānasyālambanaṃ",
+   "new": "dvādaśavidhasya vijñānasyālambanaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 4: D. dvādaśavidhasya.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "6",
+   "quote": "jñātavyam は AKVy により vijñātavyam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 22,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "iti jñātavyam / sukhendriyālambanālambane",
+   "new": "iti vijñātavyam / sukhendriyālambanālambane",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 6: Y. vijñātavyam.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "7",
+   "quote": "sukhendriyālambanālambanaṃ は sukhendriyālambanam と訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 303,
+   "pradhan_line": 23,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "tat punaḥ sukhendriyālambanālambanaṃ dvādaśavidhaṃ",
+   "new": "tat punaḥ sukhendriyālambanaṃ dvādaśavidhaṃ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "The twelvefold consciousness is the one having sukhendriya as object (cf. 303,20).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 100,
+   "printed_page": "163",
+   "note": "8",
+   "quote": "dvāvaśa- は AKVy により dvādaśa- と訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 1,
+   "cited_ref": "(4) 随眠の随増 本論 (AKBh 302,4)",
+   "old": "tasyaiva dvādaśavidhasyārūpyāvacarasya",
+   "new": "tasyaiva dvādaśavidhasyārūpyāvacarasya",
+   "already": true,
+   "evidence": [
+    "Yaśomitra",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reads dvāvaśa-; our transcription already dvādaśa-.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 103,
+   "printed_page": "168",
+   "note": "1",
+   "quote": "sa muhyati は sammuhyati に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 304,
+   "pradhan_line": 12,
+   "cited_ref": "(6) 十随眠が起こる順序 本論 (AKBh 304,11)",
+   "old": "satyeṣu sa muhyati",
+   "new": "satyeṣu saṃmuhyati",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 103,
+   "printed_page": "168",
+   "note": "2",
+   "quote": "mohākāṅkṣā は MS. により mohāt kāṅkṣā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 13,
+   "cited_ref": "(6) 十随眠が起こる順序 本論 (AKBh 304,11)",
+   "old": "mārgastataḥ mohākāṅkṣā",
+   "new": "mārgastataḥ mohāt kāṅkṣā",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "kārikā 32c; Pradhan fn 11: Ms. mohātkāṃkṣāṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 103,
+   "printed_page": "168",
+   "note": "3",
+   "quote": "mithyāśramaṇacittānāṃ は両漢訳とチベット訳により mithyāśravaṇacintāyā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 304,
+   "pradhan_line": 16,
+   "cited_ref": "(6) 十随眠が起こる順序 本論 (AKBh 304,11)",
+   "old": "mithyāśramaṇacittānāṃ",
+   "new": "mithyāśravaṇacintāyā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "translated 邪に聞き、〔邪に〕考察を加えることから.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 104,
+   "printed_page": "170",
+   "note": "1",
+   "quote": "ayoniśo manaskārāt は ayoniśomanaskārāt に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 305,
+   "pradhan_line": 16,
+   "cited_ref": "(7) 煩悩が起こる原因 本論 (AKBh 305,14)",
+   "old": "ayoniśo manaskārāt kleśaḥ",
+   "new": "ayoniśomanaskārāt kleśaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "kārikā 34c.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 104,
+   "printed_page": "170",
+   "note": "2",
+   "quote": "ayoniśo manaskāra は ayoniśomanaskāra に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 305,
+   "pradhan_line": 18,
+   "cited_ref": "(7) 煩悩が起こる原因 本論 (AKBh 305,14)",
+   "old": "tatra cāyoniśo manaskāra,",
+   "new": "tatra cāyoniśomanaskāra,",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 104,
+   "printed_page": "171",
+   "note": "3",
+   "quote": "kāmopadānaṃ は kāmopādānaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 4,
+   "cited_ref": "4(1) 漏・暴流・軛・取の総説 本論 (AKBh 306,1)",
+   "old": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "new": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reads kāmopadānaṃ; our transcription already correct.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 104,
+   "printed_page": "171",
+   "note": "4",
+   "quote": "dṛṣṭyupādānā は dṛṣṭyupādānaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 4,
+   "cited_ref": "4(1) 漏・暴流・軛・取の総説 本論 (AKBh 306,1)",
+   "old": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "new": "kāmopādānaṃ dṛṣṭyupādānaṃ",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints dṛṣṭyupādānā (fn 2: Ms. °pādānaṃ); our transcription already reads dṛṣṭyupādānaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 106,
+   "printed_page": "175",
+   "note": "1",
+   "quote": "rūpārūpyāvarā は平川索引により rūpārūpyāvacarā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 11,
+   "cited_ref": "4(2) 漏 本論 (AKBh 306,5)",
+   "old": "rūpārūpyāvarā avidyāvarjyā",
+   "new": "rūpārūpyāvacarā avidyāvarjyā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 106,
+   "printed_page": "175",
+   "note": "4",
+   "quote": "bhavāgra は平川索引により bhavāsrava に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 16,
+   "cited_ref": "4(2) 漏 本論 (AKBh 306,5)",
+   "old": "bhavāgra uktaḥ",
+   "new": "bhavāsrava uktaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "In the bracketed sentence [kiṃ punaḥ kāraṇaṃ ... samasyaiko bhavāgra uktaḥ]; translated まとめてひとつの有漏として説かれたのか.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 106,
+   "printed_page": "175",
+   "note": "5",
+   "quote": "sādharmyeṇaikatāḥ はチベット訳（...gcig tu byas）により sādharmyeṇaikīkṛtāḥ と訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 306,
+   "pradhan_line": 20,
+   "cited_ref": "4(2) 漏 本論 (AKBh 306,5)",
+   "old": "sādharmyeṇaikatāḥ",
+   "new": "sādharmyeṇaikīkṛtāḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reads sādharmyeṇai kṛtāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "181",
+   "note": "1",
+   "quote": "karmadṛṣṭibhyo は Wogihara 本の脚注を参考にし、チベット訳により kasmād dṛṣṭibhyo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 307,
+   "pradhan_line": 17,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "karmadṛṣṭibhyo niṣkṛṣṭam",
+   "new": "kasmād dṛṣṭibhyo niṣkṛṣṭam",
+   "already": false,
+   "evidence": [
+    "Wogihara",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "translated なぜ〔戒禁取は〕もろもろの見の中から〔特に〕抜き出されたのか; Pradhan fn 5: D. kasmāt punar etat.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "181",
+   "note": "2",
+   "quote": "kāmagṛddhaḥを kāmagardhaḥと訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 3,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "kāmagṛddhaḥ",
+   "new": "kāmagardhaḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "translation gives 欲著 (kāmagardha).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "181",
+   "note": "3",
+   "quote": "°parigarddhaḥを平川索引の °parigṛddhaḥ との訂正にもかかわらず °parigardhaḥ とする。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 3,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "kāmaparigrahaḥ",
+   "new": "kāmaparigardhaḥ",
+   "already": false,
+   "evidence": [
+    "other: against Hirakawa index (°parigṛddhaḥ)"
+   ],
+   "stance": "emends",
+   "comment": "The book's base reads °parigarddhaḥ, our transcription (and Pradhan's print as OCR'd) has kāmaparigrahaḥ; the book adopts °parigardhaḥ, rejecting Hirakawa's °parigṛddhaḥ. Translated 欲執著 (kāmaparigardha).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 109,
+   "printed_page": "181",
+   "note": "4",
+   "quote": "tad anya- はチベット訳（des 'di'i）により tad asya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 4,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "tadanyacittaṃ",
+   "new": "tadasya cittaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "182",
+   "note": "6",
+   "quote": "bhavayogaḥ はチベット訳、AKVy により dṛṣṭiyogaḥ に訂正。ただし真諦訳は「有繫等亦如此」、玄奘訳は「有軛見軛應知亦爾」である。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 4,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "yāva- dbhavayogaḥ",
+   "new": "yāvad dṛṣṭiyogaḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Xuanzang and Paramārtha support bhava-; book follows Tib and AKVy. Our transcription has a stray hyphen+space at the line break (yāva- dbhavayogaḥ).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 110,
+   "printed_page": "182",
+   "note": "8",
+   "quote": "kāmā hy upādānam はチベット訳により kāmādyupādānam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 5,
+   "cited_ref": "4(4) 取 本論 (AKBh 307,12)",
+   "old": "kāmā hyupādānamapi",
+   "new": "kāmādyupādānamapi",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "1",
+   "quote": "smṛtāḥ. Gokhale 本 : matāḥ ; チベット訳 : bshad pa.",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 9,
+   "cited_ref": "(5) 語義解釈 本論 (AKBh 308,7), kārikā V.39",
+   "old": "tasmādanuśayāḥ smṛtāḥ",
+   "new": "tasmādanuśayāḥ matāḥ",
+   "already": false,
+   "evidence": [
+    "other: Gokhale (kārikā edition)",
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Kārikā V.39d. The note only reports Gokhale's matāḥ (= Pradhan fn 3 'G. matāḥ') and Tib bshad pa (which rather supports smṛtāḥ); it does not explicitly adopt matāḥ, though the translation reads 「随眠とみなされる」. Record as a reported kārikā variant, not a firm emendation.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "2",
+   "quote": "karaṇair は平川索引により kāraṇair に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 12,
+   "cited_ref": "4(5) 語義解釈 本論 (AKBh 308,7)",
+   "old": "ebhiḥ kāraṇairanuśayā",
+   "new": "ebhiḥ kāraṇairanuśayā",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints karaṇaiḥ; our transcription already kāraṇair.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "3",
+   "quote": "ṣaṅbhir は ṣaḍbhir に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 15,
+   "cited_ref": "4(5) 語義解釈 本論 (AKBh 308,7)",
+   "old": "ṣaḍbhirāyatanavraṇair",
+   "new": "ṣaḍbhirāyatanavraṇair",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reads ṣaṅbhir; our transcription already ṣaḍbhir.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "4",
+   "quote": "gratiprasravdhyā は AKVy により pratipraśrabdhyā に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 18,
+   "cited_ref": "4(5) 語義解釈 本論 (AKBh 308,7)",
+   "old": "pratiprasrabdhyā",
+   "new": "pratiprasrabdhyā",
+   "already": true,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book's base reads gratiprasravdhyā; the book prints pratipraśrabdhyā (ś presumably a misprint for s); our transcription already pratiprasrabdhyā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "6",
+   "quote": "tarhi はチベット訳 (de dag gis) により tair hi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 19,
+   "cited_ref": "4(5) 語義解釈 本論 (AKBh 308,7)",
+   "old": "tarhi tadvānuhyate",
+   "new": "tair hi tadvānuhyate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (Devanagari OCR) appears to read tairhi already; our transcription has tarhi.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 112,
+   "printed_page": "186",
+   "note": "7",
+   "quote": "nātimātrasamudācāriṇo 'pi は AKVy に従って nādhimātrasamudācāriṇo hi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 308,
+   "pradhan_line": 20,
+   "cited_ref": "4(5) 語義解釈 本論 (AKBh 308,7)",
+   "old": "nātimātra samudācāriṇo'pi yogā",
+   "new": "nādhimātrasamudācāriṇo hi yogā",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 9: Y. nādhimātra°.",
+   "audit": "kept"
+  }
+ ]
+}

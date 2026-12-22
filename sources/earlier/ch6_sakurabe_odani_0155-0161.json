@@ -1,0 +1,11 @@
+{"tag": "ch6_sakurabe_odani", "pages": [155, 161], "pages_read": [155, 156, 157, 158, 159, 160, 161], "notes_seen": 7,
+ "items": [
+  {"jp_page": 157, "printed_page": "137", "note": "1",
+   "quote": "tah は stah であろうか。",
+   "target": "AKBh", "kind": "replace",
+   "pradhan_page": 346, "pradhan_line": 15, "cited_ref": "AKBh, 346, 9 (section heading); note marker after 大徳妙音…欲［界］繫でもある",
+   "old": "kāmāvacare api taḥ", "new": "kāmāvacare api staḥ", "already": false,
+   "evidence": ["conjecture"],
+   "stance": "suggests",
+   "comment": "Note text printed on PDF p. 158 (printed 138); the marker (1) stands at the end of the bhāṣya translation of Bhadanta Ghoṣaka's view on p. 157. Pradhan prints अपि तः; the book suggests the dual verb staḥ ('the first two are also kāmāvacara')."}
+ ]}

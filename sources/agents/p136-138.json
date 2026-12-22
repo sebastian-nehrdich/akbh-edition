@@ -1,0 +1,239 @@
+{
+ "chunk": "p136-138",
+ "proposals": [
+  {
+   "page": 136,
+   "pradhan": "rūpaṃ cocyate'tajjātīyatvādityadoṣaḥ",
+   "proposed": "rūpaṃ cocyate tajjātīyatvād ity adoṣaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "3.23b line 6 (image checked): side blurred (Pradhan fn. 2), but '...cocyate tajjātīyatvād ityadoṣaḥ / sūtrābhiprāyas...' is legible enough; the MS never writes avagraha, so it cannot decide between Pradhan's 'te'taj-' and 'te taj-'; the reading is read from sense",
+    "tib": "de dang rigs mthun pa'i phyir gzugs zhes bya ba bzhin = 'called rūpa because it is of that kind' (tajjātīyatvāt, positive)",
+    "xuanzang": "如未變壞亦得色名，由種類同 = because of the same kind",
+    "paramartha": "譬如色未變壞亦說名色，由是變壞種類故 = because it belongs to the kind of what is broken",
+    "yasomitra": "y15067: yathā na ca tāvad rūpyate yad anāgataṃ rūpaṃ rūpyamāṇarūpajātīyatvād rūpam ity atideśaḥ",
+    "pradhan_fn": "none",
+    "other": "The sentence repeats the opening 'tajjātīyatvāt ... atideśaḥ' of the same segment; 'atajjātīyatvāt' ('because it is NOT of that kind') inverts the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "3.23b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "cocyate tajjātīyatvād (no avagraha written)",
+    "Tib": "de dang rigs mthun pa'i phyir",
+    "T1558": "由種類同",
+    "T1559": "由是變壞種類故",
+    "Yaś": "rūpyamāṇarūpajātīyatvād rūpam ity atideśaḥ"
+   },
+   "rationale": "Future rūpa is called rūpa because it is of the same kind as rūpa that is being 'broken'; all witnesses have the positive 'tajjātīyatvāt'. Pradhan's avagraha (his sign for elided a after e) yields 'a-tajjātīyatvāt', the opposite sense. If the avagraha in our base is a stray pencil mark rather than Pradhan's print, this item becomes a transcription note."
+  },
+  {
+   "page": 137,
+   "pradhan": "avidyā yāvajjātiḥ jarāmaraṇam /” tayor anāgatādhvavyavasthānaṃ naiṣṭavyamiti",
+   "proposed": "avidyā yāvaj jātijarāmaraṇam” iti / atha vā jātijarāmaraṇāṅgayor anāgatādhvavyavasthānaṃ naiṣṭavyam iti",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "3.25a line 4 (image checked): 'avidyā yāvajjātiḥ jarāmaraṇāṅgayor anāgatādhvavyavasthānaṃ naiṣṭavyam iti trikāṇḍa...' — no 'tayor', no 'atha vā'; the MS's 'jarāmaraṇāṅgayor' is the subject of the second sentence, the end of the sūtra quotation is missing",
+    "tib": "s5038: yang na skye ba dang rga shi'i yan lag dag ma 'ongs pa'i dus su rnam par gzhag par mi 'dod par bya dgos pas = atha vā jātijarāmaraṇāṅgayor ...; sūtra quote s5035: ma rig pa nas rga shi'i bar",
+    "xuanzang": "或應不許二在未來 (或 = atha vā)",
+    "paramartha": "復次生老死二分，勿許未來世攝 (= jātijarāmaraṇāṅgayoḥ)",
+    "yasomitra": "y15185 uktaṃ ca avidyā yāvaj jātijarāmaraṇam iti. y15186 atha veti vistaraḥ. y15187-88 atha jātijarāmaraṇāṅge 'pi pratītyasamutpanne iṣṭe. tayor anāgatādhvavyavasthānaṃ naiṣṭavyam iti kṛtvā",
+    "pradhan_fn": "fn. 8: MS yāvajjātiḥ jarāmaraṇāṅgayoḥ; Y. yāvajjātijarāmaraṇam; tayoḥ. Or is one jarāmaraṇaṃ dropped between yāvajjātiḥ and jarāmaraṇāṅgayoḥ?",
+    "other": "Pradhan took 'tayor' from Yaśomitra's paraphrase, which is Yaśomitra's own resumption after his pratīka 'atha vā'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.25a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "avidyā yāvajjātiḥ jarāmaraṇāṅgayor anāgatādhva...",
+    "Tib": "yang na skye ba dang rga shi'i yan lag dag",
+    "T1558": "或應不許二在未來",
+    "T1559": "復次生老死二分",
+    "Yaś": "atha veti vistaraḥ"
+   },
+   "rationale": "The bhāṣya gives a second horn: either future dharmas are pratītyasamutpanna (against Pūrṇāśa), or (atha vā) birth and old age-and-death must not be placed in the future, which breaks the three-period scheme. Yaśomitra's pratīka 'atha vā', Tibetan 'yang na', Xuanzang 或 and Paramārtha 復次 all show the alternative, and Tibetan/Paramārtha/the MS name 'jāti-jarāmaraṇa-aṅgayor'. The MS reading looks like an eye-skip from the first 'jāti' to the second ('yāvaj jāti[jarāmaraṇam iti atha vā jāti]jarāmaraṇāṅgayor'); the exact wording of the sūtra quote is less certain than the 'atha vā ...aṅgayor' sentence."
+  },
+  {
+   "page": 137,
+   "pradhan": "saṃskārādīnāmanutpādo na kadācidapratītyānyadvā pratītyāto nitya",
+   "proposed": "saṃskārādīnāṃ samutpādo na kadācid apratītyānyad vā pratītya, ato nitya",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "3.25a line 8 (image checked): '...pratītya saṃskārādīnāṃ samutpādo na kadācid apratītyānyad vā pratītyāto...' — clearly 'sa-mu-tpā-do', not 'anutpādo'",
+    "tib": "rtag tu ma rig pa la sogs pa dag la brten nas 'du byed la sogs pa ... 'byung gi = saṃskāras etc. arise (positive)",
+    "xuanzang": "行等常緣無明等起 = saṃskāras etc. always arise conditioned by avidyā etc.",
+    "paramartha": "恒緣無明等行等得生",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The Mahīśāsaka claim to be accepted is that arising of saṃskāras etc. always depends on avidyā etc., never on nothing or something else; 'anutpādaḥ' (non-arising) contradicts the whole sentence."
+   },
+   "ms_ref": [
+    {
+     "side": "3.25a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃskārādīnāṃ samutpādo",
+    "Tib": "'du byed la sogs pa ... 'byung",
+    "T1558": "行等常緣無明等起",
+    "T1559": "行等得生",
+    "Yaś": "—"
+   },
+   "rationale": "The fixed law that is called 'permanent' in the acceptable sense is that saṃskāras etc. always ARISE in dependence on avidyā etc.; Pradhan's 'anutpādo' says they never arise and makes nonsense of 'na kadācid apratītya'. The MS clearly reads 'samutpādo', and all three translations render arising."
+  },
+  {
+   "page": 138,
+   "pradhan": "utpanna utpadyata ityaniṣṭhā'san purā'pi vā //",
+   "proposed": "utpanna utpadyata ity aniṣṭhā san purāpi vā //",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "3.26a lines 2-3 (image checked): '...utpanna utpadyata ity aniṣṭhā [daṇḍa-like stroke?] san pra-/rāpi vā' — the MS writes no avagraha, so 'ṣṭhā san' and 'ṣṭhā'san' look the same; there seems to be a stroke after aniṣṭhā, which would favour 'san'",
+    "tib": "'on te snga na yod na'ang rung = 'or [let it be that] it exists before' (yod = san)",
+    "xuanzang": "或先有非有 (ambiguous)",
+    "paramartha": "無窮由已有 (existing already)",
+    "yasomitra": "y15282 san purāpi veti. vāśabdo matavikalpārthaḥ. yadi bhavatāṃ sann utpadyata iti pakṣaḥ, asmākam api sann utpadyate...; y15294 apare: aniṣṭhā san purāpi veti",
+    "pradhan_fn": "none",
+    "other": "Pāda b already has 'atha san'; pāda d gives the alternative 'or [the thing] exists already before', not 'non-existent before'."
+   },
+   "ms_ref": [
+    {
+     "side": "3.26a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "ityaniṣṭhā san pra-/rāpi vā (no avagraha)",
+    "Tib": "'on te snga na yod na'ang rung",
+    "T1559": "由已有",
+    "Yaś": "san purāpi veti"
+   },
+   "rationale": "Pradhan's avagraha divides 'aniṣṭhā asan', but both of Yaśomitra's explanations read 'san purāpi vā' and the Tibetan has 'yod' (existent). The verse argues against the śābdika: if what exists arises, there is infinite regress, or [the thing] exists already before; 'asan' contradicts this. The metre is the same either way."
+  },
+  {
+   "page": 138,
+   "pradhan": "prādurbhāvārthaḥ / tāṃ tāṃ kāraṇa",
+   "proposed": "prādurbhāvārthaḥ / etad uktaṃ bhavati — tāṃ tāṃ kāraṇa",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "3.26a line 6 (image checked): '...utpūrvaḥ padiḥ prādurbhāvārthaḥ / etad uktaṃ bhavati tāṃ tāṃ kāraṇasāma-' — 'etaduktaṃ bhavati' clearly written",
+    "tib": "s5091: 'di skad du ... zhes bshad pa yin no = etad uktaṃ bhavati ... iti",
+    "xuanzang": "此說種種緣和合已 ... 是緣起義 (此說 = 'this says')",
+    "paramartha": "此句說如此義 = 'this phrase says this meaning'",
+    "yasomitra": "not commented (y15339 quotes 'tāṃ tāṃ sāmagrīṃ pratīti')",
+    "pradhan_fn": "fn. 12-14 concern kāraṇa, sāmagrīṃ, samavāyenotpādaḥ; nothing on the omission",
+    "other": "The 'iti' after 'pratītyasamutpāda' closes a summary that needs an introducing phrase."
+   },
+   "ms_ref": [
+    {
+     "side": "3.26a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "etad uktaṃ bhavati tāṃ tāṃ",
+    "Tib": "'di skad du ... zhes bshad pa yin no",
+    "T1558": "此說",
+    "T1559": "此句說如此義"
+   },
+   "rationale": "After the word-by-word analysis, the summary 'tāṃ tāṃ kāraṇasāmagrīṃ prati ... pratītyasamutpāda iti' is introduced by 'etad uktaṃ bhavati' in the MS, and all three translations render that phrase. Pradhan apparently skipped it."
+  },
+  {
+   "page": 138,
+   "pradhan": "itau sādhava ityā anavasthāyinaḥ /",
+   "proposed": "itau sādhava ityā anavasthāyinaḥ / saṃ samavāyārthaḥ /",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "3.26a lines 5-6 (image checked): '...pratir vīpsārthaḥ / itau sādhava i-/tyā anavasthāyinaḥ / utpūrvaḥ padiḥ prādurbhāvārthaḥ /' — no gloss on sam; the MS agrees with Pradhan",
+    "tib": "s5089: sam ni 'du ba'i don yin no (placed before the itya gloss)",
+    "xuanzang": "參是聚集義 (after the itya gloss, before ut and pad)",
+    "paramartha": "三以聚集為義",
+    "yasomitra": "y15336 samupasargaḥ samavāyārthaṃ dyotayati — worded as Yaśomitra's own gloss, not as a pratīka; this could mean that his bhāṣya lacked the phrase",
+    "pradhan_fn": "none",
+    "other": "The final paraphrase 'ityānāṃ samavāyenotpādaḥ' uses the sense of sam ('samavāya'); the word-by-word analysis glosses prati, itya, ut and pad but leaves out sam."
+   },
+   "ms_ref": [
+    {
+     "side": "3.26a",
+     "line": 5
+    },
+    {
+     "side": "3.26a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "omits (itau sādhava ityā anavasthāyinaḥ / utpūrvaḥ padiḥ)",
+    "Tib": "sam ni 'du ba'i don yin no",
+    "T1558": "參是聚集義",
+    "T1559": "三以聚集為義",
+    "Yaś": "samupasargaḥ samavāyārthaṃ dyotayati"
+   },
+   "rationale": "All three translations gloss 'sam' as 'coming together' in this alternative etymology, and the closing paraphrase depends on it ('samavāyena'). The MS and Pradhan lack it, and Yaśomitra supplies it in his own words. So it may be a translators' and commentator's completion rather than a loss from the Sanskrit. The wording of any restored phrase is conjectural."
+  },
+  {
+   "page": 138,
+   "pradhan": "pratiḥ prāptyartha eti gatyarthaḥ",
+   "proposed": "pratiḥ prāptyartha itir gatyarthaḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "3.25b line 2 (image checked): 'pratiḥ prāptyartha [initial e] ti gatyarthaḥ' — the initial vowel has the same hooked shape as the initial e of 'eṣa' in 'na yukta eṣa padārthaḥ' (line 3); no repha on ga. The MS supports Pradhan's 'eti'",
+    "tib": "s5052: i ti ni 'gro ba'i don to (transliterates 'iti', not 'eti')",
+    "xuanzang": "醫底界是行義 (醫底 = i-ti, 'the root iti')",
+    "paramartha": "s5088 uses 一底也 for itya; no rendering of this sentence",
+    "yasomitra": "y15219 itir gatāv iti. y15220 dhātvarthaḥ; y15223 ... ayam itir gatyartham ujjhitvā prāptyartham āpadyate",
+    "pradhan_fn": "none",
+    "other": "The parallel 'padiḥ sattārthaḥ' names the root with the -i/-ti citation form (padi-), so 'itiḥ' for the root i fits the pattern; 'eti' would cite a finite form."
+   },
+   "ms_ref": [
+    {
+     "side": "3.25b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "eti gatyarthaḥ",
+    "Tib": "i ti ni 'gro ba'i don",
+    "T1558": "醫底界是行義",
+    "Yaś": "itir gatāv iti; ayam itir"
+   },
+   "rationale": "The root is named 'itiḥ' by Yaśomitra, transliterated 'i ti' by the Tibetan and 醫底(界) by Xuanzang, which parallels 'padiḥ' a line later. The MS has 'eti', which could be an old variant (citing the verb form), so this is only possible."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 136,
+   "base": "hetuphalabhavāt",
+   "probably": "hetuphalabhāvāt (MS 3.23b l.9 hetuphalabhāvāt; Yaś y15069 hetuphalabhāvād iti)"
+  },
+  {
+   "page": 136,
+   "base": "dvādaśaṅgānī\"tyetadutsūtram",
+   "probably": "dvādaśāṅgānī\"ty etad utsūtram"
+  },
+  {
+   "page": 137,
+   "base": "nāmotpatturbha̭vatīti",
+   "probably": "nāmotpattur bhavatīti (stray mark under bha)"
+  },
+  {
+   "page": 136,
+   "base": "sūtre'nyathā' nirdeśāt",
+   "probably": "sūtre 'nyathā nirdeśāt (stray ')"
+  }
+ ],
+ "notes": "Side 3.23b (Pradhan p. 136, s4973-4990) is blurred, as Pradhan's fn. 2 says; s4982 'tajjātīyatvāt tat tatraivātideśo' cannot be checked on the image (Tib 'de kho na bzhin du mthun par bsgres pa' might suggest 'tadvad evātideśaḥ', but this is left unproposed). s4988 'na caivaṃ saty avyavasthā bhavanty apekṣābhedāt': the plural 'bhavanti' does not agree with 'avyavasthā' (Yaś y15071 has 'avyavasthānaṃ bhavati', Tib singular), but the MS (3.23b l.9) seems to have a broad 'ntya' conjunct, so it supports Pradhan. I did not propose a change. s5013 Pradhan (and the MS) put a daṇḍa before 'yata eṣām aparipūrṇo nirdeśaḥ syāt', which belongs to the preceding 'na hi ... nirdiśyante' (Tib and Paramārtha make one sentence). This is a minor punctuation point, not proposed. s5020 'tad evāṅgaṃ vyavasthāpayitum' (no governing word) is as in the MS. s5025 'yathānirdeśam eva' is the MS reading (Y. yathānirdeśa eva). s5051 'asamartho' is the MS reading and Tib 'nus pa med' supports it against Y. 'asambandho'. s5092 'kalpyate' is the MS reading (Y. yujyate). s5077 needs a break before 'bhavatīty eṣa kartā' (Tib 'skye'o zhes bya ba 'di ni byed pa po'); Pradhan's run-on is not strictly wrong. s5033 'nonyathā' is as in the MS (standard nānyathā), a sandhi matter. The alignment is reliable here, apart from Tib s5021 merging s5021-5025 and Xuanzang s5011 merging s5011-5014."
+}

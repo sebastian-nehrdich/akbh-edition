@@ -1,0 +1,67 @@
+{
+ "tag": "ch12_genten",
+ "pages": [
+  169,
+  182
+ ],
+ "pages_read": [
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182
+ ],
+ "notes_seen": 11,
+ "items": [
+  {
+   "jp_page": 169,
+   "printed_page": "一六七",
+   "note": "2",
+   "quote": "原文 abhidyamānaḥ は、他の諸本によっても、少しあとに出て来る同様な文節から見ても、bhidyamānaḥ の誤まりに違いない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 10,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "sa punarbhidyamānaḥ ṣaḍ vedanākāyāḥ",
+   "new": "sa punar bhidyamānaḥ ṣaḍ vedanākāyāḥ",
+   "already": true,
+   "evidence": [
+    "parallel",
+    "other: other editions"
+   ],
+   "stance": "emends",
+   "comment": "Vedanā section (AKBh 1.14): the book's base text read 'sa punar abhidyamānaḥ'; it corrects to bhidyamānaḥ after the parallel saṃjñā sentence (p.10 l.16-17 'sa punarbhidyamānaḥ ṣaṭ saṃjñākāyā'). Our transcription and Pradhan's Devanagari print as OCR'd (स पुनर्भिद्यमानः) already read bhidyamānaḥ, so 'new' only separates the words; no textual change needed.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 178,
+   "printed_page": "一七四",
+   "note": "text",
+   "quote": "しかし語源解釈としては、「心・心所の〔起こり〕来ること（āya）を拡げる（tanvati）から処（āyatana）である」と〔解釈する〕。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 13,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "cittacaittānāmāyaṃ tanvantīti āyatanāni",
+   "new": "cittacaittānām āyaṃ tanvatīti āyatanam",
+   "already": false,
+   "evidence": [
+    "other: form quoted in the translation"
+   ],
+   "stance": "doubts",
+   "comment": "The translation glosses the verb as 'tanvati' and the noun as singular āyatana, against Pradhan's 'āyaṃ tanvantīti āyatanāni'. No note; 'tanvati' is not a regular present form (3sg would be tanoti), so this is most likely a misprint in the book for tanvanti and not a deliberate reading. Recorded only as uncertain.",
+   "audit": "added"
+  }
+ ]
+}

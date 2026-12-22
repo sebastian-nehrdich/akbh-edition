@@ -1,0 +1,87 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 20,
+ "items": [
+  {
+   "jp_page": 59,
+   "printed_page": "",
+   "note": "text",
+   "quote": "ṣaṣṭhāśrayaprasiddhyartham dhātavo ’ṣṭādaśa smṛtāḥ//",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 11,
+   "pradhan_line": 24,
+   "cited_ref": "[D] pp. 11-12",
+   "old": "ṣaṣṭhāśrayaprasiddhayarthaṃ",
+   "new": "ṣaṣṭhāśrayaprasiddhyarthaṃ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.17cd. The book's apparatus records no variant for D (Pradhan), so the difference is probably an error of our e-text (Devanagari ddhya read as ddhaya), not of Pradhan's print. The same e-text error recurs in the bhāṣya (tadāśrayaprasiddhayarthaṃ). Audit: verified on image (PDF 59); book prints ṣaṣṭhāśrayaprasiddhyartham, no D variant noted.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "",
+   "note": "1",
+   "quote": "prāk pañca vārtamānārthyād¹ ... 1 A varta°; D, E vārtta°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 15,
+   "pradhan_line": 22,
+   "cited_ref": "[D] pp. 15-16",
+   "old": "prāk pañca vārttamānārthyāt",
+   "new": "prāk pañca vārtamānārthyāt",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.23a. The book's text reads vārtamāna° with a single t and notes D (Pradhan) and E (Shastri) as vārtta°, A (La Vallée Poussin) as varta°. The adopted reading is presumably Gokhale's MS kārikā text (B). Orthographic only (doubling of t after r). Audit: verified on image (PDF 65): book text vārtamānārthyād, note 1 'A varta°; D, E vārtta°'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 65,
+   "printed_page": "",
+   "note": "2",
+   "quote": "bhautikārthyāc² catuṣṭayam/ ... 2 F, G °ārthāc",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 16,
+   "pradhan_line": 2,
+   "cited_ref": "[D] pp. 15-16",
+   "old": "bhautikāthyañcittuṣṭayam",
+   "new": "bhautikārthyāc catuṣṭayam",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1.23b. The book's apparatus gives only F, G (Vyākhyā editions) °ārthāc, so it treats D (Pradhan) as reading bhautikārthyāc catuṣṭayam. Our e-text (and its Devanagari OCR भौतिकाथार्य्याच्चतुष्टयम्) is garbled here; the correction may concern our transcription rather than Pradhan's print. Audit: verified on image (PDF 65); Pradhan's printed Devanagari line 2 of p.16 is garbled in our OCR too.",
+   "audit": "kept"
+  }
+ ],
+ "remarks": "Audit: re-read all 14 spreads (kārikās I.15-28). Compared every kārikā on the page images with our Pradhan text pp.10-18: all others agree (differences only in sandhi/spacing or saṃ/sam). Apparatus notes on 58 (F atha), 59 (G dhi, tan), 68 (G °pratispakṣas), 70 (A,B °niśrayaḥ) concern other editions with D agreeing with the book, so not recorded. 註 on 57, 61, 62, 65, 66, 67, 68 (Sakurabe on dharmaskandha size: interpretation), 70 concern Chinese/Tibetan translations, no AKBh readings. Nothing added, corrected or removed."
+}

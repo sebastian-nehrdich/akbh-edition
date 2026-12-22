@@ -1,0 +1,166 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  281,
+  294
+ ],
+ "pages_read": [
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 283,
+   "printed_page": "二六九",
+   "note": "1",
+   "quote": "梵文は「いかん。他〔の業〕を造る」(kimanyat karoti) となっているが、チベット訳及び漢訳を参照して梵文を trividham-anyat karoti と訂正した。但し漢訳には「種類」vidham に当る語がないから、trīn anyat karoti とした方がもとの梵文に近いかも知れない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 230,
+   "pradhan_line": 26,
+   "cited_ref": "",
+   "old": "kimanyatkaroti",
+   "new": "trividhamanyatkaroti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Note marker is in the translation before p.281 (p.280); the note itself is printed on p.283. The book adopts trividham anyat karoti, but adds that trīn anyat karoti might be closer to the original since the Chinese lacks a word for vidham."
+  },
+  {
+   "jp_page": 285,
+   "printed_page": "二七一",
+   "note": "1",
+   "quote": "チベット訳でも『称友疏』の引用でも、「定と不定との」となっている。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 231,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "karmākṣipatyaniyataṃ niyataṃ ca",
+   "new": "karmākṣipati niyatam aniyataṃ ca",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Marker (1) on p.283 at 「不定と定との」 in the translation of the bhāṣya. The book translates Pradhan's order and only notes that Tib and Yaśomitra's quotation have niyata before aniyata."
+  },
+  {
+   "jp_page": 285,
+   "printed_page": "二七一",
+   "note": "2",
+   "quote": "梵文『倶舎論』では「のみ」(eva) が「また」(ca) になっていたが、チベット訳『倶舎論』は「のみ」になっている。「のみ」ならば、引業はすべて順生業でなければならないことになる。玄奘が「順生等」と訳したのは、「のみ」ではない、ということを表わしたのであろう。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 231,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "upapadyavedanīyena ca tasyākṣepāt",
+   "new": "upapadyavedanīyenaiva tasyākṣepāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "doubts",
+   "comment": "Marker in the Vyākhyā section, where Yaśomitra's lemma reads eva. The bhāṣya translation (p.284) keeps 「また」 = ca. Tib supports eva, Xuanzang 「順生等」 suggests not eva. Pradhan fn. 10: Y. eva. Book does not decide."
+  },
+  {
+   "jp_page": 287,
+   "printed_page": "二七三",
+   "note": "1",
+   "quote": "梵文 yatra をシャーストリ本のように、yat と訂正して読む。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 232,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tayoścāpi yatra ghātikaṃ",
+   "new": "tayoścāpi yad ghātikaṃ",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) on p.286 at 「それら〔二人〕をともに害するところの業は」 in the bhāṣya translation."
+  },
+  {
+   "jp_page": 290,
+   "printed_page": "二七六",
+   "note": "3",
+   "quote": "「かの (tasya)」は「或る (yasya)」の誤りではないかと思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 232,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "tasya vā karmaṇo yā bhūmiḥ",
+   "new": "yasya vā karmaṇo yā bhūmiḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Marker (3) on p.287 at 「かの善或は不善の〔すでに造られた〕業に」 in the bhāṣya translation."
+  },
+  {
+   "jp_page": 290,
+   "printed_page": "二七六",
+   "note": "2",
+   "quote": "荻原本の śaṇḍhasya は、シャーストリ本に拠って ṣaṇḍhasya と訂正する。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 232,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "yathā ṣaṇḍhasya gavām",
+   "new": "yathā ṣaṇḍhasya gavām",
+   "already": true,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on p.287 at 「黄門」 in the bhāṣya translation, but the correction is of Wogihara's text (Vyākhyā edition); Pradhan already reads ṣaṇḍhasya."
+  },
+  {
+   "jp_page": 290,
+   "printed_page": "二七六",
+   "note": "4, 5",
+   "quote": "梵文『倶舎論』にはこの語を欠くが、チベット訳と両漢訳にはある。註(1)参照。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 232,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "yathā saṃghastrīvādasamudācārād",
+   "new": "yathā bhikṣoḥ saṃghastrīvādasamudācārād",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Markers (4) at 「伝説する」 and (5) at 「或る一人の比丘が」 in the Vyākhyā section on p.288. The note says the AKBh Sanskrit lacks these words while Tib and both Chinese translations have them (Xuanzang 有苾芻, Paramārtha 如伝説有一比丘; see note 1). No emendation is printed; the 'new' form with bhikṣoḥ is only illustrative."
+  }
+ ]
+}

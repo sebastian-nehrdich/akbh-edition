@@ -1,0 +1,67 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  29,
+  42
+ ],
+ "pages_read": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "notes_seen": 18,
+ "items": [
+  {
+   "jp_page": 35,
+   "printed_page": "一九",
+   "note": "2",
+   "quote": "(2) 括弧の中はチベット訳に拠って補った。 [refers to the translation p. 7 (PDF 23): 〔其『火』があるときには〕それら〔薪等〕は再び顕われないからである。]",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 193,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "teṣāṃ punaradarśanāt",
+   "new": "tasmin sati teṣāṃ punaradarśanāt",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Funahashi supplies from the Tibetan 'when that [fire] is present' before teṣāṃ punar adarśanāt; he gives no Sanskrit, so 'tasmin sati' (or agnau sati) is our retroversion. Note text is on PDF 35, the marker in the AKBh translation on PDF 23. Audit: rechecked on the image; notes 1, 3-5, 7-18 on PDF 35-37 concern Xuanzang, the Guangji/Kokuyaku, or Yaśomitra's Vyākhyā (Wogihara ed.; markers 9-18 sit in the 称友疏 section PDF 27-34), so not recorded. Note 17 corrects the Vyākhyā's tejo-dhātur to tejo-dhātum after the AKBh, which already reads tejodhātuṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 36,
+   "printed_page": "二〇",
+   "note": "6",
+   "quote": "(6) プラダン本の -saṁbandhā を、シャーストリ本によって -saṁbandhād と訂正する。 [marker at 草等の火と結合することに由って、燃焼から生じた諸の性質が起る, PDF 25]",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 194,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "ghāsādyagnisaṃbandhā guṇāḥ",
+   "new": "ghāsādyagnisaṃbandhād guṇāḥ",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Ablative 'from contact of grass etc. with fire'. Pradhan prints ghāsā(1)gnisaṃbandhā with fn. MS ghātā; our transcription has ghāsādyagni-.",
+   "audit": "kept"
+  }
+ ],
+ "audit_notes": "Range 29-42: PDF 29-35 = Vyākhyā translation, 35-37 = notes 1-18 to §1 (only 2 and 6 concern the AKBh), 38-41 = AKBh 194.14-195 translation with markers (1)-(7), 41-42 = Vyākhyā with markers (8)-(14); the notes to those markers are printed on PDF 47 (next chunk, already audited there)."
+}

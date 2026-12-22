@@ -1,0 +1,11 @@
+{"tag": "kk_123", "pages": [323, 336], "pages_read": [323,324,325,326,327,328,329,330,331,332,333,334,335,336], "notes_seen": 0,
+ "items": [
+  {"jp_page": 329, "printed_page": "647", "note": "text",
+   "quote": "(VI. 13) gaṇanā 'nugamaḥ sthanaṃ lakṣaṇā 'tha vivartanā / pariśuddhiś ca ṣoḍheyam ānāpānasmṛtir matā // ... (English résumé: neither V.32 nor VI.13 of Gokhale's text is found in the Tibetan kārikā or Xuanzang's 本頌; 'it may be assumed that only 598 kārikās were in the original')",
+   "target": "uncertain", "kind": "replace",
+   "pradhan_page": 340, "pradhan_line": 13, "cited_ref": "Gokhale VI.13; T. vol. 29. 270c (Paramārtha), 118b (Xuanzang)",
+   "old": "lakṣaṇā'rthavivarttanā", "new": "lakṣaṇātha vivartanā", "already": false,
+   "evidence": ["other: Gokhale's kārikā text (quoted)"], "stance": "doubts",
+   "comment": "Outside the volume's own range (Pradhan pp. 1-191). The résumé quotes Gokhale's text of AKK VI.13 only to argue that the verse is not an original kārikā (absent in Tib and Xuanzang); Pradhan already presents it as a saṃgrahaśloka. The quoted wording ('tha vivartanā, against Pradhan's 'rthavivarttanā) is Gokhale's, not a reading argued by the book; 'sthanaṃ' is a misprint for sthānaṃ. Recorded as uncertain only; most likely not a text-critical position of the book. The parallel quote of V.32 (Pradhan p. 303, 'duḥkhahetudṛgabhyaheyā ... pañca 'sta') differs from Pradhan only by misprints in the résumé (abhyāsa, aṣṭa), so it is not recorded.",
+   "audit": "added"}
+ ]}

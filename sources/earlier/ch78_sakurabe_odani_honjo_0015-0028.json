@@ -1,0 +1,239 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  15,
+  28
+ ],
+ "pages_read": [
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "notes_seen": 90,
+ "items": [
+  {
+   "jp_page": 15,
+   "printed_page": "6",
+   "note": "7",
+   "quote": "prajñādṛṣṭiḥ は prajñā dṛṣṭiḥ に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 391,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 391.2 section (本論)",
+   "old": "laukikī prajñādṛṣṭiḥ",
+   "new": "laukikī prajñā dṛṣṭiḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note to the bhāṣya 'eṣā ṣaḍvidhā laukikī prajñā dṛṣṭiḥ' (これら六種の世間的な慧は見である)."
+  },
+  {
+   "jp_page": 18,
+   "printed_page": "13",
+   "note": "1",
+   "quote": "-saṃvṛtigrahāt は AKVy, 613, 3により -sāṃvṛtagrahāt に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 392,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh, 391,15 section",
+   "old": "ghaṭapaṭastrīpuruṣādisaṃvṛtigrahāt",
+   "new": "ghaṭapaṭastrīpuruṣādisāṃvṛtagrahāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Following the lemma in AKVy 613.3; translation 世俗の〔事物〕を捉える."
+  },
+  {
+   "jp_page": 18,
+   "printed_page": "13",
+   "note": "5",
+   "quote": "-mārgaḥ saṃvṛti- は -mārgasaṃvṛti- に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 393,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh, 391,15 section",
+   "old": "dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ",
+   "new": "dharmānvayajñānamārgasaṃvṛtijñānebhyaḥ",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (OCR) seems to read mārga-saṃvṛti- across a line break; our transcription has mārgaḥ saṃvṛti-."
+  },
+  {
+   "jp_page": 18,
+   "printed_page": "13",
+   "note": "7",
+   "quote": "-samaya-mukta- は -samayavimukta- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 393,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh, 391,15 section",
+   "old": "śraddhādhimuktasamayamuktamārgeṇa",
+   "new": "śraddhādhimuktasamayavimuktamārgeṇa",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (per Devanagari OCR) may already read samayavimukta; our transcription has samayamukta."
+  },
+  {
+   "jp_page": 18,
+   "printed_page": "13",
+   "note": "8",
+   "quote": "平川索引により -pratikṣā- は -pratipakṣā- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 393,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 391,15 section",
+   "old": "kāmadhāturdhvadhātupratikṣālambanatvāttayoḥ",
+   "new": "kāmadhātūrdhvadhātupratipakṣālambanatvāttayoḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Also normalises kāmadhāturdhva- to kāmadhātūrdhva- (our transcription error); the book's correction concerns pratikṣā > pratipakṣā."
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "17",
+   "note": "2",
+   "quote": "tayo viśeṣaḥ は平川索引により tayor viśeṣaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 394,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 394,4 section",
+   "old": "tayorviśeṣaḥ",
+   "new": "tayor viśeṣaḥ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription (and the Devanagari OCR of Pradhan) already reads tayorviśeṣaḥ; the book implies Pradhan printed tayo viśeṣaḥ."
+  },
+  {
+   "jp_page": 20,
+   "printed_page": "17",
+   "note": "3",
+   "quote": "yāvat はチベット訳と AKVy により yat tāvat に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 394,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 394,4 section",
+   "old": "ataevoktaṃ \"yāvat 3 jñānaṃ'",
+   "new": "ataevoktaṃ \"yat tāvat jñānaṃ'",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's own fn. 3 reports Y. yat tāvaj-; translation まず凡そ智なるものは見でもある."
+  },
+  {
+   "jp_page": 23,
+   "printed_page": "22",
+   "note": "1",
+   "quote": "AKBh では mārga-jñānaṃ の後に置かれている paracitta-jñānaṃ を平川索引によりここに移す。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 394,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh, 394,14",
+   "old": "saṃvṛtijñānaṃ duḥkhajñānaṃ samudāyajñānaṃ nirodhajñānaṃ mārgajñānaṃ paracittajñānaṃ 4 kṣayajñānam",
+   "new": "saṃvṛtijñānaṃ paracittajñānaṃ duḥkhajñānaṃ samudāyajñānaṃ nirodhajñānaṃ mārgajñānaṃ kṣayajñānam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "paracittajñānaṃ moved to after saṃvṛtijñānaṃ (translation: 法智・類智・世俗智・他心智・苦智…). Pradhan fn. 4: Ms. drops paracittajñānam. samudāya- left as in our transcription."
+  },
+  {
+   "jp_page": 24,
+   "printed_page": "25",
+   "note": "1",
+   "quote": "dharmajñānanirodhe は平川索引により dharmajñānaṃ nirodhe に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 395,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh, 395,9",
+   "old": "api tu dharmajñānanirodhe yanmārge",
+   "new": "api tu dharmajñānaṃ nirodhe yanmārge",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 9a."
+  },
+  {
+   "jp_page": 24,
+   "printed_page": "25",
+   "note": "2",
+   "quote": "nirodhamārgajñāne は平川索引により nirodhamārgadharmajñāne に訂正。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 395,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 395,9",
+   "old": "nirodhamārgajñāne bhāvanāmārgasaṃgṛhīte",
+   "new": "nirodhamārgadharmajñāne bhāvanāmārgasaṃgṛhīte",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation 修道に含まれる滅・道の二法智."
+  },
+  {
+   "jp_page": 26,
+   "printed_page": "28",
+   "note": "2",
+   "quote": "cittānāṃ は平川索引により caittānāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 396,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh, 395,15 section",
+   "old": "na tadā cittānāṃ",
+   "new": "na tadā caittānāṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "yadā cittaṃ gṛhṇāti na tadā caittān: 心を〔境として〕とらえるとき、心所を〔とらえることは〕ない."
+  }
+ ]
+}

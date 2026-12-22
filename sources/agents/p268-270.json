@@ -1,0 +1,299 @@
+{
+  "chunk": "p268-270",
+  "proposals": [
+    {
+      "page": 268,
+      "pradhan": "bhāvanāmayo maitrī",
+      "proposed": "bhāvanāmaye maitrī",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.61b line 11 (end): clearly bhāvanāmayo maitrī | pu-, so Pradhan follows the MS here.",
+        "tib": "bsgom pa las byung ba la byams pa ni ... (D4090, D4095): locative 'in the bhāvanāmaya [puṇyakriyāvastu]', parallel to de la re zhig sbyin pa las byung ba'i ... gzhi la (dānamaye) in s9461.",
+        "xuanzang": "修類中慈 'in the bhāvanā class, maitrī': locative construal.",
+        "paramartha": "於修性中慈無量修: locative construal.",
+        "yasomitra": "y23041 summary: bhāvanāmaye puṇyakriyāvastu ca (parallel dānamaye y23035, śīlamaye y23039).",
+        "pradhan_fn": "fn 2: D. bhāvanāmayaṃ.",
+        "other": "The passage is built as tatra dānamaye tāvat puṇyakriyāvastuni ... (s9461); masc. bhāvanāmayo cannot agree with fem. maitrī."
+      },
+      "ms_ref": [{"side": "4.61b", "line": 11}],
+      "witnesses": {"MS": "bhāvanāmayo maitrī", "Tib": "bsgom pa las byung ba la byams pa", "T1558": "修類中慈", "T1559": "於修性中慈", "Yaś": "bhāvanāmaye (y23041)"},
+      "rationale": "bhāvanāmayo does not agree with maitrī and has no noun to qualify. All translations and Yaśomitra's summary have the locative, parallel to dānamaye in s9461. The MS's -yo is probably a slip for -ye (the e and o mātrās differ by one stroke)."
+    },
+    {
+      "page": 268,
+      "pradhan": "puṇyasya vā kāraṇaṃ puṇyakriyā",
+      "proposed": "puṇyasya vā karaṇaṃ puṇyakriyā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.62a line 3: puṇyasya vā karaṇaṃ (k without ā, read on the image), with a daṇḍa before puṇyasya.",
+        "tib": "bsod nams byed pa ni bsod nams bya ba ste: 'the making (byed pa) of puṇya is puṇyakriyā' = karaṇa, not 'cause'.",
+        "xuanzang": "或福業名顯作福義: puṇyakriyā means 'making puṇya'.",
+        "paramartha": "復次造作福名福業: 'making puṇya is called puṇyakriyā'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "This is the second etymology of puṇyakriyā: kriyā glossed by karaṇa (action noun). kāraṇa 'cause' does not render kriyā."
+      },
+      "ms_ref": [{"side": "4.62a", "line": 3}],
+      "witnesses": {"MS": "karaṇaṃ", "Tib": "bsod nams byed pa", "T1558": "作福", "T1559": "造作福"},
+      "rationale": "kriyā is explained by its synonym karaṇa ('doing'), as the MS has and as all translations render ('making puṇya'). kāraṇa 'cause' gives the wrong sense. This could be a slip in our transcription rather than Pradhan's print."
+    },
+    {
+      "page": 268,
+      "pradhan": "bhavati sma / rāgādibhirapi dīyate",
+      "proposed": "/ bhayalipsārāgādibhirapi dīyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.62a line 5 (right half): ...dīyate yena taddānaṃ / bhayalipsārāgādibhir api; I read bhaya li psā rā gā di bhi ra pi clearly. There is no bhavati sma.",
+        "tib": "'jigs pa dang / lan la re ba dang / 'dod chags pa la sogs pas kyang sbyin par byed: fear (bhaya), hoping for a return (lipsā), passion (rāga) etc.",
+        "xuanzang": "或由怖畏希求貪等捨事亦成: fear, seeking, greed.",
+        "paramartha": "由怖畏求得愛欲等，施事亦成: fear, seeking gain, desire.",
+        "yasomitra": "y23052 rāgādibhir apīty ādiśabdena krodherṣyādīnāṃ grahaṇaṃ (pratīka is the end of the compound).",
+        "pradhan_fn": "none",
+        "other": "bhavati sma makes no sense after the kārikā pāda dīyate yena tad dānam; it is a misreading of bhayalipsā."
+      },
+      "ms_ref": [{"side": "4.62a", "line": 5}],
+      "witnesses": {"MS": "taddānaṃ / bhayalipsārāgādibhir api", "Tib": "'jigs pa dang lan la re ba dang 'dod chags pa la sogs pas kyang", "T1558": "怖畏希求貪等", "T1559": "怖畏求得愛欲等", "Yaś": "rāgādibhir api"},
+      "rationale": "Pradhan's bhavati sma is a misreading of bhaya-lipsā-, which the MS clearly has. All three translations list fear and desire for gain before rāga. The kārikā pāda ends at taddānaṃ, and a new sentence begins: gifts are also given out of fear, greed or passion."
+    },
+    {
+      "page": 269,
+      "pradhan": "dṛṣṭadharmavedanīyaṃ tatra dānaṃ pareṣāmarthāya",
+      "proposed": "dṛṣṭadharmavedanīyaṃ taddānaṃ pareṣāmarthāya",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.62b line 3: ...vedanīyaṃ taddānaṃ pareṣām arthāya / tena teṣām anugrahāt; I read tad-dā-naṃ, not tatra.",
+        "tib": "sbyin pa gang yin pa de ni ... gzhan gyi don gyi phyir yin: correlative de ni = tad.",
+        "xuanzang": "此施名曰唯為益他: 此施 = tad dānaṃ.",
+        "paramartha": "此施但為利他: 此施 = tad dānaṃ.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "All four cases have yad ... tad: tad asyātmana evārthāya (s9494), taddānam ubhayeṣām arthāya (s9500), taddānam ubhayeṣāṃ nārthāya (s9501)."
+      },
+      "ms_ref": [{"side": "4.62b", "line": 3}],
+      "witnesses": {"MS": "taddānaṃ", "Tib": "sbyin pa gang yin pa de ni", "T1558": "此施", "T1559": "此施"},
+      "rationale": "The relative yad (s9496) needs its correlative tad, as in the three parallel cases. The MS has taddānaṃ, and the translations render 'this gift'. tatra is probably a misprint, or a slip in our transcription."
+    },
+    {
+      "page": 269,
+      "pradhan": "gauravaṃ kṛtajñābhyāṃ",
+      "proposed": "gauravakṛtajñābhyāṃ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.62b line 6: taddhi kevalaṃ gauravakṛtajñābhyāṃ dīyate, written continuously with no anusvāra after gaurava (the anusvāra is on kevalaṃ).",
+        "tib": "bkur sti dang byas pa gzo ba 'ba' zhig gis: 'only through respect and gratitude', a dvandva of two instrumentals.",
+        "xuanzang": "以此唯為恭敬報恩: respect and repaying kindness.",
+        "paramartha": "此施唯為恭敬知恩故施.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The dual -ābhyāṃ needs two members, which a dvandva gaurava-kṛtajña(tā) provides. A separate accusative gauravaṃ has no construction. The second member is expected as kṛtajñatā, so gauravakṛtajñatābhyāṃ may be the original, but no witness has it."
+      },
+      "ms_ref": [{"side": "4.62b", "line": 6}],
+      "witnesses": {"MS": "gauravakṛtajñābhyāṃ", "Tib": "bkur sti dang byas pa gzo ba 'ba' zhig gis", "T1558": "恭敬報恩", "T1559": "恭敬知恩"},
+      "rationale": "The dual instrumental can only be a dvandva 'by respect and gratitude', which is what the MS writes and what every translation renders. Pradhan's gauravaṃ is an isolated accusative with no construction."
+    },
+    {
+      "page": 269,
+      "pradhan": "kāle parānupahatya dadāti",
+      "proposed": "kāle parānanupahatya dadāti",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.62b line 10: kāle parān anupahatya dadāti; I read pa-rā-na-nu-pa-ha-tya (OCR parānanupadatya).",
+        "tib": "gzhan la mi gnod par sbyin par byed: 'gives without harming others'.",
+        "xuanzang": "若無損施 (s9514): 'non-harming gift'.",
+        "paramartha": "不損惱行施: 'gives without harming'.",
+        "yasomitra": "y23086 parān anupahatyadātā 'nācchedyāṃ bhogāṃ labhate.",
+        "pradhan_fn": "none",
+        "other": "The fruit is anācchedya-bhoga (s9518-9519), and that is the result of not harming others."
+      },
+      "ms_ref": [{"side": "4.62b", "line": 10}],
+      "witnesses": {"MS": "parān anupahatya", "Tib": "gzhan la mi gnod par", "T1558": "無損", "T1559": "不損惱", "Yaś": "parān anupahatyadātā"},
+      "rationale": "Pradhan's parān upahatya says the opposite ('having harmed others'). The MS, Yaśomitra and all translations have the negative an-upahatya. One akṣara (na) has been lost by haplography."
+    },
+    {
+      "page": 269,
+      "pradhan": "nā -- tikrāntikālena",
+      "proposed": "nātikrāntakālena",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.62b line 11 end nā | 4.63a line 1 start tikrānta(?)kālena. The akṣara after krā is the Nepalese nta ligature with a tail, which the OCR reads as nti. I read it as nta, but it is not fully certain.",
+        "tib": "longs spyod dus las mi yol bar dus su rnyed par 'gyur: 'obtains wealth in time, not past its time'.",
+        "xuanzang": "no help (not rendered separately)",
+        "paramartha": "應受用時即得財物，不過受用時: 'not past the time of use'.",
+        "yasomitra": "y23084 nātikrāṃtakālāt (glossing the bhāṣya with atikrānta-kāla).",
+        "pradhan_fn": "p.269 fn 6: Y. ...kālāt.",
+        "other": "atikrānti-kāla 'time of passing' is not idiomatic. atikrānta-kāla 'whose time has passed' is the expected bahuvrīhi or karmadhāraya."
+      },
+      "ms_ref": [{"side": "4.62b", "line": 11}, {"side": "4.63a", "line": 1}],
+      "witnesses": {"MS": "nā|tikrānta(?)kālena", "Tib": "dus las mi yol bar", "T1559": "不過受用時", "Yaś": "nātikrāṃtakālāt"},
+      "rationale": "The sense is 'in time, not when the time has passed'. This needs atikrānta-kāla, which Yaśomitra has and which the MS most probably writes. Pradhan's atikrānti- is a non-idiomatic form, probably a misreading of the nta ligature. The '--' is a hyphenation artefact of our transcription."
+    },
+    {
+      "page": 269,
+      "pradhan": "surūpatvaṃ yaśasvi vā",
+      "proposed": "surūpatvaṃ yaśasvitā",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.63a line 4 (row 3 R): naṃ / surūpatvaṃ yaśasvitā // priyatā ...; svi tā is clear.",
+        "tib": "gzugs bzang grags ldan (dang): no help on the form.",
+        "xuanzang": "得妙色好名: abstract result nouns, no help on the form.",
+        "paramartha": "妙色好名聞: no help on the form.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The kārikā lists abstract results: surūpatvaṃ, yaśasvitā, priyatā, sukumārartusukhasparśāṅgatā. A neuter yaśasvi plus a disjunctive vā breaks the series ('or' makes no sense in a list of four successive fruits). Devanāgarī वा/ता are easily confused."
+      },
+      "ms_ref": [{"side": "4.63a", "line": 4}],
+      "witnesses": {"MS": "yaśasvitā", "Tib": "grags ldan", "T1558": "好名", "T1559": "好名聞"},
+      "rationale": "The four fruits are given as abstract nouns, and yaśasvitā fits both the series and the metre (8 syllables). The MS clearly reads yaśasvitā. Pradhan's yaśasvi vā is a misreading of tā as vā."
+    },
+    {
+      "page": 270,
+      "pradhan": "sukumārāṅgāśca bhavati",
+      "proposed": "sukumārāṅgaśca bhavati",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.63a line 7 (row 5 L): dattvā sukumārāṅgaś ca bhavati (short a before śca, as Pradhan's fn reports).",
+        "tib": "lus shin tu gzhon sha can (dang): '[he] has a very tender body', singular subject.",
+        "xuanzang": "感柔軟身: singular.",
+        "paramartha": "得柔軟細滑身.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p.270 fn 1: MS. sukumārāṃgaśca.",
+        "other": "Parallel sentences have a singular subject: surūpo bhavati, yaśasvī bhavati, priyo bhavati."
+      },
+      "ms_ref": [{"side": "4.63a", "line": 7}],
+      "witnesses": {"MS": "sukumārāṅgaś ca", "Tib": "lus shin tu gzhon sha can", "T1558": "柔軟身"},
+      "rationale": "The subject is the singular donor (surūpo, yaśasvī, priyo bhavati), so the bahuvrīhi must be the nom. sg. sukumārāṅgaḥ. That is what the MS has. Pradhan's plural -āṅgāḥ has no plural subject."
+    },
+    {
+      "page": 270,
+      "pradhan": "ṛṣyamṛgajātakādyudāharaṇāt",
+      "proposed": "ṛkṣamṛgajātakādyudāharaṇāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.63b line 3: copakāriṇām / ṛ?-mṛgajātakādyudāharaṇāt. The conjunct after ṛ is not clearly readable (OCR 'savya'); it could be kṣa or ṣya.",
+        "tib": "dom dang la sogs pa'i skyes pa'i rabs: dom = bear (ṛkṣa).",
+        "xuanzang": "如熊鹿等，《本生經》: 熊 = bear.",
+        "paramartha": "譬如熊鹿本生經: bear and deer.",
+        "yasomitra": "y23096 ṛkṣamṛgajātakādyudāharaṇāt; y23097 evaṃ ṛkṣamṛgayor guhāṃ praveśya ... (the bear sheltering a man in its cave).",
+        "pradhan_fn": "p.270 fn 8: Y. ṛkṣa...",
+        "other": "The Ṛkṣa-jātaka (the bear who saves an ungrateful man) is the classic example of an upakārin."
+      },
+      "ms_ref": [{"side": "4.63b", "line": 3}],
+      "witnesses": {"MS": "ṛ?mṛga- (conjunct unclear)", "Tib": "dom", "T1558": "熊鹿", "T1559": "熊鹿", "Yaś": "ṛkṣamṛgajātaka"},
+      "rationale": "Yaśomitra's pratīka and gloss, the Tibetan (dom 'bear') and both Chinese versions (熊 'bear') all point to ṛkṣa. ṛṣya 'antelope' fits none of them, and the bear story is the one Yaśomitra tells."
+    },
+    {
+      "page": 270,
+      "pradhan": "vītarāgāya dattvā'tidānamidaṃ",
+      "proposed": "vītarāgāya dadāti dānamidaṃ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.63b line 5: yad vītarāgo vītarāgāya dattvāti dānam idaṃ śreṣṭham āmi-; the MS has dattvāti, so Pradhan's dattvā'ti- follows it.",
+        "tib": "'dod chags dang bral bas 'dod chags dang bral ba la byin pa'i sbyin pa gang yin pa de ni ... mchog yin no: 'the gift that a vītarāga gives to a vītarāga, that is the best'. A relative clause with a finite verb, then the gift.",
+        "xuanzang": "若離染者，於離染者施諸資財，於財施中此為最勝: finite 'gives'.",
+        "paramartha": "若離欲人施物於離欲人，此施...最勝: finite 'gives'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "With dattvā the yad-clause has no finite verb, and atidāna is not attested as a term. dadāti, or dattaṃ, would give yad ... dadāti, [tad] dānam idaṃ śreṣṭham. dattvāti may be a scribal slip for dadāti, because the ligatures tv/d and t/d are similar."
+      },
+      "ms_ref": [{"side": "4.63b", "line": 5}],
+      "witnesses": {"MS": "dattvāti dānam idaṃ", "Tib": "byin pa'i sbyin pa gang yin pa de ni", "T1558": "施諸資財...此為最勝", "T1559": "施物於離欲人，此施"},
+      "rationale": "Pradhan's yad vītarāgo vītarāgāya dattvā has no finite verb for the relative clause, and his atidānam is a doubtful word. All translations have 'the gift that a vītarāga gives to a vītarāga'. The fix is conjectural, because the MS supports Pradhan's letters."
+    },
+    {
+      "page": 270,
+      "pradhan": "dānaṃ bodhisattve dadāti",
+      "proposed": "dānaṃ bodhisattvo dadāti",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 4.63b line 7 (row 4 R): dānaṃ bodhisattvo dadāti sarvasattvahitahetos; the o-mātrā on ttvo is clear.",
+        "tib": "D4090 byang chub sems dpas sems can thams cad la phan par bya ba'i phyir sbyin pa sbyin par byed pa (ergative: the bodhisattva gives). D4091 has byang chub sems dpa' la, a variant.",
+        "xuanzang": "若諸菩薩所行惠施，是普利樂諸有情因: gift given by bodhisattvas.",
+        "paramartha": "菩薩所行施: gift performed by a bodhisattva.",
+        "yasomitra": "y23102-3 anaṃtaroktaṃ bodhisattvadānaṃ. tad dhi samyaksaṃbodhyarthaṃ sarvasattvārthaṃ ca: the bodhisattva's own gift.",
+        "pradhan_fn": "none",
+        "other": "The kārikā has bodhisattvasya ca (genitive: the gift of a bodhisattva). The point is that this gift is supreme even though the giver is amukta (tad amuktasyāpi ...)."
+      },
+      "ms_ref": [{"side": "4.63b", "line": 7}],
+      "witnesses": {"MS": "bodhisattvo dadāti", "Tib": "byang chub sems dpas ... sbyin par byed pa", "T1558": "諸菩薩所行惠施", "T1559": "菩薩所行施", "Yaś": "bodhisattvadānaṃ"},
+      "rationale": "The kārikā's bodhisattvasya and the follow-up amuktasyāpi make the bodhisattva the giver, not the recipient. The MS reads bodhisattvo, and Xuanzang, Paramārtha, D4090 and Yaśomitra agree."
+    },
+    {
+      "page": 270,
+      "pradhan": "tadamuktasyāpyamukte'bhyādānamagram",
+      "proposed": "tadamuktasyāpyamuktebhyo dānamagram",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 4.63b line 7 (end): tad amuktasyāpy amukto(?) bhyādānam agram / tat. The vowel on kt looks like o. The letters bhyā-dā-nam follow, so the MS is close to Pradhan and does not clearly read -ebhyo.",
+        "tib": "D4090 de ni grol ba ma yin pas ma grol ba rnams la yang byin na mchog yin no: 'even when one not liberated gives to the not-liberated (plural), it is supreme'. D4091 ma grol ba la sbyin pa mchog yin.",
+        "xuanzang": "雖不名為脫施於脫，而於施福亦為最勝: 'though not a liberated one giving to a liberated one'.",
+        "paramartha": "此施若非離欲人所行，及不於離欲人施: 'not by a liberated one, and not to a liberated one'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "abhyādāna is not a word. The contrast is with muktasya muktāya, so the dative or locative of the recipient plus dānam is expected: amuktebhyo dānam (with D4090's plural rnams la) or amuktāya dānam."
+      },
+      "ms_ref": [{"side": "4.63b", "line": 7}],
+      "witnesses": {"MS": "amukto(?)bhyādānam agram", "Tib": "ma grol ba rnams la yang byin na mchog yin", "T1558": "不名為脫施於脫", "T1559": "不於離欲人施"},
+      "rationale": "Pradhan's amukte 'bhyādānam yields a non-word abhyādāna. The translations show the sense 'even a gift by a non-liberated one to non-liberated ones is supreme', contrasting with muktasya muktāya. The simplest repair is amuktebhyo dānam, where the MS's bhyā is the misread -bhyo. This is uncertain because the MS letters are close to Pradhan's."
+    },
+    {
+      "page": 270,
+      "pradhan": "dattapūrvaṃ me dānaṃ pitṛbhiśca",
+      "proposed": "dattapūrvaṃ me pitṛbhiśca",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.63b line 10: dāsyati me dānaṃ dattapūrvaṃ me dānaṃ / pitṛbhiś ca pitāmahaiś ceti dānaṃ / dadāti ... The MS has the extra dānaṃ, followed by a daṇḍa.",
+        "tib": "sngon bdag gi pha dang mes po dag gis sbyin pa byin pas sbyin pa byin pa: 'gives because ‘my fathers and grandfathers gave before’'. A single item, with no separate 'gift given before to me'.",
+        "xuanzang": "五習先施: one item.",
+        "paramartha": "五昔已施施，謂父及先亡等: one item, 'given before, i.e. by father and ancestors'.",
+        "yasomitra": "y23109 dattapūrvaṃ me pitṛbhiś ca pitāmahaiś ceti dānam iti paṃcamaṃ.",
+        "pradhan_fn": "p.270 fn 9: MS. This dānaṃ seems to be extra.",
+        "other": "With the extra dānaṃ the list has nine members instead of the eight announced (aṣṭau dānāni)."
+      },
+      "ms_ref": [{"side": "4.63b", "line": 10}],
+      "witnesses": {"MS": "dattapūrvaṃ me dānaṃ / pitṛbhiś ca", "Tib": "sngon bdag gi pha dang mes po dag gis sbyin pa byin pas", "T1558": "習先施", "T1559": "昔已施施，謂父及先亡等", "Yaś": "dattapūrvaṃ me pitṛbhiś ca pitāmahaiś ceti dānam"},
+      "rationale": "The fifth gift is one item: 'it was given before by my fathers and grandfathers'. Yaśomitra quotes it without the intervening dānaṃ, and the translations agree. The MS's dānaṃ (marked by Pradhan himself as seemingly extra) splits it into a spurious ninth gift."
+    },
+    {
+      "page": 270,
+      "pradhan": "dattvā'prameyavipākaḥ",
+      "proposed": "dattvā'prameyo vipākaḥ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 4.64a line 1: pratipannakāya dānaṃ dattvā 'prameyo vipākaḥ / tato 'prameyataraḥ; prameyo with o-mātrā is clear.",
+        "tib": "rnam par smin pa gzhal du med do: 'the fruit is immeasurable', predicative.",
+        "xuanzang": "施預流向其果無量: predicative.",
+        "paramartha": "此施果報不可稱量: predicative.",
+        "yasomitra": "y23100 srotaāpattiphalapratipannakāya dattvā aprameyo bhavati vipākas tato 'prameyataraḥ srotaāpannāya.",
+        "pradhan_fn": "none",
+        "other": "The parallel sūtra quotations have śataguṇo vipākaḥ, sahasraguṇa[ḥ], śatasahasraguṇo vipākaḥ: adjective + vipākaḥ. The following comparative aprameyataraḥ needs aprameyaḥ as a predicate adjective of vipākaḥ."
+      },
+      "ms_ref": [{"side": "4.64a", "line": 1}],
+      "witnesses": {"MS": "aprameyo vipākaḥ", "Tib": "rnam par smin pa gzhal du med", "T1558": "其果無量", "T1559": "果報不可稱量", "Yaś": "aprameyo bhavati vipākas"},
+      "rationale": "The sentence needs a predicate adjective, as the MS and Yaśomitra have, and the comparative tato 'prameyataraḥ continues it. Pradhan's compound aprameyavipākaḥ turns the predicate into a bahuvrīhi with nothing to qualify."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 268, "base": "pu-ṇyaṃ", "probably": "puṇyaṃ"},
+    {"page": 269, "base": "nā -- tikrāntikālena", "probably": "nātikrānti° (hyphenation artefact; the form itself is proposed above)"},
+    {"page": 270, "base": "duḥkhaviśeṣā 3 dviśiṣyate", "probably": "duḥkhaviśeṣādviśiṣyate (footnote digit)"},
+    {"page": 270, "base": "hyaupadhikeṣu puṇyakriyāvastuṣu 5", "probably": "footnote digit 5 in text"},
+    {"page": 270, "base": "pramāṇamudgra hītumi”ti", "probably": "pramāṇamudgrahītumi”ti"},
+    {"page": 270, "base": "srota 11 āpattiphala", "probably": "srotaāpattiphala (footnote digit)"}
+  ],
+  "notes": "The MS sides 4.61b–4.64a are well legible. The single-line crops from tools/crop.py are often offset vertically by a row, so I checked readings on the whole-side crops (part1–3). On b-sides, line 1 of the OCR is marginal and text row 1 = OCR line 2. The MS has the dittography puṇyaṃ ca puṇyaṃ ca in s9465 (Pradhan fn 3), and it is not worth recording. I checked and did not propose these: gandhavad yaśaso dikṣu vidhāraṇāt (MS vidhāraṇāt, Tib rgyas par 'spreads'; possibly visāraṇāt, but no witness has it); tat kṣaṇaṃ in the verse (MS seems tatkṣaṇe; the sense is the same); and the daṇḍa after glānopasthāpake dānam (the MS has daṇḍas there too). tatsahabhuvaś cetanā (s9466; Yaś tatsahabhūś) is left alone because the MS agrees with Pradhan and the plural construal is possible. The yad...tad proposal on p. 269 (tatra → tad) and kāraṇaṃ → karaṇaṃ on p. 268 may be slips of our transcription rather than of Pradhan's print."
+}

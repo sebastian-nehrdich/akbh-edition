@@ -1,0 +1,15 @@
+{"tag": "ch12_genten", "pages": [211, 224], "pages_read": [211,212,213,214,215,216,217,218,219,220,221,222,223,224], "notes_seen": 5,
+ "items": [
+  {"jp_page": 211, "printed_page": "209", "note": "2",
+   "quote": "称友疏に icchātas とあるに依る。原文は īhātas であり、意味に大きな相違はないが、旧訳・チベット訳などから推される原語も icchātas らしく思われる。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 25, "pradhan_line": 19, "cited_ref": "",
+   "old": "īhātaḥ pravṛtteḥ", "new": "icchātaḥ pravṛtteḥ", "already": false,
+   "evidence": ["Yaśomitra", "Paramārtha", "Tib"], "stance": "emends",
+   "comment": "Translation follows Yaśomitra's icchātas against Pradhan's īhātaḥ; Pradhan's own fn. 4 records Y. icchāt. The note marker is on the preceding printed page (before PDF 211)."},
+  {"jp_page": 220, "printed_page": "216", "note": "1",
+   "quote": "ここに挙げる二つの理由の中、前者は凡夫性・身語業・非第六生なる五識というすべてに適用され、後者は凡夫性に対してのみ適用される（Yaś p. 78, ll. 27-35. Wogihara ed. および荻原和訳が 'anālambakatvācca' の一句を論の本文と見ているのは誤まりで、ここの ca は先の satyeṣv avipratipatteḥ とこの anālambakatvāt とを結ぶものである。",
+   "target": "uncertain", "kind": "word-division", "pradhan_page": 29, "pradhan_line": 8, "cited_ref": "",
+   "old": "satyeṣva vipratipatter", "new": "satyeṣv avipratipatter", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "The note mainly concerns Wogihara's Vyākhyā edition (anālambakatvāc ca is not in Pradhan's AKBh text, so nothing to delete). Recorded only because it quotes the AKBh phrase as satyeṣv avipratipatteḥ, while Pradhan prints सत्येष्व विप्रतिपत्तेः (MS. satyeṣv api vipra-); a trivial word-division point."}
+ ]}

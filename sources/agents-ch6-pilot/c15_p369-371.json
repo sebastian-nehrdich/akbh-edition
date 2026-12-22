@@ -1,0 +1,135 @@
+{
+  "chunk": "c15_p369-371",
+  "proposals": [
+    {
+      "page": 370,
+      "pradhan": "laukikāptaṃ tu miśratvānāsravāptiḥ dhṛteḥ phalam",
+      "proposed": "laukikāptaṃ tu miśratvānāsravāptidhṛteḥ phalam",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.32b line 10 (right half): 'laukikāptaṃ tu miśratvānāsravāpti[r/ḥ] dhṛteḥ phalam'; there is a sign between -pti and dhṛ that looks like r/visarga, so the MS divides as Pradhan does. No help for the proposal.",
+        "tib": "Kārikā in D4095 alignment: 'jig rten pa yis thob 'bras ni / bsres dang zag med thob 'dzin phyir = 'because of mixture and because of being held by the pure attainment': one causal ablative covering miśratva and anāsravāpti-dhṛti.",
+        "xuanzang": "kārikā not in the aligned output; bhāṣya gives the two reasons (相雜總成一果; 無漏斷得所任持).",
+        "paramartha": "not aligned here",
+        "yasomitra": "not commented as a pratīka; y30339 paraphrases the second reason: anāsravayā visaṃyogaprāptyā tat prahāṇaṃ ... saṃdhāryate",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya explains exactly two reasons, miśrīkriyate (s12562) and anāsravayā visaṃyogaprāptyā ... saṃdhāryate (s12568), i.e. a compound miśratva-anāsravāpti-dhṛteḥ. Metre is the same either way (8 syllables). Pradhan's nominative 'anāsravāptiḥ' has no place in the sentence."
+      },
+      "rationale": "As printed, 'anāsravāptiḥ' is a stray nominative between an ablative clause and 'dhṛteḥ'. The Tibetan kārikā and the bhāṣya's own explanation read one ablative compound, 'because of mixture and because of being held by the pure attainment', so the visarga and the word break should go. The MS shares Pradhan's division, so this is a correction of the shared reading."
+    },
+    {
+      "page": 370,
+      "pradhan": "anāsravayā ca visaṃyogāprāptyā tatprahāṇaṃ",
+      "proposed": "anāsravayā ca visaṃyogaprāptyā tatprahāṇaṃ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.33a line 4 (right part): 'anāsravayā ca visaṃyogaprāptyā tatprahāṇaṃ saṃdhā-'. There is no ā after -ga.",
+        "tib": "bral ba'i thob pa zag pa med pas = by the pure attainment of disconnection (prāpti, not aprāpti).",
+        "xuanzang": "無漏斷得所任持 = held by the pure attainment (得) of abandonment.",
+        "paramartha": "由無流道至得滅離 (attainment).",
+        "yasomitra": "y30339: anāsravayā visaṃyogaprāptyā tat prahāṇaṃ ... saṃdhāryate; y30343 anāsravavisaṃyogaprāptibalena",
+        "pradhan_fn": "none",
+        "other": "Doctrinally a non-attainment (aprāpti) cannot hold an abandonment. Compare s12563 ekavisaṃyogaprāptilābhāt."
+      },
+      "rationale": "'visaṃyogāprāptyā' gives the opposite sense ('by non-attainment'). Every witness has 'visaṃyogaprāptyā': the MS, Yaśomitra, the Tibetan and both Chinese translations. This may be a slip in our transcription rather than a misprint of Pradhan's, but the text should read prāptyā in either case."
+    },
+    {
+      "page": 370,
+      "pradhan": "ato'pyasya maraṇaṃ yuktaṃ śrāmaṇyaphalam",
+      "proposed": "ato'pyasya yuktaṃ śrāmaṇyaphalatvam",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 6.33a line 6 (left): 'ṇāmaraṇāt / ato'pyasya maraṇaṃ (or naraṇaṃ) yuktaṃ śrāmaṇyaphalam', so the MS has the word as Pradhan does.",
+        "tib": "D4090 main text: aligned output for s12569 has nothing beyond 'de'i stobs kyis yongs su nyams pa mi 'chi ba'i phyir' (in s12568). D4091 (commentary Tibetan): de'i mthus yongs su nyams kyang mi 'chi bas de'i phyir dge sbyong gi tshul gyi 'bras bur rigs so = 'therefore it is fitting as a śrāmaṇya fruit', with no word for death.",
+        "xuanzang": "由此力所持退不命終故，亦得名為沙門果體 = 'therefore it also gets to be called the substance of the śrāmaṇya fruit', with no 'death' in the conclusion.",
+        "paramartha": "由無流道力，至死不退失故: no conclusion with 'death'.",
+        "yasomitra": "y30337 tadbalena parihīṇād iti; y30341-2 'mriyate na phalabhraṣṭa' / tadabhāve hi laukikasyeva parihīṇasya maraṇaṃ syāt. Y. does not quote 'ato 'py asya maraṇaṃ'.",
+        "pradhan_fn": "p.370 fn1: Y. parihīṇāt",
+        "other": "The argument: because of this holding, a fallen ārya does not die (amaraṇāt), so the laukika-won abandonment rightly counts as a śrāmaṇya fruit. 'its death is fitting as a śrāmaṇya fruit' makes no sense."
+      },
+      "rationale": "The conclusion says that the abandonment won by the mundane path is a proper śrāmaṇya fruit. It says nothing about death, and none of the translations has 'maraṇaṃ' there. The word looks like a dittography of the preceding '-amaraṇāt', shared by the MS. The exact restoration is uncertain: simple deletion ('ato 'py asya yuktaṃ śrāmaṇyaphalam/-phalatvam') is the most economical."
+    },
+    {
+      "page": 370,
+      "pradhan": "yadeva caitacchrāmaṇyayuktaṃ",
+      "proposed": "yadeva caitacchrāmaṇyamuktaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 6.33a line 6: '...śrāmaṇyaphalam / yad eva caitac chrāmaṇyam uktaṃ brāhmaṇyaṃ brahmacakraṃ ca tad eva' (OCR 'caitajjāmaṇyamuktam').",
+        "tib": "dge sbyong gi tshul du bshad pa gang yin pa = 'what was called śrāmaṇya' (bshad pa = uktam).",
+        "xuanzang": "所說沙門性，亦名婆羅門 = 'the śrāmaṇya that has been described'.",
+        "paramartha": "no help",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The kārikā's point: what was earlier called śrāmaṇya (the pure path) is also brāhmaṇya and brahmacakra. 'śrāmaṇyayuktam' ('connected with śrāmaṇya') does not give this identity."
+      },
+      "rationale": "The MS, the Tibetan and Xuanzang all read 'śrāmaṇyam uktam': the śrāmaṇya defined above is also called brāhmaṇya and brahmacakra. 'śrāmaṇyayuktaṃ' is a misreading or misprint of -m uktaṃ."
+    },
+    {
+      "page": 371,
+      "pradhan": "anuttarabrahmaṇyayogāt bhagavānbrahmā",
+      "proposed": "anuttarabrāhmaṇyayogāt bhagavānbrahmā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.33a line 7: 'anuttarabrāhmaṇyayogād bhagavān brahmā' with brā- (OCR also brāhmaṇya).",
+        "tib": "tshangs pa'i tshul bla na med pa dang ldan pa'i phyir = 'because he possesses the unsurpassed brahman-ness' (tshangs pa'i tshul = brāhmaṇya, as in s12573 tshangs pa'i tshul lo).",
+        "xuanzang": "佛與無上梵德相應 (no orthographic help).",
+        "paramartha": "與無上梵法相應",
+        "yasomitra": "y30356 anuttarabrāhmaṇyayogād iti; y30357 anuttarānāsravamārgayogād ity arthaḥ",
+        "pradhan_fn": "none",
+        "other": "Brāhmaṇya has just been defined as the pure path (s12573), and Y. glosses with anāsravamārga. 'brahmaṇya' (pious) is a different word."
+      },
+      "rationale": "The argument depends on brāhmaṇya = the pure path, which was just defined. The Buddha is 'brahman' because he possesses the unsurpassed brāhmaṇya. Yaśomitra's pratīka, his gloss and the MS all have brāhmaṇya, and the Tibetan's tshangs pa'i tshul is the same term as in the preceding definition."
+    },
+    {
+      "page": 371,
+      "pradhan": "ajitajayajitādhyavasanādutpatananipatanācca",
+      "proposed": "ajitajayajitādhyāvasanādutpatananipatanācca",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.33a line 9: 'ajitajayajitādhyāvasanād utpatananipatanāc ca' with -dhyā- clearly long (OCR also 'jitādhyāvasanād').",
+        "tib": "ma rgyal ba rgyal bar byed pa dang rgyal ba rnal du dgod pa'i phyir = conquering the unconquered and settling (occupying) the conquered.",
+        "xuanzang": "降未伏故、鎮已伏故 = holding down the subdued",
+        "paramartha": "已伏鎮令不失",
+        "yasomitra": "y30371 ajitajayajitādhyāvasanāt; y30373 jitāni cādhyāvasati; y30375 jitāṃś cādhyāvasati vimuktimārgeṇa",
+        "pradhan_fn": "none",
+        "other": "The image is of a cakravartin's wheel conquering villages and then occupying them: adhi-ā-√vas 'to dwell in, occupy'. *adhyavasana is not a word (adhyavasāna means 'determination', which is the wrong sense)."
+      },
+      "rationale": "The sense is 'occupying what has been conquered' (adhy-ā-vas), as Yaśomitra's pratīka and gloss (adhyāvasati) and the Tibetan and Chinese show. The MS has the long ā as well. Pradhan's 'adhyavasanāt' is a non-word."
+    },
+    {
+      "page": 371,
+      "pradhan": "dvayasaptasthānakauśalā deśanāvat",
+      "proposed": "dvayasaptasthānakauśaladeśanāvat",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 6.33b line 4: 'dvayasaptasthānakauśalādeśanāvat' written continuously, with a stroke after -la, so -ā- (or -a- with a stray stroke). Pradhan seems to have followed the MS ā and split the words.",
+        "tib": "gnyis dang gnas bdun la mkhas pa bstan pa bzhin no = 'like the teaching on two and on skill in seven points': one compound governing bstan pa.",
+        "xuanzang": "如說二法七處善等",
+        "paramartha": "譬如說聰慧於二處七處",
+        "yasomitra": "y30466 dvayasaptasthānakauśaladeśanāvad iti; y30467-8 dvayadeśanāvat. saptasthānakauśaladeśanāvac ca.",
+        "pradhan_fn": "p.371 fn2: Y. °kauśala…",
+        "other": "'kauśalā' as a separate nominative feminine plural is ungrammatical; the comparison is with the sūtra teachings 'Dvaya' and 'Saptasthānakauśala'."
+      },
+      "rationale": "The comparison is with two named teachings, the Dvaya-deśanā and the Saptasthānakauśala-deśanā, so the expression is one compound ending in -deśanāvat. Yaśomitra quotes it so and analyses it, and Pradhan's own footnote records Y. '°kauśala'. The free-standing 'kauśalā' makes no grammatical sense."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 370, "base": "prahāṇamārgavasthāyāṃ", "probably": "prahāṇamārgāvasthāyāṃ (MS 6.32b l.5 clearly mārgāvasthāyāṃ)"},
+    {"page": 370, "base": "pūrvamārga tyāgo'pūrvamārgāptiḥ", "probably": "pūrvamārgatyāgo'pūrvamārgāptiḥ"},
+    {"page": 370, "base": "caturvidhanāṃ", "probably": "caturvidhānāṃ (MS and Y. y30318)"},
+    {"page": 370, "base": "sadhāryate", "probably": "saṃdhāryate (Y. y30339)"},
+    {"page": 370, "base": "laukika-mārgaphalameva", "probably": "laukikamārgaphalameva"},
+    {"page": 371, "base": "idaṃ duḥkhamārya satyam", "probably": "idaṃ duḥkhamāryasatyam"},
+    {"page": 371, "base": "triparirtaṃ", "probably": "triparivartaṃ"},
+    {"page": 371, "base": "darśanamārgotyādanād", "probably": "darśanamārgotpādanād"}
+  ],
+  "notes": "MS sides 6.32a-6.33b are legible. On 6.33a line 9 the scribe jumps from 'āryāṣṭāṅgo mārgaś cakram iti' straight to 'kuta etat', skipping 'bhadantaghoṣakaḥ ... dharmacakram iti' (s12582 end to s12584). The missing words are supplied in a line written in the lower margin (OCR 'line 10'; only partly legible). Pradhan's text there is supported by the Tibetan and Xuanzang. 6.33a line 1 and 6.32a lines 1-2 contain marginal/interlinear material that the OCR misaligned. Other points I considered and rejected: (1) 'buddhasyopasaṃkhyānaṃ kartavyaṃ jāyate': Y. y30310 paraphrases with 'kartavyam upajāyate', but the MS has 'kartavyaṃ jāyate'. (2) 'tadvalena parihīṇāmaraṇāt': Pradhan's fn records Y. 'parihīṇāt' (y30337 pratīka), but the Tibetan 'yongs su nyams pa mi 'chi ba'i phyir' supports parihīṇa-amaraṇāt as printed. (3) Pradhan fn 3/4 on p.371 (Y. parijñātavyam, prahātavyam) reflect Yaśomitra's sūtra wording, not a better bhāṣya reading. (4) MS 'yadyapi hi bhūyāṃsi' adds 'hi', which is not significant. The 'maraṇaṃ' proposal goes against the MS: it is an editorial conjecture."
+}

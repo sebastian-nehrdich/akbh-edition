@@ -1,0 +1,223 @@
+{
+  "chunk": "p461-463",
+  "proposals": [
+    {
+      "page": 461,
+      "pradhan": "bhāve ca punarbhāvistadyathāṅkurasya",
+      "proposed": "bhāve ca punarbhāvastadyathāṅkurasya",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.1b line 8 (right half): clearly punarbhāvas tadyathāṃkurasya (भावस्तद्यथांकुरस्य).",
+        "tib": "yod na ni yang yod par mthong ba ste: 'when present, there is again presence', a noun (bhāvaḥ).",
+        "xuanzang": "不闕便有: no help for the form.",
+        "paramartha": "若有則見事生: no help for the form.",
+        "yasomitra": "y36334 bhāve ca tasya bījasya punarbhavo 'ṃkurasya dṛṣṭaḥ: a noun, nominative, construed with dṛṣṭaḥ.",
+        "pradhan_fn": "none",
+        "other": "Parallel to kāryasyābhāvo dṛṣṭo: the sentence needs the nominative punar bhāvaḥ (abhāvo dṛṣṭo ... bhāve ca punar bhāvas)."
+      },
+      "ms_ref": [{"side": "9.1b", "line": 8}],
+      "witnesses": {"MS": "punarbhāvastadyathāṃkurasya", "Tib": "yod na ni yang yod par mthong ba", "Yaś": "punarbhavo 'ṃkurasya dṛṣṭaḥ"},
+      "rationale": "punarbhāvis is not a word. The sentence contrasts kāryasyābhāvo dṛṣṭo with bhāve ca punar bhāvaḥ (dṛṣṭaḥ), and the MS clearly reads bhāvas. Could also be a slip of our transcription, but it is not a typical OCR confusion."
+    },
+    {
+      "page": 461,
+      "pradhan": "saṃbhinnasvabhāvatvāt skandhebhyo'nyo",
+      "proposed": "sa bhinnasvabhāvatvāt skandhebhyo'nyo",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.2a line 2: dravyataḥ saṃbhinnasvabhāvatvāt, with an anusvāra dot over sa; Pradhan follows the MS. The anusvāra is a common scribal intrusion.",
+        "tib": "de rang bzhin tha dad pa'i phyir phung po rnams las gzhan no: 'it (de = sa), because of different nature, is other than the skandhas'.",
+        "xuanzang": "有別性故: 'because it has a distinct nature' (bhinna).",
+        "paramartha": "與陰別性故: 'having a nature distinct from the skandhas' (bhinna).",
+        "yasomitra": "y36406 sa pudgalo bhinnasvabhāvatvāt bhinnasvalakṣaṇatvāt skaṃdhebhyo 'nyo vaktavyaḥ.",
+        "pradhan_fn": "fn 10: Y. bhinna.",
+        "other": "The argument is that a real entity (dravya) has its own distinct nature, as one skandha differs from another (itaretaraskandhavat). saṃbhinna 'mixed, joined' gives the opposite sense."
+      },
+      "ms_ref": [{"side": "9.2a", "line": 2}],
+      "witnesses": {"MS": "saṃbhinnasvabhāvatvāt", "Tib": "de rang bzhin tha dad pa'i phyir", "T1558": "有別性故", "T1559": "別性故", "Yaś": "sa pudgalo bhinnasvabhāvatvāt"},
+      "rationale": "If the pudgala is real, it must be other than the skandhas because its nature is distinct (bhinna), just as each skandha is distinct from the others. saṃbhinna ('mixed') contradicts the argument. Tib de, Yaśomitra's sa pudgalo, and both Chinese 別性 show sa bhinna-. The MS anusvāra is a misdivision of sa + bhinna."
+    },
+    {
+      "page": 461,
+      "pradhan": "naiva hi dravyato'sti nāpi prajñaptitaḥ",
+      "proposed": "naiva hi sa dravyato'sti nāpi prajñaptitaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.2a line 3 (right half): naiva hi sa dravyato 'sti nāpi prajñaptitaḥ, with sa clearly written (नैव हि स द्रव्यतो).",
+        "tib": "de ni rdzas su yod pa kho na yang ma yin: de ni = sa.",
+        "xuanzang": "非我所立補特伽羅...: has an explicit subject (the pudgala we posit).",
+        "paramartha": "我等立我有，不由實有說有: subject expressed.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The Vātsīputrīya reply needs an explicit subject, since the previous sentence (vayam apy evaṃ brūmaḥ) is Vasubandhu's."
+      },
+      "ms_ref": [{"side": "9.2a", "line": 3}],
+      "witnesses": {"MS": "naiva hi sa dravyato'sti", "Tib": "de ni rdzas su yod pa kho na yang ma yin", "T1558": "非我所立補特伽羅", "T1559": "我等立我有，不由實有說有"},
+      "rationale": "The MS has sa, and Tibetan de ni renders it. With the change of speaker after vayam apy evaṃ brūmaḥ, the pronoun is needed to refer to the pudgala. Pradhan dropped it without a footnote."
+    },
+    {
+      "page": 461,
+      "pradhan": "yadyayamarthaḥ skandhānāṃ lakṣyate, teṣveva",
+      "proposed": "yadyayamarthaḥ skandhānālambyeti, teṣveva",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.2a line 5 (right end): skandhānāṃ l[conjunct]..te teṣveva. The conjunct after la is ambiguous between kṣya and mbye, and the following akṣara might be ti or te. There is a dot that could be an anusvāra over nā. Pradhan (no footnote) read lakṣyate.",
+        "tib": "gal te 'di'i don phung po rnams la dmigs nas zhes bya ba 'di yin no zhe na: 'if the meaning is \"having taken the skandhas as object (ālambya)\"'. dmigs nas = ālambya, zhes bya ba = iti.",
+        "xuanzang": "若攬諸蘊是此依義: 'if \"grasping the skandhas\" is the meaning of upādāya'.",
+        "paramartha": "若義如此，謂緣諸陰: 緣 = ālambya.",
+        "yasomitra": "y36426 skaṃdhān ālaṃbyeti gṛhītvety arthaḥ: a pratīka of exactly this phrase.",
+        "pradhan_fn": "none here. fn 13 (Ms. rūpādīnām ālaṃbya) belongs to the next sentence.",
+        "other": "Parallel alternative in the next sentence: athāyam arthaḥ skandhān pratītyeti. Also the example follows: yathā rūpādīn ālambya teṣv eva kṣīraprajñaptiḥ."
+      },
+      "ms_ref": [{"side": "9.2a", "line": 5}],
+      "witnesses": {"MS": "skandhānāṃ l(kṣya/mbye)te? (ambiguous)", "Tib": "phung po rnams la dmigs nas zhes bya ba", "T1558": "攬諸蘊", "T1559": "緣諸陰", "Yaś": "skaṃdhān ālaṃbyeti"},
+      "rationale": "Vasubandhu is glossing upādāya in two ways: 'having taken the skandhas as object' (skandhān ālambya) and 'depending on the skandhas' (skandhān pratītya). Pradhan's skandhānāṃ lakṣyate makes no sense. All three translations and Yaśomitra's pratīka read skandhān ālambyeti, and the next sentence and the kṣīra example use the same construction. In this script ālambyeti and āṃ lakṣyate are close."
+    },
+    {
+      "page": 462,
+      "pradhan": "pradīptamagnirdāhakaśca / yacca bhāsvaraṃ coṣṇaṃ ca bhṛśaṃ ca tena hi tadidhyate dahyate ca",
+      "proposed": "pradīptamagnirdāhakaśca yacca bhāsvaraṃ coṣṇaṃ ca bhṛśaṃ ca / tena hi tadidhyate dahyate ca",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.2b line 2: no daṇḍa between dāhakaśca and yacca. A daṇḍa follows bhṛśaṃ ca (…bhṛśaṃ ca। tena hi tad idhyate…).",
+        "tib": "Takes yac ca … des as a correlative ('bar ba dang shin tu tsha ba gang yin pa des de tshig pa dang sreg par byed de), so it agrees with Pradhan's division.",
+        "xuanzang": "諸有光明極熱炎熾能然之物，名能燒火: bhāsvara/uṣṇa go with the definition of fire. 此能燒然彼物相續 begins a new clause.",
+        "paramartha": "能燒光最熱說名火。何以故？此物能然彼、能燒彼: bright and hot belong to the definition of fire, and tena hi = 何以故 begins the reason.",
+        "yasomitra": "y36452 pratīka tena hi tad idhyate dahyate ceti, glossed tenāgninā, so Yaśomitra cites tena hi as the start of a unit.",
+        "pradhan_fn": "none",
+        "other": "hi marks a reason clause and is awkward in the main clause of a yad…tad correlative."
+      },
+      "ms_ref": [{"side": "9.2b", "line": 2}],
+      "witnesses": {"MS": "dāhakaśca yacca bhāsvaraṃ coṣṇaṃ ca bhṛśaṃ ca। tena hi", "Tib": "'bar ba dang shin tu tsha ba gang yin pa des", "T1558": "諸有光明極熱炎熾能然之物，名能燒火", "T1559": "能燒光最熱說名火。何以故？", "Yaś": "tena hi tad idhyate dahyate ceti"},
+      "rationale": "What is bright and intensely hot is part of the worldly definition of fire, the burner. tena hi … then gives the reason ('for by it the fuel is kindled and burnt'). This is how the MS punctuates it, and also both Chinese versions and Yaśomitra's pratīka. Tibetan alone supports Pradhan's correlative reading."
+    },
+    {
+      "page": 462,
+      "pradhan": "saṃtativikārāpādānāt",
+      "proposed": "saṃtativikārāpādanāt",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.2b line 2: saṃtativikāro(?)pādānāt. Length of the second -dā- not certain on the image. Pradhan fn says the MS looks like vikāropādānāt.",
+        "tib": "rgyud 'gyur bar byed pa'i phyir ro: 'because it causes the series to change' (causative = āpādana).",
+        "xuanzang": "令其後後異前前故: causative 令.",
+        "paramartha": "由能變異彼相續: causative.",
+        "yasomitra": "y36457 saṃtativikārāpādanāt. bhasmatāpādanād ity arthaḥ.",
+        "pradhan_fn": "fn 2: Ms. looks like vikāropādānāt.",
+        "other": "āpādāna is not a word. āpādana 'bringing about' is the needed noun."
+      },
+      "ms_ref": [{"side": "9.2b", "line": 2}],
+      "witnesses": {"MS": "saṃtativikāropādānāt (per Pradhan; image unclear on vowel length)", "Tib": "rgyud 'gyur bar byed pa'i phyir", "T1558": "令其後後異前前故", "T1559": "由能變異彼相續", "Yaś": "saṃtativikārāpādanāt"},
+      "rationale": "Fire burns fuel by bringing about (āpādana) a change in its series. Yaśomitra quotes and glosses saṃtativikārāpādanāt (= bhasmatāpādanāt), and all three translations render a causative. Pradhan's -āpādānāt is a non-word, mixing up āpādana and upādāna."
+    },
+    {
+      "page": 462,
+      "pradhan": "atha yadauṣṇyavat / anyadapi taduṣṇasvabhāvādagneruṣṇaṃ",
+      "proposed": "atha yadauṣṇyavat, anyadapi taduṣṇasvabhāvādagneruṣṇaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.3a line 2: atha yad auṣṇyavat, then a daṇḍa-like stroke before anyad api. MS punctuation is not decisive.",
+        "tib": "'on te dro ba nyid dang ldan pa yin no zhe na ni dro ba nyid kyi rang bzhin gyi me las gzhan pa de yang dro ba yin par 'grub ste: one conditional sentence (zhe na ni … 'grub).",
+        "xuanzang": "若復釋言熱謂煖合，則應異體亦得熱名: protasis and apodosis in one sentence.",
+        "paramartha": "若有熱性名熱。此物雖與熱性火異，此復成熱: no help.",
+        "yasomitra": "y36497 anyad apīti na kevalam auṣṇyam uṣṇam: anyad api begins the apodosis.",
+        "pradhan_fn": "none",
+        "other": "Exact parallel immediately before: yadi tāvad auṣṇyam, anuṣṇam evendhanam… (comma, not daṇḍa)."
+      },
+      "ms_ref": [{"side": "9.3a", "line": 2}],
+      "witnesses": {"MS": "atha yadauṣṇyavat। anyadapi (stroke)", "Tib": "'on te dro ba nyid dang ldan pa yin no zhe na ni … 'grub ste", "T1558": "若復釋言熱謂煖合，則應異體亦得熱名"},
+      "rationale": "atha yad auṣṇyavat is the protasis of the second alternative ('if \"hot\" means \"possessing heat\"'), and anyad api … sidhyati is its apodosis. This parallels yadi tāvad auṣṇyam, anuṣṇam … just before. Pradhan's daṇḍa cuts the conditional in two."
+    },
+    {
+      "page": 463,
+      "pradhan": "pratītya pudgalaṃ pratibhāvayati",
+      "proposed": "pratītya pudgalaṃ prativibhāvayati",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.3b line 3: pratītya pudgalaṃ pratibhāvayati (no vi). In line 4 (manovijñeyān … ) the MS has prativibhāvayati.",
+        "tib": "gang zag dmigs par byed na: no help for the preverb.",
+        "xuanzang": "因茲知有補特伽羅: no help.",
+        "paramartha": "分別觀人: no help.",
+        "yasomitra": "y36514 prativibhāvayatīty upalakṣayati.",
+        "pradhan_fn": "fn 2: Y. prativibhāvayati.",
+        "other": "The same Vātsīputrīya formula is quoted by Vasubandhu at s15212: rūpāṇi pratītya pudgalaṃ prativibhāvayatīti, and the parallel in s15206 has prativibhāvayati."
+      },
+      "ms_ref": [{"side": "9.3b", "line": 3}],
+      "witnesses": {"MS": "pudgalaṃ pratibhāvayati", "Yaś": "prativibhāvayati"},
+      "rationale": "This is the Vātsīputrīya technical formula, repeated three times. In the manuscript itself it is prativibhāvayati in s15206 and in Vasubandhu's verbatim quotation at s15212. Yaśomitra glosses prativibhāvayati. The MS's pratibhāvayati is a haplography of -vi-."
+    },
+    {
+      "page": 463,
+      "pradhan": "pratītya kṣīraṃ vibhāvayatyudakaṃ",
+      "proposed": "pratītya kṣīraṃ prativibhāvayatyudakaṃ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 9.3b line 6 (right half): kṣīraṃ vibhāvayaty udakaṃ vā (no prati). Pradhan follows the MS.",
+        "tib": "'o ma 'am chu dmigs par byed na: same verb as for the pudgala (dmigs par byed), no help for the preverb.",
+        "xuanzang": "因此若能知有乳等: no help.",
+        "paramartha": "分別觀乳、或觀水等: same verb 分別觀 as for the pudgala (s15205).",
+        "yasomitra": "y36519 kṣīraṃ prativibhāvayaty udakaṃ ceti, and y36522 cakṣurvijñeyāni ced rūpāṇi pratītya kṣīraṃ prativibhāvayati.",
+        "pradhan_fn": "fn 5: Y. prativibhāvayaty udakaṃ.",
+        "other": "Vasubandhu's reductio copies the opponent's formula word for word, substituting kṣīra for pudgala."
+      },
+      "ms_ref": [{"side": "9.3b", "line": 6}],
+      "witnesses": {"MS": "kṣīraṃ vibhāvayatyudakaṃ vā", "Tib": "'o ma 'am chu dmigs par byed na", "T1559": "分別觀乳、或觀水等", "Yaś": "kṣīraṃ prativibhāvayaty udakaṃ ceti"},
+      "rationale": "The point of the parallel is that the same formula (…pratītya X prativibhāvayati) applies to milk. Yaśomitra quotes it twice with prati-vi-. The MS here, as in s15205, has lost part of the compound verb. Kept as possible because vibhāvayati is not wrong in itself."
+    },
+    {
+      "page": 463,
+      "pradhan": "pudgalopalabdheḥ kāraṇaṃ bhavatīti",
+      "proposed": "pudgalopalabdheḥ kāraṇaṃ bhavantīti",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 9.3b line 11 (right half): kāraṇaṃ bhavatīti (singular). Pradhan follows the MS.",
+        "tib": "gzugs rnams gang zag dmigs pa'i rgyu zhig yin nam: no help for number.",
+        "xuanzang": "為說諸色是了補特伽羅因: no help.",
+        "paramartha": "為色是觀察人智因: no help.",
+        "yasomitra": "y36547 yathā rūpāṇi pudgalopalabdheḥ kāraṇaṃ bhavanti; in his śabda paraphrase, y36569 kiṃ tāvac chabdaḥ pudgalopalabdheḥ kāraṇaṃ bhavanti.",
+        "pradhan_fn": "fn 9: Ms. reads bhavanti below (s15215).",
+        "other": "The next sentence repeats the alternative with plural verb: yadi rūpāṇi pudgalopalabdheḥ kāraṇaṃ bhavanti."
+      },
+      "ms_ref": [{"side": "9.3b", "line": 11}],
+      "witnesses": {"MS": "kāraṇaṃ bhavatīti", "Yaś": "kāraṇaṃ bhavanti"},
+      "rationale": "The subject is rūpāṇi (plural). The verb should agree, as it does when the same alternative is taken up in the next sentence (MS and Pradhan bhavanti) and in Yaśomitra's restatements. The singular is probably a slip influenced by kāraṇam."
+    },
+    {
+      "page": 463,
+      "pradhan": "idaṃ ca rūpamayaṃ pudgalaḥ kathamidaṃ gamyate",
+      "proposed": "idaṃ ca rūpamayaṃ pudgala iti kathamidaṃ paricchidyate",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 9.4a line 3: idaṃ ca rūpam ayaṃ pudgalaḥ katham idaṃ gamyate। athaivaṃ na paricchidyate. The MS has gamyate and no iti, and Pradhan follows it.",
+        "tib": "'di ni gzugs so/ 'di ni gang zag go zhes bya ba 'di yang ji ltar yongs su gcod: zhes bya ba = iti, yongs su gcod = paricchidyate.",
+        "xuanzang": "或不應有如是分別，如是類是色、如是類是此: 分別 = pariccheda.",
+        "paramartha": "此人非色、此色非人，此二云何可分別: 分別 = paricchidyate.",
+        "yasomitra": "y36559-36562 idaṃ ca rūpam iti vistaraḥ. upalabdher ekatve rūpapudgalayoḥ paricchedo na prāpnotīti. athaivaṃ na paricchidyate. Śabda parallel y36580: ayaṃ ca śabdo 'yaṃ pudgala iti katham idaṃ paricchidyate.",
+        "pradhan_fn": "fn 12: Y. seems to add iti. fn 13: Y. seems to be paricchidyate.",
+        "other": "The very next sentence, athaivaṃ na paricchidyate, takes up the verb of this question; with gamyate it has nothing to refer back to."
+      },
+      "ms_ref": [{"side": "9.4a", "line": 3}],
+      "witnesses": {"MS": "idaṃ ca rūpamayaṃ pudgalaḥ kathamidaṃ gamyate", "Tib": "'di ni gzugs so/ 'di ni gang zag go zhes bya ba 'di yang ji ltar yongs su gcod", "T1558": "分別", "T1559": "此二云何可分別", "Yaś": "ayaṃ ca śabdo 'yaṃ pudgala iti katham idaṃ paricchidyate"},
+      "rationale": "If form and the pudgala are grasped by one and the same cognition, how can they be distinguished (paricchidyate) as 'this is form, this is the pudgala'? The next sentence, athaivaṃ na paricchidyate ('if they are not so distinguished…'), presupposes paricchidyate. The Tibetan yongs su gcod, both Chinese 分別 and Yaśomitra's verbatim parallel all read it, with iti closing the quoted judgement. The MS's gamyate is a banalisation."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 461, "base": "athāyamarthaḥ skandhān pratīyeti", "probably": "athāyamarthaḥ skandhān pratītyeti (MS 9.2a l.7 and Yaś y36430 pratītyeti)"},
+    {"page": 462, "base": "indhanabhāva ivāgnyabhāvaḥ", "probably": "indhanābhāva ivāgnyabhāvaḥ (MS 9.2b l.10 checked on image: indhanābhāva; Tib bud shing med na). If Pradhan actually printed indhanabhāva, it is a misprint to correct."},
+    {"page": 463, "base": "ki tāvatskandhānupalabhya", "probably": "kiṃ tāvatskandhānupalabhya"},
+    {"page": 463, "base": "sa ca tebhyo'nyo na 90 vaktavyaḥ", "probably": "na 9 vaktavyaḥ (footnote 9 marker, OCR '90')"},
+    {"page": 462, "base": "ki-midamuṣṇaṃ / jñāsyā-maḥ / tāvadbrūhi-kimindhanaṃ", "probably": "line-break hyphens of the scan: kimidamuṣṇaṃ, jñāsyāmaḥ, tāvad brūhi kim indhanaṃ"},
+    {"page": 462, "base": "dadhi' madhu / prajñapyate' evaṃ / nāpyananya' ucchedaprasaṅgāditi", "probably": "stray pencil marks: dadhi madhu, prajñapyate evaṃ, nāpyananya ucchedaprasaṅgāditi"}
+  ],
+  "notes": "All MS sides for this stretch (9.1b–9.4a) are legible, and every MS reading cited was checked on the image. I looked at and set aside: Yaś vā for ca in satyeva cābhāsaprāpte, Yaś ātmato for ātmano, Yaś kiṃ vedaṃ, and Yaś udakaṃ ca for vā (Tib supports vā). I also set aside skandhā eva ca pudgalā ity (p. 462, MS 9.3a l.3 seems to read pudgalā; singular pudgala would be expected, but this is too weak to propose). Tibetan renders prajñapayituṃ in s15151 with dam bca' bar (= pratijñātuṃ, as in s15155), but the MS (9.2a l.10, checked) has prajñapayituṃ, so it is not proposed. The Tibetan/Chinese alignment is off by about one sentence around s15163–s15168 and s15174–s15177."
+}

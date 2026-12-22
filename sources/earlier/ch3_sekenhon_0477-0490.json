@@ -1,0 +1,313 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  477,
+  490
+ ],
+ "pages_read": [
+  477,
+  478,
+  479,
+  480,
+  481,
+  482,
+  483,
+  484,
+  485,
+  486,
+  487,
+  488,
+  489,
+  490
+ ],
+ "notes_seen": 8,
+ "items": [
+  {
+   "jp_page": 489,
+   "printed_page": "四八七",
+   "note": "2",
+   "quote": "(2) 漢譯には新・舊ともに否定の語がない。 [text p.480: 一切種において圓滿し善妙にして巧匠によりても作られざる輪寶]",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 184,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "śubhakarmārakṛtaṃ",
+   "new": "śubham akarmārakṛtaṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "other: translation reads negation"
+   ],
+   "stance": "emends",
+   "comment": "Translation (p.480, note 2 marker) renders 'not made by a smith' (a-karmāra-kṛta), i.e. divides śubham akarmārakṛtaṃ; note says both Chinese versions lack the negation. Pradhan prints śubhakarmmāṅkṛtaṃ (Devanagari OCR), our e-text śubhakarmārakṛtaṃ."
+  },
+  {
+   "jp_page": 489,
+   "printed_page": "四八七",
+   "note": "3",
+   "quote": "(3) 梵文には na ca te saha buddhavat〔而して彼等は俱時に非ず。佛の如し。〕とある。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 184,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "na ca dvau saha buddhavat",
+   "new": "na ca te saha buddhavat",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit known to the authors"
+   ],
+   "stance": "doubts",
+   "comment": "Kārikā 3.96a. The translation (俱時に二なし) follows Tib/Chinese 'two' (= Pradhan dvau), but the note reports the Sanskrit kārikā as 'na ca te saha buddhavat'. Records a variant against Pradhan's dvau."
+  },
+  {
+   "jp_page": 486,
+   "printed_page": "四八四",
+   "note": "text",
+   "quote": "金輪を有する者にありては、諸の小國王（koṭṭa-rājan）が「富樂と寛廣と安穏と豐饒と…",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 185,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "koṭarājānaḥ",
+   "new": "koṭṭarājānaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "emends",
+   "comment": "Translation gives koṭṭa-rājan (standard form koṭṭarāja); Pradhan/our text koṭarājānaḥ."
+  },
+  {
+   "jp_page": 486,
+   "printed_page": "四八四",
+   "note": "text",
+   "quote": "彼〔轉輪王〕と繫屬して轉ずべき（tat-saṃbaddha-saṃvartanīya）業が積まれたる（upacita）ならば",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "tatsaṃbandha saṃvartanīyaṃ",
+   "new": "tatsaṃbaddhasaṃvartanīyaṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Translation adopts tat-saṃbaddha-saṃvartanīya (Yaśomitra's lemma; Pradhan fn. 2-3 also cites Y. saṃbaddha)."
+  },
+  {
+   "jp_page": 485,
+   "printed_page": "四八三",
+   "note": "text",
+   "quote": "諍を設くる（kalaha）と、刀劔を用ふる（asi）とによりて制伏す（jita）。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 185,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "kalahāstrajitaḥ",
+   "new": "kalahāsijitaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 3.96c: the book glosses the weapon as asi where Pradhan reads astra. Possibly only a lexical gloss; metre unaffected."
+  },
+  {
+   "jp_page": 487,
+   "printed_page": "四八五",
+   "note": "text",
+   "quote": "諸佛の相は、よりよく處に住する（deśa-sthatara）と、より明了なる（uttaptatara）と、より圓滿なる（saṃpūrṇatara）との故に",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "uttaptatarāṇi",
+   "new": "uttaptatarāṇi",
+   "already": true,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "emends",
+   "comment": "Book reads uttaptatara; Pradhan's print appears to read uttamatarāṇi (Devanagari OCR उत्तमतराणि); our e-text already has uttapta."
+  },
+  {
+   "jp_page": 487,
+   "printed_page": "四八五",
+   "note": "text",
+   "quote": "牟尼の相は、處に住すると、明了にして、圓滿なるとによりて、勝れたり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "deśasthottaptapūrṇatvair",
+   "new": "deśasthottaptapūrṇatvair",
+   "already": true,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3.97: translation 明了 = uttapta; Pradhan's print appears to read deśasthottamapūrṇatvair (Devanagari OCR); our e-text already uttapta."
+  },
+  {
+   "jp_page": 483,
+   "printed_page": "四八一",
+   "note": "text",
+   "quote": "何故か、とならば、世尊の功能（prabhāva）が障礙あることとなるべきが故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 184,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "śaktivyāghātaḥ",
+   "new": "prabhāvavyāghātaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss prabhāva where Pradhan has śakti; probably only a lexical gloss (Tib mthu), not a claimed reading."
+  },
+  {
+   "jp_page": 483,
+   "printed_page": "四八一",
+   "note": "text",
+   "quote": "この説示は密意（abhisaṃdhi）を有す。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 185,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "ābhiprāyika eṣa nirdeśaḥ",
+   "new": "ābhisaṃdhika eṣa nirdeśaḥ",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss abhisaṃdhi where Pradhan has ābhiprāyika / abhiprāya; likely lexical gloss only."
+  },
+  {
+   "jp_page": 484,
+   "printed_page": "四八二",
+   "note": "text",
+   "quote": "此〔の一佛説〕に對する文證（jñāpaka）として「二の如來・應供・正等覺が…」との、この經が引用せられたる",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 185,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "sūtramatropanīta",
+   "new": "sūtraṃ jñāpakam atropanīta",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Translation adds 文證 (jñāpaka), absent in Pradhan's sūtramatropanītam; perhaps from Tib (shes par byed pa) or a gloss."
+  },
+  {
+   "jp_page": 485,
+   "printed_page": "四八三",
+   "note": "text",
+   "quote": "必要（prayojana）なきが故に、また願力（praṇidhāna-bala）の故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 185,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "praṇidhānavaśācca",
+   "new": "praṇidhānabalācca",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss praṇidhāna-bala where Pradhan has praṇidhānavaśāt; likely follows Xuanzang 願力 / lexical."
+  },
+  {
+   "jp_page": 485,
+   "printed_page": "四八三",
+   "note": "text",
+   "quote": "世間は、多くは幸福（abhyudaya）と究極の盛福（naiḥśreyasa）とを具するならん。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 185,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "niḥśreyasena",
+   "new": "naiḥśreyasena",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss form naiḥśreyasa vs Pradhan niḥśreyasa; probably citation form only."
+  },
+  {
+   "jp_page": 482,
+   "printed_page": "四八〇",
+   "note": "text",
+   "quote": "されど經中には最勝なるものにつきて説けるが故に（prādhānyāt）",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 184,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "pradhānagrahaṇād",
+   "new": "prādhānyād",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss prādhānyāt vs Pradhan pradhānagrahaṇāt; likely loose gloss."
+  },
+  {
+   "jp_page": 486,
+   "printed_page": "四八四",
+   "note": "text",
+   "quote": "如何にして、象寶等なる有情數（sattvākhya）の者が他の者の業によりて生ずるか。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 186,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "sattvasaṃkhyātā",
+   "new": "sattvākhyā",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit gloss in translation"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss sattvākhya vs Pradhan sattvasaṃkhyātā; synonymous, likely gloss only."
+  },
+  {
+   "jp_page": 481,
+   "printed_page": "四七九",
+   "note": "text",
+   "quote": "それより短き時は、〔その人は〕、此〔の轉輪王〕の威徳の器に非ざるが故なり。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 184,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tasyāḥ sasyasaṃpadastadūnāyuṣām",
+   "new": "tasyāḥ saṃpadastadūnāyuṣām",
+   "already": false,
+   "evidence": [
+    "other: translation"
+   ],
+   "stance": "doubts",
+   "comment": "Translation has no equivalent of sasya ('crops'): 此〔の轉輪王〕の威徳 = tasyāḥ saṃpadaḥ. No note; implied reading only."
+  }
+ ]
+}

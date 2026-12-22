@@ -1,0 +1,149 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  421,
+  434
+ ],
+ "pages_read": [
+  421,
+  422,
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434
+ ],
+ "notes_seen": 17,
+ "items": [
+  {
+   "jp_page": 428,
+   "printed_page": "420",
+   "note": "text",
+   "quote": "餘の諸師は (apare) 曰く、「『礙究竟〔天〕』と稱す。〔即ち〕礙 (agha) とは積集して住する色なり。其〔の色〕は此〔の天〕において究竟 (niṣṭhā) に至るなり、」と。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 170,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "aghaṃ kila cittasthaṃ rūpaṃ",
+   "new": "aghaṃ kila citasthaṃ rūpaṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Implied by the translation only (from the Tibetan): agha = 積集して住する色 'accumulated/heaped-up form' presupposes cita-stha, not citta-stha ('located in the mind'). No note. Pradhan's Devanagari print here may differ from our transcription (OCR of the print is garbled). Audit: Pradhan's print (Devanagari OCR line 24) seems to read विवृत्तस्थं or similar, not चित्तस्थं; our transcription has cittasthaṃ. The book's 積集 = cita (cf. Yaśomitra citastham).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 428,
+   "printed_page": "420",
+   "note": "text",
+   "quote": "其〔の色〕は此〔の天〕において究竟 (niṣṭhā) に至るなり、」と。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 170,
+   "pradhan_line": 24,
+   "cited_ref": "",
+   "old": "rūpaṃ tanmātraniṣṭheti",
+   "new": "rūpaṃ tad atra niṣṭheti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Implied by the translation only: 其〔の色〕は此〔の天〕において究竟に至る = 'that (form) reaches its end here', which fits tad atra niṣṭhā rather than Pradhan's tanmātraniṣṭhā. No note. Low confidence; the new reading is my reconstruction from the Japanese.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 429,
+   "printed_page": "421",
+   "note": "text",
+   "quote": "それ故にこそ自の身 (kāya) にて來らず。爾らば如何。下地の變化 (nirmāṇa) によるなり。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 171,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "tenāsvena kāyenāgacchanti",
+   "new": "te na svena kāyenāgacchanti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 'therefore they do not come with their own body' divides te na svena kāyena, against the possible reading tena asvena. No note. Word division only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 429,
+   "printed_page": "421",
+   "note": "text",
+   "quote": "餘部に屬する人人は曰く、彼の樂欲 (icchā) に隨ひて、此處に住する者 (ihatya) を〔見るが〕如くに見ることを得べし、と。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 171,
+   "pradhan_line": 5,
+   "cited_ref": "",
+   "old": "paśyedihatyamiveti",
+   "new": "paśyedihatyamiveti",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "The book quotes ihatya (also in Yaśomitra's gloss, p.430: iha-bhava = ihatya). Our transcription already reads ihatyamiveti; the OCR of Pradhan's Devanagari print shows पश्येदित्यभिवति, so the print may be corrupt here. Not a noted emendation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 424,
+   "printed_page": "416",
+   "note": "1",
+   "quote": "欲界において應に知るべし。〔欲生の三とは〕如何ぞ。 / 註(1) この一句は、眞諦譯では頌の前にあつて「於欲界中此義應知」となつてをり、玄奘譯では、次の「如何ぞ、」と合して、同じく頌の前に「欲樂生別云何應知」とあるが、「欲界において」に相當する語はない。眞諦譯でも、頌の直後に「云何三」とあるから、「如何ぞ」の前に〔欲生の三とは〕を補つた。",
+   "target": "uncertain",
+   "kind": "transposition",
+   "pradhan_page": 170,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "tadatra kāmadhātau veditavyāḥ kāmopapattayastisraḥ kāmadevāḥ samānuṣāḥ / kathaṃ kṛtvā",
+   "new": "tadatra kāmopapattayastisraḥ kāmadevāḥ samānuṣāḥ / kāmadhātau veditavyāḥ / kathaṃ kṛtvā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation (p.423-424, following the Tibetan) puts その中 (tatra/tad atra) before kārikā 3.71ab and 欲界において應に知るべし (kāmadhātau veditavyāḥ) after it, whereas Pradhan prints 'tadatra kāmadhātau veditavyāḥ' before the kārikā. Note 1 says both Chinese translations have the phrase before the verse; it does not state the Sanskrit order explicitly. Position of the phrase only; low confidence. Added in audit.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 433,
+   "printed_page": "425",
+   "note": "text",
+   "quote": "小 (cūlika) 千なり、となす。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 171,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "sāhasraścūḍiko mataḥ",
+   "new": "sāhasraścūliko mataḥ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 3.73: the book gives cūlika in parentheses (Yaśomitra's lemma cūlikā, glossed by cūḍā, p.434), Pradhan reads cūḍika (also in the bhāṣya, lines 7, 10, 15, 17). Spelling variant, no note. Audit: verified on image p.433 (cūlika) and p.434 (Yaśomitra lemma printed as 小 (cūlika), glossed cūḍā).",
+   "audit": "corrected"
+  }
+ ],
+ "audit_remarks": "Notes 5-6 (p.422: tāvat-tāvat, -kāra -> -kāla, following LVP's edition) and 4-5 (p.427: Tib lacks yatheccha; bhavaḥ -> abhiprāyaḥ) were checked on the images: all are attached to Yaśomitra's commentary (称友の疏), so not recorded. Note 2 p.426 supports Pradhan's yathecchātmaparanirmita (no change). Note 3 p.432 concerns a word inserted in the translation of Yaśomitra."
+}

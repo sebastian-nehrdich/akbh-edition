@@ -1,0 +1,172 @@
+{
+  "chunk": "p398-400",
+  "proposals": [
+    {
+      "page": 398,
+      "pradhan": "sarvameva rāgasaṃprayuktaṃ cittaṃ",
+      "proposed": "sarvameva rāgasaṃyuktaṃ cittaṃ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 7.6a line 9: the MS reads rāgasaṃprayuktaṃ (the pra ligature is visible), i.e. agrees with Pradhan. Probably an archetype error.",
+        "tib": "'dod chags dang ldan pa'i sems thams cad = rāgasaṃyukta. Tib keeps 'dod chags dang ldan pa (saṃyukta) apart from 'dod chags dang mtshungs par ldan pa (saṃprayukta), which it uses in s13389.",
+        "xuanzang": "一切貪所繫心皆名有貪心: 貪所繫 = rāgasaṃyukta. Contrast 貪相應 for saṃprayukta in s13389.",
+        "paramartha": "一切欲相應心: ambiguous, since Paramārtha uses 相應 for both.",
+        "yasomitra": "y32591 pratīka: 'yat tūktaṃ sarvam eva rāgasaṃyuktaṃ cittaṃ sarāgam iti'; y32600-1 keep the term in the gloss: 'tad rāgasaṃyuktaṃ sarāgaṃ ca bhavati', '... rāgasaṃyuktam iti kṛtvā sarāgam'.",
+        "pradhan_fn": "none",
+        "other": "Vasubandhu quotes the Vaibhāṣika claim that every citta bound (saṃyukta) by rāga is sarāga (cf. y32593-5: saṃprayukta citta is sarāga in two ways, any other sāsrava citta is saṃyogasarāga). He then tests two senses of saṃyoga, prāpti and ālambana, and concludes that only saṃprayukta citta is sarāga (s13389). If the opponent's thesis already said saṃprayukta, the whole refutation would be pointless."
+      },
+      "ms_ref": [{"side": "7.6a", "line": 9}],
+      "witnesses": {"MS": "rāgasaṃprayuktaṃ", "Tib": "'dod chags dang ldan pa'i sems", "T1558": "貪所繫心", "T1559": "欲相應心", "Yaś": "sarvam eva rāgasaṃyuktaṃ cittaṃ sarāgam iti (y32591)"},
+      "rationale": "The thesis under attack is the Vaibhāṣika one that every citta bound (saṃyukta) by rāga is sarāga. The two senses then tested, being accompanied by the prāpti of rāga and being the object of rāga, are senses of saṃyoga, not saṃprayoga. Saṃprayukta is Vasubandhu's own answer in s13389. Yaśomitra's pratīka, the Tibetan (ldan pa, not mtshungs par ldan pa) and Xuanzang (貪所繫) all read saṃyukta. The MS's saṃprayukta is a shared error."
+    },
+    {
+      "page": 398,
+      "pradhan": "katamaccittaṃ rāgasaṃprayuktam",
+      "proposed": "katamaccittaṃ rāgasaṃyuktam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 7.6a line 9 (right half): rāgasaṃprayuktam, as in Pradhan.",
+        "tib": "'dod chags dang ldan pa'i sems gang zhig yin = rāgasaṃyukta (not mtshungs par ldan pa).",
+        "xuanzang": "貪繫是何義 = rāgasaṃyukta.",
+        "paramartha": "何心與欲相應: ambiguous.",
+        "yasomitra": "No pratīka. His gloss on the two options (y32599-601: 'tad rāgasaṃyuktaṃ sarāgaṃ ca bhavati') uses saṃyukta.",
+        "pradhan_fn": "none",
+        "other": "The answers rāgaprāptisahitaṃ cet / rāgālambanaṃ cet only make sense as explanations of saṃyukta. A saṃprayukta citta is by definition one that has rāga as a concomitant, and it would need no such question."
+      },
+      "ms_ref": [{"side": "7.6a", "line": 9}],
+      "witnesses": {"MS": "rāgasaṃprayuktam", "Tib": "'dod chags dang ldan pa'i sems gang zhig yin", "T1558": "貪繫是何義", "T1559": "何心與欲相應"},
+      "rationale": "The question asks what 'rāgasaṃyukta' in the opponent's thesis means, and the options offered (prāpti, ālambana) are the senses of saṃyoga. Both the Tibetan and Xuanzang render saṃyukta here and keep it apart from saṃprayukta a few lines later. The MS shares the error of the preceding sentence."
+    },
+    {
+      "page": 398,
+      "pradhan": "asāsravamiti sarāgaṃ prāpnoti",
+      "proposed": "anāsravamapi sarāgaṃ prāpnoti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 7.6a line 9 (right end): 'cet / anāsravam iti sarā-'. The MS clearly has a-nā-sra-va (OCR 'alābhava' is a misreading), not asāsrava. It has iti, not api.",
+        "tib": "slob pa'i sems zag pa med pa yang 'dod chags dang bcas par 'gyur = anāsravam api ... śaikṣacittam.",
+        "xuanzang": "有學無漏心應名有貪 = anāsrava.",
+        "paramartha": "無流心應成有欲，謂有學心 = anāsrava.",
+        "yasomitra": "y32596: 'anāsravam api sarāgaṃ prāpnoti śaikṣam iti'.",
+        "pradhan_fn": "fn 3: Y. api; fn 4: Y. śaikṣaṃ cittam.",
+        "other": "'asāsrava' is not the term used in the Kośa. The absurd consequence is that even the pure (anāsrava) mind of a śaikṣa, which is still accompanied by the prāpti of rāga, would be sarāga, so api ('even') is required."
+      },
+      "ms_ref": [{"side": "7.6a", "line": 9}],
+      "witnesses": {"MS": "anāsravam iti", "Tib": "zag pa med pa yang", "T1558": "有學無漏心", "T1559": "無流心", "Yaś": "anāsravam api sarāgaṃ prāpnoti śaikṣam iti (y32596)"},
+      "rationale": "Pradhan's asāsravam is a misreading of the MS's anāsravam, which Yaśomitra and all three translations confirm. The point is that even the pure mind of a learner would count as 'with passion', so api ('even') is needed: it is given by Yaśomitra's pratīka and the Tibetan yang. The MS's iti makes no sense here. The anāsrava part is certain, api is probable."
+    },
+    {
+      "page": 398,
+      "pradhan": "nāpi taccittālambanaṃ rāgālambanam",
+      "proposed": "nāpi taccittālambanarāgālambanam",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 7.6b line 1 (right half): 'nāpi taccittālambanarāgālambanaṃ / tasmān na rāga-'. There is no anusvāra after taccittālambana, so the MS writes one compound.",
+        "tib": "sems de la dmigs pa'i 'dod chags la dmigs pa can yang ma yin = having as object the rāga that has that citta as object (one compound).",
+        "xuanzang": "亦不可說緣緣心貪 = nor does it take as object the rāga that takes the citta as object.",
+        "paramartha": "非此心境界緣欲為境界: confused.",
+        "yasomitra": "y32614 pratīka 'nāpi taccitālaṃbanarāgālaṃbanam iti', analysed y32618-9: 'taccittālaṃbano rāgaḥ ... ālaṃbanam asya paracittajñānasyeti ... taccittālaṃbanarāgālaṃbanaṃ'.",
+        "pradhan_fn": "fn 7: Y. °lambanarāgālambanam.",
+        "other": "Read as two words, the phrase says paracittajñāna does not have 'that citta' as object, which is false: its object is precisely the other's citta. The argument needs 'nor does it take as object a rāga that has that citta as object'."
+      },
+      "ms_ref": [{"side": "7.6b", "line": 1}],
+      "witnesses": {"MS": "taccittālambanarāgālambanaṃ", "Tib": "sems de la dmigs pa'i 'dod chags la dmigs pa can", "T1558": "緣緣心貪", "Yaś": "taccitālaṃbanarāgālaṃbanam (y32614)"},
+      "rationale": "Pradhan's division into two words makes Vasubandhu deny that knowledge of another's mind has that mind as its object, which contradicts its definition. The MS, Yaśomitra (who analyses the compound explicitly), the Tibetan and Xuanzang all have one bahuvrīhi: 'having as object a rāga whose object is that mind'."
+    },
+    {
+      "page": 398,
+      "pradhan": "tasmānna rāgasaṃprayogātsarāgaṃ",
+      "proposed": "tasmānna rāgasaṃyogātsarāgaṃ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 7.6b lines 1-2: 'tasmān na rāga- | saṃprayogāt sarāgaṃ cittam atreṣṭaṃ'. The MS agrees with Pradhan (archetype error).",
+        "tib": "de lta bas na 'dir 'dod chags dang ldan pas 'dod chags dang bcas pa'i sems su 'dod par mi bya'o = rāgasaṃyogāt. Contrast mtshungs par ldan pa in the next sentence.",
+        "xuanzang": "故非貪繫名有貪心 = not by being bound (saṃyoga) by rāga. Next sentence: 貪相應故名有貪心.",
+        "paramartha": "是故不由欲相應故心有欲: ambiguous.",
+        "yasomitra": "y32625: 'tasmād api na rāgasaṃyogāt sarāgaṃ cittam iti'. Also y32613: 'tasmān na rāgaprāptisahitatvena rāgasaṃyuktatvāt sarāgam'.",
+        "pradhan_fn": "fn 8: Y. tasmād api na; fn 9: Y. saṃyogāt.",
+        "other": "The next sentence gives Vasubandhu's own view: rāgasaṃprayuktaṃ cittaṃ sarāgam. With Pradhan's saṃprayogāt the conclusion denies exactly what the next sentence asserts."
+      },
+      "ms_ref": [{"side": "7.6b", "line": 1}, {"side": "7.6b", "line": 2}],
+      "witnesses": {"MS": "rāgasaṃprayogāt", "Tib": "'dod chags dang ldan pas", "T1558": "非貪繫", "T1559": "不由欲相應", "Yaś": "tasmād api na rāgasaṃyogāt sarāgaṃ cittam (y32625)"},
+      "rationale": "This is the conclusion of the refutation of the Vaibhāṣika claim: a citta is not sarāga just because it is bound (saṃyoga) by rāga through prāpti or ālambana. It is sarāga when it is saṃprayukta, as the next sentence states. With 'rāgasaṃprayogāt' the text contradicts itself. Yaśomitra's pratīka, the Tibetan and Xuanzang read saṃyoga. The MS shares the error (Yaśomitra's further 'tasmād api' is not adopted here)."
+    },
+    {
+      "page": 399,
+      "pradhan": "syādapratisaṃyuktena cittena kāmapratisaṃyuktāndharmānvijānīyāt",
+      "proposed": "syādapratisaṃyuktena cittena kāmapratisaṃyuktāndharmānvijānīyāt / āha / vijānīyāt /",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 7.7a line 12: '...kāmapratisaṃyuktān dharmān vijānīyāt / āha vijānīyāt / anityato duḥkhataḥ...'. The MS has the question and answer.",
+        "tib": "... shes par 'gyur ba yod dam zhe na / shes par 'gyur te / rigs pas bskyed pa'i sgo nas mi rtag pa dang ... = question, then the answer 'one would know'.",
+        "xuanzang": "頗有不繫心能了別欲界繫法耶？曰：能了別，謂非常故... = question, 曰, answer.",
+        "paramartha": "若不相應心，為得知與欲界相應法不？得知，由無常... = question and answer.",
+        "yasomitra": "Not quoted.",
+        "pradhan_fn": "none",
+        "other": "Pradhan prints the same formula in the parallel quotation (s13423-26): 'syād darśanaprahātavyena cittena ... vijānīyād iti / āha / vijānīyāt / ātmata ...'."
+      },
+      "ms_ref": [{"side": "7.7a", "line": 12}],
+      "witnesses": {"MS": "vijānīyāt / āha vijānīyāt / anityato", "Tib": "shes par 'gyur ba yod dam zhe na / shes par 'gyur te", "T1558": "耶？曰：能了別", "T1559": "為得知...不？得知"},
+      "rationale": "The quotation from the śāstra is a question (syāt ... vijānīyāt?) followed by the answer 'āha: vijānīyāt' and then the list of aspects. The MS has the answer, all three translations render it, and Pradhan keeps the same formula in the parallel quotation just below. Pradhan has dropped the words by eye-skip from vijānīyāt to vijānīyāt."
+    },
+    {
+      "page": 399,
+      "pradhan": "muhyedyogavihitato",
+      "proposed": "muhyedayogavihitato",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 7.7b line 5: '...manyeta muhye(d/da)yogavihitato'. The ligature after muhye- is not decisive between d-yo and da-yo. Pradhan read -dyoga, and his fn 6 notes the MS ending -hitato.",
+        "tib": "rigs pa ma yin pas bskyed pa'i sgo nas = ayogavihitataḥ (contrast rigs pas bskyed pa'i sgo nas = yogavihitataḥ in the first quotation).",
+        "xuanzang": "不如理所引了別 = ayogavihita (contrast 如理所引了別 above).",
+        "paramartha": "由如此非理相應得知 = ayoga.",
+        "yasomitra": "y32732: 'ayogavihitatā vijānīyād iti', y32733: 'evam ātmādibhir viparītatā vijānīyād iti nigamayati'. Compare y32709-10 'yogavihitato ... aviparītato' for the first quotation.",
+        "pradhan_fn": "fn 6: Y. adopts ayogavihitatā and gives in note °hitato Mss.",
+        "other": "The second quotation lists the cognitions of a mind to be abandoned by insight (satkāyadṛṣṭi, antagrāha, mithyādṛṣṭi etc.). It must end with the opposite of the first quotation's 'yogavihitato vijānīyāt'."
+      },
+      "ms_ref": [{"side": "7.7b", "line": 5}],
+      "witnesses": {"MS": "muhye(d/da)yogavihitato, junction unclear", "Tib": "rigs pa ma yin pas bskyed pa'i sgo nas", "T1558": "不如理所引了別", "T1559": "非理相應得知", "Yaś": "ayogavihitatā vijānīyād (y32732)"},
+      "rationale": "A darśanaheya mind knows kāma-dharmas wrongly (as self, permanent, etc.), so the closing formula must be 'ayogavihitato', the opposite of 'yogavihitato' in the first quotation. All three translations and Yaśomitra have the negative. In the sandhi muhyed+ayoga- the a is easily lost, so the emendation is only the restoration of one akṣara."
+    },
+    {
+      "page": 400,
+      "pradhan": "tatpratyayādhīnatvāt anityam",
+      "proposed": "tatra pratyayādhīnatvāt anityam",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 7.7b line 9 (right end): '...ṣoḍaśākārāḥ / tatra pratyayādhīnatvād ani-'. The MS clearly reads tatra (OCR also 'tatra').",
+        "tib": "not aligned at s13437. The D4091 line for the next item starts 'gnod pa'i bdag nyid...', so no help.",
+        "xuanzang": "一非常、二苦... 待緣故非常: no word for tat/tatra.",
+        "paramartha": "此中隨屬緣故無常: 此中 = tatra.",
+        "yasomitra": "y32751 pratīka begins 'pratyayādhīnatvād iti vistaraḥ', glossed 'pratyayapratibaddhajanmatvāt'. It starts after the word in question, so it agrees with tatra + pratyayādhīnatvāt rather than a compound tatpratyaya-.",
+        "pradhan_fn": "none",
+        "other": "'tatpratyayādhīna' has no referent for tat (the subject is the duḥkha-satya being described). Each item of the Vaibhāṣika list is introduced as 'tatra ... anityam / ... duḥkham' after 'dravyataḥ ṣoḍaśākārāḥ'."
+      },
+      "ms_ref": [{"side": "7.7b", "line": 9}],
+      "witnesses": {"MS": "tatra pratyayādhīnatvād", "T1559": "此中隨屬緣故無常", "T1558": "待緣故非常", "Yaś": "pratyayādhīnatvād iti vistaraḥ (y32751)"},
+      "rationale": "The MS reads 'tatra pratyayādhīnatvāt' ('among these, impermanent because dependent on conditions'). Pradhan's 'tatpratyayādhīna' leaves the tat without a referent. Paramārtha's 此中 renders tatra, and Yaśomitra's pratīka starting at pratyayādhīnatvāt fits the MS division."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 398, "base": "[sāmānya kleśā-lambanatvāditi", "probably": "sāmānyakleśālambanatvāditi"},
+    {"page": 398, "base": "gṛhyate / • kiṃ tarhi", "probably": "gṛhyate / kiṃ tarhi"},
+    {"page": 398, "base": "ākāralambananirapekṣaṃ", "probably": "ākārālambananirapekṣaṃ (Y. y32623 ākārālaṃbananirapekṣaṃ)"},
+    {"page": 398, "base": "kāmarū papratisaṃyuktā", "probably": "kāmarūpapratisaṃyuktā"},
+    {"page": 399, "base": "astyetattasthānamastyetadvastviti", "probably": "astyetatsthānamastyetadvastviti"},
+    {"page": 399, "base": "vijānoyādi\"ti", "probably": "vijānīyādi\"ti"},
+    {"page": 399, "base": "duḥkhakārāścatvāraḥ", "probably": "duḥkhākārāścatvāraḥ (Y. y32738 duḥkhākārāś)"},
+    {"page": 400, "base": "anātyantikatvādityam", "probably": "anātyantikatvādanityam (MS 7.8a l.5 and Y. y32783 anātyantikatvād anityam). If Pradhan really printed this, it is a misprint to correct."},
+    {"page": 400, "base": "pratisaraṇāthaina", "probably": "pratisaraṇārthena"},
+    {"page": 400, "base": "vyākhyāna manekaparyāyaḥ", "probably": "vyākhyānamanekaparyāyaḥ"},
+    {"page": 400, "base": "svayamanātmatvādanātma", "probably": "svayamanātmatvādanātmā"},
+    {"page": 400, "base": "udayavyayatvāda nityam", "probably": "udayavyayatvādanityam"}
+  ],
+  "notes": "MS sides 7.6a-7.8b are legible. The rāgasaṃyukta/saṃprayukta problem (three proposals) is an archetype error: the MS has saṃprayukta/saṃprayoga throughout, but Yaśomitra, the Tibetan (ldan pa vs mtshungs par ldan pa) and Xuanzang (貪繫 vs 貪相應) keep the two terms apart, and the logic of the passage needs them apart. Checked and NOT proposed: (a) agninirvāpaṇāt śāntaḥ. All three translations say 'three fires' (me gsum, 三火), but MS 7.8a l.2/3 has only agninirvāpaṇāt (no tri- at the line end), and Yaśomitra's pratīka is agninirvāpaṇāt, glossed rāgadveṣamoha-. The translators are probably explaining, not reading tri-. (b) tatprāptivigamaṃ (fn 13, Y. seems to drop prāptivigamaṃ): the MS and Tib (de'i thob pa dang bral ba) support Pradhan. (c) athavā vs Y. atha ca (s13493): the MS and Tib (yang na) support Pradhan. (d) 'paṭhitavyaḥ śāstre / kaḥ punar': the MS punctuates before śāstre, but Tib and Yaś do not support attaching śāstre to the next question, so Pradhan is left as is. Paramārtha's alignment is loose in s13372 and s13397-98."
+}

@@ -1,0 +1,210 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  295,
+  308
+ ],
+ "pages_read": [
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "1",
+   "quote": "平川索引の如く「識」を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 234,
+   "pradhan_line": 2,
+   "cited_ref": "梵文二三四頁一行 (section start); marker at 意識 (yadi mano vikṣipyate)",
+   "old": "yadi mano vikṣipyate",
+   "new": "yadi manovijñānaṃ vikṣipyate",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads 「もし意識が狂い」; 識 supplied after manas following Hirakawa's index (Tib yid kyi rnam par shes pa). Exact Sanskrit form not given in the note; manovijñānaṃ is our reconstruction. See also note 2 on the same word (vi- deleted). Marker (1) is on PDF p. 297 after 意識; note text on p. 302.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "2",
+   "quote": "梵文は vikṣipyate であるが、チベット訳には vi- がない。いまチベット訳による。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "mano vikṣipyate karmavipākajaśca",
+   "new": "mano kṣipyate karmavipākajaśca",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker after 狂い in 「もし意識が狂い」. Book translates following Tib (no vi-), i.e. kṣipyate in line with cittakṣepa. Combined with note 1: manovijñānaṃ kṣipyate. Marker (2) on PDF p. 297 after 狂.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "3",
+   "quote": "平川索引の如く citta を cittaṃ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "tadeva cittavipāka",
+   "new": "tadeva cittaṃ vipāka",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「その心そのものが異熟であるとは言わない」 (nahi brūmas tad eva cittaṃ vipāka iti).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "4",
+   "quote": "平川索引の如く vi- を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "kṣiptaṃ tāvanna kṣiptaṃ",
+   "new": "kṣiptaṃ tāvanna vikṣiptaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「まず狂ってはいるが乱れてはいない〔心〕」: first koṭi = kṣiptaṃ na vikṣiptam.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 302,
+   "printed_page": "288",
+   "note": "5",
+   "quote": "梵文は vikṣipta- であるが、チベット訳には vi- がない。いまチベット訳による。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "vikṣiptacittasya",
+   "new": "kṣiptacittasya",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「心狂者の不染汚心である」 (first koṭi). Book translates following Tib without vi-. See the separate 'text' item for the akliṣṭa reading implied by the translation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 297,
+   "printed_page": "283",
+   "note": "text (at marker 6)",
+   "quote": "まず狂ってはいるが乱れてはいない〔心〕は、心狂者の不染汚心である。乱れてはいるが狂ってはいない〔心〕は、心が健全な状態にある者の染汚〔心〕である。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 234,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "vikṣiptacittasya / kliṣṭaṃ cittaṃ vikṣiptaṃ",
+   "new": "kṣiptacittasyākliṣṭaṃ cittam / vikṣiptaṃ",
+   "already": false,
+   "evidence": [
+    "other: translation (parallel with the fourth koṭi svasthacittasyākliṣṭam)"
+   ],
+   "stance": "emends",
+   "comment": "No note. The translation gives the first koṭi as 心狂者の不染汚心 and starts the second koṭi with 乱れてはいるが狂ってはいない, so it reads Pradhan's '/ kliṣṭaṃ cittaṃ' as '-cittasyākliṣṭaṃ cittam' closing the first koṭi (danda moved, a- restored). new also includes note 5 (vi- dropped). Implicit reading, derived from the translation. Marker (6) on PDF p. 297 sits right after 不染汚心; note 6 only explains 心乱 (染汚の等持, cf. Pradhan 56.15), so the akliṣṭa reading is implicit in the translation.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 298,
+   "printed_page": "284",
+   "note": "text",
+   "quote": "危害によってでもない。非人を激怒〔の上加害〕させる因である憎悪を為さないからである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 234,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "nopaghātena / manuṣyaprakopakāraṇasyā",
+   "new": "nopaghātenāmanuṣyaprakopakāraṇasyā",
+   "already": false,
+   "evidence": [
+    "parallel",
+    "other: translation (非人 = amanuṣya; cf. amanuṣyā eva kupitāḥ at 233.23-234.1)"
+   ],
+   "stance": "emends",
+   "audit": "added",
+   "comment": "No note. Pradhan prints नोपघातेन । मनुष्यप्रकोप..., i.e. 'manuṣya-'; the translation renders 非人を激怒させる, reading amanuṣya- (the a- absorbed in sandhi after nopaghātena). Implicit reading in the translation."
+  },
+  {
+   "jp_page": 307,
+   "printed_page": "293",
+   "note": "1 (note text on PDF p. 309, printed 295)",
+   "quote": "梵文は kuśalā (善) であるが、漢訳二本及びチベット訳に拠って、異本の śuklā (白) を採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 235,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "ekāntakuśalā ekāntānavadyā",
+   "new": "ekāntaśuklā ekāntānavadyā",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "audit": "added",
+   "comment": "Marker (1) on PDF p. 307 after 白 in 「例外なしに白であり」. 異本 = Pradhan's fn 19 (D. ...śuklā). The note text is on p. 309 (outside this range); the chunk covering p. 309 may record it too."
+  },
+  {
+   "jp_page": 306,
+   "printed_page": "292",
+   "note": "text",
+   "quote": "其〔無漏の業〕は、実に非黒である、不染汚であるからである。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 235,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "tadvyacakṛṣṇamakliṣṭatvād",
+   "new": "taddhyakṛṣṇamakliṣṭatvād",
+   "already": false,
+   "evidence": [
+    "other: translation (実に = hi; 非黒 = akṛṣṇa)"
+   ],
+   "stance": "suggests",
+   "audit": "added",
+   "comment": "No note. Pradhan prints तद्यत्कृष्णम्... (tad yat kṛṣṇam), our e-text has the garble 'tadvyacakṛṣṇam'. The translation 実に非黒 implies tad dhy akṛṣṇam. Low-weight implicit reading; may reflect a defect in our transcription rather than a position of the book."
+  }
+ ]
+}

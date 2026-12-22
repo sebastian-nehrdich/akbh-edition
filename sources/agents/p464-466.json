@@ -1,0 +1,417 @@
+{
+ "chunk": "p464-466",
+ "proposals": [
+  {
+   "page": 464,
+   "pradhan": "athānyathā, bhinnakālopalambhādanyo rūpātprāpnoti",
+   "proposed": "athānyayā, bhinnakālopalambhādanyo rūpātprāpnoti",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.4a line 5 (right half): the akṣara after nyā looks like thā, i.e. athānyāthā, as Pradhan's footnote says. This is a ya/tha slip in the MS.",
+    "tib": "'on te gzhan gyis so zhe na ni, dus tha dad dmigs pa'i phyir gzugs las gzhan yin par 'gyur: instrumental gzhan gyis = anyayā ('by another [cognition]')",
+    "xuanzang": "若於此中別有能了 ('if there is a separate cognition here'), i.e. anyayā [upalabdhyā]",
+    "paramartha": "若由別智分別此二 ('if these two are discerned by different cognitions'), i.e. anyayā",
+    "yasomitra": "y36597 athānyayā bhinnakālopalambhād anyaḥ śabdaḥ prāpnoti; y36603 athānyayeti vistareṇa; also y36577 āhosvid anyayā",
+    "pradhan_fn": "fn 3: Ms. looks like athānyāthā",
+    "other": "This answers the alternative just set up on p. 463: kiṃ tayaivopalabdhyopalabhate āhosvid anyayā. After 'tayaiva' it must be the instrumental anyayā, not the adverb anyathā."
+   },
+   "ms_ref": [
+    {
+     "side": "9.4a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "athānyāthā",
+    "Tib": "'on te gzhan gyis",
+    "T1558": "別有能了",
+    "T1559": "由別智",
+    "Yaś": "athānyayā bhinnakālopalambhād"
+   },
+   "rationale": "The dilemma is set up as 'by the same perception (tayaiva) or by another (anyayā)?', and this sentence takes up the second horn. Yaśomitra quotes athānyayā twice, and all three translations render 'by another (cognition)'. The MS athānyāthā is a ya/tha confusion, and Pradhan's anyathā follows it."
+  },
+  {
+   "page": 464,
+   "pradhan": "caturvijñānavijñeyatvācchabdādanyaḥ prāpnoti rūpavat",
+   "proposed": "cakṣurvijñānavijñeyatvācchabdādanyaḥ prāpnoti rūpavat",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.4b line 7 (left half): ca followed by the kṣu ligature, i.e. cakṣurvijñāna-. The OCR also reads cakṣurvijñāna-.",
+    "tib": "mig gi rnam par shes pas rnam par shes par bya ba yin pa'i phyir sgra las gzhan yin par 'gyur te gzugs bzhin no = cakṣurvijñāna-",
+    "xuanzang": "眼識識故應異聲等，猶如色 = cakṣurvijñāna-",
+    "paramartha": "聲由眼識所知故，應成異聲 = cakṣurvijñāna-",
+    "yasomitra": "y36635-6 tathā śabdād anyaḥ pudgala iti pakṣaprasaṅgaḥ. cakṣurvijñānavijñeyatvād rūpavat",
+    "pradhan_fn": "none",
+    "other": "This mirrors the previous sentence (śrotravijñānavijñeyatvād rūpād anyaḥ ... śabdavat). The argument needs one sense-cognition that grasps rūpa and not śabda. 'Four cognitions' does not fit the pattern."
+   },
+   "ms_ref": [
+    {
+     "side": "9.4b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "cakṣurvijñānavijñeyatvāc chabdād anyaḥ",
+    "Tib": "mig gi rnam par shes pas",
+    "T1558": "眼識識故",
+    "T1559": "由眼識所知故",
+    "Yaś": "cakṣurvijñānavijñeyatvād rūpavat"
+   },
+   "rationale": "The pudgala is known by the ear-cognition and so differs from rūpa, like sound. It is known by the eye-cognition and so differs from sound, like rūpa. The MS, Yaśomitra and all three translations read cakṣur-. Pradhan's catur- is a misreading or misprint."
+  },
+  {
+   "page": 465,
+   "pradhan": "atastadādhipatyādhyākṛta matra manovijñānendriyaṃ kṛtvoktam",
+   "proposed": "atastadādhipatyādhyākṛtam atra manovijñānam indriyaṃ kṛtvoktam",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 9.5a line 3 (right half): ...dhyākṛtam atra manovijñānendriyaṃ kṛtvoktaṃ. The MS has the compound, as in Pradhan.",
+    "tib": "de dag gi dbang gis drangs pa'i yid kyi rnam par shes pa ni dbang po yin par gsungs so: the manovijñāna (subject, ni) 'is said to be the indriya' (predicate), so two separate terms",
+    "xuanzang": "但說眼等增上勢力所引意識名眼等根: the mental cognition is called the indriya",
+    "paramartha": "彼增上處所引意識，立此為根: the mental cognition is set up as the indriya",
+    "yasomitra": "y36676 tadādhipatyādhyāhṛtaṃ tu manovijñānam indriyam ity uktam indriyam iveti kṛtvā",
+    "pradhan_fn": "fn 3: Y. manovijñānam indriyam",
+    "other": "It answers the preceding na tatrendriyam evendriyaṃ kṛtvoktam ('there it is not the faculty itself that is spoken of as the faculty'). X indriyaṃ kṛtvā needs X and indriyaṃ as two accusatives."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "manovijñānendriyaṃ kṛtvoktaṃ",
+    "Tib": "yid kyi rnam par shes pa ni dbang po yin par gsungs",
+    "T1558": "所引意識名眼等根",
+    "T1559": "所引意識，立此為根",
+    "Yaś": "manovijñānam indriyam ity uktam"
+   },
+   "rationale": "The point is that the manovijñāna drawn forth by the eye and the other faculties is treated (kṛtvā) as the 'indriya' of the sūtra. That needs manovijñānam and indriyaṃ as object and predicate, as in the parallel indriyam evendriyaṃ kṛtvā just before. Yaśomitra and the Tibetan keep the two terms apart. The compound -vijñānendriyaṃ in the MS and in Pradhan is most likely a scribal contraction. Pradhan's 'ādhyākṛta matra' is also misdivided for -ādhyākṛtam atra. The MS has adhyākṛta (Y's Mss per Wogihara, cf. also y6601 prītyadhyākṛtā), so that word is left as it is."
+  },
+  {
+   "page": 465,
+   "pradhan": "manovijñānaṃ naivaṃ tadanyeṣāṃ viṣayamākāṅkṣatyato",
+   "proposed": "manovijñānaṃ naiva tadanyeṣāṃ viṣayamākāṅkṣatyato",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 9.5a line 4 (right half): nai va ta da nye ṣāṃ, with no anusvāra on va, i.e. naiva.",
+    "tib": "de las gzhan pa dag gi spyod yul la mi 'dod pa nyid pas: nyid = eva, nothing for evaṃ",
+    "xuanzang": "不能樂求眼等五根所行境界: plain negation",
+    "paramartha": "此識非能樂欲受用餘根行處境界: plain negation",
+    "yasomitra": "y36684 naiva tadanyeṣāṃ cakṣurādīnāṃ viṣayam ākāṃkṣati yan mana-ādhipatyādhyāhṛtaṃ",
+    "pradhan_fn": "none",
+    "other": "There is no 'thus' to refer back to. The sentence states plainly that the manovijñāna drawn forth by the manas alone does not desire the objects of the other faculties."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "naiva tadanyeṣāṃ",
+    "Tib": "mi 'dod pa nyid",
+    "Yaś": "naiva tadanyeṣāṃ"
+   },
+   "rationale": "The MS and Yaśomitra's paraphrase both read naiva, an emphatic negation that the Tibetan renders with nyid. Pradhan's naivaṃ ('not thus') has nothing to refer back to and is probably a misreading or misprint."
+  },
+  {
+   "page": 465,
+   "pradhan": "sarvābhijñeyaṃ vo bhikṣavo dharmaparyāyaṃ",
+   "proposed": "sarvābhijñeyaparijñeyaṃ vo bhikṣavo dharmaparyāyaṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 9.5a line 5 (right half): sarvābhijñeyaṃ vo bhikṣavo dharmaparyāyaṃ de-. The MS also lacks parijñeya.",
+    "tib": "mngon par shes par bya ba dang yongs su shes par bya ba'i chos kyi rnam grangs thams cad = sarvābhijñeyaparijñeya-",
+    "xuanzang": "一切所達所知法門: two terms",
+    "paramartha": "一切所應知、一切所應識法門: two terms",
+    "yasomitra": "not commented at this point. y36691 abhijñeyaḥ parijñeyaś ceti glosses the conclusion",
+    "pradhan_fn": "none",
+    "other": "The sūtra's closing formula in the same quotation is ayam ucyate sarvābhijñeyaparijñeyo dharmaparyāyaḥ, and Vasubandhu concludes etāvad evābhijñeyaṃ parijñeyaṃ ca."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "sarvābhijñeyaṃ vo bhikṣavo",
+    "Tib": "mngon par shes par bya ba dang yongs su shes par bya ba'i chos kyi rnam grangs thams cad",
+    "T1558": "一切所達所知法門",
+    "T1559": "一切所應知、一切所應識法門"
+   },
+   "rationale": "The sūtra's title formula should match its own closing formula (sarvābhijñeyaparijñeyo dharmaparyāyaḥ) and Vasubandhu's conclusion (abhijñeyaṃ parijñeyaṃ ca). All three translations have both terms in the opening. The MS omission is shared, but -jñeya-/-jñeyaṃ makes an easy eye-skip."
+  },
+  {
+   "page": 465,
+   "pradhan": "cakṣurabhijñeyaṃ rūpāṇi cakṣurvijñānaṃ",
+   "proposed": "cakṣurabhijñeyaṃ parijñeyaṃ rūpāṇi cakṣurvijñānaṃ",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 9.5a line 6 only through the OCR (ca kṣu ra bhi kṣe vaṃ rū pā ṇi). The MS has only abhijñeyaṃ here, with no space for more.",
+    "tib": "mngon par shes par bya ba dang yongs su shes par bya ba ni mig dang gzugs rnams dang ...: both terms",
+    "xuanzang": "其體是何？謂諸眼色眼識眼觸: no predicate terms",
+    "paramartha": "眼根是所應知、是所應識，色眼識眼觸: both terms",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Goes with the preceding proposal: the predicate pair abhijñeya/parijñeya runs through the whole sūtra."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "cakṣur abhijñeyaṃ rūpāṇi",
+    "Tib": "mngon par shes par bya ba dang yongs su shes par bya ba ni mig",
+    "T1559": "眼根是所應知、是所應識"
+   },
+   "rationale": "If the opening of the sūtra names the dharmaparyāya as 'to be known and fully known', the body would predicate both terms of the eye and the rest. The Tibetan and Paramārtha do so. Xuanzang does not, so this is less secure than the title."
+  },
+  {
+   "page": 465,
+   "pradhan": "veditaṃ suḥkhaṃ vā aduḥkhāsukhaṃ vā",
+   "proposed": "veditaṃ sukhaṃ vā duḥkhaṃ vā aduḥkhāsukhaṃ vā",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.5a line 7 (end) and line 8 (start): veditaṃ sukhaṃ duḥkhaṃ vā / aduḥkhāsukhaṃ vā. The MS has duḥkha (written without a vā after sukhaṃ).",
+    "tib": "nang gi tshor ba bde ba'am, sdug bsngal ba dang, bde ba yang ma yin sdug bsngal ba yang ma yin pa: three",
+    "xuanzang": "或樂或苦不苦不樂: three",
+    "paramartha": "謂苦、樂、不苦不樂等: three",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Standard threefold vedanā formula (sukhaṃ vā duḥkhaṃ vā aduḥkhāsukhaṃ vā)."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 7
+    },
+    {
+     "side": "9.5a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "sukhaṃ duḥkhaṃ vā aduḥkhāsukhaṃ vā",
+    "Tib": "bde ba'am sdug bsngal ba dang bde ba yang ma yin sdug bsngal ba yang ma yin pa",
+    "T1558": "或樂或苦不苦不樂",
+    "T1559": "苦、樂、不苦不樂"
+   },
+   "rationale": "The canonical vedanā formula has three members, and the MS and all translations have duḥkha. Pradhan's text has lost it ('suḥkhaṃ' in our base is also a typo for sukhaṃ). Restore the standard sukhaṃ vā duḥkhaṃ vā."
+  },
+  {
+   "page": 465,
+   "pradhan": "ata etāvadevābhijñeyaṃ pratijñeyaṃ cetyavardhāryate",
+   "proposed": "ata etāvadevābhijñeyaṃ parijñeyaṃ cetyavadhāryate",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.5a line 9 (right end): -vābhijñeyaṃ pratijñeyaṃ ce-. The akṣara looks like pra-ti rather than pa-ri, so the MS itself seems to read pratijñeyaṃ. The same line opens with -rvābhijñeyaparijñeyo, clearly pa-ri.",
+    "tib": "mngon par shes par bya ba dang yongs su shes par bya ba ni de snyed cig yin par nges par gzung = abhijñeyaṃ parijñeyaṃ ca",
+    "xuanzang": "決判一切所達知法唯有爾所",
+    "paramartha": "若有所應知及所應識，決唯此量",
+    "yasomitra": "y36689-91 na pudgalaḥ. kim. abhijñeyaḥ parijñeyaś ceti; y36693 abhijñeyaḥ parijñeyaś ca na bhavatīty uktaḥ",
+    "pradhan_fn": "none",
+    "other": "It sums up the sūtra just quoted (sarvābhijñeyaparijñeyo dharmaparyāyaḥ). 'pratijñeya' (to be asserted) has no place in it."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "abhijñeyaṃ pratijñeyaṃ ce(ty avadhāryate)",
+    "Tib": "mngon par shes par bya ba dang yongs su shes par bya ba",
+    "T1558": "所達知法",
+    "T1559": "所應知及所應識",
+    "Yaś": "abhijñeyaḥ parijñeyaś ceti"
+   },
+   "rationale": "The conclusion repeats the sūtra's pair abhijñeya/parijñeya. Yaśomitra glosses exactly that pair, and the Tibetan has yongs su shes par bya ba. Pratijñeya is a scribal slip (pa-ri → pra-ti) and should be corrected. The base's avardhāryate is also a non-word for avadhāryate, which the MS has."
+  },
+  {
+   "page": 465,
+   "pradhan": "iti hi bhikṣavaḥ saṃjñāmātrakamevaitadvyavahāramātrakamevaitat/",
+   "proposed": "iti hi bhikṣavaḥ saṃjñāmātrakamevaitat pratijñāmātrakamevaitad vyavahāramātrakamevaitat/",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 9.5b line 4: saṃjñāmātrakam evaitad vya- | (string hole) | -vahāramātrakam evaitat. The MS also has only two members.",
+    "tib": "'di dag ni ming tsam/ 'di dag khas 'che ba tsam/ 'di dag ni tha snyad tsam: three (saṃjñā, pratijñā, vyavahāra)",
+    "xuanzang": "此唯名想，此唯自稱，但隨世俗假施設有: three (名想 = saṃjñā, 自稱 = pratijñā, 世俗 = vyavahāra)",
+    "paramartha": "唯名為量、唯言為量、唯傳為量: three",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "The sūtra has just set out three items in parallel: atreyaṃ saṃjñā ..., atreyaṃ pratijñā ahaṃ cakṣuṣā rūpāṇi paśyāmīti, atrāyaṃ vyavahāraḥ .... The summary should take up all three."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃjñāmātrakam evaitad vyavahāramātrakam evaitat",
+    "Tib": "ming tsam, khas 'che ba tsam, tha snyad tsam",
+    "T1558": "唯名想，唯自稱，世俗假施設",
+    "T1559": "唯名為量、唯言為量、唯傳為量"
+   },
+   "rationale": "The sūtra builds three levels (saṃjñā, pratijñā, vyavahāra) and then sums them up. All three translations independently have the middle member 'merely a self-declaration'. Its loss in the MS is a classic eye-skip between two identical -mātrakam evaitad."
+  },
+  {
+   "page": 465,
+   "pradhan": "anityāḥ saṃskṛtāśceti tāḥ pratītyasamutpannā iti",
+   "proposed": "anityāḥ saṃskṛtāś cetitāḥ pratītyasamutpannā iti",
+   "type": "misdivision",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.5b line 4 (right half): saṃskṛtāś cetitāḥ pratītyasamutpannā, written continuously. The MS letters are the same as Pradhan's, only the word division differs.",
+    "tib": "mi rtag pa/ 'dus byas pa/ sems pas 'phangs pa/ rten cing 'brel par 'byung ba = anitya, saṃskṛta, cetita, pratītyasamutpanna",
+    "xuanzang": "無常有為，從眾緣生、由思所造 (由思所造 = cetita)",
+    "paramartha": "無常有為，故意所造，由因緣生 (故意所造 = cetita)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Standard canonical sequence anityāḥ saṃskṛtāś cetitāḥ pratītyasamutpannāḥ. In Pradhan's division 'iti tāḥ' has no sense, and tāḥ (feminine) does not agree with dharmāḥ."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "saṃskṛtāś cetitāḥ pratītyasamutpannā",
+    "Tib": "'dus byas pa, sems pas 'phangs pa",
+    "T1558": "有為…由思所造",
+    "T1559": "有為，故意所造"
+   },
+   "rationale": "Read cetitāḥ, 'intended/volitionally produced', the third member of the stock list. All three translations render it. Pradhan's 'ceti tāḥ' breaks the word into a meaningless 'iti' and a feminine pronoun that does not agree with dharmāḥ."
+  },
+  {
+   "page": 465,
+   "pradhan": "teṣāmapi caivaṃ paśyato \"yāvatā bhikṣo",
+   "proposed": "teṣāmapi caivaṃ paṭhyate \"yāvatā bhikṣo",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 9.5b line 7 (zoomed, x 0.50–0.75): caivaṃ pa-?-te yāvatā. The second akṣara is a conjunct with a ṭha/śa-like loop plus ya, most likely ṭhya. The ending is clearly -te, not -to. The OCR read paśyate.",
+    "tib": "de dag gi ltar na yang 'di skad du ... zhes 'don to: 'don = recite (paṭh)",
+    "xuanzang": "彼部所誦契經亦言 ('the sūtra recited in their own school also says')",
+    "paramartha": "not explicit (若所有眼、若所有色…)",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Same idiom a few lines later: nāsmākam ayaṃ nikāye paṭhyate. Vasubandhu argues from the Vātsīputrīyas' own recension."
+   },
+   "ms_ref": [
+    {
+     "side": "9.5b",
+     "line": 7
+    }
+   ],
+   "witnesses": {
+    "MS": "caivaṃ paṭhyate (OCR paśyate)",
+    "Tib": "'don to",
+    "T1558": "彼部所誦契經亦言"
+   },
+   "rationale": "Pradhan's 'paśyato' (genitive singular participle) does not construe with teṣām or the quotation. The point is that the sūtra is recited (paṭhyate) in the opponents' own school, as the Tibetan 'don and Xuanzang 所誦 show. The MS -te ending and the ṭha/śa confusion explain the corruption."
+  },
+  {
+   "page": 466,
+   "pradhan": "ātmadṛṣṭirbhavati sattvadṛṣṭiḥ /",
+   "proposed": "ātmadṛṣṭirbhavati sattvadṛṣṭir jīvadṛṣṭiḥ /",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 9.6a line 9 (left half): ātmadṛṣṭir bhavati sattvadṛṣṭiḥ / nirviśeṣo. The MS has no jīvadṛṣṭi.",
+    "tib": "bdag tu lta ba dang sems can du lta ba dang srog tu lta bar 'gyur: three (ātma-, sattva-, jīva-dṛṣṭi)",
+    "xuanzang": "起我見及有情見: two",
+    "paramartha": "起我見眾生見: two",
+    "yasomitra": "y36717 ātmadṛṣṭir bhavati yāvaj jīvadṛṣṭir iti prathamā ādīnavaḥ: Yaśomitra's yāvat skips at least sattvadṛṣṭi and ends with jīvadṛṣṭi",
+    "pradhan_fn": "fn 4: Y. seems to be yāvajjīvadṛṣṭiḥ",
+    "other": "The first ādīnava would be the threefold ātma-/sattva-/jīva-dṛṣṭi."
+   },
+   "ms_ref": [
+    {
+     "side": "9.6a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "ātmadṛṣṭir bhavati sattvadṛṣṭiḥ",
+    "Tib": "bdag tu lta ba dang sems can du lta ba dang srog tu lta bar 'gyur",
+    "T1558": "我見及有情見",
+    "T1559": "我見眾生見",
+    "Yaś": "ātmadṛṣṭir bhavati yāvaj jīvadṛṣṭir"
+   },
+   "rationale": "Yaśomitra's pratīka 'ātmadṛṣṭir bhavati yāvaj jīvadṛṣṭiḥ' shows that his text ran on past sattvadṛṣṭi to jīvadṛṣṭi, and the Tibetan has the same three members. The MS and both Chinese versions have only two, so the omission may be old. Possible only."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 464,
+   "base": "hetu rūpāṇi",
+   "probably": "hetū rūpāṇi (MS hetū; = hetur rūpāṇi)"
+  },
+  {
+   "page": 464,
+   "base": "pu-dgalaṃ",
+   "probably": "pudgalaṃ"
+  },
+  {
+   "page": 465,
+   "base": "suḥkhaṃ",
+   "probably": "sukhaṃ"
+  },
+  {
+   "page": 465,
+   "base": "cetyavardhāryate",
+   "probably": "cetyavadhāryate (MS avadhāryate)"
+  },
+  {
+   "page": 465,
+   "base": "paśyanta paudgalikā",
+   "probably": "paśyantaḥ paudgalikā (MS paśyantaḥ)"
+  },
+  {
+   "page": 465,
+   "base": "āyuṣmāNevaṃnāmā",
+   "probably": "āyuṣmān evaṃnāmā"
+  },
+  {
+   "page": 465,
+   "base": "evaṃ gotra",
+   "probably": "evaṃgotra"
+  },
+  {
+   "page": 465,
+   "base": "dvādaśāyanānī\"ti",
+   "probably": "dvādaśāyatanānī\"ti (MS dvādaśāyatanānīti)"
+  },
+  {
+   "page": 465,
+   "base": "na tvātrā tmā vā",
+   "probably": "na tvatrātmā vā"
+  },
+  {
+   "page": 466,
+   "base": "kṣadrake'pi",
+   "probably": "kṣudrake'pi (MS kṣudrake)"
+  },
+  {
+   "page": 466,
+   "base": "paṭhyata i-ti",
+   "probably": "paṭhyata iti"
+  }
+ ],
+ "notes": "MS sides 9.4a–9.6b are clear and legible. The script often confuses ya/tha and pa-ri/pra-ti, which accounts for athānyāthā and pratijñeyaṃ. Left unrecorded: (1) saṃskṛte 'py avaktavyaṃ (p. 464). Yaśomitra has saṃskṛtam apy, but the MS (9.4a l. 8) clearly has saṃskṛte, and the locative is construable. (2) adhyākṛta (p. 465). Wogihara's Yaśomitra prints adhyāhṛta but notes adhyākṛta in his Mss. The MS has adhyākṛta, and y6601 prītyadhyākṛtā shows the form elsewhere, so it is not emended. (3) cakṣurvijñāneṣu (p. 464, 9.4a l. 11). The akṣara after -vijñāne is smudged (ṣu/tu?). Pradhan's reading is awkward but construable. (4) p. 466 daridrabrāhmaṇam / śṛṇu tvaṃ svādare. The MS clearly reads dari|drabrāhmaṇam (9.6a ll. 2–3) and svādare. But the Tibetan (bram ze rgya shug gi bu; vocative rgya shug bu) and both Chinese versions (婆拕梨 / 波遮利) treat the addressee as a named brahmin (Bādari?) in both the prose and the verse vocative. The Sanskrit may be corrupt, but the witnesses do not give a secure restoration. (5) na vaita evaṃ granthaṃ (p. 466). The MS (9.6a l. 10) seems to read na caita e?aṃ (Y. ca, Pradhan fn). Whether the MS has evaṃ or enaṃ cannot be read with confidence. The Tibetan 'di and Paramārtha 此 would favour enaṃ. Not proposed. The translation alignment is sound for this stretch."
+}

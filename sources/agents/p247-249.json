@@ -1,0 +1,335 @@
+{
+ "chunk": "p247-249",
+ "proposals": [
+  {
+   "page": 247,
+   "pradhan": "balādvā copāyādvā",
+   "proposed": "balādvā cauryādvā",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Looked at 4.46a line 10 (start of line): ba-lā-dvā, then three akṣaras co(cau?)-yā-dvā; no akṣara pā; a repha on yā is not clearly visible. The count of akṣaras fits cauryād vā, not copāyād vā (four).",
+    "tib": "gzhan gyi nor dag la mthu'am 'jab bu 'ang rung: 'by force or by stealth' ('jab bu = theft by stealth, ambush), not thabs 'means'.",
+    "xuanzang": "起力竊心: 'by force or theft'.",
+    "paramartha": "或由力或由闇: 'by force or by stealth (darkness)'.",
+    "yasomitra": "not commented (y21598 only glosses viṣameṇānyāyena).",
+    "pradhan_fn": "fn 6 only: MS drops yā.",
+    "other": "Saṅghabhadra T1563 0881b20: 或力或竊. Pradhan's copāyād = ca upāyād with an awkward ca between two vā's."
+   },
+   "ms_ref": [
+    {
+     "side": "4.46a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "balādvā co(?)yādvā",
+    "Tib": "mthu'am 'jab bu",
+    "T1558": "力竊",
+    "T1559": "或由力或由闇"
+   },
+   "rationale": "All three translations pair force with stealth/theft (mthu / 'jab bu; 力 / 竊; 力 / 闇), the classic bala/caurya pair for covetousness. The MS has one akṣara too few for copāyād and shows ca-type akṣara + yā, i.e. cauryād with the repha lost or faint. Pradhan's copāyād (ca upāyād) also leaves an otiose ca."
+  },
+  {
+   "page": 248,
+   "pradhan": "prayogapṛṣṭhāni karmāṇi karmapathāḥ yasmāttadarthaṃ",
+   "proposed": "prayogapṛṣṭhāni karmāṇi na karmapathāḥ yasmāttadarthaṃ",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "4.47a line 2 is crossed by cracks; I read ...[yo]gapṛṣṭhāni ka[rmā]ṇi, then a short akṣara that looks like na before the damaged ka...; OCR 'rmānna' also points to karmāṇi na. Not fully certain.",
+    "tib": "ci'i phyir sbyor ba dang mjug dag las kyi lam ma yin zhe na: 'why are preparation and consequence NOT karmapathas?'",
+    "xuanzang": "此加行後起，何緣非業道？ (negative question).",
+    "paramartha": "由彼生為成此及依止，此為根本故 (answer only; implies exclusion).",
+    "yasomitra": "y21693-21695: yasmāt tadartha iti vistaraḥ ... ato na tāni karmapathāḥ.",
+    "pradhan_fn": "none",
+    "other": "The reason given (they exist for the sake of the principal act and are rooted in it) only makes sense as a reason why they are not karmapathas."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "...pṛṣṭhāni karmāṇi na(?) ka[rmapathāḥ] (damaged)",
+    "Tib": "las kyi lam ma yin",
+    "T1558": "何緣非業道",
+    "Yaś": "ato na tāni karmapathāḥ"
+   },
+   "rationale": "As printed, the sentence asserts that preparatory and subsequent acts are karmapathas, and then gives a reason that proves the opposite. Tib, Xuanzang and Yaśomitra all have the negation, and the damaged MS seems to have na after karmāṇi."
+  },
+  {
+   "page": 248,
+   "pradhan": "yathaudārikaṃ ca grahaṇādityuktaṃ prāk",
+   "proposed": "yathaudārikasaṃgrahādityuktaṃ prāk",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "4.47a line 2 (right part), partly under a crack: yatho[dā]rikaṃ/ri[ka saṃ] gra-ha-ṇā-d ityuktaṃ prāk; no ca visible between them. The MS seems to have a single compound audārika(saṃ)grahaṇād.",
+    "tib": "sngar yang che long bsdus pa'i phyir zhes bshad pa: 'because of including the coarse' = audārikasaṃgrahāt.",
+    "xuanzang": "又前說此攝麁品故: 攝麁 = audārikasaṃgraha.",
+    "paramartha": "如麁攝為業道故。此如前說。",
+    "yasomitra": "y21699-21701: yathaudārikasaṃgrahād ity uktaṃ prāg iti. tadaudārikasaṃgrahād daśakarmapathā uktā iti vacanāt.",
+    "pradhan_fn": "fn 3: Y. yathaudārikasaṃgrahādityuktaṃ prāk. But in the Kārikā 66 there is tadaudārikasaṃgrahāt.",
+    "other": "The back-reference is to kārikā IV.66 tadaudārikasaṃgrahāt, quoted word for word."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "yathaudārika(ṃ/saṃ)grahaṇād (no ca)",
+    "Tib": "che long bsdus pa'i phyir",
+    "T1558": "攝麁品故",
+    "Yaś": "yathaudārikasaṃgrahād ity uktaṃ prāg"
+   },
+   "rationale": "'ity uktaṃ prāk' quotes the earlier kārikā IV.66 tadaudārikasaṃgrahāt, and Yaśomitra, Tib and Xuanzang all give audārikasaṃgraha. Pradhan's 'audārikaṃ ca grahaṇāt' adds a ca that the MS does not show and breaks up the quoted compound."
+  },
+  {
+   "page": 248,
+   "pradhan": "kuśalānāṃ karmaṇāṃ samudācāravirodhinaḥ",
+   "proposed": "kuśalānāṃ dharmāṇāṃ samudācāravirodhinaḥ",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "4.47a line 6, right part: ...[śa]lānāṃ dharmāṇāṃ samudācāra-: I read dha + rmā (repha) + ṇāṃ; OCR 'staṃsmāṇāṃ' is a misreading of dharmāṇāṃ. No ka-rma-ṇāṃ.",
+    "tib": "dge ba'i chos rnams kun tu spyod pa dang 'gal ba: chos = dharma (all three Tib versions).",
+    "xuanzang": "皆與善法現起相違: 善法 = kuśaladharma.",
+    "paramartha": "與善法行相違.",
+    "yasomitra": "y21729 pratīka 'sarva ete 'kuśalānām iti vistaraḥ' does not reach this word.",
+    "pradhan_fn": "fn 6: Y. sarva ete'kuśalānāṃ (concerns the preceding words).",
+    "other": "Saṅghabhadra T1563 0881c10: 皆現善相違."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "kuśalānāṃ dharmāṇāṃ",
+    "Tib": "dge ba'i chos rnams",
+    "T1558": "善法",
+    "T1559": "善法"
+   },
+   "rationale": "The MS, the Tibetan and both Chinese translations read 'good dharmas', not 'good actions'. The point is that the ten bad paths oppose the arising of good dharmas in general, which leads into the cutting of the roots of good (kuśalamūla), not only good karman."
+  },
+  {
+   "page": 248,
+   "pradhan": "kuśalamūlāni samucchindanti kāmavairāgyaṃ",
+   "proposed": "kuśalamūlāni samucchinatti kāmavairāgyaṃ",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "4.47a line 9: ...kuśalamūlāni sa[mu]cchi[...]tti kāma-; the middle is rubbed but the end looks like -tti, not -ndanti. Not certain.",
+    "tib": "dge ba'i rtsa ba gcod par byed pa: no number shown.",
+    "xuanzang": "謂諸不善根能斷善根者 (no number).",
+    "paramartha": "是彼能斷滅善根 (no number).",
+    "yasomitra": "y21735: yair akuśalamūlaiḥ kuśalamūlāni samucchinattītyādi; y21797 same.",
+    "pradhan_fn": "none",
+    "other": "The same quotation recurs on p. 249 as 'yairakuśalamūlaiḥ kuśalamūlāni samucchinattī\"ti'. The parallel clause uses the singular participle cānuprāpnuvan, so the subject is singular."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47a",
+     "line": 9
+    }
+   ],
+   "witnesses": {
+    "MS": "samucchi[..]tti (rubbed)",
+    "Yaś": "samucchinatti"
+   },
+   "rationale": "The quoted śāstra sentence has a singular subject (cānuprāpnuvan in the same sentence), and the bhāṣya quotes it again on p. 249 with samucchinatti, which Yaśomitra also gives twice. The plural samucchindanti doesn't fit the participle."
+  },
+  {
+   "page": 248,
+   "pradhan": "yāni tatprathamata upalikhatī\"ti",
+   "proposed": "yāni tatprathamato vijahātī\"ti",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "4.47a line 10 (start, damaged by a crack): ...(pra)thamata upalikhatīti: I read ma-ta-u-pa-li-kha-tī-ti, so Pradhan follows the MS.",
+    "tib": "'dod pa la 'dod chags dang bral ba thob par byed pa na dang po nyid du spong ba: spong ba = prajahāti/vijahāti 'abandons'.",
+    "xuanzang": "或離欲位最初所除: 所除 'removed'.",
+    "paramartha": "若人正至離欲欲界位，最初所除.",
+    "yasomitra": "not commented here; but Vyākhyā y11731 has the same formula in the reverse case: kāmavairāgyam anuprāpnuvan yāḥ prāptīḥ sarvapaścād vijahāti.",
+    "pradhan_fn": "none",
+    "other": "upalikhati isn't attested in the sense 'abandon'. The bhāṣya on p. 249 uses vijahāti in the matching definition of the aṇusahagata roots."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "tatprathamata upalikhatīti",
+    "Tib": "dang po nyid du spong ba",
+    "T1558": "最初所除",
+    "T1559": "最初所除"
+   },
+   "rationale": "All translations have 'abandon/remove first', and the matching formula (kāmavairāgyam anuprāpnuvan ... vijahāti) is attested in the Vyākhyā. upalikhati, which the MS really has, gives no suitable sense and is probably an old corruption. The exact verb restored is uncertain (vijahāti, or prajahāti)."
+  },
+  {
+   "page": 249,
+   "pradhan": "sarvathā",
+   "proposed": "sarvayā",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 4.47b line 8: ...varṇayanti / sarvayā / navaprakārāṇy api...: sa-rva-yā clearly, no thā.",
+    "tib": "kun gyis (D4091, D4095): instrumental 'by all [kinds]'.",
+    "xuanzang": "kārikā 撥因果一切; bhāṣya: 九品善根由一剎那邪見頓斷.",
+    "paramartha": "如此一切邪見，九品善根一時能斷: 'by all such wrong views'.",
+    "yasomitra": "y21779-21783: sarvayeti. yā ca hetum apavadate yā ca phalaṃ ... sarvayaiva tayā samucchidyante.",
+    "pradhan_fn": "none",
+    "other": "The kārikā word qualifies mithyādṛṣṭyā / phalahetvapavādinyā (feminine instrumental), so sarvayā is required."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47b",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "sarvayā",
+    "Tib": "kun gyis",
+    "T1559": "一切邪見",
+    "Yaś": "sarvayeti"
+   },
+   "rationale": "The kārikā word agrees with the feminine instrumental phalahetvapavādinyā [mithyādṛṣṭyā]: the roots are cut by every kind of wrong view (whether it denies cause or effect, or takes either realm or the pure as object). The MS, Yaśomitra's pratīka with his gloss, and the Tibetan instrumental all read sarvayā. sarvathā is a misreading."
+  },
+  {
+   "page": 249,
+   "pradhan": "yairakuśalamūlaiḥ kuśalāni sa-mucchinnāni sarvapaścāt vijahāti",
+   "proposed": "yairakuśalamūlaiḥ kuśalamūlāni samucchindan yāni sarvapaścād vijahāti",
+   "type": "wrong word",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "4.47b line 10 (end): ...āha / yair akuśalamūlaiḥ kuśalamūlāni sa- (I read kuśalamūlāni, not kuśalāni); 4.48a line 1 (start, faded): mu-cchi-nda-nyā-ni sarvapaścād vijahāti / yair vikīrṇaiḥ: i.e. samucchindan yāni, not samucchinnāni.",
+    "tib": "not covered (the alignment skips this sentence).",
+    "xuanzang": "如本論言：云何名微俱行善根？ (the answer isn't in the aligned text).",
+    "paramartha": "是斷善根人，最後所斷。由彼斷滅，此人得斷善根名: 'what the person cutting the roots cuts last; by its being cut he is counted as one whose roots are cut'.",
+    "yasomitra": "y21796 aṇusahagatāni mṛdumṛdūni. Parallel phrasing elsewhere in the Vyākhyā: y11633 'kuśalamūlāni samucchindan yāḥ prāptīḥ sarvapaścād vijahāti', y11674 likewise.",
+    "pradhan_fn": "none",
+    "other": "With samucchinnāni the clause has no relative pronoun for vijahāti and says the abandoned roots are 'already cut'. With samucchindan yāni: 'those which, while cutting the roots of good by the bad roots, one abandons last of all'."
+   },
+   "ms_ref": [
+    {
+     "side": "4.47b",
+     "line": 10
+    },
+    {
+     "side": "4.48a",
+     "line": 1
+    }
+   ],
+   "witnesses": {
+    "MS": "kuśalamūlāni sa|mucchindanyāni sarvapaścād vijahāti",
+    "T1559": "是斷善根人，最後所斷",
+    "Yaś": "kuśalamūlāni samucchindan yāḥ prāptīḥ sarvapaścād vijahāti (parallel, y11633)"
+   },
+   "rationale": "Pradhan's text has no relative pronoun as object of vijahāti, and calls the roots abandoned last 'already cut'. The MS reads samucchindan yāni ('which one abandons last while cutting'), matching Paramārtha and the Vyākhyā's stock formula. kuśalāni for kuśalamūlāni is also not in the MS."
+  },
+  {
+   "page": 249,
+   "pradhan": "darśanamārgavadabhyutthānena cchinattītyeke",
+   "proposed": "darśanamārgavadavyutthānena cchinattītyeke",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Looked at 4.48a line 3 (right part): darśanamārgava-da-vyu-tthā-ne-na cchi-: the akṣara is vyu (OCR 'pyu', v/p confusion), not bhyu.",
+    "tib": "mthong ba'i lam bzhin du ma langs par gcod par byed do: 'cuts without emerging, as in the path of seeing'.",
+    "xuanzang": "斷九品善終無中出如見道中: 'never emerging in between'.",
+    "paramartha": "如見諦道中間不出觀: 'without leaving meditation in between'.",
+    "yasomitra": "y21811-21812: ubhayeneti. vyutthānena cāvyutthānena ca (the final view is 'both', so the first view must be avyutthānena).",
+    "pradhan_fn": "fn 5: Y. one reading is ubhayena.",
+    "other": "In the path of seeing there is no emergence (vyutthāna) between the moments, which is the point of the comparison."
+   },
+   "ms_ref": [
+    {
+     "side": "4.48a",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "darśanamārgavadavyutthānena",
+    "Tib": "ma langs par",
+    "T1558": "終無中出",
+    "T1559": "中間不出觀",
+    "Yaś": "vyutthānena cāvyutthānena ca"
+   },
+   "rationale": "The comparison with the path of seeing and the answer 'ubhayathā' (= vyutthānena cāvyutthānena ca, Yaś) require 'without emerging', avyutthānena. All three translations negate. Pradhan's abhyutthānena is a misreading of the MS's -vad avyutthānena."
+  },
+  {
+   "page": 249,
+   "pradhan": "atha kuśalamūlāni samucchidyante nṛṣu",
+   "proposed": "atha kva kuśalamūlāni samucchidyante? nṛṣu",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Looked at 4.48a line 6: ...tyāga iti / atha kuśalamūlāni samucchidyante / nṛṣu: the MS has atha with no kva, so Pradhan follows it.",
+    "tib": "gang du dge ba'i rtsa ba rnams kun du gcod ce na: 'WHERE are the roots cut?'",
+    "xuanzang": "為在何處能斷善根？",
+    "paramartha": "於何處善根可斷滅？",
+    "yasomitra": "not commented",
+    "pradhan_fn": "none",
+    "other": "Saṅghabhadra T1563 0882a07: 為在何處能斷善根？ The answer nṛṣu / manuṣyeṣv eva ... triṣu dvīpeṣu is about place."
+   },
+   "ms_ref": [
+    {
+     "side": "4.48a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "atha kuśalamūlāni samucchidyante",
+    "Tib": "gang du ... gcod ce na",
+    "T1558": "為在何處",
+    "T1559": "於何處"
+   },
+   "rationale": "The kārikā answer nṛṣu and the bhāṣya that follows answer the question 'where?', and all translations have an explicit interrogative. As printed (and in the MS), 'atha kuśalamūlāni samucchidyante' is a statement with no question word, so kva was probably lost after atha (haplography is easy before ku-)."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 247,
+   "base": "nāṭacye ca naṭāḥ",
+   "probably": "nāṭye ca naṭāḥ"
+  },
+  {
+   "page": 248,
+   "base": "grāmaṃ dahani",
+   "probably": "grāmaṃ dahati"
+  },
+  {
+   "page": 248,
+   "base": "karmapathāḥ' sarve ete",
+   "probably": "karmapathāḥ sarve ete (stray mark)"
+  },
+  {
+   "page": 248,
+   "base": "kathaṃ nīyate +",
+   "probably": "kathaṃ nīyate / (stray mark)"
+  },
+  {
+   "page": 248,
+   "base": "\"iyatā'nena pudgalena traidhātukāni [p. 249] karaṇamabhisaṃdhāyaitaduktam",
+   "probably": "the last line of p. 248 is missing from the transcription: MS 4.47b line 1 and Tib have ... traidhātukāni kuśalamūlāni samucchinnāni bhavantī\"ti / tatprāptidūrīkaraṇam abhisaṃdhāya ... (Yaś y21749 tatprāptidūrīkaraṇam); Pradhan fn 11 has no anchor in the base, so it probably sat on the lost line"
+  },
+  {
+   "page": 249,
+   "base": "[kimālambanayā",
+   "probably": "kimālambanayā (stray bracket)"
+  },
+  {
+   "page": 249,
+   "base": "nṛṣu //76//",
+   "probably": "nṛṣu //79// (Devanāgarī ९ misread as ६; previous kārikās are 77, 78)"
+  }
+ ],
+ "notes": "MS sides 4.46a–4.48a are legible except 4.47a, where cracks cross lines 2–3 and 9–10, so the readings for prayogapṛṣṭhāni ... na and samucchinatti are less sure. 4.48a line 1 is faded. Looked at but not proposed: 'yasya cittasya phalasaṃvaraḥ' (Tib sdom pa sems gang gi 'bras bu yin pa suggests phalaṃ saṃvaraḥ, but the MS anusvāra can't be made out, and Pradhan's compound can be read appositionally). Also not proposed: Y.'s kiṃ tarhi for yat tarhi, karmopadeśa for karmāpadeśa, paripālito for pālito, and Pradhan's adhimātrāṇi (p.248) vs adhimātrādhimātrāṇi (p.249, MS 4.48a l.1) in the two quotations of the same śāstra passage. The Tib alignment skips s8847–8849."
+}

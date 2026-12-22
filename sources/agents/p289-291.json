@@ -1,0 +1,148 @@
+{
+  "chunk": "p289-291",
+  "proposals": [
+    {
+      "page": 289,
+      "pradhan": "tatrānye'pyanuśayā anugamayitumutsahante",
+      "proposed": "tatrānye'pyanuśayā anuśayitumutsahante",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.11a line 1 (right half): the MS seems to read anugamayitum (a-nu-ga-ma-yi-tu before mutsahante), i.e. the same as Pradhan.",
+        "tib": "phra rgyas gzhan dag kyang rgyas par 'gyur bar nus te: 'rgyas par 'gyur' is the standard rendering of anu-śī, so = anuśayitum.",
+        "xuanzang": "可有為此身見愛地中所有隨眠所緣隨增理: 隨增 = anuśayana.",
+        "paramartha": "於此中餘惑亦能緣彼隨眠: 隨眠 (verbal) = anuśayitum.",
+        "yasomitra": "Not commented in this chapter, but the same sentence is quoted at y628 (in ch. 1): 'tatrānye 'py anuśayā anuśayitum utsahante. ārdra iva paṭe rajāṃsi saṃsthātuṃ.'",
+        "pradhan_fn": "none",
+        "other": "The whole passage is about why the anuśayas do not anuśerate ālambanataḥ on anāsrava and higher-level objects. The point is that other anuśayas can 'lie dormant / grow' in an object appropriated by ātmadṛṣṭi and tṛṣṇā. anugamayitum ('to cause to follow') has no sense with anuśayāḥ as subject."
+      },
+      "ms_ref": [{"side": "5.11a", "line": 1}],
+      "witnesses": {"MS": "anugamayitum (apparently)", "Tib": "rgyas par 'gyur bar nus", "T1558": "隨增", "T1559": "能緣彼隨眠", "Yaś": "anuśayā anuśayitum utsahante (y628)"},
+      "rationale": "The argument needs the verb anu-śī (anuśayitum), which all three translations render and which Yaśomitra quotes verbatim where he cites this sentence. The MS's anugamayitum, followed by Pradhan, is a corruption, perhaps prompted by the following simile (rajāṃsi saṃsthātum)."
+    },
+    {
+      "page": 290,
+      "pradhan": "saṃprayogato'nuśayīrannālambanataḥ na syurvisabhāgabhūmisarvatragā anuśayāḥ",
+      "proposed": "saṃprayogato'nuśayīrannālambanataḥ / syurvisabhāgabhūmisarvatragā anuśayāḥ",
+      "type": "addition",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.11a line 9 ends '...nuśayīrannālambanataḥ' followed by punctuation, and line 10 begins 'syur visabhāgabhūmisarvatragānuśayāḥ' with no 'na'.",
+        "tib": "...dmigs pa'i sgo nas ni ma yin pa'i phra rgyas dag lta yod dam zhe na/ yod de/ skal ba mi mnyam pa'i sa la kun du 'gro ba'i phra rgyas rnams so: a question ('are there...?') answered 'there are (yod de): the sarvatraga anuśayas of a dissimilar level'.",
+        "xuanzang": "頗有隨眠...但於相應非所緣不？ 有，謂緣上地諸遍行隨眠: answer 有 'there are'.",
+        "paramartha": "隨眠不由緣境不？ 有，謂遍行非同分地惑: answer 有.",
+        "yasomitra": "y24567f: 'ye tu saṃprayogata evānuśerate, te nālaṃbanato 'nāsravavisabhāgabhūmyālaṃbanā anuśayā iti': positive identification, no negation.",
+        "pradhan_fn": "p. 290 fn. 4: 'Ms. seem to drop na here. One na is expected here' (Pradhan supplied the na).",
+        "other": "This is a 'syuḥ...? syuḥ' question-and-answer: the answer repeats the verb positively. 'na syuḥ' would deny that such anuśayas exist and then name them, which contradicts itself."
+      },
+      "ms_ref": [{"side": "5.11a", "line": 9}, {"side": "5.11a", "line": 10}],
+      "witnesses": {"MS": "nālambanataḥ // syur visabhāgabhūmisarvatragānuśayāḥ (no na)", "Tib": "yod de/ skal ba mi mnyam pa'i sa la kun du 'gro ba'i phra rgyas rnams so", "T1558": "有，謂緣上地諸遍行隨眠", "T1559": "有，謂遍行非同分地惑", "Yaś": "te nālaṃbanato 'nāsravavisabhāgabhūmyālaṃbanā anuśayā iti"},
+      "rationale": "Pradhan added a 'na' that the MS does not have. Every translation shows that the sentence is a question answered positively ('there are: the sarvatragas of a dissimilar level'). The MS text without 'na' is right, and the question should end after nālambanataḥ."
+    },
+    {
+      "page": 290,
+      "pradhan": "kāme satkāryadarśanam",
+      "proposed": "kāme satkāyadarśanam",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.11b line 3 (end): satkāya- without r (the OCR reads 'satakāyadarśanam').",
+        "tib": "'dod na 'jig tshogs lta ba: 'jig tshogs = satkāya.",
+        "xuanzang": "身邊二見: 身見 = satkāyadṛṣṭi.",
+        "paramartha": "於欲界身見: 身見.",
+        "yasomitra": "y24595: 'avyākṛte satkāyāṃtagrāhadṛṣṭī iti prakṛtaṃ'.",
+        "pradhan_fn": "none",
+        "other": "The same doctrine on p. 291 reads satkāyāntagrāha-. satkārya is the Sāṃkhya term and has no place here."
+      },
+      "ms_ref": [{"side": "5.11b", "line": 3}],
+      "witnesses": {"MS": "satkāyadarśanam", "Tib": "'jig tshogs lta ba", "T1558": "身見", "T1559": "身見", "Yaś": "satkāyāṃtagrāhadṛṣṭī"},
+      "rationale": "The kārikā names satkāyadṛṣṭi, the first of the two views that are avyākṛta in kāmadhātu. 'satkārya' is a non-reading, contradicted by the MS, all translations, Yaśomitra and Pradhan's own text on p. 291. (Because it recurs three times on this page, it is probably in Pradhan's print and not an OCR slip of our transcription.)"
+    },
+    {
+      "page": 290,
+      "pradhan": "kāmadhātau satkāryāntagrāhadṛṣṭī",
+      "proposed": "kāmadhātau satkāyāntagrāhadṛṣṭī",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.11b line 4: satkāyāntagrāhadṛṣṭī (OCR 'satakāyāntagrāhadṛṣṭī').",
+        "tib": "'jig tshogs la lta ba dang / mthar 'dzin par lta ba.",
+        "xuanzang": "身邊二見.",
+        "paramartha": "身見邊見.",
+        "yasomitra": "y24595 satkāyāṃtagrāhadṛṣṭī.",
+        "pradhan_fn": "none",
+        "other": "p. 291: satkāyāntagrāhadṛṣṭisaṃprayuktād."
+      },
+      "ms_ref": [{"side": "5.11b", "line": 4}],
+      "witnesses": {"MS": "satkāyāntagrāhadṛṣṭī", "Tib": "'jig tshogs la lta ba dang mthar 'dzin par lta ba", "T1558": "身邊二見", "T1559": "身見邊見", "Yaś": "satkāyāṃtagrāhadṛṣṭī"},
+      "rationale": "Same misprint as in the kārikā: satkāya-, not satkārya-, as all witnesses show."
+    },
+    {
+      "page": 290,
+      "pradhan": "sahajā satkāryadṛṣṭiravyākṛtā",
+      "proposed": "sahajā satkāyadṛṣṭiravyākṛtā",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.11b line 9 (end) to line 10: satkāyadṛ-ṣṭir avyākṛtā (OCR 'satakāyadṛ / ntirantyākṛtā').",
+        "tib": "lhan cig skyes pa'i 'jig tshogs la lta ba.",
+        "xuanzang": "俱生身見是無記性.",
+        "paramartha": "生得身見是無記.",
+        "yasomitra": "y24601: 'sahajā satkāyadṛṣṭir ityādi'.",
+        "pradhan_fn": "none",
+        "other": ""
+      },
+      "ms_ref": [{"side": "5.11b", "line": 9}],
+      "witnesses": {"MS": "satkāyadṛṣṭir", "Tib": "'jig tshogs la lta ba", "T1558": "俱生身見", "T1559": "生得身見", "Yaś": "sahajā satkāyadṛṣṭir"},
+      "rationale": "Yaśomitra quotes this pratīka with satkāyadṛṣṭir, and all translations have 'view of the existing body'. satkārya- is a misprint."
+    },
+    {
+      "page": 291,
+      "pradhan": "satkāyāntagrāhadṛṣṭisaṃprayuktādyathākramam// trīṇyakuśalamūlāni",
+      "proposed": "satkāyāntagrāhadṛṣṭisaṃprayuktād yathākramaṃ trīṇyakuśalamūlāni",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.11b line 12 (right half): '...saṃprayuktād yathākramaṃ | trīṇy akuśalamūlāni | lobho 'kuśalamūlaṃ | dveṣo moho' – the MS has a single daṇḍa after yathākramaṃ (the source of Pradhan's division). Such daṇḍas carry little weight.",
+        "tib": "D4090: '...ma gtogs pa'i rmongs pa thams cad ni [go rims] bzhin du mi dge ba'i rtsa ba gsum pa chags pa mi dge ba'i rtsa ba...': 'respectively' goes with 'the three akuśalamūlas'. D4091: '...mi dge ba'i rtsa ba gsum yin te': the three roots are the predicate of the same sentence.",
+        "xuanzang": "唯欲界繫一切貪瞋及不善癡不善根攝。如其次第，世尊說為貪瞋癡三不善根: 如其次第 begins the clause on the three roots.",
+        "paramartha": "...除與身見、邊見相應，餘惑次第說為三不善根: 次第 goes with 三不善根.",
+        "yasomitra": "y24625 quotes only 'sarvo mohaḥ anyatra satkāyāṃtagrāhadṛṣṭisaṃprayuktān mohād iti'. No help on the boundary.",
+        "pradhan_fn": "none",
+        "other": "yathākramam needs two parallel series. In Pradhan's sentence (rāga, pratigha, moha) there is nothing for 'respectively' to map onto. It maps rāga/pratigha/moha onto lobha/dveṣa/moha akuśalamūla in the following words."
+      },
+      "ms_ref": [{"side": "5.11b", "line": 12}],
+      "witnesses": {"MS": "°saṃprayuktād yathākramaṃ | trīṇy akuśalamūlāni", "Tib": "go rims bzhin du mi dge ba'i rtsa ba gsum", "T1558": "如其次第...三不善根", "T1559": "次第說為三不善根"},
+      "rationale": "Pradhan's double daṇḍa cuts 'yathākramam' off from what it refers to. All three translations join 'respectively' with 'the three akuśalamūlas: lobha, dveṣa, moha', which maps the kārikā's rāga, pratigha, mūḍhi onto the canonical names. The sentence should run on to the list of the three roots."
+    },
+    {
+      "page": 291,
+      "pradhan": "unnatilakṣaṇenordhvavṛtterna māno/ mūlam/ vividhasmṛtimūlāni hi sthirāṇyadhovṛttīni ca loke dṛṣṭānotīti/",
+      "proposed": "unnatilakṣaṇenordhvavṛtterna māno mūlaṃ vaidharmyāt / mūlāni hi sthirāṇyadhovṛttīni ca loke dṛṣṭānīti /",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.12a line 4: '...ṇenordhvavṛtter na māno mūlaṃ vidharmyāt | mūlāni hi |' then line 5: 'sthirāṇy adhovṛttīni ca loke dṛṣṭānīti |'. There is no 'vividhasmṛti': the MS has 'mūlaṃ vidharmyāt' (vi for vai) followed by 'mūlāni hi', and 'dṛṣṭānīti'.",
+        "tib": "D4090: nga rgyal ni khengs pa'i mtshan nyid kyis mthon por 'jug pa'i phyir ma yin te/ rtsa ba dang chos mi mthun pa'i phyir ro/ 'jig rten na rtsa ba rnams ni brtan pa dang 'og na gnas pa dag yin par mthong ngo zhes grag go: 'because it is dissimilar in nature to a root (mūlavaidharmyāt). For roots are seen in the world to be firm and going downward'. D4095: '...rtsa ba ma yin te/ chos mi mthun pa'i phyir ro' (= na mūlaṃ, vaidharmyāt).",
+        "xuanzang": "慢於所緣高舉相轉，異根法故，亦不立根。為根必應堅住下轉，世間共了: 異根法故 = (mūla)vaidharmyāt.",
+        "paramartha": "由高生故，非根，異根法故。何以故？根者堅著下生，此義世間所了.",
+        "yasomitra": "y24661f: 'mūlāni sthirāṇy adhovṛttīni ceti. mūlavaidharmyān na vicikitsā mūlam asthiratvāt. na māno 'nadhovṛttitvād iti vaktavyaṃ': the pratīka begins with mūlāni, and the gloss names the reason mūlavaidharmya.",
+        "pradhan_fn": "p. 291 fn. 6: 'Ms. drops one vi' (Pradhan's vivi- against the MS's single vi-).",
+        "other": "'vividhasmṛtimūlāni' makes no sense here. The argument is 'not a root, because unlike a root; for roots are firm and go downward'. 'dṛṣṭānotīti' is a non-word for dṛṣṭānīti."
+      },
+      "ms_ref": [{"side": "5.12a", "line": 4}, {"side": "5.12a", "line": 5}],
+      "witnesses": {"MS": "na māno mūlaṃ vidharmyāt | mūlāni hi sthirāṇy adhovṛttīni ca loke dṛṣṭānīti", "Tib": "rtsa ba dang chos mi mthun pa'i phyir ro/ 'jig rten na rtsa ba rnams ni brtan pa dang 'og na gnas pa", "T1558": "異根法故...為根必應堅住下轉", "T1559": "非根，異根法故。...根者堅著下生", "Yaś": "mūlāni sthirāṇy adhovṛttīni ceti; mūlavaidharmyāt"},
+      "rationale": "Pradhan's 'vividhasmṛtimūlāni hi' is a misreading of the MS's 'mūlaṃ vidharmyāt / mūlāni hi'. The reason clause 'because it is dissimilar to a root' is in all three translations and in Yaśomitra's gloss, and the next sentence begins with 'mūlāni hi', which Yaśomitra quotes as a pratīka. The MS's vidharmyāt is best restored as vaidharmyāt ('na māno mūlaṃ, vaidharmyāt'). Reading mūlavaidharmyāt with 'mūlaṃ' absorbed, as D4090 suggests, is the alternative."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 289, "base": "śāntaśuddhayagrabhāvataḥ", "probably": "śāntaśuddhyagrabhāvataḥ"},
+    {"page": 289, "base": "nirvāṇa-[p. 290] māgau", "probably": "nirvāṇamārgau"},
+    {"page": 290, "base": "anuśareta iti varttate", "probably": "anuśerata iti vartate (MS 5.11a l. 7 anuśerata; Pradhan fn. 3 'D. anuśerate (?)' shows Pradhan printed something else, presumably anuśerata)"},
+    {"page": 290, "base": "rūpārūpyāvacarāstā--vatsarva", "probably": "rūpārūpyāvacarāstāvatsarva"},
+    {"page": 291, "base": "śeṣāstvahāśubhāḥ //16//", "probably": "śeṣāstvihāśubhāḥ //19// (Yaś y24611 śeṣās tv ihāśubhā; Tib lhag ma rnams 'dir; MS 'stvi-'; kārikā number 19, not 16)"},
+    {"page": 291, "base": "vipākajāapi", "probably": "vipākajā'pi"},
+    {"page": 291, "base": "dṛṣṭānotīti", "probably": "dṛṣṭānīti (also covered in the last proposal)"}
+  ],
+  "notes": "Sides used: 5.10b, 5.11a, 5.11b and 5.12a. All are legible, except the top margin of 5.12a, where the MS adds the passage yaccākuśalaṃ ... siddham (Pradhan p. 291 fn. 2); it is too faint to read. Not proposed: (1) yaccākuśalaṃ cākuśalasya ca mūlaṃ tadevākuśalamūlamiṣṭam. Yaśomitra (y24630f) read 'yad akuśalaṃ cākuśalasyaiva ca mūlam iṣṭam ... eta eva', but Tib D4090 (de kho na mi dge ba'i rtsa ba yin par 'dod do) supports Pradhan, and the MS margin cannot be checked. (2) dveṣo moho 'kuśalamūlam. The MS (5.11b l. 12) has the same abbreviated wording, although Tib spells out zhe sdang mi dge ba'i rtsa ba. (3) The placement of 'ityapare' before 'vātikasya rukṣānanuśayanavat' (p. 290). Tib and Xuanzang include the simile in the opinion of the apare, but the MS has the same order as Pradhan, so at most the daṇḍa could be removed. (4) 'ata uktā ālambanato'nuśerate'. Tib suggests '(ya) ālambanato 'nuśerate ta uktāḥ', but the MS (5.11a l. 6) reads 'ata uktā' as Pradhan does. The Tibetan alignment is good here. Paramārtha's alignment drifts by about one sentence around s10129–s10131 and s10154–s10157."
+}

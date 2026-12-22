@@ -1,0 +1,133 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  155,
+  168
+ ],
+ "pages_read": [
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 155,
+   "printed_page": "一三九",
+   "note": "1",
+   "quote": "「念と正知とを自性とする」は梵文『倶舎論』には欠けているが、チベット訳『倶舎論』〔北京版には一部欠損あり、デルゲ版は完全〕にはある。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 209,
+   "pradhan_line": 3,
+   "cited_ref": "梵文二〇九頁一行 (bhāṣya); note marker in 称友疏 梵文三七〇頁二三行",
+   "old": "indriyasaṃvaro'pi /",
+   "new": "indriyasaṃvaro'pi smṛtisaṃprajñānasvabhāvaḥ /",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Note marker (on PDF p.154) sits in the Vyākhyā paraphrase 根律儀も亦念と正知を自性とする; the note says the words 'having smṛti and saṃprajñāna as nature' are missing for indriyasaṃvara in the Sanskrit AKBh but present in the Tibetan AKBh (Derge complete, Peking partly damaged). Their own bhāṣya translation does not supply it (根律儀も亦〔同様である〕), so this is a reported lacuna rather than an adopted emendation. Exact Sanskrit wording of the insertion is our reconstruction after the preceding manaḥsaṃvaro'pi clause. Audit: stance set to 'doubts' since the book only reports the lacuna against Tib and does not adopt the words in its translation; note (2) on the same page (iti read causally by Tib) concerns the Vyākhyā āgama quotation and interpretation, not recorded.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 160,
+   "printed_page": "一四四",
+   "note": "1",
+   "quote": "プラダン本は ātyāgāt シャーストリ本は atyāgāt であるが、直前に何度も使われているので、シャーストリ本を採る。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 209,
+   "pradhan_line": 18,
+   "cited_ref": "梵文二〇九頁 (marker at 捨しないならば, PDF p.156)",
+   "old": "samanvāgataḥ ātyāgāt",
+   "new": "samanvāgataḥ atyāgāt",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) is on PDF p.156 in the bhāṣya on dhyānasaṃvaravān: 静慮律儀を獲る者は、捨(1)しないならば. Shastri's reading adopted because atyāgāt is used several times just before (k.19 atyāgāt, atyāgāditi sarvatrādhikṛtam). Pradhan fn.2 notes the MS has both forms. Audit: image reads ātyāgāt / atyāgāt (OCR ātyagāt wrong). p.160 notes (2),(3),(5) concern Wogihara's Vyākhyā, (4) is a Saṃghabhadra reference: not recorded.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "一四六",
+   "note": "1",
+   "quote": "プラダン本は naiva saṃvare nā… であるが、シャーストリ本及び『称友疏』荻原本によって naivasaṃvaranā… と訂正する。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 210,
+   "pradhan_line": 6,
+   "cited_ref": "梵文二一〇頁四行 (marker at 非律儀非不律儀に住する者, PDF p.161)",
+   "old": "yo naiva saṃvare nāsaṃvare sthitaḥ",
+   "new": "yo naivasaṃvaranāsaṃvare sthitaḥ",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra",
+    "Wogihara",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Marker (1) is on PDF p.161 in the bhāṣya: 非律儀非不律儀(1)に住する者が、中に住する者である. The book prints only naivasaṃvaranā…; completed as naivasaṃvaranāsaṃvare, which agrees with Pradhan's fn.1 (Y. naivasaṃvaranāsaṃvare). Compound instead of naiva saṃvare.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 162,
+   "printed_page": "一四六",
+   "note": "2",
+   "quote": "プラダン本は ātyāgād であるが、シャーストリ本によって atyāgād と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 210,
+   "pradhan_line": 10,
+   "cited_ref": "梵文二一〇頁 (marker at 「捨しないならば」, PDF p.161)",
+   "old": "ātyāgāditi vartate",
+   "new": "atyāgāditi vartate",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) on PDF p.161: 「捨(2)しないならば」というように〔文章が〕続くのである = ātyāgāditi vartate. Audit: p.166 notes (1)-(3) and the ched note sit in the 称友疏 section (markers on p.165-166, 梵文三七三頁): Vyākhyā, not recorded.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 163,
+   "printed_page": "一四七",
+   "note": "1",
+   "quote": "梵文には「〔仏を〕讃歎し敬礼する（stavavandana）」とあるが、チベット訳・真諦訳によって stava を stūpa と訂正して訳した。なお玄奘は「礼仏」と訳している。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 210,
+   "pradhan_line": 15,
+   "cited_ref": "梵文二一〇頁一〇行 section",
+   "old": "stavavandanādikriyāṃ",
+   "new": "stūpavandanādikriyāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Translation reads 塔を敬礼する. The book follows Tib and Paramārtha against Xuanzang (礼仏), which supports nothing like stūpa.",
+   "audit": "kept"
+  }
+ ]
+}

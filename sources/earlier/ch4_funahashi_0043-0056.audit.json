@@ -1,0 +1,195 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  43,
+  56
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 36,
+ "items": [
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "2",
+   "quote": "梵文はここに次の句が挿入されているが、チベット訳にも漢訳にもないのでこれを削る。sa tu sāhacaryāt bhavati",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 194,
+   "pradhan_line": 22,
+   "cited_ref": "梵文一九四頁一四行 section",
+   "old": "bhavati / sa tu sāhacaryāt bhavati na tu sākṣāt",
+   "new": "bhavati / na tu sākṣāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (2) is in the AKBh translation on PDF p.38 (outside this range); note text on p.48. Pradhan prints 'śra tu' with fn 9 (MS. looks like na tu); our transcription reads 'sa tu'. Deleted as absent from Tib and Chinese.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "3",
+   "quote": "梵文は -varṇa-saṃsthāne darśanāt (顕〔色〕と形〔色〕とが見られるから)であるが、諸訳によって、これを -saṃsthāna-darśanāt と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 195,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "vā'nekavarṇasaṃsthāne darśanād",
+   "new": "vā'nekavarṇasaṃsthānadarśanād",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "'諸訳' = the translations. Pradhan fn 3/4 region; compound instead of locative + ablative.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "4",
+   "quote": "梵文 labhante を『称友疏』の所引によって bhavante と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 195,
+   "pradhan_line": 8,
+   "cited_ref": "",
+   "old": "dīrghādisaṃjñāṃ labhanta iti",
+   "new": "dīrghādisaṃjñā bhavanti iti",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Book prints 'bhavante' (sic); Pradhan fn 6 records Y. 'dīrghādisaṃjñā bhavanti'. The book only states labhante -> bhavante; the change of saṃjñāṃ to saṃjñā follows Yaśomitra's citation and is implied, not stated. Verified on image: the book really prints 'bhavante'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "6",
+   "quote": "梵文 kṛtvā varṇe をチベット訳によって saṃniviṣṭavarṇe と訂正する。荻原本『称友疏』三五〇頁脚註(8)参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 195,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "yathā kṛtvā varṇe dīrghādisaṃjñā",
+   "new": "yathā saṃniviṣṭavarṇe dīrghādisaṃjñā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Wogihara"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 8: Y. reads saṃniviṣṭavarṇe and gives in note kṛtvā varṇe MS.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "7",
+   "quote": "梵文 tam api を、平川索引のように、シャーストリ本によって tamasi と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 195,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "yattarhi tamapi dūrādvā",
+   "new": "yattarhi tamasi dūrādvā",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 48,
+   "printed_page": "三二",
+   "note": "8",
+   "quote": "梵文は kim apy etad iti であるが、諸訳に欠けている。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 195,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "avyaktaṃ dṛśyate kimapyetaditi /",
+   "new": "avyaktaṃ dṛśyate /",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Only notes that the phrase is missing in the translations; the book's own translation (p.41) still renders it ('これは何ものかである'), so not an emendation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 52,
+   "printed_page": "三六",
+   "note": "4",
+   "quote": "プラダン本の -hitavijña- を、平川索引のように、シャーストリ本によって -hitāvijña- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 195,
+   "pradhan_line": 23,
+   "cited_ref": "",
+   "old": "syātsamāhitavijñaptivat",
+   "new": "syātsamāhitāvijñaptivat",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "samāhita-vijñapti -> samāhita-avijñapti (定心の無表).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 52,
+   "printed_page": "三六",
+   "note": "6",
+   "quote": "プラダン本の vala は bala の誤り。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 196,
+   "pradhan_line": 1,
+   "cited_ref": "",
+   "old": "balaṃ nibhālayate",
+   "new": "balaṃ nibhālayate",
+   "already": true,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan printed vala; our transcription already reads balaṃ.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Second reader: all 14 pages re-read on images. Notes 9-22 (pp.48-49) are attached to the Yasomitra section (markers on pp.41-47) and correct the Vyakhya, not AKBh (e.g. 17 citrantarana->citrastarane and 22 veviditam->ittham are corrections of the Vyakhya by the AKBh). Notes on pp.52-53 (5,7-10) and p.55 (1-4) are not about the AKBh Sanskrit. Markers (1)-(4) in the AKBh translation on p.56 have their note texts after p.56."
+}

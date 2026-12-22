@@ -1,0 +1,184 @@
+{
+  "chunk": "p229-231",
+  "proposals": [
+    {
+      "page": 229,
+      "pradhan": "sa hyasau vidyate",
+      "proposed": "sa hyasau vedyate",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "4.32a is a poor, low-contrast side. On the image of line 10 I can make out 'yo vipākaḥ sa hy asau v-' but not the next akṣaras. The OCR has 'vi mṛ te', so the MS probably has vi- like Pradhan. The proposal is a conjecture.",
+        "tib": "rnam par smin pa ste/ de myong bar byed pa yin no: 'the vipāka, for that is the one that is experienced (myong ba)'. This renders a form of √vid 'experience', not yod 'exist'.",
+        "xuanzang": "樂是此業異熟果故: paraphrases and does not decide between the two words.",
+        "paramartha": "是樂報應受報，樂於此業中有故: the 有 could reflect vidyate, so Paramārtha may support Pradhan.",
+        "yasomitra": "not commented (y20632-33 gloss only sukho 'sya vedanīya: 'sukho 'sya vipāko 'nubhavanīyaḥ')",
+        "pradhan_fn": "none",
+        "other": "The sentence explains the gerundive vedanīya: 'which is the vedanīya? The vipāka, for it is experienced (vedyate)'. 'It exists' (vidyate) gives no reason. The next sentence uses the same verb: yena sukhaṃ vedyate."
+      },
+      "ms_ref": [{"side": "4.32a", "line": 10}],
+      "witnesses": {"MS": "sa hy asau vi?te (OCR vi mṛ te), barely legible", "Tib": "de myong bar byed pa yin no", "T1558": "樂是此業異熟果故", "T1559": "樂於此業中有故"},
+      "rationale": "The question kaś ca vedanīyaḥ is answered by explaining why the vipāka is the vedanīya. Only 'for it is experienced' (vedyate) does that, and the Tibetan myong ba points the same way. Changing i to e is a trivial correction. But the MS seems to read vi-, and Paramārtha's 有 may reflect vidyate, so this stays a conjecture."
+    },
+    {
+      "page": 229,
+      "pradhan": "vedanayā hi tāmālambamānaḥ pratisaṃvedayate",
+      "proposed": "vedanayā hi tānālambamānaḥ pratisaṃvedayate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image of 4.32b line 2. It clearly reads 'vedanayā hi tānālambamānaḥ pratisaṃvedayate': after hi comes tā-nā-, not tā-mā-. The OCR also has 'tānālambanānaḥ'.",
+        "tib": "dmigs pa na tshor bas de dag so sor yang dag par myong bar byed do (D4090 193b-2): de dag is plural. D4091 has 'tshor bas dmigs pa de dag'.",
+        "xuanzang": "由色等是受所緣故: the objects (plural) are what feeling takes as object.",
+        "paramartha": "由受故緣此境界，故說受此境",
+        "yasomitra": "y20649-51: ālambanavedanīyateti. vedanīyā viṣayāḥ. ālambanīyā ity arthaḥ. The objects (masc. pl.) are what is experienced.",
+        "pradhan_fn": "none",
+        "other": "The pronoun refers back to viṣayāṇām / rūpāṇi: ālambanavedanīyatā viṣayāṇām. A feminine singular tām has no antecedent, because vedanā is the instrument here."
+      },
+      "ms_ref": [{"side": "4.32b", "line": 2}],
+      "witnesses": {"MS": "tān ālambamānaḥ", "Tib": "de dag (pl.)", "Yaś": "vedanīyā viṣayāḥ"},
+      "rationale": "The sentence explains how the objects (viṣayāḥ, masc.) are ālambanavedanīya: 'apprehending them with feeling, one experiences them'. The accusative must be masculine plural tān, as the MS reads and the Tibetan de dag confirms. Pradhan's tām has no feminine antecedent."
+    },
+    {
+      "page": 229,
+      "pradhan": "tasminpunaranyā vedanā'sti sa yāṃ",
+      "proposed": "tasminpunaranyā vedanā'sti yayā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image of 4.32b line 4 (row 4 L). It reads '...ranyā vedanāsti yayā tāṃ vedayate'. After -sti come two akṣaras ya and yā, then tāṃ. The OCR 'nti ma yā tāṃ' has the same akṣara count. There is no 'sa'.",
+        "tib": "gang gis na de myong bar 'gyur ba gzhan ni med: gang gis is instrumental, 'by which it is experienced'.",
+        "xuanzang": "有餘受能受此樂受: the other feeling is the agent, which suits yā or yayā but not sa yāṃ.",
+        "paramartha": "餘受不得生",
+        "yasomitra": "not commented",
+        "pradhan_fn": "fn 3 on p. 229: MS. yā",
+        "other": "'sa yāṃ tāṃ vedayate' is ungrammatical: masculine sa cannot stand for vedanā, and yāṃ tāṃ would make both pronouns objects."
+      },
+      "ms_ref": [{"side": "4.32b", "line": 4}],
+      "witnesses": {"MS": "vedanāsti yayā tāṃ vedayate", "Tib": "gang gis na de myong bar 'gyur ba gzhan ni med", "T1558": "有餘受能受此樂受"},
+      "rationale": "Pradhan's 'sa yāṃ' cannot be construed: there is no masculine referent, and the relative needs to be the means or agent of experiencing. The MS reads yayā: 'there is no other feeling by which one would experience it'. The Tibetan instrumental gang gis renders exactly that. Pradhan's footnote 'MS. yā' is a partial report of the same reading."
+    },
+    {
+      "page": 230,
+      "pradhan": "mā bhūdyadevamiṣṭakarma tasyālpiṣṭho vipākaḥ",
+      "proposed": "mā bhūdyadeva baliṣṭhaṃ karma tasyālpiṣṭho vipākaḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image of 4.33a line 2. It reads 'mā bhūd yad eva baliṣṭha(ṃ) karma tasyālpiṣṭho vipāka iti'. The akṣaras after yad eva are va-li-ṣṭha (b written v), not m-iṣṭa. I cannot tell whether there is an anusvāra before karma. The OCR has 'yadevavaśiṣṭakarma'.",
+        "tib": "ches stobs dang ldan pa'i las gang yin pa de'i rnam par smin pa chung ches par 'gyur du 'ong bas: 'the karma that is strongest, its vipāka would become smallest'. Both are superlatives, which matches baliṣṭha / alpiṣṭha.",
+        "xuanzang": "勿強力業異熟果少: strong karma.",
+        "paramartha": "勿最強力業果報劣薄: superlative, 'the strongest karma'.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The argument: a dṛṣṭadharmavedanīya karma is the strongest kind, and it would be absurd if it had the smallest vipāka. 'evam iṣṭakarma' ('desired karma thus') gives no sense, and baliṣṭha pairs with alpiṣṭha."
+      },
+      "ms_ref": [{"side": "4.33a", "line": 2}],
+      "witnesses": {"MS": "yad eva baliṣṭha(ṃ) karma", "Tib": "ches stobs dang ldan pa'i las", "T1558": "強力業", "T1559": "最強力業"},
+      "rationale": "The MS, the Tibetan and both Chinese translations agree on 'strongest karma', set against alpiṣṭho vipākaḥ. Pradhan's 'yad evam iṣṭakarma' is a misreading of va-li-ṣṭha that destroys the superlative contrast the argument depends on."
+    },
+    {
+      "page": 230,
+      "pradhan": "karma na karoti / kimanyatkaroti /",
+      "proposed": "karma na karoti /",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the images of 4.33b lines 6-7. Line 6 (row 5 L) ends '...sa tatropapadyavedanīyaṃ karma'. Line 7 (row 5 R) begins 'na karoti / nānyavedyakṛd apy āryaḥ / sthira iti vartate'. The MS has no 'kim anyat karoti', and I see nothing in the margins.",
+        "tib": "D4090 194b-6/7: '...der skyes nas myong bar 'gyur ba'i las mi byed do//' followed directly by the next verse, with no question. The commentary Tibetan (D4091 172a-27) has 'gzhan rnam pa gsum byed do', a statement: 'he does the other three'.",
+        "xuanzang": "若異生類，除順生受可造餘三: a statement, 'he can do the other three'.",
+        "paramartha": "於此下地中不得造生報業，能造餘三: a statement.",
+        "yasomitra": "not commented (y20696-20703 gloss the verse only)",
+        "pradhan_fn": "none",
+        "other": "As a question, 'kim anyat karoti' is never answered: the text goes straight on to the ārya verse."
+      },
+      "ms_ref": [{"side": "4.33b", "line": 6}, {"side": "4.33b", "line": 7}],
+      "witnesses": {"MS": "karma na karoti / nānyavedyakṛd", "Tib": "las mi byed do (no question)", "T1558": "可造餘三", "T1559": "能造餘三"},
+      "rationale": "Neither the MS nor the Tibetan of the Bhāṣya has Pradhan's question, and it stays unanswered in his text. The Chinese show that some versions had a statement '(he does) the other three [kinds]'. So either the question goes (MS, Tib) or it should be a statement such as 'anyat trividhaṃ karoti'. In neither case is a bare question right. Following the MS, delete it."
+    },
+    {
+      "page": 231,
+      "pradhan": "na hyasau bhavyaḥ punarādhastanīṃ",
+      "proposed": "na hyasau bhavyaḥ punarādhastīṃ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image of 4.33b line 9 (row 6 R). It reads 'na hy asau bhavyaḥ punar ādhastīṃ bhūmim āyātum aniyata-'. Pradhan's fn confirms MS '...rādhastīṃ'.",
+        "tib": "sa 'og mar: no help for the form.",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y20708 pratīka 'na hy asau bhavyaḥ punar ādhastīṃ bhūmim āyātum iti'. y20710 glosses the word itself: 'ādhastīm adhastātbhavāṃ bhūmim'.",
+        "pradhan_fn": "fn 1 on p. 231: MS. ...rādhastīṃ",
+        "other": "ādhastī (fem. of the vṛddhi derivative ādhasta) is the form both witnesses transmit. Pradhan's ādhastanīṃ is a normalisation against them."
+      },
+      "ms_ref": [{"side": "4.33b", "line": 9}],
+      "witnesses": {"MS": "punar ādhastīṃ", "Yaś": "punar ādhastīṃ bhūmim āyātum iti; ādhastīm adhastātbhavāṃ"},
+      "rationale": "The MS reads ādhastīṃ, and so does Yaśomitra, who quotes the word and glosses it. Pradhan replaced it, without need, with the more familiar ādhastanīṃ. The edition should print the transmitted and commented form."
+    },
+    {
+      "page": 231,
+      "pradhan": "bhūmimāyātumaniyataṃ kuryāddṛṣṭadharmavedanīyaṃ",
+      "proposed": "bhūmimāyātum / aniyataṃ kuryāddṛṣṭadharmavedanīyaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image of 4.33b line 9: 'bhūmim āyātum aniyata-' runs on without a daṇḍa. Line 10 continues 'kuryād dṛṣṭadharmavedanīyaṃ cātropapannaḥ /'. The MS does not punctuate here.",
+        "tib": "D4090 194b-13/14: ''di na yang sa 'og mar 'ong bar rung ba ma yin no// gang du skyes par ma nges pa dang mthong ba'i chos la myong bar 'gyur ba ni byed do//': two sentences.",
+        "xuanzang": "...必無還生下諸地故。隨所生地容造順現受，造不定業: two sentences.",
+        "paramartha": "此人不能更感下地生故，但能造現報業及不定報業: two clauses.",
+        "yasomitra": "y20708 ends the pratīka at 'āyātum iti'. y20715 takes up a new one: 'aniyataṃ kuryād iti'.",
+        "pradhan_fn": "none",
+        "other": "'na hy asau bhavyaḥ ... āyātum' gives the reason for the verse. 'aniyataṃ kuryād ...' is a new positive statement of what he can do."
+      },
+      "ms_ref": [{"side": "4.33b", "line": 9}, {"side": "4.33b", "line": 10}],
+      "witnesses": {"MS": "āyātum aniyataṃ (no daṇḍa)", "Tib": "rung ba ma yin no// gang du skyes par ma nges pa ... byed do", "Yaś": "...āyātum iti. / aniyataṃ kuryād iti."},
+      "rationale": "Pradhan runs the reason clause into the next sentence, so 'āyātum aniyataṃ kuryāt' could be read as one construction. Yaśomitra's two separate pratīkas and the Tibetan sentence break show that a new sentence begins with aniyataṃ."
+    },
+    {
+      "page": 231,
+      "pradhan": "kāmadhātorbhavāgrādvītarāgaḥ",
+      "proposed": "kāmadhātorbhavāgrādvā vītarāgaḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image of 4.33b line 10 (row 7, right part): '...tvāryapudgalaḥ kāmadhātor bhavāgrād vītarāgaḥ / tayor upapadyāpara-'. The MS has no vā, like Pradhan.",
+        "tib": "D4090 194b-16: ''dod pa'i khams sam/ srid pa'i rtse mo las 'dod chags dang bral ba'i 'phags pa'i gang zag': 'sam' = vā. D4091 and D4095 have the same.",
+        "xuanzang": "若於欲界及有頂處已得離染: 及 does not decide.",
+        "paramartha": "已離欲界及有頂: 及 does not decide.",
+        "yasomitra": "y20718 pratīka 'kāmadhātor bhavāgrād vā vītarāga iti'. y20719-20 then gloss the two alternatives: kāmavītarāgo 'nāgāmī. bhavāgravītarāgo 'rhan.",
+        "pradhan_fn": "fn 5 on p. 231: Y. adds vā",
+        "other": "The kārikā has 'kāme 'gre vā', and the two cases are alternative persons (anāgāmin, arhat)."
+      },
+      "ms_ref": [{"side": "4.33b", "line": 10}],
+      "witnesses": {"MS": "kāmadhātor bhavāgrād vītarāgaḥ", "Tib": "'dod pa'i khams sam srid pa'i rtse mo las", "Yaś": "kāmadhātor bhavāgrād vā vītarāga iti"},
+      "rationale": "The bhāṣya paraphrases 'kāme 'gre vā' of the kārikā. Yaśomitra's pratīka (with iti) and all Tibetan versions have the disjunctive vā, and his gloss treats the two as alternatives. The MS has lost the vā, an easy omission before vī-."
+    },
+    {
+      "page": 231,
+      "pradhan": "upapadyavedanīyena ca tasyākṣepāt",
+      "proposed": "upapadyavedanīyenaiva tasyākṣepāt",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image of 4.34a line 9: '...karma noktaṃ / upapadyavedanīyena ca tasyākṣepāt / kīdṛśaṃ'. The MS reads 'na ca', like Pradhan.",
+        "tib": "D4090 195a-11: 'de ni skyes nas myong bar 'gyur ba kho nas 'phangs pa'i phyir ro': kho nas = eva. D4091 has '...nyid kyis', also eva. Neither has 'and'.",
+        "xuanzang": "即順生等業所引故: 即 is restrictive.",
+        "paramartha": "由此二同生報業所引故",
+        "yasomitra": "y20736: 'upapadyavedanīyenaiva tasyāntarābhavasyākṣepāt' (gloss with eva).",
+        "pradhan_fn": "fn 10 on p. 231: Y. eva",
+        "other": "The point is that the antarābhava has no karma of its own because it is projected by the upapadyavedanīya karma alone. ca and va are easily confused in the script."
+      },
+      "ms_ref": [{"side": "4.34a", "line": 9}],
+      "witnesses": {"MS": "upapadyavedanīyena ca", "Tib": "skyes nas myong bar 'gyur ba kho nas", "T1558": "即順生等業所引故", "Yaś": "upapadyavedanīyenaiva"},
+      "rationale": "Yaśomitra, both Tibetan versions and Xuanzang have the restrictive 'by the upapadyavedanīya alone'. That is exactly why no separate antarābhavavedanīya karma is taught. The MS 'ca' can be construed as a second reason, so the change is not compelled. But the agreement of three independent witnesses on eva makes it likely that this was the original."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 229, "base": "\"sukhavedyaṃ śubhaṃ dhyānādātṛtīyā\" \"diṣṭa-vipākaṃ ca kuśala\"mityasya", "probably": "\"sukhavedyaṃ śubhaṃ dhyānādātṛtīyād\" \"iṣṭavipākaṃ ca kuśala\"mityasya (the d belongs to ātṛtīyād; cf. Yaś y20615, y20620)"},
+    {"page": 229, "base": "pañcadhā vedanīyatā //46//", "probably": "//49// (the next kārikā is numbered 50; ६/९ confusion)"},
+    {"page": 229, "base": "bhavati no- tu rūparāgapratisaṃvedī", "probably": "bhavati no tu rūparāgapratisaṃvedī"},
+    {"page": 230, "base": "astyubhayaniyataṃ yadṛṣṭadharmādivedanīyaṃ", "probably": "astyubhayaniyataṃ yaddṛṣṭadharmādivedanīyaṃ"},
+    {"page": 231, "base": "taccai tadantarābhavikaṃ", "probably": "taccaitadantarābhavikaṃ"}
+  ],
+  "notes": "Side 4.32a (p. 229 up to snānīyakaṣāyavat) is a low-contrast photograph with blots, and I could not read it reliably. In particular I could not check whether the MS answers 'kim idānīṃ tat kuśalam āhosvid akuśalam' with an explicit 'kuśalaṃ' before 'durbalaṃ tu tat'. The translations for s8177 are not in the dossier. On 4.33a line 3 the MS seems to read 'tad etat praty-...-nti vaibhāṣikāḥ' (OCR 'tadetatpra / tyastalibhāṣikāḥ', perhaps 'pratyasyanti' or 'pratyākhyānti'), not Pradhan's 'tad evaṃ necchanti vaibhāṣikāḥ'. Tib (mi 'dod) and the Chinese (不許) give the same sense, so I did not propose it. An editor may still want to report the MS wording once it is read with certainty. At 'dṛṣṭadharmavedanīyaṃ cātropapannaḥ' (p. 231), Yaśomitra's gloss (y20716 'yatropapannaḥ ... tatra kuryāt'), the Tibetan (gang du skyes par) and both Chinese translations (隨所生地, 於隨現生處) express 'yatra'. But the MS clearly reads cātropapannaḥ (4.33b l.10), and 'atra' gives good sense, so I did not propose a change. 'asti hi karma saṃnikṛṣṭaphalaṃ na viprakṛṣṭaphalam' (p. 230): both Chinese translations have 非勝 ('not superior fruit', as if na prakṛṣṭaphalam). The Tibetan ('bras bu ring ba ma yin pa) and Yaśomitra (y20666-67 saṃnikṛṣṭa/viprakṛṣṭaphala) support Pradhan, so I left it. The alignment of the Tibetan mixes D4090 with commentary lines (D4091/D4095); I cite the D4090 lines for the bhāṣya."
+}

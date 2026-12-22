@@ -1,0 +1,17 @@
+{"tag": "ch12_genten", "pages": [309, 322], "pages_read": [309,310,311,312,313,314,315,316,317,318,319,320,321,322], "notes_seen": 8,
+ "items": [
+  {"jp_page": 316, "printed_page": "313", "note": "5 (marker (6) in text p. 310 [PDF 314])",
+   "quote": "(5) 原文 tad-yogād は明らかに tattyāgād でなくてはならない。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 66, "pradhan_line": 15, "cited_ref": "",
+   "old": "tadyogādanāryatvaprasaṅgaḥ", "new": "tattyāgādanāryatvaprasaṅgaḥ", "already": false,
+   "evidence": ["conjecture", "Pradhan's own note"],
+   "stance": "emends",
+   "comment": "Note printed on printed p. 313 (PDF 315; PDF pages are swapped in pairs) right after the end of note (5) about the Chinese, and itself numbered (5); the text marker on printed p. 310 (PDF 314) after 〔苦法智忍などの諸法〕を捨するから is (6), so this is evidently note 6. Translation follows tattyāgāt ('because they abandon them'). Pradhan's fn 4 already records Y. tattyāgād."},
+  {"jp_page": 314, "printed_page": "310", "note": "text",
+   "quote": "例えば「水を食する」〔といえば「水のみを食する」という意味になり〕「風を食する」〔といえば「風のみを食する」という意味になる〕如くである。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 66, "pradhan_line": 14, "cited_ref": "",
+   "old": "abbhakṣo vāyubhakṣa", "new": "abbhakṣo vāyubhakṣa", "already": true,
+   "evidence": ["other: translation"],
+   "stance": "emends",
+   "comment": "Pradhan prints abhrabhakṣo (अभ्रभक्षो); the translation 「水を食する」 presupposes ab-bhakṣa ('water-eater'), which our transcription already reads. Adopted silently in the translation, no note."}
+ ]}

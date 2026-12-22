@@ -1,0 +1,102 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  43,
+  49
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "notes_seen": 10,
+ "items": [
+  {
+   "jp_page": 46,
+   "printed_page": "26",
+   "note": "1",
+   "quote": "tathaiva は西蔵訳（de nyid）により tad eva に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 329,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "akṣigataṃ tu tathaiva hi",
+   "new": "akṣigataṃ tu tad eva hi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Second pāda pair of the ūrṇāpakṣma verse; note 2 cites the same verse in Prasannapadā (LVP ed. p. 476). Marker is in the 世親釈 translation on a page before this range; the note text is on PDF p. 46.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 46,
+   "printed_page": "26",
+   "note": "4",
+   "quote": "duḥkham を平川索引により sukham と訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 329,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "yadāpi duḥkhamapyatrāsti",
+   "new": "yadāpi sukhamapyatrāsti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Located by sense (marker on a page outside the range): 'even if there is pleasure here, why is only duḥkha called a noble truth' (cf. note 5). yadāpi probably for yady api, but the book does not say so. Audit: verified against image p.46; note text reads 'duḥkham を平川索引により sukham と訂正'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 46,
+   "printed_page": "26",
+   "note": "5",
+   "quote": "tasmād を西蔵訳（de'i tshe ci'i phyir）、漢訳（玄奘、何縁・真諦、云何）により tadāpi kasmād に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 329,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "atrāsti tasmāt duḥkhamevāryasatyam",
+   "new": "atrāsti tadāpi kasmād duḥkhamevāryasatyam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Same sentence as note 4.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 46,
+   "printed_page": "26",
+   "note": "7",
+   "quote": "The Arthaviniścaya-sūtra & its Commentary (Nibandhana), N. H. Samtati ed. p. 162, l. 2 によって gaṇḍa-sukham を gaṇḍaḥ sukham に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 329,
+   "pradhan_line": 22,
+   "cited_ref": "",
+   "old": "gaṇḍasukhamiti vyavasyet",
+   "new": "gaṇḍaḥ sukhamiti vyavasyet",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Marker (7) on PDF p. 42 in the translation 腫れ物は楽である(7)と考える. Parallel in Arthaviniścaya-Nibandhana.",
+   "audit": "kept"
+  }
+ ]
+}

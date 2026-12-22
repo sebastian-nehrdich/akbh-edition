@@ -1,0 +1,15 @@
+{"tag": "ch3_sekenhon", "pages": [183, 196], "pages_read": [183,184,185,186,187,188,189,190,191,192,193,194,195,196], "notes_seen": 19,
+ "items": [
+  {"jp_page": 183, "printed_page": "一六七", "note": "4",
+   "quote": "(4) 玄奘譯にも眞諦譯にも、「如レ是諸法」「如レ此等法」とあるが、西藏譯では「法」が「業」になつてゐる。 [text: それらの業が生ずるは生なり。]",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 133, "pradhan_line": 6, "cited_ref": "",
+   "old": "teṣāṃ dharmāṇāmutsarjanaṃ jātiḥ", "new": "teṣāṃ karmaṇāmutsarjanaṃ jātiḥ", "already": false,
+   "evidence": ["Tib"], "stance": "doubts",
+   "comment": "The translation (made from the Tibetan) renders 'those karmas' following Tib las, and the note only reports that Xuanzang and Paramārtha have 法 (= dharmāṇām, as in Pradhan) while Tib has 業. No explicit claim about the Sanskrit; recorded as a Tib variant adopted in the translation."},
+  {"jp_page": 195, "printed_page": "一七九", "note": "text",
+   "quote": "或は餘支の増補が必要 (upasaṃkhyeya) なり。",
+   "target": "uncertain", "kind": "replace", "pradhan_page": 134, "pradhan_line": 21, "cited_ref": "",
+   "old": "punarupasaṃkhyātavyaṃ", "new": "punarupasaṃkhyeyaṃ", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "suggests",
+   "comment": "Only a Sanskrit form in parentheses in the bhāṣya translation; the book predates Pradhan and probably takes the form from Yaśomitra's Vyākhyā (Pradhan p.135 itself uses upasaṃkhyeyam a few lines later). No note discusses it; may be a mere gloss."}
+ ]}

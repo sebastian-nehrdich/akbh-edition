@@ -1,0 +1,10 @@
+{"tag": "ch6_sakurabe_odani", "pages": [358, 364], "pages_read": [358, 359, 360, 361, 362, 363, 364], "notes_seen": 15,
+ "items": [
+  {"jp_page": 361, "printed_page": "341", "note": "7",
+   "quote": "(7) trih parivarttanāt は AKVy により trih-parivarttanāt に訂正。",
+   "target": "uncertain", "kind": "word-division",
+   "pradhan_page": 371, "pradhan_line": 17, "cited_ref": "AKVy lemma (称友疏 section, AKVy 580, 25ff.)",
+   "old": "satyānāṃ triḥ parivarttanāt", "new": "satyānāṃ triḥparivarttanāt", "already": false,
+   "evidence": ["Yaśomitra"], "stance": "emends",
+   "comment": "Note mark (7) stands in the translation of the 称友疏 section (lemma 「三たび転ずることによるのであるとは」), so it most likely corrects the lemma in Wogihara's AKVy; recorded as uncertain because the same words stand in the AKBh (Pradhan 371.17-18, triḥ pari-/varttanāt). Purely a word-division (compound) matter. The other notes on pp. 358-363 (AKBh parijñeyam/praheyam vs AKVy parijñātavyam/prahātavyam, notes 2-4, 11-12; caksūrūpāṇi, note 6; parijñānādi-kriyāṃ by Tib, note 13) concern the Vyākhyā text and are not recorded."}
+ ]}

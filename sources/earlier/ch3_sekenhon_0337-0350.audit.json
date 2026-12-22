@@ -1,0 +1,153 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  337,
+  350
+ ],
+ "pages_read": [
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350,
+  351,
+  352,
+  353
+ ],
+ "notes_seen": 7,
+ "items": [
+  {
+   "jp_page": 337,
+   "printed_page": "三二九",
+   "note": "text",
+   "quote": "丸(pradīptāyasa-guḍa)と鎔銅(kvathita-tāmra)となり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 154,
+   "pradhan_line": 25,
+   "cited_ref": "",
+   "old": "pradīptāyaspiṇḍāḥ",
+   "new": "pradīptāyasaguḍāḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Sanskrit gloss in the translation (made from the Tibetan) gives -guḍa where Pradhan prints -piṇḍāḥ; probably a back-gloss rather than a deliberate emendation.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 337,
+   "printed_page": "三二九",
+   "note": "text",
+   "quote": "損害をなす食も地獄において食の相を得たる(āhāra-lakṣaṇa-prāpta)が故なり。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 155,
+   "pradhan_line": 3,
+   "cited_ref": "",
+   "old": "narakeṣu 3 lakṣaṇaprāptatvāt",
+   "new": "narakeṣu āhāralakṣaṇaprāptatvāt",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Translation and gloss include āhāra-, matching Pradhan's fn. 3 (Y. adds āhāra). Yaśomitra's lemma at p.347 of the book is 食の相を得たるが故なり.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 337,
+   "printed_page": "三二九",
+   "note": "text",
+   "quote": "更にまた、諸の孤(prādeśika)地獄においては人と等しく段食あるが故に、まさしく五趣において〔四食あることは〕、理に應ず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 155,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "pratyekanarakeṣu",
+   "new": "prādeśikanarakeṣu",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Gloss prādeśika (= Tib. nyi tshe ba) against Pradhan pratyekanarakeṣu; likely a back-translation only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 338,
+   "printed_page": "三三〇",
+   "note": "text",
+   "quote": "然らずして、これは瞻部林に行ける菩薩そのものなり、とするが理に應ず。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 155,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "bodhisattva eva tveṣu jambūdvīpaṣaṇḍeṣu niṣaṇṇo 9 yujyate",
+   "new": "bodhisattva eva tveṣa jambūṣaṇḍagato yujyate",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Translation (made from the Tibetan, 1955, before Pradhan) and the Yaśomitra lemma on p.348 (これは贍部林に行ける菩薩そのものなり) agree with Pradhan's fn. 9 (Y. tveṣa jaṃbūṣaṇḍagato), not with his text. But the Yaśomitra lemma repeated on p.349 reads 贍部林に坐せる菩薩 (= niṣaṇṇa), so the book is not consistent; note 14 (printed p.351-352) is interpretive only and takes no position on the wording. Back-gloss, weak.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 338,
+   "printed_page": "三三〇",
+   "note": "text",
+   "quote": "何とならば、彼〔菩薩〕を除きて、諸の外道よりも、預流果に向へる者を勝れたりとなしたるが故なり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 155,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "yadevaṃ 11 paryudasya",
+   "new": "yadenaṃ paryudasya",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "彼〔菩薩〕を除きて presupposes enaṃ (Pradhan fn. 11: Y. yadenaṃ) rather than Pradhan's evaṃ. Implied by the translation only.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 337,
+   "printed_page": "三二九",
+   "note": "text",
+   "quote": "有る人(kaścit)は曰く、「贍部洲(Jambū-dvīpa)に住する諸の有腹の者(kukṣimantaḥ)なり、」と。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 155,
+   "pradhan_line": 7,
+   "cited_ref": "",
+   "old": "kukṣimanta ityeke",
+   "new": "kukṣimanta iti kaścit",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Gloss kaścit where Pradhan reads ityeke; probably only a back-gloss of Tib. kha cig, which renders eke as well. Not a deliberate emendation; recorded for completeness. Exact position of kaścit in the sentence unknown.",
+   "audit": "added"
+  }
+ ],
+ "audit_note": "Notes (1)-(7) on p.350 checked on the image: all concern the Chinese/Tibetan translations or interpretation (n.1 confirms jagat = Pradhan; n.4 kila-scope and n.5 sūtra-quote end already match Pradhan's punctuation). Notes 12-16 for markers on pp.337-338 are printed on pp.351-352 (outside range) and are interpretive only. Pages 338-349 are the Yaśomitra commentary translation; no AKBh positions."
+}

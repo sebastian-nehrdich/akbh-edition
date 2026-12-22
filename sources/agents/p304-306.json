@@ -1,0 +1,127 @@
+{
+  "chunk": "p304-306",
+  "proposals": [
+    {
+      "page": 304,
+      "pradhan": "cittena saṃprayuktāḥ prahīṇāstadālambanāśca",
+      "proposed": "cittena saṃprayuktāḥ prahīṇāḥ",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.22a line 1 (right half): 'saṃprayuktāḥ prahīṇās tadālambanāś ca / tad evaṃ kṛ-': the MS has the words, so Pradhan follows it.",
+        "tib": "D4090 245a-20: sems de dang mtshungs par ldan pa spangs pa'i phra rgyas gang dag yin pa'o; D4091 203b-7: phra rgyas gang dag dang sems dag dang mtshungs par ldan pa rnams spangs pa'o. Both versions have only the associated, abandoned anuśayas and nothing for tadālambanāś ca.",
+        "xuanzang": "相應已斷則不隨增: only the associated ones that are abandoned.",
+        "paramartha": "有不能隨眠，若惑與心相應已滅: only the associated ones.",
+        "yasomitra": "not commented here; y25684 (anuśayānair ananuśayānaiś cānuśayaiḥ sānuśayaṃ kliṣṭam) follows the kārikā.",
+        "pradhan_fn": "none",
+        "other": "Saṅghabhadra T1563 903a25: 謂彼隨眠與此心相應，已得永斷 (associated only). The bhāṣya on V.31 just below defines the ananuśayāna anuśayas that make a defiled mind sānuśaya as 'tatsaṃprayuktaiḥ prahīṇaiḥ' only. Abandoned anuśayas that only take the mind as object do not make it sānuśaya at all."
+      },
+      "ms_ref": [{"side": "5.22a", "line": 1}],
+      "witnesses": {"MS": "prahīṇās tadālambanāś ca", "Tib": "mtshungs par ldan pa spangs pa'i phra rgyas", "T1558": "相應已斷則不隨增", "T1559": "惑與心相應已滅"},
+      "rationale": "The question is about the anuśayas by which the mind is sānuśaya. Abandoned anuśayas that only take the mind as object do not make it sānuśaya, and the bhāṣya on V.31 names only the associated, abandoned ones (tatsaṃprayuktaiḥ prahīṇaiḥ) as the non-latent cause. Tibetan (both versions), Xuanzang, Paramārtha and Saṅghabhadra all lack tadālambanāś ca. It looks like a scribal echo of the preceding clause ('tadālambanāś cāprahīṇāḥ') that the MS shares."
+    },
+    {
+      "page": 304,
+      "pradhan": "mohākāṅkṣā",
+      "proposed": "mohāt kāṅkṣā",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.22a line 6: 'yāvanmārgas tataḥ // mohātkāṅkṣāṃ /'. Clear -t. The double daṇḍa before it marks the start of kārikā V.32.",
+        "tib": "rmongs las the tshom (D4090 245b-7) and rmongs pa la the tshom (D4091). The ablative las is 'from delusion, doubt'.",
+        "xuanzang": "由不了故，次引生疑",
+        "paramartha": "從癡疑",
+        "yasomitra": "not commented",
+        "pradhan_fn": "p. 304 fn 11: Ms. मोहात्कांक्षां",
+        "other": "The kārikā runs on in the same ablative pattern: tato mithyādṛṣṭiḥ, satkāyadṛk tataḥ, tato 'ntagrahaṇaṃ, tasmāc chīlāmarśaḥ. The bhāṣya glosses it with mūḍhasya ... vicikitsotpadyate."
+      },
+      "ms_ref": [{"side": "5.22a", "line": 6}],
+      "witnesses": {"MS": "mohātkāṅkṣāṃ", "Tib": "rmongs las the tshom", "T1558": "由不了故，次引生疑", "T1559": "從癡疑"},
+      "rationale": "The kārikā gives a causal chain in ablatives (mohāt kāṅkṣā, tato mithyādṛṣṭiḥ ...). 'mohākāṅkṣā' is no proper compound and breaks the sequence. The MS, the Tibetan (las) and both Chinese versions (從/由) have the ablative. It is possible that Pradhan printed mohāt and our transcription dropped the t: his note records only Ms. -kāṅkṣāṃ."
+    },
+    {
+      "page": 304,
+      "pradhan": "mithyāśramaṇacittānāṃ mithyāniścayotpatteḥ",
+      "proposed": "mithyāśravaṇacintanān mithyāniścayotpatteḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 5.22a lines 8–9: 'saṃśayitasya mithyāśra[ma/va]ṇaci[ntā/ttā]nā | mi-(9)thyāniścayotpatteḥ'. The akṣara after śra is an ambiguous m/v, and the next group could be ntā or ttā. No anusvāra is clearly visible before mi-.",
+        "tib": "D4091 203b-25: log par mnyan pa dang log par bsams pa las ... log par nges par skye; D4090 245b-12: log par thos pa dang bsams pa las. 'From wrong hearing and reflection' (ablative las).",
+        "xuanzang": "謂邪聞思生邪決定",
+        "paramartha": "由邪聞邪思故，決定邪智起",
+        "yasomitra": "y26119 quotes the sentence verbatim: 'saṃśayitasya mithyāśravaṇacintanān mithyāniścayotpatteḥ'.",
+        "pradhan_fn": "none",
+        "other": "'mithyāśramaṇacittānāṃ' ('of the minds of false ascetics') has no construction in the sentence."
+      },
+      "ms_ref": [{"side": "5.22a", "line": 8}, {"side": "5.22a", "line": 9}],
+      "witnesses": {"MS": "mithyāśra(m/v)aṇaci(nt/tt)ānā mithyāniścayotpatteḥ", "Tib": "log par mnyan pa dang log par bsams pa las", "T1558": "邪聞思", "T1559": "由邪聞邪思", "Yaś": "saṃśayitasya mithyāśravaṇacintanān mithyāniścayotpatteḥ (y26119)"},
+      "rationale": "Wrong views arise in the doubter from wrong hearing and reflection (śravaṇa-cintana, ablative). Every translation says this, and Yaśomitra quotes the very sentence with 'mithyāśravaṇacintanān'. Pradhan's 'mithyāśramaṇacittānāṃ' comes from m/v and nt/tt confusions in the MS and makes no sense."
+    },
+    {
+      "page": 306,
+      "pradhan": "kadācitkila viṣayabalenaivotpadyante",
+      "proposed": "kadācitkila viṣayabalenaivotpadyate",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.22b line 10 (right half): 'kadācit kila viṣayabalenaivotpadyate na hetubale-': singular, no -nte.",
+        "tib": "res 'ga' yul gyi stobs kho nas skye ste (number not marked). D4090 adds nyon mongs as the subject in the preceding sentence.",
+        "xuanzang": "或有唯託境界力生 (number not marked)",
+        "paramartha": "有時由塵力惑亦生 (惑 as subject)",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The subject carried over is singular: 'evam anyo 'pi kleśa utpadyata iti veditavyo yaḥ saṃpūrṇakāraṇaḥ', then 'kadācit kila ... utpadyate, na hetubalena, yathā parihāṇadharmakasyārhataḥ'. No plural noun is available as a subject."
+      },
+      "ms_ref": [{"side": "5.22b", "line": 10}],
+      "witnesses": {"MS": "viṣayabalenaivotpadyate", "Tib": "yul gyi stobs kho nas skye", "T1558": "唯託境界力生", "T1559": "由塵力惑亦生"},
+      "rationale": "The sentence continues the singular subject kleśaḥ of the preceding kārikā sentence, and the MS reads the singular utpadyate. Pradhan's plural has no subject in the context."
+    },
+    {
+      "page": 306,
+      "pradhan": "samasyaiko bhavāgra uktaḥ",
+      "proposed": "samasyaiko bhavāsrava uktaḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 5.23a line 11: 'samasyaiko bhavāgra uktaḥ'. The akṣara reads gra, unlike the śra of āśrava on 5.22b line 11. So the MS shares the corruption. The whole sentence is present in the MS (Pradhan brackets it).",
+        "tib": "D4090 246b-12: gcig tu bsdus nas srid pa'i zag par bshad ce na; D4091 204b-9: bsdus nas gcig tu srid pa'i zag par bshad. srid pa'i zag pa = bhavāsrava.",
+        "xuanzang": "何緣合說二界隨眠為一有漏？",
+        "paramartha": "色無色界合說一有流？",
+        "yasomitra": "not commented (y25746 te hy ubhaye 'pīti follows)",
+        "pradhan_fn": "none (the sentence is in square brackets)",
+        "other": "Saṅghabhadra T1563 904c02: 何緣合說二界煩惱為一有漏？ The topic is the āsravas: the anuśayas of the two upper dhātus form one āsrava, bhavāsrava (V.35d). 'bhavāgra' (the summit of existence) does not fit."
+      },
+      "ms_ref": [{"side": "5.23a", "line": 11}],
+      "witnesses": {"MS": "bhavāgra uktaḥ", "Tib": "srid pa'i zag par bshad", "T1558": "為一有漏", "T1559": "合說一有流"},
+      "rationale": "The question is why the anuśayas of the form and formless realms are combined into a single bhavāsrava. All translations and Saṅghabhadra have 'āsrava of existence'. 'bhavāgra' is a scribal error (āsra/āśra → āgra) that the MS shares. Since the MS has the sentence, Pradhan's square brackets are also unnecessary."
+    },
+    {
+      "page": 306,
+      "pradhan": "trividhena sādharmyeṇaikatāḥ",
+      "proposed": "trividhena sādharmyeṇaikīkṛtāḥ",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 5.23b line 2: 'trividhena sādharmyeṇaikataḥ //' (reads ekataḥ, with visarga). Clearly tri-, though the OCR reads dvi-.",
+        "tib": "D4091 204b-12: chos mthun pa rnam pa gsum gyis gcig du byas so; D4090 246b-15: gcig tu byas te. gcig tu byas = ekīkṛta.",
+        "xuanzang": "由三義同故合為一 (in the kārikā rendering)",
+        "paramartha": "由此三法等，是故合立為一",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "The kārikā just before reads 'ata ekīkṛtāḥ', and the bhāṣya resumes it. 'ekatāḥ' (nom. pl. of ekatā 'oneness') does not construe."
+      },
+      "ms_ref": [{"side": "5.23b", "line": 2}],
+      "witnesses": {"MS": "sādharmyeṇaikataḥ", "Tib": "chos mthun pa rnam pa gsum gyis gcig tu byas", "T1558": "合為一", "T1559": "合立為一"},
+      "rationale": "Pradhan's 'ekatāḥ' is not a possible predicate. The bhāṣya glosses the kārikā's 'ata ekīkṛtāḥ', and the Tibetan renders it with the same gcig tu byas used for the kārikā. The MS's 'ekataḥ' (adverb, 'as one') may be what lies behind it: it could stand as an elliptical reading. Either 'ekataḥ' with the MS or 'ekīkṛtāḥ' with the Tibetan is better than 'ekatāḥ'."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 305, "base": "te-na śuddhipratyāgamanāt", "probably": "tena śuddhipratyāgamanāt"},
+    {"page": 305, "base": "tato dṛśaḥ\"", "probably": "tato dṛśaḥ"},
+    {"page": 306, "base": "kā māsravo", "probably": "kāmāsravo"},
+    {"page": 306, "base": "rūpārūpyāvarā avidyāvarjyā", "probably": "rūpārūpyāvacarā avidyāvarjyā (MS 5.23a line 6 has -āvacarā; if Pradhan really printed -āvarā it is a misprint)"},
+    {"page": 305, "base": "svāsāntānikadṛṣṭyālambanatvāt", "probably": "svasāntānikadṛṣṭyālambanatvāt (the MS also seems to write svā-, so this may be only orthographic)"}
+  ],
+  "notes": "Every MS side in this stretch (5.21b–5.23b) is legible. Pradhan's two bracketed questions on p. 306 ('kiṃ punaḥ kāraṇaṃ ... uktaḥ' and 'kiṃ kāraṇam asau pṛthag vyavasthāpyate') are both in the MS (5.23a line 11, 5.23b line 3) and in the Tibetan, so the brackets are unwarranted. I considered and rejected two places. In 'svadṛṣṭāv evānyatra gṛhīte tyaktāyāṃ' (p. 305) the MS reads gṛhīte (5.22b line 4), and the phrase construes as a locative absolute ('when another has been adopted'). Tibetan and Xuanzang render 'taken and abandoned', which would suggest gṛhītatyaktāyāṃ, but that is too weak to record. 'daśa ca paryavasthānāni' (MS 5.23a line 5) is an indifferent variant. Many translation alignments here are off by a segment (for example s10594 Xuanzang, s10637 D4095)."
+}

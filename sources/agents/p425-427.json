@@ -1,0 +1,70 @@
+{
+  "chunk": "p425-427",
+  "proposals": [
+    {
+      "page": 425,
+      "pradhan": "kartumavyabhicāritvāt / pradhānamāvarjanamātraṃ ca tābhyāmanuśāsa-naprātihāryeṇa",
+      "proposed": "kartumavyabhicāritvāt pradhānam / āvarjanamātraṃ ca tābhyāmanuśāsanaprātihāryeṇa",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 7.22a line 11 (row 8, right part) checked: 'kartum avyabhicāritvāt pradhānam āvarjanamātraṃ ca tābhyām anuśāsana-' written continuously, with no daṇḍa either before or after pradhānam. So the MS does not settle the division, but it has the same words.",
+        "tib": "s14131 starts 'de gnyis kyis ni gtod pa tsam du zad kyi' (= āvarjanamātraṃ ca/tu tābhyām): no word for pradhāna in this sentence, so the new sentence begins with āvarjanamātram.",
+        "xuanzang": "s14131 '又前二導有但令他暫時迴心…' starts a new sentence with 又 at the 'āvarjana' clause. Pradhānam is not rendered here, which fits it closing the previous sentence.",
+        "paramartha": "'由正教導，一能生善果、二能生可愛果…故勝前二': free rendering, no help for the boundary.",
+        "yasomitra": "y34399-34401 'avyabhicāritvād iti. kleśakṣayanāntarīyatvād iti': glosses avyabhicāritvāt as the reason for the pre-eminence, which fits 'avyabhicāritvāt pradhānam'.",
+        "pradhan_fn": "none",
+        "other": "Kārikā VII.47cd gives two reasons why anuśāsana is agrya: avyabhicāritvāt and hiteṣṭaphalayojanāt. The bhāṣya treats them in turn: 'na tu yathābhūtānuśāsanam anyathā śakyaṃ kartum avyabhicāritvāt pradhānam' (first reason, closing with pradhānam), then 'āvarjanamātraṃ ca tābhyām, anuśāsanaprātihāryeṇa tu hitena iṣṭena phalena yogo bhavati… ity evāgryam' (second reason). Pradhan's 'pradhānam āvarjanamātraṃ ca tābhyām' does not construe."
+      },
+      "ms_ref": [{"side": "7.22a", "line": 11}],
+      "witnesses": {"MS": "kartum avyabhicāritvāt pradhānam āvarjanamātraṃ ca tābhyām (no daṇḍa)", "Tib": "de gnyis kyis ni gtod pa tsam du zad kyi", "T1558": "又前二導有但令他暫時迴心", "Yaś": "avyabhicāritvād iti. kleśakṣayanāntarīyatvād iti"},
+      "rationale": "Pradhānam is the predicate that closes the first reason (avyabhicāritvāt), parallel to agryam, which closes the second. Joined with āvarjanamātraṃ ca tābhyām it gives no construction, and Tibetan and Xuanzang begin the new sentence with 'only attracting [the mind]' (āvarjanamātram). The daṇḍa belongs after pradhānam."
+    },
+    {
+      "page": 425,
+      "pradhan": "bhavatyupāyopadeśādityevāvaśyam ṛddhirityucyate",
+      "proposed": "bhavatyupāyopadeśādityevāgryam / ṛddhirityucyate",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 7.22b line 1 checked (around 0.40-0.55 of the line): 'upāyopadeśād ity evāgryaṃ / ṛddhir ity ucyate keyam ṛddhiḥ'. The akṣaras 'vāgryaṃ' (vā + gry with anusvāra) are clear, followed by a daṇḍa. The OCR's 'ityevākhyā' misreads the same group.",
+        "tib": "s14131 '… sbyor bas 'di nyid mchog yin no' / D4091 'de nyid mchog yin no' = ity etad eva agryam ('this alone is the best'). Nothing corresponds to avaśyam.",
+        "xuanzang": "s14131 '由是教誡最勝非餘' = therefore anuśāsana alone is agrya.",
+        "paramartha": "s14131 '…由此能顯正方便故勝前二' = superior to the other two.",
+        "yasomitra": "not commented at this word",
+        "pradhan_fn": "none at this word",
+        "other": "This sentence concludes the argument for kārikā 'anuśāsanam agryam … hiteṣṭaphalayojanāt', so agryam is what the argument needs. 'ity evāvaśyam ṛddhir ity ucyate' makes no sense and wrongly runs the conclusion into the next topic (keyam ṛddhiḥ)."
+      },
+      "ms_ref": [{"side": "7.22b", "line": 1}],
+      "witnesses": {"MS": "ity evāgryaṃ /", "Tib": "'di nyid mchog yin no", "T1558": "由是教誡最勝非餘", "T1559": "勝前二"},
+      "rationale": "The MS clearly reads evāgryaṃ, followed by a daṇḍa. All three translations render 'this is the best', which picks up the kārikā's agryam. Pradhan's avaśyam is a misreading of the MS and produces a nonsensical sentence ('therefore necessarily it is called ṛddhi'). With agryam the sentence closes the topic of prātihārya, and 'ṛddhir ity ucyate keyam ṛddhiḥ' opens the next one."
+    },
+    {
+      "page": 427,
+      "pradhan": "[yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo, nirmāṇacittābhāvānnirmitābhāva, iti kathamenaṃ bhāṣayanti/]",
+      "proposed": "yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo nirmāṇacittābhāvānnirmitābhāva iti kathamenaṃ bhāṣayanti /",
+      "type": "omission",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Images 7.23b lines 6-8 checked. Line 6 (row 4 R): '… nirmitā bhāṣante / yadā bhāṣaṇacittaṃ tadā nirmāṇa-'. Line 7 (row 5 L): '-cittābhāvo nirmāṇacittābhāvān nirmitābhāva iti ka-'. Line 8 (row 5 R): '-tham enaṃ bhāṣayanti / adhiṣṭhāyānyavartanāt'. The whole sentence is in the MS, in the main text and in the main hand (the OCR's 'bhāvaṇabhirbhū', 'kaparamena bhaviṣyati' are misreadings).",
+        "tib": "s14203 'gang gi tshe smrar 'jug pa'i sems yod pa de'i tshe sprul pa'i sems med pa'i phyir sprul pa med na ji ltar smrar 'jug ce na': the full objection is translated.",
+        "xuanzang": "s14203 '發語心起，化心既無，應無化身，化如何語？'",
+        "paramartha": "s14203 '是時若起言說心，是時即無變化心，應無所化，云何能化人令所化言說？'",
+        "yasomitra": "y34464-34465 pratīka 'nirmāṇacittābhāvān nirmitābhāva iti', gloss '… katham enaṃ nirmitaṃ bhāṣayantīti abhiprāyaḥ': quotes and explains this very sentence.",
+        "pradhan_fn": "none. Pradhan's square brackets mark the sentence as supplied by the editor.",
+        "other": "The sentence is the objection that kārikā VII.51d 'adhiṣṭhāyānyavartanāt' answers. Without it the kārikā has nothing to answer."
+      },
+      "ms_ref": [{"side": "7.23b", "line": 6}, {"side": "7.23b", "line": 7}, {"side": "7.23b", "line": 8}],
+      "witnesses": {"MS": "yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo nirmāṇacittābhāvān nirmitābhāva iti katham enaṃ bhāṣayanti", "Tib": "gang gi tshe smrar 'jug pa'i sems yod pa de'i tshe sprul pa'i sems med pa'i phyir … ji ltar smrar 'jug ce na", "T1558": "發語心起，化心既無，應無化身，化如何語", "T1559": "云何能化人令所化言說", "Yaś": "nirmāṇacittābhāvān nirmitābhāva iti … katham enaṃ nirmitaṃ bhāṣayantīti"},
+      "rationale": "Pradhan prints this objection in square brackets, as text he supplied. In fact the MS transmits it word for word, Yaśomitra quotes it as a pratīka, and all translations have it. It is transmitted bhāṣya text and should be printed without brackets (and without the editorial commas)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 426, "base": "dvacāyātanaṃ nirmiṇotītyapare", "probably": "dvyāyatanaṃ nirmiṇotītyapare (Yaś y34428 'dvyāyatanam iti'; MS 7.23a l.3 dvyāyatana; Tib skye mched gnyis)"},
+    {"page": 426, "base": "nirmāṇacittaistāni caturdaśa //46//", "probably": "//49// (verse numbering runs 48 … 50, 51; OCR of Devanagari ४९ as ४६)"},
+    {"page": 427, "base": "samādhiphalasthitasvāpraviśya", "probably": "samādhiphalasthitasyāpraviśya (Yaś y34457 'samādhiphalasthitasyeti'; MS 7.23a l.12 sthitasyā)"},
+    {"page": 427, "base": "buddhasya pūrva paścādvā", "probably": "buddhasya pūrvaṃ paścādvā"},
+    {"page": 425, "base": "buddhaviṣaya\" ityuktaṃ", "probably": "opening quotation mark before acintyo lost in transcription"}
+  ],
+  "notes": "All four MS sides (7.22a, 7.22b, 7.23a, 7.23b) are legible. I checked these readings on the images: 7.22a l.11 (no daṇḍa around pradhānam), 7.22b l.1 (evāgryaṃ; then 'ṛddhir ity ucyate keyam ṛddhiḥ' apparently with no daṇḍa after ucyate, so the MS supports Pradhan's words there), and 7.23b ll.6-8 (the bracketed objection). Places I considered and did not propose: (1) 'ādhimokṣikī ca … āśugamanāt', where Y. (fn 4) has āśv-āgamanāt, but that is only in Yaś's gloss (y34407) and is not a better text; (2) 'prathamadhyānabhūmikād gatito viśiṣyate', where Yaś (y34443) glosses 'prathamadhyānabhūmikān nirmāṇaphalāt prathamadhyānaphalād' and Tib D4090 has 'bsam gtan dang po'i sa pa de'i 'bras bu las'. Pradhan's elliptical text is understandable, and the MS (fn 5, OCR) has °bhūmikāṃ gatito, so I left it. (3) The kārikā word dvidhā in VII.49a ('caturāyatanaṃ dvidhā', Tib D4095 'rnam gnyis', Param. 二種) appears in Pradhan only inside the bhāṣya ('tat punar dvidhā'). Whether Pradhan typeset it as kārikā cannot be seen in the transcription. Translation alignment is mostly fine in this stretch; s14145/s14146 are shifted by a sentence in D4095."
+}

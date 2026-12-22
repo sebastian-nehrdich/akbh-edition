@@ -1,0 +1,49 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  225,
+  238
+ ],
+ "pages_read": [
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238
+ ],
+ "notes_seen": 52,
+ "remarks": "PDF 225-228: end of the translation of Yasomitra's Vyakhya on AKBh 3.28 (Wogihara page markers 298-299). PDF 228-238: endnotes (1)-(52) of section 6. Notes 1-20 refer to the translation of the bhasya from Tibetan and discuss mainly the Chinese translations (Xuanzang, Paramartha) and the Kokuyaku readings; only note 12 takes a position on the Sanskrit wording of the AKBh (karika san/asan). Notes 21-52 correct the 'bonbun text' of the Vyakhya (Wogihara) after Poussin's edition and the Tibetan Vyakhya (ata eva->ta eva, tanaiva->tasyaiva, asambandha->asambaddha, vidheh->vidhih, pratyeti->pratitya, delete anyat before anistha, utpadyate->utpadyeta, sakshat moved, insertions of yadrcchika, iti yavat, avasthayam, iti, api, atas): these are Vyakhya corrections and are not recorded. Note 11 (Yasomitra's text had 'atha san' instead of 'asat' in pada b) agrees with Pradhan and is not recorded. Note 9 concerns the wording of the Tibetan/Japanese rendering of the prati+i etymology, no different Sanskrit implied. Section 3 (Vasubandhu on 12 links, translation) starts on PDF 238.",
+ "items": [
+  {
+   "jp_page": 231,
+   "printed_page": "223",
+   "note": "12",
+   "quote": "兩國譯はこの偈を釋するのに、殆ど稱友の疏をそのまま意譯してゐると言つてもよい程、稱友に據つてゐるのに、どうしたものか、この一句だけは、最後の所へ行つて稱友を離れてしまつてゐる。いま稱友疏及び西藏譯倶舍論によつてその梵・藏文を見ると、この一句に當るところは san purā 'pi vā; hon-te sṅan-yod-na ḥaṅ ruṅ とあつて、まさしく、「或は先に有なるも亦なり」と譯される。…ところがここの梵文のsanの前にaniṣṭhā (無窮極) といふ字があるので、連聲の釋し方によつて有 (san) とも非有 (無asan) とも讀まれ",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 138,
+   "pradhan_line": 18,
+   "cited_ref": "世間品 (karika quoted in bhasya on 3.28, 'āha cātra')",
+   "old": "ityaniṣṭhā'san purā'pi vā",
+   "new": "ity aniṣṭhā san purā 'pi vā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan divides aniṣṭhā 'san (asan). The book, with Yaśomitra and the Tibetan AKBh (ḥon-te sṅa-yod-na ḥaṅ ruṅ), reads san purā 'pi vā ('or also if existent before') and translates so; it notes that the sandhi allows both san and asan, that Yaśomitra, Sthiramati and Pūrṇavardhana give both interpretations (other teachers read asan), and that Xuanzang renders both. Primary reading adopted is san.",
+   "audit": "kept"
+  }
+ ],
+ "audit_remarks": "Second reading of PDF 225-238 (images of 229-232, 238 checked). Only note 12 concerns the AKBh wording; kept. Re-checked: note 6 (ca before 'na nityaṃ bhāvāntaram', already in Pradhan 137), note 7 (naya/mata is Yaśomitra's text), note 9 (Tibetan rendering), note 11 (Yaśomitra's 'atha san' = our text, Pradhan 138.17), notes 13-20 (Chinese/Tibetan/Kokuyaku issues; tarhi, yasmāt present in Pradhan 139), notes 21-52 (Vyākhyā corrections after Poussin), PDF 238 start of the bhāṣya translation (saṃskāramātra, karmākṣepavaśāt etc. agree with Pradhan 139-140): nothing to add."
+}

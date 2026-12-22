@@ -1,0 +1,291 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  519,
+  532
+ ],
+ "pages_read": [
+  519,
+  520,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  530,
+  531,
+  532
+ ],
+ "notes_seen": 22,
+ "items": [
+  {
+   "jp_page": 519,
+   "printed_page": "五〇三",
+   "note": "1",
+   "quote": "梵文は amukte ᵒbhyā であるが、チベット訳が「諸の不解脱者に対する」と複数に訳しているから、これを amuktebhyo と訂正した。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 270,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "tadamuktasyāpyamukte'bhyādānamagram",
+   "new": "tadamuktasyāpyamuktebhyo dānamagram",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note marker on p. 518 (translation of k. 117 commentary); plural 'to the non-liberated' per Tib.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 519,
+   "printed_page": "五〇三",
+   "note": "2",
+   "quote": "梵文 bhagavato を bhagavatā と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 270,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "yāni bhagavato'nyānyaṣṭau",
+   "new": "yāni bhagavatānyānyaṣṭau",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "bhagavatā (instrumental, agent of uktāni) instead of genitive bhagavato.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 520,
+   "printed_page": "五〇四",
+   "note": "1",
+   "quote": "プラダン本の梵文 -atinivarta- をシャーストリ本に拠って、-abhinivarta- と訂正する。但し -abhinirvarta- の方が更にふさわしいかも知れない。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "dharmakāyasyātinivartayitā",
+   "new": "dharmakāyasyābhinivartayitā",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Book adopts abhinivartayitā from Shastri but adds that abhinirvartayitā may be even more fitting (suggests dharmakāyasyābhinirvartayitā). Note marker (1) on p. 520 after 現起させる. Note: Pradhan's printed Devanagari (per our line OCR) seems to read abhinirvartayitā already; our transcription has atinivartayitā, which the book quotes as Pradhan's reading.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 521,
+   "printed_page": "五〇五",
+   "note": "2",
+   "quote": "括弧の中はチベット訳から補った。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 271,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "samāsato buddhakṛtyasya kartā",
+   "new": "samāsato buddhakṛtyasya kartā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Note text on p. 521, marker (2) on p. 520 after 仏の仕事を為す者である〔からである〕. The bracketed causal ending ('because') is supplied from Tib; it closes the sa hi ... clause and implies no clear change of the Sanskrit wording (new = old). Recorded for completeness.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 523,
+   "printed_page": "五〇七",
+   "note": "1",
+   "quote": "梵文は「為さないであろう（na kariṣyāmi）」となっているが、諸訳とも否定の語を欠く。また意味の上からもない方がよい。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 271,
+   "pradhan_line": 12,
+   "cited_ref": "",
+   "old": "evaṃ caivaṃ ca na kariṣyāmīti",
+   "new": "evaṃ caivaṃ ca kariṣyāmīti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 521; translation reads 「かくかくのことを為すであろう」 without negation; all translations lack na.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 523,
+   "printed_page": "五〇七",
+   "note": "2",
+   "quote": "プラダン本の梵文 -yamyenā- をシャーストリ本及び『称友疏』に拠って -yamyā- と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "vipākanaiyamyenāvasthānāt",
+   "new": "vipākanaiyamyāvasthānāt",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 522.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 526,
+   "printed_page": "五一〇",
+   "note": "1",
+   "quote": "梵文 karaṇaiḥ を kāraṇaiḥ と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "pañcabhiḥ karaṇaiḥ",
+   "new": "pañcabhiḥ kāraṇaiḥ",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 523 (五つの原因(1)). OCR misread the note as karaṇaib -> karaṇaiḥ; image shows karaṇaiḥ -> kāraṇaiḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 526,
+   "printed_page": "五一〇",
+   "note": "2",
+   "quote": "平川索引の如く、プラダン本の梵文をシャーストリ本によって samāpattitaḥ から samāptitaḥ に訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 271,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "kathaṃ samāpattitaḥ",
+   "new": "kathaṃ samāptitaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 524 (円満に由って(2)).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 526,
+   "printed_page": "五一〇",
+   "note": "3",
+   "quote": "プラダン本の梵文 vipākadāna をシャーストリ本及び『称友疏』に拠って vipākadāne と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 272,
+   "pradhan_line": 2,
+   "cited_ref": "",
+   "old": "vi-pākadāna niyataṃ",
+   "new": "vipākadāne niyataṃ",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 524. Our transcription keeps the line-break hyphen 'vi-pākadāna'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 530,
+   "printed_page": "五一四",
+   "note": "1",
+   "quote": "梵文は upapadyate であるが、チベット訳に拠ってこれを utpadyate と訂正した。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 272,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "tyāgādeva yadupapadyate",
+   "new": "tyāgādeva yadutpadyate",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 527 (施捨そのものから生ずる(1)).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 532,
+   "printed_page": "五一六",
+   "note": "1",
+   "quote": "平川索引のように、梵文 svakṣetre を sukṣetre と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 272,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "yadi svakṣetre dānakriyābījam",
+   "new": "yadi sukṣetre dānakriyābījam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 531 (梵文二七二頁一八行(1)).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 532,
+   "printed_page": "五一六",
+   "note": "2",
+   "quote": "平川索引のように梵文 kṣetre を kukṣetre と訂正する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 272,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "tatkṣetre 11 tarhyaniṣṭaphalaṃ",
+   "new": "tat kukṣetre tarhyaniṣṭaphalaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 531 (悪田に(2)). Pradhan's fn. 11 reports Y. kukṣetre.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 532,
+   "printed_page": "五一六",
+   "note": "3",
+   "quote": "「何となれば」(hi) は『称友疏』の引用によって補った。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 272,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "kukṣetre'pi 13 phalasya bījādaviparyayo",
+   "new": "kukṣetre'pi hi phalasya bījādaviparyayo",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Marker on p. 531 (何となれば(3)) in the bhāṣya after k. 121. Pradhan's fn. 13: Y. adds hi.",
+   "audit": "kept"
+  }
+ ]
+}

@@ -1,0 +1,994 @@
+{
+ "tag": "hirakawa1973",
+ "pages": [
+  480,
+  480
+ ],
+ "pages_read": [
+  480
+ ],
+ "notes_seen": 49,
+ "items": [
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "61 19 sad-vyavahārāt read tad-vyavahārāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 61,
+   "pradhan_line": 19,
+   "cited_ref": "61, 19",
+   "old": "sadvyavahārāt",
+   "new": "tadvyavahārāt",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "62 9 samatā read dravya-samatā",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 62,
+   "pradhan_line": 9,
+   "cited_ref": "62, 9",
+   "old": "keyaṃ samatā",
+   "new": "keyaṃ dravyasamatā",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 9 has samatā three times; the correction fits the question keyaṃ samatā, answered by the explanation of dravyasamatā (yathaiva hy ekaṃ cittam ...).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "63 23 utpatti-pratilambhikāḥ read upapatti-pratilambhikāḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 63,
+   "pradhan_line": 23,
+   "cited_ref": "63, 23",
+   "old": "utpattipratilambhikāḥ",
+   "new": "upapattipratilambhikāḥ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "64 8 bhavyas read abhavyas",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 64,
+   "pradhan_line": 8,
+   "cited_ref": "64, 8",
+   "old": "tāvat bhavyastāni",
+   "new": "tāvadabhavyastāni",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "66 15 tad-yogād read tat-tyāgād",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 66,
+   "pradhan_line": 15,
+   "cited_ref": "66, 15",
+   "old": "tadyogādanāryatva",
+   "new": "tattyāgādanāryatva",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "66 19 prāptir read aprāptir",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 66,
+   "pradhan_line": 19,
+   "cited_ref": "66, 19",
+   "old": "yasya yā dharmasya prāptirasau",
+   "new": "yasya yā dharmasyāprāptirasau",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 19: kārikā II.40ab; prāptir occurs several times on the page.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "67 14 pratisattvaṃ read prati sattvam",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 67,
+   "pradhan_line": 14,
+   "cited_ref": "67, 14",
+   "old": "pratisattvaṃ sarveṣu",
+   "new": "prati sattvaṃ sarveṣu",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "68 7 sa ced read saced",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 68,
+   "pradhan_line": 7,
+   "cited_ref": "68, 7",
+   "old": "sa ceditthamtvamāgacchati",
+   "new": "saceditthamtvamāgacchati",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "71 12 āsrava-mārga read anāsrava-mārga°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 12,
+   "cited_ref": "71, 12",
+   "old": "natu āsravamārgāvyutthānāt",
+   "new": "natu anāsravamārgāvyutthānāt",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "71 13 ekâyana read ekâsana",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 13,
+   "cited_ref": "71, 13",
+   "old": "ekāyana eva",
+   "new": "ekāsana eva",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "71 16 bhūte read tûbhe",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 71,
+   "pradhan_line": 16,
+   "cited_ref": "71, 16",
+   "old": "kāmarūpāśraye bhūte",
+   "new": "kāmarūpāśraye tūbhe",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "tûbhe = tu ubhe.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "73 2 tasyâviśeṣitatvāt read tasya viśeṣitatvāt",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 73,
+   "pradhan_line": 2,
+   "cited_ref": "73, 2",
+   "old": "tasyāviśeṣitatvāt",
+   "new": "tasya viśeṣitatvāt",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "73 23 yadvaśādi bhavau read yad-vaśād anyau",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 73,
+   "pradhan_line": 23,
+   "cited_ref": "73, 23",
+   "old": "yadvaśādibhavau",
+   "new": "yadvaśādanyau",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "74 7 pratipannâbhāvāc read pratibandhâbhāvāc",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 7,
+   "cited_ref": "74, 7",
+   "old": "pratipannābhāvācca",
+   "new": "pratibandhābhāvācca",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "74 14 āyuḥ-kṣayād read ubhaya-kṣayād",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 14,
+   "cited_ref": "74, 14",
+   "old": "maraṇamāyuḥkṣayādityuktam",
+   "new": "maraṇamubhayakṣayādityuktam",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 14: the conclusion tasmād ubhayakṣaye sati maraṇam ...; āyuḥkṣayād occurs several times on the page.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "74 16 samāpannānāṃ read asamāpannānāṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 74,
+   "pradhan_line": 16,
+   "cited_ref": "74, 16",
+   "old": "ca samāpannānāṃ santaty",
+   "new": "cāsamāpannānāṃ santaty",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 16 = first of two occurrences (after nirodhasamāpatti ca).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "75 7 °saṃcetanā-svabhūmika read °saṃcetanā svabhūmika",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 75,
+   "pradhan_line": 7,
+   "cited_ref": "75, 7",
+   "old": "ātmasaṃcetanāsvabhūmika",
+   "new": "ātmasaṃcetanā svabhūmika",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "76 24 devānāṃ priyo read devānāṃpriyo",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 76,
+   "pradhan_line": 24,
+   "cited_ref": "76, 24",
+   "old": "devānāṃ priyo",
+   "new": "devānāṃpriyo",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "77 20 uttarakṣaṇa° read uttarôttarakṣaṇa°",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 77,
+   "pradhan_line": 20,
+   "cited_ref": "77, 20",
+   "old": "pūrvasyottarakṣaṇānubandhaḥ",
+   "new": "pūrvasyottarottarakṣaṇānubandhaḥ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "78 24 sthātur read jātur",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 78,
+   "pradhan_line": 24,
+   "cited_ref": "78, 24",
+   "old": "sthāturyuktam",
+   "new": "jāturyuktam",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "81 15 °prājñā read °prajñā",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 81,
+   "pradhan_line": 15,
+   "cited_ref": "81, 15",
+   "old": "vāgviśiṣṭaprajñā",
+   "new": "vāgviśiṣṭaprajñā",
+   "already": true,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription already reads prajñā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "82 8 sā tu punar vipāko 'pi read vipāko 'pi traidhātukī",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 82,
+   "pradhan_line": 8,
+   "cited_ref": "82, 8",
+   "old": "sā tu punarvipāko'pi",
+   "new": "vipāko'pi traidhātukī",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā II.48a: sabhāgatā vipāko'pi traidhātukī (cf. Pradhan's own fn. 3, G.).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "82 20 isyate read iṣyate",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 82,
+   "pradhan_line": 20,
+   "cited_ref": "82, 20",
+   "old": "heturiṣyate",
+   "new": "heturiṣyate",
+   "already": true,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Misprint; our transcription already reads iṣyate.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "82 24 kāraṇa-hetur utpadayati / read kāraṇa-hetuḥ / utpādaṃ prati",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 82,
+   "pradhan_line": 24,
+   "cited_ref": "82, 24",
+   "old": "kāraṇaheturutpādayati",
+   "new": "kāraṇahetuḥ/ utpādaṃ prati",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Hirakawa prints Pradhan's reading as utpadayati; our transcription has utpādayati. Cf. Pradhan's fn. 7 (Y. utpādaṃ prati).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "83 1 sūrya-prabhāvaj read sūrya-prabhā ca",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 83,
+   "pradhan_line": 1,
+   "cited_ref": "83, 1",
+   "old": "sūryaprabhāvajjyotiṣāṃ",
+   "new": "sūryaprabhā ca jyotiṣāṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "84 11 na satkāya-dṛṣter hetuḥ / to be dropped",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 84,
+   "pradhan_line": 11,
+   "cited_ref": "84, 11",
+   "old": "satkāyadṛṣṭihetukaṃ na satkāyadṛṣṭerhetuḥ/ satkāyadṛṣṭeśca",
+   "new": "satkāyadṛṣṭihetukaṃ satkāyadṛṣṭeśca",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 11 = second occurrence (the first, earlier on the page, is the quoted heading).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "85 11 arvudāyo' rvudādīnām read arbudādayo' rbudādīnām",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 85,
+   "pradhan_line": 11,
+   "cited_ref": "85, 11",
+   "old": "arvudādayorvudādīnām",
+   "new": "arbudādayo'rbudādīnām",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Hirakawa prints Pradhan's reading as arvudāyo' rvudādīnām; our transcription has arvudādayorvudādīnām.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "87 16 uttarôttara° read uttarôttare",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 87,
+   "pradhan_line": 16,
+   "cited_ref": "87, 16",
+   "old": "cottarottara",
+   "new": "cottarottare",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "88 4 kāmāvacara° read kāmāvacaram",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 4,
+   "cited_ref": "88, 4",
+   "old": "kāmāvacaracaturdhyānaphalam",
+   "new": "kāmāvacaraṃ caturdhyānaphalam",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "88 5 śālir yavādīnāṃ read śāliyavādīnām",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 5,
+   "cited_ref": "88, 5",
+   "old": "śāliryavādīnāṃ",
+   "new": "śāliyavādīnāṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "88 19 manaḥ / indriya° read mana-indriyam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 88,
+   "pradhan_line": 19,
+   "cited_ref": "88, 19",
+   "old": "yāvanmanaḥindriyakṣaṇo",
+   "new": "yāvanmana indriyakṣaṇo",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan breaks the line after manaḥ- (l.19/20). Hirakawa's mana-indriyam drops the visarga before the vowel.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "91 1 savisaṃyogaphalaṃ read savisaṃyogaṃ phalam",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 91,
+   "pradhan_line": 1,
+   "cited_ref": "91, 1",
+   "old": "saṃskṛtaṃ savisaṃyogaphalam",
+   "new": "saṃskṛtaṃ savisaṃyogaṃ phalam",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā II.55d.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "92 8 utpattau read anutpattau",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 92,
+   "pradhan_line": 8,
+   "cited_ref": "92, 8",
+   "old": "anuśayānāmutpattau",
+   "new": "anuśayānāmanutpattau",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "93 13 uddaṣṭam read uddiṣṭam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 93,
+   "pradhan_line": 13,
+   "cited_ref": "93, 13",
+   "old": "dṛṣṭamuddiṣṭaṃ",
+   "new": "dṛṣṭamuddiṣṭaṃ",
+   "already": true,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Misprint; our transcription already reads uddiṣṭaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "94 1 anutpādo read anupādāno",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 94,
+   "pradhan_line": 1,
+   "cited_ref": "94, 1",
+   "old": "sandhiranutpādo'prādurbhāvaḥ",
+   "new": "sandhiranupādāno'prādurbhāvaḥ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "94 1 kāntam read śāntam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 94,
+   "pradhan_line": 1,
+   "cited_ref": "94, 1",
+   "old": "etatkāntametat",
+   "new": "etacchāntametat",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "etat + śāntam in sandhi = etacchāntam.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "94 12 anunayaḥ saṃyojanena read anunaya-saṃyojanena",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 94,
+   "pradhan_line": 12,
+   "cited_ref": "94, 12",
+   "old": "anunayaḥ saṃyojanena",
+   "new": "anunayasaṃyojanena",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "95 14 nântaraṃ read nânantaraṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 95,
+   "pradhan_line": 14,
+   "cited_ref": "95, 14",
+   "old": "na saha nāntaraṃ",
+   "new": "na saha nānantaraṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "99 16 °pratibhāvitaṃ read °prabhāvitaṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 99,
+   "pradhan_line": 16,
+   "cited_ref": "99, 16",
+   "old": "āśrayabhāvapratibhāvitaṃ",
+   "new": "āśrayabhāvaprabhāvitaṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "103 25 adhāra° read adhara",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 103,
+   "pradhan_line": 25,
+   "cited_ref": "103, 25",
+   "old": "syādhārakuśala",
+   "new": "syādharakuśala",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "106 15 °ālambanan read °ālambanam",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 15,
+   "cited_ref": "106, 15",
+   "old": "tanālambananityapare",
+   "new": "tanālambanamityapare",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "107 2 vakṣāmaḥ read vakṣyāmaḥ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 107,
+   "pradhan_line": 2,
+   "cited_ref": "107, 2",
+   "old": "vakṣāmaḥ",
+   "new": "vakṣyāmaḥ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "107 3 abhijñā-bhalaṃ read abhijñā-phalaṃ",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 107,
+   "pradhan_line": 3,
+   "cited_ref": "107, 3",
+   "old": "abhijñāphalaṃ ca svāni",
+   "new": "abhijñāphalaṃ ca svāni",
+   "already": true,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Misprint; our transcription already reads abhijñāphalaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "107 8 utpatti° read upapatti°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 107,
+   "pradhan_line": 8,
+   "cited_ref": "107, 8",
+   "old": "utpattipratilambhikair",
+   "new": "upapattipratilambhikair",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "107 16 °prātilambhika° read °pratilambhika°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 107,
+   "pradhan_line": 16,
+   "cited_ref": "107, 16",
+   "old": "upapattiprātilambhikānantaraṃ",
+   "new": "upapattipratilambhikānantaraṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 16 = first of two occurrences of prātilambhika on the page.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "108 10 °ārūpya-vimokṣa° read °rūpi-vimokṣa°",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 108,
+   "pradhan_line": 10,
+   "cited_ref": "108, 10",
+   "old": "aśubhāpramāṇārūpyavimokṣā",
+   "new": "aśubhāpramāṇarūpivimokṣā",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "108 14 mārgaṃ read ārya-mārgaṃ",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 108,
+   "pradhan_line": 14,
+   "cited_ref": "108, 14",
+   "old": "sāmānyamanaskārānantaraṃ mārgaṃ",
+   "new": "sāmānyamanaskārānantaramāryamārgaṃ",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "Line 14 = third occurrence of mārgaṃ (cf. Pradhan's fn. 3, Y. āryamārgaṃ).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "113 16 °rāgāvadho° read °rāgādho°",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 113,
+   "pradhan_line": 16,
+   "cited_ref": "113, 16",
+   "old": "rūpārūpyarāgāvadhovītarāgasya",
+   "new": "rūpārūpyarāgādhovītarāgasya",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 480,
+   "printed_page": "428",
+   "note": "corrigenda",
+   "quote": "114 3 °saṃniśrayāddhi read °saṃniśrayarddhi",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 114,
+   "pradhan_line": 3,
+   "cited_ref": "114, 3",
+   "old": "saṃniśrayāddhi",
+   "new": "saṃniśrayarddhi",
+   "already": false,
+   "evidence": [
+    "other: Hirakawa corrigenda"
+   ],
+   "stance": "emends",
+   "comment": "saṃniśraya + ṛddhi.",
+   "audit": "kept"
+  }
+ ],
+ "audit_summary": "Second reader: page image read in full (49 entries, 29 top + 20 bottom); all 49 entries present, readings and line locations verified against pr.py; no changes."
+}

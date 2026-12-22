@@ -1,0 +1,346 @@
+{
+ "chunk": "p079-081",
+ "proposals": [
+  {
+   "page": 79,
+   "pradhan": "jarā tu khalu sarvathātvena na tathā",
+   "proposed": "jarā tu khalv ekasya sarvathā na yujyate",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 2.35a l.2 checked: '...vināśo 'nityatā // jarā tu khalu sarvathātve 'nya eva saḥ / tasmān naikasya...' The MS has jumped (saut du même au même) from prose 'sarvathā' to the verse's '[anyathā]tve 'nya eva saḥ'; it gives 'jarā tu khalu sarvathā' and nothing of Pradhan's '-tvena na tathā'.",
+    "tib": "gcig la rga ba ni rnam pa thams cad du mi srid de = 'ageing is in no way possible for a single [dharma]' (ekasya ... sarvathā na saṃbhavati/yujyate).",
+    "xuanzang": "Not clearly rendered (alignment gives only the following 異謂前後性相轉變...).",
+    "paramartha": "老，於一法中一切種不可成 (s2889 alignment) = 'ageing cannot be established in one dharma in any way'.",
+    "yasomitra": "not commented directly; y9180-81 'yadi sa eva nāsāv anyathā, athānyathā na sa eva' explains the following clause.",
+    "pradhan_fn": "fn 2: 'jarā tu ... nāmopapadyate is tentatively reconstructed from Chinese with the help of Dīpavṛtti. MS reads like: jarāstu khalu sarvathātve'nya eva saḥ...'",
+    "other": "Pradhan's 'sarvathātvena na tathā' looks like a conflation of the MS's 'sarvathātve' with the verse's 'tathātvena'; it is not Sanskrit sense ('in every way by being so, not so'). Tib and Paramārtha agree on 'for one (dharma) ageing is in no way possible'; exact verb (yujyate/saṃbhavati) uncertain."
+   },
+   "ms_ref": [
+    {
+     "side": "2.35a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "jarā tu khalu sarvathā[tve 'nya eva saḥ] (haplography)",
+    "Tib": "gcig la rga ba ni rnam pa thams cad du mi srid de",
+    "T1559": "老，於一法中一切種不可成"
+   },
+   "rationale": "This sentence is Pradhan's own reconstruction (his fn 2). The MS breaks off after 'sarvathā', and Tib and Paramārtha both read 'ageing is in no way possible for one (dharma)', i.e. 'ekasya' and a negated 'is possible'. Pradhan's '-tvena na tathā' has no witness and gives no clear sense. The exact Sanskrit wording is conjectural."
+  },
+  {
+   "page": 79,
+   "pradhan": "pūrvāparaviśeṣāt vipariṇāmācca/ atastadanyathātve'nya eva",
+   "proposed": "pūrvāparaviśeṣo hi jarā vipariṇāmaḥ / na ca tasmād eva tasyānyaprakāratā yujyate /",
+   "type": "omission",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 2.35a l.2 checked: the whole stretch is lost in the MS by haplography (sarvathā → [anyathā]tve 'nya eva saḥ).",
+    "tib": "rga ba zhes bya ba ni gzhan nyid du 'gyur zhing rnam par 'gyur ba yin na de nyid las de'i rnam pa gzhan nyid du ni rung ba ma yin no = 'ageing is becoming-otherwise and transformation; but it is not possible that from that very [dharma] there is another mode of it' (de nyid las = tasmād eva, de'i rnam pa gzhan nyid = tasyānyaprakāratā, rung ba ma yin = na yujyate).",
+    "xuanzang": "異謂前後性相轉變，非即此法可言異此 ('ageing = earlier/later change of nature; one cannot say this very dharma is other than itself').",
+    "paramartha": "老謂前後不同及變異，從此法此法異類不應成 ('ageing = earlier/later difference and change; from this dharma, this dharma's otherness of kind cannot be established').",
+    "yasomitra": "y9179 pratīka: 'na ca tasmād eva tasyānyaprakāratā yujyata iti', glossed y9180-83 'yadi sa eva nāsāv anyathā...'; it stands between his comments on s2888 and s2896, i.e. exactly here. Cf. y9278 'pūrvāparaviśeṣalakṣaṇā jarā'.",
+    "pradhan_fn": "fn 2 (reconstruction from Chinese and Dīpavṛtti).",
+    "other": "Pradhan's ablatives 'pūrvāparaviśeṣāt vipariṇāmācca / atas tadanyathātve 'nya eva' turn the definition of jarā into a reason, and they lack the clause that all three translations and Yaśomitra's pratīka have."
+   },
+   "ms_ref": [
+    {
+     "side": "2.35a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "om. (haplography)",
+    "Tib": "rga ba zhes bya ba ni gzhan nyid du 'gyur zhing rnam par 'gyur ba yin na de nyid las de'i rnam pa gzhan nyid du ni rung ba ma yin no",
+    "T1558": "異謂前後性相轉變，非即此法可言異此",
+    "T1559": "老謂前後不同及變異，從此法此法異類不應成",
+    "Yaś": "na ca tasmād eva tasyānyaprakāratā yujyata iti (y9179)"
+   },
+   "rationale": "Yaśomitra quotes 'na ca tasmād eva tasyānyaprakāratā yujyate' as a pratīka at this exact point, and Tib, Xuanzang and Paramārtha all translate it. So it belongs in the Bhāṣya in place of Pradhan's reconstructed 'atas tadanyathātve 'nya eva'. The preceding definition of jarā (earlier/later difference, transformation) is a statement, not ablatives: all three translations have 'ageing is ...'. The clause from Yaśomitra is secure, but the wording of the definition is conjectural."
+  },
+  {
+   "page": 79,
+   "pradhan": "hetupratyayā eva jana-kāḥ santaḥ",
+   "proposed": "hetupratyayā eva janakāḥ santu",
+   "type": "form",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 2.35b l.2 checked: line begins 'kāḥ santu / kiṃ ca bhoḥ' (न्तु with u-sign clear); the OCR 'saṃ taḥ' is wrong.",
+    "tib": "rgyu dang rkyen kho na skyed par byed pa dag yin no (zhes zer ro): a plain conclusion, does not decide mood.",
+    "xuanzang": "故知唯有因緣力起: no help for the mood.",
+    "paramartha": "是故應許唯因緣能生 'therefore one should accept that only causes and conditions produce': supports the imperative santu.",
+    "yasomitra": "not commented (y9193-9199 comment the preceding words only).",
+    "pradhan_fn": "none",
+    "other": "'santaḥ' (present participle, nominative) leaves the sentence without a finite verb. 'santu' ('let causes and conditions alone be the producers') is the Sautrāntika's conclusion, to which the Vaibhāṣika replies 'kiṃ ca bhoḥ...'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.35b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "santu",
+    "Tib": "rgyu dang rkyen kho na skyed par byed pa dag yin no",
+    "T1558": "故知唯有因緣力起",
+    "T1559": "是故應許唯因緣能生"
+   },
+   "rationale": "The MS clearly reads 'santu'. Paramārtha's 應許 renders the imperative. Pradhan's 'santaḥ' leaves the sentence without a finite verb."
+  },
+  {
+   "page": 80,
+   "pradhan": "lipyavayavāḥ praṇītāḥ/ kathamaśrūyamāṇāni lekhyena pratīyeranniti nākṣarāṇyeṣāṃ nāmāni",
+   "proposed": "lipyavayavāḥ praṇītāḥ kathamaśrūyamāṇāni lekhyena pratīyerann iti / nākṣarāṇy eṣāṃ nāmāni",
+   "type": "punctuation",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Images 2.36a l.10-11 checked: '...lipyavayavāḥ praṇītāḥ[,] kathamaśrūyamāṇāni le|khyena pratīyerann iti nākṣarāṇy eṣāṃ nāmāni //'. After praṇītāḥ there is only a visarga-like mark, not clearly a daṇḍa. There is no daṇḍa before 'nākṣarāṇi'.",
+    "tib": "ji ltar na ming thos pa bris pas go bar 'gyur zhes yi ge rnams go bar bya ba'i phyir ni yi ge'i 'bru rnams byas pa yin pas / yi ge rnams ni de dag gi ming ma yin no: the 'how...' clause (with zhes = iti) is the motive for making the written signs. The conclusion 'so letters are not their names' is a separate clause.",
+    "xuanzang": "但為顯諸字製造書分。云何當令雖不聞說而亦得解，故造書分，是故諸字非書分名: the 云何 clause explains why the written signs were made.",
+    "paramartha": "若不聞說字，此字由書方便云何應知？...為令知故立書類分，是故字非非書類分名: same construal.",
+    "yasomitra": "y9389-93 do not quote the clause.",
+    "pradhan_fn": "none",
+    "other": "The 'katham ... iti' clause gives the purpose of 'lipyavayavāḥ praṇītāḥ' ('...made, [thinking] how could unheard [phonemes] be understood through writing?'). Pradhan's daṇḍa before 'katham' makes it read as a new question attached to 'nākṣarāṇi'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.36a",
+     "line": 10
+    },
+    {
+     "side": "2.36a",
+     "line": 11
+    }
+   ],
+   "witnesses": {
+    "MS": "praṇītāḥ kathamaśrūyamāṇāni lekhyena pratīyerann iti nākṣarāṇy eṣāṃ nāmāni",
+    "Tib": "ji ltar na ... go bar 'gyur zhes ... yi ge'i 'bru rnams byas pa yin pas / yi ge rnams ni de dag gi ming ma yin no",
+    "T1558": "云何當令雖不聞說而亦得解，故造書分，是故諸字非書分名"
+   },
+   "rationale": "All three translations attach the 'how could they be understood' clause to the making of written signs, as its motive. 'nākṣarāṇy eṣāṃ nāmāni' is then the conclusion. Pradhan's daṇḍa cuts the purpose clause off from its verb."
+  },
+  {
+   "page": 81,
+   "pradhan": "na caikasya bhāgaśa utpādo yukta",
+   "proposed": "na caikasya dharmasya bhāgaśa utpādo yukta",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Images 2.37a l.4-5 checked: '...kṣaṇaikamīlanam / na cai|kasya bhāgaśa utpādo yukta iti': the MS has no 'dharmasya', so it agrees with Pradhan.",
+    "tib": "chos gcig la cha shas kyi skyed pa yang rigs pa ma yin = 'arising part by part of one dharma is not right' (chos = dharma).",
+    "xuanzang": "亦無一法分分漸生 (一法 = ekasya dharmasya).",
+    "paramartha": "一法分分生。是義不然 (一法).",
+    "yasomitra": "y9439 'ekasya ca dravyasato dharmasya bhāgaśaḥ khaṇḍaśa utpādo na yukto'; y9456 'ekasya dharmasya bhāgaśa utpāda-'; y9477 repeats the sentence for vyañjana: 'na caikasya dharmasya bhāgaśa utpādo yukta iti katham utpādayad vyaṃjanaṃ nāmotpādayet'; y9484 'na caikasya dharmasya bhāgaśaḥ prakāśo yukta'.",
+    "pradhan_fn": "fn 4: MS looks like 'bhāgagata' (the image shows bhāgaśa).",
+    "other": "Yaśomitra's verbatim re-applications of the sentence (y9477, y9484) keep 'dharmasya', and so do all three translations. But Yaśomitra and the translators could each have supplied the obvious noun."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37a",
+     "line": 4
+    },
+    {
+     "side": "2.37a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "na caikasya bhāgaśa utpādo",
+    "Tib": "chos gcig la cha shas kyi skyed pa",
+    "T1558": "亦無一法分分漸生",
+    "T1559": "一法分分生",
+    "Yaś": "na caikasya dharmasya bhāgaśa utpādo yukta (y9477)"
+   },
+   "rationale": "All three translations and Yaśomitra's verbatim re-uses of this sentence have 'dharmasya' ('of a single dharma'). The MS omission could be a simple haplography. Because the noun is easily supplied by translators and commentator, this is only possible."
+  },
+  {
+   "page": 81,
+   "pradhan": "(kathaṃ tāvadatītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayatyavijñaptim /)",
+   "proposed": "kathaṃ tāvad atītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim /",
+   "type": "punctuation",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Images 2.37a l.5-6 checked: '...nāmotpādayet // kathaṃ tāvad atī|tāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim / evaṃ tarhi...': part of the running text, with no sign of insertion.",
+    "tib": "re zhig ji ltar na 'das pa la ltos pa'i rnam par rig byed kyi skad cig ma tha mas rnam par rig byed ma yin pa skyed par byed: translated in the running text.",
+    "xuanzang": "云何待過去諸表剎那？最後表剎那能生無表: in the running text.",
+    "paramartha": "云何觀過去教色剎那？最後教色剎那能生無教色: in the running text.",
+    "yasomitra": "y9457-58 'uktam etat. kathaṃ tāvad atītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim iti', explained in y9459-62 as the opponent's counter-example. Yaśomitra repeats it again at y9478 and y9485.",
+    "pradhan_fn": "none",
+    "other": "The sentence is the Vaibhāṣika's counter-argument (a last moment that depends on past moments can produce something). Without it, the reply 'evaṃ tarhi paścima eva śabde...' has nothing to answer."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37a",
+     "line": 5
+    },
+    {
+     "side": "2.37a",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "kathaṃ tāvad atītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim",
+    "Tib": "re zhig ji ltar na 'das pa la ltos pa'i rnam par rig byed kyi skad cig ma tha mas...",
+    "T1558": "云何待過去諸表剎那？最後表剎那能生無表",
+    "Yaś": "kathaṃ tāvad atītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim iti (y9458)"
+   },
+   "rationale": "Pradhan's parentheses mark the sentence as doubtful or parenthetical. Yet every witness has it in the running text, and it is the objection that 'evaṃ tarhi' answers. It should stand unbracketed, as the opponent's objection."
+  },
+  {
+   "page": 81,
+   "pradhan": "vyañjanaṃ cāpi vāgviśiṣṭaprajñā apyavahitacetaskā",
+   "proposed": "vyañjanaṃ cāpi vāgviśiṣṭaṃ prājñā apy avahitacetaskā",
+   "type": "misdivision",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 2.37a l.10 checked: 'vyañjanaṃ cāpi vāgviśiṣṭaprājñā apy avahitacetaskā'. 'prā' has a clear long ā. No anusvāra is visible after 'ṣṭa' (anusvāra is often dropped in this MS).",
+    "tib": "yi ge yang ngag las khyad par du yod par shes rab dang ldan pa yid brtan pas kyang ... yongs su bcad par mi nus = 'even the wise with attentive minds cannot determine phonemes as distinct from speech': vāgviśiṣṭam goes with vyañjanam, and the wise are the subject.",
+    "xuanzang": "又異語文，諸明慧者注心思擇莫辯其相: 異語文 = vāgviśiṣṭaṃ vyañjanam; 諸明慧者 = prājñāḥ; 注心 = avahitacetaskāḥ.",
+    "paramartha": "聰慧人安靜心，約異相亦不能分別: 聰慧人 = prājñāḥ.",
+    "yasomitra": "y9496 quotes only the end ('vyaṃjanasyāpi vāṅ naivotpādikā...'); y9498 'śabdavyatiriktānupalabdheḥ' gives the sense: no phoneme is perceived apart from sound.",
+    "pradhan_fn": "none",
+    "other": "Pradhan's compound 'vāgviśiṣṭaprajñā(ḥ)' ('those whose wisdom is distinguished in speech') leaves 'vyañjanam' with no qualifier and misses the point, which is that phonemes cannot be distinguished from speech. 'prājña' (wise) is the attested form of the subject."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37a",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "vāgviśiṣṭaprājñā apy avahitacetaskā",
+    "Tib": "yi ge yang ngag las khyad par du yod par shes rab dang ldan pa yid brtan pas kyang",
+    "T1558": "又異語文，諸明慧者注心",
+    "T1559": "聰慧人安靜心"
+   },
+   "rationale": "The argument is that phonemes are not perceptible as distinct from speech. So 'vāgviśiṣṭam' qualifies 'vyañjanam', and the subject is 'prājñāḥ', 'the wise', as the MS reads. Tib and both Chinese versions construe it this way."
+  },
+  {
+   "page": 81,
+   "pradhan": "nāmnā ca racanāviśeṣo gātheti",
+   "proposed": "nāmnāṃ ca racanāviśeṣo gātheti",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 2.37b l.3 checked: 'śabdo nāma nāmnā ca racanāviśeṣo gātheti': no anusvāra visible on 'mnā' (it is often dropped in this MS).",
+    "tib": "ming rnams bkod pa'i khyad par yang tshigs su bcad pa yin = 'and the special arrangement of names is the verse' (genitive plural).",
+    "xuanzang": "此名安布差別為頌 (s2977 alignment): genitive sense, 'the arrangement of names'.",
+    "paramartha": "別莊飾諸名稱伽他 (諸名, plural object of arrangement).",
+    "yasomitra": "y9520 'arthakṛtāvadhiśabdasvabhāvānāṃ nāmnāṃ racanāviśeṣo gāthā'.",
+    "pradhan_fn": "fn 12: Y. nāmnāṃ.",
+    "other": "The point is that a verse is just an arrangement of names, and so 'depends on names' ('nāmasaṃniśritā'). The instrumental singular 'nāmnā' ('an arrangement by a name') does not fit; cf. 'racanāviśeṣaś ca dravyāntaraṃ nopapadyate' and the analogy 'paṅktivat'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "nāmnā ca",
+    "Tib": "ming rnams bkod pa'i khyad par",
+    "T1558": "此名安布差別",
+    "T1559": "別莊飾諸名",
+    "Yaś": "nāmnāṃ racanāviśeṣo gāthā (y9520)"
+   },
+   "rationale": "A verse is an arrangement of names, so the genitive plural is needed. Yaśomitra, Tib (rnams) and both Chinese versions read it so. The MS's 'nāmnā' is most simply a lost anusvāra."
+  },
+  {
+   "page": 81,
+   "pradhan": "apārthikā tatprajñaptiḥ",
+   "proposed": "apārthikā tatprakḷptiḥ",
+   "type": "wrong word",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 2.37b l.5 checked: '...bhaviṣyantīty apārthikā tatpra?ptiḥ //'. The ligature after 'pra' looks like kḷ (a k-body with a hook below), not a clear jñ. In this hand jñ and kḷ are similar, so the reading is not certain.",
+    "tib": "de dag tu rtog pa don med pa yin no: rtog pa = (pari)kalpanā/prakḷpti, not gdags pa (prajñapti).",
+    "xuanzang": "更執有餘便為無用 (執 = postulation).",
+    "paramartha": "此但假說無有正用 (假說 could reflect prajñapti; against the proposal).",
+    "yasomitra": "y9530 pratīka 'apārthikā tatprakḷptir iti', glossed 'nisprayojanā nāmapadayor arthāntaraparikalpanā'.",
+    "pradhan_fn": "fn 13: Y. prakḷptiḥ.",
+    "other": "What is called pointless is postulating name-groups etc. as separate entities. Vasubandhu himself accepts them as designations (prajñapti) of collections of phonemes, so 'their designation is pointless' runs against his own position, while 'their postulation is pointless' fits 'astu vā ... dravyāntarabhāvaparikalpanā'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37b",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "tatprakḷptiḥ (?)",
+    "Tib": "de dag tu rtog pa",
+    "T1558": "更執有餘",
+    "T1559": "此但假說",
+    "Yaś": "apārthikā tatprakḷptir iti (y9530)"
+   },
+   "rationale": "Yaśomitra's pratīka and the Tibetan rtog pa support 'prakḷpti', the postulation of name-groups etc. as separate entities. That is what the argument calls pointless, whereas 'prajñapti' is the status Vasubandhu grants them. Paramārtha's 假說 and the ambiguous MS ligature keep this at 'possible'."
+  },
+  {
+   "page": 81,
+   "pradhan": "viprayuktasaṃskārabhāvanā",
+   "proposed": "viprayuktasaṃskārasvabhāvā",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 2.37b l.6 checked: 'santyeva tu viprayuktasaṃskārasvabhāvā nāmakāyādayo': 'svabhāvā' is clear.",
+    "tib": "ldan pa yang ma yin pa'i 'du byed kyi rang bzhin ming gi tshogs la sogs pa = '...whose nature is that of dissociated formations'.",
+    "xuanzang": "心不相應行蘊所攝 (classification as viprayuktasaṃskāra).",
+    "paramartha": "實有不相應行為性 (為性 = svabhāva).",
+    "yasomitra": "not commented.",
+    "pradhan_fn": "none",
+    "other": "'bhāvanā' (meditative cultivation) is meaningless here and has the wrong gender and number for agreement with 'nāmakāyādayaḥ'."
+   },
+   "ms_ref": [
+    {
+     "side": "2.37b",
+     "line": 6
+    }
+   ],
+   "witnesses": {
+    "MS": "viprayuktasaṃskārasvabhāvā",
+    "Tib": "ldan pa yang ma yin pa'i 'du byed kyi rang bzhin",
+    "T1559": "不相應行為性"
+   },
+   "rationale": "The MS clearly reads 'svabhāvā', and Tib rang bzhin and Paramārtha's 為性 confirm it. 'bhāvanā' gives no sense and does not agree with 'nāmakāyādayaḥ'. It is a misprint (or a transcription slip) for 'svabhāvāḥ'."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 80,
+   "base": "⟦s2922⟧ [yadi jātyā vinā jāyate",
+   "probably": "yadi jātyā vinā jāyate (unpaired '[' is a pencil mark or OCR artefact)"
+  },
+  {
+   "page": 81,
+   "base": "nāmārthaṃ dyotayatīti' tenāpy",
+   "probably": "nāmārthaṃ dyotayatīti tenāpy"
+  },
+  {
+   "page": 81,
+   "base": "atrāpi sa eva prasaṅgo' vyañjanānāṃ",
+   "probably": "atrāpi sa eva prasaṅgo vyañjanānāṃ"
+  },
+  {
+   "page": 81,
+   "base": "yadyutpāda-yati /,",
+   "probably": "yady utpādayati /"
+  },
+  {
+   "page": 79,
+   "base": "jana-kāḥ",
+   "probably": "janakāḥ (line-break hyphen)"
+  },
+  {
+   "page": 80,
+   "base": "sa-mavāya",
+   "probably": "samavāya (line-break hyphen)"
+  },
+  {
+   "page": 81,
+   "base": "vāgviśiṣṭaprajñā",
+   "probably": "could also be a transcription slip for Pradhan's 'vāgviśiṣṭaprājñā'; see proposal"
+  }
+ ],
+ "notes": "MS sides 2.34b–2.37b are legible. (1) The jarā passage on p.79 (s2890–s2894) is Pradhan's reconstruction; the MS (2.35a l.2) has a haplography from prose 'sarvathā' to verse '[anyathā]tve 'nya eva saḥ'. Yaśomitra y9179 secures 'na ca tasmād eva tasyānyaprakāratā yujyate' for the lost stretch. The rest of my proposed wording is conjectural, and so is 'uktaṃ hi' before the verse (Tib 'dir smras pa, Xz 故說頌言, Param. 此中說偈). (2) p.81 'sāmagryam asti kṣaṇaikamilanam': the MS (2.37a l.4, checked) has 'kṣaṇaikamīlanam', but Tib, Yaśomitra's pratīka (y9433) and his re-quotations (y9483) lack it, and it looks like a gloss on sāmagrya. I did not propose deleting it because the MS supports it. (3) p.81 'atrārtheṣu': Yaś (fn 11) and Tib 'der' suggest 'tatra', but the MS (2.37b l.3) reads 'atrā-', so I did not propose a change. (4) Also not proposed: 'naiva ghoṣamātraṃ vāk' (Y. 'na vai'; Tib 'sgra tsam kho na' supports eva), 'śabdamātrād eva' (Y. omits eva; Tib has kho na), and 'iṣyate' (Y. iṣyeta). (5) 2.35b l.1 is a stray strip from another folio, and the OCR there is noise. In the dossier, 'line' numbers are the OCR line numbers. The crop tool's line numbers agree with these."
+}

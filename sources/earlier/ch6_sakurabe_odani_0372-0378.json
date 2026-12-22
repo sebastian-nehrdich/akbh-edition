@@ -1,0 +1,15 @@
+{"tag": "ch6_sakurabe_odani", "pages": [372, 378], "pages_read": [371, 372, 373, 374, 375, 376, 377, 378], "notes_seen": 20,
+ "items": [
+  {"jp_page": 372, "printed_page": "352", "note": "8",
+   "quote": "kāṃtā ca. kāṃtā ceto-vimuktiḥ. は西蔵訳により kāṃtā ca kā. ceto-vimuktiḥ. に訂正。",
+   "target": "uncertain", "kind": "punctuation", "pradhan_page": 373, "pradhan_line": 3, "cited_ref": "",
+   "old": null, "new": "kāntā ca kā. cetovimuktiḥ", "already": false,
+   "evidence": ["Tib"], "stance": "emends",
+   "comment": "Note belongs to the section on k. 56 (AKBh 373,1-6; note 9 cites AKBh 373,5). The string the book corrects, 'kāṃtā ca. kāṃtā ceto-vimuktiḥ', does not occur in our transcription, which reads 'vimuktiḥ sāmayikyeṣām , eṣāṃ ca pañcānāṃ sāmayikī kāntā cetovimuktirveditavyā' (373,2-3) without any 'kāntā ca'. The book apparently treats 'kāntā ca' as part of the kārikā/lemma and removes the danda before the gloss; exact location in our text unclear."},
+  {"jp_page": 377, "printed_page": "357", "note": "2",
+   "quote": "akopyaḥ を akopyaṃ に訂正。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 374, "pradhan_line": 1, "cited_ref": "",
+   "old": "yo'kopyaḥ prativeddhuṃ", "new": "yo'kopyaṃ prativeddhuṃ", "already": false,
+   "evidence": ["conjecture"], "stance": "emends",
+   "comment": "Marker (2) in the translation of the AKBh (book p. 353: 不動に通達するであろう者), definition of prativedhanābhavya. Notes 3-10 on the same page concern Yaśomitra's AKVy and are not recorded."}
+ ]}

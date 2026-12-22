@@ -1,0 +1,340 @@
+{
+ "tag": "ch3_sekenhon",
+ "pages": [
+  393,
+  406
+ ],
+ "pages_read": [
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 393,
+   "printed_page": "385",
+   "note": "text",
+   "quote": "餘分に刑害せらるる處なるが故に (adhika-yātanā-sthānatvāt) 增 (utsada) なりと言はる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 164,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "adhikayātanāsthānatvādutsadāḥ",
+   "new": "adhikayātanāsthānatvādutsadāḥ",
+   "already": true,
+   "evidence": [
+    "misprint",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints अधिकयातानास्थानात्वादुत्सदाः (yātānā...sthānātvād, misprint; fn.10 Y. ...sthānatvā...). The book quotes adhika-yātanā-sthānatvāt; our transcription already reads adhikayātanāsthānatvād.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 393,
+   "printed_page": "385",
+   "note": "text",
+   "quote": "〔即ち〕諸の地獄において刑害を受け了りて、再びこれらにおいて刑害せらるるなり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 164,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "narakeṣu hi patitā",
+   "new": "narakeṣu hi yātitā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation (from the Tibetan) has 'having been tortured in the hells' where Pradhan reads patitā 'having fallen'. Implied reading yātitā is our inference from the Japanese; no note. Audit: no note and no Sanskrit form in the book; the reading rests only on the Japanese rendering of the Tibetan. Kept as uncertain.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 396,
+   "printed_page": "388",
+   "note": "text",
+   "quote": "成〔劫〕の風の如し (vivartani-vāyu vat)。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 164,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "karmabhirvivartanīvāyubījavat",
+   "new": "karmabhirvivartanīvāyuvat",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "The book quotes the compound without bīja. Pradhan's fn. 13: Y. omits bīja.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 396,
+   "printed_page": "388",
+   "note": "text",
+   "quote": "大徳法善現 (Dhārmika Subhūti) によりて、",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 164,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "bhadantadharmasubhūtinoktaṃ",
+   "new": "bhadantadhārmikasubhūtinoktaṃ",
+   "already": false,
+   "evidence": [
+    "other: name form given by the book"
+   ],
+   "stance": "suggests",
+   "comment": "The book gives the name as Dhārmika Subhūti; Pradhan has Dharmasubhūti. Audit: image confirms 'Dhārmika Subhūti' (p.388).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 396,
+   "printed_page": "388",
+   "note": "text",
+   "quote": "同じそれら地獄においてなり。〔即ち〕無間〔ānantarya 業〕を作れる者たちの異熟を容るる餘地 (avakāśa) を有するところの、それら〔地獄〕において、彼等〔獄卒〕に對しては何が遮止をなすか。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 164,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "narakeṣu/ hi ānantaryakāriṇāṃ",
+   "new": "narakeṣu/ yeṣu hi ānantaryakāriṇāṃ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "The translation takes the clause as relative ('in those hells which have room for ...'), which needs a relative pronoun (yeṣu) before hi. Pradhan's text with a bare 'hi' after the danda is defective. The form yeṣu is our inference.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 396,
+   "printed_page": "388",
+   "note": "text",
+   "quote": "或は大種 (bhūta) が特殊に成ぜられてある (viśeṣa-nirvṛtti) が故なり。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 164,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "bhūtaviśeṣanivṛttervā",
+   "new": "bhūtaviśeṣanirvṛttervā",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "The book reads nirvṛtti ('produced'). Pradhan's fn. 17 gives Y. ...nirvṛtter vā; our transcription reads nivṛtter.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 398,
+   "printed_page": "390",
+   "note": "text",
+   "quote": "且らく、それらは熱の大地獄の有情と言はる。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 164,
+   "pradhan_line": 21,
+   "cited_ref": "",
+   "old": "ime tāvaduṣṇā aṣṭau mahānarakā",
+   "new": "ime tāvaduṣṇā mahānarakā",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation has no equivalent of aṣṭau ('eight'). 有情 probably renders Tib. sems can dmyal ba. This may only reflect the Tibetan; there is no note.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 399,
+   "printed_page": "391",
+   "note": "1",
+   "quote": "「かくの如くして」の次に「有情 (sattva)」といふ語があるが、玄奘譯にも眞諦譯にもないので、これを削除する。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 165,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "itīme ṣoḍaśa narakāḥ",
+   "new": "itīme ṣoḍaśa narakāḥ",
+   "already": true,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: note 1 (p.392) deletes 'sattva' from the Tibetan text that the book translates (against Xuanzang and Paramārtha); it is a correction of the Tibetan, not of the Sanskrit, which has no sattva after iti. See the sarvasattva- word-division item.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 399,
+   "printed_page": "391",
+   "note": "text",
+   "quote": "かくの如くしてそれら十六の地獄は、一切有情の業の増上力によりて成ぜられたるものなり。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 165,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "sarve sattvakarmādhipatyanirvṛttāḥ",
+   "new": "sarvasattvakarmādhipatyanirvṛttāḥ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation reads 'by the dominant power of the karma of all beings', i.e. a sarvasattva- compound, as in sarvasattvasādhāraṇakarmādhipatya- on the same page. Pradhan separates sarve (agreeing with narakāḥ). Audit: note 1 on the same sentence deletes a Tibetan 'sems can' after 'de ltar' (Tibetan correction, not recorded).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 399,
+   "printed_page": "391",
+   "note": "text",
+   "quote": "諸の孤 (prādeśika) 地獄は、多〔人〕の或は二〔人〕の或は一〔人〕の、各別の業によりて成ぜられたるものなり。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 165,
+   "pradhan_line": 4,
+   "cited_ref": "",
+   "old": "pratyekaṃ narakāstu",
+   "new": "prādeśikā narakāstu",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit term given by the book (孤地獄 = prādeśika)"
+   ],
+   "stance": "suggests",
+   "comment": "The book gives prādeśika where Pradhan reads pratyekaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 399,
+   "printed_page": "391",
+   "note": "text",
+   "quote": "その中、大神變 (ṛddhi) ある鬼の或る者は、天の富樂の如きをも享受す (anubhavati)。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 165,
+   "pradhan_line": 9,
+   "cited_ref": "",
+   "old": "daivīmiva śriyamudvahanti",
+   "new": "daivīmiva śriyamanubhavanti",
+   "already": false,
+   "evidence": [
+    "other: Sanskrit verb given by the book"
+   ],
+   "stance": "suggests",
+   "comment": "The book gives anubhavati (singular) for 'enjoy'; Pradhan reads udvahanti. new is given in the plural to agree with kecit pretāḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 400,
+   "printed_page": "392",
+   "note": "text",
+   "quote": "〔即ち〕一切の有情の共業 (sādhāraṇa-karman) の増上力によりて、空中において (antarīkṣe) 日と月と衆星とを運持する風を生じて、〔その風は〕妙高山 (Sumeru) において風の輪あるが如くに、輪〔狀〕をなす。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 165,
+   "pradhan_line": 11,
+   "cited_ref": "",
+   "old": "candrārkatārāṇāṃ vordhvacāraḥ",
+   "new": "candrārkatārāṇāṃ voḍhāraḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "The book makes the winds the carriers ('運持する') of sun, moon and stars. Pradhan's vordhvacāraḥ is his own conjecture (fn. 4: MS. vocāraḥ). The form voḍhāraḥ ('carriers') is our inference from the translation, not printed in the book.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 401,
+   "printed_page": "393",
+   "note": "2",
+   "quote": "以下に相當する玄奘譯は「隨有情業增上所生」と讀んで、日輪と月輪との下面の外邊が次第の如く火珠と水珠とから成つてゐて、熱と照、及び冷と照の働きのあることが、有情の業の增上に隨つて生じたことを言ふものである。兩國譯の理解は誤りである。",
+   "target": "uncertain",
+   "kind": "punctuation",
+   "pradhan_page": 165,
+   "pradhan_line": 19,
+   "cited_ref": "",
+   "old": "bhāsvaraṃ ca' / prāṇināṃ karmabhirdṛṣṭiśarīra",
+   "new": "bhāsvaraṃ ca prāṇināṃ karmabhiḥ / dṛṣṭiśarīra",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The translation puts 諸の生類の業によりて before the sun-disk sentence and links 'by the karma of beings' to the formation (abhinirvṛtta) of the two disks, not to the following anugraha clause. Pradhan's danda makes it begin the anugraha sentence.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 401,
+   "printed_page": "393",
+   "note": "text",
+   "quote": "所應に隨ひて、眼と身と果と華と收穫と藥草とにおいて、攝益 (anugraha) を爲し、また損減 (upaghāta) を爲す。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 165,
+   "pradhan_line": 20,
+   "cited_ref": "",
+   "old": "anugrahārthamupaghātakārthaṃ",
+   "new": "anugrahārthamupaghātakārthaṃ ca",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "REMOVED: 'また' in 攝益を爲し、また損減を爲す is ordinary Japanese coordination; no note, no Sanskrit form given, nothing shows the book reads Y.'s ca.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 403,
+   "printed_page": "395",
+   "note": "text",
+   "quote": "先舊の諸阿遮梨耶は (Pūrvācāryāḥ) 曰く、「時ありて〔月の〕天宮の半〔分〕が見らるる、かくの如きそれは、運行の理 (vāha-yoga) なり、」と。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 166,
+   "pradhan_line": 17,
+   "cited_ref": "",
+   "old": "vāhayogaḥ sa tādṛśo",
+   "new": "vāhayogaḥ sa tādṛśo",
+   "already": true,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "The book reads vāha-yoga (image p.395: 'Pūrvācāryāḥ', 'vāha-yoga'). Pradhan prints बाह्ययोगः (line 17); our transcription already has vāhayogaḥ.",
+   "audit": "kept"
+  }
+ ],
+ "audit_note": "Other notes in range checked and not recorded: p394 n1-2 (Chinese readings), n3 (Mahāvastu parallels), n4-5 and p395 n6-7 (Yaśomitra's Vyākhyā: transposition, sīdyante/pīḍyante, tad->te after LVP's edition of the Vyākhyā, structure of the utsada explanation), p398 n1 (Xuanzang reading), p400 n2-3 (Chinese/Tib renderings), p404 n1 (Xuanzang+Paramārtha add 'largest 16 yojanas', absent in Tib and Sanskrit), p405 n3 (Xuanzang verse division), n4 (Sanskrit kārikā has indu, Tib omits it; no correction), n5 (bahis; punctuation remark concerns the Vyākhyā edition), n6 (Wogihara Vyākhyā p.327 line 33, nīlavarṇa..., Pāṇini 2.3.5), p406 n1-2 (Chinese; Tib/Yaśomitra Nemindhara)."
+}

@@ -1,0 +1,168 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  197,
+  210
+ ],
+ "pages_read": [
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 199,
+   "printed_page": "一八七",
+   "note": "2",
+   "quote": "荻原本には「律儀に住すること (saṃvaratva)」とあるが、平川索引の如くこれを「僧宝 (saṃgha-ratna)」と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 216,
+   "pradhan_line": 21,
+   "cited_ref": "梵文二一六頁一一行 section (note marker on p.181 of the book)",
+   "old": "saṃvaratvasyodbhāvanārtham",
+   "new": "saṃgharatnasyodbhāvanārtham",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) stands in the AKBh translation (彼等にとってやがて具体的に姿をあらわすであろう僧宝を顕示せんが為である), though the note names Wogihara's text. Pradhan's print reads saṃvarasyodbhāvanārtham (line 21-22); our transcription has saṃvaratvasya."
+  },
+  {
+   "jp_page": 199,
+   "printed_page": "一八七",
+   "note": "4",
+   "quote": "「其〔帰依〕によって等起せられた法である」は欠けている写本もあり、チベット訳にもない。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 217,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "śaraṇagamanāni ? vāgvijñaptisvabhāvāni",
+   "new": "śaraṇagamanāni ? vāgvijñaptisvabhāvāni tatsamutthitāśca dharmāḥ",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Pradhan's own note"
+   ],
+   "stance": "suggests",
+   "comment": "The translation includes 其〔帰依〕によって等起せられた法である (諸の帰依は…其〔帰依〕によって等起せられた法である語表を自性とする), i.e. the addition that Pradhan's note 2 attributes to D. (Shastri): 'tatsamutthitaśca'. The note says some MSS and Tib lack it. Exact Sanskrit form of the addition is not given by the book; 'new' is reconstructed from Pradhan's apparatus."
+  },
+  {
+   "jp_page": 199,
+   "printed_page": "一八七",
+   "note": "5",
+   "quote": "「樹木・霊廟に (vṛkṣāṁścaityāṁśca)」が、シャーストリ本とチベット訳及び『称友疏』に引用されているところでは、「霊廟なる樹木 (caityavṛkṣāṁśca)」となっている。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 217,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "ārāmānvṛkṣāṃścaityāṃśca",
+   "new": "ārāmāṃścaityavṛkṣāṃśca",
+   "already": false,
+   "evidence": [
+    "Shastri",
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "doubts",
+   "comment": "Verse quotation. The book's AKBh translation keeps Pradhan (樹木・霊廟), the note reports caityavṛkṣāṃśca in Shastri, Tib and Vy (Pradhan note 4: Y. D. caityavṛkṣāṃśca). Exact form of the preceding word in the variant (ārāmān / ārāmāṃś) is not stated."
+  },
+  {
+   "jp_page": 199,
+   "printed_page": "一八七",
+   "note": "6",
+   "quote": "平川索引の如く、梵文の mamutpādaṁ を samutpādaṁ と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 217,
+   "pradhan_line": 15,
+   "cited_ref": "",
+   "old": "duḥkhaṃ duḥkhasamutpādaṃ",
+   "new": "duḥkhaṃ duḥkhasamutpādaṃ",
+   "already": true,
+   "evidence": [
+    "Hirakawa index",
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print reportedly duḥkhamamutpādaṃ (misprint); our transcription already reads samutpādaṃ."
+  },
+  {
+   "jp_page": 203,
+   "printed_page": "一九一",
+   "note": "1",
+   "quote": "「対象として (adhiṣṭhānāt)」は、プラダン本に adhiṣṭāt とあるが、シャーストリ本に拠って訂正した。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 218,
+   "pradhan_line": 6,
+   "cited_ref": "",
+   "old": "tadadhiṣṭhātkāmamithyācārāṅgādeva",
+   "new": "tadadhiṣṭhānātkāmamithyācārāṅgādeva",
+   "already": false,
+   "evidence": [
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "The note cites Pradhan as adhiṣṭāt; our transcription has adhiṣṭhāt."
+  },
+  {
+   "jp_page": 204,
+   "printed_page": "一九二",
+   "note": "1",
+   "quote": "梵文 は ahārṣaṁ とあるが、チベット訳には ma byas so とあり、漢訳は新訳も旧訳も「不作」となっているので、akārṣaṁ と訂正して読んだ。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 218,
+   "pradhan_line": 12,
+   "cited_ref": "梵文二一八頁八行 section",
+   "old": "nāhamevamahā rṣamiti",
+   "new": "nāhamevamakārṣamiti",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription splits the word across Pradhan's folio marker ('mahā rṣam'). PDF page 206 is a duplicate scan of page 204 (same notes), recorded once."
+  },
+  {
+   "jp_page": 204,
+   "printed_page": "一九二",
+   "note": "2",
+   "quote": "両漢訳もチベット訳も「どうすれば (kathaṃ)……発露するであろうか」の意味になっていて、否定の語 (mā) がない。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 218,
+   "pradhan_line": 13,
+   "cited_ref": "",
+   "old": "kṛtātikramo'pyātmani māviṣkuryāditi",
+   "new": "kṛtātikramo'pyātmanyāviṣkuryāditi",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "The book's translation keeps the negation (自分で〔罪を〕発露しないのであろうか); the note only reports that both Chinese versions and Tib lack mā."
+  }
+ ]
+}

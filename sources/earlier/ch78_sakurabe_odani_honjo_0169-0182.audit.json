@@ -1,0 +1,657 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  169,
+  182
+ ],
+ "pages_read": [
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182
+ ],
+ "notes_seen": 120,
+ "items": [
+  {
+   "jp_page": 169,
+   "printed_page": "310",
+   "note": "2",
+   "quote": "善の初〔静慮〕② ... （２）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 451,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 451",
+   "old": "kuśalaṃ prathamaṃ śuddhakam",
+   "new": "kuśalaṃ prathamaṃ dhyānaṃ śuddhakam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "〔静慮〕 supplied in translation from Tib; translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "310",
+   "note": "4",
+   "quote": "（４）-vihārayāparihīṇa- は -vihārāya parihīṇa- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 451,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 451,12",
+   "old": "ukhavihārāyāparihīṇordhvop",
+   "new": "ukhavihārāya parihīṇordhvop",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Book reads parihīṇa (退堕した者), not aparihīṇa; our e-text vihārāyāparihīṇa = vihārāya + aparihīṇa; Pradhan print apparently vihārayāparihīṇa.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "310",
+   "note": "5",
+   "quote": "（５）dhyāne sāsrava- は dhyāna āsrava- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 451,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh 451,18 (k. 28cd)",
+   "old": "dhyāne 'sāsravakṣayabhāvanā",
+   "new": "dhyāna āsravakṣayabhāvanā",
+   "already": false,
+   "evidence": [
+    "metre",
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 28d: vajropamo 'ntye yo dhyāna āsravakṣayabhāvanā.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 169,
+   "printed_page": "310",
+   "note": "6",
+   "quote": "（６）caturbhya は caturtha に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 452,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh 452,2",
+   "old": "ataścaturbhya evāha",
+   "new": "ataścaturtha evāha",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "ただ第四〔静慮〕における〔金剛喩定〕のみが説かれている.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 171,
+   "printed_page": "314",
+   "note": "3",
+   "quote": "毘婆沙師らは〔説く〕③ ... （３）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 452,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 452",
+   "old": "maithunarāgasyopekṣeti vaibhāṣikāḥ",
+   "new": "maithunarāgasyopekṣeti vaibhāṣikāḥ [āhuḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 171,
+   "printed_page": "314",
+   "note": "4",
+   "quote": "捨が〔その対治である〕④ ... （４）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 452,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh 452",
+   "old": "mātāpitṛputrajñātirāgasyopekṣeti",
+   "new": "mātāpitṛputrajñātirāgasyopekṣā [pratipakṣa] iti",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 172,
+   "printed_page": "316",
+   "note": "2",
+   "quote": "〔その捨によって対治される瞋〕②は貪によって引き出されたものだからである。（２）玄奘訳（此所治瞋）により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 452,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh 452,17",
+   "old": "tasya lobhākṛṣṭatvāt",
+   "new": "tasya [pratipakṣyasya vyāpādasya] lobhākṛṣṭatvāt",
+   "already": false,
+   "evidence": [
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Supplied in translation after Xuanzang 此所治瞋; Sanskrit wording of the supplement is ours.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 173,
+   "printed_page": "318",
+   "note": "1",
+   "quote": "「有情は実に苦しんでいる、〔苦より脱せよかし〕」①と〔いう思いをなしつつ〕悲〔等至に入る〕。（１）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 453,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 453,3",
+   "old": "duḥkhitā vata sattvā iti karuṇāṃ",
+   "new": "duḥkhitā vata sattvā [duḥkhād vimucyantām] iti karuṇāṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Tib adds 'may they be freed from suffering'; Sanskrit wording of the supplement is ours.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 173,
+   "printed_page": "318",
+   "note": "2",
+   "quote": "悲〔等至に入る〕② ... （２）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 453,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh 453,3",
+   "old": "iti karuṇāṃ/",
+   "new": "iti karuṇāṃ [samāpadyate]/",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 173,
+   "printed_page": "318",
+   "note": "3",
+   "quote": "と〔いう思いをなしつつ〕③喜〔等至に入る〕 ... （３）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 453,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh 453,4",
+   "old": "sattvā iti muditāṃ",
+   "new": "sattvā iti [manasikurvan] muditāṃ",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 173,
+   "printed_page": "318",
+   "note": "4",
+   "quote": "喜〔等至に入る〕④ ... （４）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 453,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh 453,4",
+   "old": "iti muditāṃ /",
+   "new": "iti muditāṃ [samāpadyate] /",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 174,
+   "printed_page": "320",
+   "note": "1",
+   "quote": "しかるに〔経中に〕「一方に〔心を〕向けて」①というのは ... （１）adhimucyeteti は adhimucyeti に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 453,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 453,10",
+   "old": "diśamadhimucyeteti",
+   "new": "diśamadhimucyeti",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 174,
+   "printed_page": "321",
+   "note": "4 (AKVy)",
+   "quote": "（４）tad-bhājanena は tad bhājanena に訂正。",
+   "target": "uncertain",
+   "kind": "word-division",
+   "pradhan_page": 453,
+   "pradhan_line": 10,
+   "cited_ref": "AKVy lemma of AKBh 453,10",
+   "old": "tadbhājanena 1 bhājanagataṃ",
+   "new": "tad bhājanena bhājanagataṃ",
+   "already": false,
+   "evidence": [
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "REMOVED: note 4 is in the 称友疏 (AKVy, 687,3) section and corrects the Vyākhyā lemma tad-bhājanena, not the AKBh. (Pradhan fn 1 independently reports Ms. tat bhājanena.) Correction made to the AKVy lemma (称友疏 section), which quotes AKBh; Pradhan's footnote 1: Ms. tat bhājanena. Recorded as uncertain because the note belongs to the Vyākhyā.",
+   "audit": "removed"
+  },
+  {
+   "jp_page": 175,
+   "printed_page": "322",
+   "note": "1",
+   "quote": "①他の三無量は六地に…ある。① （１）saprayogamaulagrahaṇāt は平川索引、チベット訳、両漢訳に従って除く。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 453,
+   "pradhan_line": 15,
+   "cited_ref": "AKBh 453,15",
+   "old": "dhyāneṣu ca / saprayogamaulagrahaṇāt /",
+   "new": "dhyāneṣu ca /",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 175,
+   "printed_page": "322",
+   "note": "2",
+   "quote": "③他の人々は、十〔地〕にある〔と言う〕②。（２）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 453,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh 453,17",
+   "old": "daśasvityapare",
+   "new": "daśasvityapare [āhuḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 176,
+   "printed_page": "324",
+   "note": "1",
+   "quote": "すでに断ぜられた〔煩悩〕①を ... （１）prahāṇa- は prahīṇa- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh 454,2",
+   "old": "prahāṇa 2 dūrīkaraṇācca",
+   "new": "prahīṇadūrīkaraṇācca",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 1: Y. prahīṇa; '2' in our e-text is a footnote marker.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "326",
+   "note": "4",
+   "quote": "〔その敵〕の楽④に意を向ける。（４）tat sukham は tatsukham と合成語にする。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 454,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh 454,8",
+   "old": "mṛdau tat sukhamadhimucyate",
+   "new": "mṛdau tatsukhamadhimucyate",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "327",
+   "note": "7",
+   "quote": "断善根の者の上にも⑦ ... （７）samucchinna kuśalamūle は平川索引により samucchinnakuśalamūle と合成語にする。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 454,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 454,11",
+   "old": "samucchinnakuśalamūle 6",
+   "new": "samucchinnakuśalamūle 6",
+   "already": true,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Our e-text already reads the compound.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "327",
+   "note": "9",
+   "quote": "前〔世〕⑨の善・不善〔業〕の果が ... （９）pūrvaṃ puṇya- は AKVy により pūrvapuṇya- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 454,12",
+   "old": "pūrvaṃ 8 puṇyāpuṇyaphala",
+   "new": "pūrvapuṇyāpuṇyaphala",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Our e-text: pūrvaṃ 8 puṇyāpuṇya- (8 = Pradhan fn marker; Y. pūrva-).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "327",
+   "note": "10",
+   "quote": "〔皆〕苦から解き放たれよかし⑩ ... （10）apy evaṃ は apy eva に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 454,13",
+   "old": "apyevaṃ duḥkhādvimucyeran",
+   "new": "apyeva duḥkhādvimucyeran",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 177,
+   "printed_page": "327",
+   "note": "11",
+   "quote": "〔皆〕喜んであれかし⑪ ... （11）apy evātipramoderann は、チベット訳、AKVy により apy evābhipramoderann に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 454,
+   "pradhan_line": 14,
+   "cited_ref": "AKBh 454,14",
+   "old": "apyevātipramoderannity",
+   "new": "apyevābhipramoderannity",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 9: Y. abhipramoderan.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 178,
+   "printed_page": "328",
+   "note": "1",
+   "quote": "すべてを〔具有している〕とは限らないが、① （１）チベット訳と真諦訳により kin tu のあとに nāvaśyaṃ sarvaiḥ を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 454,
+   "pradhan_line": 18,
+   "cited_ref": "AKBh 454,18",
+   "old": "sarvaiḥ / kintu",
+   "new": "sarvaiḥ / kintu nāvaśyaṃ sarvaiḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 178,
+   "printed_page": "328",
+   "note": "6",
+   "quote": "次に、順次に、⑥〔一〕村〔全部〕の、〔一〕国〔全部〕の楽に意を向ける。……（６）真諦訳とチベット訳とにはここに khyim（〔一〕家〔全部〕の）の語がある。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 454,
+   "pradhan_line": 10,
+   "cited_ref": "AKBh 454,10",
+   "old": "krameṇa grāmarāṣṭrasukhādhimokṣo",
+   "new": "krameṇa gṛhagrāmarāṣṭrasukhādhimokṣo",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Note only reports that Paramārtha and Tib have 'house' (khyim) before village; the translation does not supply it and the book does not emend. Sanskrit form gṛha- is ours.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 179,
+   "printed_page": "330",
+   "note": "2",
+   "quote": "（２）adhyātmarūpasaṃjñī は平川索引および AKVy により adhyātmam arūpasaṃjñī に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 455,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 455,1",
+   "old": "adhyātmarūpasaṃjñī",
+   "new": "adhyātmamarūpasaṃjñī",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's print (OCR) seems to read adhyātmamarūpa-; our e-text drops the m.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 179,
+   "printed_page": "330",
+   "note": "3",
+   "quote": "というのが第三③。（３）tṛtīyaḥ は tṛtīyam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 455,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh 455,2",
+   "old": "viharatīti tṛtīyaḥ",
+   "new": "viharatīti tṛtīyam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "6",
+   "quote": "たとえば死有…におけるがごときである⑥。（６）tadyathāmaraṇabhave は tadyathā maraṇabhave に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 455,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh 455,16",
+   "old": "tadyathāmaraṇabhave",
+   "new": "tadyathā maraṇabhave",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "7",
+   "quote": "他の人々は、〔死有〕以外のときにおいても非定の〔無色〕がある、と〔主張する〕⑦。（７）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 455,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh 455,17",
+   "old": "santītyapare",
+   "new": "santītyapare [āhuḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "9",
+   "quote": "定〔に対する〕障げから〔行者を〕解き放つから解脱である、と〔主張する〕⑨。（９）チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 456,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh 456,2",
+   "old": "vimokṣa ityapare",
+   "new": "vimokṣa ityapare [āhuḥ]",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "translation supplement in brackets only; no Sanskrit wording proposed, likely just an ellipsis filled after the Tibetan",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "10",
+   "quote": "有頂は想が微細であるが⑩ ... （10）saṃjñā sūkṣmam は saṃjñāsūkṣmam に訂正。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 456,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh 456",
+   "old": "saṃjñā sūkṣmaṃ tat",
+   "new": "saṃjñāsūkṣmaṃ tat",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "12",
+   "quote": "あるいは無所有処地に属する無漏の〔心〕⑫によって ... （12）vā sāsraveṇa は平川索引と両漢訳およびチベット訳により vānāsraveṇa に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 456,
+   "pradhan_line": 6,
+   "cited_ref": "AKBh 456",
+   "old": "vā sāsraveṇa",
+   "new": "vānāsraveṇa",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 180,
+   "printed_page": "332",
+   "note": "13",
+   "quote": "出定心には有漏の場合もありまた無漏の場合もある⑬。（13）sāsravānāntaryam は平川索引により sāsravānāsravam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 456,
+   "pradhan_line": 7,
+   "cited_ref": "AKBh 456",
+   "old": "sāsravānāntaryaṃ tu",
+   "new": "sāsravānāsravaṃ tu",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan print at 456,7 (Devanagari OCR) seems to read sāsravānāsravais tu; our e-text has sāsravānāntaryaṃ tu, which the book also cites as the reading it corrects.",
+   "audit": "corrected"
+  }
+ ]
+}

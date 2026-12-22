@@ -1,0 +1,304 @@
+{
+ "chunk": "p010-012",
+ "proposals": [
+  {
+   "page": 10,
+   "pradhan": "tasyā anirodho'bhyupagamyate/",
+   "proposed": "tasyā anirodhābhyupagamāt/",
+   "type": "form",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Image 1.7b line 10 checked: tasyā anirodhābhyupagamyate (long -ā after nirodh-, then the bhyu ligature, pagamyate); i.e. the MS has the compound stem of Yaśomitra's reading but a finite verb ending, a hybrid of the two readings (Pradhan fn 1: MS anirodhā...).",
+    "tib": "... 'byung ba chen po dag 'gags kyang 'gag par khas len pa'i phyir ... de ltar brten par mi rung ngo: 'phyir' = causal ablative; the clause is the reason for nāvijñaptis tathaivāśritā yujyate.",
+    "xuanzang": "彼許所依大種雖滅，而無表色不隨滅故: 故 marks the clause as a reason.",
+    "paramartha": "何以故？無教所依止四大已謝。彼師不許無教隨滅: rendered as an explanation (何以故), not an independent assertion.",
+    "yasomitra": "y1809 pratīka: niruddheṣv apy avijñaptyāśrayeṣu mahābhūteṣu tasyā anirodhābhyupagamād iti.",
+    "pradhan_fn": "1. MS. anirodhā ... Y. anirodhābhyupagamāt.",
+    "other": "The sentence gives the reason why avijñapti cannot be 'based' in the way shadow and light are; the ablative of reason is required by the argument."
+   },
+   "ms_ref": [
+    {
+     "side": "1.7b",
+     "line": 10
+    }
+   ],
+   "witnesses": {
+    "MS": "anirodhābhyupagamyate",
+    "Tib": "'gag par khas len pa'i phyir",
+    "T1558": "不隨滅故",
+    "T1559": "何以故 ... 不許無教隨滅",
+    "Yaś": "anirodhābhyupagamād iti (y1809)"
+   },
+   "rationale": "Yaśomitra's pratīka, the causal 'phyir' of the Tibetan and Xuanzang's 故 all show that this clause is the ablative reason for the preceding nāvijñaptis tathaivāśritā yujyate. The MS's anirodhābhyupagamyate keeps the compound with long ā and is best explained as a corruption of anirodhābhyupagamāt; Pradhan's anirodho 'bhyupagamyate normalises the corruption into an independent sentence."
+  },
+  {
+   "page": 10,
+   "pradhan": "ityata upapannametadāśrayarūpaṇādrūpamiti//",
+   "proposed": "ityata upapannametadrūpaṇādrūpamiti//",
+   "type": "addition",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Image 1.8a line 2 checked: tadāśrayarūpaṇādrūpamiti, i.e. the MS has āśraya.",
+    "tib": "de'i phyir gzugs su yod pas na gzugs so zhes bya ba 'di ni 'thad pa yin no: 'it is rūpa because of rūpaṇa' with no rten 'basis'.",
+    "xuanzang": "變礙名色理得成就: no 依.",
+    "paramartha": "是故此義應然，由可變壞故名色陰: no 依.",
+    "yasomitra": "y1824: rūpaṇād rūpam ity āśrayarūpaṇād ity arthaḥ. He quotes 'rūpaṇād rūpam' and glosses it as āśrayarūpaṇāt, so his text did not have āśraya.",
+    "pradhan_fn": "5. Y. seems to omit āśraya.",
+    "other": "The conclusion reaffirms the standard definition rūpaṇād rūpam ('rūpa because it is affected'), now shown to hold for avijñapti too. āśraya looks like Yaśomitra's gloss entering the text."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8a",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "āśrayarūpaṇād rūpam iti",
+    "Tib": "gzugs su yod pas na gzugs so",
+    "T1558": "變礙名色",
+    "T1559": "由可變壞故名色陰",
+    "Yaś": "rūpaṇād rūpam ity āśrayarūpaṇād ity arthaḥ (y1824)"
+   },
+   "rationale": "Yaśomitra's gloss only makes sense if his text read rūpaṇād rūpam iti, and all three translations render the bare definition without 'basis'. The MS's āśraya is probably the commentator's explanation that crept into the text. Only possible, because the MS is the sole Sanskrit witness of the bhāṣya here and its reading makes sense."
+  },
+  {
+   "page": 10,
+   "pradhan": "ukto rūpaskandhastasya cāyatanavyavasthānam/",
+   "proposed": "ukto rūpaskandhastasya cāyatanadhātuvyavasthānam/",
+   "type": "omission",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.8a line 5 checked: skandhastasya cāyatanadhātuvyavasthānaṃ, clearly with dhātu.",
+    "tib": "gzugs kyi phung po dang /_de'i skye mched dang /_khams rnam par gzhag pa bshad zin to (D4090): skye mched and khams.",
+    "xuanzang": "已說色蘊并立處界: 處 and 界.",
+    "paramartha": "說色陰及安立入界已: 入 and 界.",
+    "yasomitra": "y1848 pratīka: ukto rūpaskandhas tasya cāyatanadhātuvyavasthānam iti (and y1849/1854 repeat āyatanadhātuvyavasthānam).",
+    "pradhan_fn": "none",
+    "other": "The preceding bhāṣya has just stated both the āyatanavyavasthā and the dhātuvyavasthā of the rūpaskandha."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8a",
+     "line": 5
+    }
+   ],
+   "witnesses": {
+    "MS": "cāyatanadhātuvyavasthānaṃ",
+    "Tib": "de'i skye mched dang khams rnam par gzhag pa",
+    "T1558": "并立處界",
+    "T1559": "及安立入界",
+    "Yaś": "tasya cāyatanadhātuvyavasthānam iti (y1848)"
+   },
+   "rationale": "All witnesses (MS, Yaśomitra's pratīka, Tibetan, both Chinese) have dhātu, and the summary must cover both the āyatana and the dhātu classification just given. Pradhan's text has lost dhātu."
+  },
+  {
+   "page": 10,
+   "pradhan": "yāvannīlapītadīrghahrasvastrīpuruṣamitrā mitrasukhaduḥkhādinimittodgrahaṇamasau saṃjñāskandhaḥ/",
+   "proposed": "yannīlapītadīrghahrasvastrīpuruṣamitrāmitrasukhaduḥkhādinimittodgrahaṇamasau saṃjñāskandhaḥ/",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.8a line 8 checked: after nimittodgrahaṇātmikā / the MS reads yannīlapītadīrgha..., no yāvat.",
+    "tib": "gang sngon po dang /_ser po dang ... mtshan mar 'dzin pa de ni 'du shes kyi phung po'o: gang ... de = yat ... asau.",
+    "xuanzang": "即能執取青黃長短、男女怨親、苦樂等相: no 乃至 'yāvat'.",
+    "paramartha": "青黃、長短、男女、親怨、樂苦等相差別執，是名想陰: no 乃至.",
+    "yasomitra": "not quoted in the pratīka; y1873 duḥkhādīty ādiśabdena ... comments only on the end of the compound.",
+    "pradhan_fn": "none",
+    "other": "yāvat makes no sense here: it neither abbreviates a list nor fits the construction; yat ... asau is the normal relative/correlative frame of the definition."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8a",
+     "line": 8
+    }
+   ],
+   "witnesses": {
+    "MS": "yannīlapīta...",
+    "Tib": "gang sngon po ... de ni",
+    "T1558": "即能執取青黃...",
+    "T1559": "青黃... 是名想陰",
+    "Yaś": "not quoted"
+   },
+   "rationale": "The definition is built as yat ... nimittodgrahaṇam asau saṃjñāskandhaḥ, which the MS has (yan nīla...) and the Tibetan renders exactly with gang ... de. Pradhan's yāvat is an unmotivated 'up to' with no list being abbreviated and no relative pronoun for asau."
+  },
+  {
+   "page": 10,
+   "pradhan": "tasmāt saṃskārā upādānaskandha ityucyata” iti/",
+   "proposed": "tasmāt saṃskāropādānaskandha ityucyata” iti/",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.8b line 2 checked: ...ti tasmāt saṃskāropādānaskandha ity ucyata iti, clearly saṃskāropādāna as one compound.",
+    "tib": "de lta bas na 'du byed nye bar len pa'i phung po zhes gsungs so: 'du byed nye bar len pa'i phung po = saṃskāropādānaskandha.",
+    "xuanzang": "若能造作有漏有為名行取蘊: 行取蘊 compound.",
+    "paramartha": "說此為有行取陰: 行取陰.",
+    "yasomitra": "not quoted here.",
+    "pradhan_fn": "6. MS. saṃskāropādāna.",
+    "other": "The sūtra formula is parallel to the one quoted for rūpa on p. 9 (MS 1.7a line 9: rūpyate ... tasmād rūpopādānaskandha ity ucyate). A plural subject saṃskārā with singular predicate upādānaskandha is also awkward."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8b",
+     "line": 2
+    }
+   ],
+   "witnesses": {
+    "MS": "tasmāt saṃskāropādānaskandha ity ucyata iti",
+    "Tib": "'du byed nye bar len pa'i phung po",
+    "T1558": "行取蘊",
+    "T1559": "行取陰",
+    "Yaś": "not quoted"
+   },
+   "rationale": "The sūtra names the saṃskāropādānaskandha, exactly parallel to tasmād rūpopādānaskandha ity ucyate quoted shortly before. The MS, the Tibetan and both Chinese versions have the compound; Pradhan's saṃskārā upādānaskandha is a misreading of the MS."
+  },
+  {
+   "page": 10,
+   "pradhan": "parijñāparihāṇe api na syātām/",
+   "proposed": "parijñāprahāṇe api na syātām/",
+   "type": "wrong word",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "Image 1.8b line 3 checked: parijñāparihāṇe api na syātām; the MS has the corrupt parihāṇe that Pradhan prints.",
+    "tib": "yongs su shes pa dang spang bar yang mi 'gyur ro: spang ba = prahāṇa 'abandoning'.",
+    "xuanzang": "則不可為應知應斷: 斷 = prahāṇa.",
+    "paramartha": "於彼亦不可立為應知應離: 離 = abandoning.",
+    "yasomitra": "y1907: iti parijñāprahāṇe na syātāṃ; y1908: parijñā duḥkhasya prahāṇaṃ samudayasya.",
+    "pradhan_fn": "7. Y. prahāṇe.",
+    "other": "Suffering is to be fully known (parijñā), its origin to be abandoned (prahāṇa); the sūtras quoted next speak of aparijñāya and aprahāya. parihāṇa 'decline/loss' is the wrong lexeme."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8b",
+     "line": 3
+    }
+   ],
+   "witnesses": {
+    "MS": "parijñāparihāṇe",
+    "Tib": "yongs su shes pa dang spang ba",
+    "T1558": "應知應斷",
+    "T1559": "應知應離",
+    "Yaś": "parijñāprahāṇe (y1907)"
+   },
+   "rationale": "The pair required by duḥkha- and samudayasatya is parijñā and prahāṇa, as Yaśomitra glosses and as the following sūtra citations (aparijñāya, aprahāya) show; all translations render 'abandon'. The MS's parihāṇe is a scribal slip (pra > pari) that Pradhan kept."
+  },
+  {
+   "page": 10,
+   "pradhan": "“nāhamekadharmamapi anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmīti/ evamaprahāye”tyuktam/",
+   "proposed": "“nāhamekadharmamapi anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmī”ti/ “evamaprahāye”tyuktam/",
+   "type": "quotation boundary",
+   "confidence": "probable",
+   "evidence": {
+    "ms": "Images 1.8b lines 3–4 checked: ...duḥkhasyāntakriyāṃ vadāmīti / evam aprahāye ty ukte...; the MS places a daṇḍa after vadāmīti, consistent with two separate citations.",
+    "tib": "chos gcig mngon par ma shes shing yongs su ma shes par yang sdug bsngal gyi mthar byed par nga mi smra'o zhes gsungs la/ de bzhin du ma spangs par yang zhes gsungs te: two separate 'zhes gsungs'.",
+    "xuanzang": "如世尊說：若於一法未達未知，我說不能作苦邊際。未斷未滅說亦如是: the second is reported as a further statement.",
+    "paramartha": "我不說未見未通一法決定至苦後際，未除未滅亦爾。",
+    "yasomitra": "y1911: evam aprahāyety uktam iti sūtrāntaraṃ; y1912 gives that other sūtra: nāham ekadharmam api aparijñāyāprahāya duḥkhasyāntakriyāṃ vadāmīti.",
+    "pradhan_fn": "none",
+    "other": "Pradhan's quotation marks run from nāham to aprahāya, so that vadāmīti/ evam aprahāya is presented as one quotation."
+   },
+   "ms_ref": [
+    {
+     "side": "1.8b",
+     "line": 3
+    },
+    {
+     "side": "1.8b",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "vadāmīti / evam aprahāye ty ukte",
+    "Tib": "... nga mi smra'o zhes gsungs la/ de bzhin du ma spangs par yang zhes gsungs te",
+    "T1558": "如世尊說 ... 未斷未滅說亦如是",
+    "Yaś": "evam aprahāyety uktam iti sūtrāntaraṃ (y1911)"
+   },
+   "rationale": "Two sūtra statements are cited: the first ends with vadāmi + iti; 'evam aprahāya' is a separate, abbreviated reference to another sūtra (Yaśomitra: sūtrāntaram), with its own ity uktam. The opening quotation mark should close after vadāmi and a new one enclose evam aprahāya."
+  },
+  {
+   "page": 11,
+   "pradhan": "yadyatsamanantaraniruddhaṃ vijñānaṃ tanmanodhāturityucyeta",
+   "proposed": "yadyatsamanantaraniruddhaṃ vijñānaṃ tattanmanodhāturityucyate",
+   "type": "omission",
+   "confidence": "possible",
+   "evidence": {
+    "ms": "Images 1.9a lines 3–4 checked: yadyat samanantaraniruddhaṃ vijñānaṃ tanmanodhātur ity ucyate / tadyathā; MS has single tat and the indicative ucyate.",
+    "tib": "D4090: rnam par shes pa gang dang gang 'gags ma thag pa de nyid ni yid kyi khams zhes bya ste (single de); D4091: gang dang gang yin pa de dang de ni yid kyi khams (repeated correlative).",
+    "xuanzang": "即六識身無間滅已，能生後識故名意界: no help on the repetition.",
+    "paramartha": "六識中隨一無間滅，此識說名意界: no help.",
+    "yasomitra": "y1983 quotes the vṛtti: yadyat samanantaraniruddhaṃ vijñānaṃ tattan manodhātur iti; y1981–1982 discuss the vīpsā used in the vṛtti (dravyapadārthābhidhitsayā vīpsāprayogaḥ).",
+    "pradhan_fn": "none",
+    "other": "The distributive yadyat normally takes the correlative tattat; tanmano after tat- is an easy haplography (tattanmano > tanmano). The optative ucyeta in the base has no support: the MS clearly reads ucyate, and the statement is a definition, not a hypothesis."
+   },
+   "ms_ref": [
+    {
+     "side": "1.9a",
+     "line": 3
+    },
+    {
+     "side": "1.9a",
+     "line": 4
+    }
+   ],
+   "witnesses": {
+    "MS": "tanmanodhātur ity ucyate",
+    "Tib": "de nyid (D4090) / de dang de (D4091)",
+    "T1559": "此識說名意界",
+    "Yaś": "yadyat ... vijñānaṃ tattan manodhātur iti (y1983)"
+   },
+   "rationale": "Yaśomitra quotes this sentence with tattan and comments on the vīpsā in it, and one Tibetan version renders the doubled correlative; the MS's single tan is explainable by haplography. The verb should be ucyate as in the MS: Pradhan's (or the transcription's) optative ucyeta does not fit a definition. Possible only, since the MS and D4090 have the single correlative."
+  }
+ ],
+ "transcription_suspects": [
+  {
+   "page": 11,
+   "base": "ṣaṣṭhāśrayaprasiddhayarthaṃ",
+   "probably": "ṣaṣṭhāśrayaprasiddhyarthaṃ"
+  },
+  {
+   "page": 11,
+   "base": "atastadāśrayaprasiddhayarthaṃ",
+   "probably": "atastadāśrayaprasiddhyarthaṃ"
+  },
+  {
+   "page": 11,
+   "base": "cakṣurdhātvāyatanādayaḥ 3 pañcāśrayāḥ",
+   "probably": "cakṣurdhātvāyatanādayaḥ pañcāśrayāḥ (stray footnote digit)"
+  },
+  {
+   "page": 11,
+   "base": "ṣaṭka vyavasthā-",
+   "probably": "ṣaṭkavyavasthā- (compound split by the transcription)"
+  },
+  {
+   "page": 12,
+   "base": "skandhenāyatanena' ca",
+   "probably": "skandhenāyatanena ca (stray pencil mark)"
+  },
+  {
+   "page": 12,
+   "base": "skandhādibhistadbhāva 3viyuktatvāt",
+   "probably": "skandhādibhistadbhāvaviyuktatvāt (stray footnote digit)"
+  },
+  {
+   "page": 12,
+   "base": "śobhārthaṃ tu dvayodbhavaḥ // 16 //",
+   "probably": "śobhārthaṃ tu dvayodbhavaḥ // 19 // (kārikā I.19; previous verses numbered 17, 18; ९ misread as ६)"
+  },
+  {
+   "page": 12,
+   "base": "[arhatastarhi ... syāditi /]",
+   "probably": "the square brackets are probably pencil marks of the scanned copy, not Pradhan's; the MS (1.9a lines 10–11) has the whole sentence"
+  },
+  {
+   "page": 12,
+   "base": "[nanu caikaviṃśatyā",
+   "probably": "nanu caikaviṃśatyā (unclosed bracket, pencil mark)"
+  },
+  {
+   "page": 10,
+   "base": "strīpuruṣamitrā mitrasukha",
+   "probably": "strīpuruṣamitrāmitrasukha"
+  }
+ ],
+ "notes": "MS sides 1.7b–1.9b are well legible. Checked on images: 1.7b l10, 1.8a l2/5/8, 1.8b l2/3/4, 1.9a l3/4. Not proposed: Y. tasmān na for ato na (synonym); Y. omits yathā before manaḥ (MS has yathā); Y. omits api in nāham ekadharmam api (MS has api); MS tvevam avijñaptis tasmād (sandhi); MS upalabdhijñāna (MS omission, Pradhan correct); MS ālambanaka for ālambanaṣaṭka (MS omission; Y y2025 has ṣaṭka); MS tadāśritatve etc. orthographic. cakṣurdhātvāyatanādayaḥ (p. 11): MS has ...āyatanādayaḥ too (fn 3), although Tib (mig gi khams la sogs pa) and Xuanzang (眼等五界) render only dhātu; not proposed for lack of a Sanskrit witness against it. The pratīka y1911 'evam aprahāyety uktam' vs MS 'ity ukte' (locative) left as is. The p. 12 alignment of Tibetan D4090 for s391–s394 is partly missing (no Tib for s393)."
+}

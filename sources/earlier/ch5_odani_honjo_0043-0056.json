@@ -1,0 +1,226 @@
+{
+ "tag": "ch5_odani_honjo",
+ "pages": [
+  43,
+  56
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 61,
+ "items": [
+  {
+   "jp_page": 44,
+   "printed_page": "50",
+   "note": "2",
+   "quote": "(2) dvimukhī atha は dvimukhī | atha に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 283,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh 283,5 (section)",
+   "old": "dvimukhī / athāham",
+   "new": "dvimukhī / athāham",
+   "already": true,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker (2) is in the translation of the bhāṣya (after 「この我見そのものが二面を有するのである」). Sentence boundary after dvimukhī; Pradhan already prints a daṇḍa here, so the correction is presumably aimed at Wogihara's lemma text."
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "52",
+   "note": "3",
+   "quote": "(3) チベット訳には「どうしてか (ji lta bu zhe na)」の語がある。Wogihara 本にも tat katham を AKBh の語としている。玄奘は「若爾何故契經中言」と katham を訳し、真諦は「若爾於經中説」とそれを訳していない。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 283,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh 283,14 (section)",
+   "old": "dṛṣṭiviparyāsa” iti ?",
+   "new": "dṛṣṭiviparyāsa” iti tat katham ?",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Wogihara",
+    "Xuanzang"
+   ],
+   "stance": "suggests",
+   "comment": "Translation supplies 〔のはどうしてか〕; Tib ji lta bu zhe na, Wogihara's Vyākhyā lemma has tat katham as AKBh wording, Xuanzang 何故; Paramārtha lacks it."
+  },
+  {
+   "jp_page": 47,
+   "printed_page": "56",
+   "note": "1",
+   "quote": "(1) viparyāsāv īksyete をチベット訳 ('dod)、両漢訳 (許) により viparyāsāv iṣyete に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 284,
+   "pradhan_line": 9,
+   "cited_ref": "AKBh 284,4 (section)",
+   "old": "tadviparyāsāvīkṣyete",
+   "new": "tadviparyāsāv iṣyete",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「認められるなら」 in the bhāṣya translation. Devanagari OCR of Pradhan's print suggests वीष्येते here; our transcription has īkṣyete as the book reports."
+  },
+  {
+   "jp_page": 47,
+   "printed_page": "56",
+   "note": "3",
+   "quote": "(3) viparyāse ca を AKVy により viparyāsena に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 284,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh 284,4 (section)",
+   "old": "viparyāse ca saṃjñānāṃ",
+   "new": "viparyāsena saṃjñānāṃ",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Verse quoted by Ānanda (SN 8.4); marker at 「上座アーナンダ」 in the bhāṣya translation. Pradhan's print reads विपर्यासि च per Devanagari OCR; our transcription has viparyāse ca."
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "62",
+   "note": "1",
+   "quote": "(1) abhimānaḥ は平川索引により atimānaḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 1,
+   "cited_ref": "AKBh 284,21 (section)",
+   "old": "samādviśiṣṭo'smītyabhimānaḥ",
+   "new": "samādviśiṣṭo'smītyatimānaḥ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「②…が過慢である」 (p. 57 of the book); note printed on PDF p. 50 (book p. 62). Definition of atimāna, not abhimāna."
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "62",
+   "note": "3",
+   "quote": "(3) 玄奘訳 (知極下劣)、真諦訳 (知自最下) によって補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 285,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh 284,21 (section)",
+   "old": "nihīnamapyātmānaṃ bahu manyate",
+   "new": "nihīnam api [jānann] ātmānaṃ bahu manyate",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation 「劣って〔いると思って〕いても」 supplies 'knowing (himself) to be inferior' from Xuanzang 知極下劣 and Paramārtha 知自最下. The book gives no Sanskrit; [jānann] in new is only a placeholder for the supplied sense. Note printed on PDF p. 50."
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "62",
+   "note": "4",
+   "quote": "(4) sadṛśo はチベット訳 (de lta bu) と両漢訳 (玄奘:如是;真諦:如此) により tādṛśo に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 284,21 (section)",
+   "old": "asti sadṛśo yo'bhiprete",
+   "new": "asti tādṛśo yo'bhiprete",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「そのような〔有情は〕」. Note printed on PDF p. 50."
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "62",
+   "note": "6",
+   "quote": "(6) śreyān asmīty ekeṣu māno は MS. (śreyān asmīty ekeṣa māno) を参考に、チベット訳と両漢訳とにより śreyān asmīty eṣa māno に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 285,
+   "pradhan_line": 14,
+   "cited_ref": "AKBh 284,21 (section)",
+   "old": "śreyānasmītyekeṣu māno'pi",
+   "new": "śreyān asmīty eṣa māno'pi",
+   "already": false,
+   "evidence": [
+    "MS",
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 4: Ms. °tyekeṣa. Note printed on PDF p. 50. (Our transcription also has 'syādati māno'pi' where Pradhan prints स्यादिति; the book translates atimāna, i.e. syād atimāno'pi, but has no note on it.)"
+  },
+  {
+   "jp_page": 52,
+   "printed_page": "66",
+   "note": "2",
+   "quote": "(2) badhādi° は平川索引により vadhādi° に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 286,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh 286,4 (section)",
+   "old": "badhādiparyavasthānaṃ mithyādṛṣṭi",
+   "new": "vadhādiparyavasthānaṃ mithyādṛṣṭi",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「殺生等の纏は」 in the bhāṣya translation; note printed on PDF p. 52 (book p. 66)."
+  },
+  {
+   "jp_page": 56,
+   "printed_page": "74",
+   "note": "2",
+   "quote": "(2) antagrāhadṛṣṭis を antagrāhadṛṣṭes に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 287,
+   "pradhan_line": 16,
+   "cited_ref": "AKBh 287,9 (section)",
+   "old": "antagrāhadṛṣṭiśca tatsamutthitatvāt",
+   "new": "antagrāhadṛṣṭeśca tatsamutthitatvāt",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Marker at 「また辺執見はそれ(有身見)から等起する」 in the bhāṣya translation (book p. 73); note printed on PDF p. 56 (book p. 74). Genitive with the abstract tatsamutthitatvāt."
+  }
+ ]
+}

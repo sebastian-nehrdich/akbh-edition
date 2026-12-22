@@ -1,0 +1,171 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  197,
+  210
+ ],
+ "pages_read": [
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210
+ ],
+ "notes_seen": 19,
+ "items": [
+  {
+   "jp_page": 201,
+   "printed_page": "三九九",
+   "note": "1",
+   "quote": "原文には vaṭa とのみある。これは榕樹そのものを示す語であり、従って nyagrodha と同義語である。しかしここでは「榕樹の種子」を意味するに違い無い。新訳「細種」、旧訳「貝多核中人」、チベット訳「paṭa 樹の種子」。原文に或いは bīja の語が脱しているか。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 98,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "tadyathā vaṭanikāyāḥ",
+   "new": "tadyathā vaṭabījanikāyāḥ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "The book only suggests that bīja may have dropped out (all three translations have 'seed'); exact position of the inserted word is our conjecture."
+  },
+  {
+   "jp_page": 201,
+   "printed_page": "三九九",
+   "note": "2",
+   "quote": "新訳のみが「無少受無間生多」のあとに「或復(無)従多無間生少」と続けている。安慧疏に「受という一つのものの無間に二つのものが、或いは二つものの無間に一つが生起することは無いであろう」(Sthi 43-2-4) と述べられ、称友疏も「心所がより少く、またより多く、生起することは認められないであろう」(Yaś p. 233, l. 13) というから、ここの本文は新訳のように在るべきであろう。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 98,
+   "pradhan_line": 18,
+   "cited_ref": "",
+   "old": "nahi kadācidvahutarā vedanotpadyate",
+   "new": "nahi kadācidvahutarā alpatarā vā vedanotpadyate",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Yaśomitra",
+    "other: Sthiramati"
+   ],
+   "stance": "suggests",
+   "comment": "Book says the text should, like Xuanzang, also deny that fewer arise from more (或復無從多無間生少). It gives no Sanskrit; the wording 'alpatarā vā' is our conjectural rendering of the addition. Marker (2) stands after 'より多くの受が〔後に〕生起することはなく'."
+  },
+  {
+   "jp_page": 203,
+   "printed_page": "四〇三",
+   "note": "3",
+   "quote": "両漢訳に見える。原文・チベット訳に欠くのは脱漏と見るべきである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 102,
+   "pradhan_line": 14,
+   "cited_ref": "",
+   "old": "evaṃ pradhāne'pi yathāyogaṃ vācyam",
+   "new": "evaṃ puruṣe pradhāne'pi yathāyogaṃ vācyam",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Marker (3) is not legible in the print, but the translation supplies 〔プルシャや〕 in '〔神の場合と〕同様に〔プルシャや〕プラダーナについても' (Chinese both have 勝性我等/自性我等); the note refers to this supplied 'puruṣa'. Exact Sanskrit form of the insertion is ours."
+  },
+  {
+   "jp_page": 203,
+   "printed_page": "四〇三",
+   "note": "4",
+   "quote": "「および士用果」の句は原文に欠けるが、三訳共に存し、安慧疏 (Sthi 47-5-6) にも見えるから、原文の脱漏と見るべきである。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 102,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "svaṃ svaṃ vipākaphalaṃ cānubhavanta",
+   "new": "svaṃ svaṃ vipākaphalaṃ puruṣakāraphalaṃ cānubhavanta",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib",
+    "other: Sthiramati"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 'それぞれ自らの異熟果〔および士用果〕を受けて'. Book gives no Sanskrit wording; 'puruṣakāraphalaṃ' is the natural form (the following 'ca' suits a pair)."
+  },
+  {
+   "jp_page": 204,
+   "printed_page": "四〇五",
+   "note": "1",
+   "quote": "原文はここに puruṣakāraphalāt という句を有するが、他の諸本にすべて欠き、不要と見られるので省いた。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 102,
+   "pradhan_line": 25,
+   "cited_ref": "",
+   "old": "bhūtānuvidhāyitvāt puruṣakāraphalādācāryādiniḥśrayavat",
+   "new": "bhūtānuvidhāyitvād ācāryādiniḥśrayavat",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Paramārtha",
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Omitted in the translation (依因である。〔弟子が〕師匠などに依る如くである) because absent from all other versions."
+  },
+  {
+   "jp_page": 210,
+   "printed_page": "四一六",
+   "note": "1",
+   "quote": "新訳のみが「無覆」とする。ここは明らかに「無覆無記」の意であるから、「無覆」とした方がよいかもしれない。avyākṛta を anivṛta と改めても、ここの韻律には差支えないように思われる。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 106,
+   "pradhan_line": 6,
+   "cited_ref": "二・七二abc",
+   "old": "caturdhā'vyākṛtaṃ kāme",
+   "new": "caturdhā'nivṛtaṃ kāme",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "metre"
+   ],
+   "stance": "suggests",
+   "comment": "Kārikā 2.72 (marker on p. 四一〇, PDF 207). Suggests reading anivṛta for avyākṛta with Xuanzang; metre unaffected."
+  },
+  {
+   "jp_page": 210,
+   "printed_page": "四一七",
+   "note": "6",
+   "quote": "新訳とチベット訳とでは「有色解脱」とあり、旧訳は単に「解脱」という。両釈疏は何も語らない。",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 108,
+   "pradhan_line": 10,
+   "cited_ref": "",
+   "old": "aśubhāpramāṇārūpyavimokṣ",
+   "new": "aśubhāpramāṇarūpivimokṣ",
+   "already": false,
+   "evidence": [
+    "Xuanzang",
+    "Tib"
+   ],
+   "stance": "doubts",
+   "comment": "Book only reports that Xuanzang and Tib have 'rūpi-vimokṣa' (有色解脱) against the Sanskrit ārūpya-vimokṣa; its translation keeps 無色解脱. No explicit correction; 'rūpivimokṣa' is our rendering of the variant."
+  }
+ ]
+}

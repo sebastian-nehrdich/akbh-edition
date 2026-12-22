@@ -1,0 +1,130 @@
+{
+  "chunk": "p458-460",
+  "proposals": [
+    {
+      "page": 459,
+      "pradhan": "hetubalādāsannābhīkṣṇābhyāsāt karmabalāccordhvabhūmika",
+      "proposed": "hetubalāc cāsannābhīkṣṇābhyāsāt karmabalāc cordhvabhūmika",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 8.17a line 10 (right half, lower row): hetubalād āsannābhīkṣṇābhyāsāt, no ca; karmabalāc cordhva- continues on 8.17b line 1. MS = Pradhan.",
+        "tib": "rgyu'i stobs kyis ni ... las kyi stobs kyis ni ...: the two causes are coordinated, no help for the particle itself.",
+        "xuanzang": "一由因力…二由業力…: coordinated, no help for the particle.",
+        "paramartha": "或由因力…或由業力…: coordinated.",
+        "yasomitra": "y36156 pratīka 'hetubalāc cāsannābhīkṣṇābhyāsād iti'; again y36176-77 'hetubalāc cāsannābhīkṣṇābhyāsāt. karmabalāc cordhvabhūmikasyeti'.",
+        "pradhan_fn": "p. 459 fn 1: Y. hetubalāc cā...",
+        "other": "The bhāṣya has the second member karmabalāc ca; the correlative ca...ca expects ca after the first member as well."
+      },
+      "ms_ref": [{"side": "8.17a", "line": 10}],
+      "witnesses": {"MS": "hetubalād āsanna-", "Tib": "rgyu'i stobs kyis ni", "T1558": "一由因力", "T1559": "或由因力", "Yaś": "hetubalāc cāsannābhīkṣṇābhyāsād iti"},
+      "rationale": "Yaśomitra's pratīka reads hetubalāc ca, giving the balanced hetubalāc ca ... karmabalāc ca that the second member presupposes. The MS lacks ca, which a scribe can easily lose (c/d sandhi). The change is small but restores the pairing of the two causes."
+    },
+    {
+      "page": 459,
+      "pradhan": "nahyadhastādavītarāgeṇordhvaṃ śakyamutpattumiti",
+      "proposed": "na hy adhastād avītarāgeṇordhvaṃ śakyam upapattum iti",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.17b line 1 (right half): nahyadhastād vītarāgeṇordhvaṃ śakyam utpattum iti; MS has utpattum (and omits the a- of avītarāgeṇa, rightly restored by Pradhan).",
+        "tib": "'og ma las 'dod chags dang ma bral bas ni gong du skye bar mi nus so: skye ba, 'to be born' (ambiguous between utpad/upapad but here in the sense of rebirth).",
+        "xuanzang": "以若未離下地煩惱，必定無容生上地故: 'be reborn in a higher stage'.",
+        "paramartha": "若人於下界不生欲，於上界不能得生: 'cannot obtain birth in the higher realm'.",
+        "yasomitra": "y36173 quotes the sentence verbatim: 'na hy adhastād avītarāgeṇordhvaṃ śakyam upapattum iti'; also y36169 '... ūrdhvam ārūpyadhātau śakyam upapattum iti'.",
+        "pradhan_fn": "p. 459 fn 2: Ms. nahyadhastāddhīta... (only for avītarāgeṇa)",
+        "other": "The argument is about the ripening of upward-directed aparaparyāyavedanīya karma, i.e. rebirth (upapatti) in a higher stage, which requires detachment from the lower; upapad- is the technical verb."
+      },
+      "ms_ref": [{"side": "8.17b", "line": 1}],
+      "witnesses": {"MS": "śakyam utpattum iti", "Tib": "gong du skye bar mi nus", "T1558": "無容生上地", "T1559": "於上界不能得生", "Yaś": "śakyam upapattum iti"},
+      "rationale": "Yaśomitra reproduces the whole sentence twice with upapattum, and both Chinese versions render 'be reborn in the higher stage'. The point is that rebirth above is impossible without detachment from below, the technical sense of upa-pad; utpattum is a common scribal substitution (pa/t). Pradhan follows the MS."
+    },
+    {
+      "page": 459,
+      "pradhan": "kṛtsnānāṃ dharmāṇā mudbhūtavṛttitvāt",
+      "proposed": "kuśalānāṃ dharmāṇām udbhūtavṛttitvāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Image 8.17b line 3 (left half, middle row): kṛtsnānāṃ dharmāṇām udbhūtavṛttitvāt; MS = Pradhan.",
+        "tib": "D4090-2: sa 'og ma pa'i sems can thams cad dge ba'i chos rnams kyi 'jug pa shas che ba nyid kyi phyir; D4091: sems can thams cad dge ba'i chos rnams la 'phel ba'i phyir. dge ba'i chos = kuśalānāṃ dharmāṇām.",
+        "xuanzang": "以於此位所有善法，由法爾力皆增盛故: 善法 = kuśala dharmas.",
+        "paramartha": "是時善法最成就豐饒起故: 善法.",
+        "yasomitra": "y36186 pratīka 'kuśalānāṃ dharmāṇām udbhūtavṛttitvād iti', glossed y36187 'tatra saṃvartanīkāle kuśalānāṃ karmapathānām ity arthaḥ', y36193 'teṣāṃ kuśalānāṃ prakarṣeṇātmalābhāt'.",
+        "pradhan_fn": "p. 459 fn 5: Y. kuśalānāṃ",
+        "other": "At the end of the aeon (saṃvartanī) it is good dharmas that predominate and make all beings produce dhyāna spontaneously; 'all dharmas' would include defilements and gives no reason."
+      },
+      "ms_ref": [{"side": "8.17b", "line": 3}],
+      "witnesses": {"MS": "kṛtsnānāṃ dharmāṇām", "Tib": "dge ba'i chos rnams", "T1558": "所有善法", "T1559": "善法", "Yaś": "kuśalānāṃ dharmāṇām udbhūtavṛttitvād iti"},
+      "rationale": "All four independent witnesses (Tibetan, both Chinese versions, Yaśomitra's pratīka and gloss) read 'good dharmas'. kṛtsnānāṃ makes no sense as the reason why beings of the lower stages spontaneously produce dhyāna. The MS reading is a corruption that Pradhan printed, recording kuśalānāṃ only as Y.'s reading."
+    },
+    {
+      "page": 459,
+      "pradhan": "yatreme īdṛśānāṃ dharmāṇāṃ prakārāḥ prajñāyante",
+      "proposed": "yatreme īdṛśā dharmāṇāṃ prakārāḥ prajñāyante",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.17b line 4 (left half, middle row): yatreme īdṛśānāṃ dharmāṇāṃ; MS = Pradhan here (Pradhan fn 8 reports Ms. prakāraḥ for prakārāḥ).",
+        "tib": "D4091: gang la chos rnams kyi rnam pa 'di lta bu de dag: 'di lta bu qualifies rnam pa (prakārāḥ), not chos, i.e. īdṛśāḥ prakārāḥ. D4090-2 is garbled ('chos rnams kyi rnam pa ni du yod / 'di lta bu'i mngon pa'i chos').",
+        "xuanzang": "何謂正法？當住幾時？: paraphrase, no help.",
+        "paramartha": "於中如此等諸法品類，明了可知可見: ambiguous (如此等 may go with either).",
+        "yasomitra": "y36194 pratīka 'ima īdṛśā dharmāṇāṃ prakārā iti', gloss y36195 'sāsravānāsravāṇāṃ dharmāṇāṃ dhātubhūmyālambanākārādiprakārāḥ'.",
+        "pradhan_fn": "p. 459 fn 6 Y. ima, fn 7 Y. īdṛśā",
+        "other": "ime ... īdṛśāḥ prakārāḥ is the natural phrase ('these such kinds of dharmas', referring to the classifications just expounded); īdṛśānāṃ dharmāṇāṃ makes the dharmas themselves 'such' and leaves ime ... prakārāḥ redundant."
+      },
+      "ms_ref": [{"side": "8.17b", "line": 4}],
+      "witnesses": {"MS": "yatreme īdṛśānāṃ dharmāṇāṃ", "Tib": "chos rnams kyi rnam pa 'di lta bu", "T1559": "如此等諸法品類", "Yaś": "ima īdṛśā dharmāṇāṃ prakārā iti"},
+      "rationale": "Yaśomitra's pratīka has īdṛśā agreeing with prakārāḥ, and the Tibetan D4091 attaches 'di lta bu to rnam pa. The MS -ānāṃ is an assimilation to the following genitive dharmāṇāṃ. The emendation makes 'such' qualify the kinds (prakāra), which is what the sentence is about."
+    },
+    {
+      "page": 459,
+      "pradhan": "adhigamasyaivam/ āgamasya tu bhūyāṃsaṃ kālamityapare/",
+      "proposed": "adhigamasyaivam, āgamasya tu bhūyāṃsaṃ kālam ity apare/",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.17b line 9 (left half, middle row): ...avasthānam āhuḥ // adhigamasyaivam āgamasya tu bhūyāṃsaṃ kālam ity apare //: no daṇḍa between adhigamasyaivam and āgamasya.",
+        "tib": "D4090-2: gzhan dag na re rtogs pa ni de lta bu yin gyi / lung ni yun ring du gnas so zhes zer ro; D4091: gzhan dag na re ni rtogs pa'i chos kho na yin gyi / lung ni de bas yun ring ngo zhes zer ro. 'Others say: the adhigama [lasts] thus, but the āgama longer' — one statement by gzhan dag.",
+        "xuanzang": "有釋證法唯住千年，教法住時復過於此: one opinion (有釋) covering both clauses.",
+        "paramartha": "此說約正修得，不約阿含。若約阿含則有多時: takes both clauses together as a qualification, after the 1000-year statement.",
+        "yasomitra": "y36201-36205: 'adhigamasyaivam iti. varṣasahasram avasthānam iti. āgamasya tu bhūyāṃsaṃ kālam iti. varṣasahasrād ūrdhvam apīty arthaḥ. eṣa eva pakṣo yukta iti paśyāmaḥ' — the two clauses form one pakṣa.",
+        "pradhan_fn": "none",
+        "other": "tu in āgamasya tu contrasts with adhigamasya; the pair is one view ascribed to apare, opposed to the general view teṣāṃ tu varṣasahasram avasthānam āhuḥ."
+      },
+      "ms_ref": [{"side": "8.17b", "line": 9}],
+      "witnesses": {"MS": "adhigamasyaivam āgamasya tu bhūyāṃsaṃ kālam ity apare", "Tib": "gzhan dag na re rtogs pa ni de lta bu yin gyi lung ni yun ring", "T1558": "有釋證法唯住千年，教法住時復過於此", "Yaś": "adhigamasyaivam iti ... āgamasya tu bhūyāṃsaṃ kālam iti"},
+      "rationale": "Pradhan's daṇḍa after adhigamasyaivam detaches it from the opinion of the apare, as if it were a separate statement. The Tibetan and Xuanzang attribute both clauses to the 'others', the tu contrasts the two, and the MS has no break. The sentence should run on as one view."
+    },
+    {
+      "page": 460,
+      "pradhan": "jagatyanāthe gaṇaghātibhirmataiḥ niraṅkuśaiḥ",
+      "proposed": "jagaty anāthe guṇaghātibhir malair niraṅkuśaiḥ",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 8.18b line 5 (left part, enlarged 0.25-0.50): jagatyanāthe gaṇaghātabhirmataiḥ / niraṅkuśaiḥ; clearly ma-taiḥ and gaṇa-ghāta-.",
+        "tib": "gdams med / 'doms med yon tan 'joms par byed pa yi / dri mas dga' dgur deng sang 'di na spyod: yon tan 'joms par byed pa = guṇaghātin, dri ma = mala.",
+        "xuanzang": "世無依怙喪眾德，無鉤制惑隨意轉: 喪眾德 = destroying virtues (guṇa-), 惑 = defilements (mala).",
+        "paramartha": "世間無主能壞德，無鉤制惑隨意行: 能壞德 = guṇaghātin, 惑 = mala.",
+        "yasomitra": "y36255-36259: 'śāsanāntardhānahetubhiḥ. dṛṣṭyādibhir malair doṣair niraṃkuśaiḥ svairaṃ': malaiḥ glossed by doṣaiḥ; the compound glossed as causes of the teaching's disappearance (no trace of gaṇa).",
+        "pradhan_fn": "p. 460 fn 4: Ms. gaṇaghātabhiḥ, G. guṇaghātibhiḥ; fn 5: G. Y. malaiḥ",
+        "other": "The next verse picks the word up: balakālaṃ malānāṃ ca, 'the time of strength of the stains', which presupposes malaiḥ here."
+      },
+      "ms_ref": [{"side": "8.18b", "line": 5}],
+      "witnesses": {"MS": "gaṇaghātabhirmataiḥ", "Tib": "yon tan 'joms par byed pa yi dri mas", "T1558": "喪眾德…制惑", "T1559": "能壞德…制惑", "Yaś": "dṛṣṭyādibhir malair doṣair"},
+      "rationale": "The Tibetan and both Chinese versions render 'stains/defilements that destroy virtues', i.e. guṇaghātibhir malaiḥ, and Yaśomitra reads and glosses malaiḥ. The following verse (malānāṃ) requires the stains to have been introduced here. The MS gaṇa- and mataiḥ are scribal errors (u/a, l/t) that Pradhan only half corrected."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 458, "base": "kāmāvacararūpāyatanameṣāṃ mālambanam", "probably": "kāmāvacararūpāyatanam eṣām ālambanam"},
+    {"page": 458, "base": "pṛthagjanāryasāṃtānikāni'", "probably": "pṛthagjanāryasāṃtānikāni (stray mark)"},
+    {"page": 459, "base": "hetukarmabalābhyāṃ 'dharmatayā ca", "probably": "hetukarmabalābhyāṃ dharmatayā ca (stray mark)"},
+    {"page": 459, "base": "dharmāṇā mudbhūtavṛttitvāt", "probably": "dharmāṇām udbhūtavṛttitvāt"},
+    {"page": 459, "base": "pratipattāra eva ca //36//", "probably": "pratipattāra eva ca //39// (verse number; ९ read as ६, as also in the footnote numbering)"},
+    {"page": 460, "base": "kāśmī-ravaibhāṣikāṇāṃ", "probably": "kāśmīravaibhāṣikāṇāṃ"},
+    {"page": 460, "base": "nimīlite śāstarilokacakṣuṣi", "probably": "nimīlite śāstari lokacakṣuṣi"},
+    {"page": 460, "base": "Wadṛṣṭatattvairniravagrahaiḥ", "probably": "adṛṣṭatattvair niravagrahaiḥ (stray W)"}
+  ],
+  "notes": "MS sides 8.17a, 8.17b, 8.18b are clear and legible. Places checked on the images and kept as in Pradhan: śeṣaṃ manuṣyajam (8.17a l.7, MS agrees); nītyādisiddha (8.18b l.1, MS has nītyādi-; Pradhan fn says Y. seems to omit ādi, but Yaśomitra comments on the verse, not on this prose, so no basis to emend; Tib tshul du grub par could reflect nītyā siddha — worth a second look); MS 8.17a l.8 seems to read manuṣyāśrayam eva buddhopadeśasāmarthyena (buddha- not in Pradhan, Yaś, Tib lung gi mthus, or Paramārtha 正教), not adopted. vāyoḥ (Y. vāyau) kept: genitive is acceptable and MS seems to agree. kiṃ eṣa eva śāstrābhidharmo deśitaḥ is to be read śāstrā 'bhidharmo (instr. of śāstṛ; Tib ston pas bshad), no change of letters needed. The Tibetan alignment for s15057-s15059 and s15079-s15090 mixes D4090 with D4091/D4095 commentary passages; Xuanzang's rendering at s15060 belongs to the following question."
+}

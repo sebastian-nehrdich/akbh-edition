@@ -1,0 +1,46 @@
+{
+ "tag": "ch12_sakurabe1969",
+ "pages": [
+  57,
+  70
+ ],
+ "pages_read": [
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 70,
+   "printed_page": "一三六",
+   "note": "1",
+   "quote": "(1)……(1) 原文ではこの部分は、次のパラグラフの最初の文章の次に置かれている。両漢訳でもそうなっているようである。しかし、チベット訳の文章の順序の方が理解しやすいので、それに従った。",
+   "target": "AKBh",
+   "kind": "transposition",
+   "pradhan_page": 1,
+   "pradhan_line": 16,
+   "cited_ref": "",
+   "old": "ya evamātmaparahitapratipattisaṃpadā yuktastasmai nama skṛtyeti śirasā praṇipatya / yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti /",
+   "new": "yathārthamaviparītaṃ śāstīti yathārthaśāstā / anena parahitapratipattyupāyamasyāviṣkaroti / yathābhūtaśāsanācchāstā bhavannasau saṃsārapaṅkājjagadujjahāra na tvṛddhivarapradānaprabhāveṇeti / ya evamātmaparahitapratipattisaṃpadā yuktastasmai nama skṛtyeti śirasā praṇipatya /",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "The translation moves the gloss on yathārthaśāstā (yathārtham ... prabhāveṇeti) before the sentence 'ya evam ... śirasā praṇipatya', following the Tibetan sentence order against Pradhan and (apparently) both Chinese translations; adopted in the translation for readability ('それに従った'). Cf. Pradhan's own fn. 2 on this spot. Audit: 'new' now keeps our page-break split 'nama skṛtyeti' so that old/new differ only in order (the first pass silently joined it). Audit check of the rest of 57-70: pp. 57-63 are the study part (no AKBh text notes; quoted ādhipatyārtha indriyārthaḥ on p.62 agrees with Pradhan 38); pp. 64-67 title, 凡例, contents; p.69 notes 1-10 are interpretation, Chinese-translation remarks (n.2 Xuanzang lacks the phrase) or a correction of Wogihara's Yaśomitra (n.10, cārtheṣu) - not AKBh; p.70 n.2 interpretation only.",
+   "audit": "corrected"
+  }
+ ]
+}

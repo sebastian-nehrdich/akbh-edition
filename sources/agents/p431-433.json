@@ -1,0 +1,88 @@
+{
+  "chunk": "p431-433",
+  "proposals": [
+    {
+      "page": 432,
+      "pradhan": "asya svabhāvānāṃ tu kartavya ityādita eva",
+      "proposed": "anyasvabhāvānāṃ tu kartavya ityādita eva",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at image 8.1b line 1: after kṛto nirdeśaḥ / the MS clearly has अन्यस्वभावानां (anyasvabhāvānāṃ), then tu kartu(?) (Pradhan fn: Ms. drops vya).",
+        "tib": "rang bzhin gzhan rnams brjod par bya ste = 'the [qualities] of other nature must be explained': gzhan = anya.",
+        "xuanzang": "餘性功德今次當辯: 餘性 = anyasvabhāva.",
+        "paramartha": "別性類功德今當分別說: 別性類 = anyasvabhāva.",
+        "yasomitra": "y34574-5: jñānamayānāṃ jñānasvabhāvānāṃ ... kṛto nirdeśaḥ anyasvabhāvānāṃ tu samādhyādīnāṃ kartavyaḥ.",
+        "pradhan_fn": "p. 432 fn 1: Ms. drops vya (concerns kartavya, not this word).",
+        "other": "The sentence contrasts jñānamaya guṇas (done) with guṇas of another nature (to be done); asya has no referent."
+      },
+      "ms_ref": [{"side": "8.1b", "line": 1}],
+      "witnesses": {"MS": "anyasvabhāvānāṃ", "Tib": "rang bzhin gzhan rnams", "T1558": "餘性功德", "T1559": "別性類功德", "Yaś": "anyasvabhāvānāṃ tu samādhyādīnāṃ kartavyaḥ"},
+      "rationale": "All witnesses read anya-svabhāvānāṃ, which gives the needed contrast with jñānamayānāṃ guṇānāṃ; asya svabhāvānāṃ makes no sense. The base may reflect an OCR confusion of न्य/स्य in our transcription of Pradhan; if Pradhan printed anyasvabhāvānāṃ this entry reduces to a transcription slip."
+    },
+    {
+      "page": 433,
+      "pradhan": "nanu ca kṣaṇikatvātsarvaṃ cittamekāgraṃ dvitīyasya tasmādavikṣepa iti cet",
+      "proposed": "nanu ca kṣaṇikatvātsarvaṃ cittamekāgram / dvitīyasya tasmādavikṣepa iti cet",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 8.1b line 9 (right half): cittam ekāgraṃ dvitīyasya tasmād avikṣepa, written continuously with no daṇḍa (the MS punctuates sparsely, so no evidence either way).",
+        "tib": "skad cig ma yin pa'i phyir sems thams cad rtse gcig pa ma yin nam/ gal te gnyis pa de las rnam par mi g.yeng ba yin no zhe na: two separate clauses, a question ending at ekāgram, then a new 'if you say' clause.",
+        "xuanzang": "豈不諸心剎那滅故皆一境轉，何用等持？ then separately 若謂令心於第二念不散亂故須有等持: two sentences.",
+        "paramartha": "一切心剎那剎那滅故，皆是一類。 若汝言： 第二心從此境不散故，是一類。: two sentences.",
+        "yasomitra": "y34606 nanu ca kṣaṇikatvāt sarvaṃ cittam ekāgraṃ (with comment y34607-8), then separate pratīka y34609 dvitīyasya tasmād avikṣepa iti cet.",
+        "pradhan_fn": "none",
+        "other": "Without a stop, ekāgraṃ dvitīyasya can be wrongly construed together ('one-pointed towards the second')."
+      },
+      "ms_ref": [{"side": "8.1b", "line": 9}],
+      "witnesses": {"MS": "cittam ekāgraṃ dvitīyasya (no daṇḍa)", "Tib": "rtse gcig pa ma yin nam/ gal te gnyis pa ...", "T1558": "皆一境轉，何用等持？ 若謂令心於第二念不散亂", "T1559": "皆是一類。 若汝言：第二心", "Yaś": "nanu ca ... cittam ekāgraṃ. | dvitīyasya tasmād avikṣepa iti cet."},
+      "rationale": "The objection 'since every mind is momentary, is not every mind one-pointed?' is a complete rhetorical question; 'dvitīyasya tasmād avikṣepa iti cet' is the opponent's reply introducing a new clause. Yaśomitra comments on the two as separate pratīkas and all three translations divide here."
+    },
+    {
+      "page": 433,
+      "pradhan": "uktāni cākuśalāni dhyānānyapi 3 bhagavatā",
+      "proposed": "uktāni cākuśalānyapi dhyānāni bhagavatā",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at image 8.2a line 9 (raw image, row 6 right): after bījavat / uktāni the MS clearly has चाकुशलान्यपि (cākuśalāny api); the following word is dhyānā..., which I read as dhyānāni but the ink is blotted (OCR gives dhyānānyapi).",
+        "tib": "bcom ldan 'das kyis kyang bsam gtan mi dge ba dag kyang gsungs so: kyang after mi dge ba dag, i.e. 'even unwholesome dhyānas'.",
+        "xuanzang": "世尊亦說有惡靜慮: 亦 is ambiguous (sentence-level 'also').",
+        "paramartha": "故佛世尊亦說惡法為持訶那 ('called even bad dharmas dhyāna'): emphasis on the unwholesome; supports api with akuśala.",
+        "yasomitra": "y34688 pratīka: uktāni cākuśalāny api dhyānānīti.",
+        "pradhan_fn": "p. 433 fn 3: Y. cākuśalānyapi dhyānāni.",
+        "other": "The argument (kliṣṭasya kathaṃ dhyānatvam) needs 'the Lord called even unwholesome states dhyānas'; the concessive api belongs with akuśalāni."
+      },
+      "ms_ref": [{"side": "8.2a", "line": 9}],
+      "witnesses": {"MS": "cākuśalānyapi dhyānā(ni?)", "Tib": "bsam gtan mi dge ba dag kyang", "T1558": "亦說有惡靜慮", "T1559": "亦說惡法為持訶那", "Yaś": "uktāni cākuśalāny api dhyānāni"},
+      "rationale": "Yaśomitra's pratīka and the MS both put api after akuśalāni, and the Tibetan places kyang with mi dge ba; this gives the required sense 'even unwholesome ones were called dhyānas by the Lord'. Pradhan's placement of api after dhyānāni has no witness support (unless the MS has api twice, which I cannot confirm on the image)."
+    },
+    {
+      "page": 433,
+      "pradhan": "vicāraprītivarjitaṃ tṛtīyaṃ",
+      "proposed": "vicāraprītivarjitaṃ sukhavat tṛtīyaṃ",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at image 8.2b line 2: vicāravivarjitaṃ prītisukhavad dvitīyaṃ / vicāraprītivarjitaṃ tṛtīyaṃ / vicāraprītisukhavarjitaṃ caturtham iti: the MS, like Pradhan, has no sukhavat.",
+        "tib": "D4090-2: gsum pa ni dpyod pa dang dga' ba spangs la bde ba dang ldan pa yin no (= vicāraprītivarjitaṃ sukhavat tṛtīyam); D4091 likewise has ... dang ldan no.",
+        "xuanzang": "離二有樂 (paraphrase, but includes 有樂).",
+        "paramartha": "覺觀喜所離但有樂，是第三定: includes 有樂 = sukhavat.",
+        "yasomitra": "not commented (y34723-30 treat the aṅgas from the sūtra only).",
+        "pradhan_fn": "none",
+        "other": "The bhāṣya's pattern is: second = vicāra-varjita + prītisukhavat; third should be vicāraprīti-varjita + sukhavat; fourth all three varjita. Without sukhavat the third is not distinguished from a state with nothing left."
+      },
+      "ms_ref": [{"side": "8.2b", "line": 2}],
+      "witnesses": {"MS": "vicāraprītivarjitaṃ tṛtīyaṃ", "Tib": "dpyod pa dang dga' ba spangs la bde ba dang ldan pa", "T1558": "離二有樂", "T1559": "覺觀喜所離但有樂", "Yaś": "not commented"},
+      "rationale": "Both the Tibetan and Paramārtha (and in substance Xuanzang) have 'possessing sukha' for the third dhyāna, matching the parallel prītisukhavat of the second; the Sanskrit (Pradhan and the MS) lacks it, probably by early omission. Since the MS agrees with Pradhan, the addition rests on the translations only."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 433, "base": "yuganddhavāhitvād", "probably": "yuganaddhavāhitvād (Yaś y34663 yuganaddhavāhī; MS OCR yuganandavāhitvā-)"},
+    {"page": 433, "base": "kuśalamaikāgyraṃ", "probably": "kuśalamaikāgryaṃ (twice, s14332 and s14335)"},
+    {"page": 433, "base": "ekāgratāprasa-ṅgaḥ", "probably": "ekāgratāprasaṅgaḥ (line-break hyphen)"},
+    {"page": 432, "base": "kṛto nirdeśaḥ/ ⟦s14284⟧ asya svabhāvānāṃ", "probably": "anyasvabhāvānāṃ (possibly OCR of न्य as स्य; recorded also as a proposal)"}
+  ],
+  "notes": "MS for this stretch: 7.25b (end of ch. 7, good), 8.1b (good), 8.2a (heavily inked, binarised crops are hard; the raw image is better), 8.2b. The ch. 8 start is on 8.1b line 1. Rejected after checking: Y. 'kāraṇāt' additions at yata eva ca ... tata eva (Yaśomitra's gloss; MS and Tib lack it); Y. upapattilābhikam for upapattiprātilambhikam (p. 431, synonym, MS supports Pradhan); Ms. omission of -r- in pūrvanivāsānusmṛtirbhāvanā- (p. 431 fn 2, sandhi/slip). Tibetan D4090 alignment for s14283-s14284 and s14294-s14296 is shifted by a sentence."
+}

@@ -1,0 +1,85 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  274,
+  280
+ ],
+ "pages_read": [
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280
+ ],
+ "notes_seen": 14,
+ "items": [
+  {
+   "jp_page": 277,
+   "printed_page": "257",
+   "note": "2",
+   "quote": "(2) upapanna は AKVy, Shastri 本に従い upapadya に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 360,
+   "pradhan_line": 16,
+   "cited_ref": "世親釈 (AKBh, 360, 12; Pek, 27, a, 3; 玄奘, 125, a, 8; 真諦, 276, c, 10)",
+   "old": "trayo'pyupapannaparinirvāṇād",
+   "new": "trayo'pyupapadyaparinirvāṇād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Shastri"
+   ],
+   "stance": "emends",
+   "comment": "Note belongs to the 世親釈 section of c 九種不還 (marker on PDF p. 271). Pradhan's own fn 5: Y. omits trayo'pi and reads upapadya.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 277,
+   "printed_page": "257",
+   "note": "3",
+   "quote": "(3) navānām は真諦訳、西蔵訳、AKVy にない。玄奘訳は「三」とする。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 360,
+   "pradhan_line": 20,
+   "cited_ref": "世親釈 (AKBh, 360, 12)",
+   "old": "teṣāṃ punastrayāṇāṃ navānāṃ cānāgāmināṃ",
+   "new": "teṣāṃ punastrayāṇāṃ cānāgāmināṃ",
+   "already": false,
+   "evidence": [
+    "Paramārtha",
+    "Tib",
+    "Yaśomitra"
+   ],
+   "stance": "doubts",
+   "comment": "Marker at 九〔種〕 on PDF p. 272 (translation of 360.20). The book only reports that navānāṃ is absent in Paramārtha, Tib and AKVy (Xuanzang has 三); its translation keeps 九種. Exact form of 'new' (whether ca stays) is a guess.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 278,
+   "printed_page": "258",
+   "note": "7",
+   "quote": "(7) navānām は西蔵訳にも AKVy にもない。玄奘訳にはあるが、真諦訳にはない。",
+   "target": "uncertain",
+   "kind": "delete",
+   "pradhan_page": 361,
+   "pradhan_line": 1,
+   "cited_ref": "称友疏 (AKVy, 561, 16; Pek, 224, a, 6)",
+   "old": "teṣāmapi navānāṃ pratyekam",
+   "new": "teṣāmapi pratyekam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Paramārtha"
+   ],
+   "stance": "doubts",
+   "comment": "Marker in the 称友疏 translation (PDF p. 275, かの九〔種〕にも), but the note cites Xuanzang and Paramārtha, so it seems to concern the AKBh lemma teṣām api navānāṃ (361.1). Pradhan's own fn 1: Y. omits navānāṃ. Audit: kept as uncertain; the other notes of this 称友疏 block (4, 6, 8, 9, 10, 13) correct Wogihara's AKVy and were rightly left out, but note 7 cites Xuanzang and Paramārtha, which only makes sense for the AKBh lemma.",
+   "audit": "kept"
+  }
+ ]
+}

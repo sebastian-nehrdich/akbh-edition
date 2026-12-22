@@ -1,0 +1,88 @@
+{
+  "chunk": "p325-326",
+  "proposals": [
+    {
+      "page": 325,
+      "pradhan": "kṛtsnadhātuvairāgyāt ubhayasaṃyogaviyogaṃ",
+      "proposed": "kṛtsnadhātuvairāgyāt / ubhayasaṃyogaviyogaṃ",
+      "type": "punctuation",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image: 5.33b line 13 ends '... yadā dhātuṃ samatikrāmati / kṛtsnadhātuvairāgyāt /' with a daṇḍa after vairāgyāt; 5.34a line 3 begins 'ubhayasaṃyogaviyogaṃ pañcamaṃ kāraṇam āhur apare'. The MS thus separates kṛtsnadhātuvairāgyāt from the following sentence.",
+        "tib": "D4090 has 'khams mtha' dag las 'dod chags dang bral ba'i phyir' as a separate clause (aligned with s11159/s11164), and starts the next sentence with 'gnyis pa kun du sbyor ba dang bral ba rgyu lnga pa de smras pa'. So kṛtsna... is an ablative of reason, not part of the 'apare' sentence.",
+        "xuanzang": "言越界者，謂此界中煩惱等法皆全離故: total detachment explains dhātvatikrama; the 'apare' view (有立離俱繫亦是一緣) is a separate sentence.",
+        "paramartha": "若人出離界，由離欲一切界故，得二結相離，彼說是第五因: ambiguous, could connect 由離欲一切界故 with what follows.",
+        "yasomitra": "y26839-26846: 'yadā dhātuṃ samatikrāmatīti ... tadā parijñākhyāṃ labhata iti vākyaśeṣaḥ. kasmāt. kṛtsnadhātuvairāgyāt. kṛtsnasya dhātor vairāgyāt. na vikalīkaraṇamātratvāt'; then separately y26847 'ubhayasaṃyogavisaṃyogam iti ... tat pañcamaṃ kāraṇam āhur ābhidhārmikāḥ'.",
+        "pradhan_fn": "none at this place",
+        "other": "The argument: dhātvatikrama counts because the whole dhātu is abandoned (as opposed to mere vikalīkaraṇa). Running kṛtsnadhātuvairāgyāt into the 'apare' sentence makes it the cause of their fifth reason, which is not what it means."
+      },
+      "ms_ref": [{"side": "5.33b", "line": 13}, {"side": "5.34a", "line": 3}],
+      "witnesses": {"MS": "samatikrāmati / kṛtsnadhātuvairāgyāt / ubhayasaṃyogaviyogaṃ", "Tib": "khams mtha' dag las 'dod chags dang bral ba'i phyir / ... gnyis pa kun du sbyor ba dang bral ba rgyu lnga pa", "T1558": "言越界者，謂此界中煩惱等法皆全離故。有立離俱繫亦是一緣", "T1559": "由離欲一切界故，得二結相離，彼說是第五因", "Yaś": "kasmāt. kṛtsnadhātuvairāgyāt."},
+      "rationale": "kṛtsnadhātuvairāgyāt gives the reason why surpassing a dhātu earns the name parijñā, and belongs to the preceding sentence (yadā dhātuṃ samatikrāmati ... kṛtsnadhātuvairāgyāt). The MS sets a daṇḍa after it, Yaśomitra comments on it as the answer to 'kasmāt' before taking up the separate pratīka ubhayasaṃyogavisaṃyogam, and the Tibetan and Xuanzang keep it apart from the 'others' view. Pradhan has no daṇḍa there, so it reads as part of the apare sentence."
+    },
+    {
+      "page": 325,
+      "pradhan": "sa tu nāsya ubhayahetusamudghātāt",
+      "proposed": "sa tu nānya ubhayahetusamudghātāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.34a line 3 (end): 'sa tu nānya ubhayahe-' with a clear conjunct nya (न्य), not sya. (OCR 'sāmya'.)",
+        "tib": "de ni rgyu gnyi ga yang dag par bcom pa dang khams las yang dag par 'das pa las gzhan ma yin par mi brjod do: 'gzhan ma yin' = nānya(ḥ).",
+        "xuanzang": "此離俱繫與滅雙因及越界緣，用無別故…而不別說: 無別 = nānya.",
+        "paramartha": "此出離界不異拔除二因故: 不異 = nānya.",
+        "yasomitra": "y26855-26857: 'sa tu nānyad iti vistaraḥ. sa tūbhayasaṃyoga ubhayahetusamudghātāt ... dhātusamatikramāc ca nānyaḥ.'",
+        "pradhan_fn": "none",
+        "other": "nāsya ('not of him') gives no sense; the point is that the fifth reason is not different from (ablatives) the removal of both causes and the surpassing of the dhātu."
+      },
+      "ms_ref": [{"side": "5.34a", "line": 3}],
+      "witnesses": {"MS": "sa tu nānya ubhayahe(tu)", "Tib": "… las gzhan ma yin par", "T1558": "用無別故", "T1559": "不異拔除二因", "Yaś": "sa tu nānyad … nānyaḥ"},
+      "rationale": "The ablatives ubhayahetusamudghātāt dhātusamatikramāt need an adjective of difference: 'it is not other than the removal of both causes and the surpassing of the dhātu, so we do not state it [as a fifth reason]'. The MS reads nānya, and Yaśomitra (nānyad / nānyaḥ), the Tibetan (gzhan ma yin), Xuanzang (無別) and Paramārtha (不異) all agree. Pradhan's nāsya is a misreading."
+    },
+    {
+      "page": 325,
+      "pradhan": "yāvatsamudayadharmajñānakṣāntiṃ naiva samanvāgataḥ",
+      "proposed": "yāvat samudayadharmajñānakṣāntau naiva samanvāgataḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image, 5.34a line 5: 'yāvat samudayadharmajñānakṣāntau' (locative ending -ntau clearly written), followed on line 6 by 'naiva samanvāgataḥ'.",
+        "tib": "D4090 'kun 'byung ba la chos shes pa'i bzod pa la gnas pa'i bar du': 'staying in ... kṣānti', a locative of state.",
+        "xuanzang": "從初乃至集法忍時: 'at the time of' = locative.",
+        "paramartha": "乃至在集法忍: 在 = locative.",
+        "yasomitra": "y26866: 'āryo 'pi darśanamārgastho yāvat samudayadharmajñānakṣāṃtau.' y26867 'yāvacchabdena ... samudayadharmajñānakṣāṃtau ca naiva samanvāgataḥ'.",
+        "pradhan_fn": "p. 325 fn. 4: Y. °kṣāntau.",
+        "other": "The whole passage names stages by locatives (duḥkhe'nvayajñānakṣāntau, samudaye dharmajñāne, mārgānvayajñāne ...), and Yaśomitra's gloss shows the kṣānti itself is included ('samudayadharmajñānakṣāntau ca naiva samanvāgataḥ')."
+      },
+      "ms_ref": [{"side": "5.34a", "line": 5}],
+      "witnesses": {"MS": "yāvat samudayadharmajñānakṣāntau", "Tib": "kun 'byung ba la chos shes pa'i bzod pa la gnas pa'i bar du", "T1558": "乃至集法忍時", "T1559": "乃至在集法忍", "Yaś": "yāvat samudayadharmajñānakṣāṃtau"},
+      "rationale": "MS and Yaśomitra both read the locative kṣāntau, matching the locatives used for every other stage in this list. The Tibetan and both Chinese translations render a locative of state ('up to [being] in the kṣānti'). Pradhan's accusative kṣāntiṃ has no witness, and his own footnote records Y.'s kṣāntau."
+    },
+    {
+      "page": 325,
+      "pradhan": "prahīṇo'pyārūpyāvacareṇa paryavasthānenābhyāmeva",
+      "proposed": "parihīṇo'pyārūpyāvacareṇa paryavasthānenābhyāmeva",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image, 5.34a line 12: 'parijñābhyāṃ prahīṇo 'syārūpyāvacareṇa ...' The MS reads prahīṇo (no ri), so Pradhan follows the MS.",
+        "tib": "gzugs med pa na spyod pa'i kun nas dkris pas yongs su nyams pa yang gnyis po de dag dang ldan no: yongs su nyams pa = parihīṇa.",
+        "xuanzang": "從無學退起無色纏成二遍知: 退 = parihīṇa.",
+        "paramartha": "若退，由無色界上心惑，亦但與此二相應: 退.",
+        "yasomitra": "y26905-26906: 'parihīṇo 'pi. ārūpyāvacareṇety arhattvaprāptisaṃkalitayor ... ārūpyāvacareṇa kleśenārhattvāt parihāṇau punarlābhāt.'",
+        "pradhan_fn": "p. 325 fn. 10: Y. parihīṇo....",
+        "other": "Exact parallel two sentences earlier: 'parihīṇo'pi rūpāvacareṇa paryavasthānenaikayā'. One 'abandons' kleśas but 'falls' by a paryavasthāna; prahīṇa with the instrumental paryavasthānena gives no sense."
+      },
+      "ms_ref": [{"side": "5.34a", "line": 12}],
+      "witnesses": {"MS": "prahīṇo 'pyārūpyāvacareṇa", "Tib": "yongs su nyams pa yang", "T1558": "從無學退", "T1559": "若退", "Yaś": "parihīṇo 'pi. ārūpyāvacareṇeti"},
+      "rationale": "The sentence is about the arhat who falls back through an ārūpya-bound outburst and then has the two parijñās again, parallel to 'parihīṇo'pi rūpāvacareṇa paryavasthānena' just before. Yaśomitra's pratīka, the Tibetan (yongs su nyams pa) and both Chinese translations (退) all have 'fallen'. The MS prahīṇo is a scribal slip (haplography of ri)."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 325, "base": "dvabhyāmavarabhāgīyaprahāṇarūparāgakṣayaparijñābhyām", "probably": "dvābhyāmavarabhāgīyaprahāṇarūparāgakṣayaparijñābhyām (MS 5.34a l.12 dvābhyāṃ)"},
+    {"page": 325, "base": "kāraṇamanāgāmyahaṃtorekaiva", "probably": "kāraṇamanāgāmyarhatorekaiva (Y. pratīka anāgāmyarhator, y26909)"},
+    {"page": 326, "base": "pañca tu nai kaścillabhate", "probably": "pañca tu naiva kaścillabhate (Y. y26975 naiva kaścit pañca labhate; Tib. 'ga' yang med pa nyid do)"},
+    {"page": 325, "base": "prahīṇo 'yadi tatrānyena", "probably": "prahīṇo yadi tatrānyena (stray mark)"}
+  ],
+  "notes": "MS for this stretch: 5.33b (end of p. 325 opening, worn, OCR poor), 5.34a (good, covers s11164-s11181), 5.34b (damaged negative, covers p. 326; mostly illegible, not used). Pradhan brackets '[kaḥ katibhiḥ parijñābhiḥ samanvāgataḥ /]' as if supplied, but the MS has it (5.34a line 4, OCR 'kaḥ katibhiḥ parijñābh.. samanvāgataḥ'), as do Tib and both Chinese, so the brackets can be dropped. Not proposed (MS or Y. variants judged not better): MS ubhayasaṃyogaviyogaṃ vs Y. °visaṃyogam (synonyms; Pradhan follows MS, confirmed on 5.34a l.3); MS ekayā'varabhāgīyaprahāṇaṃ parijñayā (Pradhan fn 7/9, uncompounded, worse); Y. lābho 'py evam vs lābhe'pyevameva; Y. apūrvaṃ vs apūrvāṃ (Y.'s gloss apratilabdhapūrvāṃ supports the feminine); Y. kevalād ārūpyavairāgyāt without dhātu; Y. arhattvaprāpta vs arhattvaṃ prāpta; Y. samudayānvayajñāne / nirodhadharmajñāne compounds. Translation alignment is off by one segment in places (e.g. Tib for s11159 contains the text of s11161-s11164)."
+}

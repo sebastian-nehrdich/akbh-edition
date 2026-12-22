@@ -1,0 +1,533 @@
+{
+ "tag": "ch78_sakurabe_odani_honjo",
+ "pages": [
+  141,
+  154
+ ],
+ "pages_read": [
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154
+ ],
+ "notes_seen": 190,
+ "items": [
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "1",
+   "quote": "sātaṃ は平川索引により śātaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "caitasikaṃ sātaṃ veditaṃ",
+   "new": "caitasikaṃ śātaṃ veditaṃ",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "MS"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan's footnote 4 records Ms. śātaṃ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "3",
+   "quote": "kenāpi の前のダンダは後に移す。Pek, 'ga' shig gi は Der により 'ga' shig gis に訂正。",
+   "target": "AKBh",
+   "kind": "punctuation",
+   "pradhan_page": 439,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "adhyāropita eṣa pāṭhaḥ / kenāpi sarva",
+   "new": "adhyāropita eṣa pāṭhaḥ kenāpi / sarva",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "kenāpi construed with adhyāropita (Tib 'ga' shig gis).",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "5",
+   "quote": "pūrvikābhyas は AKVy により pūrvikābhyāṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "pūrvikābhyastādviśeṣāt",
+   "new": "pūrvikābhyāṃ tadviśeṣāt",
+   "already": false,
+   "evidence": [
+    "Yaśomitra"
+   ],
+   "stance": "emends",
+   "comment": "Our transcription reads 'tād' where Pradhan prints tad.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "6",
+   "quote": "tadvṛddhiḥ は AKVy により tadvṛddheḥ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "upekṣayaiva tadvṛddhiḥ/",
+   "new": "upekṣayaiva tadvṛddheḥ/",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 6: Y. tadvṛddheḥ.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "10",
+   "quote": "チベット訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 439,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "rūpāvacaraspraṣṭavyavijñānānutpattiriti",
+   "new": null,
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "suggests",
+   "comment": "Note 10 is anchored on p.138 at 色〔界〕繋の〔内に生ずる身の〕⑩所触に対する〔身〕識は生じない: the bracketed qualifier of the tangible ('arising inside the body') is supplied from the Tibetan. The book gives no Sanskrit, so 'new' is left empty; it implies Tib had a word absent from Pradhan's rūpāvacaraspraṣṭavya-.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "14",
+   "quote": "cakṣur yāvad eva spraṣṭavyam はチベット訳 (mig ji snyed pa)、玄奘 (諸所有眼乃至廣説)、真諦 (一切眼根乃至觸塵) により yāvad eva cakṣur yāvat spraṣṭavyam に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "cakṣuryāvadeva spraṣṭavyam",
+   "new": "yāvadeva cakṣuryāvat spraṣṭavyam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Sūtra quotation 'sāsravā dharmāḥ katame'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "15",
+   "quote": "virodhād iti cet, チベット訳、真諦訳、AKVy では virodha iti cet であることを示唆する。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 17,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "sūtrasya virodhāditi cet",
+   "new": "sūtrasya virodha iti cet",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Paramārtha",
+    "Yaśomitra"
+   ],
+   "stance": "suggests",
+   "comment": "",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "16",
+   "quote": "AKBh, cittasyaudārikasūkṣmayor, AKVy, vitarkavicārayor.",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 20,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "cittasyaudārikasūkṣmatayo virodhāt",
+   "new": "cittasyaudārikasūkṣmayor virodhāt",
+   "already": false,
+   "evidence": [
+    "other: book's citation of AKBh"
+   ],
+   "stance": "suggests",
+   "comment": "The note cites the AKBh reading as cittasyaudārikasūkṣmayor (vs AKVy vitarkavicārayor, cf. Pradhan fn 15); our transcription/Pradhan print has °sūkṣmatayo (sic). Implicit correction; uncertain whether intended. Note anchored in the 本論 translation at 心の麁大さ(尋)と微細さ(伺)とはあいいれない.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "256",
+   "note": "17",
+   "quote": "doṣāvacanāc, 玄奘訳 (不能説過故)、真諦訳 (不説此義中過失故)。しかしチベット訳 (nyes pa smos pa'i phyir) は doṣavacanāc であったことを示唆する。AKVy は先ず doṣavacanāc として注釈し、その後に doṣāvacanāc と誦する伝承のあったことを述べている。AKBh 脚注16参照。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 439,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "doṣāvacanācca",
+   "new": "doṣavacanācca",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "doubts",
+   "comment": "Translation keeps doṣāvacanāc (with both Chinese); note only reports Tib and AKVy support doṣavacanāc.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "257",
+   "note": "20",
+   "quote": "-vyavasthānāt は -vyavasthāpanam とあるべきか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 440,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "tadapakarṣeṇottaradhyānavyavasthāpanāt",
+   "new": "tadapakarṣeṇottaradhyānavyavasthāpanam",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "suggests",
+   "comment": "Note anchored at 'のちの〔三〕静慮を立てるのである' (=440.1-2 tadapakarṣeṇottaradhyānavyavasthāpanāt); the note's lemma '-vyavasthānāt' apparently misquotes Pradhan's -vyavasthāpanāt. Translation renders it as a main statement.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 142,
+   "printed_page": "257",
+   "note": "21",
+   "quote": "prajñāntam はチベット訳 (mngon pa)、玄奘訳 (施設)、真諦訳 (立) からすれば prajñaptāḥ とすべきか。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 440,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 439,1 (本論 section heading)",
+   "old": "yāvantaḥ prajñāntam",
+   "new": "yāvantaḥ prajñaptāḥ",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Pradhan's print (OCR) seems to read prajñāvantam; our transcription prajñāntam, as the book cites.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "262",
+   "note": "3 (内等浄 本論)",
+   "quote": "avasthāviśeṣo hi はチベット訳、両漢訳、AKVy により avasthāviśeṣo 'pi hi と訂正。安慧釈 (To, 530b1) には「別法だけでなく、心のなかにある特殊な位と呼ばれるものも心所である、と〔かれらは〕言う。」とある。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 440,
+   "pradhan_line": 12,
+   "cited_ref": "AKBh, 440.5",
+   "old": "avasthāviśeṣo 6 hi nāma",
+   "new": "avasthāviśeṣo 'pi hi nāma",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha",
+    "Yaśomitra",
+    "Pradhan's own note",
+    "other: Sthiramati"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 6: Y. adds api. Our transcription contains the footnote numeral '6'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "262",
+   "note": "5 (内等浄 本論)",
+   "quote": "真諦訳により補う。",
+   "target": "uncertain",
+   "kind": "insert",
+   "pradhan_page": 440,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 440.5",
+   "old": "natveṣa śāstrasiddhāntaḥ",
+   "new": "natveṣa abhidharmaśāstrasiddhāntaḥ",
+   "already": false,
+   "evidence": [
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation: しかし、これは〔阿毘達磨〕⑤論書の宗とするところでない; 〔阿毘達磨〕 supplied from Paramārtha. The book does not say the Sanskrit should be changed; 'new' is our reconstruction of what the supplement implies.",
+   "audit": "added"
+  },
+  {
+   "jp_page": 145,
+   "printed_page": "263",
+   "note": "2 (喜 本論)",
+   "quote": "〔 〕内はチベット訳、両漢訳により補う。katham icchanti nikāyāntarīyāḥ. とでもあったか。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 440,
+   "pradhan_line": 14,
+   "cited_ref": "AKBh, 440,13",
+   "old": "yathecchanti nikāyāntarīyāḥ dharmāntarameva",
+   "new": "yathecchanti nikāyāntarīyāḥ / katham icchanti nikāyāntarīyāḥ / dharmāntarameva",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "suggests",
+   "comment": "Translation adds 〔他の部派の人々はどのように認めるのか。〕 from Tib and both Chinese versions.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 147,
+   "printed_page": "267",
+   "note": "3 (不動 本論)",
+   "quote": "nirvāta- は AKVy により nivāta- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 441,
+   "pradhan_line": 19,
+   "cited_ref": "AKBh, 441,10",
+   "old": "nirvātapradīpanidarśanād",
+   "new": "nivātapradīpanidarśanād",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 12: Y. nivāta.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 148,
+   "printed_page": "268",
+   "note": "2",
+   "quote": "pravido は Gokhale 本により ca vido に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 2,
+   "cited_ref": "AKBh, 441,18",
+   "old": "upekṣā pravido 1 dhyānopapattiṣu",
+   "new": "upekṣā ca vido dhyānopapattiṣu",
+   "already": false,
+   "evidence": [
+    "other: Gokhale"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 12; Pradhan fn 1: G. ca vido.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 148,
+   "printed_page": "268",
+   "note": "3",
+   "quote": "-dhyānotpattau は dhyānopapattau に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 3,
+   "cited_ref": "AKBh, 441,18",
+   "old": "prathamadhyānotpattau",
+   "new": "prathamadhyānopapattau",
+   "already": false,
+   "evidence": [
+    "parallel"
+   ],
+   "stance": "emends",
+   "comment": "Parallel with dvitīya-/tṛtīya-/caturthadhyānopapattau.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 148,
+   "printed_page": "268",
+   "note": "4",
+   "quote": "asya vijñāna- は anyavijñāna- に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 5,
+   "cited_ref": "AKBh, 441,18",
+   "old": "sukhaṃ nāstyasya vijñānakāyābhāvāt",
+   "new": "sukhaṃ nāstyanyavijñānakāyābhāvāt",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Translation: 他の〔五〕識身はないから.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 149,
+   "printed_page": "270",
+   "note": "3",
+   "quote": "cāvijñaptiṃ は平川索引およびチベット訳と両漢訳により ca vijñaptiṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 8,
+   "cited_ref": "AKBh, 442,7",
+   "old": "kathaṃ cāvijñapti samutthāpayanti",
+   "new": "kathaṃ ca vijñaptiṃ samutthāpayanti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "Tib",
+    "Xuanzang",
+    "Paramārtha"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan prints cāvijñaptiṃ; our transcription lacks the anusvāra.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "274",
+   "note": "4",
+   "quote": "vā はチベット訳、AKVy により 'pi に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 442,
+   "pradhan_line": 21,
+   "cited_ref": "AKBh, 442,17",
+   "old": "parihāṇito vā 5 hānabhāgīyam",
+   "new": "parihāṇito 'pi hānabhāgīyam",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 5: Y. api.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "274",
+   "note": "6",
+   "quote": "utpadyamāno は AKVy に従って upapadyamāno に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 443,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 442,17",
+   "old": "brahmaloka utpadyamāno labhate",
+   "new": "brahmaloka upapadyamāno labhate",
+   "already": false,
+   "evidence": [
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 5 (p.443): Y. upapadyamāno. Note anchored at 梵界に生まれる者は.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 151,
+   "printed_page": "274",
+   "note": "7",
+   "quote": "punaḥ はチベット訳、AKVy により除く。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 443,
+   "pradhan_line": 4,
+   "cited_ref": "AKBh, 442,17",
+   "old": "tasmāt punaḥ kāmadhātāvupapadyamāno",
+   "new": "tasmāt kāmadhātāvupapadyamāno",
+   "already": false,
+   "evidence": [
+    "Tib",
+    "Yaśomitra",
+    "Pradhan's own note"
+   ],
+   "stance": "emends",
+   "comment": "Pradhan fn 7: Y. omits punaḥ. Our transcription reads kāmadhātāvupapadyamāno where Pradhan prints °utpadyamāno.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 154,
+   "printed_page": "280",
+   "note": "1",
+   "quote": "upapadyante は utpadyante に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 443,
+   "pradhan_line": 13,
+   "cited_ref": "AKBh, 443,13",
+   "old": "katyupapadyante",
+   "new": "katyutpadyante",
+   "already": false,
+   "evidence": [
+    "conjecture"
+   ],
+   "stance": "emends",
+   "comment": "Note anchored at いくばく〔の等至〕が生起するか (443.13 katyupapadyante); the image reads 'upapadyante' (OCR gave 'upadyante'). Following text has ṣaḍutpadyante.",
+   "audit": "corrected"
+  },
+  {
+   "jp_page": 154,
+   "printed_page": "280",
+   "note": "7",
+   "quote": "evaṃ は平川索引および Gokhale 本により ekaṃ に訂正。",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 444,
+   "pradhan_line": 11,
+   "cited_ref": "AKBh, 443,13",
+   "old": "evaṃ cādharaśuddhakam",
+   "new": "ekaṃ cādharaśuddhakam",
+   "already": false,
+   "evidence": [
+    "Hirakawa index",
+    "other: Gokhale"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 16b; translation そして一つの下の浄も.",
+   "audit": "kept"
+  }
+ ]
+}

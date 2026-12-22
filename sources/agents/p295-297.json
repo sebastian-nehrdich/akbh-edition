@@ -1,0 +1,106 @@
+{
+  "chunk": "p295-297",
+  "proposals": [
+    {
+      "page": 295,
+      "pradhan": "kiṃ punaridamatītānāgatamucyate",
+      "proposed": "kiṃ punar idam atītānāgataṃ dravyato",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 5.14b line 7 (right half): the MS clearly writes 'kiṃ punar idam atīta(-ga-)nāgataṃ dravyat(o) 'sty atha nā(sti?)' — the akṣaras द्रव्य are unambiguous; there is no 'ucyate'. Pradhan's fn. 1 ('Ms. nāgataṃ ucyate') misreads this.",
+        "tib": "ci 'das pa dang ma 'ongs pa 'di rdzas su yod dam 'on te med — 'rdzas su yod' = dravyato 'sti.",
+        "xuanzang": "應辯諸事過去未來，為實有無 — 'really (實) existent or not'.",
+        "paramartha": "過去未來為實有物、為假名有 — '實有物' = dravyato 'sti.",
+        "yasomitra": "not quoted; but y24877-8 discusses the atītānāgata vastu and the whole following debate (y25113 'na tu punar dravyata evaṃ bhavati') turns on dravyato 'stitva.",
+        "pradhan_fn": "fn. 1: Ms. नागतं उच्चते (Pradhan's reading of the MS).",
+        "other": "Pradhan's text 'idam atītānāgatam ucyate 'sty atha na' is unconstruable (ucyate has no predicate); the question is whether past and future exist as real entities, as the immediately following 'yady asti ... atha nāsti' and the later 'yady atītam api dravyato 'sti' (p. 297) show."
+      },
+      "ms_ref": [{"side": "5.14b", "line": 7}],
+      "witnesses": {"MS": "atītā(ga)nāgataṃ dravyato 'sty atha na", "Tib": "rdzas su yod dam 'on te med", "T1558": "為實有無", "T1559": "為實有物、為假名有"},
+      "rationale": "The MS, read on the image, has dravyato where Pradhan prints ucyate, and all three translations render 'exists as a real substance'. 'ucyate 'sty atha na' gives no syntax; 'kiṃ punar idam atītānāgataṃ dravyato 'sty atha na' is the question that the following dilemma (yady asti ... atha nāsti) answers."
+    },
+    {
+      "page": 297,
+      "pradhan": "dvitīyasyādhvasaṃkaraḥ",
+      "proposed": "dvitīyasyāpy adhvasaṃkaraḥ",
+      "type": "omission",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 5.16a line 5 (left): 'dvitīyasya' followed by a damaged/ink-blotted akṣara or two before '(-a)dhvasaṃkaraḥ prāpnoti'; there is room for 'āpy a-', but the blotted part is not clearly legible. OCR 'dvitīyaṃcā'.",
+        "tib": "gnyis pa'i yang thams cad la ... dus 'chol bar 'gyur te — 'gnyis pa'i yang' = dvitīyasyāpi.",
+        "xuanzang": "第二所立世相雜亂 — no particle (no help).",
+        "paramartha": "於第二，三世義相雜 — no help.",
+        "yasomitra": "y24979 pratīka: 'dvitīyasyāpi bhadantaghoṣakasyāpi adhvasaṃkaraḥ prāpnoti'.",
+        "pradhan_fn": "none",
+        "other": "Parallel in the next sentence: 'caturthasyāpy ekasminn evādhvani' (Yaś y24994 'caturthasyāpi'; Tib 'bzhi pa'i yang'). After the first view is rejected (sāṃkhyapakṣe nikṣeptavyaḥ), 'api' marks the second as also faulty."
+      },
+      "ms_ref": [{"side": "5.16a", "line": 5}],
+      "witnesses": {"MS": "dvitīyasya[blotted]dhvasaṃkaraḥ", "Tib": "gnyis pa'i yang", "T1558": "第二", "T1559": "於第二", "Yaś": "dvitīyasyāpi bhadantaghoṣakasyāpi adhvasaṃkaraḥ prāpnoti"},
+      "rationale": "Yaśomitra's pratīka and the Tibetan both have 'api', and the parallel 'caturthasyāpi' shows the pattern of the refutation series. The MS has a damaged spot exactly here that can accommodate 'āpy'."
+    },
+    {
+      "page": 297,
+      "pradhan": "sarvasya sarvvakṣaṇayogāt",
+      "proposed": "sarvasya sarvalakṣaṇayogāt",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 5.16a line 5 (right): '...prāpnoti / sarvasya sarvakṣaṇayo(gāt)' — the MS itself omits 'la' (haplography after 'sarva-'); Pradhan follows it.",
+        "tib": "thams cad la mtshan nyid thams cad dang ldan pa'i phyir — 'mtshan nyid' = lakṣaṇa: 'because everything is connected with all characteristics'.",
+        "xuanzang": "三世皆有三世相故 — 相 = lakṣaṇa.",
+        "paramartha": "一切世與一切相相應故 — 一切相 = sarvalakṣaṇa.",
+        "yasomitra": "y24987 'ekaikasya trilakṣaṇayogāt atīto 'nāgato vartamānaś ca prāpnoti'.",
+        "pradhan_fn": "none",
+        "other": "Ghoṣaka is the lakṣaṇānyathika: a dharma in one time is aviyukta from the other two lakṣaṇas (p. 296). 'kṣaṇa' (moment) makes no sense here; the objection is that every dharma has all three time-characteristics."
+      },
+      "ms_ref": [{"side": "5.16a", "line": 5}],
+      "witnesses": {"MS": "sarvasya sarvakṣaṇayo(gāt)", "Tib": "mtshan nyid thams cad dang ldan pa'i phyir", "T1558": "皆有三世相", "T1559": "與一切相相應", "Yaś": "ekaikasya trilakṣaṇayogāt"},
+      "rationale": "The adhvasaṃkara objection against the lakṣaṇānyathika rests on every dharma being joined with all (three) lakṣaṇas, as Tibetan, both Chinese versions and Yaśomitra's gloss show. 'sarvakṣaṇa' is a haplographic scribal slip (sarva-la-kṣaṇa) taken over by Pradhan."
+    },
+    {
+      "page": 297,
+      "pradhan": "yadyatītamapi dravyato'styanāgatamiti",
+      "proposed": "yady atītam api dravyato 'sty anāgatam api",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 5.16a line 12 (left): '(atī)tam api dravyato 'sty anāgatam iti / kasmāt tad atītam...' — the MS has 'iti', which Pradhan follows.",
+        "tib": "gal te 'das pa yang rdzas su yod la ma 'ongs pa yang rdzas su yod na — 'ma 'ongs pa yang' = anāgatam api.",
+        "xuanzang": "若去來世體亦實有 — both together with 亦; no 'iti' (weak support).",
+        "paramartha": "若法已過去，由物類實有，未來亦爾 — 未來亦爾 = anāgatam api.",
+        "yasomitra": "not commented.",
+        "pradhan_fn": "fn. 7: Y. seems to be अतीतमनागतम्.",
+        "other": "'iti' here has no function: the question 'kasmāt tad atītam ity ucyate 'nāgatam iti vā' follows directly as the apodosis; the correlative 'atītam api ... anāgatam api' is the natural construction."
+      },
+      "ms_ref": [{"side": "5.16a", "line": 12}],
+      "witnesses": {"MS": "anāgatam iti", "Tib": "ma 'ongs pa yang rdzas su yod na", "T1558": "若去來世體亦實有", "T1559": "未來亦爾"},
+      "rationale": "Tibetan and Paramārtha both render 'the future also', and 'atītam api ... anāgatam api' gives the expected correlative; the MS 'iti' (likely a misreading of 'api' in a hooked script, mi-ti for ma-pi) leaves the conditional without proper syntax. The MS is clear, so the change rests on the translations."
+    },
+    {
+      "page": 297,
+      "pradhan": "pūrvāparamapekṣyānyo'nya ucyate avasthāntarato na dravyāntarataḥ",
+      "proposed": "pūrvāparam apekṣyānyo 'nya ucyate",
+      "type": "addition",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 5.16a lines 3-4: line 3 ends '...apekṣyānyo 'nya ucyate / avasthānta-', line 4 begins '-rato dravyāntarataḥ yathaikā strī...' (without 'na', as Pradhan fn. 2 notes). So the MS has the phrase (minus na).",
+        "tib": "snga ma dang phyi ma la ltos nas gzhan dang gzhan zhes brjod de / dper na bud med gcig la ma zhes kyang bya ... — no rendering of 'avasthāntarato na dravyāntarataḥ' (whereas for Vasumitra it has 'gnas skabs gzhan gyi sgo nas gzhan dang gzhan zhes ston gyi rdzas gzhan gyi sgo nas ni ma yin').",
+        "xuanzang": "前後相待立名有異，如一女人名母名女 — no 'by difference of state, not of substance' (contrast Vasumitra: 由位有別非體有異).",
+        "paramartha": "觀前觀後說異異。譬如一女 — no equivalent (contrast Vasumitra: 由位異故異，不由物異故異).",
+        "yasomitra": "y24964 pratīka ends 'pūrvāparam apekṣyānyonya ucyata iti'; after the example he glosses 'pūrvāparāpekṣayā na dravyāṃtarataḥ' (y24974), i.e. not 'avasthāntarataḥ'.",
+        "pradhan_fn": "fn. 2: Ms. drops न.",
+        "other": "The phrase is verbatim the Vasumitra formula from the paragraph just before; for Buddhadeva it would erase the distinction between the third and fourth views, which Vasubandhu goes on to judge differently."
+      },
+      "ms_ref": [{"side": "5.16a", "line": 3}, {"side": "5.16a", "line": 4}],
+      "witnesses": {"MS": "ucyate avasthāntarato dravyāntarataḥ", "Tib": "snga ma dang phyi ma la ltos nas gzhan dang gzhan zhes brjod de", "T1558": "前後相待立名有異", "T1559": "觀前觀後說異異", "Yaś": "pūrvāparam apekṣyānyonya ucyata iti ... pūrvāparāpekṣayā na dravyāṃtarataḥ"},
+      "rationale": "None of the three translations has 'avasthāntarato na dravyāntarataḥ' for Buddhadeva although all render it for Vasumitra, and the phrase assigns Vasumitra's criterion (avasthā) to the anyathānyathika. It looks like a carry-over from the preceding paragraph in the MS tradition (the MS even garbles it, without 'na'). Yaśomitra's 'na dravyāntarataḥ' may show he had some such clause, hence only possible."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 297, "base": "anyathānthiko bhadantabuddhadevaḥ", "probably": "anyathā'nyathiko bhadantabuddhadevaḥ"},
+    {"page": 297, "base": "kāritreṇa vya15 vasthitā", "probably": "kāritreṇa vyavasthitā (Pradhan line number 15 intruded)"},
+    {"page": 297, "base": "nityamasti20 tvābhyupagamāt", "probably": "nityamastitvābhyupagamāt (line number 20 intruded)"}
+  ],
+  "notes": "MS sides 5.14b-5.16b are legible. Checked on the images: 5.14b l.7 (dravyato), 5.15a l.10 (MS has 'ye tu kecid asti', so Tib 'cung zad cig ni yod' does not justify kiṃcid), 5.16a ll.3-5, 12. Not proposed: viśadaṃ (MS viṣadaṃ, orthographic); phaladānapratigrahaṇam (MS; Yaś pratīka 'phaladānapratigraha' is merely different); duhitā veti vs Yaś/D ceti; the asaṃskṛta mentioned by Paramārtha and one Tib recension (D4091) in the definition of sarvāstivādin is absent from MS and D4090. The Tibetan rows tagged D4091/D4095 are commentary recensions mixed in by the aligner; I relied on the D4090 rows. Pradhan's inline numerals 5/10/15/20 on p. 297 are line numbers, not footnote markers."
+}

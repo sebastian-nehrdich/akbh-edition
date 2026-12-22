@@ -1,0 +1,15 @@
+{"tag": "ch12_genten", "pages": [365, 378], "pages_read": [365,366,367,368,369,370,371,372,373,374,375,376,377,378], "notes_seen": 8,
+ "items": [
+  {"jp_page": 369, "printed_page": "367", "note": "1",
+   "quote": "（1） 原文にある evamatīte という句は他のどの本にも見えず、意味も理解し難いので、誤って挿入されたものと考えて削除する。",
+   "target": "AKBh", "kind": "delete", "pradhan_page": 85, "pradhan_line": 23, "cited_ref": "",
+   "old": "anāgatā naiva sabhāgahetuḥ / evamatīte /", "new": "anāgatā naiva sabhāgahetuḥ /", "already": false,
+   "evidence": ["Tib", "Xuanzang", "Paramārtha", "conjecture"], "stance": "emends",
+   "comment": "Deleted because absent from all other versions (translations/commentaries) and unintelligible; the book takes it as an erroneous insertion."},
+  {"jp_page": 372, "printed_page": "368", "note": "6",
+   "quote": "（6） 原文は tadyathā śāliryavādīnām「例えば稲は麦などの〔同類因で無い〕如くである」の意味に読まれるが、前後の関係と三訳とから tadyathā śāliyavādīnām と訂正して、訳文の如く解されなければならない。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 88, "pradhan_line": 5, "cited_ref": "",
+   "old": "tadyathā śāliryavādīnāṃ", "new": "tadyathā śāliyavādīnāṃ", "already": false,
+   "evidence": ["Xuanzang", "Paramārtha", "Tib", "conjecture"], "stance": "emends",
+   "comment": "Book prints -ām (note citation form); our text has -āṃ before mā. Compound śāli-yava-ādīnām instead of nominative śāliḥ + yavādīnām; supported by context and the three translations."}
+ ]}

@@ -1,0 +1,67 @@
+{
+ "tag": "ch4_funahashi",
+ "pages": [
+  407,
+  420
+ ],
+ "pages_read": [
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420
+ ],
+ "notes_seen": 16,
+ "items": [
+  {
+   "jp_page": 411,
+   "printed_page": "三九七",
+   "note": "1",
+   "quote": "第七〔の綺語〕はそこ〔なる北洲〕において自らとしてもある。綺語(1)は現行としてもある。… 註(1) 平川索引のように a の否定語を削る。",
+   "target": "AKBh",
+   "kind": "delete",
+   "pradhan_page": 252,
+   "pradhan_line": 22,
+   "cited_ref": "梵文二五三頁一行 (marker printed beside the following line; passage is Pradhan 252.22)",
+   "old": "asaṃbhinnapralāpaḥ saṃmukhībhāvato'pyasti",
+   "new": "saṃbhinnapralāpaḥ saṃmukhībhāvato'pyasti",
+   "already": false,
+   "evidence": [
+    "Hirakawa index"
+   ],
+   "stance": "emends",
+   "comment": "Delete the negative a- of asaṃbhinnapralāpaḥ, following Hirakawa's index: the seventh path (saṃbhinnapralāpa) is present among the Uttarakurus also as actual (saṃmukhībhāvato 'pi). Pradhan fn. 13 reports MS. ...mapyatrāsaṃbhinna..., i.e. the a- arises from sandhi misdivision of svayam apy atra + saṃbhinna. Note text on PDF p.416.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 416,
+   "printed_page": "四〇二",
+   "note": "text",
+   "quote": "邪婬によっては妻に〔自分の外に〕敵対者がある者となり",
+   "target": "uncertain",
+   "kind": "replace",
+   "pradhan_page": 254,
+   "pradhan_line": 2,
+   "cited_ref": "梵文二五四頁一行",
+   "old": "sa saṃpannadāraḥ",
+   "new": "sa sapatnadāraḥ",
+   "already": false,
+   "evidence": [
+    "other: Pradhan's printed text (स सपत्नदारः) and D (fn. 2)"
+   ],
+   "stance": "suggests",
+   "comment": "REMOVED: not a position of Funahashi against Pradhan. His translation (妻に敵対者がある者) agrees with Pradhan's print स सपत्नदारः (254.2); only our e-text misreads it as 'sa saṃpannadāraḥ'. That is an e-text transcription error to fix separately (old 'sa saṃpannadāraḥ' -> 'sa sapatnadāraḥ'), not a Funahashi emendation.",
+   "audit": "removed"
+  }
+ ],
+ "audit_note": "Second reader. Notes (1)-(12) on pp.409-410 belong to the 称友疏 sections (markers on pp.401-408): (3) Yaśomitra's ca vs vā of AKBh/Tib, (6)(7)(11) supplied from Tib, (8) Wogihara atīraṇāt, (10)(12) Tib readings -> all concern the Vyākhyā, not recorded. Notes (2)-(4) on p.416 also mark the 称友疏 section (pp.414-415: a- of asaṃvaranirmuktāḥ lemma, iti from Tib, Tib 乃至或は第四地) -> Vyākhyā, not recorded. Sanskrit forms quoted in the AKBh translation (saṃmukhī-bhāva, samanvāgama-bhāva, paritāpana, lābha, yad-bhūmy-āśrayam...śīlam, itthaṃtvaṃ) agree with Pradhan. Pages 419 blank, 420 duplicates 418."
+}

@@ -1,0 +1,130 @@
+{
+  "chunk": "p049-051",
+  "proposals": [
+    {
+      "page": 50,
+      "pradhan": "ya ājñātendriyeṇa sa-manvāgataḥ so'vaśyamekādaśabhiḥ",
+      "proposed": "ya ājñendriyeṇa samanvāgataḥ so'vaśyamekādaśabhiḥ",
+      "type": "wrong word",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.10b line 10 (end of line): the MS also reads ya ājñātendriyeṇa sa(manvāgataḥ), continued on 2.12a line 2 (manvāgataḥ so 'vaśyam ekādaśabhiḥ ... ājñendriyeṇa ca). So Pradhan follows the MS here; the slip is probably the scribe's, prompted by the gloss ājñātendriyam just before.",
+        "tib": "gang zhig kun shes pa'i dbang po dang ldan pa de ni ... kun shes pa'i dbang po dang bcu gcig dang ldan no (D4090 62b9) = ājñendriya; the next sentence switches to kun shes pa dang ldan pa'i dbang po (ājñātāvīndriya).",
+        "xuanzang": "Treats the two faculties in reverse order (具知根 first, 已知根 second), so it does not settle the wording, but it confirms that two distinct faculties are taken in turn.",
+        "paramartha": "若人與知根相應，此人必與十一根相應 ... 知根為第十一; then 與知已根相應亦爾. 知根 = ājñendriya.",
+        "yasomitra": "y6156 pratīka: 'ya ājñendriyeṇa so 'vaśyam ekādaśabhir iti', then explains ājñendriyavān phalasthaḥ śaikṣaḥ.",
+        "pradhan_fn": "fn4-5 on p. 51 (MS omits samanvāgataḥ, drops jñā) concern the neighbouring words, not this one.",
+        "other": "The sentence ends 'ājñendriyeṇa ca', and the next one says 'evam ājñātāvīndriyeṇāpi, taireva daśabhir ājñātāvīndriyeṇa ca'. The subject must be the ājñendriya possessor; with ājñātendriya (= ājñātāvīndriya per s1844) the eleventh member would be wrong and the 'evam' sentence would be a repetition."
+      },
+      "ms_ref": [{"side": "2.10b", "line": 10}, {"side": "2.12a", "line": 2}],
+      "witnesses": {"MS": "ya ājñātendriyeṇa sa|manvāgataḥ", "Tib": "kun shes pa'i dbang po dang ldan pa", "T1559": "與知根相應", "T1558": "若成具知根 (order reversed)", "Yaś": "ya ājñendriyeṇa so 'vaśyam ekādaśabhir iti (y6156)"},
+      "rationale": "The two kārikā faculties (ājñā- and ājñāta-indriya) are taken one after the other. The first sentence lists eleven faculties ending in ājñendriyeṇa ca, and the second extends this with evam ājñātāvīndriyeṇāpi. So the first must be about the possessor of ājñendriya, as Yaśomitra's pratīka, the Tibetan and Paramārtha read. The MS error was probably triggered by the gloss ājñātendriyam just before."
+    },
+    {
+      "page": 50,
+      "pradhan": "apratiṣiddhāsvavasthāsu yathoktasamanvāgato veditavyaḥ",
+      "proposed": "apratiṣiddhāsvavasthāsu yathoktasamanvāgamo veditavyaḥ",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.11a line 8 (right half): clearly यथोक्तसमन्वागमो वेदितव्यः, i.e. samanvāgamo.",
+        "tib": "ma bkag pa'i gnas skabs dag tu ni ji skad bshad pa dang ldan par rig par bya'o: ldan par can render either the person or the state; ambiguous.",
+        "xuanzang": "於非遮位應知如前，所說諸根皆定成就: renders the state (成就), not a person; slightly favours samanvāgamaḥ.",
+        "paramartha": "於非遮位中如前所說，應知與餘根相應: ambiguous.",
+        "yasomitra": "y6056 pratīka: 'apratiṣiddhāsv avasthāsu yathoktasamanvāgamo veditavya iti'.",
+        "pradhan_fn": "none",
+        "other": "The sentence is about states (avasthāsu), not a particular person: 'in the states not excluded, possession is to be understood as stated'. The preceding sentences have plural subjects (samanvāgatāḥ), so a singular samanvāgato without a subject is awkward."
+      },
+      "ms_ref": [{"side": "2.11a", "line": 8}],
+      "witnesses": {"MS": "yathoktasamanvāgamo veditavyaḥ", "Tib": "ji skad bshad pa dang ldan par rig par bya'o", "T1558": "所說諸根皆定成就", "T1559": "應知與餘根相應", "Yaś": "yathoktasamanvāgamo veditavya iti (y6056)"},
+      "rationale": "Both the MS (checked on the image) and Yaśomitra's pratīka read samanvāgamo. The abstract noun fits the locative 'in the states not excluded', while Pradhan's samanvāgato has no subject after a series of plural subjects. Pradhan's reading looks like a normalisation toward the surrounding samanvāgataḥ."
+    },
+    {
+      "page": 50,
+      "pradhan": "ājñāsyāmīndriyeṇa pṛthagjanaphalasthānasamanvāgatāḥ",
+      "proposed": "ājñāsyāmīndriyeṇa pṛthagjanaphalasthā na samanvāgatāḥ",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at 2.11a line 7 (right half): पृथग्जनफलस्थानसमन्वागताः in scriptio continua, so it is open to either division; the akṣaras agree with Pradhan.",
+        "tib": "kun shes par byed pa'i dbang po dang ni so so'i skye bo dang /_'bras bu la gnas pa dag dang mi ldan no: 'bras bu la gnas pa = phalastha (those abiding in a fruit), and mi ldan = na samanvāgata.",
+        "xuanzang": "初無漏根，一切異生及已住果定不成就: 已住果 = phalastha.",
+        "paramartha": "凡夫及至得果人，與未知欲知根不相應.",
+        "yasomitra": "y6051 pratīka 'pṛthagjanaphalasthā iti'; y6052-53 'phalasthāḥ srotaāpannādayo ... tenānājñātamājñāsyāmīndriyeṇāsamanvāgatāḥ'; y6078 pṛthagjanaphalasthāvasthāyāṃ.",
+        "pradhan_fn": "none",
+        "other": "Parallel sentences: pṛthagjanadarśanāśaikṣamārgasthāḥ (s1821), pṛthagjanaśaikṣyā asamanvāgatāḥ (s1822). A compound 'phalasthāna-samanvāgatāḥ' ('possessed of the station of the fruit') gives the opposite sense."
+      },
+      "ms_ref": [{"side": "2.11a", "line": 7}],
+      "witnesses": {"MS": "pṛthagjanaphalasthānasamanvāgatāḥ (continuous)", "Tib": "so so'i skye bo dang /_'bras bu la gnas pa dag dang mi ldan no", "T1558": "一切異生及已住果定不成就", "T1559": "凡夫及至得果人 ... 不相應", "Yaś": "pṛthagjanaphalasthā iti (y6051)"},
+      "rationale": "The subject is 'ordinary persons and those abiding in a fruit' (phalasthāḥ), who do not possess the ājñāsyāmīndriya. All translations and Yaśomitra's pratīka divide after phalasthā. The base's unbroken phalasthānasamanvāgatāḥ invites the reading phalasthāna- ('station of the fruit'), which inverts the sense. If Pradhan printed the words separately, this is only a slip of our transcription."
+    },
+    {
+      "page": 50,
+      "pradhan": "katibhiḥ avaśyaṃ samanvāgato bhavati ? tatra",
+      "proposed": "katibhiḥ avaśyaṃ samanvāgato bhavatīti / tatra",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.11a line 2 (right half): ...समन्वागतो भवतीति । तत्र । उपेक्षा..., i.e. bhavatīti.",
+        "tib": "dbang po gang zhig dang ldan na gdon mi za bar dbang po dag dang ldan pa dag yin zhes bya ba 'di dpyad par bya ste (D4090 61b16): zhes bya ba 'di = '... iti idam', so the question is quoted and closed by iti.",
+        "xuanzang": "今應思擇，成就何根？彼諸根中幾定成就？ renders it as two questions; no help on iti.",
+        "paramartha": "此義應當思量：與何根共相應？有幾根必定共相應？ no help on iti.",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "idaṃ vicāryate announces the topic, which is then given as a quoted question closed by iti, as is usual after idam."
+      },
+      "ms_ref": [{"side": "2.11a", "line": 2}],
+      "witnesses": {"MS": "samanvāgato bhavatīti / tatra", "Tib": "... ldan pa dag yin zhes bya ba 'di dpyad par bya ste", "Yaś": "not commented"},
+      "rationale": "The MS (checked on the image) has bhavatīti, and the Tibetan 'zhes bya ba 'di dpyad par bya' renders 'idaṃ vicāryate ... iti'. Pradhan dropped the iti and turned the indirect question into a direct one. This is a small change but restores the witnessed construction."
+    },
+    {
+      "page": 49,
+      "pradhan": "navabhiryenaiva srotaāpattiphalasya",
+      "proposed": "navabhir yair eva srotaāpattiphalasya",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at 2.10a line 10 (left half): tasya navabhi र्येनैव (yenaiva) srotaāpattiphalasya. The MS agrees with Pradhan.",
+        "tib": "D4090 61a15-16: de dgus 'thob ste/_gang dag kho nas rgyun du zhugs pa'i 'bras bu 'thob pa kho na yin no; D4091: rgyun du zhugs pa'i 'bras bu'i gang yin pa dag gis so. Both have plural relative gang dag (= yair eva).",
+        "xuanzang": "如預流果由九根得: 如 = yathā, i.e. 'as for the stream-entry fruit'.",
+        "paramartha": "由九根得 (no relative clause rendered).",
+        "yasomitra": "y5871 'tasya navabhir yathaiva srotaāpattiphalasya', glossed y5872-73 with the same nine faculties as the stream-entry fruit (śraddhādibhir ājñātāvīndriyavarjyaiḥ manaupekṣendriyābhyāṃ ceti pūrvavat).",
+        "pradhan_fn": "fn3: Y. yenaiva, D. yaireva. (The Vyākhyā text in the dossier reads yathaiva, not yenaiva.)",
+        "other": "yenaiva (sg.) has no antecedent unless one supplies mārgeṇa ('by the same path as stream-entry', which matches Yaś y5874 on attainment in the 16th moment), but the context counts faculties. The parallel s1783 has 'yathā srotaāpattiphalasya'."
+      },
+      "ms_ref": [{"side": "2.10a", "line": 10}],
+      "witnesses": {"MS": "navabhir yenaiva", "Tib": "gang dag kho nas (pl.)", "T1558": "如預流果", "Yaś": "navabhir yathaiva srotaāpattiphalasya (y5871)"},
+      "rationale": "The singular yenaiva does not agree with navabhiḥ. The Tibetan (both versions) has a plural relative (yair eva), and Yaśomitra and Xuanzang have yathā(eva). The MS yenaiva is easily explained as a corruption of yair eva. Pradhan's footnote reports D. yaireva. Either yair eva or yathaiva gives the required sense. Uncertain, because yenaiva can just be defended with an implied mārgeṇa."
+    },
+    {
+      "page": 51,
+      "pradhan": "samucchinnakuśamūlo niḥśubhaḥ",
+      "proposed": "samucchinnakuśalamūlo niḥśubhaḥ",
+      "type": "misprint",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at 2.12a line 4 (right half): समुच्छिन्नकुशलमूल(ो), with la.",
+        "tib": "dge ba'i rtsa ba kun tu chad pa = samucchinnakuśalamūla.",
+        "xuanzang": "已斷善根名為無善.",
+        "paramartha": "若人斷善根，說名無善.",
+        "yasomitra": "y6215 'niḥśubho yaḥ samucchinnakuśalamūlaḥ'.",
+        "pradhan_fn": "none",
+        "other": "Same expression at s1819 samucchinnakuśalamūlaḥ."
+      },
+      "ms_ref": [{"side": "2.12a", "line": 4}],
+      "witnesses": {"MS": "samucchinnakuśalamūlo", "Tib": "dge ba'i rtsa ba kun tu chad pa", "T1558": "已斷善根", "T1559": "斷善根", "Yaś": "samucchinnakuśalamūlaḥ (y6215)"},
+      "rationale": "kuśamūla is a non-word here. All witnesses have kuśalamūla. Could also be a slip of our transcription rather than Pradhan's print."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 49, "base": "srota'āpattiphalamarhattvaṃ", "probably": "srotaāpattiphalamarhattvaṃ (stray mark)"},
+    {"page": 49, "base": "sakṛ- dāgāmiphalasya", "probably": "sakṛdāgāmiphalasya"},
+    {"page": 49, "base": "navāptirantya phalayoḥ", "probably": "navāptirantyaphalayoḥ"},
+    {"page": 50, "base": "natu khalu", "probably": "na tu khalu"},
+    {"page": 50, "base": "caturbhiḥ sukha kāyābhyāṃ", "probably": "caturbhiḥ sukhakāyābhyāṃ"},
+    {"page": 51, "base": "atha yaḥ sarvālyaiḥ samanvāgataḥ", "probably": "atha yaḥ sarvālpaiḥ samanvāgataḥ"},
+    {"page": 51, "base": "kāyajīvitaiḥ +", "probably": "stray '+' after jīvitaiḥ"},
+    {"page": 51, "base": "ya ājñātendriyeṇa sa-manvāgataḥ", "probably": "hyphen is a line-break artefact: samanvāgataḥ (see also proposal 1)"}
+  ],
+  "notes": "The side labels do not follow text order: 2.10a (p.49 navāptir... to yathā sakṛ-), then the side labelled 2.11b (-dāgāmiphalasya ... tadvairāgyasya), then 2.11a (dvimārgaprāpaṇāt ... caturbhiḥ sukha), then 2.10b (kāyābhyām ... ya ājñātendriyeṇa sa-), then 2.12a. The photographs seem to be labelled recto/verso the wrong way round for folios 10-11. All sides are legible. Considered and rejected: anyatamaṃ vs D. anyatamad (p.49, fn4; MS and Yaś have anyatamaṃ); pṛthagjanaśaikṣyā (s1822, MS appears to read śaikṣyā, Yaś śaikṣa-; left alone); dvitīyadhyānajas tṛtīyadhyānālābhī (MS agrees with Pradhan, Yaś pratīka tṛtīyālābhī, just a different reading); ājñāta indriyam (s1844) is the sandhi form of Yaś's ājñāte indriyam. A daṇḍa could be placed after 'upekṣendriyameva nityam' (s1789) before 'ubhābhyāṃ ca tasya prāptiḥ' (Tib and Yaś y5907 treat it as a new sentence). This is minor, so it is not recorded."
+}

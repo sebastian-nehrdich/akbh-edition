@@ -1,0 +1,109 @@
+{
+ "tag": "kk_123",
+ "pages": [
+  43,
+  56
+ ],
+ "pages_read": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "notes_seen": 23,
+ "items": [
+  {
+   "jp_page": 43,
+   "printed_page": "76",
+   "note": "text",
+   "quote": "〔Skt〕 namo buddhāya / yaḥ sarvathā sarvahatāndhakāraḥ¹ … 1 C, D, H, I sarvathāsarva°",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 1,
+   "pradhan_line": 3,
+   "cited_ref": "〔D〕pp.1—2",
+   "old": "yaḥ sarvathāsarvahatāndhakāraḥ",
+   "new": "yaḥ sarvathā sarvahatāndhakāraḥ",
+   "already": false,
+   "evidence": [
+    "MS",
+    "other: La Vallée Poussin's kārikā fragment (A)",
+    "other: Gokhale's kārikā MS edition (B)"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 1. The book's kārikā text divides sarvathā sarvahatāndhakāraḥ (following A, B; also G not listed as variant); its apparatus records D (Pradhan), C, H, I as sarvathāsarva°. Pure word division. Verified on the image (p.76): apparatus '1 C, D, H, I sarvathāsarva°'.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 43,
+   "printed_page": "76",
+   "note": "2",
+   "quote": "2) 「一切種諸冥滅」…………玄奘譯は「言一切種諸冥滅者 謂滅諸境一切品冥」, 眞諦譯「偈曰 一切種智滅諸冥 釋曰 滅一切瞑由一切種智」, 梵文「sarveṇa prakāreṇa sarvasmin hatāndhakāraḥ \"sarvathā sarvahatāndhakāraḥ\"」となっている〔櫻部建著「俱舍論の研究」P. 134, 註3・註4闕說〕。",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 1,
+   "pradhan_line": 9,
+   "cited_ref": "櫻部建著「俱舍論の研究」P. 134, 註3・註4",
+   "old": "sarvasmin hatāndhakāraḥ sarvathāsarvahatāndhakāraḥ",
+   "new": "sarvasmin hatāndhakāraḥ sarvathā sarvahatāndhakāraḥ",
+   "already": false,
+   "evidence": [
+    "other: Sakurabe 1969"
+   ],
+   "stance": "suggests",
+   "comment": "Bhāṣya quotation in the note prints sarvathā sarvahatāndhakāraḥ separated, consistent with the book's kārikā text; Pradhan prints sarvathāsarvahatāndhakāraḥ. Only implied by the quotation, not argued. Verified on the image.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 45,
+   "printed_page": "80",
+   "note": "text",
+   "quote": "〔Skt〕 … kleśaiś ca bhramati bhavārṇave 'tra lokas / taddhetor ata uditaḥ kilaiṣa śāstrā //",
+   "target": "AKBh",
+   "kind": "word-division",
+   "pradhan_page": 2,
+   "pradhan_line": 22,
+   "cited_ref": "〔D〕p. 2",
+   "old": "taddhe torata",
+   "new": "taddhetorata",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 3. Pradhan's print has a stray space स्तद्धे तोरत; the book reads taddhetor ata. Silent (no apparatus entry); trivial typographic fix.",
+   "audit": "kept"
+  },
+  {
+   "jp_page": 50,
+   "printed_page": "90",
+   "note": "text",
+   "quote": "〔Skt〕 ye sāsravā upādānaskandhās te saraṇā api / duḥkhaṃ samudayo loko dṛṣṭisthānaṃ bhavaś ca te//",
+   "target": "AKBh",
+   "kind": "replace",
+   "pradhan_page": 5,
+   "pradhan_line": 15,
+   "cited_ref": "〔D〕p. 5",
+   "old": "dṛṣṭisyānaṃ bhavaśca te",
+   "new": "dṛṣṭisthānaṃ bhavaśca te",
+   "already": false,
+   "evidence": [
+    "misprint"
+   ],
+   "stance": "emends",
+   "comment": "Kārikā 8d. Our transcription (and, per the Devanagari OCR, Pradhan's print) has dṛṣṭisyānaṃ in the kārikā; the book's kārikā text reads dṛṣṭisthānaṃ, no apparatus note. In the bhāṣya gloss (line 17) our transcription already reads dṛṣṭisthānam, though the print OCR shows दृष्टिस्यानम् there too. Possibly a स्थ/स्य misprint in Pradhan.",
+   "audit": "corrected"
+  }
+ ],
+ "audit_note": "Second reading: all 14 PDF pages re-read; every kārikā (1-14) compared against Pradhan on the images; all 23 notes read (mostly on Chinese commentaries, no further Sanskrit readings). No missed items found."
+}

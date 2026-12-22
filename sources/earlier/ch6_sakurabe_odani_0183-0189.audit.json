@@ -1,0 +1,43 @@
+{
+ "tag": "ch6_sakurabe_odani",
+ "pages": [
+  183,
+  189
+ ],
+ "pages_read": [
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189
+ ],
+ "notes_seen": 11,
+ "items": [
+  {
+   "jp_page": 186,
+   "printed_page": "166",
+   "note": "2",
+   "quote": "(2) 西蔵訳により adi を補う。",
+   "target": "AKBh",
+   "kind": "insert",
+   "pradhan_page": 350,
+   "pradhan_line": 19,
+   "cited_ref": "AKBh, 350, 11 (section heading)",
+   "old": "tadanvayādūrdhvaṃ duḥkhālambanamanvayajñānam",
+   "new": "tadanvayādūrdhvaṃ duḥkhādyālambanamanvayajñānam",
+   "already": false,
+   "evidence": [
+    "Tib"
+   ],
+   "stance": "emends",
+   "comment": "Note marker (2) on 苦等 in the translation on p.164 (PDF 184): 上〔界〕の苦等を所縁として〔起こる智〕は類智である. The book adds ādi from the Tibetan: duḥkhādyālambanam. Audit: verified on image of PDF 186 (note 2) and marker on PDF 184 line 2-3 (苦等(2)); note belongs to the 世親釈 section AKBh 350,11 (notes 3-5 are on the 称友疏 section AKVy 542,10).",
+   "audit": "kept"
+  }
+ ],
+ "remarks": "PDF 183 notes 6-11 belong to the 称友疏 (AKVy) section on AKBh 350 (6: AKBh 157,14 reference; 7: Panini; 8: Tib suggests aviparyāsāvakramaṇāt; 9: -prahāṇām -> -prahāṇam; 10: vyāvartata -> vyāvartyata; 11: pṛthagjana-dharmasya pṛthagjana-dharmam -> pṛthagjana-dharmaiḥ pṛthagjana-dharmāḥ); none of these forms occur in AKBh 350, they correct the Vyākhyā, not recorded. PDF 185 note 1: Fabao reference only. PDF 186 notes 3 (Jñānaprasthāna ref), 4 (AKBh tadanvayād vs AKVy tadanvayatvād, no AKBh change), 5 (etad -> evam, in the AKVy section) not recorded. Notes 1-10 of the section AKBh 351,8 (markers on PDF 186-189) are printed after PDF 189 and are left to the next range.",
+ "audit_remarks": "Second reader: no additions. PDF 183 notes 6-11 confirmed to belong to the 称友疏 section preceding (PDF 180-182, markers 9-11 on PDF 181 in AKVy translation); forms not in AKBh. PDF 185 note 1 (法宣), PDF 186 notes 3-5 (AKVy section) not AKBh changes. Notes 1-10 for AKBh 351,8 / AKVy 542,19 sections (markers on PDF 186-189) are printed after PDF 189."
+}

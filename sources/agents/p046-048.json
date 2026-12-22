@@ -1,0 +1,93 @@
+{
+  "chunk": "p046-048",
+  "proposals": [
+    {
+      "page": 46,
+      "pradhan": "anyaḥ puruṣabhāvo yaḥ kāmadhātau puruṣāṇāṃ bhavati",
+      "proposed": "anyaḥ puruṣabhāvo 'sti yaḥ kāmadhātau puruṣāṇāṃ bhavati",
+      "type": "omission",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Image 2.8b line 2 (right end) checked: 'anyaḥ puruṣabhāvo yaḥ kāmadhātau', no asti; MS agrees with Pradhan.",
+        "tib": "pho'i ngo bor gzhan 'dod pa'i khams na pho rnams la yod pa gang yin pa ni yod do: the main clause ends in 'yod do' = asti, which may render a verb in the source or be the translator's addition.",
+        "xuanzang": "別有男相，謂欲界中男身所有: 'there is (別有) a different male character', an existential reading.",
+        "paramartha": "於彼別有丈夫相: also 別有 'there is another'.",
+        "yasomitra": "y5586-5587: 'anyaḥ puruṣabhāvo 'sti. yaḥ kāmadhātau puruṣāṇāṃ bhavatīti.' The pratīka closes with iti after the yaḥ-clause, so 'sti seems to be part of the text he quotes.",
+        "pradhan_fn": "p. 46 fn 2: 'Y. adds asti'.",
+        "other": "The sentence answers the objection 'kathaṃ puruṣās ta ucyante?'. The point is that the Brahmā-world beings have a maleness other than the male organ. A nominal sentence also works, but the existential is what all three translations and Yaśomitra show."
+      },
+      "ms_ref": [{"side": "2.8b", "line": 2}],
+      "witnesses": {"MS": "anyaḥ puruṣabhāvo yaḥ kāmadhātau", "Tib": "pho'i ngo bor gzhan ... yod do", "T1558": "別有男相", "T1559": "於彼別有丈夫相", "Yaś": "anyaḥ puruṣabhāvo 'sti. yaḥ kāmadhātau puruṣāṇāṃ bhavatīti"},
+      "rationale": "Yaśomitra's pratīka has asti, and Tibetan, Xuanzang and Paramārtha all render the sentence as an existential claim: there is a different maleness. The MS lacks the word, so the omission may be old. Pradhan noted Y.'s reading but did not adopt it."
+    },
+    {
+      "page": 47,
+      "pradhan": "kāmeṣvādau vipāko dve labhyate//",
+      "proposed": "kāmeṣvādau vipāko dve labhyete //",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.9a line 2 checked: 'kāmeṣvādau vipāko' then a heavily inked or smudged 'dve', then what looks like 'labhyate ||'. I see no e-stroke on the bha-ya akṣara, so the MS seems to agree with Pradhan's labhyate.",
+        "tib": "'dod par dang po rnam smin gnyis / rnyed: number not marked, no help on the verb.",
+        "xuanzang": "初得二異熟: 'first obtains two vipāka faculties'. Two subjects, but Chinese does not mark verb number.",
+        "paramartha": "欲中初得二果報: same, no help on number.",
+        "yasomitra": "y5636: kārikā pratīka '(II.15) kāmeṣv ādau vipākau dve labhyete'. Gloss y5639: 'dve indriye vipākātmake labhyete'.",
+        "pradhan_fn": "p. 47 fn 3 'Y. G. vipākau', fn 4 'Y. G. labhyete'.",
+        "other": "The question is 'katīndriyāṇi ... vipākaḥ prathamato labhyante', with a plural verb, and the answers that follow use a plural verb (ṣaḍindriyāṇi vipākaḥ ... labhyante) or a singular verb only with ekam (ekam eva jīvitendriyaṃ vipākaḥ ... labhyate). So singular vipākaḥ is the bhāṣya's predicative idiom and can stay. But dve needs the dual labhyete. Both forms fill the śloka equally."
+      },
+      "ms_ref": [{"side": "2.9a", "line": 2}],
+      "witnesses": {"MS": "vipāko dve labhyate (as far as legible)", "Tib": "rnam smin gnyis rnyed", "T1558": "初得二異熟", "T1559": "初得二果報", "Yaś": "kāmeṣv ādau vipākau dve labhyete"},
+      "rationale": "'dve labhyate' puts a dual subject with a singular verb. The bhāṣya's own usage elsewhere in this passage (singular vipākaḥ, verb agreeing with the faculties counted) requires labhyete. Yaśomitra and G. read labhyete. Yaś also has vipākau, but singular vipākaḥ is idiomatic here and attested by the MS, so only the verb needs to change."
+    },
+    {
+      "page": 48,
+      "pradhan": "nirodhayatyuparamānnā rūpye jīvitaṃ manaḥ",
+      "proposed": "nirodhayatyuparamann ārūpye jīvitaṃ manaḥ",
+      "type": "misprint",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.9b line 2 checked: 'nirodhayaty uparamannārūpye jīvitaṃ manaḥ', with short a after ma (uparamann ārūpye).",
+        "tib": "gzugs med dag tu 'chi ba ni: 'one who dies in the formless realms', i.e. a participle 'dying' plus ārūpye. Consistent with the correction.",
+        "xuanzang": "在無色界將命終時: ārūpye + 'at the time of dying'.",
+        "paramartha": "正死人棄捨，於無色: 'the dying person abandons, in the formless'.",
+        "yasomitra": "y5692 'nirodhayaty uparamann iti' and y5720 'nirodhayaty uparamann ārūpye jīvitaṃ mana'.",
+        "pradhan_fn": "none",
+        "other": "The nominative singular masculine of the present participle is uparaman, and with ā- following the n is doubled: uparamann ārūpye. 'uparamān' is no form of the participle in this context."
+      },
+      "ms_ref": [{"side": "2.9b", "line": 2}],
+      "witnesses": {"MS": "uparamannārūpye", "Tib": "gzugs med dag tu 'chi ba ni", "T1558": "在無色界將命終時", "T1559": "正死人...於無色", "Yaś": "nirodhayaty uparamann ārūpye jīvitaṃ mana"},
+      "rationale": "The kārikā needs the nominative participle uparaman (sandhi uparamann) followed by locative ārūpye. The MS and Yaśomitra both read this. The long ā in the base is not a valid form. It may be a slip of the transcription rather than of Pradhan, since the base also splits ārūpya oddly at 'rūpadhātorā rūpyadhātur'. The editor should check the print."
+    },
+    {
+      "page": 48,
+      "pradhan": "kramamṛtyau tu catvāri;",
+      "proposed": "kramamṛtyos tu catvāri;",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Image 2.9b line 6 checked: 'kramamṛtyo tu catvāri': the akṣara is clearly tyo (o-vowel), not tyau. The visarga or s before tu has been dropped, a common scribal simplification of -os tu.",
+        "tib": "rim gyis 'chi ba dag la bzhi: 'for those who die gradually, four'. The renderer read a word for a person (bahuvrīhi in genitive/dative sense), not a locative 'in gradual death'.",
+        "xuanzang": "若漸命終後唯捨四: 'if one dies gradually': neutral.",
+        "paramartha": "次第死捨四: neutral.",
+        "yasomitra": "y5714 'kramamṛtyos tu catvārīti'.",
+        "pradhan_fn": "p. 48 fn 4: 'Y. ...mṛtyos tu'.",
+        "other": "The bhāṣya glosses it at once with an agent: 'krameṇa tu mriyamāṇaś catvārīndriyāṇi nirodhayati', which matches a bahuvrīhi kramamṛtyu 'one whose death is gradual' in the genitive, parallel to the preceding nominatives (ubhayavyañjano daśa, ekavyañjano nava)."
+      },
+      "ms_ref": [{"side": "2.9b", "line": 6}],
+      "witnesses": {"MS": "kramamṛtyo tu", "Tib": "rim gyis 'chi ba dag la bzhi", "T1558": "若漸命終", "T1559": "次第死", "Yaś": "kramamṛtyos tu catvārīti"},
+      "rationale": "Pradhan's locative kramamṛtyau has no witness. The MS has an o-stem ending (kramamṛtyo, i.e. kramamṛtyos with the sibilant lost), and Yaśomitra reads kramamṛtyos. The Tibetan 'for those who die gradually' and the bhāṣya's gloss with the agent mriyamāṇaḥ both point to the bahuvrīhi genitive."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 47, "base": "santi' nānyāni//", "probably": "santi nānyāni //"},
+    {"page": 47, "base": "bhāvanāprahātavyāni' katyaprahātavyāni", "probably": "bhāvanāprahātavyāni katyaprahātavyāni"},
+    {"page": 47, "base": "ka-smindhātau vipākaḥ prathamatolabhyante", "probably": "kasmin dhātau vipākaḥ prathamato labhyante"},
+    {"page": 47, "base": "taiḥ ṣaḍ vā '", "probably": "taiḥ ṣaḍ vā"},
+    {"page": 48, "base": "rūpadhātorā rūpyadhāturuttaraḥ", "probably": "rūpadhātor ārūpyadhātur uttaraḥ"},
+    {"page": 48, "base": "labhyate nā-nyat", "probably": "labhyate nānyat"},
+    {"page": 48, "base": "upekṣāṃ caiva, rūpe'ṣṭau,", "probably": "upekṣāṃ caiva rūpe'ṣṭau"},
+    {"page": 48, "base": "mriyate,tadā", "probably": "mriyate tadā"},
+    {"page": 48, "base": "nirodhayatyuparamānnā rūpye", "probably": "nirodhayatyuparamannārūpye (if Pradhan printed the short a; see the proposal)"}
+  ],
+  "notes": "Sides 2.8a-2.9b are well legible. Line 1 of 2.9a and 2.9b is an OCR hallucination ('samyaksaṃbodhi manuṣyam ...'), ignore it. Considered and rejected: (1) p. 46 'kiṃcidanyat' (s1660). Tib D4090 'gzhan de yang zhe na' and D4091 'gzhan zhes bya ba de gang zhe na', and Paramārtha 何者為餘, suggest a question like 'kiṃ tad anyat' or 'kiṃ punar anyat'. But the MS (2.8a line 7, checked on the image) clearly has kiñcid with an i-mātrā, so I make no proposal. An editor might consider it. (2) p. 47 Y. 'strīpumindriye' and 'cāmalaṃ ca' for Pradhan's 'strīpuruṣendriye duḥkhe cāmalaṃ': the MS agrees with Pradhan and nothing is gained. (3) p. 48 'kāmā iti' vs Yaś 'kāma iti', and Y.'s omission of bhikṣavaḥ in the sūtra quotation: the MS supports Pradhan. (4) The kārikā 'navāṣṭau vā' vs Yaś/MS 'navāṣṭa vā': same metre, an orthographic matter. The 'dve' in 2.9a line 2 is smudged or overinked, possibly a correction in the MS."
+}

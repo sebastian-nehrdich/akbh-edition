@@ -1,0 +1,148 @@
+{
+  "chunk": "p130-132",
+  "proposals": [
+    {
+      "page": 130,
+      "pradhan": "kalalājjāyate'rbudaḥ",
+      "proposed": "kalalājjāyate'rbudam",
+      "type": "form",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image: 3.18a l10 ends kalalājjāyate and l11 begins rbudaṃ / arbudāj jāyate, so the MS has the neuter arbudaṃ.",
+        "tib": "no help (nar nar po, no gender)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "y14491 quotes the verse as 'kalalāj jāyate 'rbudam'; y10190 also uses neuter arbudam for the embryonic stage",
+        "pradhan_fn": "none: Pradhan changes the MS silently",
+        "other": "the parallel kalalaṃ in the same verse is neuter"
+      },
+      "ms_ref": [{"side": "3.18a", "line": 10}, {"side": "3.18a", "line": 11}],
+      "witnesses": {"MS": "'rbudaṃ", "Yaś": "kalalāj jāyate 'rbudam"},
+      "rationale": "The MS and Yaśomitra's quotation of the verse agree on the neuter arbudam. Pradhan's masculine arbudaḥ has no witness, and he gives no footnote for it."
+    },
+    {
+      "page": 130,
+      "pradhan": "peśīto jāyate ghanaḥ",
+      "proposed": "peśīto jāyate ghanam",
+      "type": "form",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image: 3.18a l11 reads peśīto jāyate ghanaṃ / ghanāt praśākhā.",
+        "tib": "no help (mkhrang 'gyur)",
+        "xuanzang": "no help",
+        "paramartha": "no help",
+        "yasomitra": "not quoted for this pāda",
+        "pradhan_fn": "none",
+        "other": "kalalam and arbudam (MS, Yaś) are neuter in the same verse"
+      },
+      "ms_ref": [{"side": "3.18a", "line": 11}],
+      "witnesses": {"MS": "ghanaṃ"},
+      "rationale": "The MS has the neuter ghanam, like kalalam and arbudam in the same verse. Pradhan's ghanaḥ is unattested. Only the MS supports the change, so it is less secure than arbudam."
+    },
+    {
+      "page": 130,
+      "pradhan": "mahati kāmanāḍīvraṇe",
+      "proposed": "mahati kāyanāḍīvraṇe",
+      "type": "wrong word",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image: 3.18b l9 clearly reads mahati kāmanāḍīvraṇe, so Pradhan follows the MS.",
+        "tib": "sngon gyi las kyi rnam par smin pa las skyes pa lus kyi rma 'khyims pa chen po: lus kyi = kāya-",
+        "xuanzang": "宿業所引，身瘡孔中: 身 = kāya",
+        "paramartha": "宿業所作身大創孔: 身 = kāya",
+        "yasomitra": "y14621 mahākāyanāḍīvraṇa iti; y14623 nāḍī vraṇa iva nāḍīvraṇa",
+        "pradhan_fn": "p.130 fn 6: Y. kāya",
+        "other": "the 'great fistula-wound of the body', produced by past karma, is the womb passage. kāma- gives no apt sense in this description"
+      },
+      "ms_ref": [{"side": "3.18b", "line": 9}],
+      "witnesses": {"MS": "kāmanāḍīvraṇe", "Tib": "lus kyi rma 'khyims pa chen po", "T1558": "身瘡孔", "T1559": "身大創孔", "Yaś": "mahākāyanāḍīvraṇa"},
+      "rationale": "Yaśomitra's pratīka and all three translations read 'body' (kāya), against the MS's kāma. In this script ya and ma are easily confused, so kāma is best taken as a scribal slip."
+    },
+    {
+      "page": 130,
+      "pradhan": "tasyāhetukatvameteṣu sajyeta",
+      "proposed": "tasyāhetukatvaṃ prasajyeta",
+      "type": "wrong word",
+      "confidence": "possible",
+      "evidence": {
+        "ms": "Looked at the image: 3.19a l6 reads ...hetukatvaṃ, then a daṇḍa-like stroke with a curl (a pṛṣṭhamātrā?), then te, then an unclear pa/ṣa without a visible u-sign, then sajyeta. The akṣara before sajyeta is not certain, and the reading is compatible with a corrupted pra-.",
+        "tib": "de'i rgyu med pa nyid du thal bar 'gyur ro: thal bar 'gyur = prasajyeta. Nothing corresponds to eteṣu",
+        "xuanzang": "若執有始，始應無因: nothing for eteṣu",
+        "paramartha": "此初應成無因: nothing for eteṣu",
+        "yasomitra": "y14643-14645 tasyāhetukatvam iti. āder ahetukatvaṃ. sati cāsyāhetukatve: no eteṣu",
+        "pradhan_fn": "p.130 fn 11: MS. ...katvaṃ. eteṣu",
+        "other": "'eteṣu sajyeta' ('it would cling to these') does not fit. The argument is the standard prasaṅga: if a beginning were imagined, it would follow that it has no cause"
+      },
+      "ms_ref": [{"side": "3.19a", "line": 6}],
+      "witnesses": {"MS": "...katvaṃ / ete?[pa/ṣa]sajyeta (unclear)", "Tib": "rgyu med pa nyid du thal bar 'gyur", "T1558": "始應無因", "T1559": "此初應成無因"},
+      "rationale": "No translation and no Yaśomitra gloss has a locative 'in these'. Tibetan thal bar 'gyur is the regular rendering of prasajyeta. Pradhan's eteṣu sajyeta looks like a misreading of a damaged ...tvaṃ prasajyeta. Because the MS akṣaras are uncertain, the fix is only possible."
+    },
+    {
+      "page": 131,
+      "pradhan": "rājāgamanavacane tadanuyātrikā gamanasiddhavat",
+      "proposed": "rājāgamanavacane tadanuyātrikāgamanasiddhavat",
+      "type": "misdivision",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image: 3.20a l2 writes continuously tadanuyātrikāgamanasiddhavat",
+        "tib": "rgyal po gshegs so zhes byas na de'i zha 'bring pa yang 'ong bar 'grub pa bzhin no: 'ong ba = āgamana of the retinue",
+        "xuanzang": "如說王行，非無導從 (free)",
+        "paramartha": "譬如於說王行中說導從行亦名王行 (free)",
+        "yasomitra": "y14690-91 yathā rājāgacchatīty ukte. tadanuyātṛkāṇāṃ bhṛtyānām āgamanasiddhiḥ",
+        "pradhan_fn": "p.131 fn 3: Y. ...yātukā (= yātṛkā)",
+        "other": "the parallel is rāja-āgamana : anuyātrika-āgamana"
+      },
+      "ms_ref": [{"side": "3.20a", "line": 2}],
+      "witnesses": {"MS": "tadanuyātrikāgamanasiddhavat", "Tib": "de'i zha 'bring pa yang 'ong bar 'grub pa", "Yaś": "tadanuyātṛkāṇāṃ bhṛtyānām āgamanasiddhiḥ"},
+      "rationale": "Pradhan cuts off a nominative tadanuyātrikā and leaves gamana-, which breaks the compound and the parallel with rājāgamana. Yaśomitra and the Tibetan show that it is the arrival (āgamana) of the retinue that is established, so the text should be one compound."
+    },
+    {
+      "page": 132,
+      "pradhan": "sā'vasthā nāmarūpaṃ' tāvat ṣaḍāyatanamityucyate",
+      "proposed": "sā'vasthā tāvan nāmarūpamityucyate",
+      "type": "addition",
+      "confidence": "probable",
+      "evidence": {
+        "ms": "Looked at the image: 3.20a l4 reads ...ṣaḍāyatanaṃ notpadya[string hole]te sāvasthā tāvat ṣaḍāyatanam ity ucyate / prāk catur..., with no nāmarūpaṃ. The MS has anticipated the ṣaḍāyatana definition that comes next.",
+        "tib": "D4090: ...ma dod kyi bar gyi gnas skabs de ni ming dang gzugs zhes bya'o: 'that state is called nāmarūpa'. No ṣaḍāyatana",
+        "xuanzang": "結生識後、六處生前，中間諸位總稱名色",
+        "paramartha": "從託生心，後乃至六入未生，此位稱名色",
+        "yasomitra": "not commented",
+        "pradhan_fn": "none",
+        "other": "compare the next definition: utpanne ṣaḍāyatane sāvasthā tāvat ṣaḍāyatanam ity ucyate yāvat..."
+      },
+      "ms_ref": [{"side": "3.20a", "line": 4}],
+      "witnesses": {"MS": "sāvasthā tāvat ṣaḍāyatanam ityucyate", "Tib": "gnas skabs de ni ming dang gzugs zhes bya'o", "T1558": "總稱名色", "T1559": "此位稱名色"},
+      "rationale": "As printed, the sentence says that the state 'nāmarūpa' 'is called ṣaḍāyatana', which contradicts the definition. Pradhan has merged his insertion nāmarūpaṃ with the MS's slip ṣaḍāyatanam. All translations call the state nāmarūpa. The best text keeps the MS's tāvat (the correlative of yāvat) and replaces ṣaḍāyatanam with nāmarūpam. The simpler alternative, sāvasthā nāmarūpam ityucyate, is closer to the Tibetan."
+    },
+    {
+      "page": 132,
+      "pradhan": "vedanātrayakāraṇaparicchedena samartho bhavati",
+      "proposed": "vedanātrayakāraṇaparicchede na samartho bhavati",
+      "type": "misdivision",
+      "confidence": "certain",
+      "evidence": {
+        "ms": "Looked at the image: 3.20a l7 begins paricchede followed by more na-akṣaras than paricchedena needs (it looks like paricchedena na samartho, with a second na). A negation is present in the MS. The MS line has bhava for bhavati.",
+        "tib": "ji srid du tshor ba gsum gyi rgyu yongs su gcod par ma nus pa'i gnas skabs: 'not able to discriminate'",
+        "xuanzang": "未了三受因差別位，總名為觸",
+        "paramartha": "此人乃至未能了別三受因異，此位名觸",
+        "yasomitra": "y14716 ...iti paricchede na śakto bhavati; y14719 paricchede sāmarthye sati",
+        "pradhan_fn": "none",
+        "other": "the next words, paricchedasāmarthye sati vittiḥ, begin the vedanā stage, so the sparśa stage must be the one in which the child cannot yet discriminate"
+      },
+      "ms_ref": [{"side": "3.20a", "line": 6}, {"side": "3.20a", "line": 7}],
+      "witnesses": {"MS": "paricchedena na(?) samartho bhava", "Tib": "yongs su gcod par ma nus pa", "T1558": "未了", "T1559": "未能了別", "Yaś": "paricchede na śakto bhavati"},
+      "rationale": "Pradhan's paricchedena samartho says the opposite of what is meant. The sparśa stage lasts as long as the child is NOT able to discriminate the causes of the three feelings. Yaśomitra and all translations have the negation."
+    }
+  ],
+  "transcription_suspects": [
+    {"page": 130, "base": "kalalaṃ prathamaṃ dhavati", "probably": "kalalaṃ prathamaṃ bhavati"},
+    {"page": 130, "base": "garbha śalyasyābhyantarāt", "probably": "garbhaśalyasyābhyantarāt"},
+    {"page": 130, "base": "paripākānpunarapi", "probably": "paripākātpunarapi (MS 3.19a l2 image: paripākāt punar api)"},
+    {"page": 130, "base": "karmaṇi copacayaṃ gacchanti", "probably": "karmāṇi copacayaṃ gacchanti (MS 3.19a l2: karmmāṇi; the nominative plural is required). If Pradhan really printed karmaṇi, this is a real emendation"},
+    {"page": 130, "base": "saḥ taiḥ kāyasya", "probably": "sa taiḥ kāyasya"},
+    {"page": 130, "base": "taddhetuk kāni punaḥ", "probably": "taddhetukāni punaḥ"},
+    {"page": 131, "base": "te-ṣāṃ", "probably": "teṣāṃ"}
+  ],
+  "notes": "All seven sides (3.18a-3.20b) are legible. Places considered and not proposed: (1) p.131 mahānidānaparyāye: Y. (y14668) and Tib D4090 (rnam grangs kyi mdo) have -paryāyasūtre, but the MS (3.19b l8) has paryāye, and the short title is acceptable. (2) gamanasiddhavat: Yaśomitra's gloss has āgamanasiddhiḥ, so -siddhivat is conceivable, but the MS clearly reads siddhavat. (3) tatparikā vā striyaḥ (3.19a l1, matching the MS): Tibetan de'i g.yog bud med suggests a word like 'her attendant women' (tatparicārikā?), but there is no witness for a change. (4) agnyādīnāṃ ca: Y. vā (fn 12, y14654), which is only a variant. (5) hastaṃ praveśya: Y. hastau saṃpraveśya (fn 7, 8). The MS (3.18b l9) has hastaṃ praveśya, so this is a different reading, not a correction. The automatic alignment is about one sentence off around s4794-4796 and s4839-4842."
+}

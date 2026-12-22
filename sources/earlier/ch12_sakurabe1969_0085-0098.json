@@ -1,0 +1,15 @@
+{"tag": "ch12_sakurabe1969", "pages": [85, 98], "pages_read": [85,86,87,88,89,90,91,92,93,94,95,96,97,98], "notes_seen": 30,
+ "items": [
+  {"jp_page": 85, "printed_page": "167", "note": "2",
+   "quote": "原文・bhidyimānaḥ は、他の諸本によっても、少しあとに出て来る同様な文節から見ても、bhidyamānaḥ の誤まりに違いない。",
+   "target": "AKBh", "kind": "replace", "pradhan_page": 10, "pradhan_line": null, "cited_ref": "",
+   "old": "sa punarbhidyamānaḥ ṣaḍ vedanākāyāḥ", "new": "sa punarbhidyamānaḥ ṣaḍ vedanākāyāḥ", "already": true,
+   "evidence": ["misprint", "Tib", "parallel"], "stance": "emends",
+   "comment": "Pradhan prints bhidyimānaḥ in the vedanāskandha sentence (sa punar bhidyimānaḥ ṣaḍ vedanākāyāḥ); our transcription already reads bhidyamānaḥ. Parallel: sa punarbhidyamānaḥ ṣaṭ saṃjñākāyāḥ just after. Note marker is on the preceding page; note text starts on p. 85."},
+  {"jp_page": 97, "printed_page": "190", "note": "7",
+   "quote": "原文… sāmantakaṁ cânyasya rūpasyetyapare は … sāmantakaṁ cânyasya rūpasyâghasāmantakam ityapare とあるべきところであることはチベット訳および Yaś p. 57, l. 23 から見て知られる。",
+   "target": "AKBh", "kind": "insert", "pradhan_page": 18, "pradhan_line": null, "cited_ref": "",
+   "old": "sāmantakaṃ cānyasya rūpasyetyapare", "new": "sāmantakaṃ cānyasya rūpasyāghasāmantakam ityapare", "already": false,
+   "evidence": ["Tib", "Yaśomitra"], "stance": "emends",
+   "comment": "Insertion of aghasāmantakam in the 'apare' explanation of aghasāmantaka rūpa (ākāśadhātu, k. 1.28)."}
+ ]}
