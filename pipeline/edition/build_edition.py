@@ -112,14 +112,19 @@ for t in tsus:
     t["probably"] = r.get("print", "") if r["verdict"] in ("print_has_proposed", "print_other") else ""
 for t in tsus:
     base, prob = t.get("base", ""), t.get("probably", "")
-    if not base or not prob or letters(base) == letters(prob) and nmap(base)[0] == nmap(prob)[0]: continue
+    if not base or not prob: continue
     try: pg = int(t.get("page"))
     except Exception: continue
-    if re.sub(r"\s", "", base) == re.sub(r"\s", "", prob): continue
-    loc = locate(base, pg)
-    if not loc or loc[2] < 100: continue
+    if re.sub(r"\s", "", base) == re.sub(r"\s", "", prob): TSST["applied: no change (spacing only)"] += 1; continue
+    i0 = -1
+    for q in (pg, pg + 1, pg - 1):   # exact place first; the agents copied our transcription
+        if q in PAGES and PAGES[q].count(base) == 1: i0 = PAGE_OFF[q] + PAGES[q].index(base); break
+    if i0 >= 0: loc = (i0, i0 + len(base), 100)
+    else: loc = locate(base, pg)
+    if not loc or loc[2] < 100: TSST["applied: place not found"] += 1; continue
     a, b, _ = loc
-    if any(a < y and x < b for x, y in taken): continue
+    if any(a < y and x < b for x, y in taken): TSST["applied: overlaps an entry"] += 1; continue
+    TSST["applied: corrected"] += 1
     taken.append((a, b)); corrs.append({"span": (a, b), "base": G[a:b], "probably": prob, "page": pg, "chunk": t["chunk"]})
 for p in tfix: corrs.append({"span": p["span"][:2], "base": G[p["span"][0]:p["span"][1]], "probably": p.get("proposed", ""), "page": p["page"], "chunk": p["chunk"], "app": p})
 print("transcription suspects checked on the print:", dict(TSST))
