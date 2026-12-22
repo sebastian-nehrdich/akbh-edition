@@ -1,0 +1,285 @@
+[
+ {
+  "id": "p241-243-01",
+  "page": 241,
+  "verdict": "print_as_transcribed",
+  "print": "dharmapāṭhakaprāmāṇyāt / duṣṭanigrahārthaṃ yathā brāhmaṇā āhuḥ",
+  "line": 3,
+  "comment": "Printed daṇḍa after prāmāṇyāt; a reader's pen stroke crosses it and a thin pencil stroke stands before yathā (i.e. the reader marks the punctuation the agents propose). No printed daṇḍa after nigrahārthaṃ."
+ },
+ {
+  "id": "p241-243-03",
+  "page": 241,
+  "verdict": "print_as_transcribed",
+  "print": "dveṣajaṃ yadvairanipīḍanārtham",
+  "line": 2
+ },
+ {
+  "id": "p241-243-04",
+  "page": 241,
+  "verdict": "print_as_transcribed",
+  "print": "na caiṣāmaparasvasaṃjñā bhavati",
+  "line": 6,
+  "comment": "Pencil 'ṣāṃ na' written above caiṣām; pencil Tibetan/Chinese notes at page foot support the negation."
+ },
+ {
+  "id": "p241-243-05",
+  "page": 241,
+  "verdict": "print_as_transcribed",
+  "print": "dveṣajo vairanipīḍanārtham",
+  "line": 7
+ },
+ {
+  "id": "p241-243-06",
+  "page": 242,
+  "verdict": "print_as_transcribed",
+  "print": "adhimātrabhūto hi tāṃ niṣṭhāpayati",
+  "line": 13,
+  "comment": "Pencil 'mūḍho?' above bhūto."
+ },
+ {
+  "id": "p241-243-08",
+  "page": 242,
+  "verdict": "print_as_transcribed",
+  "print": "samantena pūrvaṃ vā mriyate",
+  "line": 21,
+  "comment": "Pencil 'samaṃ tena (Tib.)' above samantena."
+ },
+ {
+  "id": "p241-243-10",
+  "page": 243,
+  "verdict": "print_as_transcribed",
+  "print": "tamabhipātayati",
+  "line": 17,
+  "footnote": "2. Y. api pātayati, D. atipātayati",
+  "comment": "Footnote gives D. atipātayati, i.e. the proposal is a footnoted variant; pencil '-ti-' over bhi."
+ },
+ {
+  "id": "p241-243-11",
+  "page": 243,
+  "verdict": "print_as_transcribed",
+  "print": "jīvitendriyaṃ vā prāṇāstannirodhayati",
+  "line": 18,
+  "comment": "Proposal differs only in word division."
+ },
+ {
+  "id": "p241-243-12",
+  "page": 243,
+  "verdict": "print_as_transcribed",
+  "print": "yathā'gnisaṃyogāddāha iti nirgranthāḥ",
+  "line": 24,
+  "comment": "Pencil 'Yaś. °sparśā' under saṃyogā."
+ },
+ {
+  "id": "p244-246-01",
+  "page": 244,
+  "verdict": "print_has_proposed",
+  "print": "kārayataścāprasaṅgastadasaṃbandhāt",
+  "line": 3,
+  "comment": "Print clearly kārayataś (का र य त); our transcription's kāryataś is an OCR error."
+ },
+ {
+  "id": "p244-246-02",
+  "page": 244,
+  "verdict": "print_as_transcribed",
+  "print": "akṛte sarvabuddhaśaikṣyebhyaḥ",
+  "line": 11,
+  "comment": "Pencil '-śiṣya-' above śaikṣye."
+ },
+ {
+  "id": "p244-246-03",
+  "page": 244,
+  "verdict": "print_as_transcribed",
+  "print": "yadyanyaḥ parastrīsaṃjñayā'nyāmabhigacchet",
+  "line": 18,
+  "footnote": "10. MS. yadyanya",
+  "comment": "Footnote: MS reads yadyanya, i.e. the proposed compound reading is the MS reading Pradhan reports."
+ },
+ {
+  "id": "p244-246-04",
+  "page": 244,
+  "verdict": "print_has_proposed",
+  "print": "tasyāpi saniyamā svabhāryeva tu sā na gamyā",
+  "line": 21,
+  "comment": "Print has र्ये (reph + single e-stroke, same as cauryeṇa on this page), i.e. svabhāryeva, not svabhāryaiva."
+ },
+ {
+  "id": "p244-246-05",
+  "page": 245,
+  "verdict": "print_as_transcribed",
+  "print": "paścimaḥ sahāvijñaptyā yatra cārthābhijño bhavati",
+  "line": 2,
+  "comment": "Print has cārthābhijño (not vā). The apostrophe after sahāvijñaptyā in our transcription is a small pencil tick, not printed; marginal pencil 'Tib. vā°'."
+ },
+ {
+  "id": "p244-246-06",
+  "page": 245,
+  "verdict": "print_as_transcribed",
+  "print": "kathaṃ cābhijñātuṃ samartho'pyutpannabhāva utpanne śrotravijñāne",
+  "line": 6,
+  "comment": "Pencil circle around 'rtho'py' with Tibetan note in margin."
+ },
+ {
+  "id": "p244-246-08",
+  "page": 245,
+  "verdict": "print_as_transcribed",
+  "print": "niyatiradhyavasānaṃ vā",
+  "line": 19,
+  "comment": "Pencil '°SHT' and a note below niyati."
+ },
+ {
+  "id": "p247-249-05",
+  "page": 248,
+  "verdict": "print_has_proposed",
+  "print": "kuśalamūlāni samucchinatti kāmavairāgyaṃ",
+  "line": 16,
+  "comment": "Print reads समुच्छिनत्ति (samucchinatti)."
+ },
+ {
+  "id": "p247-249-06",
+  "page": 248,
+  "verdict": "print_as_transcribed",
+  "print": "yāni tatprathamata upalikhatī\"ti",
+  "line": 17,
+  "comment": "Pencil note under the word."
+ },
+ {
+  "id": "p247-249-10",
+  "page": 249,
+  "verdict": "print_as_transcribed",
+  "print": "atha kuśalamūlāni samucchidyante nṛṣu",
+  "line": 20,
+  "comment": "nṛṣu is the kārikā (||79||) on its own line; no kva printed."
+ },
+ {
+  "id": "p250-252-01",
+  "page": 250,
+  "verdict": "print_as_transcribed",
+  "print": "strī ca samucchinatti puruṣaśca / mandacchandavīryaprajñatvāt / na strītyapare /",
+  "line": 4,
+  "comment": "Printed daṇḍa after prajñatvāt is crossed by a reader's pen stroke (as the agents propose)."
+ },
+ {
+  "id": "p250-252-02",
+  "page": 250,
+  "verdict": "print_other",
+  "print": "tṛṣṇācarite pakṣyatvāt",
+  "line": 8,
+  "footnote": "4. Y. ṣaṇḍhā... 5. Y. caritapakṣatvāt",
+  "comment": "Print reads pakṣyatvāt, not śakyatvāt (our transcription wrong). The proposal tṛṣṇācaritapakṣatvāt (= Y. in fn 5) still changes Pradhan's text (carite pakṣya- -> carita-pakṣa-)."
+ },
+ {
+  "id": "p250-252-04",
+  "page": 250,
+  "verdict": "print_as_transcribed",
+  "print": "evaṃ yaḥ svabalena parabalena",
+  "line": 21,
+  "footnote": "7. From Y. it seems that svabalena is dropped here in the MS.",
+  "comment": "Text runs over the folio marker [49a. 14A. II] between evaṃ and yaḥ."
+ },
+ {
+  "id": "p250-252-05",
+  "page": 251,
+  "verdict": "print_as_transcribed",
+  "print": "dṛṣṭiśīlavipanna iti /",
+  "line": 1,
+  "footnote": "8. Y. adds yo (p. 250, attached to the preceding dṛṣṭivipanno)",
+  "comment": "Footnote on p. 250 reports Y. adding yo here, supporting the proposal."
+ },
+ {
+  "id": "p250-252-06",
+  "page": 252,
+  "verdict": "print_as_transcribed",
+  "print": "navabhiḥ kuśaleṣu pañcaṣu vijñāneṣu / tatsamādāne",
+  "line": 4,
+  "comment": "Print has पञ्चषु (with ṣ) here, whereas line 1 has पञ्चसु; printed daṇḍa after vijñāneṣu at line end."
+ },
+ {
+  "id": "p250-252-07",
+  "page": 252,
+  "verdict": "print_as_transcribed",
+  "print": "pāruṣyaṃ rukṣasaṃtānatayā / parasparadveṣādvyāpādaḥ",
+  "line": 13,
+  "footnote": "9. MS. tapaṇātpāruṣyaṃ",
+  "comment": "Print rukṣa with short u; pencil 'rū°' above."
+ },
+ {
+  "id": "p253-255-02",
+  "page": 254,
+  "verdict": "print_has_proposed",
+  "print": "pāruṣyeṇoṣarajāṅgalāḥ",
+  "line": 9,
+  "footnote": "6. Y. ...jaṃgalāḥ",
+  "comment": "Print clearly ोषर (ṣa), not opara. Visarga after jāṅgalā is faint (two light dots under footnote numeral 6); if not counted, print = pāruṣyeṇoṣarajāṅgalā."
+ },
+ {
+  "id": "p253-255-03",
+  "page": 254,
+  "verdict": "print_as_transcribed",
+  "print": "śuṣkaphalāḥ vyāpādena",
+  "line": 10,
+  "footnote": "8. MS. śūṣka",
+  "comment": "Pencil 'T. cf. sūkṣma°' above."
+ },
+ {
+  "id": "p253-255-06",
+  "page": 255,
+  "verdict": "print_as_transcribed",
+  "print": "dveṣamohajau tu kāyavākkarmāntau",
+  "line": 2
+ },
+ {
+  "id": "p253-255-09",
+  "page": 255,
+  "verdict": "print_as_transcribed",
+  "print": "nṛttagītādi ājīvayoga",
+  "line": 11
+ },
+ {
+  "id": "p256-258-01",
+  "page": 258,
+  "verdict": "print_other",
+  "print": "karmanirdeśaprasaṅge nedamapi paripraśnyate",
+  "line": 3,
+  "comment": "Print reads paripraśnyate (परिप्रश्न्यते), not paripraṣṭavyate. Proposal paripṛcchyate still changes Pradhan's text."
+ },
+ {
+  "id": "p256-258-02",
+  "page": 258,
+  "verdict": "print_as_transcribed",
+  "print": "bhoktavyaṃ pravicaritavyamityevamādi",
+  "line": 7
+ },
+ {
+  "id": "p256-258-03",
+  "page": 258,
+  "verdict": "print_as_transcribed",
+  "print": "tathā kimekamapi karmaikaṃ janmākṣipatyathānekam",
+  "line": 10,
+  "comment": "Runs over to line 11."
+ },
+ {
+  "id": "p256-258-04",
+  "page": 258,
+  "verdict": "print_as_transcribed",
+  "print": "ekameva ca karma nānekaṃ janmeti nikāyasabhāgasyākhyā",
+  "line": 13,
+  "comment": "A thin pencil vertical stroke before janmeti (reader's division), not printed."
+ },
+ {
+  "id": "p256-258-05",
+  "page": 258,
+  "verdict": "print_has_proposed",
+  "print": "etarhyāḍhye śākyakule",
+  "line": 15,
+  "comment": "Print यावदेतर्ह्याढ्ये (etarhyāḍhye); our transcription etahyrādye is OCR garble. Pencil marks partly overlap ḍhye."
+ },
+ {
+  "id": "p256-258-06",
+  "page": 258,
+  "verdict": "print_as_transcribed",
+  "print": "anekenāpyeka-[55a. 14A. VIII]mākṣipyate",
+  "line": 19,
+  "comment": "Pencil 'Tib. nā- = H, Pa' above (supports proposal)."
+ }
+]

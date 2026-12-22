@@ -1,0 +1,642 @@
+[
+ {
+  "tag": "ch12_sakurabe1969",
+  "file": "from-kengo/AKBh 倶舎論の研究 界・根品.pdf",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Sakurabe Hajime",
+    "original": "櫻部建 (colophon: 桜部建)",
+    "role": "author (著)"
+   }
+  ],
+  "year": 1969,
+  "era_year": "昭和44年3月30日 初版第一刷; this copy 昭和54年6月15日 第三刷 (1979)",
+  "title_original": "倶舎論の研究 界・根品",
+  "title_romanized": "Kusharon no kenkyū: Kai-hon, Kon-bon",
+  "title_english": "A Study of the Abhidharmakośa: Chapters on the Elements (dhātu) and the Faculties (indriya)",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Kyoto (京都市下京区正面烏丸東入)",
+  "publisher": "Hōzōkan 法蔵館",
+  "edition": "1st edition (初版), this scan = 3rd printing 1979",
+  "akbh_chapters": "1–2 (Part II = annotated Japanese translation of chapters 1–2; Part I = doctrinal-historical study)",
+  "pdf_evidence": "p.1 title page; p.223 colophon (著者略歴 + 奥付); p.2 まえがき",
+  "full_ref": "Sakurabe, Hajime 櫻部建. 1969. Kusharon no kenkyū: Kai-hon, Kon-bon 倶舎論の研究 界・根品 [A Study of the Abhidharmakośa: Chapters on the Elements and the Faculties]. Kyoto: Hōzōkan."
+ },
+ {
+  "tag": "ch12_genten",
+  "file": "from-kengo/AKBh 倶舎論の原典解明　界・根品 1 and 2.pdf",
+  "type": "book",
+  "same_as": "ch12_sakurabe1969",
+  "note": "SAME BOOK as ch12_sakurabe1969, not a 『倶舎論の原典解明』 volume: the title page reads 倶舎論の研究 界・根品 櫻部建著 法蔵館, the colophon is the same book. Different scan (Kyoto University Library copy, stamp 1773286, scanned with blank versos, hence 444 pp.) and different printing: 昭和44年3月30日 初版第一刷 (1st printing, ¥3500; author bio still says 大谷大学助教授). The filename label '原典解明' is wrong.",
+  "authors": [
+   {
+    "name": "Sakurabe Hajime",
+    "original": "櫻部建 (colophon: 桜部建)",
+    "role": "author (著)"
+   }
+  ],
+  "year": 1969,
+  "era_year": "昭和44年3月30日 初版第一刷",
+  "title_original": "倶舎論の研究 界・根品",
+  "title_romanized": "Kusharon no kenkyū: Kai-hon, Kon-bon",
+  "title_english": "A Study of the Abhidharmakośa: Chapters on the Elements and the Faculties",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Kyoto",
+  "publisher": "Hōzōkan 法蔵館",
+  "edition": "1st edition, 1st printing",
+  "akbh_chapters": "1–2",
+  "pdf_evidence": "p.1 title page; p.441 colophon",
+  "full_ref": "Sakurabe, Hajime 櫻部建. 1969. Kusharon no kenkyū: Kai-hon, Kon-bon 倶舎論の研究 界・根品 [A Study of the Abhidharmakośa: Chapters on the Elements and the Faculties]. Kyoto: Hōzōkan."
+ },
+ {
+  "tag": "ch3_sekenhon",
+  "file": "from-kengo/AKBh 倶舎論 世間品 3.PDF",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Yamaguchi Susumu",
+    "original": "山口益",
+    "role": "author (著)"
+   },
+   {
+    "name": "Funahashi Issai",
+    "original": "舟橋一哉",
+    "role": "author (著)"
+   }
+  ],
+  "year": 1955,
+  "era_year": "昭和30年11月1日 第1刷発行; this copy 昭和62年5月10日 第2刷発行 (1987)",
+  "title_original": "倶舎論の原典解明 世間品 (title page in old forms: 俱舍論の原典解明 世間品)",
+  "title_romanized": "Kusharon no genten kaimei: Seken-bon",
+  "title_english": "Elucidation of the Original Text of the Abhidharmakośa: Chapter on the World (loka)",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Kyoto (京都市下京区正面通烏丸東入)",
+  "publisher": "Hōzōkan 法蔵館 (株式会社)",
+  "edition": "1st edition; scan = 2nd printing 1987, ISBN 4-8318-7326-8",
+  "akbh_chapters": "3 (with Yaśomitra's Sphuṭārthā, Wogihara ed.)",
+  "pdf_evidence": "p.1 title page; p.573 colophon; p.572 '索引並に梵文稱友疏世間品〔荻原本〕正誤訂正表'; 緒言 dated 昭和二十九年八月",
+  "full_ref": "Yamaguchi, Susumu 山口益, and Funahashi Issai 舟橋一哉. 1955. Kusharon no genten kaimei: Seken-bon 倶舎論の原典解明 世間品 [Elucidation of the Original Text of the Abhidharmakośa: Chapter on the World]. Kyoto: Hōzōkan."
+ },
+ {
+  "tag": "ch4_funahashi",
+  "file": "from-kengo/AKBh 倶舎論の原典解明 業品.PDF",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Funahashi Issai",
+    "original": "舟橋一哉",
+    "role": "author (著)"
+   }
+  ],
+  "year": 1987,
+  "era_year": "昭和62年6月20日 第1刷発行",
+  "title_original": "倶舎論の原典解明 業品",
+  "title_romanized": "Kusharon no genten kaimei: Gō-bon",
+  "title_english": "Elucidation of the Original Text of the Abhidharmakośa: Chapter on Karma",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Kyoto",
+  "publisher": "Hōzōkan 法藏館 (株式會社)",
+  "edition": "1st edition, 1st printing; ISBN 4-8318-7327-6",
+  "akbh_chapters": "4",
+  "pdf_evidence": "p.1 title page; p.613 colophon",
+  "full_ref": "Funahashi, Issai 舟橋一哉. 1987. Kusharon no genten kaimei: Gō-bon 倶舎論の原典解明 業品 [Elucidation of the Original Text of the Abhidharmakośa: Chapter on Karma]. Kyoto: Hōzōkan."
+ },
+ {
+  "tag": "ch5_odani_honjo",
+  "file": "from-kengo/AKBh 倶舎論の原典研究 随眠品 5章.pdf",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Odani Nobuchiyo",
+    "original": "小谷信千代",
+    "role": "author (著者)"
+   },
+   {
+    "name": "Honjō Yoshifumi",
+    "original": "本庄良文",
+    "role": "author (著者)"
+   }
+  ],
+  "year": 2007,
+  "era_year": "2007年10月20日 初版第1刷発行 (no era year printed)",
+  "title_original": "倶舎論の原典研究 随眠品",
+  "title_romanized": "Kusharon no genten kenkyū: Zuimin-bon",
+  "title_english": "A Study of the Original Text of the Abhidharmakośa: Chapter on the Latent Defilements (anuśaya)",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Tokyo (東京都文京区本郷)",
+  "publisher": "Daizō Shuppan 大蔵出版株式会社",
+  "edition": "1st edition, 1st printing; ISBN 978-4-8043-0570-7",
+  "akbh_chapters": "5 (bhāṣya + Yaśomitra's Sphuṭārthā; base texts Pradhan 1967 and Wogihara 1971 reprint)",
+  "pdf_evidence": "p.1 title page; p.176 colophon; p.5 凡例",
+  "full_ref": "Odani, Nobuchiyo 小谷信千代, and Honjō Yoshifumi 本庄良文. 2007. Kusharon no genten kenkyū: Zuimin-bon 倶舎論の原典研究 随眠品 [A Study of the Original Text of the Abhidharmakośa: Chapter on the Latent Defilements]. Tokyo: Daizō Shuppan."
+ },
+ {
+  "tag": "ch6_sakurabe_odani",
+  "file": "from-kengo/AKBh 倶舎論の原典解明 賢聖品 桜部 小谷 6.PDF",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Sakurabe Hajime",
+    "original": "櫻部建",
+    "role": "translator (訳)"
+   },
+   {
+    "name": "Odani Nobuchiyo",
+    "original": "小谷信千代",
+    "role": "translator (訳)"
+   }
+  ],
+  "year": 1999,
+  "era_year": "一九九九年一月二〇日 初版第一刷発行 (no era year printed)",
+  "title_original": "倶舎論の原典解明 賢聖品 (title page: 俱舍論の原典解明 賢聖品)",
+  "title_romanized": "Kusharon no genten kaimei: Kenjō-bon",
+  "title_english": "Elucidation of the Original Text of the Abhidharmakośa: Chapter on the Noble Persons (and the Path)",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Kyoto (京都市下京区正面通烏丸東入)",
+  "publisher": "Hōzōkan 法藏館 (株式会社)",
+  "edition": "1st edition, 1st printing; ISBN 4-8318-7356-X",
+  "akbh_chapters": "6 (bhāṣya + Yaśomitra's Sphuṭārthā)",
+  "pdf_evidence": "p.1 title page; p.493 colophon; 緒言 pp. i–iv",
+  "full_ref": "Sakurabe, Hajime 櫻部建, and Odani Nobuchiyo 小谷信千代, trans. 1999. Kusharon no genten kaimei: Kenjō-bon 倶舎論の原典解明 賢聖品 [Elucidation of the Original Text of the Abhidharmakośa: Chapter on the Noble Persons]. Kyoto: Hōzōkan."
+ },
+ {
+  "tag": "ch78_sakurabe_odani_honjo",
+  "file": "from-kengo/AKBh 倶舍論の原典解明　智品　定品.pdf",
+  "type": "book",
+  "note": "Title is 原典研究 (not 原典解明 as in the filename).",
+  "authors": [
+   {
+    "name": "Sakurabe Hajime",
+    "original": "櫻部建",
+    "role": "author (著者)"
+   },
+   {
+    "name": "Odani Nobuchiyo",
+    "original": "小谷信千代",
+    "role": "author (著者)"
+   },
+   {
+    "name": "Honjō Yoshifumi",
+    "original": "本庄良文",
+    "role": "author (著者)"
+   }
+  ],
+  "year": 2004,
+  "era_year": "2004年10月15日 初版第1刷発行 (no era year printed)",
+  "title_original": "倶舎論の原典研究 智品・定品",
+  "title_romanized": "Kusharon no genten kenkyū: Chi-bon, Jō-bon",
+  "title_english": "A Study of the Original Text of the Abhidharmakośa: Chapters on Knowledge (jñāna) and Meditative Attainment (samāpatti)",
+  "volume": null,
+  "series": "not in PDF",
+  "place": "Tokyo (東京都豊島区高田)",
+  "publisher": "Daizō Shuppan 大蔵出版株式会社",
+  "edition": "1st edition, 1st printing; ISBN 4-8043-0561-0",
+  "akbh_chapters": "7–8",
+  "pdf_evidence": "p.1 title page (Kyoto Univ. copy); p.214 colophon",
+  "full_ref": "Sakurabe, Hajime 櫻部建, Odani Nobuchiyo 小谷信千代, and Honjō Yoshifumi 本庄良文. 2004. Kusharon no genten kenkyū: Chi-bon, Jō-bon 倶舎論の原典研究 智品・定品 [A Study of the Original Text of the Abhidharmakośa: Chapters on Knowledge and Meditative Attainment]. Tokyo: Daizō Shuppan."
+ },
+ {
+  "tag": "ch9_sakurabe1959",
+  "file": "from-kengo/AKBh 破我品の研究@Sakurabe_櫻部建_1959_大谷大學研究年報12-3.pdf",
+  "type": "article",
+  "authors": [
+   {
+    "name": "Sakurabe Hajime",
+    "original": "櫻部建",
+    "role": "author"
+   }
+  ],
+  "year": 1959,
+  "era_year": "journal cover: 大谷學會 1959; colophon: 昭和三十五年二月十一日印刷, 二月十五日發行 (= Feb. 1960)",
+  "title_original": "破我品の研究",
+  "title_romanized": "Hagabon no kenkyū",
+  "title_english": "A Study on Pudgalaviniścaya (English title as printed on the English summary and contents page)",
+  "journal_original": "大谷大學研究年報",
+  "journal_romanized": "Ōtani Daigaku kenkyū nenpō",
+  "journal_english": "The Annual Report of Researches of the Otani University",
+  "volume": "12 (No. 12)",
+  "issue": null,
+  "pages": "21–112 (Japanese; p. 21 = unnumbered title page, inferred from p.23 onward), plus English summary p. 3 of the English section",
+  "place": "Kyoto (京都市北區烏丸頭大谷大學内)",
+  "publisher": "Ōtani Gakkai 大谷學會",
+  "akbh_chapters": "9 (study + Japanese translation from the Tibetan of the first part of ch. 9)",
+  "pdf_evidence": "PDF p.1 title, p.3 = 二三, p.92 = 一一二, p.93 English summary 'A Study on Pudgalaviniścaya' p.3, p.94 journal cover, p.95 English contents, p.96 colophon",
+  "full_ref": "Sakurabe, Hajime 櫻部建. 1959. \"Hagabon no kenkyū 破我品の研究\" [A Study on the Pudgalaviniścaya]. Ōtani Daigaku kenkyū nenpō 大谷大學研究年報 12: 21–112."
+ },
+ {
+  "tag": "kk_123",
+  "file": "from-kengo/AKBh 阿毘達磨倶舎論本頌の研究 界品 根品 世間品.pdf",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Fukuhara Ryōgon",
+    "original": "福原亮嚴",
+    "role": "general editor (監修)"
+   },
+   {
+    "name": "Inokuchi Taijun",
+    "original": "井ノ口泰淳",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Ueyama Daishun",
+    "original": "上山大峻",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Kodama Daien",
+    "original": "小玉大圓",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Kudō Shigeki",
+    "original": "工藤成樹",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Mizuta Esumi (reading unverified)",
+    "original": "水田惠純",
+    "role": "co-author (共著)"
+   },
+   {
+    "name": "Kajihama Kan'ichi (reading unverified)",
+    "original": "梶濱貫一",
+    "role": "co-author"
+   },
+   {
+    "name": "Maeda Shijō (reading unverified)",
+    "original": "前田至成",
+    "role": "co-author"
+   },
+   {
+    "name": "Katō Hiromichi (reading unverified)",
+    "original": "加藤宏道",
+    "role": "co-author"
+   },
+   {
+    "name": "Ikuta Kōjō (reading unverified)",
+    "original": "生田享成",
+    "role": "co-author"
+   },
+   {
+    "name": "Yanagihara Shōdō (reading unverified)",
+    "original": "柳原勝道",
+    "role": "co-author"
+   },
+   {
+    "name": "Nakasone Yukio (reading unverified)",
+    "original": "仲宗根幸雄",
+    "role": "co-author"
+   }
+  ],
+  "year": 1973,
+  "era_year": "1973年3月31日 発行; this copy 1977年4月15日 二刷 (no era year in colophon)",
+  "title_original": "阿毘達磨倶舎論本頌の研究 ―界品・根品・世間品― (heading: 梵本藏漢英和譯合璧)",
+  "title_romanized": "Abidatsuma kusharon honju no kenkyū: Kai-bon, Kon-bon, Seken-bon",
+  "title_english": "A Study of the Abhidharmakośa-kārikā: Chapters 1–3 (Sanskrit, Tibetan, Chinese, English and Japanese in parallel)",
+  "volume": null,
+  "series": "none; heading 梵本藏漢英和譯合璧 (Bonpon Zō Kan Ei Wa yaku gappeki)",
+  "place": "Kyoto",
+  "publisher": "Nagata Bunshōdō 永田文昌堂",
+  "edition": "1st edition; scan = 2nd printing 1977",
+  "akbh_chapters": "1–3 (kārikās only, 223 verses)",
+  "pdf_evidence": "p.1 title page; p.331 colophon; p.327 English résumé (names R. Fukuhara as supervisor)",
+  "outside_knowledge": "Fukuhara's name is read Ryōgon (confirmed by the English résumé in the PDF). Readings of the seven co-authors' names are not printed in the PDF.",
+  "full_ref": "Fukuhara, Ryōgon 福原亮嚴 (supervising ed.). 1973. Abidatsuma kusharon honju no kenkyū: Kai-bon, Kon-bon, Seken-bon 阿毘達磨倶舎論本頌の研究 界品・根品・世間品 [A Study of the Abhidharmakośa-kārikā: Chapters on the Elements, the Faculties and the World]. Kyoto: Nagata Bunshōdō."
+ },
+ {
+  "tag": "kk_45",
+  "file": "from-kengo/AKBh 阿毘達磨倶舎論本頌の研究 業品 随眠品.pdf",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Fukuhara Ryōgon",
+    "original": "福原亮嚴",
+    "role": "general editor (監修)"
+   },
+   {
+    "name": "Inokuchi Taijun",
+    "original": "井ノ口泰淳",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Ueyama Daishun",
+    "original": "上山大峻",
+    "role": "reviser (校閲)"
+   },
+   {
+    "name": "Maeda Shijō (reading unverified)",
+    "original": "前田至成",
+    "role": "co-author (共著)"
+   },
+   {
+    "name": "Katō Hiromichi (reading unverified)",
+    "original": "加藤宏道",
+    "role": "co-author"
+   },
+   {
+    "name": "Kikuchi Eiji (reading unverified)",
+    "original": "菊地英司",
+    "role": "co-author"
+   }
+  ],
+  "year": 1974,
+  "era_year": "1974年3月31日 発行; this copy 1986年7月15日 改訂版 (revised edition)",
+  "title_original": "阿毘達磨倶舎論本頌の研究 ―業品・随眠品― (heading: 梵本藏譯漢譯合璧)",
+  "title_romanized": "Abidatsuma kusharon honju no kenkyū: Gō-bon, Zuimin-bon",
+  "title_english": "A Study of the Abhidharmakośa-kārikā: Chapters 4–5 (Sanskrit, Tibetan and Chinese in parallel)",
+  "volume": null,
+  "series": "none; heading 梵本藏譯漢譯合璧",
+  "place": "Kyoto",
+  "publisher": "Nagata Bunshōdō 永田文昌堂",
+  "edition": "1st edition 1974; scan = revised edition (改訂版) 1986",
+  "akbh_chapters": "4–5 (kārikās only)",
+  "pdf_evidence": "p.1 title page; p.139 colophon; はじめに p.4",
+  "full_ref": "Fukuhara, Ryōgon 福原亮嚴 (supervising ed.). 1974. Abidatsuma kusharon honju no kenkyū: Gō-bon, Zuimin-bon 阿毘達磨倶舎論本頌の研究 業品・随眠品 [A Study of the Abhidharmakośa-kārikā: Chapters on Karma and the Latent Defilements]. Kyoto: Nagata Bunshōdō. (Rev. ed. 1986.)"
+ },
+ {
+  "tag": "ch9_murakami1993a",
+  "file": "from-kengo/Murakami_村上真完_1993a_倶舎論破我品訳注1.pdf",
+  "type": "chapter in edited volume",
+  "authors": [
+   {
+    "name": "Murakami Shinkan",
+    "original": "村上真完",
+    "role": "author / translator"
+   }
+  ],
+  "year": 1993,
+  "era_year": "平成五年三月三一日 第一刷発行",
+  "title_original": "人格主体論（霊魂論）―倶舎論破我品訳註（一）―",
+  "title_romanized": "Jinkaku shutairon (reikonron): Kusharon hagabon yakuchū (1)",
+  "title_english": "The Theory of the Person (Soul Theory): Annotated Translation of the Pudgalaviniścaya Chapter of the Abhidharmakośa, Part 1",
+  "book_original": "知の邂逅―仏教と科学 (塚本啓祥教授還暦記念論文集)",
+  "book_romanized": "Chi no kaikō: Bukkyō to kagaku (Tsukamoto Keishō kyōju kanreki kinen ronbunshū)",
+  "book_english": "Encounters of Knowledge: Buddhism and Science (Festschrift for Prof. Tsukamoto Keishō's 60th birthday)",
+  "book_editor": "塚本啓祥教授還暦記念論文集刊行会 (Tsukamoto Keishō Kyōju Kanreki Kinen Ronbunshū Kankōkai)",
+  "pages": "271–292",
+  "place": "Tokyo (東京都杉並区和田)",
+  "publisher": "Kōsei Shuppansha 佼成出版社 (株式会社)",
+  "edition": "1st printing; ISBN 4-333-01632-0",
+  "akbh_chapters": "9 (from Pradhan 461; sections 1–7, up to Pradhan c. 467.14)",
+  "pdf_evidence": "PDF p.1 = pp. 270/271 spread with title; p.12 = 292/293 (article ends 292, signed 平成三年三月三十一日成稿; 東北大学教授); p.13 colophon",
+  "full_ref": "Murakami, Shinkan 村上真完. 1993. \"Jinkaku shutairon (reikonron): Kusharon hagabon yakuchū (1) 人格主体論（霊魂論）―倶舎論破我品訳註（一）―\" [The Theory of the Person: Annotated Translation of the Pudgalaviniścaya of the Abhidharmakośa (1)]. In Chi no kaikō: Bukkyō to kagaku 知の邂逅―仏教と科学 (Tsukamoto Keishō kyōju kanreki kinen ronbunshū), 271–292. Tokyo: Kōsei Shuppansha."
+ },
+ {
+  "tag": "ch9_murakami1993b",
+  "file": "from-kengo/Murakami_村上真完_1993b_倶舎論破我品訳注2.pdf",
+  "type": "chapter in edited volume",
+  "authors": [
+   {
+    "name": "Murakami Shinkan",
+    "original": "村上真完",
+    "role": "author / translator"
+   }
+  ],
+  "year": 1993,
+  "era_year": "1993年5月21日 発行 (colophon); article dated 平成四年三月二十四日成稿",
+  "title_original": "人格主体論（霊魂論）―倶舎論破我品訳註（二）―",
+  "title_romanized": "Jinkaku shutairon (reikonron): Kusharon hagabon yakuchū (2)",
+  "title_english": "The Theory of the Person (Soul Theory): Annotated Translation of the Pudgalaviniścaya Chapter of the Abhidharmakośa, Part 2",
+  "book_original": "原始仏教と大乗仏教 下 (渡邊文麿博士追悼記念論集)",
+  "book_romanized": "Genshi Bukkyō to Daijō Bukkyō, ge (Watanabe Fumimaro hakase tsuitō kinen ronshū)",
+  "book_english": "Studies in Original Buddhism and Mahāyāna Buddhism, in Commemoration of late Professor Dr. Fumimaro Watanabe, Volume Two (English title page as printed)",
+  "book_editor": "Maeda Egaku 前田惠學 (編者; 渡邊文麿博士追悼記念論集刊行会代表); English title page: 'Edited by Professor Dr. Egaku Mayeda'",
+  "volume": "vol. 2 (下)",
+  "pages": "99–140",
+  "place": "Kyoto (京都市下京区花屋町通西洞院西入)",
+  "publisher": "Nagata Bunshōdō 永田文昌堂",
+  "edition": "1st",
+  "akbh_chapters": "9 (continues from Pradhan 467.14 to end of the Vātsīputrīya section, c. Pradhan 478)",
+  "pdf_evidence": "PDF p.1 title + p. 九九; p.22 ends 一四〇; p.23 colophon + English title page",
+  "full_ref": "Murakami, Shinkan 村上真完. 1993. \"Jinkaku shutairon (reikonron): Kusharon hagabon yakuchū (2) 人格主体論（霊魂論）―倶舎論破我品訳註（二）―\" [The Theory of the Person: Annotated Translation of the Pudgalaviniścaya of the Abhidharmakośa (2)]. In Maeda Egaku 前田惠學 (ed.), Genshi Bukkyō to Daijō Bukkyō 原始仏教と大乗仏教 [Studies in Original Buddhism and Mahāyāna Buddhism], vol. 2 (Watanabe Fumimaro hakase tsuitō kinen ronshū), 99–140. Kyoto: Nagata Bunshōdō."
+ },
+ {
+  "tag": "ch2_nasu2007",
+  "file": "from-kengo/Nasu_那須良彦_2007_倶舎論根品心不相応行論―世親本論と諸注釈の和訳研究（２）.pdf",
+  "type": "article",
+  "authors": [
+   {
+    "name": "Nasu Yoshihiko",
+    "original": "那須良彦",
+    "role": "author"
+   }
+  ],
+  "year": 2007,
+  "era_year": "2007年 (cover; no era year)",
+  "title_original": "倶舎論根品心不相応行論 (2) ―世親本論と諸注釈の和訳研究―",
+  "title_romanized": "Kusharon Kon-bon shin fusōōgyō ron (2): Seshin honron to shochūshaku no wayaku kenkyū",
+  "title_english": "The Theory of Factors Dissociated from Mind in the Indriya Chapter of the Abhidharmakośa (2): A Study with Japanese Translation of Vasubandhu's Text and Its Commentaries",
+  "journal_original": "インド学チベット学研究",
+  "journal_romanized": "Indogaku Chibettogaku kenkyū",
+  "journal_english": "Journal of Indian and Tibetan Studies",
+  "volume": "11",
+  "issue": null,
+  "pages": "76–117",
+  "place": "not in PDF",
+  "publisher": "Indo Tetsugaku Kenkyūkai インド哲学研究会",
+  "akbh_chapters": "2 (cittaviprayukta: section 2-4-2 prāpti/aprāpti 得・非得, from Pradhan 62.14; with AKVy, AKTA (Sthiramati), AKLA (Pūrṇavardhana))",
+  "note": "Part (1) appeared in 『浄土真宗総合研究』第3号 (2007年3月), as stated on the first page.",
+  "pdf_evidence": "PDF p.1 = p.76 (title); running heads 'インド学チベット学研究 11' / '倶舎論根品心不相応行論 (2)', last p.117; journal cover+contents (76; next article 118)",
+  "outside_knowledge": "Journal is published in Kyoto (Ryukoku University circle); not printed in these pages.",
+  "full_ref": "Nasu, Yoshihiko 那須良彦. 2007. \"Kusharon Kon-bon shin fusōōgyō ron (2): Seshin honron to shochūshaku no wayaku kenkyū 倶舎論根品心不相応行論 (2)―世親本論と諸注釈の和訳研究―\" [The Theory of Mind-Dissociated Factors in the Indriya Chapter of the Abhidharmakośa (2): Japanese Translation of Vasubandhu's Text and Its Commentaries]. Indogaku Chibettogaku kenkyū インド学チベット学研究 11: 76–117."
+ },
+ {
+  "tag": "ch5_nasu2007",
+  "file": "from-kengo/Nasu_那須円照_2007_『倶舎論』とその諸注釈における作用をめぐる論争.pdf",
+  "type": "article",
+  "authors": [
+   {
+    "name": "Nasu Enshō",
+    "original": "那須円照",
+    "role": "author"
+   }
+  ],
+  "year": 2007,
+  "era_year": "2007年 (cover; no era year)",
+  "title_original": "『倶舎論』とその諸注釈における作用をめぐる論争 ―試訳―",
+  "title_romanized": "\"Kusharon\" to sono shochūshaku ni okeru sayō o meguru ronsō: shiyaku",
+  "title_english": "The Controversy over Activity (kāritra) in the Abhidharmakośa and Its Commentaries: A Tentative Translation",
+  "journal_original": "インド学チベット学研究",
+  "journal_romanized": "Indogaku Chibettogaku kenkyū",
+  "journal_english": "Journal of Indian and Tibetan Studies",
+  "volume": "11",
+  "issue": null,
+  "pages": "31–75",
+  "place": "not in PDF",
+  "publisher": "Indo Tetsugaku Kenkyūkai インド哲学研究会",
+  "akbh_chapters": "5 (sarvāstitva / kāritra debate, from Pradhan 297.10; with SA, TA, LA and Tibetan)",
+  "pdf_evidence": "PDF p.1 journal cover with contents (那須円照 …(31)); running heads 'インド学チベット学研究 11' / '『倶舎論』とその諸注釈における作用をめぐる論争' pp. 31–75",
+  "full_ref": "Nasu, Enshō 那須円照. 2007. \"'Kusharon' to sono shochūshaku ni okeru sayō o meguru ronsō: shiyaku 『倶舎論』とその諸注釈における作用をめぐる論争―試訳―\" [The Controversy over Activity in the Abhidharmakośa and Its Commentaries: A Tentative Translation]. Indogaku Chibettogaku kenkyū インド学チベット学研究 11: 31–75."
+ },
+ {
+  "tag": "hirakawa1973",
+  "file": "~/data/akbh-jp-emend/hirakawa/83c59fd539512a55.pdf",
+  "type": "book",
+  "authors": [
+   {
+    "name": "Hirakawa Akira",
+    "original": "平川彰",
+    "role": "author/editor (編者)"
+   },
+   {
+    "name": "Hirai Shun'ei",
+    "original": "平井俊榮",
+    "role": "collaborator"
+   },
+   {
+    "name": "Takahashi Sō",
+    "original": "高橋壯",
+    "role": "collaborator"
+   },
+   {
+    "name": "Hakamaya Noriaki",
+    "original": "袴谷憲昭",
+    "role": "collaborator"
+   },
+   {
+    "name": "Yoshizu Yoshihide",
+    "original": "吉津宜英",
+    "role": "collaborator"
+   }
+  ],
+  "year": 1973,
+  "era_year": "1973年3月30日 初版発行; this copy 1983年2月20日 再版発行",
+  "title_original": "Index to the Abhidharmakośabhāṣya (P. Pradhan Edition), Part One: Sanskrit-Tibetan-Chinese (Japanese title in colophon: 倶舎論索引 第一部)",
+  "title_romanized": "Kusharon sakuin, dai ichi bu",
+  "title_english": "Index to the Abhidharmakośabhāṣya (P. Pradhan Edition), Part One: Sanskrit–Tibetan–Chinese",
+  "volume": "Part One",
+  "series": "not in PDF",
+  "place": "Tokyo",
+  "publisher": "Daizō Shuppan 大蔵出版株式会社 (title page: Daizo Shuppan Kabushikikaisha)",
+  "edition": "1st ed. 1973; scan = 2nd issue (再版) 1983, ISBN 4-8043-2003-2; contains Corrigenda of Pradhan's text pp. 425ff. and corrigenda to Part Two",
+  "akbh_chapters": "1–9 (index; corrigenda to Pradhan)",
+  "pdf_evidence": "p.2 title page; p.3 verso; p.548 colophon",
+  "outside_knowledge": "Japanese names of collaborators (平井俊榮 etc.) taken from a Daizō Shuppan advert in the ch5 PDF, not from this PDF; title page gives romanized names only (Shunei Hirai, So Takahashi, Noriaki Hakamaya, Giei Yoshizu). 'Giei' is the title-page reading of 宜英.",
+  "full_ref": "Hirakawa, Akira 平川彰, in collaboration with Hirai Shun'ei, Takahashi Sō, Hakamaya Noriaki and Yoshizu Giei. 1973. Index to the Abhidharmakośabhāṣya (P. Pradhan Edition), Part One: Sanskrit–Tibetan–Chinese 倶舎論索引 第一部. Tokyo: Daizō Shuppan."
+ },
+ {
+  "tag": "ejima1989",
+  "file": "~/data/akbh-pradhan-ocr/ejima/ejima1989.pdf",
+  "type": "book (critical edition)",
+  "authors": [
+   {
+    "name": "Ejima Yasunori",
+    "original": "江島惠教",
+    "role": "editor (編者)"
+   }
+  ],
+  "year": 1989,
+  "era_year": "1989年9月29日 初版第1刷発行 (English: 'Published in September 1989'); this copy 2003年4月8日 初版第2刷",
+  "title_original": "Abhidharmakośabhāṣya of Vasubandhu, Chapter I: Dhātunirdeśa (Japanese title in colophon: 梵文阿毘達磨倶舎論 I：界品)",
+  "title_romanized": "Bonbun Abidatsuma kusharon I: Kai-bon",
+  "title_english": "Abhidharmakośabhāṣya of Vasubandhu, Chapter I: Dhātunirdeśa",
+  "volume": "I",
+  "series": "Bibliotheca Indologica et Buddhologica 1 (インド学仏教学叢書 1)",
+  "place": "Tokyo",
+  "publisher": "The Sankibo Press 山喜房佛書林 (distributor/発売所; 発行者 インド学仏教学叢書編集委員会)",
+  "edition": "1st edition; scan = 2nd printing 2003; ISBN 4-7963-1001-0",
+  "akbh_chapters": "1",
+  "pdf_evidence": "p.1 title page; p.2 verso; p.89 colophon; postscript dated Tokyo, August 28, 1989",
+  "full_ref": "Ejima, Yasunori 江島惠教 (ed.). 1989. Abhidharmakośabhāṣya of Vasubandhu, Chapter I: Dhātunirdeśa 梵文阿毘達磨倶舎論 I：界品. Bibliotheca Indologica et Buddhologica 1. Tokyo: Sankibo Press."
+ },
+ {
+  "tag": "pradhan1967",
+  "file": "~/data/sanskrit/editions/Pradhan_1967_Abhidharmakosabhasya_part1.pdf",
+  "type": "book (edition)",
+  "authors": [
+   {
+    "name": "Prahlad Pradhan",
+    "original": "P. Pradhan; Devanāgarī title page: श्रीमत्प्रह्लादप्रधानेन सम्पादितम्",
+    "role": "editor"
+   }
+  ],
+  "year": 1967,
+  "era_year": "Devanāgarī title page gives a Vikrama saṃvat year (२०२४?) – partly legible",
+  "title_original": "Abhidharm[a]koshabhāṣya of Vasubandhu (as printed: 'ABHIDHARMKOSHABHĀṢYA'); Devanāgarī: आचार्यवसुबन्धुप्रणीतं अभिधर्मकोश-भाष्यम्",
+  "title_romanized": "Abhidharmakośabhāṣya of Vasubandhu",
+  "title_english": "Abhidharmakośabhāṣya of Vasubandhu",
+  "volume": "vol. VIII of the series",
+  "series": "Tibetan Sanskrit Works Series, Vol. VIII",
+  "place": "Patna",
+  "publisher": "K. P. Jayaswal Research Institute (published by S. H. Askari, Honorary Joint Director)",
+  "edition": "FIRST EDITION 1967 (title page 'Patna 1967', verso 'All rights reserved 1967', printed at Darbhanga Press Co., Darbhanga). Not the 1975 2nd ed. (Haldar). This PDF ('part1') is a photographed copy from L. Schmithausen's library, ending around ch. 7 (p. ~425).",
+  "akbh_chapters": "1–9 (complete edition; PDF covers front matter + chs. 1–7 approx.)",
+  "pdf_evidence": "p.1 spine; p.2 Devanāgarī title; p.3 English title; p.4 verso; p.5–6 Śuddhipatra",
+  "full_ref": "Pradhan, Prahlad (ed.). 1967. Abhidharmakośabhāṣyam of Vasubandhu. Tibetan Sanskrit Works Series 8. Patna: K. P. Jayaswal Research Institute."
+ },
+ {
+  "tag": "lee2005",
+  "file": null,
+  "type": "book (critical edition)",
+  "source_used": "No PDF under ~/data. Details from the Gemini OCR of the archive.org scan: ~/code/sanskrit-align-archive-pages/ocr_out/lee-abhidharmakosabhasya-of-vasubandhu-chapter-9-atmavadapratisedha-2005.txt (OCR pp. 1–3: title page, verso, half title) and its .meta.json (archive.org item lee-abhidharmakosabhasya-of-vasubandhu-chapter-9-atmavadapratisedha-2005).",
+  "authors": [
+   {
+    "name": "Lee Jong Cheol",
+    "original": "李鍾徹",
+    "role": "editor"
+   },
+   {
+    "name": "Ejima Yasunori",
+    "original": "江島惠敎",
+    "role": "critical notes ('with critical notes by the late Prof. Yasunori Ejima')"
+   }
+  ],
+  "year": 2005,
+  "era_year": "Published in August 2005",
+  "title_original": "Abhidharmakośabhāṣya of Vasubandhu, Chapter IX: Ātmavādapratiṣedha",
+  "title_romanized": "Abhidharmakośabhāṣya of Vasubandhu, Chapter IX: Ātmavādapratiṣedha",
+  "title_english": "(same)",
+  "volume": null,
+  "series": "Bibliotheca Indologica et Buddhologica 11 (series ed. Saito Akira)",
+  "place": "Tokyo",
+  "publisher": "The Sankibo Press (© The Academy of Korean Studies)",
+  "edition": "1st",
+  "akbh_chapters": "9",
+  "pdf_evidence": "not a PDF – OCR text pages 1–3",
+  "full_ref": "Lee, Jong Cheol 李鍾徹 (ed.). 2005. Abhidharmakośabhāṣya of Vasubandhu, Chapter IX: Ātmavādapratiṣedha. With critical notes by Yasunori Ejima. Bibliotheca Indologica et Buddhologica 11. Tokyo: Sankibo Press."
+ },
+ {
+  "tag": "wogihara",
+  "file": null,
+  "type": "book (edition)",
+  "source_used": "No PDF found under ~/data. OCR text of title page in ~/data/dharmanexus-modern-japanese/data/AKVy_Wogihara_ed_1932_1936.txt (only 104 pages; its .json names a PDF 'AKVy_Wogihara_ed_1932_1936.pdf' that is not present locally).",
+  "authors": [
+   {
+    "name": "Yaśomitra",
+    "original": "Yaśomitra 称友",
+    "role": "author"
+   },
+   {
+    "name": "Wogihara Unrai",
+    "original": "荻原雲來",
+    "role": "editor ('Professor of Sanskrit in Taisho College')"
+   }
+  ],
+  "year": "1932–1936",
+  "era_year": "7th–11th year of Shōwa (1932–1936) (per OCR of title page)",
+  "title_original": "Sphuṭārthā Abhidharmakośavyākhyā by Yaśomitra",
+  "title_romanized": "Sphuṭārthā Abhidharmakośavyākhyā",
+  "title_english": "Yaśomitra's 'Clear-Meaning' Commentary on the Abhidharmakośa",
+  "volume": "Part I (I–III Kośasthānam) per OCR title page; further parts not in the OCR",
+  "series": "not in PDF",
+  "place": "Tokyo",
+  "publisher": "The Publishing Association of Abhidharmakośavyākhyā",
+  "edition": "1st (1932–1936)",
+  "akbh_chapters": "1–9 (commentary)",
+  "pdf_evidence": "no PDF; OCR title page only",
+  "outside_knowledge": "Complete in 7 fascicles / 2 vols. (pp. 1–723), Tokyo 1932–1936; reprinted Tokyo: Sankibo Buddhist Book Store, 1971 (the reprint is cited by Odani & Honjō 2007 as 'Tokyo 1971 (再版)', and by kk_45 as 'Reprint, Tokyo, 1971'). Nasu 2007 cites 'Tokyo: Sankibo Buddhist Book Store, 1989. Reprint (First edition: Tokyo: The Publishing Association of Abhidharma-kośa-vyākhyā, 1932–1936)'. Some catalogues give Part I as 1932–1933 and Part II as 1936.",
+  "full_ref": "Wogihara, Unrai 荻原雲來 (ed.). 1932–1936. Sphuṭārthā Abhidharmakośavyākhyā by Yaśomitra. Tokyo: The Publishing Association of Abhidharmakośavyākhyā. (Repr. Tokyo: Sankibo Buddhist Book Store, 1971.)"
+ },
+ {
+  "tag": "nehrdich2026",
+  "full_ref": "Nehrdich, Sebastian. 2026. Abhidharmakośabhāṣya, chapter 6 (Pradhan pp. 327–335): critical text. Draft, unpublished."
+ }
+]

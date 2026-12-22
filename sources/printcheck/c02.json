@@ -1,0 +1,268 @@
+[
+ {
+  "id": "p067-069-08",
+  "page": 69,
+  "verdict": "print_as_transcribed",
+  "print": "niḥsaraṇameṣāṃ manyante",
+  "line": 7,
+  "comment": "Handwritten (pen) correction over ṣāṃ and pencil note above the word: '-nāṃ?' (reader suggests enāṃ). The printed letters are meṣāṃ."
+ },
+ {
+  "id": "p070-072-01",
+  "page": 70,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭadharmanirvāṇasya tadadhimuktitaḥ",
+  "line": 16,
+  "comment": "Print: ...cotpādanāddṛṣṭadharma-/nirvāṇasya tadadhimuktitaḥ ||. Our transcription dropped -taḥ; false emendation. Pencil margin note 'Y. om. dharma-'."
+ },
+ {
+  "id": "p070-072-04",
+  "page": 71,
+  "verdict": "print_as_transcribed",
+  "print": "kāmadhātau rūpadhātau cotpatsyete",
+  "line": 17,
+  "footnote": "7. MS. utpadyete (print slightly blurred at the conjunct; reads most likely utpadyete)",
+  "comment": "Pencil above: '-pādye-?'. Proposal follows the MS reading given in Pradhan's own footnote."
+ },
+ {
+  "id": "p070-072-05",
+  "page": 72,
+  "verdict": "print_as_transcribed",
+  "print": "so'bhīkṣṇaṃ saṃjñāvedayita nirodhaṃ",
+  "line": 1,
+  "footnote": "1. Y vedita",
+  "comment": "Print: saṃjñāvedayita¹ nirodhaṃ. Proposal supported by Y footnote and by l.4 of the same page (saṃjñāveditanirodhaṃ)."
+ },
+ {
+  "id": "p070-072-07",
+  "page": 72,
+  "verdict": "print_as_transcribed",
+  "print": "kavaḍīkārāhārabhakṣānanyatarasmin",
+  "line": 3,
+  "footnote": "4. MS. kavaḍīkāhāra । Y kavaḍīkāra (footnote is on kavaḍīkārāhāra, not on anyatara)",
+  "comment": "Print: kavaḍīkārāhāra⁴bha-/kṣānanyatarasmin."
+ },
+ {
+  "id": "p070-072-08",
+  "page": 72,
+  "verdict": "print_as_transcribed",
+  "print": "caturthadhyānatayā'grabhūmikatvāt",
+  "line": 11,
+  "comment": "Pencil x over 'ta' and bracket; margin pencil '°bhavā° (Ti.)'. Printed text is caturthadhyānatayā'grabhūmikatvāt."
+ },
+ {
+  "id": "p070-072-09",
+  "page": 72,
+  "verdict": "print_as_transcribed",
+  "print": "mama tu sacittikā samāpattir",
+  "line": 22,
+  "footnote": "8. MS. ...cittikā (on yasyācittikā, preceding line)",
+  "comment": "Pencil above samāpattir: '(nirodha- (Ti.))'. No printed nirodha."
+ },
+ {
+  "id": "p073-075-01",
+  "page": 73,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāviśeṣitatvāt",
+  "line": 2,
+  "comment": "Pencil above: 'tan na vi° Ko., Ti.' and top-margin pencil 'Ko.: tan nāvi°, cp. KSi 29,17f'."
+ },
+ {
+  "id": "p073-075-02",
+  "page": 73,
+  "verdict": "print_as_transcribed",
+  "print": "yā'sau samāpattiriti prajñapyate",
+  "line": 8,
+  "comment": "Faint pencil note above the line (looks like 'sā? ... (ADF AKVy)'); print clearly yā'sau."
+ },
+ {
+  "id": "p073-075-05",
+  "page": 74,
+  "verdict": "print_as_transcribed",
+  "print": "prajñaptāvuktam “āyuḥkṣayānmaraṇaṃ",
+  "line": 10,
+  "footnote": "3. MS. ...kṣayātmaraṇaṃ D. astyāyuḥ...",
+  "comment": "Proposal (asty-) is supported by Pradhan's own footnote (D.)."
+ },
+ {
+  "id": "p073-075-07",
+  "page": 74,
+  "verdict": "print_other",
+  "print": "sattvānāmasaṃjñisamāpattiṃ nirodhasamāpattiṃ ca samāpannānāṃ",
+  "line": 16,
+  "footnote": "7. D. vā (on ca)",
+  "comment": "Print has anusvāra on both -samāpattiṃ (our transcription lost them). The proposal still changes Pradhan: ca samāpannānāṃ -> cāsamāpannānāṃ. Pencil above ca: 'cā° (cf. ? Y)' with hatching under ca."
+ },
+ {
+  "id": "p073-075-08",
+  "page": 74,
+  "verdict": "print_as_transcribed",
+  "print": "yasyāśrayopaghātādupāghatastatsantatyadhīnatvāt",
+  "line": 18,
+  "comment": "Print really has upāghatas (misprint for upaghātas); adhīnatvāt printed apparently without virāma."
+ },
+ {
+  "id": "p073-075-09",
+  "page": 75,
+  "verdict": "print_as_transcribed",
+  "print": "ubhayamapyeṣāṃ kāmāvacarāṇāṃ prāyeṇa",
+  "line": 1,
+  "comment": "Pencil above apy: '°nye°' (reader suggests anyeṣāṃ)."
+ },
+ {
+  "id": "p073-075-10",
+  "page": 75,
+  "verdict": "print_other",
+  "print": "rūpārūpyāvacarāṇāmekajātīyānāṃ kāmāvacarāṇāṃ",
+  "line": 2,
+  "comment": "Print reads ekajātīyānāṃ, NOT anekajātīyānāṃ (our transcription wrong on 'an-'). Proposal ekatīyānāṃ still changes Pradhan (drops jā). Pencil: 'jā' circled/struck with 'tya' written below (reader suggests ekatyānāṃ)."
+ },
+ {
+  "id": "p073-075-11",
+  "page": 75,
+  "verdict": "print_has_proposed",
+  "print": "dhyānārūpyeṣvātmasaṃcetanāsvabhūmika",
+  "line": 7,
+  "comment": "Print has dhyānārūpyeṣv- (long ā). Proposal differs only by spacing; false emendation."
+ },
+ {
+  "id": "p073-075-12",
+  "page": 75,
+  "verdict": "print_as_transcribed",
+  "print": "manuṣyastadekatyāśca",
+  "line": 15
+ },
+ {
+  "id": "p076-078-01",
+  "page": 76,
+  "verdict": "print_as_transcribed",
+  "print": "dravyataḥ saṃvidyante yathā'bhivyajyante",
+  "line": 21,
+  "footnote": "9. Y. vi?bhayante (one akṣara after vi broken in the print)",
+  "comment": "Pencil above: 'vibha°'; pencil beside footnote 'bhajya'."
+ },
+ {
+  "id": "p076-078-02",
+  "page": 77,
+  "verdict": "print_as_transcribed",
+  "print": "“jātirapūrvo bhāvaḥ sthitiḥ prabandho",
+  "line": 11,
+  "comment": "No punarapyāha in print; previous verse ends '...pūrvāparaviśiṣṭatā ||”'. Pencil bracket and 'Anye ...' in right margin."
+ },
+ {
+  "id": "p076-078-03",
+  "page": 77,
+  "verdict": "print_as_transcribed",
+  "print": "na ca vyetyeva tenāsya",
+  "line": 14,
+  "footnote": "7. Y sa ca",
+  "comment": "Proposal sa ca is supported by Pradhan's footnote (Y.). Faint pencil above ('Tib. Yaś. sa')."
+ },
+ {
+  "id": "p076-078-05",
+  "page": 77,
+  "verdict": "print_as_transcribed",
+  "print": "na vai saṃskṛtasya sthitirevocyate /",
+  "line": 25,
+  "comment": "Printed daṇḍa present after ucyate; a handwritten stroke crosses it (reader deleting/altering it)."
+ },
+ {
+  "id": "p076-078-06",
+  "page": 78,
+  "verdict": "print_has_proposed",
+  "print": "yadabhūtvā bhavati bhūtvā ca punarna bhavati",
+  "line": 3,
+  "comment": "Print clearly yadabhūtvā; false emendation."
+ },
+ {
+  "id": "p076-078-07",
+  "page": 78,
+  "verdict": "print_as_transcribed",
+  "print": "kimatra dravyāntarairjātyādibhiḥ kathamidānīṃ",
+  "line": 4,
+  "comment": "No printed daṇḍa after jātyādibhiḥ; only a thin pencil stroke and pencil bracket '[' there."
+ },
+ {
+  "id": "p076-078-08",
+  "page": 78,
+  "verdict": "print_as_transcribed",
+  "print": "tāvat saṃskṛtatvaṃ lakṣyate / gṛhṇatāpi svabhāvaṃ",
+  "line": 8,
+  "comment": "Printed daṇḍa after lakṣyate at line end, with a handwritten stroke across it."
+ },
+ {
+  "id": "p076-078-09",
+  "page": 78,
+  "verdict": "print_has_proposed",
+  "print": "na / kāritrakālabhedāt /",
+  "line": 12,
+  "comment": "Print: sahabhūtvāt² | na | kāritrakālabhedāt |. 'na' is printed (pencil '[' before it); our transcription dropped it. Print has daṇḍa, not comma, after na."
+ },
+ {
+  "id": "p076-078-11",
+  "page": 78,
+  "verdict": "print_as_transcribed",
+  "print": "sthitajīrṇavinaṣṭatāṃ prasañjeyuḥ",
+  "line": 18,
+  "comment": "Pencil above: '°ñjaye°' (reader suggests prasañjayeyuḥ)."
+ },
+ {
+  "id": "p079-081-01",
+  "page": 79,
+  "verdict": "print_as_transcribed",
+  "print": "jarā tu khalu sarvathātvena na tathā",
+  "line": 6,
+  "footnote": "2......2 jarā tu......nāmopapadyate is tentatively reconstructed from Chinese with the help of Dīpavṛtti. MS. reads like:— jarāstu khalu sarvathātve'nya eva saḥ | tasmānnaikasya bhāvasya jarā nāmopapadyate |",
+  "comment": "Heavy pencil/pen over sarvathātvena and an interlinear note ('... ekasya na yujyate'); printed letters still legible. Pradhan's own footnote says this passage is his reconstruction."
+ },
+ {
+  "id": "p079-081-02",
+  "page": 79,
+  "verdict": "print_as_transcribed",
+  "print": "pūrvāparaviśeṣāt vipariṇāmācca / atastadanyathātve'nya eva",
+  "line": 6,
+  "footnote": "2......2 reconstructed from Chinese with the help of Dīpavṛtti (see p079-081-01)",
+  "comment": "'atastadanyathātve'nya eva |' (l.7) is struck through in pen; reader wrote above 'na ca tasmād eva tasyānyaprakāratā yujyate (Yaś.)' and 'cf. vipariṇāmaḥ' in margin. Printed text as transcribed."
+ },
+ {
+  "id": "p079-081-03",
+  "page": 79,
+  "verdict": "print_as_transcribed",
+  "print": "hetupratyayā eva janakāḥ santaḥ",
+  "line": 18,
+  "comment": "Print: jana-[35b. 4B1 VIII]kāḥ / santaḥ ||. Pencil above santaḥ: 'santi!?'."
+ },
+ {
+  "id": "p079-081-04",
+  "page": 80,
+  "verdict": "print_as_transcribed",
+  "print": "lipyavayavāḥ praṇītāḥ / kathamaśrūyamāṇāni lekhyena pratīyeranniti nākṣarāṇyeṣāṃ nāmāni",
+  "line": 17,
+  "comment": "Printed daṇḍa after praṇītāḥ (pencil stroke beside it); no printed daṇḍa after pratīyeranniti, only pencil marks there."
+ },
+ {
+  "id": "p079-081-06",
+  "page": 81,
+  "verdict": "print_has_proposed",
+  "print": "kathaṃ tāvadatītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayatyavijñaptim /",
+  "line": 12,
+  "comment": "The parentheses are pencil, not printed; our transcription took them from the reader's marks. Pencil '?' over the daṇḍa."
+ },
+ {
+  "id": "p079-081-09",
+  "page": 81,
+  "verdict": "print_as_transcribed",
+  "print": "apārthikā tatprajñaptiḥ",
+  "line": 23,
+  "footnote": "13. Y. prakḷptiḥ",
+  "comment": "Proposal tatprakḷptiḥ is supported by Pradhan's footnote (Y.)."
+ },
+ {
+  "id": "p079-081-10",
+  "page": 81,
+  "verdict": "print_as_transcribed",
+  "print": "viprayuktasaṃskārabhāvanā",
+  "line": 24,
+  "comment": "Pencil above: '°vena?'."
+ }
+]

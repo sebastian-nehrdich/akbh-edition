@@ -9,7 +9,7 @@ Work in progress. This edition is a pilot for a new kind of dynamic digital text
 
 ## Base text
 
-P. Pradhan (ed.), *Abhidharmakośabhāṣyam of Vasubandhu*, Patna 1967, as transcribed, with his page numbers. Six errors of the transcription, found while checking Ejima's readings against both printed books, are corrected and marked.
+P. Pradhan (ed.), *Abhidharmakośabhāṣyam of Vasubandhu*, Tibetan Sanskrit Works Series 8, Patna: K. P. Jayaswal Research Institute 1967, with his page numbers. Full references for all sources are in `sources.html`.
 
 ## Apparatus
 
@@ -28,11 +28,11 @@ The HTML edition can show the Tibetan translation, Xuanzang and Paramārtha besi
 
 | Path | Contents |
 |---|---|
-| `index.html`, `stats.html`, `data/`, `sheets/`, `img/` | the HTML edition and its statistics |
+| `index.html`, `stats.html`, `sources.html`, `data/`, `sheets/`, `img/` | the HTML edition, its statistics and its sources with full references |
 | `tei/` | the TEI file and the manuscript crops it references |
 | `sources/agents/`, `sources/agents-ch6-pilot/` | the agents' proposals, one file per three pages of Pradhan |
 | `sources/earlier/` | the corrections recorded from earlier scholarship, one file per chunk of each book (`*.audit.json` is the second reading) |
-| `sources/ejima-check/` | every credit to Ejima 1989 with the verdict from his printed pages (`result*.json`) and our transcription fixes |
+| `sources/ejima-check/` | every credit to Ejima 1989 with the verdict from his printed pages (`result*.json`) |
 | `sources/placement.tsv` | where each proposal was placed in the text |
 | `pipeline/` | the scripts and the briefs the agents worked from |
 

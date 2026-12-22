@@ -1,0 +1,251 @@
+[
+ {
+  "id": "p208-210-01",
+  "page": 208,
+  "verdict": "print_has_proposed",
+  "print": "sāmantakamapyatra dhyānaṃ kṛtvocyate",
+  "line": 5,
+  "comment": "Print clearly reads मप्यत्र (same pya conjunct as in -syāpyanuvṛtteḥ on l.16), not madhyatra. Our transcription misread pya as dhya; the emendation is false. Small printed mark (asterisk-like dot) before kṛtvocyate."
+ },
+ {
+  "id": "p208-210-02",
+  "page": 209,
+  "verdict": "print_as_transcribed",
+  "print": "āryastu pudgalo'pyevamanāsravayā",
+  "line": 21
+ },
+ {
+  "id": "p208-210-03",
+  "page": 210,
+  "verdict": "print_as_transcribed",
+  "print": "vartamānā hyavijñaptiratītānāgatayormadhyād /",
+  "line": 7,
+  "footnote": "2. MS. ...dhyādūrddha",
+  "comment": "Footnote 2 sits on madhyād. Small pencil mark above the final akṣara."
+ },
+ {
+  "id": "p208-210-04",
+  "page": 210,
+  "verdict": "print_as_transcribed",
+  "print": "kimasaṃvarasthaḥ kadācitkuśalayā vijñaptyā samanvāgato bhavati",
+  "line": 11,
+  "comment": "No avagraha printed before vijñaptyā. A reader drew a pencil line between kuśalayā and vijñaptyā."
+ },
+ {
+  "id": "p208-210-05",
+  "page": 210,
+  "verdict": "print_as_transcribed",
+  "print": "saṃvarastho vā punarakuśalayā bhavati / bhavan kadā",
+  "line": 11,
+  "comment": "No printed punctuation between akuśalayā and bhavati. The reader added a pencil vertical stroke there and quotation marks, with marginal 'so Tib. !!'."
+ },
+ {
+  "id": "p211-213-01",
+  "page": 211,
+  "verdict": "print_as_transcribed",
+  "print": "prāgevāvyākṛte",
+  "line": 14,
+  "footnote": "2. Y. prāgevāvyākṛtam",
+  "comment": "Pencil circle/mark on -te."
+ },
+ {
+  "id": "p211-213-02",
+  "page": 211,
+  "verdict": "print_as_transcribed",
+  "print": "na tāvadvijñaptaṃ vā punarvihīnam",
+  "line": 16,
+  "comment": "Reader's pencil insertion mark before vā, margin note '(avi)vijñaptaṃ AKVy, Tib.'."
+ },
+ {
+  "id": "p211-213-03",
+  "page": 211,
+  "verdict": "print_has_proposed",
+  "print": "tayaiva dhyānabhūmyā'nāsravayā labhyamānayā'nāsravaḥ",
+  "line": 24,
+  "comment": "Print reads तयैव (tayaiva), not tathaiva. The 'wrong word' emendation is false; the error is in our transcription."
+ },
+ {
+  "id": "p211-213-04",
+  "page": 211,
+  "verdict": "print_as_transcribed",
+  "print": "anāgamyasyānantaraṃ ceti",
+  "line": 25,
+  "comment": "Reader circled -syā- in pencil, and wrote '°myaṃ dhyā°' in pen below the footnotes."
+ },
+ {
+  "id": "p211-213-05",
+  "page": 212,
+  "verdict": "print_as_transcribed",
+  "print": "śaraṇagamanaṃ traivācikena",
+  "line": 8,
+  "comment": "Anusvāra over na is printed; the reader circled it in pencil with an x and margin note '×AKVy -n-'."
+ },
+ {
+  "id": "p211-213-06",
+  "page": 212,
+  "verdict": "print_has_proposed",
+  "print": "ṣaṣṭibhadravargapūgopasaṃpāditānāmiti",
+  "line": 8,
+  "comment": "Print reads पूगोप (pūgo) clearly, not pogo. Emendation is false."
+ },
+ {
+  "id": "p211-213-07",
+  "page": 212,
+  "verdict": "print_as_transcribed",
+  "print": "durbalendriyāṇāmahorātrake'pi saṃvarasamādānena",
+  "line": 19
+ },
+ {
+  "id": "p211-213-08",
+  "page": 212,
+  "verdict": "print_as_transcribed",
+  "print": "ahorātrādūrdhvamadeśanāṃ necchanti vaibhāṣikāḥ",
+  "line": 22,
+  "comment": "Pencil note below the line, apparently '<nān?' or similar."
+ },
+ {
+  "id": "p211-213-09",
+  "page": 213,
+  "verdict": "print_as_transcribed",
+  "print": "tathāpyatyantavipanne nāśayena",
+  "line": 4,
+  "comment": "Print separates vipanne and nāśayena with a small gap; the reader drew a pencil joining stroke. The entry differs only in word division (which the brief says to ignore), so the letters are the same either way. The proposed division is a real change to how Pradhan prints it."
+ },
+ {
+  "id": "p211-213-12",
+  "page": 213,
+  "verdict": "print_as_transcribed",
+  "print": "na svayamevāparāpekṣayā satsvapi pratyayeṣvanatikramārtham",
+  "line": 13,
+  "comment": "No daṇḍa printed after svayameva."
+ },
+ {
+  "id": "p211-213-13",
+  "page": 213,
+  "verdict": "print_as_transcribed",
+  "print": "kṛtvā'nyatra sthāsyāt",
+  "line": 14,
+  "comment": "Print reads स्थास्यात् at the start of l.15 (verified at 600 dpi). The proposal glānyāt changes Pradhan."
+ },
+ {
+  "id": "p211-213-14",
+  "page": 213,
+  "verdict": "print_other",
+  "print": "ārātriparikṣayā ca grahītavyo",
+  "line": 19,
+  "comment": "Print: आरात्रिपरिक्षया-[19b. 12B. IV] च, i.e. ārātriparikṣayā ca (folio mark inside the word). Our transcription 'parikṣācca' is wrong. The proposal ('ā rātriparikṣayāc ca') still changes Pradhan, but only by adding -c (instrumental -ayā becomes ablative -ayāt)."
+ },
+ {
+  "id": "p214-216-01",
+  "page": 214,
+  "verdict": "print_as_transcribed",
+  "print": "prativiratimevopavāsaṃ manyante",
+  "line": 13
+ },
+ {
+  "id": "p214-216-04",
+  "page": 215,
+  "verdict": "print_as_transcribed",
+  "print": "vācaṃ ca bhāṣate upavāsakaṃ ca māṃ dhāraya",
+  "line": 3,
+  "comment": "Pencil marks/brackets around the phrase."
+ },
+ {
+  "id": "p214-216-05",
+  "page": 215,
+  "verdict": "print_as_transcribed",
+  "print": "iyatā upavāsako bhavatī”ti",
+  "line": 3,
+  "comment": "Printed va is there; the reader drew a pencil stroke over वा and wrote 'T. om.' above it."
+ },
+ {
+  "id": "p214-216-11",
+  "page": 215,
+  "verdict": "print_as_transcribed",
+  "print": "yasmāt prāṇātipātamityāheti",
+  "line": 18,
+  "comment": "Pencil marks over -pāta-; margin 'Y. ... Tib.'"
+ },
+ {
+  "id": "p214-216-12",
+  "page": 216,
+  "verdict": "print_as_transcribed",
+  "print": "saṃvareṇopāsakaḥ prajñaptito, na tu bhikṣuśrāmaṇerāviti te tvetannecchanti",
+  "line": 7,
+  "comment": "Print has comma after prajñaptito and no daṇḍa after āviti. The reader added a pencil vertical stroke after āviti and wrote '°pi° = Yaś., T.' in the margin."
+ },
+ {
+  "id": "p214-216-14",
+  "page": 216,
+  "verdict": "print_as_transcribed",
+  "print": "abhedatvāt",
+  "line": 19,
+  "footnote": "4. Y. abhedyatvāt"
+ },
+ {
+  "id": "p217-219-01",
+  "page": 217,
+  "verdict": "print_as_transcribed",
+  "print": "manuṣyā bhayavarjitāḥ",
+  "line": 11,
+  "footnote": "5. D. tarjitāḥ",
+  "comment": "Reader's pencil stroke on va, with 'ta' in the margin."
+ },
+ {
+  "id": "p217-219-04",
+  "page": 218,
+  "verdict": "print_as_transcribed",
+  "print": "kathaṃ kṛtātikramo'pyātmani māviṣkuryāditi",
+  "line": 13
+ },
+ {
+  "id": "p217-219-05",
+  "page": 219,
+  "verdict": "print_as_transcribed",
+  "print": "atyāsevitena durgatigamanābhidhānam / tatprasaṅge nābhīkṣṇamakuśala",
+  "line": 5,
+  "comment": "Daṇḍa printed after -abhidhānam. Print separates prasaṅge and nābhīkṣṇam (e-mātrā overhangs). The proposal removes a printed daṇḍa, so it really changes Pradhan."
+ },
+ {
+  "id": "p217-219-06",
+  "page": 219,
+  "verdict": "print_has_proposed",
+  "print": "surā annāsavaḥ",
+  "line": 6,
+  "footnote": "4. MS. annasāvaḥ",
+  "comment": "Print reads सुरा अन्नासवः with double n (verified at 600 dpi). Emendation is false."
+ },
+ {
+  "id": "p220-222-01",
+  "page": 220,
+  "verdict": "print_as_transcribed",
+  "print": "natu saṃvarakāle vartamānāḥ karmapathāḥ santīti",
+  "line": 1,
+  "comment": "Pencil above: 'Vasub. -> Korrekturvorschlag!'"
+ },
+ {
+  "id": "p220-222-04",
+  "page": 221,
+  "verdict": "print_as_transcribed",
+  "print": "tasmātpūrvaka eva parihāraḥ sādhuḥ",
+  "line": 3,
+  "footnote": "6. Y. hetuḥ"
+ },
+ {
+  "id": "p220-222-06",
+  "page": 221,
+  "verdict": "print_as_transcribed",
+  "print": "āryībhūtānāṃ ca punaḥ paśu bhavituṃ nāstyavakāśa",
+  "line": 19,
+  "footnote": "19. Y. paśūbhavituṃ",
+  "comment": "Reader's pencil stroke under paśu; pencil comma after avakāśa."
+ },
+ {
+  "id": "p220-222-07",
+  "page": 221,
+  "verdict": "print_as_transcribed",
+  "print": "syādurabhrādīnapi te putrībhūtāt sarvathā na hanyuriti",
+  "line": 20,
+  "comment": "Reader wrote न् above the final -t of putrībhūtāt (proposing -ān)."
+ }
+]

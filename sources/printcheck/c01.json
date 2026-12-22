@@ -1,0 +1,260 @@
+[
+ {
+  "id": "p049-051-06",
+  "page": 51,
+  "verdict": "print_has_proposed",
+  "print": "samucchinnakuśalamūlo niḥśubhaḥ",
+  "line": 24,
+  "comment": "Print clearly has kuśala (ल present); our transcription dropped la."
+ },
+ {
+  "id": "p052-054-01",
+  "page": 52,
+  "verdict": "print_as_transcribed",
+  "print": "dhātuprabhedaprasaṅge nāgatānāṃ",
+  "line": 17,
+  "comment": "Letters identical to the proposal; the e-mātrā of °ge stands over a narrow gap before nā, so the print's word division is ambiguous. Pure word-division matter, no letter changes."
+ },
+ {
+  "id": "p052-054-04",
+  "page": 53,
+  "verdict": "print_as_transcribed",
+  "print": "saṃspandato gandhagrahaṇāt",
+  "line": 15,
+  "footnote": "8. MS. saṃpandato | Y. saṃsargato |",
+  "comment": "Footnote 8 records Y. saṃsargato, which supports the proposal; Pradhan's text prints saṃspandato. Proposal's 'vā' is not in the print."
+ },
+ {
+  "id": "p052-054-05",
+  "page": 53,
+  "verdict": "print_has_proposed",
+  "print": "kiṃcidatrāyatanaṃ dravyaṃ gṛhyate",
+  "line": 23,
+  "comment": "Print reads kiṃcidatrāyatanaṃ; our transcription dropped atra."
+ },
+ {
+  "id": "p052-054-06",
+  "page": 53,
+  "verdict": "print_as_transcribed",
+  "print": "yadāśritabhūtam",
+  "line": 23
+ },
+ {
+  "id": "p052-054-08",
+  "page": 54,
+  "verdict": "print_has_proposed",
+  "print": "ke punaḥ sarvatra cetasi bhavanti /",
+  "line": 15,
+  "comment": "Print has bhavanti (line 15 end ke punaḥ, line 16 sarvatra cetasi bhavanti |). Pencil brackets around the sentence only."
+ },
+ {
+  "id": "p055-057-02",
+  "page": 56,
+  "verdict": "print_as_transcribed",
+  "print": "dharmāṇāmabhāvanā'pramāda vipakṣo",
+  "line": 6,
+  "footnote": "2. Y. adds bhāvanā | 3. D. bhāvanāvipakṣabhūto |",
+  "comment": "Footnotes 2 and 3 bear on the place (Y. adds bhāvanā). Pencil bracket around 'pramāda and a pencil note 'Yaś bhāvanā' above; not printed."
+ },
+ {
+  "id": "p055-057-04",
+  "page": 56,
+  "verdict": "print_other",
+  "print": "prātijño devānāṃ priyo na tviṣṭijñaḥ",
+  "line": 12,
+  "comment": "Print reads प्रातिज्ञो (prātijño, no p, checked at 600 dpi) and त्विष्टिज्ञः (tviṣṭijñaḥ). So the proposed iṣṭijñaḥ is already Pradhan's text (our 'iṣṭajñaḥ' is a transcription error); but the print's prātijño differs from both, and the proposal's prāptijño does change Pradhan there (a genuine correction of a misprint prātijño -> prāptijño)."
+ },
+ {
+  "id": "p055-057-06",
+  "page": 57,
+  "verdict": "print_as_transcribed",
+  "print": "aśu-bhālambanaścālobho'śubha iti",
+  "line": 20,
+  "footnote": "8. Y. omits ca | 9. MS. ...śubheti |",
+  "comment": "Footnote 9 (MS. ...śubheti) supports the proposal. Folio mark [17a. 3A1. VI] sits after aśu-. Pencil arc links śubha and iti."
+ },
+ {
+  "id": "p058-060-01",
+  "page": 59,
+  "verdict": "print_as_transcribed",
+  "print": "apratīśatā abhayamavaśavartitā āhrīkyaṃ",
+  "line": 19,
+  "footnote": "9. Y. abhayavaśavartitā |",
+  "comment": "Footnote 9 gives Y. abhayavaśavartitā = the proposal."
+ },
+ {
+  "id": "p058-060-06",
+  "page": 59,
+  "verdict": "print_as_transcribed",
+  "print": "ahamasmin brahmā īśvaraḥ",
+  "line": 13,
+  "footnote": "5. Y. D. ahamasmi | 6. Y. D. add mahābrahmā |",
+  "comment": "Footnote 6 supports the proposal."
+ },
+ {
+  "id": "p058-060-07",
+  "page": 59,
+  "verdict": "print_as_transcribed",
+  "print": "pitṛbhūto bhūtānāmi”ti",
+  "line": 14,
+  "footnote": "7. Y. D. bhāvānāmiti |",
+  "comment": "Footnote 7 supports the proposal."
+ },
+ {
+  "id": "p058-060-09",
+  "page": 59,
+  "verdict": "print_as_transcribed",
+  "print": "prathame dhyāne yat kiṃcidakuśalam / pratighaḥ",
+  "line": 4,
+  "comment": "Print has akuśalam followed by a daṇḍa before pratighaḥ, as transcribed."
+ },
+ {
+  "id": "p058-060-04",
+  "page": 60,
+  "verdict": "print_as_transcribed",
+  "print": "gauravaṃ hi nāma sapratīśatā",
+  "line": 15,
+  "comment": "No 'yathoktā hrīḥ' in the print; line begins with opening quote mark (pencil) and gauravaṃ."
+ },
+ {
+  "id": "p058-060-05",
+  "page": 60,
+  "verdict": "print_as_transcribed",
+  "print": "tvastyasau kadācidalajjā",
+  "line": 1,
+  "comment": "Line 1 ends tvastyasau, line 2 begins kadācidalajjā."
+ },
+ {
+  "id": "p058-060-08",
+  "page": 60,
+  "verdict": "print_as_transcribed",
+  "print": "akliṣṭaṃ śraddhā śāstṛguruguṇā-nviteṣu",
+  "line": 8,
+  "comment": "No yathā in the print; folio mark [19a. 3A1. VIII] inside guṇā-nviteṣu."
+ },
+ {
+  "id": "p061-063-01",
+  "page": 61,
+  "verdict": "print_as_transcribed",
+  "print": "kathamidānīṃ prathamaṃ dhyānaṃ pañcāṅgayuktam? bhūmitastat pañcāṅgayuktaṃ na kṣaṇataḥ",
+  "line": 11,
+  "footnote": "16. Y. pañcāṅgamuktam |",
+  "comment": "Letters identical to the proposal (pure word division yuktam vs muktam/uktam); footnote 16 records Y. pañcāṅgamuktam. A '?' plus daṇḍa follows °yuktam (the '?' may be pencil)."
+ },
+ {
+  "id": "p061-063-02",
+  "page": 61,
+  "verdict": "print_as_transcribed",
+  "print": "mānamadayoḥ kiṃ nānā-kāraṇam",
+  "line": 13,
+  "comment": "Print: nānā-[20a. 4A. I]kāraṇam."
+ },
+ {
+  "id": "p061-063-03",
+  "page": 61,
+  "verdict": "print_as_transcribed",
+  "print": "yathā madyaja evaṃ rāgajaḥ/ saṃpraharṣaṇaviśeṣo mada ityapare/",
+  "line": 17,
+  "comment": "Print has the daṇḍa after rāgajaḥ and saṃpraharṣaṇa°."
+ },
+ {
+  "id": "p061-063-07",
+  "page": 63,
+  "verdict": "print_as_transcribed",
+  "print": "prāptau satyāmetatsidhyati tadvigamāvigamāt",
+  "line": 17,
+  "comment": "No tu in the print."
+ },
+ {
+  "id": "p064-066-02",
+  "page": 64,
+  "verdict": "print_as_transcribed",
+  "print": "yat tūktaṃ “lobhena samanvāgato'bhavyaścatvāri",
+  "line": 6,
+  "comment": "Print reads yat tūktaṃ; a pencil interlinear note 'AKVy yatra' above (handwritten, supports proposal)."
+ },
+ {
+  "id": "p064-066-04",
+  "page": 65,
+  "verdict": "print_has_proposed",
+  "print": "śailpasthānikasyāpi kasyacidīryāpathikasyātyarthamabhyastasyecchanti",
+  "line": 15,
+  "footnote": "2. Y. airyāpathikasya ca |",
+  "comment": "At 600 dpi the print reads शैल्प (ल्प conjunct), i.e. śailpa°; our transcription's śailapa° is wrong."
+ },
+ {
+  "id": "p064-066-05",
+  "page": 65,
+  "verdict": "print_has_proposed",
+  "print": "kimaprāpterapi prāptivatprakārabhedaḥ",
+  "line": 24,
+  "footnote": "5. MS. ...prāptirapi |",
+  "comment": "Print reads किमप्राप्तेरपि; our transcription dropped a."
+ },
+ {
+  "id": "p064-066-07",
+  "page": 66,
+  "verdict": "print_as_transcribed",
+  "print": "“anutpannāryadharmasantatiḥ pṛthagjanatvami”ti",
+  "line": 17
+ },
+ {
+  "id": "p067-069-01",
+  "page": 67,
+  "verdict": "print_as_transcribed",
+  "print": "evamuttarottaravṛddhiprasaṅge naitāḥ prāptayo visarpantyaḥ",
+  "line": 6,
+  "comment": "Letters identical to the proposal; the e-mātrā of °ge stands over a slight gap before naitāḥ. Pure word-division matter."
+ },
+ {
+  "id": "p067-069-02",
+  "page": 67,
+  "verdict": "print_as_transcribed",
+  "print": "kuśalakṣaṇānāṃ saṃprayoga sahabhuvāmanādyantasaṃsāraparyāpannānāmanantā",
+  "line": 7,
+  "footnote": "5. Y. sasaṃprayoga |",
+  "comment": "Footnote 5 gives Y. sasaṃprayoga = the proposal. Print: saṃprayoga⁵sahabhuvām (no gap beyond the footnote number); pencil 'sa' above."
+ },
+ {
+  "id": "p067-069-03",
+  "page": 67,
+  "verdict": "print_as_transcribed",
+  "print": "sattveṣu sattvasattva ityabhedena buddhirna syāt",
+  "line": 17,
+  "comment": "Print sattvasattva (pencil underline/bracket and pencil 'sattvaḥ sattva' above, handwritten)."
+ },
+ {
+  "id": "p067-069-04",
+  "page": 67,
+  "verdict": "print_as_transcribed",
+  "print": "sa hi pṛthagjanasabhāgatāṃ vijahyādāryasabhāgatāṃ pratilabhate",
+  "line": 20,
+  "footnote": "15. Y. vijahāti |",
+  "comment": "Print: vijahyā- / dā¹⁵ryasabhāgatāṃ (line break). Footnote 15 supports the proposal; pencil '-hā-' over vijahyā."
+ },
+ {
+  "id": "p067-069-05",
+  "page": 68,
+  "verdict": "print_has_proposed",
+  "print": "śāliyavamudgamāṣāmrapanasalohakāñcanādīnāṃ",
+  "line": 2,
+  "comment": "Print reads माषाम्रपनस (māṣāmra°); our transcription lost mra."
+ },
+ {
+  "id": "p067-069-06",
+  "page": 68,
+  "verdict": "print_as_transcribed",
+  "print": "yadi dyotitā yadi na dyotitā, astyeṣā tu sabhāgatā sūtre vacanāditi vaibhāṣikāḥ",
+  "line": 6,
+  "footnote": "2. MS. drops ṣā |",
+  "comment": "Print astyeṣā; a pencil 'va' is written above ṣā (handwritten, supports the proposal)."
+ },
+ {
+  "id": "p067-069-07",
+  "page": 68,
+  "verdict": "print_as_transcribed",
+  "print": "kiṃ punastenaiva kadācit saṃjñino bhavanti",
+  "line": 19,
+  "comment": "Letters identical to the proposal; pure word division (pencil marks over tenaiva)."
+ }
+]

@@ -1,0 +1,256 @@
+[
+ {
+  "id": "p357-359-05",
+  "page": 358,
+  "verdict": "print_other",
+  "print": "tasya caika janmavyavahitatvāt nirvāṇasya",
+  "line": 10,
+  "footnote": "1. Y. vaika°",
+  "comment": "Print has no anusvara: caika¹ janma° (footnote 1 sits between caika and janma). So the print already supports the compound caikajanma-; our 'caikaṃ' is a transcription error. The proposal changes only the sandhi -tvāt > -tvān."
+ },
+ {
+  "id": "p357-359-07",
+  "page": 358,
+  "verdict": "print_as_transcribed",
+  "print": "evamutpannasya saṃskāreṇāsaṃskāreṇeti yojyam",
+  "line": 19,
+  "footnote": "4. Y. suggeets one reading to be evamutpanne'sya",
+  "comment": "Pradhan prints evamutpannasya but his own footnote 4 gives Y.'s reading evamutpanne'sya. Reader's pencil note at the foot: 'Y. bekämpft ausdrücklich ... überlieferte Lesung utpannasya'."
+ },
+ {
+  "id": "p357-359-10",
+  "page": 359,
+  "verdict": "print_has_proposed",
+  "print": "upapadyaparinirvāyiṇastu vāhitaro'dhimātrataraśca",
+  "line": 8,
+  "comment": "Print clearly reads उपपद्यपरिनिर्वायिणस्तु."
+ },
+ {
+  "id": "p360-362-01",
+  "page": 360,
+  "verdict": "print_as_transcribed",
+  "print": "iha nirvāpako'paraḥ //38//",
+  "line": 11
+ },
+ {
+  "id": "p360-362-02",
+  "page": 361,
+  "verdict": "print_has_proposed",
+  "print": "teṣāṃ satyeva karmaṇi vṛttiḥ kuśale",
+  "line": 8,
+  "comment": "karmaṇi at the start of the line; print has short a."
+ },
+ {
+  "id": "p360-362-03",
+  "page": 361,
+  "verdict": "print_as_transcribed",
+  "print": "śaikṣyaḥ samyagdṛṣṭyā samanvāgata\" iti vistaraḥ",
+  "line": 13,
+  "footnote": "5. Ms. śaikṣa; 6. Ms. samyak....",
+  "comment": "Pencil '-kṣā-' written above śaikṣyaḥ by the reader."
+ },
+ {
+  "id": "p360-362-04",
+  "page": 361,
+  "verdict": "print_has_proposed",
+  "print": "bhagavatāpyanivāraṇaṃ saṃharṣaṇīyatvāditi",
+  "line": 22,
+  "comment": "Print reads भगवता (underlined in pencil); handwritten guillemets around the sentence."
+ },
+ {
+  "id": "p360-362-05",
+  "page": 362,
+  "verdict": "print_other",
+  "print": "atha kasmādavītarāgaḥ śaikṣo nāntarāyeparinirvāyī bhavati?",
+  "line": 5,
+  "comment": "Print reads kasmādavītarāgaḥ (agrees with proposal) but nāntarāye- at line end, then pari- on the next line, so the print is nāntarāye parinirvāyī. The ye is circled and struck in pencil, with marginal note 'Hs: rāpari' (Ms. reads nāntarāparinirvāyī). The proposal still changes Pradhan: it drops -ye-. Our transcription's 'kasmādvītarāgaḥ' is wrong."
+ },
+ {
+  "id": "p360-362-08",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "yadā tvanāsravasya kṣaṇasyānantaraṃ sāsravaṃ",
+  "line": 16,
+  "comment": "Print reads क्षणस्यानन्तरं."
+ },
+ {
+  "id": "p363-365-01",
+  "page": 363,
+  "verdict": "print_as_transcribed",
+  "print": "cāsvādanāsaṃprayuktasamādhidūrīkaraṇādaparihīṇārtham",
+  "line": 3,
+  "footnote": "1. Y. aparihāṇyartham",
+  "comment": "Line break after parihīṇā-. Pencil '-hāṇya- Yaś, T.' in the margin."
+ },
+ {
+  "id": "p363-365-02",
+  "page": 363,
+  "verdict": "print_other",
+  "print": "mṛdvindriyāḥ kleśabhīrutvāccāparihīrtham",
+  "line": 4,
+  "comment": "Print has line-final cāparihī- and then rtham at the start of line 5, so the ṇā is missing (a misprint). Our 'aparihīṇārtham' is not what is printed. The proposal (aparihāṇārtham) still changes Pradhan. Pencil in the margin: '-hāṇya-', '(Hs. hāṇā-)'."
+ },
+ {
+  "id": "p363-365-03",
+  "page": 363,
+  "verdict": "print_has_proposed",
+  "print": "apratilabdhapūrvāṃ savijñānakāṃ kāyaśāntiṃ pratilabhate",
+  "line": 16,
+  "comment": "Print has anusvara on pūrvāṃ and kāyaśāntiṃ (and kāṃ)."
+ },
+ {
+  "id": "p363-365-05",
+  "page": 363,
+  "verdict": "print_as_transcribed",
+  "print": "nirodhasamāpattiśca naivaśaikṣānāśikṣā phalam",
+  "line": 21,
+  "comment": "Print reads नैवशैक्षानाशिक्षा. The reader pencilled 'naiva śaikṣā na śi-' in the margin."
+ },
+ {
+  "id": "p363-365-07",
+  "page": 364,
+  "verdict": "print_as_transcribed",
+  "print": "vajropamaḥ samādhirityucyeta",
+  "line": 15
+ },
+ {
+  "id": "p363-365-08",
+  "page": 364,
+  "verdict": "print_has_proposed",
+  "print": "sarvāṃstu bhettuṃ samarthaḥ",
+  "line": 16,
+  "footnote": "9. Y. sarvāṃ (on the preceding sarvān)",
+  "comment": "Print has the anusvara: सर्वांस्तु."
+ },
+ {
+  "id": "p363-365-09",
+  "page": 364,
+  "verdict": "print_other",
+  "print": "anāgāmyasaṃgṛhītā bhāvāgrikaduḥkhasamudayālambanair",
+  "line": 17,
+  "footnote": "11. Y. anāgamyasaṃgṛhītā",
+  "comment": "Print reads anāgāmya- (pencil '-ga-' above it), so that part is as transcribed and the proposal really emends it (supported by Y. in fn 11). But the print reads samudaya-, not samudāya-, so that half of the proposal is false."
+ },
+ {
+  "id": "p363-365-10",
+  "page": 365,
+  "verdict": "print_other",
+  "print": "yathāsaṃkhyamaṣṭāviśatiścaturviṃśativiṃśatiśca",
+  "line": 3,
+  "footnote": "2. Ms. seems to drop one viṃśati",
+  "comment": "The emended part (caturviṃśativiṃśati) is printed as transcribed, so the proposal (-viṃśatir viṃśati-) still changes Pradhan. The print also misprints aṣṭāviśati with no anusvara."
+ },
+ {
+  "id": "p363-365-12",
+  "page": 365,
+  "verdict": "print_as_transcribed",
+  "print": "āśayataḥ / sthitādhvagavat prāptyanuṣaṅgataśca śikṣātrayasya",
+  "line": 22,
+  "comment": "Printed daṇḍa after āśayataḥ (crossed by a pen stroke). There is no printed daṇḍa after sthitādhvagavat, only a small tick that looks handwritten."
+ },
+ {
+  "id": "p366-368-03",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "katamayā punarbhū myā kuto vairāgyaṃ bhavati /",
+  "line": 12,
+  "comment": "The square brackets are thin hand-drawn pencil marks, not printed. The print has no brackets, and 'punarbhū myā' is only broken spacing in the type."
+ },
+ {
+  "id": "p366-368-05",
+  "page": 368,
+  "verdict": "print_has_proposed",
+  "print": "kṣayajñānātsamanantaramanutpādajñānamasyotpadyate",
+  "line": 18,
+  "comment": "Print reads समनन्तरम्."
+ },
+ {
+  "id": "p369-371-02",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "anāsravayā ca visaṃyogaprāptyā tatprahāṇaṃ",
+  "line": 18,
+  "comment": "Print reads विसंयोगप्राप्त्या."
+ },
+ {
+  "id": "p369-371-04",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "yadeva caitacchrāmaṇyamuktaṃ",
+  "line": 20,
+  "comment": "Print reads श्रामण्यमुक्तं."
+ },
+ {
+  "id": "p369-371-05",
+  "page": 371,
+  "verdict": "print_has_proposed",
+  "print": "anuttarabrāhmaṇyayogāt bhagavānbrahmā",
+  "line": 2,
+  "comment": "Print reads ब्राह्मण्य."
+ },
+ {
+  "id": "p369-371-06",
+  "page": 371,
+  "verdict": "print_as_transcribed",
+  "print": "ajitajayajitādhyavasanādutpatananipatanācca",
+  "line": 7,
+  "comment": "Reader pencilled '-dhyā-' above and a bracket under dhya."
+ },
+ {
+  "id": "p369-371-07",
+  "page": 371,
+  "verdict": "print_as_transcribed",
+  "print": "dvayasaptasthānakauśalā deśanāvat",
+  "line": 13,
+  "footnote": "2. Y. °kauśala...",
+  "comment": "Printed lā is circled in pencil."
+ },
+ {
+  "id": "p372-374-01",
+  "page": 372,
+  "verdict": "print_has_proposed",
+  "print": "phaladvayasya tāvadavītarāgaprāpyatvādūrdhvamaprāptiryuktā",
+  "line": 5,
+  "comment": "Print reads tāvadavītarāga- (हदवीत)."
+ },
+ {
+  "id": "p372-374-02",
+  "page": 372,
+  "verdict": "print_as_transcribed",
+  "print": "samāpattisukhasaṅgā duḥkhavedanābhāvācca na saṃvijante",
+  "line": 12,
+  "comment": "Pencil '-ṅgād' (and 'T.') above saṅgā."
+ },
+ {
+  "id": "p372-374-05",
+  "page": 373,
+  "verdict": "print_as_transcribed",
+  "print": "eṣāṃ hi samayāpekṣāsamādhisaṃmukhībhāva upakaraṇārogyadeśaviśeṣāpekṣatvāt",
+  "line": 5,
+  "comment": "Print reads samayāpekṣā (boxed in pencil, pencil note above) and saṃmukhībhāva. The small mark before upakaraṇā seems to be handwritten. Print has upakaraṇārogya- with no break."
+ },
+ {
+  "id": "p372-374-06",
+  "page": 373,
+  "verdict": "print_has_proposed",
+  "print": "ata evāsamayavimukta ucyate",
+  "line": 10,
+  "comment": "Print reads विमुक्त उच्यते."
+ },
+ {
+  "id": "p372-374-07",
+  "page": 373,
+  "verdict": "print_other",
+  "print": "sa hyasamayāpekṣāvimuktaśca",
+  "line": 10,
+  "comment": "Print reads vimuktaśca, not vimuktiśca, so our transcription is wrong there. The proposal still changes apekṣā- to apekṣo; samayāpekṣā is underlined in pencil."
+ },
+ {
+  "id": "p372-374-08",
+  "page": 373,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭiprāptānvayaśca saḥ",
+  "line": 13,
+  "comment": "Print reads प्राप्तान्वय (kārikā line)."
+ }
+]

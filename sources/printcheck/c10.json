@@ -1,0 +1,299 @@
+[
+ {
+  "id": "p172-174-06",
+  "page": 174,
+  "verdict": "print_other",
+  "print": "yacca loko viṃśatimantarakalpānvivartta āste",
+  "line": 14,
+  "footnote": "",
+  "comment": "Print has 'vivartta' (repha + geminated tt, Pradhan's usual orthography), not 'vivarta'. Difference from our transcription is only gemination after r; the proposal (vivṛtta) still changes Pradhan's text."
+ },
+ {
+  "id": "p175-177-04",
+  "page": 176,
+  "verdict": "print_has_proposed",
+  "print": "noktamiti vaktavyaṃ nāmnā ca sarveṣāṃ vyavasthānamatastasyāpi",
+  "line": 7,
+  "footnote": "",
+  "comment": "Print reads nāmnā (not nānā). No printed daṇḍa after vaktavyaṃ: only a pencil stroke there (reader). Pencil 'vya' written over/above vyavasthānam; print reads vyavasthānam. So the letter emendation is false; only the added daṇḍa would be a change."
+ },
+ {
+  "id": "p175-177-05",
+  "page": 176,
+  "verdict": "print_other",
+  "print": "bala°vatpuruṣāḍḍhaṭamātreṇa pañcaṣaṣṭiḥ kṣaṇā",
+  "line": 14,
+  "footnote": "10. MS. vela...",
+  "comment": "Print has the conjunct ḍḍha (ड over ढ, read as -āḍḍhaṭa-), neither 'ṅgya' nor 'cchaṭā'; footnote 10 marker after 'bala'. Conjunct read at 400 dpi but small; ḍḍh is the best reading. Reader wrote 'cchaṭā' in pencil below the line. The proposal acchaṭā still changes Pradhan's text."
+ },
+ {
+  "id": "p175-177-06",
+  "page": 176,
+  "verdict": "print_as_transcribed",
+  "print": "tāni sapta likṣāstadudbhavā yūketyarthaḥ",
+  "line": 21,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p175-177-09",
+  "page": 177,
+  "verdict": "print_as_transcribed",
+  "print": "te'ṣṭau yojanamityāhuḥ",
+  "line": 7,
+  "footnote": "",
+  "comment": "Kārikā line; followed directly by 'uktaṃ yojanasya pramāṇam ||'. No repetition with krośā printed."
+ },
+ {
+  "id": "p178-180-01",
+  "page": 178,
+  "verdict": "print_has_proposed",
+  "print": "narakavedanīyaṃ karma dhriyate",
+  "line": 10,
+  "footnote": "",
+  "comment": "Print clearly reads ध्रियते (dhriyate). Transcription error."
+ },
+ {
+  "id": "p178-180-02",
+  "page": 178,
+  "verdict": "print_as_transcribed",
+  "print": "taireva sārdhaṃ bhavanti",
+  "line": 12,
+  "footnote": "4. MS. bhavati.",
+  "comment": "Reader added a pencil daṇḍa after sārdhaṃ and struck the n of bhavanti in pencil; print reads sārdhaṃ bhavanti⁴ with no daṇḍa."
+ },
+ {
+  "id": "p178-180-03",
+  "page": 179,
+  "verdict": "print_as_transcribed",
+  "print": "tasmādevaṃ prajvalitādarcirvāyunā",
+  "line": 4,
+  "footnote": "2. Y. seems to be tasmādeva ca.",
+  "comment": ""
+ },
+ {
+  "id": "p178-180-05",
+  "page": 179,
+  "verdict": "print_as_transcribed",
+  "print": "tathā saṃvṛtte hi loka ākāśamātrāvaśeṣaściraṃ kālaṃ tiṣṭhati",
+  "line": 10,
+  "footnote": "6. Y. tathā hi saṃvṛtto.",
+  "comment": "Reader overwrote the -e of saṃvṛtte with -o in pencil and circled it; marginal pencil 'vṛtto (Yaś.)'. Print reads saṃvṛtte hi⁶."
+ },
+ {
+  "id": "p178-180-10",
+  "page": 180,
+  "verdict": "print_as_transcribed",
+  "print": "daśavarṣāyuṣkebhyo yāvadaśītivarṣāyuṣāṃ manuṣyāṇāmiti",
+  "line": 9,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p181-183-02",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "natu naiva parisaṃkhyātuṃ śakyanta iti",
+  "line": 2,
+  "footnote": "",
+  "comment": "No sarvathā printed. Second akṣara of 'natu' looks like tu (could be read nanu); irrelevant to the omission."
+ },
+ {
+  "id": "p181-183-03",
+  "page": 182,
+  "verdict": "print_has_proposed",
+  "print": "kinnu khalu kālaprakarṣeṇaiva",
+  "line": 3,
+  "footnote": "",
+  "comment": "Print reads किन्नु (kinnu = kiṃ nu), not kintu. Transcription error."
+ },
+ {
+  "id": "p181-183-04",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "kimetadeva bhaviṣyati",
+  "line": 3,
+  "footnote": "",
+  "comment": "Reader underlined 'kimetadeva bhaviṣyati' in pencil and wrote marginal note '? kim nu etad evaṃ ... bhaviṣyati'."
+ },
+ {
+  "id": "p181-183-05",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "mahatāṃ hi puṇyajñānasaṃbhāreṇa",
+  "line": 4,
+  "footnote": "",
+  "comment": "Anusvāra on tāṃ is printed; reader circled it in pencil (note 'e Hs.')."
+ },
+ {
+  "id": "p181-183-06",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "idānīmetacchraddhāsyate",
+  "line": 8,
+  "footnote": "",
+  "comment": "Reader inserted a pencil mark/letter before idānīm (likely 'ka'); not printed."
+ },
+ {
+  "id": "p181-183-07",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "kiṃ punarutkarṣā buddhā utpadyante āhosvidapakarṣāḥ",
+  "line": 20,
+  "footnote": "7..7. MS. āhosvidapakarṣā hi. G. Y. tu in place of hi.",
+  "comment": "The apostrophe before āhosvid in our transcription is the footnote-7 marker, not a printed avagraha."
+ },
+ {
+  "id": "p181-183-08",
+  "page": 182,
+  "verdict": "print_as_transcribed",
+  "print": "aśītivarṣaśatāyuṣi prajāyāmapakarṣe ārabdhe",
+  "line": 22,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p184-186-01",
+  "page": 184,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāḥ sasyasaṃpadastadūnāyuṣāmabhājanatvāt",
+  "line": 3,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p184-186-03",
+  "page": 184,
+  "verdict": "print_has_proposed",
+  "print": "tasyāhaṃ pṛṣṭa evaṃ vyākuryāṃ nāsti kaścidetarhi",
+  "line": 25,
+  "footnote": "",
+  "comment": "Print has repha+anusvāra ligature on र्यां (vyākuryāṃ); our transcription dropped the anusvāra. Compare vyākuryāḥ in the line above."
+ },
+ {
+  "id": "p184-186-04",
+  "page": 185,
+  "verdict": "print_as_transcribed",
+  "print": "saṃmukhaṃ me bhagavato'ntikācchrutaṃ",
+  "line": 1,
+  "footnote": "",
+  "comment": "No bhadanta printed."
+ },
+ {
+  "id": "p184-186-05",
+  "page": 185,
+  "verdict": "print_as_transcribed",
+  "print": "cakravartino'pi cāsya lokadhātau na syādutpādaḥ",
+  "line": 14,
+  "footnote": "",
+  "comment": "Print reads चास्य lokadhātau (two words)."
+ },
+ {
+  "id": "p187-189-01",
+  "page": 187,
+  "verdict": "print_other",
+  "print": "rājño lobhāt saṃvibhāgamakurvantaḥ sattvānāṃ",
+  "line": 17,
+  "footnote": "",
+  "comment": "Print has a single v (र्व: akurvantaḥ), not 'akurvvantaḥ'. Reader struck the n in pencil. The proposal akurvataḥ still changes Pradhan's text."
+ },
+ {
+  "id": "p187-189-02",
+  "page": 188,
+  "verdict": "print_has_proposed",
+  "print": "punardaśavarṣāyuṣāṃ manuṣyāṇāṃ taireva doṣairdevā",
+  "line": 6,
+  "footnote": "3. MS. ...daivo.",
+  "comment": "Print has manuṣyāṇāṃ; transcription dropped it."
+ },
+ {
+  "id": "p187-189-03",
+  "page": 188,
+  "verdict": "print_has_proposed",
+  "print": "samudgeṣu cānāgatajanatā",
+  "line": 9,
+  "footnote": "",
+  "comment": "Conjunct is द्ग (da with ga loop below), same as in 'samudgo'pi cañcaḥ' earlier on the line, and distinct from द्र in 'udreka' (l. 23). Print = samudgeṣu."
+ },
+ {
+  "id": "p187-189-04",
+  "page": 188,
+  "verdict": "print_has_proposed",
+  "print": "ekaharītakī vā saṃghāyaikapiṇḍapāto vā",
+  "line": 16,
+  "footnote": "",
+  "comment": "Print reads संघायैक (saṃghāyaika-)."
+ },
+ {
+  "id": "p187-189-05",
+  "page": 188,
+  "verdict": "print_as_transcribed",
+  "print": "vaivastryadaurbalye jighatsāpipāse ca",
+  "line": 23,
+  "footnote": "",
+  "comment": "Print reads वैवस्त्र्य; no repha. Real Pradhan reading."
+ },
+ {
+  "id": "p187-189-06",
+  "page": 189,
+  "verdict": "print_has_proposed",
+  "print": "mā bhūdabījakaḥ sthūlānāṃ prādurbhāva iti",
+  "line": 5,
+  "footnote": "",
+  "comment": "Print reads भूदबीजकः (bhūd abījakaḥ)."
+ },
+ {
+  "id": "p187-189-07",
+  "page": 189,
+  "verdict": "print_as_transcribed",
+  "print": "citro hi guṇadharmo dravyaṃ tu naivam",
+  "line": 12,
+  "footnote": "2. MS. dravyastu.",
+  "comment": ""
+ },
+ {
+  "id": "p187-189-08",
+  "page": 189,
+  "verdict": "print_as_transcribed",
+  "print": "ta eva hi te yathāsaṃniviṣṭāstāṃ tāṃ saṃjñāṃ labhante",
+  "line": 15,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p190-192-01",
+  "page": 190,
+  "verdict": "print_as_transcribed",
+  "print": "taimirikāṇāṃ ca vikīrṇakeśopalabdhiḥ",
+  "line": 1,
+  "footnote": "",
+  "comment": "Reader added a pencil comma/daṇḍa after °labdhiḥ."
+ },
+ {
+  "id": "p190-192-03",
+  "page": 190,
+  "verdict": "print_as_transcribed",
+  "print": "tiṣṭhatu tāvadevāpratiṣedhaḥ",
+  "line": 9,
+  "footnote": "",
+  "comment": "Pencil marks on vā and pencil 'vaṃ pra°' written above (reader suggests evaṃ prati°?); print reads tāvadevāpratiṣedhaḥ."
+ },
+ {
+  "id": "p190-192-04",
+  "page": 190,
+  "verdict": "print_as_transcribed",
+  "print": "sā ca prasrabdhiyogenāśrayamṛdūkaraṇādapkalpāḥ",
+  "line": 17,
+  "footnote": "7. Y. mṛdu.",
+  "comment": "Visarga is printed; reader circled it in pencil (note 'AKVy')."
+ },
+ {
+  "id": "p190-192-05",
+  "page": 190,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāṃ tejojalavāyubhirvirodho na pṛthivyeti",
+  "line": 20,
+  "footnote": "",
+  "comment": "Reader added pencil daṇḍa before tasyāṃ."
+ }
+]

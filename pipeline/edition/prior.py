@@ -28,8 +28,14 @@ CITE = {
     "ch2_nasu2007": ("Nasu 2007a", 2007, "Y. Nasu, 倶舎論根品心不相応行論 世親本論と諸注釈の和訳研究 (2), 2007"),
     "ch5_nasu2007": ("Nasu 2007b", 2007, "E. Nasu, 『倶舎論』とその諸注釈における作用をめぐる論争, 2007"),
     "ejima1989": ("Ejima 1989", 1989, "Y. Ejima (ed.), Abhidharmakośabhāṣya of Vasubandhu, Chapter I: Dhātunirdeśa, Tokyo: Sankibo 1989"),
+    "nehrdich2026": ("Nehrdich 2026", 2026, "S. Nehrdich, edition of Abhidharmakośabhāṣya chapter 6, Pradhan pp. 327–335 (draft, 2026)"),
     "lee2005": ("Lee 2005", 2005, "J. Lee, Abhidharmakośabhāṣya of Vasubandhu, Chapter IX: Ātmavādapratiṣedha, with critical notes by Y. Ejima, Tokyo: Sankibo 2005"),
 }
+# full references as verified on the title pages (bench/bibliography.json)
+_BIB = f"{os.path.expanduser('~')}/data/akbh-emend/bench/bibliography.json"
+if os.path.exists(_BIB):
+    for _b in json.load(open(_BIB)):
+        if _b["tag"] in CITE and _b.get("full_ref"): CITE[_b["tag"]] = (CITE[_b["tag"]][0], CITE[_b["tag"]][1], _b["full_ref"])
 BIBL_ID = {k: re.sub(r"[^A-Za-z0-9]", "", v[0]) for k, v in CITE.items()}
 
 def _items():
@@ -44,6 +50,10 @@ def _items():
         for it in d.get("items", []):
             if it.get("audit") == "removed" or it.get("target") == "uncertain": continue
             it = dict(it, tag=tag, file=os.path.basename(use)); yield it
+    # S. Nehrdich's draft edition of ch. 6 (pp. 327-335): adopted readings go into the text with priority
+    for it in json.load(open(f"{H}/data/akbh-emend/bench/nehrdich/ch6_draft.json")):
+        yield {"tag": "nehrdich2026", "old": it["old"], "new": it["new"], "pradhan_page": it["pradhan_page"], "stance": it["stance"], "quote": it["quote"],
+               "printed_page": "", "note": it["id"], "evidence": [], "kind": "replace", "priority": it["stance"] == "emends"}
     # Ejima 1989's own apparatus (ch. 1), OCRed and extracted in the first pass
     for f in sorted(glob.glob(f"{H}/data/akbh-pradhan-ocr/emend/ch1_ejima/*.json")):
         try: x = json.load(open(f))
@@ -69,6 +79,7 @@ def _items():
 def ref_of(it):
     pp = str(it.get("printed_page") or "").strip()
     n = str(it.get("note") or "").strip()
+    if it["tag"] == "nehrdich2026": return f"draft edition, at Pradhan p. {it.get('pradhan_page')}"
     if it["tag"] == "hirakawa1973": return f"corrigenda to Pradhan {it.get('pradhan_page')}.{it.get('pradhan_line') or '?'}"
     s = f"p. {pp}" if pp else f"PDF p. {it.get('jp_page')}"
     if n and n not in ("text", "table", "corrigenda"): s += f", n. {n}"
@@ -88,7 +99,7 @@ def load(G, PAGE_OFF, P, LOG=print):
             if q in P and P[q].count(old) >= 1:
                 i = P[q].find(old); span = (PAGE_OFF[q] + i, PAGE_OFF[q] + i + len(old)); pg = q; break
         if not span: bad["old not in text"] += 1; continue
-        if ortho(fold(old)) == ortho(fold(new)) and re.sub(r"\s", "", old) == re.sub(r"\s", "", new): bad["same letters"] += 1; continue
+        if it["tag"] != "nehrdich2026" and ortho(fold(old)) == ortho(fold(new)) and re.sub(r"\s", "", old) == re.sub(r"\s", "", new): bad["same letters"] += 1; continue
         cite, year, full = CITE.get(it["tag"], (it["tag"], 9999, it["tag"]))
         raw.append({"span": span, "page": pg, "old": old, "new": new, "already": bool(it.get("already")),
                     "credit": {"tag": it["tag"], "cite": cite, "year": year, "ref": ref_of(it), "stance": it.get("stance", "emends"),
@@ -113,8 +124,9 @@ def same(G, s1, n1, s2, n2):
     a, b = ortho(fold(_apply(G, w0, w1, s1, n1))), ortho(fold(_apply(G, w0, w1, s2, n2)))
     if a == b: return True
     base = ortho(fold(G[w0:w1]))
-    return len(a) > 8 and fuzz.ratio(a, b) >= 97 and fuzz.ratio(a, b) > fuzz.ratio(base, b)
+    return False   # credits must report exactly what a scholar reads: no fuzzy agreement
 
+def top(g): return any(c.get("tag") == "nehrdich2026" and c["stance"] == "emends" for c in (g.get("credits") or g.get("prior") or []))
 def emends(g): return any(c["stance"] == "emends" for c in g["credits"])
 
 def attach(G, groups, apps, ch_of_page, LOG=print):
@@ -141,7 +153,7 @@ def attach(G, groups, apps, ch_of_page, LOG=print):
         if not emends(g):
             pa["confidence"] = "prior-note"; notes.append(pa); st["suggestion only (apparatus)"] += 1; continue
         if over:
-            certain = [p for p in over if p.get("confidence") == "certain"]
+            certain = [] if top(g) else [p for p in over if p.get("confidence") == "certain"]
             if certain:
                 for p in certain: p.setdefault("prior_alt", []).append({"reading": g["new"], "credits": g["credits"]})
                 st["conflict: agents certain, earlier reading in apparatus"] += 1; continue
@@ -153,6 +165,8 @@ def attach(G, groups, apps, ch_of_page, LOG=print):
     pseudo.sort(key=lambda p: (p["span"][0], -(p["span"][1] - p["span"][0])))
     keep = []
     for p in pseudo:
+        if keep and p["span"][0] < keep[-1]["span"][1] and top(p) and not top(keep[-1]):   # the editor's own reading wins
+            q = keep.pop(); p.setdefault("prior_alt_other", []).append({"reading": q["proposed"], "credits": q["prior"]}); keep.append(p); st["overlapping earlier readings merged"] += 1; continue
         if keep and p["span"][0] < keep[-1]["span"][1]:
             keep[-1].setdefault("prior_alt_other", []).append({"reading": p["proposed"], "credits": p["prior"]}); st["overlapping earlier readings merged"] += 1; continue
         keep.append(p)

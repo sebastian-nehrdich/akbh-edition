@@ -1,0 +1,474 @@
+[
+ {
+  "n": 2000,
+  "id": "p001-003-01",
+  "verdict": "exact",
+  "ejima_text": "tasmai namaskāram ārabhate// ya iti buddhaṃ bhagavantam adhikṛtyāha/",
+  "pdf_page": 25,
+  "printed_page": "1",
+  "notes": [],
+  "ref": "p. 1",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "comment": "Double daṇḍa after ārabhate, then a new paragraph starting 'ya iti'; no stop between 'ya iti' and 'buddhaṃ'."
+ },
+ {
+  "n": 2001,
+  "id": "p001-003-02",
+  "verdict": "not_ejima",
+  "ejima_text": "katamac chāstram ity āha abhidharmakośam//",
+  "pdf_page": 26,
+  "printed_page": "2",
+  "notes": [
+   {
+    "n": "5",
+    "text": "“katamac=chāstra-” in the upper margin of Ms."
+   }
+  ],
+  "ref": "p. 2, n. 5",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima keeps katamac chāstram and reports it as written in the upper margin of the Ms (the agents read the Ms as lacking it). Nothing about kiṃ śāstram."
+ },
+ {
+  "n": 2002,
+  "id": "p004-006-04",
+  "verdict": "exact",
+  "ejima_text": "ya upādānaskandhāḥ skandhā api te/ syuḥ skandhā eva nopādānaskandhāḥ/",
+  "pdf_page": 30,
+  "printed_page": "6",
+  "notes": [
+   {
+    "n": "14",
+    "text": "Ms:ya upādānaskandhāḥ skandhā api te syuḥ skandhā eva nopādāskandhāḥ/. T:ñe bar len paḥi phuṅ po lṅa gaṅ dag yin pa(=yaḥ pañcopādānaskandhāḥ) de dag ni phuṅ po yaṅ yin no/ /phuṅ po dag kho na yin la ñe bar len paḥi phuṅ po ma yin pa dag kyaṅ yod do/; Z(162c21):是有(syuḥ)取可説名陰有(syuḥ)但陰非取.;X(2a24-25):謂立取蘊亦名為蘊,或有(syuḥ)唯而非取蘊."
+   }
+  ],
+  "ref": "p. 6, n. 14",
+  "ms": "differs",
+  "corrigenda": "none",
+  "comment": "Daṇḍa after te as the agents have it. The note starts on printed p. 6 and runs onto p. 7 (Chinese of X at the top of p. 7). In the note 'te syuḥ' and 'syuḥ' are underlined; the Ms has no stop after te."
+ },
+ {
+  "n": 2003,
+  "id": "p004-006-08",
+  "verdict": "not_ejima",
+  "ejima_text": "katham punar ekaṃ dravyam ubhayathā vidyate/ asty ubhayasya tatra prajñānāt/",
+  "pdf_page": 33,
+  "printed_page": "9",
+  "notes": [],
+  "ref": "p. 9",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima keeps asty. Note 3 after 'sattārthaḥ/' is only on the root vid (Dhātupāṭha), not on asti."
+ },
+ {
+  "n": 2004,
+  "id": "p004-006-09",
+  "verdict": "transcription",
+  "ejima_text": "upāttānupāttamahābhūtahetukaḥ sattvāsattvākhyaś ceti caturvidhaḥ/ sa punar manojñāmanojñabhedād aṣṭavidho bhavati/",
+  "pdf_page": 33,
+  "printed_page": "9",
+  "notes": [],
+  "ref": "p. 9",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "pradhan_1967_print": "चतुर्विधः । स पुनर्मनोज्ञामनोज्ञभेदादष्टविधो भवति (Pradhan 1967 p. 6 l. 22, checked on scan)",
+  "comment": "Ejima has 'sa punar'. BUT Pradhan's printed text (1967 scan, p. 6 l. 22) also reads 'caturvidhaḥ / sa punarmanojñā...': the missing 'sa' is a loss in our Pradhan transcription, not a departure by Ejima or a real emendation. Fix the base text; do not credit anyone."
+ },
+ {
+  "n": 2005,
+  "id": "p007-009-02",
+  "verdict": "not_ejima",
+  "ejima_text": "tad yathā senāvyūham anekavarṇasaṃsthānaṃ maṇisamūhaṃ ca dūrāt paśyataḥ/",
+  "pdf_page": 34,
+  "printed_page": "10",
+  "notes": [
+   {
+    "n": "14",
+    "text": "Cf. MV『婆沙』13(do.,64a21f.)."
+   }
+  ],
+  "ref": "p. 10, n. 14",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima prints ca and has no Ms note here, which implies he read ca in the Ms. The agents read vā in the Ms: worth a second look at the Ms image."
+ },
+ {
+  "n": 2006,
+  "id": "p010-012-05",
+  "verdict": "exact",
+  "ejima_text": "“saṃskṛtam abhisaṃskaroti/ tasmāt saṃskāropādānaskandha ity ucyate/” iti/",
+  "pdf_page": 40,
+  "printed_page": "16",
+  "notes": [
+   {
+    "n": "9",
+    "text": "SĀ『雜阿』46(Taisho 2,11c6-8):為作相是行受陰.何所為作.於色為作,於受想行識為作.是故為作相,是行受陰.; SN 22.79(vol.3,87.8-16):kiñca bhikkhave saṅkhāre vadetha/ saṅkhatam abhisaṅkharontīti bhikkhave tasmā saṅkhārā ti vuccanti/ kiñca saṅkhatam abhisaṅkharonti/ rūpaṃ rūpattāya saṅkhatam abhisaṅkharonti vedanaṃ .../ saṅkhatam abhisaṅkharontīti kho bhikkhave tasmā saṅkhārā ti vuccanti/."
+   }
+  ],
+  "ref": "p. 16",
+  "ms": "agrees",
+  "corrigenda": "p. 60: PR 10.21 saṃskārā upādānaskandha → saṃskāropādānaskandha (new ed. 16.11)",
+  "comment": "Listed in Ejima's Corrigenda: PR 10.21 'saṃskārā upādānaskandha' → 'saṃskāropādānaskandha', new ed. 16.11. Note 9 (at 'ucyate') only gives the sūtra parallels; no note on the reading itself, so cite the page (or the Corrigenda), not n. 9."
+ },
+ {
+  "n": 2007,
+  "id": "p010-012-06",
+  "verdict": "not_ejima",
+  "ejima_text": "anyathā hi śeṣāṇāṃ caitasikānāṃ viprayuktānāṃ ca skandhāsaṃgrahād duḥkhasamudayasatyatvaṃ na syād iti parijñāparihāṇe 'pi na syātām/",
+  "pdf_page": 40,
+  "printed_page": "16",
+  "notes": [],
+  "ref": "p. 16",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima keeps parihāṇe, with no note and no Corrigenda entry. The prahāṇe credit is Sakurabe's alone."
+ },
+ {
+  "n": 2008,
+  "id": "p010-012-07",
+  "verdict": "fix_reading",
+  "ejima_text": "“nāham ekadharmam api anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmi/” iti/ evam “aprahāya” ity uktam/",
+  "pdf_page": 40,
+  "printed_page": "16",
+  "notes": [
+   {
+    "n": "12",
+    "text": "SĀ『雜阿』223(Taisho 2,55b7-8):我不説一法不知不識而得究竟苦辺.; cf. SN 35,26-27(vol.4,17.9-19.21):sabbam bhikkhave anabhijānaṃ aparijānaṃ avirājayaṃ appajahaṃ abhabbo dukkhakkhayāya/ ..."
+   },
+   {
+    "n": "13",
+    "text": "Cited in YM(37.33-38.1) as follows:nāham ekadharmam api aparijñāyāprahāya duḥkhasyāntakriyāṃ vadāmi/. SĀ『雜阿』225(do.,55b23-24):我不説一法不知不断而究竟苦辺.; cf. SN 35,24-25(vol.4,15.22-17.7): ... ayam kho bhikkhave sabbam abhiññā pariññā pahānāya dhammo ti//."
+   }
+  ],
+  "ref": "p. 16, nn. 12-13",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "comment": "Partly agrees. Like the agents, Ejima closes the first quotation after vadāmi (“...vadāmi/” iti/) and quotes aprahāya separately. But his second quotation holds only “aprahāya”, with evam outside it, where the agents have “evamaprahāye”ti. The quoted text is set off as an indented block. Note 13 starts on p. 16 and ends on p. 17."
+ },
+ {
+  "n": 2009,
+  "id": "p013-015-01",
+  "verdict": "exact",
+  "ejima_text": "asaṃskṛtaṃ tarhi na dhātuḥ syāt/ cittacaittānāṃ tarhi/ jātivācako 'yaṃ dhātuśabda ity apare/",
+  "pdf_page": 45,
+  "printed_page": "21",
+  "notes": [],
+  "ref": "p. 21",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "pradhan_1967_print": "चित्तचैत्तानां तर्हि [stroke: printed daṇḍa or pencil?] जातिवाचकोऽयं (Pradhan 1967 p. 13 l. 21)",
+  "comment": "Daṇḍa after the second tarhi (end of line 10); 'jātivācako' starts a new line (11). Note 9 ('“tarhi” omitted in YM(45.9).') is on the first tarhi, not on the boundary. Check Pradhan: on the 1967 scan (p. 13 l. 21) there is a vertical stroke after 'cittacaittānāṃ tarhi'. It may be a printed daṇḍa or a reader's pencil mark (the copy is heavily annotated), and the flash OCR reads it as '।'. If it is printed, this is not a departure from Pradhan."
+ },
+ {
+  "n": 2010,
+  "id": "p013-015-02",
+  "verdict": "fix_reading",
+  "ejima_text": "kiṃ punaḥ kāraṇam anye caitasikā ekatra saṃskāraskandhe nikṣiptā vedanāsaṃjñe tu pṛthak skandhī[11b]kṛta ity āha",
+  "pdf_page": 46,
+  "printed_page": "22",
+  "notes": [
+   {
+    "n": "11",
+    "text": "Ms:kiṃ punaḥ kāraṇam/ anye caitasikā, PR:kiṃ kāraṇam caitasikā. T:yaṅ ciḥi phyir sems las byuṅ ba gshan rnams; Z(165c13):...一切所余心法; X(5b8):...余心所."
+   },
+   {
+    "n": "12",
+    "text": "Ms:ekatra saṃkāraskandhanikṣiptā vedanāsaṃjñe tu p.thak· skandhī[11b]kṛte ity=."
+   }
+  ],
+  "ref": "p. 22, nn. 11-12",
+  "ms": "differs",
+  "corrigenda": "p. 60: PR 14.14 caitasikā saṃskāraskandhanikṣiptā → anye caitasikā saṃskāraskandhe nikṣiptā (new ed. 22.20)",
+  "comment": "Ejima HAS 'anye', the agents' addition, which agrees with the Ms (n. 11). But he also changes the compound to 'saṃskāraskandhe nikṣiptā' against the Ms (n. 12), so the agents' full string is not his text. Credit Ejima only for 'anye' (or quote his exact wording). Corrigenda: PR 14.14 'caitasikā saṃskāraskandhanikṣiptā' → 'anye caitasikā saṃskāraskandhe nikṣiptā', new ed. 22.20. In 'anye' in n. 11 and 'gshan' and 余 in T/X are underlined."
+ },
+ {
+  "n": 2011,
+  "id": "p013-015-04",
+  "verdict": "transcription",
+  "ejima_text": "atha kasmād asaṃskṛtaṃ dhātuṣv āyataneṣu coktaṃ na tu skandheṣu/ skandheṣv asaṃskṛtaṃ noktam arthāyogāt/",
+  "pdf_page": 47,
+  "printed_page": "23",
+  "notes": [
+   {
+    "n": "5",
+    "text": "Cf. MV『婆沙』74( Taisho 27,385b15-c6)."
+   }
+  ],
+  "ref": "p. 23, n. 5",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "pradhan_1967_print": "अथ कस्मादसंस्कृतं धातुष्वायतनेषु चोक्तं नतु स्कन्धेषु । (Pradhan 1967 p. 14 l. 23, checked on scan)",
+  "comment": "Ejima has the question, but as 'dhātuṣv āyataneṣu coktaṃ', not the agents' 'dhātvāyataneṣūktaṃ', and he gives no Ms note on it. IMPORTANT: Pradhan's printed text (1967 scan, p. 14 l. 23) already has 'atha kasmādasaṃskṛtaṃ dhātuṣvāyataneṣu coktaṃ natu skandheṣu' in exactly Ejima's wording. (The square brackets on the scan look like a reader's pencil.) Our Pradhan transcription lost the line, so this is a transcription fix, not an Ejima emendation. The agents' -dhātvāyataneṣūktaṃ comes from their Ms reading only."
+ },
+ {
+  "n": 2012,
+  "id": "p016-018-02",
+  "verdict": "transcription",
+  "ejima_text": "śeṣaṃ punar itarasmād yathāyogaṃ dūrāśutaravṛttyā pūrvam uktam/",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [],
+  "ref": "p. 25",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "pradhan_1967_print": "शेषं पुनरितरस्माद् यथायोगं (Pradhan 1967 p. 16 l. 6, checked on scan)",
+  "comment": "Ejima has itarasmād. BUT Pradhan 1967 (p. 16 l. 6, checked on scan) also prints 'punaritarasmād'. 'itasmād' is a typo in our Pradhan transcription. Fix the base, no credit."
+ },
+ {
+  "n": 2013,
+  "id": "p016-018-03",
+  "verdict": "exact",
+  "ejima_text": "ghrāṇaṃ pūrvam uktam aprāptasyaiva jihvāṃ bhojyasya gandhagrahaṇāt/",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:=aprāptasyaiva jihvābhojyasya .... T:zas lce daṅ ma phrad pa ñid kyi dri ḥdsin paḥi phyir ro/; Z(166b4-5):如飲食未到舌,鼻已知香故.; YM(51.10):aprāptasyaiva jihvāṃ bhojyasya ...; see also SM(95a4), PV(60b6)."
+   }
+  ],
+  "ref": "p. 25, n. 4",
+  "ms": "differs",
+  "corrigenda": "p. 61: PR 16.9 jihvābhojyasya → jihvāṃ bhojyasya (new ed. 25.10)",
+  "comment": "Also in the Corrigenda: PR 16.9 'jihvābhojyasya' → 'jihvāṃ bhojyasya', new ed. 25.10."
+ },
+ {
+  "n": 2014,
+  "id": "p016-018-04",
+  "verdict": "not_ejima",
+  "ejima_text": "tasmāj jihvāyāḥ/ tasyāḥ kāyasya bāhulyena/",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [
+   {
+    "n": "7",
+    "text": "Ms:tasmāt=."
+   }
+  ],
+  "ref": "p. 25, n. 7",
+  "ms": "differs",
+  "corrigenda": "none",
+  "comment": "Ejima keeps Pradhan's tasyāḥ and only reports the Ms tasmāt in n. 7 (a note-only case)."
+ },
+ {
+  "n": 2015,
+  "id": "p016-018-05",
+  "verdict": "transcription",
+  "ejima_text": "manaḥ punas tāny eva niśritam adeśasthaṃ ceti/",
+  "pdf_page": 49,
+  "printed_page": "25",
+  "notes": [],
+  "ref": "p. 25",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "pradhan_1967_print": "मनः पुनस्तान्येव निश्रितमदेशस्थं (Pradhan 1967 p. 16 l. 13, checked on scan)",
+  "comment": "Ejima has niśritam. BUT Pradhan 1967 (p. 16 l. 13, checked on scan) also prints 'निश्रितमदेशस्थं'. 'niścitam' is a typo in our Pradhan transcription. Fix the base, no credit. Note 8 on 'punas tāny' (Ms:punaḥ sthāny=eva.) does not concern niśritam."
+ },
+ {
+  "n": 2016,
+  "id": "p016-018-07",
+  "verdict": "exact",
+  "ejima_text": "sanidarśanatvāc ca/ “idam ihāmutra” iti nirūpaṇāt/ loke 'pi ca tad rūpam iti pratītaṃ nānyāni//",
+  "pdf_page": 50,
+  "printed_page": "26",
+  "notes": [
+   {
+    "n": "2",
+    "text": "Ms:...=āmutre nirūpaṇāt·. YM(51.31):...=āmutreti ...."
+   }
+  ],
+  "ref": "p. 26, n. 2",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Daṇḍa after nirūpaṇāt, as the agents have it. Ejima also puts “idam ihāmutra” in quotation marks."
+ },
+ {
+  "n": 2017,
+  "id": "p019-021-01",
+  "verdict": "transcription",
+  "ejima_text": "sanidarśana eko 'tra rūpam/",
+  "pdf_page": 53,
+  "printed_page": "29",
+  "notes": [],
+  "ref": "p. 29",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "pradhan_1967_print": "सनिदर्शन¹ एकोऽत्र रूपं (fn 1: G. सनिदर्शनम्) (Pradhan 1967 p. 19 l. 1, checked on scan)",
+  "comment": "Ejima has sanidarśana (kārikā line). BUT Pradhan 1967 (p. 19 l. 1, checked on scan) also prints 'सनिदर्शन¹ एकोऽत्र रूपं', with fn 1 'G. सनिदर्शनम्'. 'sanidarśanaṃ' is a slip in our transcription, as the agents suspected. Fix the base, no credit."
+ },
+ {
+  "n": 2018,
+  "id": "p025-027-02",
+  "verdict": "not_ejima",
+  "ejima_text": "anyasaṃbhūtasaṃskṛto nāsti kaścid anaiḥṣyandikaḥ/",
+  "pdf_page": 65,
+  "printed_page": "41",
+  "notes": [
+   {
+    "n": "6",
+    "text": "T: ḥdus byas pa gshan; X(9b22):余有為法. “-saṃbhūta-” omitted? And the whole sentence is not rendered in Z(169b22) at all. Is it a later interpolation?"
+   }
+  ],
+  "ref": "p. 41, n. 6",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima prints Pradhan's text. Note 6 only raises the questions whether -saṃbhūta- should go (it is lacking in T and X) and whether the whole sentence is an interpolation. It supports the agents' doubt but is not his reading."
+ },
+ {
+  "n": 2019,
+  "id": "p025-027-03",
+  "verdict": "not_ejima",
+  "ejima_text": "dvitīyādidhyānopapannaś cakṣurvijñānasaṃmukhīkurvāṇaḥ/",
+  "pdf_page": 65,
+  "printed_page": "41",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Ms:-kurvvāṇas=tat-."
+   }
+  ],
+  "ref": "p. 41, n. 10",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Compound as in Pradhan; the note only concerns kurvvāṇas."
+ },
+ {
+  "n": 2020,
+  "id": "p025-027-05",
+  "verdict": "not_ejima",
+  "ejima_text": "sabhāgaś ceti caśabdaḥ/",
+  "pdf_page": 67,
+  "printed_page": "43",
+  "notes": [],
+  "ref": "p. 43",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Singular sabhāgaś, as in Pradhan; no note."
+ },
+ {
+  "n": 2021,
+  "id": "p028-030-03",
+  "verdict": "not_ejima",
+  "ejima_text": "sa eṣām astīti sabhāgaḥ/",
+  "pdf_page": 69,
+  "printed_page": "45",
+  "notes": [],
+  "ref": "p. 45",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Singular, as in Pradhan; no note. (The agents read the plural in the Ms. Ejima reports nothing.)"
+ },
+ {
+  "n": 2022,
+  "id": "p028-030-04",
+  "verdict": "exact",
+  "ejima_text": "kāyavākkarma/ āryamārgavirodhi[22b]tvāt/ na tad darśanaprahātavyam/",
+  "pdf_page": 69,
+  "printed_page": "45",
+  "notes": [],
+  "ref": "p. 45",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "comment": "Daṇḍa after °virodhitvāt, and 'na tad' starts a new paragraph (lines 14-15). Note 8 on 'kāyavākkarma' (Ms:-karmārya-.) does not concern the boundary."
+ },
+ {
+  "n": 2023,
+  "id": "p028-030-09",
+  "verdict": "transcription",
+  "ejima_text": "na caivaṃ pañcavijñānasahajā prajñā/ tasmād asau na dṛṣṭiḥ/ ata eva cānyāpi kliṣṭākliṣṭā vā prajñā na dṛṣṭiḥ//",
+  "pdf_page": 70,
+  "printed_page": "46",
+  "notes": [],
+  "ref": "p. 46",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "pradhan_1967_print": "'tasmādasau na' printed as the last line of Pradhan p. 29 (see transcription_fixes.json)",
+  "comment": "Ejima has 'tasmād asau na'. BUT Pradhan prints it too, as the last line of p. 29. This is already in transcription_fixes.json as a loss at the page break of our transcription. Not an Ejima emendation; fix the base."
+ },
+ {
+  "n": 2024,
+  "id": "p028-030-12",
+  "verdict": "exact",
+  "ejima_text": "kiṃ nu vai cakṣuḥ prāptaviṣayaṃ kāyendriyavad yata āvṛtaṃ na paśyet sapratighatvāt/ kācābhrapaṭalasphaṭikāmbubhiś cāntaritaṃ kathaṃ dṛśyate/",
+  "pdf_page": 71,
+  "printed_page": "47",
+  "notes": [],
+  "ref": "p. 47",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "comment": "No stop after paśyet; daṇḍa after sapratighatvāt."
+ },
+ {
+  "n": 2025,
+  "id": "p031-033-01",
+  "verdict": "exact",
+  "ejima_text": "yadi hi vijñānaṃ vijānātītīṣyate na ca tatra kartṛkriyābheda evam atrāpi syāt//",
+  "pdf_page": 73,
+  "printed_page": "49",
+  "notes": [
+   {
+    "n": "2",
+    "text": "Ms:yadi hi vijñānaṃ vijātītiṣyate/ na ca tatra kartṛkriyābhedaḥ/ evam=atrāpi syāt·/. T(P 52b2-3;D 48b3-4):ji ltar(yathā) rnam par śes pas śes so shes bya bar ḥdod la/ de la byed pa po daṅ bya baḥi bye brag kyaṅ med pa de bshin du ḥdi la yaṅ ruṅ bar ḥgyur ro/; Z(171a12-13):如(yathā)汝許識能識,於中不立作者及事差別,眼能見色亦尔.; X(11a22-23):如(yathā)共許識能了別,然無了者了用不同,見亦応尔. YM(82.13), SM(145b2) and PV(101b5) read “yadi ...”."
+   }
+  ],
+  "ref": "p. 49, n. 2",
+  "ms": "agrees",
+  "corrigenda": "p. 62: PR 31.5 evam atrāpi/ → evam atrāpi syāt// (new ed. 49.2)",
+  "comment": "Also in the Corrigenda: PR 31.5 'evam atrāpi/' → 'evam atrāpi syāt//', new ed. 49.2."
+ },
+ {
+  "n": 2026,
+  "id": "p034-036-05",
+  "verdict": "not_ejima",
+  "ejima_text": "ity utsargaviśeṣeṇa kṛtvā punar viśeṣaṇārtham apavāda ārabhyate/",
+  "pdf_page": 81,
+  "printed_page": "57",
+  "notes": [
+   {
+    "n": "1",
+    "text": "As for “utsarga” and “apavāda”, cf. TGS, DSG q.v."
+   }
+  ],
+  "ref": "p. 57, n. 1",
+  "ms": "agrees",
+  "corrigenda": "none",
+  "comment": "Ejima prints Pradhan's 'utsargaviśeṣeṇa' (at the top of p. 57; 'ity' ends p. 56) with no Ms note. That implies he read no extra akṣara in the Ms, against the agents' 'utsargam aviśeṣeṇa'. No Corrigenda entry."
+ },
+ {
+  "n": 2027,
+  "id": "p037-039-01",
+  "verdict": "exact",
+  "ejima_text": "ābhidhārmikās tu ṣaḍāyatanavyavasthām anādṛtya jīvitendriyānantaraṃ mana-indriyaṃ paṭhanti/",
+  "pdf_page": 82,
+  "printed_page": "58",
+  "notes": [
+   {
+    "n": "4",
+    "text": "Ms:sic, PR:ṣadāyatanavyavasthānam ādṛtya. Cf. YM(91.13)."
+   }
+  ],
+  "ref": "p. 58, n. 4",
+  "ms": "agrees",
+  "corrigenda": "p. 63: H 37.11 -vyavasthānam ādṛtya → -vyavasthām anādṛtya (H:-vyavasthānam anādṛtya) (new ed. 58.10)",
+  "comment": "In the note 'sic' is in italics, and 'ṣadā-' is printed so, without the dot under d. In the Corrigenda the item is marked H (Hirakawa): 'H 37.11 -vyavasthānam ādṛtya → -vyavasthām anādṛtya (H:-vyavasthānam anādṛtya)', new ed. 58.10."
+ },
+ {
+  "n": 2028,
+  "id": "p037-039-02",
+  "verdict": "not_ejima",
+  "ejima_text": "(not in his text; colophon given only in n. 10:) ye dharmmā hetuprabhavā hetus=teṣān=tathāgato hy=avadat=(/)",
+  "pdf_page": 82,
+  "printed_page": "58",
+  "notes": [
+   {
+    "n": "10",
+    "text": "Then follow a maṅgala symbol and the colophon by the scribe himself: ye dharmmā hetuprabhavā hetus=teṣān=tathāgato hy=avadat=(/) teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ// likhā[p]itam=idaṃ śrīlāmāvākeneti(//)"
+   }
+  ],
+  "ref": "p. 58, n. 10",
+  "ms": "unknown",
+  "corrigenda": "none",
+  "comment": "Ejima does not print the scribe's colophon in his text. He gives it only in n. 10, as a transcript of the Ms, and it reads 'hetus=' (= Pradhan), not hetuṃ. That goes against the agents' Ms reading 'hetun'. On the Pradhan 1967 scan (p. 37) the reading looks like 'hetus' (I did not settle it; the flash OCR has हेतुं). This is a scribal colophon, so arguably not text at all."
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "id": "p001-003-02",
+  "page": 2,
+  "verdict": "print_as_transcribed",
+  "print": "katamacchāstramityāha \"abhidharmakośam",
+  "line": 1
+ },
+ {
+  "id": "p004-006-08",
+  "page": 6,
+  "verdict": "print_as_transcribed",
+  "print": "astyubhayasya tatra prajñānāt",
+  "line": 19,
+  "comment": "Pencil brackets around the sentence only."
+ },
+ {
+  "id": "p007-009-02",
+  "page": 7,
+  "verdict": "print_as_transcribed",
+  "print": "maṇisamūhaṃ ca dūrāt paśyataḥ",
+  "line": 17,
+  "comment": "Line break after maṇisamūhaṃ (ha + anusvāra faint at line end); ca begins the next line."
+ },
+ {
+  "id": "p010-012-07",
+  "page": 10,
+  "verdict": "print_as_transcribed",
+  "print": "“nāhamekadharmamapi anabhijñāyāparijñāya duḥkhasyāntakriyāṃ vadāmīti | evamaprahāye”tyuktam |",
+  "line": 24,
+  "comment": "The closing quote after vadāmī and the opening quote before evam are pencil additions by the reader, not printed."
+ },
+ {
+  "id": "p013-015-02",
+  "page": 14,
+  "verdict": "print_as_transcribed",
+  "print": "kiṃ punaḥ kāraṇaṃ caitasikā ekatra saṃskāraskandhanikṣiptā",
+  "line": 14,
+  "comment": "Pencil mark above caitasikā; no anye in the print."
+ },
+ {
+  "id": "p016-018-04",
+  "page": 16,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāḥ kāyasya",
+  "line": 12,
+  "footnote": "3. MS. tasmātkāyasya |",
+  "comment": "Pradhan's footnote gives the MS reading tasmāt kāyasya, so the proposal is MS-supported (Pradhan's text departs from his MS here)."
+ },
+ {
+  "id": "p025-027-02",
+  "page": 26,
+  "verdict": "print_as_transcribed",
+  "print": "anyasaṃbhūtasaṃskṛto nāsti kaścidanaiḥṣyandikaḥ",
+  "line": 9
+ },
+ {
+  "id": "p025-027-03",
+  "page": 26,
+  "verdict": "print_as_transcribed",
+  "print": "dvitīyādidhyānopapannaścakṣurvijñānasaṃmukhī",
+  "line": 17,
+  "footnote": "4. Y. vijñānaṃ saṃmukhī..., D. vijñānamasaṃmukho... |",
+  "comment": "The anusvāra over na and a stroke between vijñāna and saṃmukhī are pencil. Footnote 4 attests Y. vijñānaṃ saṃmukhī, supporting the proposal."
+ },
+ {
+  "id": "p025-027-05",
+  "page": 27,
+  "verdict": "print_as_transcribed",
+  "print": "sabhāgaśceti caśabdaḥ",
+  "line": 25,
+  "comment": "Reader added 'ā' in pencil above the line (i.e. sabhāgāś)."
+ },
+ {
+  "id": "p028-030-03",
+  "page": 28,
+  "verdict": "print_as_transcribed",
+  "print": "sa eṣāmastīti sabhāgaḥ",
+  "line": 21
+ },
+ {
+  "id": "p028-030-11",
+  "page": 30,
+  "verdict": "print_as_transcribed",
+  "print": "vijñānasyānutpattirāśrayeṇaikaviṣayapravṛttatvāt",
+  "line": 14,
+  "footnote": "4. Y. vijñānasyāpyanutpatti- | 5 Y āśrayeṇa sahaika |",
+  "comment": "Footnote 4 gives Y. vijñānasyāpyanutpatti, i.e. the proposal = Yaśomitra's reading. Pencil above the line."
+ },
+ {
+  "id": "p034-036-05",
+  "page": 36,
+  "verdict": "print_as_transcribed",
+  "print": "ityutsargaviśeṣeṇa kṛtvā punarviśeṣaṇārthamapavāda ārabhyate",
+  "line": 9,
+  "comment": "Reader's pencil note below the line: '°gamavi° ?' (= the proposal)."
+ },
+ {
+  "id": "p037-039-02",
+  "page": 37,
+  "verdict": "print_as_transcribed",
+  "print": "ye dharmā hetuprabhavā hetusteṣāṃ tathāgato hyavadat",
+  "line": 18,
+  "footnote": "4. MS. ...vadatteṣāṃ |",
+  "comment": "Bracketed scribal colophon after the end of chapter 1. Pencil note in right margin."
+ },
+ {
+  "id": "p040-042-01",
+  "page": 40,
+  "verdict": "print_other",
+  "print": "pratyekamindriyamityupadarśanārthaṃ tathāśabdaḥ",
+  "line": 3,
+  "comment": "Print has indriyam (our transcription 'indrim' is an OCR error). The proposal still adds 'matam', so it does change Pradhan's text, but the change is smaller than our transcription suggested."
+ },
+ {
+  "id": "p040-042-02",
+  "page": 40,
+  "verdict": "print_as_transcribed",
+  "print": "heyakleśaparihāṇaṃ pratyājñāsyāmīndriyasyādhipatyam",
+  "line": 6,
+  "comment": "Line begins heya- (darśana- ends line 5). Next sentence in print reads bhāvanāheyakleśaprahāṇaṃ."
+ },
+ {
+  "id": "p040-042-03",
+  "page": 40,
+  "verdict": "print_as_transcribed",
+  "print": "vimuktiprītisukhasaṃvedanāditi",
+  "line": 7
+ },
+ {
+  "id": "p040-042-05",
+  "page": 42,
+  "verdict": "print_as_transcribed",
+  "print": "sarveṇa sarvaṃ na santi",
+  "line": 23,
+  "footnote": "5. Y. sarvāṇi |",
+  "comment": "Footnote 5 gives Y. sarvāṇi = the proposal."
+ },
+ {
+  "id": "p043-045-01",
+  "page": 43,
+  "verdict": "print_as_transcribed",
+  "print": "tadāyurvipākaṃ bhavati | yeṣāṃ punarayamabhiprāyo vipākoccheṣaṃ vipacyata iti, ta āhuḥ— pūrvajātikṛtasya karmaṇo vipākoccheṣam sa bhāvanābalenākṛṣya pratisaṃvedayata” iti |",
+  "line": 13,
+  "comment": "No printed closing quote after bhavati and no printed opening quote before pūrva-; both are pencil additions. The closing ” after pratisaṃvedayata is printed. Reader's '+' after iti and stroke after vipākoccheṣam are pencil."
+ },
+ {
+  "id": "p043-045-02",
+  "page": 43,
+  "verdict": "print_has_proposed",
+  "print": "pātraṃ vā cīvaraṃ vā anyatamānyatamaṃ vā śrāmaṇakaṃ jīvitapariṣkāraṃ",
+  "line": 11,
+  "comment": "Print clearly has śrā- (long ā). Our transcription śramaṇakaṃ is the error; the emendation is false."
+ },
+ {
+  "id": "p043-045-03",
+  "page": 43,
+  "verdict": "print_as_transcribed",
+  "print": "tathaiva dānaṃ dattvā praṇidhāya prāntakoṭikaṃ caturthaṃ dhyānaṃ samāpadyate | yanme āyurvipākaṃ",
+  "line": 16,
+  "comment": "Reader's pencil note in right margin: 'T. add. sa tasmād vyutthāya cittam utpādayati vācaṃ ca bhāṣate' (= the proposed addition, from the Tibetan)."
+ },
+ {
+  "id": "p043-045-04",
+  "page": 43,
+  "verdict": "print_as_transcribed",
+  "print": "saṃmukhīkarotyāyuṣo'nukūlāni vairodhikāni ca |",
+  "line": 18,
+  "comment": "Line break after saṃmukhīkarotyā-."
+ },
+ {
+  "id": "p043-045-05",
+  "page": 44,
+  "verdict": "print_as_transcribed",
+  "print": "rogābhibhūtaṃ cātmabhāvam",
+  "line": 1,
+  "footnote": "1. Y. one reading is rogādibhūtaṃ |",
+  "comment": "Footnote 1 attests rogādibhūtaṃ (= proposal) as one Y. reading. Pencil 'di' written above bhi."
+ },
+ {
+  "id": "p043-045-07",
+  "page": 44,
+  "verdict": "print_as_transcribed",
+  "print": "jīvitavaśitvajñāpanārthamadhiṣṭhitāḥ | traimāsyameva nordhvam | vineyakāryābhāvāt |",
+  "line": 14,
+  "comment": "Printed daṇḍas after adhiṣṭhitāḥ and nordhvam, as transcribed. Line break after traimāsyameva (pencil tick there)."
+ },
+ {
+  "id": "p043-045-08",
+  "page": 45,
+  "verdict": "print_as_transcribed",
+  "print": "sūtraṃ kathaṃ nīyate “trīṇi kāryāṇi |",
+  "line": 4,
+  "comment": "kāryāṇi (line 5) is boxed in pencil with 'karmā- T.' written above by the reader."
+ },
+ {
+  "id": "p043-045-09",
+  "page": 45,
+  "verdict": "print_as_transcribed",
+  "print": "na daurmanasyasya sarvathā'samudācārāditi",
+  "line": 15,
+  "comment": "The '+' in our transcription is a reader's pen/pencil mark after daurmanasyasya, not print. No api printed."
+ },
+ {
+  "id": "p043-045-10",
+  "page": 45,
+  "verdict": "print_as_transcribed",
+  "print": "gatametad || idaṃ nu vaktavyam |",
+  "line": 18,
+  "comment": "idaṃ nu vaktavyam begins line 19."
+ },
+ {
+  "id": "p046-048-01",
+  "page": 46,
+  "verdict": "print_as_transcribed",
+  "print": "anyaḥ puruṣabhāvo yaḥ kāmadhātau puruṣāṇāṃ bhavati",
+  "line": 25,
+  "footnote": "2. Y. adds asti |",
+  "comment": "Footnote 2: Y. adds asti = the proposal."
+ },
+ {
+  "id": "p046-048-04",
+  "page": 48,
+  "verdict": "print_as_transcribed",
+  "print": "kramamṛtyau tu catvāri ;",
+  "line": 21,
+  "footnote": "4. Y. ...mṛtyostu |",
+  "comment": "Footnote 4: Y. mṛtyos tu = the proposal."
+ },
+ {
+  "id": "p049-051-05",
+  "page": 49,
+  "verdict": "print_other",
+  "print": "navabhiryaineva srotaāpattiphalasya",
+  "line": 18,
+  "footnote": "3. Y. yenaiva D. yaireva |",
+  "comment": "Checked at 400 dpi: print has र्यै (ya with ai-mātrā and repha) then ने (e-mātrā) = 'yaineva', apparently a misprint with displaced vowel signs. Neither our 'yenaiva' nor the proposed 'yair eva'. The proposal still changes Pradhan's printed text, but footnote 3 attests D. yaireva = the proposal."
+ },
+ {
+  "id": "p049-051-02",
+  "page": 50,
+  "verdict": "print_as_transcribed",
+  "print": "apratiṣiddhāsvavasthāsu yathoktasamanvāgato veditavyaḥ",
+  "line": 18
+ },
+ {
+  "id": "p049-051-03",
+  "page": 50,
+  "verdict": "print_as_transcribed",
+  "print": "ājñāsyāmīndriyeṇa pṛthagjanaphalasthānasamanvāgatāḥ",
+  "line": 17,
+  "comment": "Written together in print. Reader's pencil marks under -sthāna- and pencil note above ('¶ (Yaś., T.)')."
+ },
+ {
+  "id": "p049-051-04",
+  "page": 50,
+  "verdict": "print_other",
+  "print": "katibhiḥ avaśyaṃ samanvāgato bhavati | tatra",
+  "line": 8,
+  "comment": "The print has a daṇḍa after bhavati. The '?' in our transcription is the reader's pencil mark over it. No iti printed, so the proposal (bhavatīti) still changes Pradhan."
+ }
+]

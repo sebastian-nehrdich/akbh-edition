@@ -195,9 +195,16 @@ def app_json(p):
     if p.get("prior_alt") or p.get("prior_alt_other"): d["prior_alt"] = [{"reading": x["reading"], "credits": credits_json(x["credits"])} for x in (p.get("prior_alt", []) + p.get("prior_alt_other", []))]
     if p.get("agents_alt"): d["agents_alt"] = [dict(app_json0(q), prior=q.get("prior", [])) for q in p["agents_alt"]]
     return d
+_VAGUE = re.compile(r"\b[Aa]ll three (Tib\.?|Tibetan) (versions|witnesses|texts)")
+_OTHER_TIB = re.compile(r"D ?4091|D ?4095|D ?4090-2|D ?3\d{3}|D ?4421|Marmapradīpa|'[Dd]us bzang")
+def _unvague(t):
+    """the Tibetan witness is D4090 only: sentences citing other Tibetan texts are removed, vague 'all Tibetan versions' made specific"""
+    t = _VAGUE.sub("the Tibetan (D4090)", t or "")
+    parts = re.split(r"(?<=[.;])\s+", t)
+    return " ".join(x for x in parts if not _OTHER_TIB.search(x))
 def app_json0(p):
     return {"id": p["id"], "page": p["page"], "pr": p.get("pradhan", ""), "lem": p.get("proposed", ""), "type": p.get("type", ""),
-            "conf": p.get("confidence", ""), "wit": wit_rows(p), "why": p.get("rationale", ""), "crops": p.get("crops", []), "print": p.get("print", "")}
+            "conf": p.get("confidence", ""), "wit": [dict(w, reading=_unvague(w["reading"]), note=_unvague(w["note"])) for w in wit_rows(p)], "why": _unvague(p.get("rationale", "")), "crops": p.get("crops", []), "print": p.get("print", ""), **({"pc": 1} if p.get("pc") else {})}
 
 # ---------- earlier scholarship (Hirakawa, Japanese translations, Lee) ----------
 import prior, ejima_ch1
@@ -273,6 +280,12 @@ if EJV:
                 p.setdefault("prior", []).append({"tag": "ejima1989", "cite": "Ejima 1989", "year": 1989, "ref": v.get("ref", ""), "stance": "emends",
                     "quote": "; ".join(f"({n.get('n')}) {n.get('text')}" for n in notes)[:600], "evidence": [], "comment": "", "verified": True})
                 p["prior"].sort(key=lambda c: (c["year"], c["cite"])); EJST["agents' reading also in Ejima's text"] += 1
+            elif v and v["verdict"] == "fix_reading" and not any(c.get("cite") == "Ejima 1989" for x in p.get("prior_alt") or [] for c in x["credits"]) \
+                    and not any(c.get("cite") == "Ejima 1989" for x in EJ_ALT if x[0] == p["page"] and (x[1] or "") == p.get("pradhan", "") for c in x[2]["credits"]):
+                notes = v.get("notes") or []
+                p.setdefault("prior_alt", []).append({"reading": v.get("ejima_text", ""), "credits": [{"tag": "ejima1989", "cite": "Ejima 1989", "year": 1989, "ref": v.get("ref", ""), "stance": "emends",
+                    "quote": "; ".join(f"({n.get('n')}) {n.get('text')}" for n in notes)[:600], "evidence": [], "comment": "", "verified": True}]})
+                EJST["Ejima reads otherwise than the agents, his reading in the apparatus"] += 1
     for p in apps:   # Ejima's own reading where it differs from the agents' (only for agents' entries)
         for (pg, pr, alt) in EJ_ALT:
             if p.get("src") != "prior" and p["page"] == pg and (p.get("pradhan") or "") == (pr or ""):
@@ -281,6 +294,9 @@ if EJV:
     print("Ejima credits checked against the print:", dict(EJST))
 # ---- transcription errors of our Pradhan text found while checking Ejima against the 1967 scan ----
 _TF = json.load(open(f"{H}/data/akbh-emend/bench/ejver/transcription_fixes.json"))
+_DA = {(d["page"], d["pradhan"], d["reading"]) for d in json.load(open(f"{H}/data/akbh-emend/bench/ejver/drop_apps.json"))}
+_n0 = len(apps); apps = [p for p in apps if (p["page"], p.get("pradhan", ""), p.get("proposed", "")) not in _DA]
+EJST["agents' entry only restored Pradhan's print, removed"] += _n0 - len(apps)
 for t in _TF:
     q = PAGES[t["page"]]; i = q.find(t["base"])
     assert i >= 0 and q.count(t["base"]) == 1, t
@@ -291,9 +307,30 @@ for t in _TF:
         if p.get("src") == "prior" or prior.ortho(prior.fold(p.get("proposed", ""))) in prior.ortho(prior.fold(t["probably"])) \
            or (_fixed and prior.ortho(prior.fold(_fixed)) == prior.ortho(prior.fold(p.get("proposed", "")))):
             (PSEUDO if p in PSEUDO else apps).remove(p); EJST["entry was a transcription error"] += 1
+        elif t.get("drop_overlapping"): (PSEUDO if p in PSEUDO else apps).remove(p); EJST["entry built on a lost line, removed"] += 1
         else: print("transcription fix overlaps an emendation, kept:", p["id"]); break
     else:
         corrs.append({"span": (a0, b0), "base": G[a0:b0], "probably": t["probably"], "page": t["page"], "chunk": "ejima-check", "why": t["why"]})
+# ---- every agents-only reading checked on Pradhan's printed page (printcheck/results) ----
+PCST = collections.Counter()
+_PC = {}
+for _f in glob.glob(f"{H}/data/akbh-emend/printcheck/results/c*.json"):
+    for r in json.load(open(_f)): _PC[r["id"]] = r
+for p in list(apps):
+    r = _PC.get(p["id"])
+    if not r: continue
+    vd = r.get("verdict"); a0, b0 = p["span"][0], p["span"][1]
+    if vd == "print_has_proposed":
+        apps.remove(p); corrs.append({"span": (a0, b0), "base": G[a0:b0], "probably": p.get("proposed", ""), "page": p["page"], "chunk": "printcheck"}); PCST["print already had the reading: entry removed"] += 1
+    elif vd == "print_other" and r.get("print"):
+        if prior.ortho(prior.fold(r["print"])) == prior.ortho(prior.fold(p.get("proposed", ""))):
+            apps.remove(p); corrs.append({"span": (a0, b0), "base": G[a0:b0], "probably": p.get("proposed", ""), "page": p["page"], "chunk": "printcheck"}); PCST["print other = proposal: entry removed"] += 1
+        else:
+            p["pradhan"] = r["print"]; p["print_fixed"] = True; p["pc"] = 1; PCST["print other: Pradhan's reading corrected, entry kept"] += 1
+    else:
+        PCST[vd] += 1
+        if vd == "print_as_transcribed": p["pc"] = 1
+print("print check:", dict(PCST))
 print("transcription fixes from the Ejima check:", sum(1 for c in corrs if c.get("chunk") == "ejima-check"))
 DROPPED = [p for p in apps if p["id"] in DROP]
 apps = [p for p in apps if p["id"] not in DROP] + PSEUDO
@@ -377,13 +414,13 @@ def tei_app(p, base, inner):
     t = re.sub(r"[^a-z]+", "-", (p.get("type") or "").lower()).strip("-") or "emendation"
     src = " ".join("#" + X(prior.BIBL_ID.get(c["tag"], c["tag"])) for c in p.get("prior", []))
     if p.get("src") == "prior":
-        rdg = (f'<rdg wit="#Ej">{X(p["ej_base"])}</rdg><rdg wit="#Pr">{X(G[p["span"][0]:p["span"][1]])}</rdg>' if "ej_base" in p else f'<rdg wit="#Pr">{X(base)}</rdg>')
+        rdg = (f'<rdg wit="#Ej">{X(p["ej_base"])}</rdg><rdg wit="#Pr">{X(p["pradhan"] if p.get("print_fixed") else G[p["span"][0]:p["span"][1]])}</rdg>' if "ej_base" in p else f'<rdg wit="#Pr">{X(base)}</rdg>')
         parts = [f'<app xml:id="{X("a" + p["id"])}" type="emendation" subtype="earlier">', f'<lem source="{src}">{X(p.get("proposed"))}</lem>', rdg]
         parts += [f'<rdg resp="#agents" cert="{CERT.get(q.get("confidence"), "unknown")}" type="conjecture">{X(q.get("proposed"))}</rdg>' for q in p.get("agents_alt", [])]
         parts += tei_credits(p, "a" + p["id"])
         if inner: parts.append(f'<note type="pagebreak">Pradhan page break(s) inside the lemma: {", ".join(map(str, inner))}</note>')
         return "".join(parts) + "</app>"
-    rdg = (f'<rdg wit="#Ej">{X(p["ej_base"])}</rdg><rdg wit="#Pr">{X(G[p["span"][0]:p["span"][1]])}</rdg>' if "ej_base" in p else f'<rdg wit="#Pr">{X(base)}</rdg>')
+    rdg = (f'<rdg wit="#Ej">{X(p["ej_base"])}</rdg><rdg wit="#Pr">{X(p["pradhan"] if p.get("print_fixed") else G[p["span"][0]:p["span"][1]])}</rdg>' if "ej_base" in p else f'<rdg wit="#Pr">{X(base)}</rdg>')
     parts = [f'<app xml:id="{X("a" + p["id"])}" type="emendation" subtype="{X(t)}">',
              f'<lem resp="#agents" cert="{CERT.get(p.get("confidence"), "unknown")}"{f" source=\"{src}\"" if src else ""}>{X(p.get("proposed"))}</lem>', rdg]
     parts += [x for x in tei_credits(p, "a" + p["id"]) if x.startswith("<rdg")]
@@ -424,7 +461,7 @@ for it in stream:
         n = it[1]; srcs = " ".join("#" + X(prior.BIBL_ID.get(c["tag"], c["tag"])) for c in n["prior"])
         body.append(f'<app xml:id="{X("a" + n["id"])}" type="suggestion"><lem wit="#Pr">{X(it[2])}</lem><rdg source="{srcs}">{X(n["proposed"])}</rdg>' + "".join(x for x in tei_credits(n, "a" + n["id"]) if x.startswith("<note")) + "</app>")
     elif it[0] == "corr":
-        c = it[1]; body.append(f'<choice><sic resp="#transcription">{X(it[2])}</sic><corr type="transcription" resp="#agents" source="#Pr">{X(c["probably"])}</corr></choice>')
+        body.append(X(it[1]["probably"]))   # our transcription corrected to Pradhan's print: plain text
 if in_vs: body.append('</l></lg><p>')
 body.append("</p></div>\n")
 back = ['<div type="unplaced"><head>Proposals not placed in the text</head><listApp>']
@@ -457,7 +494,7 @@ tei = f'''<?xml version="1.0" encoding="UTF-8"?>
 <witness xml:id="Pr">P. Pradhan (ed.), Abhidharmakośabhāṣyam of Vasubandhu, Patna 1967. Base text, as transcribed. Page numbers throughout are his.</witness>
 {T_WEJ}
 <witness xml:id="MS">Palm-leaf manuscript photographed by Rāhula Sāṅkṛtyāyana; read on the photographs, with an OCR (MITRA MoLE r12) as finding aid.</witness>
-<witness xml:id="Tib">Tibetan translation, Derge 4090 (Chos mngon pa'i mdzod kyi bshad pa).</witness>
+<witness xml:id="Tib">Tibetan translation of the Abhidharmakośabhāṣya, Derge Tengyur no. 4090, Chos mngon pa'i mdzod kyi bshad pa, mngon pa ku 26b1–khu 95a7 (Peking no. 5591), Esukhia's digital edition of the Derge Tengyur (DharmaNexus corpus). No other Tibetan text is used as a witness.</witness>
 <witness xml:id="Xz">Xuanzang's Chinese translation, Taishō 1558.</witness>
 <witness xml:id="Pm">Paramārtha's Chinese translation, Taishō 1559.</witness>
 <witness xml:id="Sb">Saṅghabhadra, Abhidharmasamayapradīpikā, Taishō 1563.</witness>
@@ -500,10 +537,50 @@ for it in stream:
         chap[cur].append({"ej": {"id": e["id"], "page": e["page"], "lem": it[2], "pr": e["pr"], "conj": bool(e.get("only_agents")),
                                  "agents": [dict(app_json(ag["p"]), rel=ag["rel"]) for ag in e["agents"]]}, "base": e["pr"]})
     elif it[0] == "note": chap[cur].append({"note": app_json(it[1]), "base": it[2]})
-    elif it[0] == "corr": chap[cur].append({"corr": it[1]["probably"], "base": it[2], **({"app": app_json(it[1]["app"])} if "app" in it[1] else {})})
+    elif it[0] == "corr": chap[cur].append(it[1]["probably"])   # corrected transcription, plain text
+# ---- which Tibetan text each quoted Tibetan reading comes from (the dossiers mixed several Derge texts) ----
+TIBNAME = {"BO_T07_D4090": "D4090", "BO_T07_D4090-2": "D4090", "BO_T07_D4091": "D4091", "BO_T07_D4095": "D4095"}
+TIBSEG = collections.defaultdict(list)
+for r in json.load(open(f"{D}/parallels_all.json")):
+    if r["work"] == "D4090":
+        w = r["tgt_seg"][0].split(":")[0]
+        for sn in r["src"]: TIBSEG[sn].append((TIBNAME.get(w, w.replace("BO_", "").split("_")[-1]), r["tgt"]))
+def _tn(x): return re.sub(r"[^a-z']", "", x.lower().replace("_", " "))
+def tib_source(reading, note, seg):
+    cands = [c for k in range(seg - 4, seg + 5) for c in TIBSEG.get(k, [])] if seg is not None else []
+    found = []
+    for q in re.findall(r"[a-zA-Z' ]{6,}", (reading or "") + " | " + (note or "")):
+        qq = _tn(q)
+        if len(qq) < 8: continue
+        for w, t in cands:
+            if qq in _tn(t) and w not in found: found.append(w)
+    named = re.findall(r"D ?(40\d\d)", (reading or "") + " " + (note or ""))
+    for n in named:
+        if "D" + n not in found: found.append("D" + n)
+    return found
+TST = collections.Counter()
+for ch in chap:
+    seg = None
+    for x in chap[ch]:
+        if not isinstance(x, dict): continue
+        if "seg" in x: seg = x["seg"]; continue
+        objs = [x.get("app"), x.get("note")] + [y for y in ((x.get("app") or {}).get("agents_alt") or [])]
+        for a in objs:
+            if not isinstance(a, dict): continue
+            for w in a.get("wit", []):
+                if w.get("sig") != "Tib": continue
+                w["ed"] = tib_source(w.get("reading"), w.get("note"), seg)
+                TST["D4090" if "D4090" in w["ed"] else ("other Tibetan text only: " + ",".join(w["ed"])) if w["ed"] else "not identified"] += 1
+            # only the Tibetan Abhidharmakośabhāṣya (D4090) is a witness
+            a["wit"] = [w for w in a.get("wit", []) if w.get("sig") != "Tib" or "D4090" in w.get("ed", [])]
+            for w in a["wit"]:
+                if w.get("sig") == "Tib": w["ed"] = ["D4090"]
+print("Tibetan readings by source text:", dict(TST))
+
 # parallels per chapter, keyed by the first bhāṣya segment of each alignment
 PAR = collections.defaultdict(list)
 for r in json.load(open(f"{D}/parallels_all.json")):
+    if r["work"] == "D4090" and not r["tgt_seg"][0].startswith(("BO_T07_D4090:", "BO_T07_D4090-2:")): continue   # synoptic column: the Tibetan Abhidharmakośabhāṣya only
     if r["work"] in ("D4090", "T1558", "T1559"): PAR[r["src"][0]].append(r)
 meta = []
 for ch in range(1, 10):

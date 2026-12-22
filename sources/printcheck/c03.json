@@ -1,0 +1,279 @@
+[
+ {
+  "id": "p082-084-05",
+  "page": 83,
+  "verdict": "print_as_transcribed",
+  "print": "parasparaḥ sahabhūheturyathā । katham ।",
+  "line": 17,
+  "comment": "Printed daṇḍa stands after yathā, none after sahabhūhetuḥ. Reader has struck the printed daṇḍa after yathā in pencil and marked a break between -hetur and yathā (pencil), i.e. the reader agrees with the proposal; the proposal does change Pradhan's punctuation."
+ },
+ {
+  "id": "p082-084-07",
+  "page": 84,
+  "verdict": "print_as_transcribed",
+  "print": "anuparivarttyanulakṣaṇāni",
+  "line": 15,
+  "footnote": "12. Y. cittānu... (footnote 12 placed before anuparivartty-)",
+  "comment": "Print has no citta-; only orthographic difference: print doubles t (-varttya-). Pradhan's own footnote reports Y. cittānu..., so the proposal follows Y."
+ },
+ {
+  "id": "p082-084-09",
+  "page": 84,
+  "verdict": "print_has_proposed",
+  "print": "saṃpradhāryaṃ tāvadetatkiṃ",
+  "line": 20,
+  "comment": "Print has anusvāra on the rya (repha + anusvāra dot) — saṃpradhāryaṃ. Transcription dropped the anusvāra; emendation is false."
+ },
+ {
+  "id": "p085-087-01",
+  "page": 85,
+  "verdict": "print_as_transcribed",
+  "print": "parasparaṃ tu katham । ata evāha evaṃ tarhyavinirbhāviṇo",
+  "line": 1,
+  "footnote": "1. MS. vinirbhāvino, Y. avinābhāvino",
+  "comment": "No printed daṇḍa between eva and āha nor after āha (āha ends line 1, evaṃ begins line 2). Reader's pencil in margin 'eva | āha'. Proposal changes Pradhan's punctuation/word division."
+ },
+ {
+  "id": "p085-087-03",
+  "page": 85,
+  "verdict": "print_has_proposed",
+  "print": "kiṃ punaḥ sarve sadṛśāḥ sadṛśānāṃ sabhāgahetuḥ",
+  "line": 15,
+  "comment": "Print clearly reads sadṛśāḥ sadṛśānāṃ; transcription dropped sadṛśāḥ. Omission claim is false."
+ },
+ {
+  "id": "p085-087-04",
+  "page": 86,
+  "verdict": "print_has_proposed",
+  "print": "utpadya-[41b. 5B. VI]mānāvasthāyāḥ pūrvaṃ sabhāgaheturabhūtvā paścāt bhavati",
+  "line": 7,
+  "comment": "Print reads -heturabhūtvā (ra before bhū). Transcription error; emendation false."
+ },
+ {
+  "id": "p085-087-05",
+  "page": 86,
+  "verdict": "print_as_transcribed",
+  "print": "ityakauśalamevātra śāstrakārasyaiva saṃbhāvyeta",
+  "line": 11,
+  "footnote": "2. MS. kauśala.  3. Y. ...syaivaṃ saṃbhāvyate.",
+  "comment": "Print has -syaiva (no anusvāra) with footnote 3 reporting Y. -syaivaṃ; proposal follows Y."
+ },
+ {
+  "id": "p085-087-06",
+  "page": 86,
+  "verdict": "print_as_transcribed",
+  "print": "yattarhīdamuktam “anāgatānāṃ satkāyadṛṣṭiṃ tatsaṃprayuktaṃ ca duḥkhasatyaṃ",
+  "line": 11,
+  "comment": "Print reads anāgatānāṃ. Reader has circled -nāṃ in pencil (and seemingly added an anusvāra over tā), i.e. reader's correction to anāgatāṃ — handwritten only."
+ },
+ {
+  "id": "p085-087-07",
+  "page": 86,
+  "verdict": "print_as_transcribed",
+  "print": "karttavyamarthato'pi caivaṃ boddhavyamiti",
+  "line": 14,
+  "footnote": "6. Y. omits api and reads vaivaṃ.",
+  "comment": "Print as transcribed; proposal follows Y. per footnote 6."
+ },
+ {
+  "id": "p085-087-08",
+  "page": 86,
+  "verdict": "print_has_proposed",
+  "print": "nanu caivaṃ sati sabhāgaheturabhūtvā he-[42a. 5A. VII]turbhavatīti prāptam",
+  "line": 17,
+  "comment": "Print reads -heturabhūtvā. Transcription error; emendation false."
+ },
+ {
+  "id": "p085-087-09",
+  "page": 86,
+  "verdict": "print_as_transcribed",
+  "print": "sa eva hi phaladānagrahaṇakriyāsamarthastasyaiva grahaṇādadoṣaḥ",
+  "line": 20,
+  "footnote": "7. Y. ya.",
+  "comment": "Print sa (footnote 7 after sa: Y. ya). Reader wrote 'ya' in pencil above sa. Proposal follows Y. The '[' in our transcription is a pencil bracket, not printed."
+ },
+ {
+  "id": "p085-087-10",
+  "page": 87,
+  "verdict": "print_as_transcribed",
+  "print": "bhinnalakṣaṇātvāddhetuphalayoḥ",
+  "line": 1,
+  "comment": "Print really has the misprint -lakṣaṇātvād-."
+ },
+ {
+  "id": "p088-090-02",
+  "page": 88,
+  "verdict": "print_as_transcribed",
+  "print": "ekenāpi hi vinā sarveṇa na saṃprayujyanta",
+  "line": 23,
+  "footnote": "19. Y. sarve.",
+  "comment": "Print sarveṇa with footnote 19 Y. sarve; proposal follows Y."
+ },
+ {
+  "id": "p088-090-04",
+  "page": 90,
+  "verdict": "print_other",
+  "print": "vipāko vipacyate yasya jīvitendriyam",
+  "line": 10,
+  "comment": "Print HAS yasya (transcription dropped it); it has no daṇḍa after vipacyate. The omission claim is false; proposal now differs from the print only by adding a daṇḍa."
+ },
+ {
+  "id": "p088-090-05",
+  "page": 90,
+  "verdict": "print_as_transcribed",
+  "print": "evaṃ yasya spraṣṭavyāyatanaṃ yasya kāyāyatanaṃ tasya trīṇi",
+  "line": 11,
+  "comment": "No printed daṇḍa after spraṣṭavyāyatanaṃ; reader added a pencil stroke (daṇḍa) there and a pencil x above. Proposal changes Pradhan's punctuation."
+ },
+ {
+  "id": "p088-090-06",
+  "page": 90,
+  "verdict": "print_has_proposed",
+  "print": "natu viparyayāt",
+  "line": 18,
+  "comment": "Print reads न तु (natu, printed without space), not nanu. Transcription error; emendation false."
+ },
+ {
+  "id": "p091-093-02",
+  "page": 91,
+  "verdict": "print_as_transcribed",
+  "print": "kathaṃ vā mārgasya phalam",
+  "line": 8,
+  "comment": "No printed daṇḍa after vā; the dot/stroke and bracket there are pencil. Proposal changes Pradhan's punctuation."
+ },
+ {
+  "id": "p091-093-04",
+  "page": 91,
+  "verdict": "print_as_transcribed",
+  "print": "evaṃ yāvaddhi vijñānamiti",
+  "line": 17,
+  "comment": "Print yāvaddhi. Reader has underlined/boxed -ddhi in pencil with a pencil note above. Proposal really emends Pradhan."
+ },
+ {
+  "id": "p091-093-05",
+  "page": 92,
+  "verdict": "print_other",
+  "print": "(p.91 l.25) “⁹visaṃyogaḥ katamaḥ । yaḥ (p.92 l.1) pratisaṃkhyānirodha” ityucyate",
+  "line": 1,
+  "footnote": "9. MS. drops vi (p.91)",
+  "comment": "The words are printed: foot of p.91 ends 'visaṃyogaḥ katamaḥ । yaḥ' and p.92 continues 'pratisaṃkhyānirodha” ityucyate'. Our transcription lost them at the page break. The omission claim is false; proposed 'katamo yaḥ' differs only in sandhi/daṇḍa (print katamaḥ । yaḥ; the daṇḍa has a pencil stroke through it)."
+ },
+ {
+  "id": "p091-093-06",
+  "page": 92,
+  "verdict": "print_as_transcribed",
+  "print": "tadyathā hyandhakāre",
+  "line": 5,
+  "comment": "Print tadyathā; proposal really emends Pradhan."
+ },
+ {
+  "id": "p091-093-07",
+  "page": 92,
+  "verdict": "print_as_transcribed",
+  "print": "utpannānuśayajanmanirodhaḥ pratisaṃkhyābalenānyasyānutpādaḥ",
+  "line": 6,
+  "footnote": "2. Y. nirodhe.",
+  "comment": "Print nirodhaḥ (line break after utpannānuśaya-); reader wrote '-dhe' in pencil above. Proposal follows Y."
+ },
+ {
+  "id": "p091-093-09",
+  "page": 92,
+  "verdict": "print_as_transcribed",
+  "print": "atrāpyeṣa nayaḥ",
+  "line": 23,
+  "comment": "Print atrāpyeṣa nayaḥ, no eva. Proposal really emends Pradhan."
+ },
+ {
+  "id": "p091-093-10",
+  "page": 93,
+  "verdict": "print_as_transcribed",
+  "print": "yadyapyasaṃskṛtamabhāvamātraṃ",
+  "line": 9,
+  "comment": "Print yadyapy-; proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-03",
+  "page": 94,
+  "verdict": "print_as_transcribed",
+  "print": "sarvadharmajñeyā jñānena",
+  "line": 11,
+  "comment": "Print sarvadharmajñeyā. Reader has a pencil note above ('-rmā jñe-'?) suggesting the correction. Proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-04",
+  "page": 94,
+  "verdict": "print_as_transcribed",
+  "print": "aṅgībhāvo'pi cāsti",
+  "line": 21,
+  "footnote": "5. Y. vā (footnote 5 printed before cāsti)",
+  "comment": "Print cāsti; proposal follows Y."
+ },
+ {
+  "id": "p094-096-05",
+  "page": 95,
+  "verdict": "print_has_proposed",
+  "print": "oṣadhirmattahastī manuṣya",
+  "line": 4,
+  "comment": "Print reads -hastī (long ī). Transcription error; emendation false."
+ },
+ {
+  "id": "p094-096-06",
+  "page": 95,
+  "verdict": "print_has_proposed",
+  "print": "tasmādya uttarakālaṃ bhavati",
+  "line": 14,
+  "comment": "Print clearly reads द्य (tasmādya). Transcription error; emendation false. (Footnote 4 at 'na saha' Y. yugapad, not at this place.)"
+ },
+ {
+  "id": "p094-096-07",
+  "page": 96,
+  "verdict": "print_as_transcribed",
+  "print": "puruṣādhipatiphalayoḥ",
+  "line": 7,
+  "comment": "Print puruṣādhipati-; proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-09",
+  "page": 96,
+  "verdict": "print_as_transcribed",
+  "print": "tadyathā śilpini śilpaṃ",
+  "line": 8,
+  "footnote": "2. MS. śilpinī.",
+  "comment": "Print śilpini; proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-10",
+  "page": 96,
+  "verdict": "print_as_transcribed",
+  "print": "samanantaranivarttanāt",
+  "line": 18,
+  "footnote": "4. MS. nivarttamānāt.",
+  "comment": "Print nivarttanāt; pencil 'Tib.' note above. Proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-11",
+  "page": 96,
+  "verdict": "print_as_transcribed",
+  "print": "nivṛtte tu phale tau",
+  "line": 18,
+  "footnote": "5. MS. phala.",
+  "comment": "Print nivṛtte; pencil 'Tib.' above. Proposal really emends Pradhan."
+ },
+ {
+  "id": "p094-096-13",
+  "page": 96,
+  "verdict": "print_has_proposed",
+  "print": "syāttā eva pratisaṃdadhānasya",
+  "line": 21,
+  "comment": "Print reads pratisaṃdadhānasya (प्रतिसंदधानस्य). Transcription error; emendation false (syāt tā vs syāttā is spacing only)."
+ },
+ {
+  "id": "p094-096-14",
+  "page": 96,
+  "verdict": "print_as_transcribed",
+  "print": "evaṃ tu vaktavyam । syāttā e-[52a. 6A. I]va parihīyamāṇasya",
+  "line": 24,
+  "footnote": "6. ...mānasya.",
+  "comment": "Printed daṇḍa after vaktavyam, not after syāt. Proposal changes Pradhan's punctuation."
+ }
+]

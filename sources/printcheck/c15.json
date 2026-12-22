@@ -1,0 +1,264 @@
+[
+ {
+  "id": "p259-261-01",
+  "page": 259,
+  "verdict": "print_as_transcribed",
+  "print": "prāptibhiśca karmaṇo'nekaphalatvāt",
+  "line": 3,
+  "footnote": "2. Y. karmaṇā",
+  "comment": "Pencil above karmaṇo: '-ṇā Yaś., T.' (reader's note), and a pencil mark under the akṣara ṇo. Print itself has karmaṇo'neka-."
+ },
+ {
+  "id": "p259-261-04",
+  "page": 259,
+  "verdict": "print_as_transcribed",
+  "print": "sudarśakāni suprajñakāni",
+  "line": 17,
+  "footnote": "6. Y. suprajñapakāni"
+ },
+ {
+  "id": "p259-261-05",
+  "page": 259,
+  "verdict": "print_as_transcribed",
+  "print": "janmanyacikitso bhavatyuttarottarāvāhanāditi vaibhāṣikāḥ",
+  "line": 19,
+  "comment": "No printed daṇḍa between bhavati and uttarottara; only a small pencil quotation mark above bhavaty-."
+ },
+ {
+  "id": "p262-264-01",
+  "page": 262,
+  "verdict": "print_as_transcribed",
+  "print": "bhinnanyāyaparivāsāttena ca pratisaṃdhānīyatvāt",
+  "line": 15,
+  "comment": "Checked at magnification: bhinnanyāyaparivāsāttena."
+ },
+ {
+  "id": "p262-264-05",
+  "page": 263,
+  "verdict": "print_as_transcribed",
+  "print": "amātṛprayogeṇa mārayettathāpi na syāt",
+  "line": 9
+ },
+ {
+  "id": "p262-264-06",
+  "page": 263,
+  "verdict": "print_as_transcribed",
+  "print": "aham ha-[58b. 14B1. III]nmītyāśrayāvadhāraṇāt",
+  "line": 12,
+  "footnote": "7. MS. ....nantarya ama hanmī..",
+  "comment": "aham at end of l.12, ha⁷- at start of l.13 before the folio mark. Footnote gives MS. 'ama hanmī'."
+ },
+ {
+  "id": "p262-264-07",
+  "page": 263,
+  "verdict": "print_as_transcribed",
+  "print": "kimavaśyaṃ tathāgatasyāsti kuduṣṭacittarudhirotpādanādānantaryam",
+  "line": 16,
+  "comment": "Line break after -rudhi- (l.16-17)."
+ },
+ {
+  "id": "p265-267-01",
+  "page": 265,
+  "verdict": "print_as_transcribed",
+  "print": "kurvato dhanikā upatiṣṭhante",
+  "line": 7,
+  "footnote": "1. Y. uttiṣṭhante"
+ },
+ {
+  "id": "p265-267-04",
+  "page": 266,
+  "verdict": "print_as_transcribed",
+  "print": "kalpaśate ca śeṣa ākṣipati na bahubhaveṣu",
+  "line": 5,
+  "comment": "kalpaśate ca śeṣa ākṣipati printed bold. A pencil loop around -bhave- and a pencil x above the line; marginal pencil note. Printed text is bahubhaveṣu."
+ },
+ {
+  "id": "p265-267-05",
+  "page": 266,
+  "verdict": "print_other",
+  "print": "coktam “mito'haṃ",
+  "line": 7,
+  "footnote": "2. MS. .. mitoha",
+  "comment": "Print: 'cokta' followed by a small damaged sign at the foot of t (most likely a broken virāma, i.e. coktam; it is not an anusvāra), then “mito'haṃ². The m of mito'haṃ is clearly printed. So Pradhan really reads mito'haṃ; the proposal (coktam “ito'haṃ) still changes Pradhan's text. Only the final of cokta- differs from our transcription (ṃ vs m), which does not matter for the emendation."
+ },
+ {
+  "id": "p265-267-07",
+  "page": 266,
+  "verdict": "print_as_transcribed",
+  "print": "tataḥ prabhṛti prakṛtijātismaratvāt prathamakalpāsaṃkhyeyaniryāta",
+  "line": 8,
+  "comment": "No daṇḍa after -smaratvāt; the word ends l.8 and prathama- begins l.9."
+ },
+ {
+  "id": "p265-267-08",
+  "page": 266,
+  "verdict": "print_has_proposed",
+  "print": "dvau ca guṇau pratilabhata",
+  "line": 9,
+  "comment": "Checked at 400 dpi: guṇau with the au sign (two strokes over the ā-bar), same as in dvau. Transcription error (guṇo)."
+ },
+ {
+  "id": "p265-267-09",
+  "page": 267,
+  "verdict": "print_as_transcribed",
+  "print": "bhaveyamiti no'pyevaṃ kaliyuga",
+  "line": 1,
+  "comment": "Printed no'pyevaṃ. Pencil vertical stroke before no, a pencil 'U' under it, and a pencil note in the top margin ('eher [s]evam?'), i.e. the reader also suspected so'pyevaṃ."
+ },
+ {
+  "id": "p265-267-10",
+  "page": 267,
+  "verdict": "print_as_transcribed",
+  "print": "paripūrirvajropamasamādhau svasyāḥ saṃpadaḥ pāragamanāt pāramitāḥ",
+  "line": 19,
+  "comment": "No printed daṇḍa after -samādhau. The thick stroke there is a handwritten (pencil/pen) double daṇḍa, as is the mark after pāramitāḥ on l.20."
+ },
+ {
+  "id": "p268-270-02",
+  "page": 268,
+  "verdict": "print_as_transcribed",
+  "print": "puṇyasya vā kāraṇaṃ puṇyakriyā",
+  "line": 5,
+  "footnote": "4. D. puṇyakriyā ca",
+  "comment": "Printed kāraṇaṃ. A pencil loop circles the ā-sign of kā (reader marking karaṇaṃ). Also a pencil stroke after puṇyameva."
+ },
+ {
+  "id": "p268-270-04",
+  "page": 269,
+  "verdict": "print_as_transcribed",
+  "print": "dṛṣṭadharmavedanīyaṃ tatra dānaṃ pareṣāmarthāya",
+  "line": 1,
+  "comment": "Printed tatra dānaṃ. Pencil tick before tatra, pencil curve under tatra dā-, and a pencil note in the top margin ('tad... cp Tib.'), i.e. the reader suspected taddānaṃ."
+ },
+ {
+  "id": "p268-270-06",
+  "page": 269,
+  "verdict": "print_as_transcribed",
+  "print": "kāle parānupahatya dadāti",
+  "line": 11,
+  "comment": "Printed parānupahatya. Pencil note above: '°nanu° = Tib.'"
+ },
+ {
+  "id": "p268-270-07",
+  "page": 269,
+  "verdict": "print_as_transcribed",
+  "print": "nā-[63a. 14A1. VIII]-tikrāntikālena",
+  "line": 15,
+  "footnote": "6. Y. ...kālāt",
+  "comment": "nā- ends l.15, tikrāntikālena⁶ begins l.16. Checked at magnification: tikrānti-, not tikrānta-. Pencil '=Tib.' marks under the words."
+ },
+ {
+  "id": "p268-270-09",
+  "page": 270,
+  "verdict": "print_has_proposed",
+  "print": "sukumārāṅgaśca bhavati",
+  "line": 2,
+  "footnote": "1. MS. sukumārāṃgaśca",
+  "comment": "Checked at 400 dpi: सुकुमाराङ्गश्च, i.e. -āṅgaśca with no ā after ṅg. Transcription error (-āṅgāśca)."
+ },
+ {
+  "id": "p268-270-11",
+  "page": 270,
+  "verdict": "print_as_transcribed",
+  "print": "vītarāgāya dattvā'tidānamidaṃ",
+  "line": 14,
+  "comment": "Printed dattvā'tidānam. Pencil 'dadāti' written above dattvā'ti- and the word bracketed (the reader's correction, matching the proposal). Pencil '4/' near śreṣṭham."
+ },
+ {
+  "id": "p268-270-12",
+  "page": 270,
+  "verdict": "print_as_transcribed",
+  "print": "dānaṃ bodhisattve dadāti",
+  "line": 16,
+  "comment": "Printed bodhisattve (e-sign only). A handwritten vertical stroke has been added after it (turning it into -vo) and a pencil curve drawn under it. Pencil 'Tib. = ...' above. Do not read the added stroke as print."
+ },
+ {
+  "id": "p268-270-15",
+  "page": 270,
+  "verdict": "print_as_transcribed",
+  "print": "dattvā'prameyavipākaḥ",
+  "line": 24
+ },
+ {
+  "id": "p271-273-01",
+  "page": 271,
+  "verdict": "print_other",
+  "print": "mātṛpitṛglānadhārmakathikebhyo'ntyajanmane",
+  "line": 1,
+  "comment": "Kārikā 118a. Print has dhārmakathika (with ā), not dhārmika: our transcription dropped -katha-. The proposal (dharmakathika) differs from the print only in dhā/dha; it is a real change of Pradhan only on that vowel."
+ },
+ {
+  "id": "p271-273-02",
+  "page": 271,
+  "verdict": "print_other",
+  "print": "dhārmakathikaścaturvidhe kṣetraviśeṣe",
+  "line": 4,
+  "comment": "Print has dhārmakathikaś-; our transcription dropped -katha-. Proposal (dharmakathikaś-) differs from print only in dhā/dha. A pencil bracket precedes the sentence."
+ },
+ {
+  "id": "p271-273-09",
+  "page": 272,
+  "verdict": "print_has_proposed",
+  "print": "dānabījasyeṣṭameva phalaṃ / [p.273] nirvartate nāniṣṭam / kṣetradoṣāttu tadbījamalpaphalaṃ vā",
+  "line": 22,
+  "comment": "Not an omission in Pradhan: p.272 ends with 'dānabījasyeṣṭameva phalaṃ' (l.22) and p.273 l.1 continues 'nirvartate nāniṣṭam | kṣetradoṣāttu tadbījamalpaphalaṃ vā bhavatyaphalaṃ vā |'. The text runs over the page break; whatever lost it is downstream of the print."
+ },
+ {
+  "id": "p271-273-10",
+  "page": 273,
+  "verdict": "print_as_transcribed",
+  "print": "yathoktena dauḥśīlyena | hetunā'pyanupahataṃ bhavati |",
+  "line": 15,
+  "footnote": "4. MS. drops na. Y. dauḥśīlyena yathoktena.",
+  "comment": "Print has daṇḍa after dauḥśīlyena⁴, none after yathoktena, as transcribed."
+ },
+ {
+  "id": "p274-276-01",
+  "page": 274,
+  "verdict": "print_other",
+  "print": "catvāraḥ pudgalā brāhmaṇyaṃ puṇyaṃ prasavantī",
+  "line": 7,
+  "footnote": "3. Y. brāhmaṃ",
+  "comment": "Print reads brāhmaṇyaṃ³ (ब्राह्मण्यं), not 'brāhmaṃyaṃ' (OCR garble). The proposal brāhmaṃ (Y.'s reading in fn 3) still changes Pradhan's text. Pencil 'v.l. brāhmaṃ' above and a pencil stroke after the word."
+ },
+ {
+  "id": "p274-276-03",
+  "page": 274,
+  "verdict": "print_as_transcribed",
+  "print": "uktaṃ puṇyakriyāvastubhedena trividhaṃ kuśalaṃ punaḥ",
+  "line": 16,
+  "comment": "No printed daṇḍa between kuśalaṃ and punaḥ (l.17); only a thin pencil vertical stroke there."
+ },
+ {
+  "id": "p280-282-01",
+  "page": 281,
+  "verdict": "print_has_proposed",
+  "print": "ātmadṛṣṭirātmīyadṛṣṭirvā satkāyadṛṣṭiḥ",
+  "line": 19,
+  "comment": "Print reads satkāya-, no r. Transcription error, not a Pradhan misprint."
+ },
+ {
+  "id": "p280-282-02",
+  "page": 281,
+  "verdict": "print_has_proposed",
+  "print": "saccāyaṃ kāyaśceti satkāyaḥ",
+  "line": 20,
+  "comment": "Print reads satkāyaḥ."
+ },
+ {
+  "id": "p280-282-03",
+  "page": 281,
+  "verdict": "print_has_proposed",
+  "print": "satkāye dṛṣṭiḥ satkāyadṛṣṭiḥ",
+  "line": 21,
+  "comment": "Print reads satkāyadṛṣṭiḥ."
+ },
+ {
+  "id": "p280-282-04",
+  "page": 281,
+  "verdict": "print_has_proposed",
+  "print": "ātmātmīyadṛṣṭireva tu satkāyadṛṣṭiruktā",
+  "line": 22,
+  "comment": "Print reads satkāyadṛṣṭiruktā."
+ }
+]

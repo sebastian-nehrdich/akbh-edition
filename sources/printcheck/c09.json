@@ -1,0 +1,281 @@
+[
+ {
+  "id": "p160-162-01",
+  "page": 160,
+  "verdict": "print_as_transcribed",
+  "print": "mṛdu cācchaṃ ca niṣpratikaṃ ca",
+  "line": 14,
+  "footnote": "5. MS. cāśca (after cācchaṃ ca)",
+  "comment": "Print clearly niṣpratikaṃ (ṣpra); the proposal really emends Pradhan."
+ },
+ {
+  "id": "p160-162-04",
+  "page": 162,
+  "verdict": "print_as_transcribed",
+  "print": "samo yathaikaṃ pārśvaṃ dviyojanasahasre / tathā'nyāni stokamapi nādhikam",
+  "line": 7,
+  "footnote": "",
+  "comment": "Printed daṇḍa stands after dviyojanasahasre, none after tathā'nyāni. Pencil quotation-like ticks after samo and after the daṇḍa are handwritten."
+ },
+ {
+  "id": "p160-162-05",
+  "page": 162,
+  "verdict": "print_as_transcribed",
+  "print": "pūrṇamaṣṭāṅgasyāṅgopetasyāmbhasaḥ",
+  "line": 20,
+  "footnote": "",
+  "comment": "Hyphenated across lines 20-21: pūrṇamaṣṭāṅgasyā- / ṅgopetasyāmbhasaḥ. Dittography is in the print."
+ },
+ {
+  "id": "p160-162-06",
+  "page": 162,
+  "verdict": "print_other",
+  "print": "kīṭādrinavakāddhimabān",
+  "line": 14,
+  "footnote": "4. MS. kīṭadri",
+  "comment": "Kārikā line. Print joins kīṭādri-navakād (only footnote numeral 4 between, no word space), so the misdivision 'fix' already matches the print and changes nothing. But the last akṣara group looks like printed ba (himabān), not va; commentary has himavān. Check ba/va if it matters."
+ },
+ {
+  "id": "p163-165-01",
+  "page": 163,
+  "verdict": "print_as_transcribed",
+  "print": "sattvānāṃ nikṣipte saṃśīryate",
+  "line": 21,
+  "footnote": "",
+  "comment": "Reader's pencil note 'pāde ?' written above nikṣipte/saṃśīryate; not printed."
+ },
+ {
+  "id": "p163-165-02",
+  "page": 163,
+  "verdict": "print_as_transcribed",
+  "print": "naiḥ-[46b. 9B1. II] ṣyandikī na vāryate",
+  "line": 6,
+  "footnote": "",
+  "comment": "No tu printed."
+ },
+ {
+  "id": "p163-165-03",
+  "page": 163,
+  "verdict": "print_as_transcribed",
+  "print": "vibhaktā bhāgaśo'sitāḥ",
+  "line": 14,
+  "footnote": "",
+  "comment": "Verse. Reader's marginal pencil note 'mitāḥ (LVP)'; not printed."
+ },
+ {
+  "id": "p163-165-04",
+  "page": 163,
+  "verdict": "print_as_transcribed",
+  "print": "ayasā prativarjitāḥ",
+  "line": 15,
+  "footnote": "2. MS. pratitrājjitāḥ (reading of the conjunct uncertain) Y. pratikubjitāḥ",
+  "comment": "Pradhan's footnote records Y. pratikubjitāḥ = proposal. Pencil note above the line (°bhuja°, kubja°?) is handwritten."
+ },
+ {
+  "id": "p163-165-05",
+  "page": 164,
+  "verdict": "print_as_transcribed",
+  "print": "sāmānyādekīkriyante",
+  "line": 5,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p163-165-07",
+  "page": 164,
+  "verdict": "print_as_transcribed",
+  "print": "teṣveva narakeṣu hi ānantaryakāriṇāṃ vipākāvakāśastatra",
+  "line": 18,
+  "footnote": "15. MS. āntarya... 16. Y. teṣu",
+  "comment": "Letters as transcribed (runs over lines 18-19). The stroke between narakeṣu and hi is a pencil mark, not a printed daṇḍa; our '/' there is not in the print."
+ },
+ {
+  "id": "p163-165-09",
+  "page": 165,
+  "verdict": "print_as_transcribed",
+  "print": "sarve sattvakarmādhipatyanirvṛttāḥ",
+  "line": 4,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p163-165-10",
+  "page": 165,
+  "verdict": "print_as_transcribed",
+  "print": "pratyekaṃ narakāstu svaiḥ svaiḥ",
+  "line": 4,
+  "footnote": "",
+  "comment": "Printed anusvāra on pratyekaṃ and word space; a small pencil circle sits above."
+ },
+ {
+  "id": "p163-165-11",
+  "page": 165,
+  "verdict": "print_as_transcribed",
+  "print": "candrārkatārāṇāṃ vordhvacāraḥ",
+  "line": 11,
+  "footnote": "4. MS. vocāraḥ",
+  "comment": "Pencil squiggle under vordhvacāraḥ."
+ },
+ {
+  "id": "p166-168-01",
+  "page": 166,
+  "verdict": "print_as_transcribed",
+  "print": "tato'parapārśve chāyā patantī",
+  "line": 16,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p166-168-02",
+  "page": 167,
+  "verdict": "print_as_transcribed",
+  "print": "atastasyāṃ mahārājakāyikā devā ityuktam",
+  "line": 8,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p166-168-03",
+  "page": 167,
+  "verdict": "print_as_transcribed",
+  "print": "dairghye sārdhatṛtīyayojanasahasre",
+  "line": 23,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p166-168-04",
+  "page": 168,
+  "verdict": "print_as_transcribed",
+  "print": "sarvānyabhavanaśrīmahimnā hrepaṇo",
+  "line": 3,
+  "footnote": "",
+  "comment": "Hyphenated sarvānya-/bhavana over lines 2-3; no anusvāra on mahimnā; hre is a damaged sort but readable."
+ },
+ {
+  "id": "p166-168-05",
+  "page": 168,
+  "verdict": "print_has_proposed",
+  "print": "iyaṃ tāvannagarasyābhirāmatā",
+  "line": 3,
+  "footnote": "",
+  "comment": "Checked at 400 dpi: print clearly has -bhirā-. Transcription error, not a Pradhan misprint."
+ },
+ {
+  "id": "p166-168-06",
+  "page": 168,
+  "verdict": "print_as_transcribed",
+  "print": "pañcāśadyojana yojanāni prativātam",
+  "line": 14,
+  "footnote": "5. Y. omits yojana",
+  "comment": "Printed pañcāśadyojana⁵yojanāni; reader has pencil-bracketed and struck the first yojana. Pradhan keeps it and notes Y.'s omission."
+ },
+ {
+  "id": "p166-168-07",
+  "page": 168,
+  "verdict": "print_as_transcribed",
+  "print": "nahi nāma saprativātaṃ vāto vāti",
+  "line": 15,
+  "footnote": "6. Y. omits sa",
+  "comment": "Runs over lines 15-16."
+ },
+ {
+  "id": "p166-168-08",
+  "page": 168,
+  "verdict": "print_as_transcribed",
+  "print": "sā gandhasya tādṛśo prabhāvasaṃpadeṣṭavyā",
+  "line": 16,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p166-168-09",
+  "page": 168,
+  "verdict": "print_as_transcribed",
+  "print": "svabhūtāśrita evamapuṣpagandhasaṃtāno vartate",
+  "line": 18,
+  "footnote": "",
+  "comment": "Runs over lines 18-19."
+ },
+ {
+  "id": "p169-171-01",
+  "page": 169,
+  "verdict": "print_as_transcribed",
+  "print": "teṣāṃ tu vāyunirmokṣāt dāhavigamaḥ śukrābhāvāt",
+  "line": 14,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p169-171-02",
+  "page": 169,
+  "verdict": "print_as_transcribed",
+  "print": "yāmānāmāliṅganamātreṇa dāhavigamāt",
+  "line": 14,
+  "footnote": "",
+  "comment": "Runs over lines 14-15."
+ },
+ {
+  "id": "p169-171-03",
+  "page": 169,
+  "verdict": "print_other",
+  "print": "svavartināṃ sarveṣāṃ dvaṃdvasamāpattyā",
+  "line": 16,
+  "footnote": "",
+  "comment": "Print reads svavartināṃ (not svarvartināṃ), WITHOUT brackets: the square brackets around it are thin grey pencil (compare the black printed bracket of [51b. 9B1. VII] above), plus a pencil query above. The proposal (dropping the word) still changes Pradhan's real text, but it must not be justified as removing a bracketed editorial addition by Pradhan."
+ },
+ {
+  "id": "p169-171-04",
+  "page": 170,
+  "verdict": "print_as_transcribed",
+  "print": "ata eva jyeṣṭhabhūtvādakaniṣṭhā ucyante",
+  "line": 23,
+  "footnote": "",
+  "comment": "Checked at 400 dpi."
+ },
+ {
+  "id": "p169-171-05",
+  "page": 170,
+  "verdict": "print_as_transcribed",
+  "print": "aghaṃ kila cittasthaṃ rūpaṃ",
+  "line": 24,
+  "footnote": "",
+  "comment": "Printed ligature tta is partly overwritten in pencil (reader's correction, with a pencil note below); the black type underneath reads cittasthaṃ. Slight uncertainty because of the overwriting."
+ },
+ {
+  "id": "p169-171-06",
+  "page": 171,
+  "verdict": "print_as_transcribed",
+  "print": "jambūdvīpakā manuṣyāḥ pramāṇā-[53b. 10B. I] rdhacaturhastakāḥ kecittu caturhastakāḥ",
+  "line": 25,
+  "footnote": "",
+  "comment": "Last line of the page."
+ },
+ {
+  "id": "p172-174-01",
+  "page": 172,
+  "verdict": "print_as_transcribed",
+  "print": "dviguṇaṃ pañcaviṃśatiyojanaśatam",
+  "line": 15,
+  "footnote": "8. MS paṃcaviṃśadyojanaṃ",
+  "comment": "Footnote 8 stands between yojana and śatam."
+ },
+ {
+  "id": "p172-174-02",
+  "page": 173,
+  "verdict": "print_as_transcribed",
+  "print": "tena tatastenāhorātreṇa teṣāṃ",
+  "line": 15,
+  "footnote": "",
+  "comment": "Pencil underline under tatas."
+ },
+ {
+  "id": "p172-174-04",
+  "page": 173,
+  "verdict": "print_as_transcribed",
+  "print": "ālokakṛtyaṃ svayaṃprabhatvāt",
+  "line": 23,
+  "footnote": "5. Y. middhāpagamopagamācca (on the preceding word)",
+  "comment": "No tu printed. A pencil vertical stroke stands before ālokakṛtyaṃ."
+ }
+]
