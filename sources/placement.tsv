@@ -2,7 +2,7 @@ id	page	status	score	pradhan	proposed
 p001-003-01	1	placed	100	tasmai namaskāramārabhate ya iti / buddhaṃ bhagavantamadhikṛtyāha	tasmai namaskāramārabhate / ya iti buddhaṃ bhagavantamadhikṛtyāha
 p001-003-02	2	placed	100	katamacchāstramityāha abhidharmakośam	kiṃ śāstramityāha abhidharmakośam
 p001-003-03	2	placed	100	sa cāśrayo'syetyabhidharmakośam//2//	sa vāśrayo'syetyabhidharmakośam//2//
-p004-006-01	4	notfound	100	duḥkhādīnāmāryasatyānāṃ pratisaṃkhyānaṃ pratisaṃkhyā	duḥkhādīnām āryasatyānāṃ pratipratisaṃkhyānaṃ pratisaṃkhyā
+p004-006-01	4	placed	100	duḥkhādīnāmāryasatyānāṃ pratisaṃkhyānaṃ pratisaṃkhyā	duḥkhādīnām āryasatyānāṃ pratipratisaṃkhyānaṃ pratisaṃkhyā
 p004-006-02	4	placed	100	yāni rūpāṇi śabdagandharasaspraṣṭavyāni cātyayante	yāni rūpāntarāṇi śabdagandharasaspraṣṭavyāni cātyayante
 p004-006-03	4	notfound	100	nahi te satyāatītaṃ viṣayamālambayitumiti	na hi te śaktā atītaṃ viṣayam ālambayitum iti
 p004-006-04	5	placed	100	ya upādānaskandhāḥ skandhā api te syuḥ skandhā eva nopādānaskandhāḥ	ya upādānaskandhāḥ skandhā api te / syuḥ skandhā eva nopādānaskandhāḥ
@@ -43,7 +43,7 @@ p016-018-06	16	notfound	100	vyavasthānaṃ na samastānāmiti	viṣayaviṣayit
 p016-018-07	16	placed	100	idamihāmutreti nirūpaṇāt loke'pi ca	idam ihāmutreti nirūpaṇāt / loke 'pi ca
 p016-018-08	18	placed	100	prajñāvimuktijñānadarśanaskandhānāṃ	prajñāvimuktivimuktijñānadarśanaskandhānāṃ
 p016-018-09	18	placed	100	saparivārāṇi tu śabdo manodharmāyatanaiḥ	saparivārāṇi tu śabdamanodharmāyatanaiḥ
-p016-018-10	18	placed	100	cyuticittasādhāraṇabhūtāḥ	cyuticittam ādhārabhūtāḥ
+p016-018-10	18	notfound	100	cyuticittasādhāraṇabhūtāḥ	cyuticittam ādhārabhūtāḥ
 p019-021-01	19	notfound	100	sanidarśanaṃ eko'tra rūpaṃ	sanidarśana eko'tra rūpaṃ
 p019-021-02	19	notfound	100	kaḥ punaḥ svasminviṣaye pravarttamānamālambane vā pratihanyata ityucyate	kathaṃ punaḥ svasminviṣaye pravarttamānamālambane vā pratihanyata ityucyate
 p019-021-03	20	placed	100	tatra sapta dhātavo'lobhādisaṃprayuktāḥ kuśalāḥ	tatra sapta cittadhātavo'lobhādisaṃprayuktāḥ kuśalāḥ
@@ -55,7 +55,7 @@ p022-024-02	24	placed	100	teṣāṃ spraṣṭavyatvāt	teṣāṃ ca spraṣ�
 p025-027-01	25	placed	100	bhavatu phalahetau phalopacāro	bhavatu vā hetau phalopacāro
 p025-027-02	26	placed	100	anyasaṃbhūtasaṃskṛto nāsti kaścidanaiḥṣyandikaḥ	anyaḥ saṃskṛto nāsti kaścid anaiḥṣyandikaḥ
 p025-027-03	26	placed	100	dvitīyādidhyānopapannaścakṣurvijñānasaṃmukhī	dvitīyādidhyānopapannaś cakṣurvijñānaṃ saṃmukhī
-p025-027-04	27	placed	100	cittasyāśrayabhāvena pratyāsannatvāt	cittasyāśrayabhāvena pratyāsannabhāvāt
+p025-027-04	27	notfound	100	cittasyāśrayabhāvena pratyāsannatvāt	cittasyāśrayabhāvena pratyāsannabhāvāt
 p025-027-05	27	placed	100	sabhāgaśceti caśabdaḥ	sabhāgāś ceti caśabdaḥ
 p028-030-01	28	placed	100	yad dṛṣṭvā rūpāṇi niruddhaṃ nirudhyate	yad adṛṣṭvā rūpāṇi niruddhaṃ nirudhyate
 p028-030-02	28	notfound	100	tasmādeṣāṃ rūpādivadatideśaḥ	tasmādeṣāṃ rūpavadevātideśaḥ
@@ -67,7 +67,7 @@ p028-030-07	29	notfound	100	tatra satkāryadṛṣṭyādīnāmanuśayanirdeśe	
 p028-030-08	29	placed	100	santīrikā hi dṛṣṭirupadhyāna pravṛttatvāt	santīrikā hi dṛṣṭirupanidhyānapravṛttatvāt
 p028-030-09	30	notfound	100	dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ	tasmādasau na dṛṣṭiḥ/ ata eva cānyā'pi kliṣṭā'kliṣṭā vā prajñā na dṛṣṭiḥ
 p028-030-10	30	placed	100	paśyatīti śakyamavijñātum	paśyatīti śakyamavasātum
-p028-030-11	30	placed	100	vijñānasyānutpattirāśrayeṇaikaviṣayapravṛttatvāt	vijñānasyāpyanutpattirāśrayeṇaikaviṣayapravṛttatvāt
+p028-030-11	30	notfound	100	vijñānasyānutpattirāśrayeṇaikaviṣayapravṛttatvāt	vijñānasyāpyanutpattirāśrayeṇaikaviṣayapravṛttatvāt
 p028-030-12	30	placed	100	yata āvṛtaṃ na paśyet/ sapratighatvāt/	yata āvṛtaṃ na paśyet sapratighatvāt/
 p028-030-13	30	placed	100	cakṣurjñeyāni rūpāṇīṣṭāni	cakṣurvijñeyāni rūpāṇīṣṭāni
 p031-033-01	31	placed	100	evamatrāpi//	evam atrāpi syāt//
@@ -103,7 +103,7 @@ p043-045-08	45	placed	100	sūtraṃ kathaṃ nīyate “trīṇi kāryāṇi/	s�
 p043-045-09	45	placed	100	na daurmanasyasya + sarvathā'samudācārāditi	na daurmanasyasya sarvathāpyasamudācārāditi
 p043-045-10	45	placed	100	gatametad// idaṃ nu vaktavyam/	gatametad// idaṃ tu vaktavyam/
 p046-048-01	46	placed	100	anyaḥ puruṣabhāvo yaḥ kāmadhātau puruṣāṇāṃ bhavati	anyaḥ puruṣabhāvo 'sti yaḥ kāmadhātau puruṣāṇāṃ bhavati
-p046-048-02	47	notfound	100	kāmeṣvādau vipāko dve labhyate//	kāmeṣvādau vipāko dve labhyete //
+p046-048-02	47	notfound	100	labhyate	labhyete
 p046-048-03	48	placed	100	nirodhayatyuparamānnā rūpye jīvitaṃ manaḥ	nirodhayatyuparamann ārūpye jīvitaṃ manaḥ
 p046-048-04	48	placed	100	kramamṛtyau tu catvāri;	kramamṛtyos tu catvāri;
 p049-051-01	50	placed	100	ya ājñātendriyeṇa sa-manvāgataḥ so'vaśyamekādaśabhiḥ	ya ājñendriyeṇa samanvāgataḥ so'vaśyamekādaśabhiḥ
@@ -135,7 +135,7 @@ p058-060-06	59	placed	100	ahamasmin brahmā īśvaraḥ	ahamasmin brahmā mahāb
 p058-060-07	59	placed	100	pitṛbhūto bhūtānāmi”ti	pitṛbhūto bhāvānāmi”ti
 p058-060-08	60	placed	100	akliṣṭaṃ śraddhā śāstṛguruguṇā-nviteṣu	akliṣṭaṃ śraddhā yathā śāstṛguruguṇānviteṣu
 p058-060-09	59	placed	100	prathame dhyāne yat kiṃcidakuśalam / pratighaḥ	prathame dhyāne yat kiṃcidakuśalaṃ pratighaḥ
-p058-060-10	59	notfound	100	tantravihitaṃ nānākāraṇaṃ vakṣyate	tantravihitaṃ nānākaraṇaṃ vakṣyate
+p058-060-10	59	placed	100	nānākāraṇaṃ	nānākaraṇaṃ
 p058-060-11	59	notfound	100	āhrīkyasyāṃnapatrāpyasya ca kiṃ nānākāraṇam	āhrīkyasyānapatrāpyasya ca kiṃ nānākaraṇam
 p058-060-12	60	placed	100	premṇo gauravasya ca kiṃ nānākāraṇam	premṇo gauravasya ca kiṃ nānākaraṇam
 p058-060-13	60	placed	100	vitarkavicārayoḥ kiṃ nānākāraṇam	vitarkavicārayoḥ kiṃ nānākaraṇam
@@ -200,7 +200,7 @@ p079-081-01	79	placed	100	jarā tu khalu sarvathātvena na tathā	jarā tu khalv
 p079-081-02	79	placed	100	pūrvāparaviśeṣāt vipariṇāmācca/ atastadanyathātve'nya eva	pūrvāparaviśeṣo hi jarā vipariṇāmaḥ / na ca tasmād eva tasyānyaprakāratā yujyate /
 p079-081-03	79	placed	100	hetupratyayā eva jana-kāḥ santaḥ	hetupratyayā eva janakāḥ santu
 p079-081-04	80	placed	100	lipyavayavāḥ praṇītāḥ/ kathamaśrūyamāṇāni lekhyena pratīyeranniti nākṣarāṇyeṣāṃ nāmāni	lipyavayavāḥ praṇītāḥ kathamaśrūyamāṇāni lekhyena pratīyerann iti / nākṣarāṇy eṣāṃ nāmāni
-p079-081-05	81	notfound	100	na caikasya bhāgaśa utpādo yukta	na caikasya dharmasya bhāgaśa utpādo yukta
+p079-081-05	81	placed	100	caikasya	caikasya dharmasya
 p079-081-06	81	notfound	100	(kathaṃ tāvadatītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayatyavijñaptim /)	kathaṃ tāvad atītāpekṣaḥ paścimo vijñaptikṣaṇa utpādayaty avijñaptim /
 p079-081-07	81	placed	100	vyañjanaṃ cāpi vāgviśiṣṭaprajñā apyavahitacetaskā	vyañjanaṃ cāpi vāgviśiṣṭaṃ prājñā apy avahitacetaskā
 p079-081-08	81	placed	100	nāmnā ca racanāviśeṣo gātheti	nāmnāṃ ca racanāviśeṣo gātheti
@@ -414,15 +414,15 @@ p142-144-01	142	placed	100	dṛṣṭyādīnāṃ paraṃparāsaṃprayogāt	d�
 p142-144-02	142	placed	100	saṃprakhyānābhāve'pi tathaiva doṣo	saṃprakhyānābhāvo vā tathaiva doṣo
 p142-144-03	142	placed	100	parijñānānnicchāyo nivṛta	parijñānānnicchāyo nirvṛta
 p142-144-04	144	placed	100	vijānāti no tu nīlaṃ manovijñānena	vijānāti no tu nīlam iti manovijñānena
-p142-144-05	144	placed	100	ubhābhyāṃsaṃprayogāt	ubhābhyām asaṃprayogāt
+p142-144-05	144	notfound	100	ubhābhyāṃsaṃprayogāt	ubhābhyām asaṃprayogāt
 p145-147-01	145	placed	100	tadevedaṃ jāte dharme dharmasya nāstīti	tadevedaṃ jāte dharme dharmasya sāmarthyaṃ nāstīti
-p145-147-02	145	placed	100	"cakṣuḥsaṃsparśa pratītya utpadyate	"cakṣuḥsaṃsparśaṃ pratītyotpadyate
+p145-147-02	145	placed	100	"cakṣuḥsaṃsparśaṃ pratītya utpadyate	"cakṣuḥsaṃsparśaṃ pratītyotpadyate
 p145-147-03	145	placed	100	anyathā paraṃparāpekṣatvāt kāryakāraṇayoḥ	anyathā parasparāpekṣatvāt kāryakāraṇayoḥ
 p145-147-04	145	placed	100	sarvaṃ vā yugapadutpadyate na vā kadācit	sarvaṃ vā yugapadutpadyeta na vā kadācit
 p145-147-05	145	placed	100	"indriyārthau hi pūrvānto vijñānam	"indriyārthau hi pūrvaṃ tato vijñānam
 p145-147-06	145	placed	100	sarve ca sparśāḥ sarvavedanakāḥ	sarve ca sparśāḥ savedanakāḥ
 p145-147-07	146	placed	100	tanna sparśaḥ / pratyayavaidhuryādityevaṃ sati ko doṣaḥ	tanna sparśaḥ pratyayavaidhuryāt / ityevaṃ sati ko doṣaḥ
-p145-147-08	146	placed	100	pāṭhaprasaṅge nāsaṅjitāḥ	pāṭhaprasaṅgenāsaṅjitāḥ
+p145-147-08	146	notfound	100	pāṭhaprasaṅge nāsaṅjitāḥ	pāṭhaprasaṅgenāsaṅjitāḥ
 p145-147-09	146	overlap	100	nāsaṅjitāḥ / idānīṃ pūrvaṃ na paṭhyante sma	nāsaṅjitā idānīm / pūrvaṃ na paṭhyante sma
 p145-147-10	146	placed	100	sahajātā ityucyate na sparśasahajātā	sahajātā ityucyante na sparśasahajātā
 p145-147-11	146	placed	100	nāsti vedanābhirasaṃsṛṣṭaṃ	nāsti vedanādibhirasaṃsṛṣṭaṃ
@@ -432,11 +432,11 @@ p145-147-14	147	placed	100	manobhūmikā hyete	manobhūmikāstvete
 p145-147-15	147	placed	100	"dṛṣṭvā yāvat spṛṣṭve"ti vacanāt / acodyamevaitat	"dṛṣṭvā yāvat spṛṣṭve"ti vacanādacodyamevaitat
 p148-150-01	149	placed	100	kliṣṭenaivālābhī rūpāvacarasya kuśalasya cittasyāvītarāgaḥ	kliṣṭenaiva / lābhī rūpāvacarasya kuśalasya cittasyāvītarāgaḥ
 p148-150-02	149	placed	100	paścāt prativedayiṣyāmaḥ	paścāt pravedayiṣyāmaḥ
-p148-150-03	149	placed	100	yeṣāṃ punaḥ paripiṇḍatālambanaṃ	yeṣāṃ punaḥ paripiṇḍitālambanaṃ
+p148-150-03	149	notfound	100	yeṣāṃ punaḥ paripiṇḍatālambanaṃ	yeṣāṃ punaḥ paripiṇḍitālambanaṃ
 p148-150-04	148	placed	100	ārūpyo 3 dvayoḥ	ārūpyā dvayoḥ
 p148-150-05	150	placed	100	tasyaiva pratiṣedho lakṣyata iti	tasyaiṣa pratiṣedho lakṣyata iti
-p148-150-06	148	placed	100	kathametat gamyate ? evametat gamyata iti /	"katham etad gamyate, evam etad gamyata" iti /
-p151-153-01	151	placed	100	sa eva kleśa upatiṣṭhate pūrvavikṣāt	sa eva kleśa upatiṣṭhate pūrvāvedhāt
+p148-150-06	148	notfound	100	kathametat gamyate ? evametat gamyata iti /	"katham etad gamyate, evam etad gamyata" iti /
+p151-153-01	151	notfound	100	sa eva kleśa upatiṣṭhate pūrvavikṣāt	sa eva kleśa upatiṣṭhate pūrvāvedhāt
 p151-153-02	151	placed	100	yena pratisaṃdhibandhaḥ pratividyata ityābhidhārmikāḥ	yena pratisaṃdhibandhaḥ pratiṣidhyata ityābhidhārmikāḥ
 p151-153-03	151	placed	100	karmocyate / santyoṣadhayaḥ phalapākāntā	karmocyate / yathā ca santyoṣadhayaḥ phalapākāntā
 p151-153-04	152	placed	100	svayamabhijñāyābhisaṃbadhyākhyāto'	svayamabhijñāyābhisaṃbudhyākhyāto
@@ -457,8 +457,8 @@ p157-159-04	158	placed	100	pakvakṣīrī śarībhāvayogena	pakvakṣīraśarī
 p157-159-05	159	placed	100	śeṣāḥ sumeruparicāyāvasthitāḥ	śeṣāḥ sumeruṃ parivāryāvasthitāḥ
 p157-159-06	159	placed	100	yo bāhyaḥ parvate nimindharagiriḥ	yo bāhyaḥ parvato nimindharagiriḥ
 p157-159-07	159	placed	100	aśvakarṇo vinitako nimindharagiriḥ	aśvakarṇo vinatako nimindharagiriḥ
-p157-159-08	159	placed	100	[kaścātra doṣaḥ/]	kaścātra doṣaḥ/
-p157-159-09	159	placed	100	[kimatrāyuktam/]	kimatrāyuktam/
+p157-159-08	159	notfound	100	[kaścātra doṣaḥ/]	kaścātra doṣaḥ/
+p157-159-09	159	notfound	100	[kimatrāyuktam/]	kimatrāyuktam/
 p157-159-10	159	placed	100	apūrvaiṣā vāyo yuktiḥ	apūrvaiṣā vāco yuktiḥ
 p160-162-01	160	placed	100	mṛdu cācchaṃ ca niṣpratikaṃ ca	mṛdu cācchaṃ ca niṣpūtikaṃ ca
 p160-162-02	161	placed	100	śeṣaṃ bāhyo mahodadheḥ	śeṣaṃ bāhyo mahodadhiḥ
@@ -500,7 +500,7 @@ p172-174-05	174	placed	100	parīttābhādeva nikāyāt prabhṛti	parīttābhād
 p172-174-06	174	placed	100	yacca loko viṃśatimantarakalpānvivartta āste	yacca loko viṃśatimantarakalpān vivṛtta āste
 p175-177-01	175	placed	100	arbudā dviṃśatiguṇaprativṛddhyāyuṣaḥ pare	arbudā viṃśatiguṇaprativṛddhyāyuṣaḥ pare
 p175-177-02	176	placed	100	tuṣitasthasyaikajātibaddhasya bodhisattvasya	tuṣitasthasyaikajātipratibaddhasya bodhisattvasya
-p175-177-03	176	placed	100	jinādiṣṭasya jinabhūtasya śraddhādharmānusāriṇo	jinādiṣṭasya jinadūtasya śraddhādharmānusāriṇo
+p175-177-03	176	placed	100	jinabhūtasya	jinadūtasya
 p175-177-04	176	notfound	100	noktamiti vaktavyaṃ nānā ca sarveṣāṃ vyavasthānamatastasyāpi	noktam iti vaktavyam / nāmnā ca sarveṣāṃ vyavasthānam atas tasyāpi
 p175-177-05	176	placed	100	bala°vatpuruṣāḍḍhaṭamātreṇa pañcaṣaṣṭiḥ kṣaṇā	balavatpuruṣācchaṭāmātreṇa pañcaṣaṣṭiḥ kṣaṇā
 p175-177-06	176	placed	100	tāni sapta likṣāstadudbhavā yūketyarthaḥ	tāni sapta likṣāḥ / tāḥ sapta tadudbhavā yūkety arthaḥ
@@ -681,7 +681,7 @@ p232-234-05	233	placed	100	sa caiṣa cittakṣepaḥ sattvānāṃ karmajaḥ	s
 p232-234-06	234	placed	100	nahi brūmastadeva cittavipāka ityapi	nahi brūmastadeva cittaṃ vipāka ityapi
 p232-234-07	234	placed	100	kṣiptaṃ tāvanna kṣiptaṃ vikṣiptacittasya / kliṣṭaṃ cittaṃ vikṣiptaṃ na kṣiptaṃ	kṣiptaṃ tāvanna vikṣiptaṃ kṣiptacittasyākliṣṭaṃ cittam / vikṣiptaṃ na kṣiptaṃ
 p232-234-08	234	placed	100	nopaghātena / manuṣyaprakopakāraṇasyāprāsādikasyākaraṇāt	nopaghātena / amanuṣyaprakopakāraṇasyāprāsādikasyākaraṇāt
-p235-237-01	235	notfound	100	"ime te ānanda dharmā ekāntakuśalā ekāntānavadyā" iti	"ime te ānanda dharmā ekāntaśuklā ekāntakuśalā ekāntānavadyā" iti
+p235-237-01	235	placed	100	ime te ānanda dharmā	"ime te ānanda dharmā ekāntaśuklā
 p235-237-02	236	placed	100	ato'nya kāmadhātau	ato'nyatra kāmadhātau
 p235-237-03	237	notfound	100	aśaikṣe kāyavākkarmaṇo kāyavāṅmauneye	aśaikṣe kāyavākkarmaṇī kāyavāṅmauneye
 p235-237-04	237	placed	100	kāyavākkarmaṇī viratisvabhāvena na manaskarma	kāyavākkarmaṇī viratisvabhāve na manaskarma
@@ -831,8 +831,8 @@ p280-282-04	281	notfound	100	ātmātmīyadṛṣṭireva tu satkāryadṛṣṭi
 p280-282-05	282	placed	100	atiśayavattvāt, durgandhakṣatavat	atiśayavattvāt, durgandhaghṛtavat
 p280-282-06	282	placed	100	satyakāraṇe kāraṇadṛṣṭiḥ śīlavrataparāmarśaḥ,	yadyakāraṇe kāraṇadṛṣṭiḥ śīlavrataparāmarśaḥ,
 p280-282-07	282	placed	100	sarveṣāṃ sāsravālambanānāṃ duḥkhe vipratipannatvāt	atiprasaṅgaḥ / sarveṣāṃ sāsravālambanānāṃ duḥkhe vipratipannatvāt
-p280-282-08	282	placed	100	yo mārgadarśanaprahātavyālambanaḥ ?	yo mārgadarśanaprahātavyālambanaḥ /
-p280-282-09	282	placed	100	mārgālambanā mithyādṛṣṭivicikitsā vā'sti'	mārgālambanā mithyādṛṣṭirvicikitsā vā'sti
+p280-282-08	282	notfound	100	yo mārgadarśanaprahātavyālambanaḥ ?	yo mārgadarśanaprahātavyālambanaḥ /
+p280-282-09	282	notfound	100	mārgālambanā mithyādṛṣṭivicikitsā vā'sti'	mārgālambanā mithyādṛṣṭirvicikitsā vā'sti
 p280-282-10	282	placed	100	śīlavratena vā śuddhiṃ so'pi duḥkhadarśanaprahātavya eva	śīlavratena vā śuddhim? so'pi duḥkhadarśanaprahātavya eva
 p283-285-01	284	placed	100	tadviparyāsāvīkṣyete	tadviparyāsāviṣyete
 p283-285-02	284	placed	100	viparyāse ca saṃjñānāṃ cittaṃ te paridahyate	viparyāsena saṃjñānāṃ cittaṃ te paridahyate
@@ -842,25 +842,25 @@ p283-285-05	285	placed	100	asti sadṛśo yo'bhiprete	asti tādṛśo yo'bhipret
 p283-285-06	285	placed	100	sarve darśanabhāvanāprahātavyā iti yad bhāvanāheyamaprahīṇaṃ	sarve darśanabhāvanāprahātavyā iti / yad bhāvanāheyamaprahīṇaṃ
 p286-288-01	286	placed	100	āveṇikī ca duḥkhasamudayaprahātavye cāvidyā	āveṇikī ca duḥkhasamudayadarśanaprahātavye cāvidyā
 p286-288-02	286	placed	100	sabhāgadhātu-	sabhāgadhātusarvatragāḥ, sapta dṛṣṭayo dve vicikitse dve avidye, sakalasvadhātvālambanatvāt / (no daṇḍa after sarvatragāḥ; the run continues on p. 287)
-p286-288-03	287	placed	100	akāraṇaṃ vā kāraṇataḥ sakalaṃ nocyate sakalaṃ yugapadālambanta iti	akāraṇaṃ vā kāraṇataḥ sakalam / nocyate sakalaṃ yugapadālambanta iti
-p286-288-04	287	placed	100	dṛṣṭireśā na dṛṣṭiriti	dṛṣṭireṣā na dṛṣṭiriti
+p286-288-03	287	notfound	100	akāraṇaṃ vā kāraṇataḥ sakalaṃ nocyate sakalaṃ yugapadālambanta iti	akāraṇaṃ vā kāraṇataḥ sakalam / nocyate sakalaṃ yugapadālambanta iti
+p286-288-04	287	notfound	100	dṛṣṭireśā na dṛṣṭiriti	dṛṣṭireṣā na dṛṣṭiriti
 p286-288-05	287	overlap	100	na dṛṣṭiriti siddhāntastu pramāṇayitavyaḥ	na dṛṣṭiriti / siddhāntastu pramāṇayitavyaḥ
 p286-288-06	288	placed	100	na sarvatrahetunā heturiti	na sarvatragahetunā heturiti
-p286-288-07	288	placed	100	dvitīyā'tītapratyupannāstatsahabhuvaḥ	dvitīyā'tītapratyutpannāstatsahabhuvaḥ
+p286-288-07	288	notfound	100	dvitīyā'tītapratyupannāstatsahabhuvaḥ	dvitīyā'tītapratyutpannāstatsahabhuvaḥ
 p286-288-08	288	placed	100	tṛtīyācaturthau yojye	tṛtīyacaturthyau yojye
 p286-288-09	288	overlap	100	mārgaḥ sarva evālambanam / yo'pi rūpārūpyapratipakṣaḥ / rūpārūpyāvacarāṇām	mārgaḥ sarva evālambanaṃ yo'pi rūpārūpyapratipakṣaḥ / rūpārūpyāvacarāṇām
 p286-288-10	288	placed	100	rūpārūpyāvacarāṇāmapyadṛṣṭabhūmikānāṃ	rūpārūpyāvacarāṇāmapyaṣṭabhūmikānāṃ
 p289-291-01	289	placed	100	tatrānye'pyanuśayā anugamayitumutsahante	tatrānye'pyanuśayā anuśayitumutsahante
 p289-291-02	290	placed	100	saṃprayogato'nuśayīrannālambanataḥ na syurvisabhāgabhūmisarvatragā anuśayāḥ	saṃprayogato'nuśayīrannālambanataḥ / syurvisabhāgabhūmisarvatragā anuśayāḥ
 p289-291-03	290	placed	100	kāme satkāryadarśanam	kāme satkāyadarśanam
-p289-291-04	290	placed	100	kāmadhātau satkāryāntagrāhadṛṣṭī	kāmadhātau satkāyāntagrāhadṛṣṭī
-p289-291-05	290	placed	100	sahajā satkāryadṛṣṭiravyākṛtā	sahajā satkāyadṛṣṭiravyākṛtā
-p289-291-06	291	placed	100	satkāyāntagrāhadṛṣṭisaṃprayuktādyathākramam// trīṇyakuśalamūlāni	satkāyāntagrāhadṛṣṭisaṃprayuktād yathākramaṃ trīṇyakuśalamūlāni
+p289-291-04	290	notfound	100	kāmadhātau satkāryāntagrāhadṛṣṭī	kāmadhātau satkāyāntagrāhadṛṣṭī
+p289-291-05	290	notfound	100	sahajā satkāryadṛṣṭiravyākṛtā	sahajā satkāyadṛṣṭiravyākṛtā
+p289-291-06	291	notfound	100	satkāyāntagrāhadṛṣṭisaṃprayuktādyathākramam// trīṇyakuśalamūlāni	satkāyāntagrāhadṛṣṭisaṃprayuktād yathākramaṃ trīṇyakuśalamūlāni
 p289-291-07	291	notfound	100	unnatilakṣaṇenordhvavṛtterna māno/ mūlam/ vividhasmṛtimūlāni hi sthirāṇyadhovṛttīni ca loke dṛṣṭānotīti/	unnatilakṣaṇenordhvavṛtterna māno mūlaṃ vaidharmyāt / mūlāni hi sthirāṇyadhovṛttīni ca loke dṛṣṭānīti /
 p292-294-01	292	placed	100	vibhajya vyākarttavyaṃ saṃkleśā janiṣyante na niḥkleśā iti	vibhajya vyākarttavyaṃ sakleśā janiṣyante na niḥkleśā iti
 p292-294-02	293	placed	100	tadyathā vijñānaṃ kāryaṃ kāraṇaṃ ceti ekāntena tu pṛcchato	tadyathā vijñānaṃ kāryaṃ kāraṇaṃ ceti / ekāntena tu pṛcchato
-p292-294-03	293	placed	100	sa vyaktavyo'tītā api bahavo	sa vaktavyo'tītā api bahavo
-p292-294-04	293	placed	100	saṃcetanīyaṃ karma kṛtvā kiṃ prativedayata ityayaṃ	saṃcetanīyaṃ karma kṛtvā kiṃ pratisaṃvedayata ityayaṃ
+p292-294-03	293	notfound	100	sa vyaktavyo'tītā api bahavo	sa vaktavyo'tītā api bahavo
+p292-294-04	293	placed	100	saṃcetanīyaṃ karma kṛtvā kiṃ prativedayate ityayaṃ	saṃcetanīyaṃ karma kṛtvā kiṃ pratisaṃvedayata ityayaṃ
 p292-294-05	293	placed	100	saṃjñāsu puruṣasyātmā utāho'nyā saṃjñā anya ātmeti	saṃjñā nu puruṣasyātmā utāho'nyā saṃjñā anya ātmeti
 p292-294-06	294	notfound	100	antavānantataḥ	antavān anantavān
 p292-294-07	294	placed	100	antavāṃścānantaśca	antavāṃścānantavāṃśca
@@ -872,7 +872,7 @@ p295-297-03	297	placed	100	sarvasya sarvvakṣaṇayogāt	sarvasya sarvalakṣa�
 p295-297-04	297	placed	100	yadyatītamapi dravyato'styanāgatamiti	yady atītam api dravyato 'sty anāgatam api
 p295-297-05	297	placed	100	pūrvāparamapekṣyānyo'nya ucyate avasthāntarato na dravyāntarataḥ	pūrvāparam apekṣyānyo 'nya ucyate
 p298-300-01	298	notfound	100	sidhyatyajāta iti yo vinaṣṭaḥ iti veti	sidhyatyajāta iti vā vinaṣṭa iti veti
-p298-300-02	299	placed	100	prāgabhāvo'sti paścādbhāva iti	prāgabhāvo'sti paścādabhāva iti
+p298-300-02	299	notfound	100	prāgabhāvo'sti paścādbhāva iti	prāgabhāvo'sti paścādabhāva iti
 p298-300-03	299	placed	100	syānnoktaṃ syād bhūtvā na bhavatīti	syānnoktaṃ syād abhūtvā bhavatīti
 p298-300-04	299	placed	100	yadā tadālambanaṃ tathāsti	yathā tadālambanaṃ tathāsti
 p298-300-05	299	placed	100	kathaṃ tadālambanam abhūt bhaviṣyati ceti	kathaṃ tadālambanam / abhūd bhaviṣyati ceti
@@ -897,7 +897,7 @@ p307-309-01	308	notfound	100	kāmaparigrahaḥ kāmanandī	kāmaparigardhaḥ k�
 p307-309-02	308	placed	100	tadanyacittaṃ paryādāya tiṣṭhati	tad asya cittaṃ paryādāya tiṣṭhati
 p307-309-03	308	placed	100	evaṃ yāva- dbhavayogaḥ	evaṃ yāvad dṛṣṭiyogaḥ
 p307-309-04	308	placed	100	kāmā hyupādānamapi kāmādiṣu	kāmādyupādānam api kāmādiṣu
-p307-309-05	308	placed	100	'lpakṛcchreṇānusrota udyata	'lpakṛcchreṇānusrota uhyata
+p307-309-05	308	notfound	100	'lpakṛcchreṇānusrota udyata	'lpakṛcchreṇānusrota uhyata
 p307-309-06	308	placed	100	tarhi tadvānuhyate tadanuvidhānāt	tair hi tadvān uhyate tadanuvidhānāt
 p307-309-07	309	placed	100	saṃyuktastadālambanena dṛṣṭisaṃyojanenāsaṃyuktaḥ	saṃyuktas tadālambanena / dṛṣṭisaṃyojanenāsaṃyuktaḥ
 p307-309-08	309	placed	100	tisro dṛṣṭayo dṛṣṭisaṃprayojanaṃ pṛthaguktaṃ	tisro dṛṣṭayo dṛṣṭisaṃyojanaṃ pṛthaguktaṃ
@@ -910,7 +910,7 @@ p310-312-04	312	placed	100	tatra ye yāvat kleśā	tatra ye tāvat kleśā
 p310-312-05	312	notfound	100	caitasikāsta upakleśāste punarye	caitasikās ta upakleśā eva na kleśāḥ / te punar ye
 p310-312-06	312	notfound	100	kleśā apīhi paryavasthānaṃ	kleśo 'pi hi paryavasthānaṃ
 p310-312-07	310	placed	100	mūlaṃ gṛhītamiti	ato mūlaṃ gṛhītamiti
-p313-315-01	314	placed	100	svatantrāścaite pañcopakleśā adhimātrasaṃprayogitvāt	svatantrāścaite pañcopakleśā avidyāmātrasaṃprayogitvāt
+p313-315-01	314	placed	100	adhimātrasaṃprayogitvāt	avidyāmātrasaṃprayogitvāt
 p316-318-01	317	placed	100	adhobhūmikāḥ kathamityāha	athordhvabhūmikāḥ kathamityāha
 p316-318-02	318	placed	100	styānamiddhayorekaāhāraḥ sūtre'nāhāraśca	styānamiddhayor eka āhāraḥ sūtra ukta eko 'nāhāraś ca
 p316-318-03	318	notfound	100	atastayā sarve'nuśayāḥ saṃprayujyante	atastayā sarva upakleśāḥ saṃprayujyante
@@ -929,12 +929,12 @@ p322-324-03	323	placed	100	dhyānānāṃ pañca vāthavā aṣṭau ,	dhyānān
 p325-326-01	325	placed	100	kṛtsnadhātuvairāgyāt ubhayasaṃyogaviyogaṃ	kṛtsnadhātuvairāgyāt / ubhayasaṃyogaviyogaṃ
 p325-326-02	325	placed	100	sa tu nāsya ubhayahetusamudghātāt	sa tu nānya ubhayahetusamudghātāt
 p325-326-03	325	placed	100	yāvatsamudayadharmajñānakṣāntiṃ naiva samanvāgataḥ	yāvat samudayadharmajñānakṣāntau naiva samanvāgataḥ
-p325-326-04	325	placed	100	prahīṇo'pyārūpyāvacareṇa paryavasthānenābhyāmeva	parihīṇo'pyārūpyāvacareṇa paryavasthānenābhyāmeva
+p325-326-04	325	placed	100	prahīṇo'pyārūpyāvacareṇa	parihīṇo'pyārūpyāvacareṇa
 p392-394-01	393	placed	100	dharmānvayajñānamārgaḥ saṃvṛtijñānebhyaḥ	dharmānvayajñānamārgasaṃvṛtijñānebhyaḥ
 p392-394-02	393	placed	100	kenottaradhyānabhūmikamindriyātikrāntaṃ	kenottaradhyānabhūmikam / indriyātikrāntaṃ
 p392-394-03	393	placed	100	śraddhādhimuktasamayamuktamārgeṇa	śraddhādhimuktasamayavimuktamārgeṇa
-p392-394-04	393	placed	100	kāmadhāturdhvadhātupratikṣālambanatvāttayoḥ	kāmadhātūrdhvadhātupratipakṣālambanatvāt tayoḥ
-p392-394-05	393	placed	100	yāvacca sa tatra	yāvac ca sa tatra prayogam ārabhate tāvad ayaṃ
+p392-394-04	393	placed	100	kāmadhātūrdhvadhātupratikṣālambanatvāttayoḥ	kāmadhātūrdhvadhātupratipakṣālambanatvāt tayoḥ
+p392-394-05	393	notfound	100	yāvacca sa tatra	yāvac ca sa tatra prayogam ārabhate tāvad ayaṃ
 p392-394-06	394	placed	100	āloko'bhisamayamidamucyate	āloko 'bhisamaya idam ucyate
 p392-394-07	394	placed	100	atastadviśeṣeṇa tayorviśeṣaḥ/ śāstre jñāpita' iti kāśmīrāḥ/	atas tadviśeṣeṇa tayor viśeṣaḥ śāstre jñāpita iti kāśmīrāḥ /
 p392-394-08	394	notfound	100	yāvat jñānaṃ' darśanamapi	yat tāvaj jñānaṃ darśanam api
@@ -970,7 +970,7 @@ p407-409-02	407	placed	100	purāgatāni ṣaṭ bhāvyante	anāgatāni ṣaṭ b
 p407-409-03	408	placed	100	sarāgabhāvanā mārge tadūrdhvaṃ saptabhāvanā	sarāgabhāvanāmārge tadūrdhvaṃ saptabhāvanā
 p407-409-04	408	notfound	100	tatra jayajñānaṃ saptamaṃ veditavyam	tatra kṣayajñānaṃ saptamaṃ veditavyam
 p407-409-05	409	placed	100	abhijñāvyavakīrṇabhāvitānantaryavimuktimārgeṣu tvaṣṭau nava vā	abhijñāvyavakīrṇabhāvitānantaryamārgeṣu tv aṣṭau nava vā
-p407-409-06	409	notfound	100	vimuktimārgaḥ akopyaprativedho'ṣṭau	vimuktimārgā akopyaprativedho 'ṣṭau
+p407-409-06	409	placed	100	vimuktimārgaḥ	vimuktimārgā
 p407-409-07	409	notfound	100	kicidanāgate bhāvyate	kiṃcid anāgataṃ bhāvyate
 p410-412-01	410	notfound	100	pratipakṣavinirdhāvane sāsravasya tu	pratipakṣavinirdhāvabhāvane sāsravasya tu
 p410-412-02	410	placed	100	yat kiṃcillabhyate tatsarvaṃ bhāvyate /	yat kiṃcillabhyate tatsarvaṃ bhāvyate ?
@@ -1007,11 +1007,11 @@ p422-424-07	424	placed	100	kiṃ punarete abhijñe śaikṣyasya nocyete	kiṃ p
 p422-424-08	424	placed	100	ṛddhyādeśane hi vidyayā vikriyete	ṛddhyādeśane hi vidyayāpi kriyete
 p425-427-01	425	notfound	100	kartumavyabhicāritvāt / pradhānamāvarjanamātraṃ ca tābhyāmanuśāsa-naprātihāryeṇa	kartumavyabhicāritvāt pradhānam / āvarjanamātraṃ ca tābhyāmanuśāsanaprātihāryeṇa
 p425-427-02	425	placed	100	bhavatyupāyopadeśādityevāvaśyam ṛddhirityucyate	bhavatyupāyopadeśādityevāgryam / ṛddhirityucyate
-p425-427-03	427	placed	100	[yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo, nirmāṇacittābhāvānnirmitābhāva, iti kathamenaṃ bhāṣayanti/]	yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo nirmāṇacittābhāvānnirmitābhāva iti kathamenaṃ bhāṣayanti /
+p425-427-03	427	notfound	100	[yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo, nirmāṇacittābhāvānnirmitābhāva, iti kathamenaṃ bhāṣayanti/]	yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo nirmāṇacittābhāvānnirmitābhāva iti kathamenaṃ bhāṣayanti /
 p428-430-01	428	placed	100	atha mṛtaścāpi	atha mṛtasyāpi
 p428-430-02	428	placed	100	āryakāśyapena māṃsādīnāmadhiṣṭhānāt	āryakāśyapena māṃsādīnām anadhiṣṭhānāt
 p428-430-03	428	placed	100	tatkṛtaṃ ca svaparaśarīranirmāṇaṃ	tatkṛtaṃ ca svaparaśarīrasaṃbaddhaṃ nirmāṇaṃ
-p428-430-04	428	placed	100	bhavatyaśabdarūpāyatanatvād	bhavaty aśabdarūpyāyatanatvād
+p428-430-04	428	notfound	100	bhavatyaśabdarūpāyatanatvād	bhavaty aśabdarūpyāyatanatvād
 p428-430-05	428	placed	100	eṣā ca dvividhā	eṣā ca | dvidharddhir (kārikā 53c begins here: dvidharddhir mantrauṣadhābhyāṃ ca karmajā ceti pañcadhā)
 p428-430-06	430	placed	100	sarvābhisaṃskāreṇa saha śrāvako'pi	sarvābhisaṃskāreṇa mahāśrāvako 'pi
 p428-430-07	430	placed	100	taddṛśyo nāntarībhavaḥ	taddṛśyo nāntarābhavaḥ
@@ -1022,37 +1022,37 @@ p431-433-04	433	placed	100	vicāraprītivarjitaṃ tṛtīyaṃ	vicāraprītivar
 p434-436-01	434	placed	100	yena mārgeṇādhastādvimucyate	yena mārgeṇādhastād vivicyate
 p434-436-02	434	placed	100	anāsravasaṃvaravaccet/	anāsravasaṃvaravac cet/ na/
 p434-436-03	434	placed	100	anyonyaniśritavacanā "dvijñānapratyayaṃ	anyonyaniśritavacanād "vijñānapratyayaṃ
-p434-436-04	435	placed	100	vijñānasyāgatipratiṣedhaḥ	vijñānasyāgatigatipratiṣedhaḥ
+p434-436-04	435	notfound	100	vijñānasyāgatipratiṣedhaḥ	vijñānasyāgatigatipratiṣedhaḥ
 p434-436-05	435	placed	100	"arūpiṇaḥ santi sattvāḥ sarvaśo rūpasaṃjñānāṃ samatikramādi"ti vacanāt	"arūpiṇaḥ santi sattvāḥ" "sarvaśo rūpasaṃjñānāṃ samatikramād" iti vacanāt
 p434-436-06	435	placed	100	adhobhūmikavedanāniḥsaraṇāt	adhobhūmikavedanādiniḥsaraṇāt
-p434-436-07	435	placed	100	tenaiva tasyāniḥsaraṇādasarvāntyantaniḥsaraṇācca	tenaiva tasyāniḥsaraṇād asarvānatyantaniḥsaraṇāc ca
+p434-436-07	435	notfound	100	tenaiva tasyāniḥsaraṇādasarvāntyantaniḥsaraṇācca	tenaiva tasyāniḥsaraṇād asarvānatyantaniḥsaraṇāc ca
 p434-436-08	435	placed	100	kavaḍīkārāntareṇā'pi vinā rūpadhātau na vartitavyam	kavaḍīkārāhāreṇāpi vinā rūpadhātau na vartitavyam
 p434-436-09	436	placed	100	saṃjñārogaḥ saṃjñāgaṇḍaḥ saṃjñāśalyaḥ āsaṃjñikasaṃmohaḥ	saṃjñā rogaḥ saṃjñā gaṇḍaḥ saṃjñā śalyaḥ āsaṃjñikaṃ saṃmohaḥ
-p434-436-10	436	placed	100	mṛdutvātsaṃjñāmityetadevoktam	mṛdutvāt saṃjñānām ity etad evoktam
+p434-436-10	436	notfound	100	mṛdutvātsaṃjñāmityetadevoktam	mṛdutvāt saṃjñānām ity etad evoktam
 p437-439-01	437	placed	100	śuddhadharmayogāt	śukladharmayogāt
 p437-439-02	437	placed	100	samāpattidravyāṇāṃ dhyānānyeva bhavanti	samāpattidravyāṇāṃ dhyānāny evāṅgavanti
 p437-439-03	439	placed	100	nāstyeva caitasikaṃ sukhendriyaṃ triṣvapi hi dhyāneṣu /	nāstyeva caitasikaṃ sukhendriyam / triṣvapi hi dhyāneṣu
 p437-439-04	439	placed	100	adhyāropita eṣa pāṭhaḥ / kenāpi sarva nikāyāntareṣu	adhyāropita eṣa pāṭhaḥ kenāpi / sarvanikāyāntareṣu
 p437-439-05	439	placed	100	upekṣayaiva tadvṛddhiḥ/	upekṣayaiva tadvṛddheḥ /
 p437-439-06	439	placed	100	pūrvikābhyastādviśeṣāt	pūrvikābhyāṃ tadviśeṣāt
-p437-439-07	439	placed	100	iṣṭe / bodhyaṅgānukūlatvāditi cet /)	iṣṭe / (bodhyaṅgānukūlatvāditi cet /)
-p440-442-01	440	placed	100	dvitīyadhyānalābhātsamāhitabhūmibhiḥsaraṇe saṃpratyaya utpadyate	dvitīyadhyānalābhāt samāhitabhūminiḥsaraṇe saṃpratyaya utpadyate
-p440-442-02	440	placed	100	so'dhyātmasaṃprasāda iti	so 'trādhyātmasaṃprasāda iti
+p437-439-07	439	notfound	100	iṣṭe / bodhyaṅgānukūlatvāditi cet /)	iṣṭe / (bodhyaṅgānukūlatvāditi cet /)
+p440-442-01	440	notfound	100	dvitīyadhyānalābhātsamāhitabhūmibhiḥsaraṇe saṃpratyaya utpadyate	dvitīyadhyānalābhāt samāhitabhūminiḥsaraṇe saṃpratyaya utpadyate
+p440-442-02	440	notfound	100	so'dhyātmasaṃprasāda iti	so 'trādhyātmasaṃprasāda iti
 p440-442-03	440	placed	100	avasthāviśeṣo hi nāma cetasaścaitasiko bhavati	avasthāviśeṣo 'pi hi nāma cetasaś caitasiko bhavati
 p440-442-04	440	placed	100	uktaṃ hi bhagavatā aviparītakasūtre	uktaṃ hi bhagavatā viparītakasūtre
 p440-442-05	442	placed	100	sukhaṃ nāstyasya vijñānakāyābhāvāt	sukhaṃ nāsty anyavijñānakāyābhāvāt
 p440-442-06	442	placed	100	kathaṃ cāvijñapti samutthāpayanti	kathaṃ ca vijñaptiṃ samutthāpayanti
-p440-442-07	442	placed	100	na ve keṣūpapannānāṃ	na vai teṣūpapannānāṃ
+p440-442-07	442	notfound	100	na ve keṣūpapannānāṃ	na vai teṣūpapannānāṃ
 p440-442-08	442	placed	100	dhyāneṣu saṃmukhīkurvanti/ nirmāṇacittavadyena te paśyanti	dhyāneṣu saṃmukhīkurvanti nirmāṇacittavat, yena te paśyanti
-p440-442-09	442	placed	100	atadvāniti kimarthaṃ? samanvāgataḥ/ śuddhakena prayogato'pi	atadvān iti kimartham? samanvāgataḥ śuddhakena prayogato 'pi
+p440-442-09	442	notfound	100	atadvāniti kimarthaṃ? samanvāgataḥ/ śuddhakena prayogato'pi	atadvān iti kimartham? samanvāgataḥ śuddhakena prayogato 'pi
 p440-442-10	442	placed	100	parihāṇito vā hānabhāgīyam	parihāṇito 'pi hānabhāgīyam
 p443-445-01	443	placed	100	kāmavairāgyaprahāṇyā tyajyate	kāmavairāgyaparihāṇyā tyajyate
-p443-445-02	443	placed	100	indriyasaṃcārato'pi śaikṣaśaikṣam	indriyasaṃcārato'pi śaikṣāśaikṣam
-p443-445-03	444	placed	100	yathā cānāsravādanantaramuktaṃ, veditavyam / tathā śuddhāt 'kliṣṭaṃ cāpi svabhūmikam //15//	yathā cānāsravādanantaramuktaṃ veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam //15// (kārikā 15cd = veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam)
+p443-445-02	443	notfound	100	indriyasaṃcārato'pi śaikṣaśaikṣam	indriyasaṃcārato'pi śaikṣāśaikṣam
+p443-445-03	444	placed	100	yathā cānāsravādanantaramuktaṃ veditavyam / tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam //15//	yathā cānāsravādanantaramuktaṃ veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam //15// (kārikā 15cd = veditavyaṃ tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam)
 p443-445-04	444	placed	100	evaṃ cādharaśuddhakam	ekaṃ cādharaśuddhakam
 p443-445-05	444	placed	100	pūrvāvidhāt / pūrvaṃ hi sa evaṃkāmo	pūrvāvedhāt / pūrvaṃ hi sa evaṃkāmo
 p443-445-06	445	placed	100	hānisthitibhāgīye	hānasthitibhāgīye
-p446-448-01	446	placed	100	[kenāśrayeṇa kati dhyānā rūpyāḥ saṃmukhīkriyante /]	kenāśrayeṇa kati dhyānārūpyāḥ saṃmukhīkriyante /
+p446-448-01	446	notfound	100	[kenāśrayeṇa kati dhyānā rūpyāḥ saṃmukhīkriyante /]	kenāśrayeṇa kati dhyānārūpyāḥ saṃmukhīkriyante /
 p446-448-02	446	placed	100	svādhobhūmyāśrayā eva dhyānāśrayā eva dhyānārūpyāḥ	svādhobhūmyāśrayā eva dhyānārūpyāḥ
 p446-448-03	446	placed	100	śeṣāṇi svasyāṃ bhūmāvadhaśceti	evaṃ śeṣāṇi svasyāṃ bhūmāvadhaśceti
 p446-448-04	446	placed	100	tasmāttasya	yasmāttasya
@@ -1061,14 +1061,14 @@ p446-448-06	447	placed	100	sarvānvayajñānapakṣayo na dharmajñānapakṣo	s
 p446-448-07	447	notfound	100	trividhānāṃ dhyānānāṃ rūpyārūpyāṇām	trividhānāṃ dhyānānām ārūpyāṇām
 p446-448-08	448	placed	100	āsvādanāsaṃprayuktamapyanāgamyaṃ sāmantakaṃ cocyate dhyānāntaraṃ ca /	āsvādanāsaṃprayuktamapyanāgamyam / sāmantakaṃ cocyate dhyānāntaraṃ ca /
 p449-451-01	449	placed	100	ānimittaḥ samākāraiḥ	ānimittaḥ śamākāraiḥ
-p449-451-02	450	placed	100	ālambeta aśaikṣaṃ	ālambete 'śaikṣaṃ
+p449-451-02	450	placed	100	ālambete aśaikṣaṃ	ālambete 'śaikṣaṃ
 p449-451-03	451	placed	100	sukhavihārāyāparihīṇordhvopapannaparinirvṛtānāṃ	sukhavihārāya, parihīṇordhvopapannaparinirvṛtānāṃ
 p452-454-01	452	placed	100	ataścaturbhya evāha	ataścaturtha evāha
 p452-454-02	452	placed	100	nirdeśakāla iti vyākhyāyante	nirdeśakāla iti te vyākhyāyante
-p452-454-03	453	placed	100	kimapramāṇairapi kleśagrahaṇaṃ bhavati	kimapramāṇairapi kleśaprahāṇaṃ bhavati
+p452-454-03	453	notfound	100	kimapramāṇairapi kleśagrahaṇaṃ bhavati	kimapramāṇairapi kleśaprahāṇaṃ bhavati
 p452-454-04	454	placed	100	prahāṇa dūrīkaraṇācca	prahīṇadūrīkaraṇācca
 p452-454-05	454	placed	100	tato vītarāgāvasthāyāṃ maulāpramāṇalābhāt / balavatpratyaya lābhe'pi tairanādhṛṣyo bhavati	tato vītarāgāvasthāyāṃ maulāpramāṇalābhād balavatpratyayalābhe'pi tairanādhṛṣyo bhavati
-p452-454-06	454	placed	100	maitryā sphurati	maitryā spharati
+p452-454-06	454	notfound	100	maitryā sphurati	maitryā spharati
 p452-454-07	454	placed	100	pūrvaṃ puṇyāpuṇyaphalasaṃdarśanāt	pūrvapuṇyāpuṇyaphalasaṃdarśanāt
 p452-454-08	454	placed	100	apyevātipramoderannityadhimucyamāna'	apyevābhipramoderannityadhimucyamānaḥ
 p452-454-09	454	placed	100	apyevaṃ duḥkhādvimucyeran'	apyeva duḥkhādvimucyeran
@@ -1100,11 +1100,11 @@ p464-466-03	465	notfound	100	atastadādhipatyādhyākṛta matra manovijñānend
 p464-466-04	465	placed	100	manovijñānaṃ naivaṃ tadanyeṣāṃ viṣayamākāṅkṣatyato	manovijñānaṃ naiva tadanyeṣāṃ viṣayamākāṅkṣatyato
 p464-466-05	465	placed	100	sarvābhijñeyaṃ vo bhikṣavo dharmaparyāyaṃ	sarvābhijñeyaparijñeyaṃ vo bhikṣavo dharmaparyāyaṃ
 p464-466-06	465	notfound	100	cakṣurabhijñeyaṃ rūpāṇi cakṣurvijñānaṃ	cakṣurabhijñeyaṃ parijñeyaṃ rūpāṇi cakṣurvijñānaṃ
-p464-466-07	465	placed	100	veditaṃ suḥkhaṃ vā aduḥkhāsukhaṃ vā	veditaṃ sukhaṃ vā duḥkhaṃ vā aduḥkhāsukhaṃ vā
+p464-466-07	465	placed	100	veditaṃ sukhaṃ duḥkhaṃ vā aduḥkhāsukhaṃ vā	veditaṃ sukhaṃ vā duḥkhaṃ vā aduḥkhāsukhaṃ vā
 p464-466-08	465	placed	100	ata etāvadevābhijñeyaṃ pratijñeyaṃ cetyavardhāryate	ata etāvadevābhijñeyaṃ parijñeyaṃ cetyavadhāryate
 p464-466-09	465	notfound	100	iti hi bhikṣavaḥ saṃjñāmātrakamevaitadvyavahāramātrakamevaitat/	iti hi bhikṣavaḥ saṃjñāmātrakamevaitat pratijñāmātrakamevaitad vyavahāramātrakamevaitat/
 p464-466-10	465	placed	100	anityāḥ saṃskṛtāśceti tāḥ pratītyasamutpannā iti	anityāḥ saṃskṛtāś cetitāḥ pratītyasamutpannā iti
-p464-466-11	465	placed	100	teṣāmapi caivaṃ paśyato "yāvatā bhikṣo	teṣāmapi caivaṃ paṭhyate "yāvatā bhikṣo
+p464-466-11	465	placed	100	paśyato	paṭhyate
 p464-466-12	466	notfound	100	ātmadṛṣṭirbhavati sattvadṛṣṭiḥ /	ātmadṛṣṭirbhavati sattvadṛṣṭir jīvadṛṣṭiḥ /
 p467-469-01	467	placed	100	tattāvadaśocam	tat tāvad apoḍham
 p467-469-02	467	placed	100	rāśidhārāvat	rāśidhārādivat
@@ -1122,7 +1122,7 @@ p467-469-13	469	placed	100	romṇo'ntaḥ kharatā	romṇaḥ kharatā
 p470-472-01	470	placed	100	astyātmetyānanda śāśvatāya pareti	astyātmetyānanda śāśvatāya paraiti
 p470-472-02	470	placed	100	nāstyātmetyānandocchedāya paretīti	nāstyātmetyānandocchedāya paraitīti
 p470-472-03	470	placed	100	pṛṣṭo vāstyeva nāvadat	pṛṣṭo vātsyena nāvadat
-p470-472-04	471	notfound	100	tathāhi muktikaḥ parivrājaka	tathāhi uktikaḥ parivrājaka
+p470-472-04	471	notfound	100	muktikaḥ	uktikaḥ
 p470-472-05	471	notfound	100	yameva tvaṃ muktika tatprathamato	yameva tvam uktika tatprathamato
 p470-472-06	471	placed	100	sa hi muktvāmānaṃ tathāgataṃ kṛtvā pṛṣṭavān	sa hi muktātmānaṃ tathāgataṃ kṛtvā pṛṣṭavān
 p470-472-07	471	placed	100	śāśvata doṣaprasaṅgaḥ	śāśvatadoṣaprasaṅgāt
@@ -1138,9 +1138,9 @@ p470-472-16	472	placed	100	tīrthakārāsteṣāmeva mokṣābhāvadoṣo	tīrth
 p470-472-17	472	notfound	100	smṛtirbhavatyanyasyāṃ sāmarthyādarśanāt	smṛtirbhavatyanyasya sāmarthyādarśanāt
 p470-472-18	472	placed	100	smṛticittamanyadutpadyate / saṃtatipariṇatyā yathoktamiti ;	smṛticittamanyadutpadyate saṃtatipariṇatyā yathoktamiti /
 p470-472-19	472	notfound	100	asatyātmani ka eṣa smarati	asatyātmani ka evaṃ smarati
-p473-475-01	473	notfound	100	tato caitrākhyātasaṃtānāttāṃ bhavantīṃ	tato hi caitrākhyātsaṃtānāttāṃ bhavantīṃ
+p473-475-01	473	notfound	100	tato caitrākhyātasaṃtānāttāṃ	tato hi caitrākhyātsaṃtānāttāṃ
 p473-475-02	473	notfound	100	viniyoktavyā ya evaṃ tasyāḥ	viniyoktavyā yata evaṃ tasyāḥ
-p473-475-03	473	placed	100	phale 'phalena ca tadvān	phale phalena ca tadvān
+p473-475-03	473	notfound	100	phale 'phalena ca tadvān	phale phalena ca tadvān
 p473-475-04	473	placed	100	tatra yathā devadatto gacchati yathā vijānāti	tatra yathā devadatto gacchati tathā vijānāti
 p473-475-05	474	placed	100	vijñānaṃ vijānātīti vacanānnirdoṣaṃ	vijñānaṃ vijānātīti vacanaṃ nirdoṣaṃ
 p473-475-06	474	placed	100	deśāntareṣūtpadyamānastaṃ deśaṃ	deśāntareṣūtpadyamānastaṃ taṃ deśaṃ
@@ -1165,7 +1165,7 @@ p476-478-08	477	placed	100	bhavatyāsannamabhyastaṃ vā yatkṛtaṃ sāmarthy
 p476-478-09	477	placed	100	yaccābhyastaṃ kṛtaṃ ca yat	yaccābhyastaṃ kṛtaṃ ca yat pūrvam
 p476-478-10	478	placed	100	yo hi tatra bhūtaprakārāṅkuraṃ nirvartayati	yo hi tatra bhūtaprakāro'ṅkuraṃ nirvartayati
 p476-478-11	478	placed	100	tasmātpunarvikārāntaramutpadyate	tasmātpunarvipākāntaramutpadyate
-p476-478-12	478	notfound	100	svasāmarthyavisarpaṇa iti	svasāmarthyavisarpiṇa iti
+p476-478-12	478	placed	100	svasāmarthyavisarpaṇa	svasāmarthyavisarpiṇa
 p479-479-01	479	placed	100	ye dharmahetuprabhavā hetuṃ	ye dharmā hetuprabhavā hetuṃ
 p479-479-02	479	placed	100	devadharmo'yaṃ	deyadharmo'yaṃ
 p327-329-01	328	notfound	100	yasya hi satyasyā-bhisamayaḥ pūrvasya pūrvanirdeśaḥ	yasya hi satyasyābhisamayaḥ pūrvas tasya pūrvanirdeśaḥ
@@ -1223,9 +1223,9 @@ p336-338-12	338	placed	100	hitvā'rdhaṃ manasi karoti kṣayakṛtaparijayaḥ
 p336-338-13	338	notfound	100	jitā jitamanaskārayorajitajitamanaskārayośca	jitājitamanaskārayorajitajitamanaskārayośca
 p336-338-14	338	notfound	100	kiṃ punardṛśyavastusaṃsthātī/	kiṃ punardṛśyam / varṇasaṃsthānam /
 p336-338-15	338	placed	100	nānyasyāṃ gatau / kuta eva dhātau /	nānyasyāṃ gatau / kuta evānyadhātau /
-p339-341-01	339	placed	100	anutpattidharmiṇī tu vyadhvālambanā	anutpattidharmiṇī tu tryadhvālambanā
+p339-341-01	339	notfound	100	anutpattidharmiṇī tu vyadhvālambanā	anutpattidharmiṇī tu tryadhvālambanā
 p339-341-02	339	placed	100	tasyāścāvadhāne sādhyatvāditi	tasyāś cāvadhānasādhyatvād iti
-p339-341-03	340	placed	100	tāvadyāvatsamādhi labhate	tāvad yāvat samādhiṃ labhate
+p339-341-03	340	notfound	100	tāvadyāvatsamādhi labhate	tāvad yāvat samādhiṃ labhate
 p339-341-04	340	placed	100	niṣkrāmato vitastivyāmāntaraṃ yāvadvāyumaṇḍalaṃ vairambhāśca vāyava ityapare	niṣkrāmato vitastivyāmāntaram / yāvad vāyumaṇḍalaṃ vairambhāś ca vāyava ity apare /
 p339-341-05	340	placed	100	vāyvālambanāṃ vṛddhiṃ vivarttyottareṣu	vāyvālambanāṃ buddhiṃ vivartya
 p339-341-06	340	overlap	100	vivarttyottareṣu kuśalamūleṣu	vivartyottarottareṣu kuśalamūleṣu
@@ -1238,15 +1238,15 @@ p339-341-12	341	placed	100	vividhasmṛtyupasthānaṃ svabhāvasaṃsargālamba
 p342-344-01	342	placed	100	anye saṃsargalambanāḥ	anye saṃsargālambanāt
 p342-344-02	342	placed	100	yataścokta “madhyātmaṃ kāye kāyānupaśyī	yataścoktam "adhyātmaṃ kāye kāyānupaśyī
 p342-344-03	343	placed	100	evaṃ ca trīṇyasaṃbhinnālambanāni	eṣāṃ ca trīṇyasaṃbhinnālambanāni
-p342-344-04	344	placed	100	pūrvapratilabdhānāṃsaṃmukhībhāvo'bahumānatvāt	pūrvapratilabdhānām asaṃmukhībhāvo 'bahumānatvāt
+p342-344-04	344	notfound	100	pūrvapratilabdhānāṃsaṃmukhībhāvo'bahumānatvāt	pūrvapratilabdhānām asaṃmukhībhāvo 'bahumānatvāt
 p342-344-05	344	placed	100	adhimātrasya kṣamaṇādaparihāṇitaḥ	adhimātrasatyakṣamaṇādaparihāṇitaḥ
 p342-344-06	344	placed	100	madhyā'dhimātrā ca / dvidhā tadvat	madhyā'dhimātrā ca / tatra dvidhā tadvat
 p342-344-07	344	placed	100	vardhanam //18// smṛtyupasthānenaiva nānyena	vardhanam //18// dharmasmṛtyupasthānenaiva nānyena
-p342-344-08	344	placed	100	traidhātukaduḥkhāyālambanatvasiddhiniyamāvacanāt	traidhātukaduḥkhādyālambanatvasiddhir niyamāvacanāt
+p342-344-08	344	notfound	100	traidhātukaduḥkhāyālambanatvasiddhiniyamāvacanāt	traidhātukaduḥkhādyālambanatvasiddhir niyamāvacanāt
 p342-344-09	344	notfound	100	rūpārūpyapratipakṣādyekaikasatyālambanāpahlāsena	rūpārūpyapratipakṣādyekaikasatyākārālambanāpahrāsena
 p345-347-01	345	placed	100	kṣāntīnāṃ sarvatra cāntyam	kṣāntīnāṃ sarvatrāntyam
 p345-347-02	346	placed	100	eṣāṃ dve mṛdūnī calatvāt parihāṇitaḥ kṣāntayo madhyamagradharmā adhimātram	eṣāṃ dve mṛdūnī calatvāt parihāṇitaḥ / kṣāntayo madhyam / agradharmā adhimātram
-p345-347-03	347	placed	100	agradharmāstu stryeva	agradharmāṃs tu stry eva
+p345-347-03	347	notfound	100	agradharmāstu stryeva	agradharmāṃs tu stry eva
 p345-347-04	347	placed	100	tyajannāryastānyapi tya-jati nānyathā bhūmityāgaḥ punarbhūmisaṃcārāt/	tyajannāryastānyapi tyajati nānyathā / bhūmityāgaḥ punarbhūmisaṃcārāt/
 p345-347-05	347	placed	100	ete punarvihīniparihāṇī kiṃsvabhāve	ete punarvihāniparihāṇī kiṃsvabhāve
 p345-347-06	347	placed	100	parihāṇistu doṣakṛtā nāvaśyaṃ vihāniḥ/	parihāṇistu doṣakṛtā / nāvaśyaṃ vihāniḥ/
@@ -1263,20 +1263,20 @@ p351-353-02	353	placed	100	ṣoḍaśe tu nāstyapūrvaṃ dravyamiti	ṣoḍaś
 p351-353-03	351	placed	100	tadyadi satyānāṃ darśanābhisamayaṃ pratyekābhisamayaṃ brūyāt	tad yadi satyānāṃ darśanābhisamayaṃ praty ekābhisamayaṃ brūyāt
 p351-353-04	351	notfound	100	abhedena hyabhisamaya ucyate / satyeṣu / tridhā /	abhedena hy abhisamaya ucyate satyeṣu / tridhā /
 p351-353-05	351	placed	100	duḥkhe hi dṛśyamāne tasya trividho'bhisamayaḥ samudayādīnāṃ kāryābhisamayaḥ	duḥkhe hi dṛśyamāne tasya trividho 'bhisamayaḥ / samudayādīnāṃ kāryābhisamayaḥ
-p354-356-01	354	placed	100	śraddhādhimuktadṛṣṭaprāptau mṛdutokṣṇendriyau tadā //31//	śraddhādhimuktadṛṣṭyāptau mṛdutīkṣṇendriyau tadā //31//
+p354-356-01	354	notfound	100	śraddhādhimuktadṛṣṭaprāptau mṛdutokṣṇendriyau tadā //31//	śraddhādhimuktadṛṣṭyāptau mṛdutīkṣṇendriyau tadā //31//
 p354-356-02	355	placed	100	bahukālasaṃvarddhitānāṃ 4 doṣāṇāṃ trivṛtkarṣavat 5	bahukālasaṃvarddhitānāṃ doṣāṇāṃ trivṛtkarṣaniṣkarṣaṇavat
 p354-356-03	356	placed	100	yasya hi phalasthasyaiko'pi bhāvanāheyaḥ prakāro'prahīṇaḥ sa srotaāpannaḥ	yasya hi phalasthasyaiko'pi bhāvanāheyaḥ prakāro na prahīṇaḥ sa srotaāpannaḥ
 p354-356-04	356	placed	100	paraḥ sarvāntyaḥ / na hi sarvasaptakṛditi /	paraḥ sarvāntyaḥ / na hi sarvaḥ saptakṛd iti /
 p354-356-05	356	placed	100	“saptakṛtvo devāśca manuṣyāśce”ti	“saptakṛtvo devāṃś ca manuṣyāṃś ce”ti
 p354-356-06	356	placed	100	gatāvaṣṭama upapattibhāvo na prāpnoti	gatāvaṣṭama upapattibhavo na prāpnoti
 p354-356-07	356	placed	100	asati buddhotpādagrahastha evārhattvaṃ prāpnoti	asati buddhotpāde gṛhastha evārhattvaṃ prāpnoti
-p354-356-08	356	placed	100	prayogāśayaśuddhitaḥ	saṃtaterbalavatkuśalamūlādhivāsanātprayogāśayaśuddhitaḥ
+p354-356-08	356	placed	100	saṃtaterbalavatkuśalā°dhivāsanātprayogāśayaśuddhitaḥ	saṃtaterbalavatkuśalamūlādhivāsanātprayogāśayaśuddhitaḥ
 p354-356-09	356	placed	100	apāyanipāte tu karmaṇyasau kṣāntimapi notpādayet	apāyaniyate tu karmaṇyasau kṣāntimapi notpādayet
 p354-356-10	356	placed	100	anyāśramikaṃ liṅgenetyapare	anyāśramikaliṅgenetyapare
 p354-356-11	355	placed	100	kleśānāmunmūlatvāt 3	kleśānāmunmūlanāt
 p354-356-12	355	placed	100	evaṃ tāvadbhūyaḥ kāmavītarāgāṇāṃ niyāmāvakrāntau pudgalavyavasthānam	evaṃ tāvadbhūyaḥkāmavītarāgāṇāṃ niyāmāvakrāntau pudgalavyavasthānam
 p357-359-01	357	placed	100	majjanyadho'lpamapi vāriṇi saṃhataṃ hi	majjaty ayo 'lpam api vāriṇi saṃhataṃ hi
-p357-359-02	357	placed	100	śloke tu dvayorgrahaṇaṃ srotaāpannasya paścātprahīṇe sati tatpratipa-kṣānāsravendriyasyāmuktasiddhatvāt	śloke tu dvayor grahaṇam/ srotaāpannasya paścāt prahīṇe sati tatpratipakṣānāsravendriyalābhasyānuktasiddhatvāt
+p357-359-02	357	placed	100	śloke tu dvayorgrahaṇaṃ srotaāpannasya paścātprahīṇe sati tatpratipakṣānāsravendriyasyānuktasiddhatvāt	śloke tu dvayor grahaṇam/ srotaāpannasya paścāt prahīṇe sati tatpratipakṣānāsravendriyalābhasyānuktasiddhatvāt
 p357-359-03	357	placed	98.75	nahi tasyaikaḥ prakāraḥ phalaṃ vighnayituṃ samarthaḥ/ ⟦s12180⟧ ekavīcikasyeva dhātvanatikramāt/	na hi tasyaikaḥ prakāraḥ phalaṃ vighnayituṃ samartha ekavīcikasyeva, dhātvanatikramāt/
 p357-359-04	357	placed	100	dve trīṇi vā kulāni saṃśritya parinirvāti	dve trīṇi vā kulāni saṃsṛtya parinirvāti
 p357-359-05	358	placed	100	tasya caika janmavyavahitatvāt nirvāṇasya	tasya caikajanmavyavahitatvān nirvāṇasya
@@ -1310,7 +1310,7 @@ p363-365-13	365	overlap	100	sarvasarāgapūjārhattvāccārhanniti siddhaṃ bha
 p366-368-01	368	placed	100	atastribhūmivairāgye dhyānasāmantakādapyanyo vimuktimārgo bhavati	atastribhūmivairāgye dhyānasāmantakādapyantyo vimuktimārgo bhavati
 p366-368-02	367	placed	100	Wanāsraveṇa vairāgyamanāgāmyena sarvataḥ //47//	anāsraveṇa vairāgyamanāgamyena sarvataḥ //47//
 p366-368-03	367	notfound	100	[katamayā punarbhū myā kuto vairāgyaṃ bhavati / ]	katamayā punarbhūmyā kuto vairāgyaṃ bhavati /
-p366-368-04	367	notfound	100	sarvakāmadhāturaṣṭau ca dhyānārūpāḥ	sarvakāmadhāturaṣṭau ca dhyānārūpyāḥ
+p366-368-04	367	placed	100	dhyānārūpāḥ	dhyānārūpyāḥ
 p366-368-05	368	notfound	100	kṣayajñānātsamantaramanutpādajñānamasyotpadyate	kṣayajñānātsamanantaramanutpādajñānamasyotpadyate
 p369-371-01	370	placed	100	laukikāptaṃ tu miśratvānāsravāptiḥ dhṛteḥ phalam	laukikāptaṃ tu miśratvānāsravāptidhṛteḥ phalam
 p369-371-02	370	notfound	100	anāsravayā ca visaṃyogāprāptyā tatprahāṇaṃ	anāsravayā ca visaṃyogaprāptyā tatprahāṇaṃ
@@ -1337,17 +1337,17 @@ p375-377-05	375	placed	100	vimuktirakopyā/ dṛṣṭadhrmasukhavihāretyastu /
 p375-377-06	376	notfound	100	tasmāttu kampata ityeva viśeṣo lakṣyate	tasmāttu kampata ityeṣa viśeṣo lakṣyate
 p375-377-07	376	placed	100	āyuṣmānbhautikaḥ	āyuṣmān gautikaḥ
 p375-377-08	376	placed	100	kiṃ tarhi / sākṣā-tkartavyaṃ mṛdvindriyasaṃgṛhītaṃ cārhattvamutpādayitavyamiti /	kiṃ tarhi / sākṣātkartavyam / mṛdvindriyasaṃgṛhītaṃ cārhattvamutpādayitavyamiti /
-p375-377-09	376	placed	100	śakyamityadapi śakyam	śakyamityanyadapi śakyam
+p375-377-09	376	notfound	100	śakyamityadapi śakyam	śakyamityanyadapi śakyam
 p375-377-10	376	notfound	97.95918367346938	atha notpannaḥ, / ⟦s12765⟧ kathaṃ kṣīṇāsravo bhavati / ⟦s12766⟧ atyantamanayoddhatāyāṃ tadbījadharmatāyāmakṣīṇāsravo vā punaḥ	atha notpannaḥ, kathaṃ kṣīṇāsravo bhavati atyantamanapoddhṛtāyāṃ tadbījadharmatāyām / akṣīṇāsravo vā punaḥ
 p375-377-11	377	placed	100	yāvattu cāro na supratibaddhastāvadevaṃ	yāvattu cāro na supratividdhastāvadevaṃ
 p375-377-12	376	placed	100	“dīrgharātra	“dīrgharātraṃ
 p378-380-01	378	placed	100	ata upabhogaparihāṇivacanādakopyadharmaṇaḥ sūtravirodhaḥ	ata upabhogaparihāṇivacanād akopyadharmaṇaḥ sūtrāvirodhaḥ
-p378-380-02	378	placed	100	ata etadcodyamityaparihāṇivādī	ata etad acodyam ity aparihāṇivādī
-p378-380-03	378	placed	100	"dhandhā bhikṣava āryaśrāvakasya smṛtisaṃpramoṣā	dhandhā bhikṣavaḥ śrutavata āryaśrāvakasya smṛtisaṃpramoṣāḥ
+p378-380-02	378	notfound	100	ata etadcodyamityaparihāṇivādī	ata etad acodyam ity aparihāṇivādī
+p378-380-03	378	placed	100	"dhandhā bhikṣava āryaśrāvakasya smṛtisaṃpramoṣāḥ	dhandhā bhikṣavaḥ śrutavata āryaśrāvakasya smṛtisaṃpramoṣāḥ
 p378-380-04	378	placed	100	kṣipramevāntaṃ parikṣayaṃ sapadi saṃga-cchatīti	kṣipram evāntaṃ parikṣayaṃ paryādānaṃ gacchatīti
 p378-380-05	378	overlap	100	kṣipramevāntaṃ parikṣayaṃ	kṣipram evāstaṃ parikṣayaṃ
 p378-380-06	378	notfound	100	tasya mṛdvindriyagotraṃ bhavatīti nālpena vyāvartayituṃ śakyate	tasya mṛdvindriyagotram abhyastaṃ bhavatīti nālpena vyāvartayituṃ śakyate
-p378-380-07	378	placed	100	dṛṣṭacāptatāyāmekaikaḥ	dṛṣṭyāptatāyām ekaikaḥ
+p378-380-07	378	notfound	100	dṛṣṭacāptatāyāmekaikaḥ	dṛṣṭyāptatāyām ekaikaḥ
 p378-380-08	379	placed	100	dṛṣṭiprāptāyāṃ pratividhyamānāyāmeka evānantaryamārgo	dṛṣṭiprāptatāyāṃ pratividhyamānāyām eka evānantaryamārgo
 p378-380-09	379	placed	100	anāgamyasyānantaraṃ 1 catvāri dhyānāni	anāgamyaṃ dhyānāntaraṃ catvāri dhyānāni
 p378-380-10	379	placed	96.15384615384616	śaikṣastu ṣaṭ ⟦s12836⟧ ārūpyavarjyaḥ	śaikṣas tu ṣaḍ ārūpyavarjyāḥ
@@ -1355,31 +1355,31 @@ p378-380-11	380	placed	98.55072463768117	āditaśca tadgotraḥ 1 / akopyabheda 
 p378-380-12	380	placed	98.11320754716981	tatrendriyatastrayaḥ / ⟦s12873⟧ śraddhānusāriṇaḥ / gotrataḥ pañca /	tatrendriyatas trayaḥ śraddhānusāriṇaḥ, gotrataḥ pañca /
 p378-380-13	380	placed	100	indriyagotramārgavairāgyāśrayataḥ paṇḍitāḥ	indriyagotramārgavairāgyāśrayataḥ piṇḍitāḥ
 p381-383-01	381	placed	100	phalendriyato dṛṣṭiprāptasya kāyasākṣiṇo'nāgāminaḥ	phalendriyato dṛṣṭiprāptasyākāyasākṣiṇo'nāgāminaḥ
-p381-383-02	381	placed	100	samāpattita eva samāpattīndriyaśca paripūrṇatvaṃ nāsti	samāpattita eva samāpattīndriyataśca paripūrṇatvaṃ nāsti
-p381-383-03	381	placed	100	nāsya punaḥ phalena paripūrṇaparipūrṇatvaṃ vyavasthāpyate	nāsya punaḥ phalena paripūrṇāparipūrṇatvaṃ vyavasthāpyate
+p381-383-02	381	notfound	100	samāpattita eva samāpattīndriyaśca paripūrṇatvaṃ nāsti	samāpattita eva samāpattīndriyataśca paripūrṇatvaṃ nāsti
+p381-383-03	381	notfound	100	nāsya punaḥ phalena paripūrṇaparipūrṇatvaṃ vyavasthāpyate	nāsya punaḥ phalena paripūrṇāparipūrṇatvaṃ vyavasthāpyate
 p381-383-04	381	placed	100	samāpattita eva samayavimuktasyobhayabhāgavimuktasya	samāpattita eva samayavimuktasyobhayatobhāgavimuktasya
 p381-383-05	382	placed	100	tajjātīyādadhimātra-7 taratvāduttarottaraprāpaṇāt	tajjātīyādhimātrataratvāduttarottaraprāpaṇāt
-p381-383-06	382	placed	100	mārgo duḥkhā pratidaṅgāparigrahācchamathavipaśyanānyūnatvācca	mārgo duḥkhā pratipadaṅgāparigrahācchamathavipaśyanānyūnatvācca
+p381-383-06	382	notfound	100	mārgo duḥkhā pratidaṅgāparigrahācchamathavipaśyanānyūnatvācca	mārgo duḥkhā pratipadaṅgāparigrahācchamathavipaśyanānyūnatvācca
 p381-383-07	383	placed	100	bodheranulomatvādbodhipakṣyāḥ saptatriṃśadutpadyante	bodheranulomatvādbodhipakṣyāḥ saptatriṃśaducyante
-p381-383-08	383	placed	100	śraddhāvīryasmṛtisamādhiprajñādravyāṇi ca / smṛtyupasthānāni	śraddhāvīryasmṛtisamādhiprajñādravyāṇi pañca / smṛtyupasthānāni
+p381-383-08	383	notfound	100	śraddhāvīryasmṛtisamādhiprajñādravyāṇi ca / smṛtyupasthānāni	śraddhāvīryasmṛtisamādhiprajñādravyāṇi pañca / smṛtyupasthānāni
 p384-386-01	384	placed	100	ṛddhiṃ ca vo bhikṣavo darśayiṣyāmi ṛddhipādāṃśca	ṛddhiṃ ca vo bhikṣavo deśayiṣyāmi ṛddhipādāṃśca
 p384-386-02	384	placed	100	aparihāṇīyakuśalamūlapraveśatvāt mūrdhaṣvṛddhipādāḥ	aparihāṇīyakuśalamūlapraveśatvāt mūrdhasvṛddhipādāḥ
 p384-386-03	384	placed	100	gamanaprabhāvitvāddarśanamārge mārgāṅgāni	gamanaprabhāvitatvāddarśanamārge mārgāṅgāni
-p384-386-04	384	placed	100	kramaṃ bodhipakṣyāṇāṃ mānupūrvī varṇayanti	kramaṃ bodhipakṣyāṇām ānupūrvīṃ varṇayanti
-p384-386-05	385	placed	100	āryāṣṭāṅge khalu mārge bhāvanāparipūri gacchati	āryāṣṭāṅge khalu mārge bhāvanāparipūriṃ gacchati
-p384-386-06	385	placed	100	anye bodhipakṣāḥ sāsravāḥ //	anye bodhipakṣāḥ sāsravānāsravāḥ //
-p384-386-07	386	placed	100	trisatyadarśane śīladharmāvityaprasādayoḥ	trisatyadarśane śīladharmāvetyaprasādayoḥ
+p384-386-04	384	placed	100	kramaṃ bodhipakṣyāṇāmānupūrvī varṇayanti	kramaṃ bodhipakṣyāṇām ānupūrvīṃ varṇayanti
+p384-386-05	385	notfound	100	āryāṣṭāṅge khalu mārge bhāvanāparipūri gacchati	āryāṣṭāṅge khalu mārge bhāvanāparipūriṃ gacchati
+p384-386-06	385	notfound	100	anye bodhipakṣāḥ sāsravāḥ //	anye bodhipakṣāḥ sāsravānāsravāḥ //
+p384-386-07	386	notfound	100	trisatyadarśane śīladharmāvityaprasādayoḥ	trisatyadarśane śīladharmāvetyaprasādayoḥ
 p384-386-08	386	placed	100	dharmeṣu śaikṣāyāśaikṣeṣu ca saṃghakarakeṣu	dharmeṣu śaikṣāśaikṣeṣu ca saṃghakarakeṣu
 p387-389-01	387	placed	100	kiṃ punarete sāsravānāsravā ekāntenāvetyaprasādāḥ	kiṃ punarete sāsravā anāsravāḥ? ekāntenāvetyaprasādāḥ
 p387-389-02	387	placed	100	yathābhūtasatyānyavabudhya saṃpratyayo'vetyaprasādaḥ	yathābhūtaṃ satyānyavabudhya saṃpratyayo'vetyaprasādaḥ
 p387-389-03	387	placed	100	'vaidyabhaiṣajyopasthāpakabhūtatvāt	vaidyabhaiṣajyopasthāyakabhūtatvāt
 p387-389-04	387	placed	100	cittaprasādakṛtaśca śīlaprasāda ityucyate caturtha uktaḥ	cittaprasādakṛtaśca śīlaprasāda ityante caturtha uktaḥ
 p387-389-05	388	placed	100	sāṅgaḥ;	sāṅgam;
-p387-389-06	388	placed	100	saivāsaṃskṛtā vimuktiraśaikṣāṅgayuktā, aṅgānāṃ saṃskṛtatvāt	saiva saṃskṛtā vimuktiraśaikṣāṅgayuktā, aṅgānāṃ saṃskṛtatvāt
+p387-389-06	388	placed	100	saivāsaṃskṛtā	saiva saṃskṛtā
 p387-389-07	388	overlap	100	vimuktiraśaikṣāṅgayuktā,	vimuktiraśaikṣāṅgamuktā,
 p387-389-08	388	placed	100	iha bhikṣavo rāgāccittaṃ viraktaṃ bhavati	iha bhikṣo rāgāccittaṃ viraktaṃ bhavati
 p387-389-09	388	placed	100	paripūrṇasya cānugrahāya cchando vīryami”ti vistaraḥ	paripūrṇasya cānugrahāya yaśchando vīryami”ti vistaraḥ
-p387-389-10	388	notfound	100	samyagjñānaṃ tu samyagdṛṣṭiḥ / vyatiriktaṃ katamat ?	samyagjñānaṃ tu samyagdṛṣṭivyatiriktaṃ katamat ?
+p387-389-10	388	placed	100	samyagdṛṣṭiḥ / vyatiriktaṃ katamat	samyagdṛṣṭivyatiriktaṃ katamat ?
 p387-389-11	389	notfound	100	yena vastu nirvidyate' virajyate'pi tena vastunā?	yena vastunā nirvidyate virajyate'pi tena vastunā?
 p390-391-01	390	placed	100	nirvidyata eva duḥkhasamudayakṣāntijñānaiḥ kleśān prajahat nirvedavastvāla-mbanatvāt	nirvidyata eva duḥkhasamudayakṣāntijñānaiḥ kleśān aprajahat nirvedavastvālambanatvāt
 p390-391-02	390	placed	100	duḥkhe samudayakṣāntijñānaireva nirvidyate nānyaiḥ	duḥkhasamudayakṣāntijñānaireva nirvidyate nānyaiḥ

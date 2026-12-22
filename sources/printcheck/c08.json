@@ -1,0 +1,267 @@
+[
+ {
+  "id": "p142-144-04",
+  "page": 144,
+  "verdict": "print_as_transcribed",
+  "print": "vijānāti no tu nīlaṃ manovijñānena",
+  "line": 3,
+  "comment": "Reader circled nīlaṃ in pencil and wrote a note above the line (cf. Tib.); no iti is printed."
+ },
+ {
+  "id": "p142-144-05",
+  "page": 144,
+  "verdict": "print_has_proposed",
+  "print": "ubhābhyāmasaṃprayogāt",
+  "line": 12,
+  "footnote": "3. MS. looks like bhūtā",
+  "comment": "Print reads ubhā³bhyāmasaṃprayogāt; our transcription lost the a- of asaṃprayogāt. The emendation is false against Pradhan."
+ },
+ {
+  "id": "p145-147-01",
+  "page": 145,
+  "verdict": "print_as_transcribed",
+  "print": "tadevedaṃ jāte dharme dharmasya nāstīti",
+  "line": 7
+ },
+ {
+  "id": "p145-147-02",
+  "page": 145,
+  "verdict": "print_other",
+  "print": "\"cakṣuḥsaṃsparśaṃ pratītya utpadyate",
+  "line": 9,
+  "footnote": "3. MS. saṃsparśa",
+  "comment": "Print has saṃsparśaṃ (repha with anusvāra over śa; the footnote gives MS. saṃsparśa without anusvāra). So the -ṃ part of the proposal is already Pradhan's text; only the sandhi pratītyotpadyate vs. printed pratītya utpadyate remains a change."
+ },
+ {
+  "id": "p145-147-03",
+  "page": 145,
+  "verdict": "print_as_transcribed",
+  "print": "anyathā paraṃparāpekṣatvāt kāryakāraṇayoḥ",
+  "line": 12,
+  "comment": "Pencil mark under/over paraṃ; print is paraṃparā-."
+ },
+ {
+  "id": "p145-147-04",
+  "page": 145,
+  "verdict": "print_as_transcribed",
+  "print": "sarvaṃ vā yugapadutpadyate na vā kadācit",
+  "line": 12
+ },
+ {
+  "id": "p145-147-05",
+  "page": 145,
+  "verdict": "print_as_transcribed",
+  "print": "\"indriyārthau hi pūrvānto vijñānam",
+  "line": 18,
+  "comment": "Print has « » style quote marks; reader wrote 'pūrvaṃ tato? cf. Tib.' above pūrvānto in pencil."
+ },
+ {
+  "id": "p145-147-07",
+  "page": 146,
+  "verdict": "print_as_transcribed",
+  "print": "tanna sparśaḥ । pratyayavaidhuryādityevaṃ sati ko doṣaḥ",
+  "line": 1,
+  "comment": "Daṇḍa after sparśaḥ printed at line end."
+ },
+ {
+  "id": "p145-147-08",
+  "page": 146,
+  "verdict": "print_has_proposed",
+  "print": "pāṭhaprasaṅgenāsañjitāḥ",
+  "line": 10,
+  "footnote": "2. Y. ...nāsaṃhitāḥ",
+  "comment": "Printed as one word (pāṭhaprasaṅge|nāsañjitāḥ without a space); the 'misdivision' is only our transcription's spacing. Print has ñj (ञ्जि)."
+ },
+ {
+  "id": "p145-147-10",
+  "page": 146,
+  "verdict": "print_as_transcribed",
+  "print": "sahajātā ityucyate na sparśasahajātā",
+  "line": 12
+ },
+ {
+  "id": "p145-147-11",
+  "page": 146,
+  "verdict": "print_as_transcribed",
+  "print": "nāsti vedanābhirasaṃsṛṣṭaṃ",
+  "line": 15
+ },
+ {
+  "id": "p145-147-13",
+  "page": 147,
+  "verdict": "print_as_transcribed",
+  "print": "rūpāṇyupavicarantītyevamādiḥ",
+  "line": 11,
+  "comment": "Small pencil tick over ra; printed -carantīti."
+ },
+ {
+  "id": "p145-147-14",
+  "page": 147,
+  "verdict": "print_as_transcribed",
+  "print": "manobhūmikā hyete",
+  "line": 12,
+  "footnote": "4. Y. ...stvete",
+  "comment": "Footnote supports the proposal (Y. ...stvete)."
+ },
+ {
+  "id": "p145-147-15",
+  "page": 147,
+  "verdict": "print_as_transcribed",
+  "print": "\"dṛṣṭvā yāvat spṛṣṭve\"ti vacanāt । acodyamevaitat",
+  "line": 13,
+  "footnote": "5. Y. omits eva",
+  "comment": "Daṇḍa after vacanāt printed at line end."
+ },
+ {
+  "id": "p148-150-04",
+  "page": 148,
+  "verdict": "print_as_transcribed",
+  "print": "ārūpyo dvayoḥ",
+  "line": 15,
+  "footnote": "3. Y. ārūpyā । N. D. adopts ārūpyaṃ",
+  "comment": "Our '3' is the footnote number. Footnote supports the proposal (Y. ārūpyā)."
+ },
+ {
+  "id": "p148-150-06",
+  "page": 148,
+  "verdict": "print_other",
+  "print": "kathametat gamyate । evametat gamyata iti ।",
+  "line": 11,
+  "comment": "Print has a daṇḍa after gamyate, no question mark (a faint pencil '?' before the daṇḍa is the reader's), and no quotation marks. The proposal (quote marks, comma) still changes Pradhan's punctuation."
+ },
+ {
+  "id": "p148-150-02",
+  "page": 149,
+  "verdict": "print_as_transcribed",
+  "print": "paścāt prativedayiṣyāmaḥ",
+  "line": 14
+ },
+ {
+  "id": "p148-150-03",
+  "page": 149,
+  "verdict": "print_has_proposed",
+  "print": "yeṣāṃ punaḥ paripiṇḍitālambanaṃ",
+  "line": 6,
+  "comment": "Print: paripiṇḍi-[35b. 8B1. VII]tālambanaṃ, with a third i-mātrā before ṇḍa at the line end; our transcription dropped it. Checked at 600 dpi."
+ },
+ {
+  "id": "p148-150-05",
+  "page": 150,
+  "verdict": "print_as_transcribed",
+  "print": "tasyaiva pratiṣedho lakṣyata iti",
+  "line": 8,
+  "footnote": "10. MS. pratiṣedho na lakṣyate, but na seems to be mistake"
+ },
+ {
+  "id": "p151-153-01",
+  "page": 151,
+  "verdict": "print_has_proposed",
+  "print": "sa eva kleśa upatiṣṭhate । pūrvāvedhāt",
+  "line": 22,
+  "comment": "Print clearly reads पूर्वावेधात् (pūrvāvedhāt) at 600 dpi; 'pūrvavikṣāt' is a transcription error. The emendation is false against Pradhan (daṇḍa between upatiṣṭhate and pūrvāvedhāt is printed)."
+ },
+ {
+  "id": "p151-153-02",
+  "page": 151,
+  "verdict": "print_as_transcribed",
+  "print": "yena pratisaṃdhibandhaḥ pratividyata ityābhidhārmikāḥ",
+  "line": 20,
+  "comment": "Print reads prativid(y)ata (conjunct looks like dya); reader circled it and wrote '-ṣidhya- (T, Y, AKVy)' above in pencil. Conjunct is slightly blurred; dya vs dhya not 100% certain, but no ṣ is printed."
+ },
+ {
+  "id": "p151-153-03",
+  "page": 151,
+  "verdict": "print_as_transcribed",
+  "print": "karmocyate । santyoṣadhayaḥ phalapākāntā",
+  "line": 7
+ },
+ {
+  "id": "p151-153-07",
+  "page": 153,
+  "verdict": "print_as_transcribed",
+  "print": "“tathāsti pudgalo yasyābhinirvṛttisaṃyojanaṃ",
+  "line": 15,
+  "comment": "Opening quote mark printed before tathāsti."
+ },
+ {
+  "id": "p154-156-02",
+  "page": 155,
+  "verdict": "print_as_transcribed",
+  "print": "bodhisattva eva tveṣu jambūdvīpaṣaṇḍeṣu niṣaṇṇo yujyate",
+  "line": 13,
+  "footnote": "9...9. Y. tveṣa jaṃbūṣaṇḍagato",
+  "comment": "Footnote supports part of the proposal (tveṣa, jambūṣaṇḍa-)."
+ },
+ {
+  "id": "p154-156-04",
+  "page": 155,
+  "verdict": "print_as_transcribed",
+  "print": "kaścātra viśeṣaḥ । syādyadi bhūyasaḥ",
+  "line": 8,
+  "comment": "Daṇḍa is printed; the reader struck through it in pen/pencil."
+ },
+ {
+  "id": "p154-156-05",
+  "page": 156,
+  "verdict": "print_as_transcribed",
+  "print": "visabhāgabhūmikatvādabhisaṃskārikatvādanugrāhakatvācca",
+  "line": 8,
+  "footnote": "2. Y. ābhisaṃskārikatvāt",
+  "comment": "Print: visabhāgabhūmikatvāda-|bhisaṃskārikatvā²danugrāhakatvācca. Reader wrote 'dā' above in pencil. Footnote supports the proposal."
+ },
+ {
+  "id": "p154-156-06",
+  "page": 156,
+  "verdict": "print_as_transcribed",
+  "print": "yadā cāsyāśrayo vipariṇantumārabhate",
+  "line": 10
+ },
+ {
+  "id": "p154-156-07",
+  "page": 156,
+  "verdict": "print_as_transcribed",
+  "print": "marmacchedavedanābhyāṃ hatānāṃ",
+  "line": 21,
+  "comment": "Reader circled -bhyāṃ in pencil, Tibetan note in margin."
+ },
+ {
+  "id": "p157-159-04",
+  "page": 158,
+  "verdict": "print_as_transcribed",
+  "print": "pakvakṣīrī śarībhāvayogena",
+  "line": 11,
+  "footnote": "5. Y. kṣīra",
+  "comment": "Footnote supports the proposal (Y. kṣīra)."
+ },
+ {
+  "id": "p157-159-05",
+  "page": 159,
+  "verdict": "print_as_transcribed",
+  "print": "śeṣāḥ sumeruparicāyāvasthitāḥ",
+  "line": 2
+ },
+ {
+  "id": "p157-159-06",
+  "page": 159,
+  "verdict": "print_as_transcribed",
+  "print": "yo bāhyaḥ parvate nimindharagiriḥ",
+  "line": 3,
+  "comment": "Printed parvate; a thin pencil stroke after te makes it look like parvato (reader's correction). At 600 dpi the stroke is much thinner and lighter than printed stems."
+ },
+ {
+  "id": "p157-159-08",
+  "page": 159,
+  "verdict": "print_has_proposed",
+  "print": "kaścātra doṣaḥ ।",
+  "line": 19,
+  "comment": "The square brackets are the reader's pencil brackets, not printed."
+ },
+ {
+  "id": "p157-159-09",
+  "page": 159,
+  "verdict": "print_has_proposed",
+  "print": "kimatrāyuktam ।",
+  "line": 22,
+  "comment": "The opening bracket is the reader's pencil mark, not printed."
+ }
+]

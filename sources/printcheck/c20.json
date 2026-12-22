@@ -1,0 +1,281 @@
+[
+ {
+  "id": "p375-377-04",
+  "page": 375,
+  "verdict": "print_as_transcribed",
+  "print": "tato'haṃ na kenacit paryāyeṇa parihāṇaṃ vadāmī\"ti",
+  "line": 15,
+  "footnote": "",
+  "comment": "print clearly परिहाणं (lines 15-16)"
+ },
+ {
+  "id": "p375-377-08",
+  "page": 376,
+  "verdict": "print_as_transcribed",
+  "print": "kiṃ tarhi / sākṣā-[37b. 19B1. III]tkartavyaṃ mṛdvindriyasaṃgṛhītaṃ cārhattvamutpādayitavyamiti /",
+  "line": 10,
+  "footnote": "",
+  "comment": "no daṇḍa after kartavyaṃ in print; the daṇḍa after °iti carries a handwritten stroke"
+ },
+ {
+  "id": "p375-377-09",
+  "page": 376,
+  "verdict": "print_has_proposed",
+  "print": "śakyamityanyadapi śakyam",
+  "line": 11,
+  "footnote": "7. Ms. °tyadapi",
+  "comment": "print reads शक्यमित्यन्यदपि⁷; the 'nya' is printed, only a pencil tick above. Pradhan's footnote shows the Ms. lacks it, so our transcription followed the Ms. reading, not Pradhan's text"
+ },
+ {
+  "id": "p378-380-02",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "ata etadacodyamityaparihāṇivādī",
+  "line": 4,
+  "footnote": "",
+  "comment": "print एतदचोद्यमित्यपरिहाणिवादी"
+ },
+ {
+  "id": "p378-380-03",
+  "page": 378,
+  "verdict": "print_other",
+  "print": "\"dhandhā bhikṣava āryaśrāvakasya smṛtisaṃpramoṣāḥ",
+  "line": 7,
+  "footnote": "",
+  "comment": "print has the visarga on °pramoṣāḥ (our transcription dropped it). śrutavata is NOT printed: a handwritten 'śrutavata (Hs., T.)' is inserted above the line. So the proposal still really adds śrutavata to Pradhan's text"
+ },
+ {
+  "id": "p378-380-07",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭyāptatāyāmekaikaḥ",
+  "line": 19,
+  "footnote": "",
+  "comment": "kārikā line दृष्ट्याप्ततायामेकैकः"
+ },
+ {
+  "id": "p378-380-09",
+  "page": 379,
+  "verdict": "print_as_transcribed",
+  "print": "anāgamyasyānantaraṃ catvāri dhyānāni",
+  "line": 9,
+  "footnote": "1. Ms. °nāntaraṃ",
+  "comment": "handwritten 'dhyānā-' written over 'syā' and a pencil note above; print is anāgamyasyānantaraṃ"
+ },
+ {
+  "id": "p378-380-10",
+  "page": 379,
+  "verdict": "print_as_transcribed",
+  "print": "śaikṣastu ṣaṭ ārū-[39b. 19B1. V]pyavarjyaḥ",
+  "line": 10,
+  "footnote": "",
+  "comment": "pencil circle around °varjyaḥ and handwritten '-jyāḥ' above; print reads varjyaḥ, ṣaṭ"
+ },
+ {
+  "id": "p378-380-11",
+  "page": 380,
+  "verdict": "print_as_transcribed",
+  "print": "āditaśca tadgotraḥ / akopyabheda eva / dvau buddhau pratyekabuddho buddhaśca /",
+  "line": 2,
+  "footnote": "1. Ms. tat gotraḥ",
+  "comment": "printed daṇḍa after eva carries a handwritten stroke (reader turning it into a comma); daṇḍa after tadgotraḥ printed"
+ },
+ {
+  "id": "p378-380-12",
+  "page": 380,
+  "verdict": "print_as_transcribed",
+  "print": "tatrendriyatastrayaḥ / śraddhānusāriṇaḥ / gotrataḥ pañca /",
+  "line": 17,
+  "footnote": "",
+  "comment": "daṇḍa after trayaḥ (line end) is overwritten by a handwritten stroke but appears printed underneath"
+ },
+ {
+  "id": "p381-383-02",
+  "page": 381,
+  "verdict": "print_has_proposed",
+  "print": "samāpattita eva samāpattīndriyataśca paripūrṇatvaṃ nāsti",
+  "line": 11,
+  "footnote": "",
+  "comment": "print समापत्तीन्द्रियतश्च"
+ },
+ {
+  "id": "p381-383-03",
+  "page": 381,
+  "verdict": "print_has_proposed",
+  "print": "nāsya punaḥ phalena paripūrṇāparipūrṇatvaṃ vyavasthāpyate",
+  "line": 14,
+  "footnote": "",
+  "comment": "print परिपूर्णापरिपूर्णत्वं (line 15)"
+ },
+ {
+  "id": "p381-383-06",
+  "page": 382,
+  "verdict": "print_has_proposed",
+  "print": "mārgo duḥkhā pratipadaṅgāparigrahācchamathavipaśyanā-nyūnatvācca",
+  "line": 11,
+  "footnote": "",
+  "comment": "print प्रतिपदङ्गापरिग्रहाच्छमथविपश्यना-"
+ },
+ {
+  "id": "p381-383-08",
+  "page": 383,
+  "verdict": "print_has_proposed",
+  "print": "śraddhāvīryasmṛtisamādhiprajñādravyāṇi pañca / [42a. 19A1. VIII] smṛtyupasthānāni",
+  "line": 15,
+  "footnote": "",
+  "comment": "print द्रव्याणि पञ्च"
+ },
+ {
+  "id": "p384-386-01",
+  "page": 384,
+  "verdict": "print_as_transcribed",
+  "print": "ṛddhiṃ ca vo bhikṣavo darśayiṣyāmi ṛddhipādāṃśca",
+  "line": 7,
+  "footnote": "",
+  "comment": "print दर्शयिष्यामि"
+ },
+ {
+  "id": "p384-386-02",
+  "page": 384,
+  "verdict": "print_as_transcribed",
+  "print": "aparihāṇīyakuśalamūlapraveśatvāt mūrdhaṣvṛddhipādāḥ",
+  "line": 16,
+  "footnote": "5. Ms. °tvāsmū°",
+  "comment": "the akṣara after mūrdha is circled and overwritten in pen; the underlying print appears to be ष्वृ, and the reader wrote '-svṛ-' above as a correction, which confirms the print has ṣvṛ. Moderate confidence because of the overwriting"
+ },
+ {
+  "id": "p384-386-03",
+  "page": 384,
+  "verdict": "print_as_transcribed",
+  "print": "gamana-prabhāvitvāddarśanamārge mārgāṅgāni",
+  "line": 18,
+  "footnote": "",
+  "comment": "handwritten '-ta-' insertion above prabhāvi°, circled; print prabhāvitvād"
+ },
+ {
+  "id": "p384-386-04",
+  "page": 384,
+  "verdict": "print_other",
+  "print": "kramaṃ bodhipakṣyāṇāmānupūrvī varṇayanti",
+  "line": 21,
+  "footnote": "7. Y. °pakṣāṇā°",
+  "comment": "print बोधिपक्ष्याणा⁷मानुपूर्वी: no anusvāra on ṇā and none on vī. So Pradhan already allows the division bodhipakṣyāṇām ānupūrvī; our transcription's 'ṇāṃ mānupūrvī' is wrong. The proposal's only real change to the print is the final anusvāra (ānupūrvīṃ)"
+ },
+ {
+  "id": "p384-386-05",
+  "page": 385,
+  "verdict": "print_has_proposed",
+  "print": "āryāṣṭāṅge khalu mārge bhāvanāparipūriṃ gacchati",
+  "line": 6,
+  "footnote": "",
+  "comment": "print भावनापरिपूरिं"
+ },
+ {
+  "id": "p384-386-06",
+  "page": 385,
+  "verdict": "print_has_proposed",
+  "print": "anye bodhipakṣāḥ sāsravānāsravāḥ //",
+  "line": 16,
+  "footnote": "",
+  "comment": "print सास्रवानास्रवाः ॥"
+ },
+ {
+  "id": "p384-386-07",
+  "page": 386,
+  "verdict": "print_has_proposed",
+  "print": "trisatyadarśane śīladharmāvetyaprasādayoḥ",
+  "line": 13,
+  "footnote": "",
+  "comment": "kārikā line शीलधर्मावेत्यप्रसादयोः"
+ },
+ {
+  "id": "p387-389-01",
+  "page": 387,
+  "verdict": "print_as_transcribed",
+  "print": "kiṃ punarete sāsravānāsravā ekāntenāvetyaprasādāḥ",
+  "line": 7,
+  "footnote": "",
+  "comment": "no printed punctuation after sāsravānāsravā; a handwritten '?' and colon-like pencil marks are added there"
+ },
+ {
+  "id": "p387-389-02",
+  "page": 387,
+  "verdict": "print_as_transcribed",
+  "print": "yathābhūtasatyānyavabudhya saṃpratyayo'vetyaprasādaḥ",
+  "line": 9,
+  "footnote": "",
+  "comment": "handwritten '-taṃ sa- (=Hs.)' above with a circle around ta; print reads yathābhūtasatyāny°"
+ },
+ {
+  "id": "p387-389-09",
+  "page": 388,
+  "verdict": "print_as_transcribed",
+  "print": "paripūrṇasya cānugrahāya cchando vīryami\"ti vistaraḥ",
+  "line": 12,
+  "footnote": "3. Y. vā | 4. Y. yaśchando",
+  "comment": "print चानु³-ग्रहाय च्छन्दो⁴; handwritten 'v.l. yaśch- (=T.)' below and 'vā' above cā. Pradhan records Y.'s yaśchando in footnote 4"
+ },
+ {
+  "id": "p390-391-01",
+  "page": 390,
+  "verdict": "print_as_transcribed",
+  "print": "nirvidyata eva duḥkhasamudayakṣāntijñānaiḥ kleśān prajahat nirvedavastvāla-[46b. 20B. IV]mbanatvāt",
+  "line": 7,
+  "footnote": "",
+  "comment": "a handwritten 'a' (अ) is written in the left margin before prajahat with '=Tib., Yaś.' note; print reads prajahat. A printed daṇḍa after jñānaiḥ is overstruck by a handwritten mark"
+ },
+ {
+  "id": "p390-391-03",
+  "page": 390,
+  "verdict": "print_as_transcribed",
+  "print": "duḥkhasamudayanirodhamārgakṣāntijñānairvirajyate / yaiḥ kleśān prajahāti /",
+  "line": 5,
+  "footnote": "",
+  "comment": "the mark after virajyate is a daṇḍa overwritten by a handwritten stroke/apostrophe (reader's comma); a printed daṇḍa appears to be underneath. Moderate confidence"
+ },
+ {
+  "id": "p390-391-04",
+  "page": 391,
+  "verdict": "print_as_transcribed",
+  "print": "eṣā ṣaḍvidhā laukikī prajñādṛṣṭiḥ anyā na dṛṣṭiḥ",
+  "line": 14,
+  "footnote": "",
+  "comment": "no printed daṇḍa after prajñādṛṣṭiḥ; a handwritten comma is added there"
+ },
+ {
+  "id": "p390-391-05",
+  "page": 391,
+  "verdict": "print_as_transcribed",
+  "print": "ādyaṃ saṃvṛtijñāpakam",
+  "line": 18,
+  "footnote": "3. G. saṃjñakam",
+  "comment": "Pradhan's footnote gives Gokhale's saṃjñakam, so the proposal has printed support in the apparatus"
+ },
+ {
+  "id": "p392-394-02",
+  "page": 393,
+  "verdict": "print_as_transcribed",
+  "print": "kenottaradhyāna-bhūmikamindriyātikrāntaṃ",
+  "line": 9,
+  "footnote": "3. Ms. looks like °bhūmikaṃ indriyātikrāntaṃ",
+  "comment": "no printed daṇḍa between bhūmikam and indriyā°; only a pencil quotation-like mark"
+ },
+ {
+  "id": "p392-394-04",
+  "page": 393,
+  "verdict": "print_other",
+  "print": "kāmadhātūrdhvadhātupratikṣālambanatvāttayoḥ",
+  "line": 15,
+  "footnote": "",
+  "comment": "print has ū (कामधातूर्ध्व°), so our transcription's 'dhāturdhva' is wrong there; but print really reads pratikṣā° (handwritten '-pa-' above). The proposal's pratipakṣā° still emends Pradhan"
+ },
+ {
+  "id": "p392-394-05",
+  "page": 393,
+  "verdict": "print_has_proposed",
+  "print": "yāvacca sa tatra prayogamārabhate tāvadayaṃ",
+  "line": 19,
+  "footnote": "",
+  "comment": "the whole phrase is printed (line 19, ending with tāvadayaṃ at the line end); our transcription omitted it"
+ }
+]

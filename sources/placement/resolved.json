@@ -1,0 +1,194 @@
+[
+ {
+  "tag": "ejima1989",
+  "pradhan_page": 5,
+  "old": "ityete",
+  "new": "ete",
+  "verdict": "occurrence",
+  "occurrence": 1,
+  "evidence": "Ejima p.6 (PDF 30) l.15-16, PR 5: 'hetuvacanaḥ kila vastuśabda iti vaibhāṣikā ⁽¹¹⁻iti// -¹¹⁾ete saṃskṛtadharmaparyāyāḥ//', n.11 'Ms: vibhāṣikāḥ/ ity=ete'. CAUTION: Ejima keeps the iti and moves the daṇḍa before ete ('vaibhāṣikā iti // ete'), so 'ityete -> ete' (deleting iti) misstates his reading. Occurrence 2 (bhavaḥ / ityete sāsravāṇāṃ) is PDF p.31 note 5, a different note."
+ },
+ {
+  "tag": "ejima1989",
+  "pradhan_page": 6,
+  "old": "visātaṃ",
+  "new": "viśātaṃ",
+  "verdict": "not_found",
+  "occurrence": null,
+  "evidence": "Page image PDF 32 (printed p.8), l.16 and l.19: Ejima prints 'sātaṃ visātam abhraṃ' and 'visātaṃ viṣamasthānam' (also l.12 'dīrghādi visātāntam'), i.e. with dental s, same as Pradhan. The OCR text p032.txt 'viśātaṃ' is an OCR error. No such change in Ejima."
+ },
+ {
+  "tag": "ejima1989",
+  "pradhan_page": 33,
+  "old": "yadā",
+  "new": "yathā",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Ejima PDF 75 l.17-20 (PR 33 begins at 'kadācit spṛṣṭahetukaṃ spṛṣṭaṃ yadā cayavatāṃ cayaḥ'): '... yadā cayavatāṃ cayaḥ/ kadācid aspṛṣṭahetukam aspṛṣṭaṃ yathā vātāyanarajaḥ/'; n.11 'Ms: yathā, PR: yadā ... T and Z have kadā in the three previous cases'. So only the 4th clause (yadā vātāyanaraja) = occurrence 2; occurrence 1 'yadā cayavatāṃ' stays yadā in Ejima."
+ },
+ {
+  "tag": "ejima1989",
+  "pradhan_page": 20,
+  "old": "aṣṭādaśadhātūnāṃ",
+  "new": "aṣṭādaśānāṃ dhātūnām",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Ejima PDF 55 (printed 31) l.25: '⁽⁹⁾eṣām aṣṭādaśānāṃ dhātūnāṃ kati kāmadhātvāptāḥ kati rūpārūpyadhātvāp-', n.9 'Ms: aṣṭādaśānām dhātūnāṃ. PR: aṣṭādaśadhātūnāṃ'; l.7 keeps 'eṣāṃ aṣṭādaśadhātūnāṃ kati kuśalāḥ'. Ejima's list PDF 85: '20.16 aṣṭādaśadhātūnām -> aṣṭādaśānāṃ dhātūnām 31.21' (same line as rūpadhātāptāḥ)."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 462,
+  "old": "vaktavyaḥ",
+  "new": "vaktavyaḥ /",
+  "verdict": "page",
+  "occurrence": 2,
+  "evidence": "WRONG PAGE: Lee n.85 (p.52) sits in section [Pra. 463.10-19]: 'cakṣurvijñeyaḥ pudgalo vaktavyaḥ /85 no tu vaktavyo rūpāṇi vā no vā' -> belongs to PR 463, 2nd 'vaktavyaḥ' on that page (Pradhan: 'pudgalo vaktavyaḥ, no tu'). Neither PR 462 occurrence is meant (Lee does read 'upādāyārthas tu vaktavyaḥ / kathaṃ' at 462 occ.1 but with no note).",
+  "page": 463
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 464,
+  "old": "svaṃ svaṃ",
+  "new": "svakaṃ svakaṃ",
+  "verdict": "occurrence",
+  "occurrence": 1,
+  "evidence": "Lee p.62 [Pra. 464.18-465.03]: '“yānīmāni brāhmaṇa pañcendriyāṇi nānāgocarāṇi nānāviṣayāṇi / svakam svakam gocaraviṣayam pratyanubhavanti', n.140 (Ejima) 'Pra: svam svam ... Read svakam svakam'."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 464,
+  "old": "svaṃ svaṃ",
+  "new": "svakam svakam",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.64: '“ṣaḍ imānindriyāṇi nānāgocarāṇi nānāviṣayāṇi159 svakam svakam160 gocaraviṣayam ākāṅkṣantī”ty uktam ṣaṭprāṇakopame', n.160."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 468,
+  "old": "pudgalā",
+  "new": "pudgalo",
+  "verdict": "occurrence",
+  "occurrence": 1,
+  "evidence": "Lee p.86: 'skandhā eva ca traiyadhvikā iṣyante na pudgalo316 yuṣmābhiḥ /' (occ.2 is pudgalāḥ in 'yadi skandhā eva pudgalāḥ', occ.3 pudgalāpavādikā)."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 468,
+  "old": "phalgu",
+  "new": "phālguna",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.92: 'phālgunasūtre356 coktam / “upādatta iti phālguna357 na vadāmī”ti' -> n.357 is the second phalgu ('iti phalgu na vadāmi'); occ.1 (phalgu sūtre) is n.356, a separate emendation."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 469,
+  "old": "pṛṣṭavān",
+  "new": "pṛṣṭavān /",
+  "verdict": "page",
+  "occurrence": 1,
+  "evidence": "WRONG PAGE: Lee n.470 (p.110) is in section [Pra. 470.19-471.10]: 'tathā hy uktikaḥ parivrājaka etaṃ catuṣkaṃ pṛṣṭvā punaḥ pṛṣṭavān /470 “kiṃ nu sarvo loko...' -> belongs to PR 471, occurrence 1 of 'pṛṣṭavān' there (Pradhan 'punaḥ pṛṣṭavān 'kiṃ nu'). None of the three PR 469 occurrences (all already followed by '/') is meant.",
+  "page": 471
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 472,
+  "old": "ātmagrāho",
+  "new": "ātmīyagrāho",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.118: '“ātmani ca saty ātmīyaṃ bhavatī”ti sūtre vacanād ātmīyagrāho535 'py eṣāṃ skandheṣv adhikam pravarteta'; occ.1 'paśyatāṃ cātmagrāho dṛḍhataraḥ' unchanged in Lee."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 472,
+  "old": "karoti",
+  "new": "karoti /",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.126: '- uktaḥ sa yas tām karoti /580 smṛtihetuś cittaviśeṣaḥ' (occ.1 'kaḥ karoti /' already has daṇḍa in Pradhan; occ.2 is the page-final 'yastāṃ karoti')."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 473,
+  "old": "jānāti",
+  "new": "vijānāti",
+  "verdict": "occurrence",
+  "occurrence": 4,
+  "evidence": "Lee p.132: 'ta eva ca punar vijñānasya kāraṇaṃ bhavanta ucyante vijānāti627 devadatta iti'; occ.1-3 are already 'vijānāti' (substring matches)."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 475,
+  "old": "saṃyoga",
+  "new": "sambhava",
+  "verdict": "occurrence",
+  "occurrence": 6,
+  "evidence": "Lee p.146: 'saty ātmani tayoḥ sambhava714 iti cet / vāṇmātram /' (n.714 'Pra: tayoḥ saṃyoga ... Read tayoḥ sambhava'); occ.1-5 are other saṃyoga- compounds, unchanged."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 475,
+  "old": "na /",
+  "new": "na / asiddheḥ /",
+  "verdict": "page",
+  "occurrence": 1,
+  "evidence": "WRONG PAGE: Lee p.148 n.730: '... teṣāṃ cānyāśrayāyogād iti cet / na / asiddheḥ730 / na hy eṣāṃ guṇapadārthatvaṃ siddham'. In Pradhan this 'na /' is the first word of PR 476 ('na / na hyeṣāṃ guṇapadārthatvaṃ'), i.e. PR 476 occurrence 1. Neither PR 475 occurrence ('cet / na / anyasaṃyogāsiddheḥ', 'cet / na / tasyaiva') is meant; Lee keeps both unchanged.",
+  "page": 476
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 476,
+  "old": "svātantryam /",
+  "new": "svātantryam",
+  "verdict": "occurrence",
+  "occurrence": 1,
+  "evidence": "Lee p.154: 'asti punaḥ kva cid eva kārye kasya cit svātantryam loke dṛṣṭam yathā devadattasya snānādana-gamanādau763' (no daṇḍa; same note also adds yathā and reads snānādana-)."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 476,
+  "old": "kaḥ",
+  "new": "kaṃ",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.154: '- kaṃ764 punar bhavān devadattam udāharati / yady ātmānaṃ sa eva sādhyaḥ' (occ.1 'kaḥ punaranayorāśrayaḥ' unchanged)."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 476,
+  "old": "kasyacit svātantryam",
+  "new": "kasyacid api svātantryam",
+  "verdict": "occurrence",
+  "occurrence": 2,
+  "evidence": "Lee p.156: 'tasyāpy evam776 nāsti kasya cit api svātantryam777 / pratyayaparatantrā hi sarve bhāvāḥ'."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 477,
+  "old": "kiṃ tarhi",
+  "new": "katham tarhi",
+  "verdict": "occurrence",
+  "occurrence": 1,
+  "evidence": "Lee p.158: '... naiva tu vayaṃ vinaṣṭāt karmaṇa āyatyāṃ phalotpattiṃ brūmaḥ / - katham tarhi789 / - tatsaṃtatipariṇāmaviśeṣād bījaphalavat'; Lee keeps occ.2 '- kiṃ tarhi / tatsaṃtatipariṇāmaviśeṣād aṅkura...'."
+ },
+ {
+  "tag": "lee2005",
+  "pradhan_page": 477,
+  "old": "kiṃ tarhi",
+  "new": "kathaṃ tarhi",
+  "verdict": "occurrence",
+  "occurrence": 3,
+  "evidence": "Lee p.160: 'na ca tadvinaṣṭāt karmaṇa utpadyate nāpy anantaram eva / - kathaṃ tarhi809 / - saṃtatipariṇāmaviśeṣāt'."
+ },
+ {
+  "tag": "ejima1989",
+  "pradhan_page": 24,
+  "old": "catvāri mahābhūtānyupādāya",
+  "new": "catvāri ca mahābhūtānyupādāya",
+  "verdict": "occurrence",
+  "occurrence": 4,
+  "evidence": "Ejima p. 37 (PDF 61) n. 8: 'spraṣṭavyāni bhikṣo bāhyam āyatanaṃ catvāri mahābhūtāni ca[tvāri ca m]ahābhūtāny upādāya'; corrigenda table 24.7 lists the same. Placed by hand."
+ }
+]

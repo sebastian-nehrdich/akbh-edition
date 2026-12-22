@@ -257,6 +257,10 @@ if EJV:
     _keep = []
     for p in PSEUDO:
         p["prior"] = _ejv(p["page"], p.get("pradhan"), p.get("proposed"), p.get("prior", []))
+        for k in ("prior_alt", "prior_alt_other"):   # other scholars' readings at the same place
+            if p.get(k):
+                for x in p[k]: x["credits"] = _ejv(p["page"], x.get("old", p.get("pradhan")), x["reading"], x["credits"])
+                p[k] = [x for x in p[k] if x["credits"]]
         if p["prior"]: _keep.append(p); continue
         # no credit left: the agents' own proposal(s) at the place come back
         for q in p.get("agents_alt", []): DROP.discard(q["id"]) if isinstance(DROP, set) else None
@@ -495,9 +499,9 @@ tei = f'''<?xml version="1.0" encoding="UTF-8"?>
 {T_WEJ}
 <witness xml:id="MS">Palm-leaf manuscript photographed by Rāhula Sāṅkṛtyāyana; read on the photographs, with an OCR (MITRA MoLE r12) as finding aid.</witness>
 <witness xml:id="Tib">Tibetan translation of the Abhidharmakośabhāṣya, Derge Tengyur no. 4090, Chos mngon pa'i mdzod kyi bshad pa, mngon pa ku 26b1–khu 95a7 (Peking no. 5591), Esukhia's digital edition of the Derge Tengyur (DharmaNexus corpus). No other Tibetan text is used as a witness.</witness>
-<witness xml:id="Xz">Xuanzang's Chinese translation, Taishō 1558.</witness>
-<witness xml:id="Pm">Paramārtha's Chinese translation, Taishō 1559.</witness>
-<witness xml:id="Sb">Saṅghabhadra, Abhidharmasamayapradīpikā, Taishō 1563.</witness>
+<witness xml:id="Xz">Xuanzang's Chinese translation, Taishō 1558, CBETA e-text as held at DharmaMitra.</witness>
+<witness xml:id="Pm">Paramārtha's Chinese translation, Taishō 1559, CBETA e-text as held at DharmaMitra.</witness>
+<witness xml:id="Sb">Saṅghabhadra, Abhidharmasamayapradīpikā, Taishō 1563, CBETA e-text as held at DharmaMitra.</witness>
 <witness xml:id="Ya">Yaśomitra, Sphuṭārthā Abhidharmakośavyākhyā, ed. Wogihara.</witness>
 </listWit>
 <listBibl><head>Earlier proposals cited in the apparatus</head>

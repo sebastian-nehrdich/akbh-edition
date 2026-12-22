@@ -1,0 +1,272 @@
+[
+ {
+  "id": "p425-427-03",
+  "page": 427,
+  "verdict": "print_has_proposed",
+  "print": "yadā bhāṣaṇacittaṃ tadā nirmāṇacittābhāvo nirmāṇacittābhāvānnirmitābhāva iti kathamenaṃ bhāṣayanti /",
+  "line": 18,
+  "footnote": "",
+  "comment": "The square brackets, the two commas and the '?' are pencil additions by the reader. Pradhan prints the sentence plainly, with no brackets and no commas."
+ },
+ {
+  "id": "p428-430-01",
+  "page": 428,
+  "verdict": "print_as_transcribed",
+  "print": "atha mṛtaścāpi",
+  "line": 2,
+  "footnote": "",
+  "comment": "Reader wrote 'syā' (H., T.) in pencil above 'ścā', which matches the proposal, but the print reads mṛtaścāpi."
+ },
+ {
+  "id": "p428-430-03",
+  "page": 428,
+  "verdict": "print_as_transcribed",
+  "print": "tatkṛtaṃ ca svaparaśarīranirmāṇaṃ",
+  "line": 17,
+  "footnote": "3. Y. svaparasambaddhaṃ nirmāṇaṃ",
+  "comment": "The footnote attests the proposed reading as Y's. Pradhan's text reads śarīranirmāṇaṃ."
+ },
+ {
+  "id": "p428-430-04",
+  "page": 428,
+  "verdict": "print_has_proposed",
+  "print": "bhavatyaśabdarūpyāyatanatvād",
+  "line": 17,
+  "footnote": "",
+  "comment": "The print clearly has rūpyā (with ya-phala). Our transcription dropped the y."
+ },
+ {
+  "id": "p428-430-05",
+  "page": 428,
+  "verdict": "print_as_transcribed",
+  "print": "eṣā ca dvividhā",
+  "line": 19,
+  "footnote": "429: 1. Ms. ṛddhimantrau / 2. G. °ṣadhādyāśca",
+  "comment": "p.428 ends 'ca / eṣā ca dvividhā'. p.429 then opens with the kārikā line 'ṛddhirmantrauṣadhābhyāṃ¹ ca² karmajā ceti pañcadhā //53//'. So Pradhan has dvividhā + ṛddhir (= dvividharddhir) and no daṇḍa. The proposal ('eṣā ca | dvidharddhir') still changes Pradhan: it adds a daṇḍa and reads dvidhā- for dvividhā-. Check whether 'dvidha' is a typo for 'dvividha'."
+ },
+ {
+  "id": "p431-433-02",
+  "page": 433,
+  "verdict": "print_as_transcribed",
+  "print": "nanu ca kṣaṇikatvātsarvaṃ cittamekāgraṃ dvitīyasya tasmādavikṣepa iti cet",
+  "line": 2,
+  "footnote": "",
+  "comment": "The thin stroke after ekāgraṃ is a pencil daṇḍa (grey, unlike the printed ones), with a pencil '(' before dvitīyasya. Pradhan prints no daṇḍa here."
+ },
+ {
+  "id": "p431-433-03",
+  "page": 433,
+  "verdict": "print_as_transcribed",
+  "print": "uktāni cākuśalāni dhyānānyapi bhagavatā",
+  "line": 13,
+  "footnote": "3. Y. cākuśalānyapi dhyānāni",
+  "comment": "Pradhan prints the footnote number 3 after dhyānānyapi. The proposal follows Y. as reported in the footnote."
+ },
+ {
+  "id": "p434-436-03",
+  "page": 434,
+  "verdict": "print_as_transcribed",
+  "print": "anyonyaniśritavacanā“dvijñānapratyayaṃ",
+  "line": 20,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p434-436-04",
+  "page": 435,
+  "verdict": "print_has_proposed",
+  "print": "vijñānasyāgatigatipratiṣedhaḥ",
+  "line": 3,
+  "footnote": "",
+  "comment": "p.435 lines 2-3 read 'vijñāna-|syāgatigatipratiṣedhaḥ' (line break, with gati twice). p.434 line 21 also prints 'vijñānasyāgatigatipratiṣedhāc'. The pencil comma and daṇḍa after it are the reader's."
+ },
+ {
+  "id": "p434-436-05",
+  "page": 435,
+  "verdict": "print_as_transcribed",
+  "print": "“arūpiṇaḥ santi sattvāḥ sarvaśo rūpasaṃjñānāṃ samatikramādi”ti vacanāt",
+  "line": 9,
+  "footnote": "",
+  "comment": "The extra quotation marks between sattvāḥ and sarvaśo are pencil. Pradhan prints a single quotation."
+ },
+ {
+  "id": "p434-436-07",
+  "page": 435,
+  "verdict": "print_has_proposed",
+  "print": "tenaiva tasyāniḥsaraṇādasarvānatyanta niḥsaraṇācca",
+  "line": 14,
+  "footnote": "11. Ms. °dasarvamatyanta",
+  "comment": "The print reads asarvānatyanta¹¹ (footnote 11 between °tyanta and niḥsaraṇāc). Our transcription 'asarvāntyanta' was wrong."
+ },
+ {
+  "id": "p434-436-10",
+  "page": 436,
+  "verdict": "print_has_proposed",
+  "print": "mṛdutvātsaṃjñānāmityetadevoktam",
+  "line": 11,
+  "footnote": "",
+  "comment": "The print clearly has saṃjñānām. A pencil stroke sits between nā and mi."
+ },
+ {
+  "id": "p437-439-01",
+  "page": 437,
+  "verdict": "print_as_transcribed",
+  "print": "śuddhadharmayogāt",
+  "line": 7,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p437-439-03",
+  "page": 439,
+  "verdict": "print_as_transcribed",
+  "print": "nāstyeva caitasikaṃ sukhendriyaṃ triṣvapi hi dhyāneṣu /",
+  "line": 1,
+  "footnote": "1. Y. adds kiṃ tarhi",
+  "comment": "The thin stroke after sukhendriyaṃ is a pencil daṇḍa. Pradhan's printed daṇḍa comes after dhyāneṣu, with footnote 1."
+ },
+ {
+  "id": "p437-439-07",
+  "page": 439,
+  "verdict": "print_other",
+  "print": "iṣṭe / bodhyaṅgānukūlatvāditi cet /",
+  "line": 16,
+  "footnote": "13. Ms. °nādiṣṭe",
+  "comment": "The parentheses are pencil. Pradhan prints no '(' and no ')'. The printed daṇḍas after iṣṭe and cet are real. Without the parentheses, our transcription and the print agree. The proposal only adds a parenthesis, so it does not change Pradhan's letters or daṇḍas."
+ },
+ {
+  "id": "p440-442-01",
+  "page": 440,
+  "verdict": "print_has_proposed",
+  "print": "dvitīyadhyānalābhātsamāhitabhūminiḥsaraṇe saṃpratyaya utpadyate",
+  "line": 9,
+  "footnote": "",
+  "comment": "The print reads bhūminiḥsaraṇe. Our transcription's 'bhūmibhiḥsaraṇe' was wrong."
+ },
+ {
+  "id": "p440-442-02",
+  "page": 440,
+  "verdict": "print_has_proposed",
+  "print": "so'trādhyātmasaṃprasāda iti",
+  "line": 9,
+  "footnote": "",
+  "comment": "The print reads so'trādhyātma°."
+ },
+ {
+  "id": "p440-442-04",
+  "page": 440,
+  "verdict": "print_as_transcribed",
+  "print": "uktaṃ hi bhagavatā aviparītakasūtre",
+  "line": 17,
+  "footnote": "8. In both the Chinese translations it is viparītakasūtre",
+  "comment": "Pradhan prints aviparītaka°. His footnote supports the proposal. A pencil mark sits over the a-."
+ },
+ {
+  "id": "p440-442-07",
+  "page": 442,
+  "verdict": "print_has_proposed",
+  "print": "na vai teṣūpapannānāṃ",
+  "line": 8,
+  "footnote": "",
+  "comment": "The print reads 'na vai teṣūpapannānāṃ'."
+ },
+ {
+  "id": "p440-442-08",
+  "page": 442,
+  "verdict": "print_as_transcribed",
+  "print": "dhyāneṣu saṃmukhīkurvanti / nirmāṇacittavadyena te paśyanti",
+  "line": 13,
+  "footnote": "",
+  "comment": "Pradhan prints a daṇḍa after saṃmukhīkurvanti. The reader struck it through with a pencil stroke. The proposal removes a daṇḍa that is really printed."
+ },
+ {
+  "id": "p440-442-09",
+  "page": 442,
+  "verdict": "print_other",
+  "print": "atadvāniti kimarthaṃ samanvāgataḥ / śuddhakena prayogato'pi",
+  "line": 21,
+  "footnote": "4. Y. seems to omit api",
+  "comment": "Pradhan prints no '?' after kimarthaṃ: the '?' there is pencil. He does print a daṇḍa after samanvāgataḥ, which the reader struck through in pencil. The proposal still changes Pradhan: it removes the printed daṇḍa (and adds '?')."
+ },
+ {
+  "id": "p443-445-01",
+  "page": 443,
+  "verdict": "print_as_transcribed",
+  "print": "kāmavairāgyaprahāṇyā tyajyate",
+  "line": 3,
+  "footnote": "4. Y. kāmadhātuvairāgyaparihāṇyā",
+  "comment": "Reader wrote 'pari' in pencil above. The footnote gives Y's parihāṇyā."
+ },
+ {
+  "id": "p443-445-02",
+  "page": 443,
+  "verdict": "print_has_proposed",
+  "print": "indriyasaṃcārato'pi śaikṣāśaikṣam",
+  "line": 7,
+  "footnote": "",
+  "comment": "The print reads śaikṣāśaikṣam (with a long ā)."
+ },
+ {
+  "id": "p443-445-03",
+  "page": 444,
+  "verdict": "print_other",
+  "print": "yathā cānāsravādanantaramuktaṃ veditavyam / tathā śuddhāt kliṣṭaṃ cāpi svabhūmikam //15//",
+  "line": 5,
+  "footnote": "",
+  "comment": "Our transcription's comma after muktaṃ and its apostrophe before kliṣṭaṃ are pencil. Otherwise the print matches it: a printed daṇḍa after veditavyam, and the kārikā line begins 'tathā śuddhāt'. The reader struck the daṇḍa through with pencil strokes, which agrees with the proposal. The proposal still changes Pradhan: it removes the daṇḍa and moves veditavyaṃ into kārikā 15."
+ },
+ {
+  "id": "p443-445-05",
+  "page": 444,
+  "verdict": "print_as_transcribed",
+  "print": "pūrvāvidhāt / pūrvaṃ hi sa evaṃkāmo",
+  "line": 13,
+  "footnote": "",
+  "comment": "There is a small pencil mark under the 'vi' of pūrvāvidhāt. The print reads vi, not ve."
+ },
+ {
+  "id": "p443-445-06",
+  "page": 445,
+  "verdict": "print_as_transcribed",
+  "print": "hānisthitibhāgīye",
+  "line": 13,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p446-448-01",
+  "page": 446,
+  "verdict": "print_has_proposed",
+  "print": "kenāśrayeṇa kati dhyānārūpyāḥ saṃmukhīkriyante /",
+  "line": 11,
+  "footnote": "",
+  "comment": "The brackets and '?' are pencil. dhyānārūpyāḥ is printed as one word."
+ },
+ {
+  "id": "p446-448-03",
+  "page": 446,
+  "verdict": "print_as_transcribed",
+  "print": "śeṣāṇi svasyāṃ bhūmāvadhaśceti",
+  "line": 15,
+  "footnote": "",
+  "comment": "Preceded by a printed daṇḍa ('...yāvatkāmadhātau / śeṣāṇi'). There is no evaṃ in the print."
+ },
+ {
+  "id": "p446-448-05",
+  "page": 447,
+  "verdict": "print_as_transcribed",
+  "print": "kuśalaṃ dhyānaṃ śubhakamanāsravaṃ ca",
+  "line": 7,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "p446-448-08",
+  "page": 448,
+  "verdict": "print_as_transcribed",
+  "print": "āsvādanāsaṃprayuktamapyanāgamyaṃ sāmantakaṃ cocyate dhyānāntaraṃ ca /",
+  "line": 6,
+  "footnote": "",
+  "comment": "After anāgamyaṃ there is a dark vertical stroke and a pencil '['. The stroke goes below the baseline and is lighter than the type, so it is probably the reader's pen daṇḍa, not a printed one. This is moderately confident only: worth one look by a human."
+ }
+]

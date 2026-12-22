@@ -1,0 +1,268 @@
+[
+ {
+  "id": "p339-341-01",
+  "page": 339,
+  "verdict": "print_has_proposed",
+  "print": "anutpattidharmiṇī tu tryadhvālambanā",
+  "line": 2,
+  "comment": "Print clearly has त्र्यध्वालम्बना (tryadhvā-); our transcription 'vyadhvā' is an OCR error."
+ },
+ {
+  "id": "p339-341-02",
+  "page": 339,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāścāvadhāne sādhyatvāditi",
+  "line": 11,
+  "footnote": "3. Y. avadhānasādhyatvāt",
+  "comment": "A reader's pen stroke runs through 'ne sā', linking them (correction toward Y.); print itself reads avadhāne sādhyatvāt."
+ },
+ {
+  "id": "p339-341-03",
+  "page": 340,
+  "verdict": "print_has_proposed",
+  "print": "tāvadyāvatsamādhiṃ labhate",
+  "line": 1,
+  "comment": "Print has समाधिं with anusvāra."
+ },
+ {
+  "id": "p339-341-04",
+  "page": 340,
+  "verdict": "print_as_transcribed",
+  "print": "niṣkrāmato vitastivyāmāntaraṃ yāvadvāyumaṇḍalaṃ vairambhāśca vāyava ityapare",
+  "line": 4,
+  "comment": "No printed daṇḍa after antaraṃ; a thin hand-drawn vertical stroke stands there (reader's division). Printed daṇḍa follows ityapare."
+ },
+ {
+  "id": "p339-341-05",
+  "page": 340,
+  "verdict": "print_as_transcribed",
+  "print": "vāyvālambanāṃ vṛddhiṃ vivarttyottareṣu",
+  "line": 9,
+  "footnote": "2. Y. uttarottareṣu",
+  "comment": "Print reads वृद्धिं; the reader wrote 'bu' above (= buddhiṃ). Proposal still changes Pradhan."
+ },
+ {
+  "id": "p339-341-11",
+  "page": 341,
+  "verdict": "print_as_transcribed",
+  "print": "tābhyāṃ tu samādhilabdhā",
+  "line": 7,
+  "comment": "Reader's pencil note 'labdhvā? (cf. Tib.)' above; print has samādhilabdhā without anusvāra."
+ },
+ {
+  "id": "p339-341-12",
+  "page": 341,
+  "verdict": "print_as_transcribed",
+  "print": "vividhasmṛtyupasthānaṃ svabhāvasaṃsargālambanasmṛtyupasthānam",
+  "line": 15,
+  "comment": "Print reads विविध; the reader wrote 'tri' in the margin and added a pen mark over dha. Proposal still changes Pradhan."
+ },
+ {
+  "id": "p342-344-02",
+  "page": 342,
+  "verdict": "print_as_transcribed",
+  "print": "yataścokta“madhyātmaṃ kāye kāyānupaśyī",
+  "line": 7,
+  "comment": "Print: यतश्चोक्त“मध्यात्मं, the opening quote before ma. Reader's pencil bracket and note above."
+ },
+ {
+  "id": "p342-344-04",
+  "page": 344,
+  "verdict": "print_has_proposed",
+  "print": "pūrvapratilabdhānāmasaṃmukhībhāvo'bahumānatvāt",
+  "line": 7,
+  "footnote": "4. Y. abahumānāt",
+  "comment": "Print has नामसंमुखीभावोऽबहु-मानत्वात्; the 'a' is printed."
+ },
+ {
+  "id": "p342-344-06",
+  "page": 344,
+  "verdict": "print_as_transcribed",
+  "print": "madhyā'dhimātrā ca / dvidhā tadvat",
+  "line": 10,
+  "comment": "No 'tatra' in print; dvidhā tadvat is the kārikā line."
+ },
+ {
+  "id": "p342-344-08",
+  "page": 344,
+  "verdict": "print_has_proposed",
+  "print": "traidhātukaduḥkhādyālambanatvasiddhirniyamāvacanāt",
+  "line": 18,
+  "comment": "Print has दुःखाद्यालम्बनत्वसिद्धिर्नियमावचनात्."
+ },
+ {
+  "id": "p345-347-01",
+  "page": 345,
+  "verdict": "print_as_transcribed",
+  "print": "kṣāntīnāṃ sarvatra cāntyam",
+  "line": 17,
+  "footnote": "7. Y. omits ca"
+ },
+ {
+  "id": "p345-347-02",
+  "page": 346,
+  "verdict": "print_as_transcribed",
+  "print": "eṣāṃ dve mṛdūnī calatvāt parihāṇitaḥ kṣāntayo madhyamagradharmā adhimātram",
+  "line": 2,
+  "footnote": "1. Ms. dharmmādhimātram",
+  "comment": "No printed daṇḍas inside; only a small pen tick after parihāṇitaḥ."
+ },
+ {
+  "id": "p345-347-03",
+  "page": 347,
+  "verdict": "print_has_proposed",
+  "print": "agradharmāṃstu stryeva",
+  "line": 1,
+  "comment": "Print has reph+anusvāra on mā (अग्रधर्मांस्तु), the same glyph as धर्मांश्च on p.341."
+ },
+ {
+  "id": "p345-347-04",
+  "page": 347,
+  "verdict": "print_as_transcribed",
+  "print": "tyajannāryastānyapi tya-jati nānyathā bhūmityāgaḥ punarbhūmisaṃcārāt/",
+  "line": 4,
+  "comment": "The thin vertical stroke before bhūmityāgaḥ is handwritten, not a printed daṇḍa."
+ },
+ {
+  "id": "p345-347-06",
+  "page": 347,
+  "verdict": "print_as_transcribed",
+  "print": "parihāṇistu doṣakṛtā nāvaśyaṃ vihāniḥ/",
+  "line": 19,
+  "comment": "No printed daṇḍa after doṣakṛtā; only a pen tick."
+ },
+ {
+  "id": "p348-350-04",
+  "page": 349,
+  "verdict": "print_as_transcribed",
+  "print": "bījaviropaṇa3sasyābhivṛddhiphalotpattikramavat",
+  "line": 7,
+  "footnote": "3. Y. bījāvaropaṇa",
+  "comment": "Reader wrote '-āva-' above. Proposal (=Y.) still changes Pradhan."
+ },
+ {
+  "id": "p348-350-05",
+  "page": 350,
+  "verdict": "print_as_transcribed",
+  "print": "anāsravajñānārthaṃ niḥṣyandena",
+  "line": 4,
+  "comment": "Reader's pencil '-tva-' and '-pa-' above (= jñāpanārthaṃ). Proposal still changes Pradhan."
+ },
+ {
+  "id": "p348-350-07",
+  "page": 350,
+  "verdict": "print_as_transcribed",
+  "print": "na, taddharmatvāttadvirodhitvādadoṣaḥ",
+  "line": 9,
+  "comment": "Comma after na is printed. No daṇḍa after taddharmatvāt; only a small pen mark there."
+ },
+ {
+  "id": "p351-353-03",
+  "page": 351,
+  "verdict": "print_as_transcribed",
+  "print": "tadyadi satyānāṃ darśanābhisamayaṃ pratyekābhisamayaṃ brūyāt",
+  "line": 9,
+  "comment": "Only word division differs (praty eka- vs pratyeka-), so the print cannot decide it. The letters match. Reader's pencil 'praty eka-' above."
+ },
+ {
+  "id": "p351-353-05",
+  "page": 351,
+  "verdict": "print_as_transcribed",
+  "print": "duḥkhe hi dṛśyamāne tasya trividho'bhisamayaḥ samudayādīnāṃ kāryābhisamayaḥ",
+  "line": 8,
+  "footnote": "6. Ms. samudāyā°",
+  "comment": "No printed daṇḍa after abhisamayaḥ; only a pen tick."
+ },
+ {
+  "id": "p354-356-01",
+  "page": 354,
+  "verdict": "print_has_proposed",
+  "print": "śraddhādhimuktadṛṣṭyāptau mṛdutīkṣṇendriyau tadā //31//",
+  "line": 13,
+  "comment": "Print has दृष्ट्याप्तौ and तीक्ष्णेन्द्रियौ."
+ },
+ {
+  "id": "p354-356-11",
+  "page": 355,
+  "verdict": "print_as_transcribed",
+  "print": "kleśānāmunmūlatvāt",
+  "line": 18,
+  "footnote": "3. Y. °nmūlanāt",
+  "comment": "Reader wrote '-nāt' above."
+ },
+ {
+  "id": "p354-356-12",
+  "page": 355,
+  "verdict": "print_as_transcribed",
+  "print": "evaṃ tāvadbhūyaḥ kāmavītarāgāṇāṃ niyāmāvakrāntau pudgalavyavasthānam",
+  "line": 2,
+  "comment": "Word division only: print has तावद्भूयः followed by a space, then काम. The letters match both readings."
+ },
+ {
+  "id": "p354-356-03",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "yasya hi phalasthasyaiko'pi bhāvanāheyaḥ prakāro'prahīṇaḥ sa srotaāpannaḥ",
+  "line": 1,
+  "comment": "Print: प्रकारोऽप्रहीणः. Proposal still changes Pradhan."
+ },
+ {
+  "id": "p354-356-04",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "paraḥ sarvāntyaḥ / na hi sarvasaptakṛditi /",
+  "line": 2,
+  "comment": "Print: सर्वसप्तकृदिति (with the folio marker [22a. 18A1. IV] before it). Reader's pencil note above."
+ },
+ {
+  "id": "p354-356-05",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "“saptakṛtvo devāśca manuṣyāśce”ti",
+  "line": 15,
+  "comment": "Grey pencil dots above vā and yā look like anusvāras at normal zoom. Next to the solid printed anusvāras on the line above (kiṃ, jñāpakaṃ, pratyekaṃ) they are clearly handwritten. Print: devāśca manuṣyāśce. Check again if in doubt."
+ },
+ {
+  "id": "p354-356-06",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "gatāvaṣṭama upapattibhāvo na prāpnoti",
+  "line": 12,
+  "comment": "Print: उपपत्तिभावो; a reader's pen stroke crosses the ā-sign (correction to bhavo)."
+ },
+ {
+  "id": "p354-356-08",
+  "page": 356,
+  "verdict": "print_other",
+  "print": "saṃtaterbalavatkuśalā°dhivāsanātprayogāśayaśuddhitaḥ",
+  "line": 25,
+  "footnote": "10. Y. kuśalamūlā°",
+  "comment": "Our transcription dropped the preceding words. Print has saṃtaterbalavatkuśalā[10]°dhivāsanāt; the reader added '-lamūlā- (Yaś. T.)' above. The proposal still adds 'mūla' (= Y.) but otherwise matches the print, so the only real change is kuśalā- -> kuśalamūlā-."
+ },
+ {
+  "id": "p357-359-02",
+  "page": 357,
+  "verdict": "print_other",
+  "print": "śloke tu dvayorgrahaṇaṃ srotaāpannasya paścātprahīṇe sati tatpratipakṣānāsravendriyasyānuktasiddhatvāt",
+  "line": 13,
+  "comment": "Print has स्यानुक्तसिद्धत्वात् (anukta), not 'āmukta' as in our transcription, so the proposal's 'anukta' is already printed. The proposal's 'lābha' (indriyalābhasya) is not in print, though the reader wrote '-lābha- (T., Yaś.)' above; adding it still changes Pradhan."
+ },
+ {
+  "id": "p357-359-03",
+  "page": 357,
+  "verdict": "print_as_transcribed",
+  "print": "nahi tasyaikaḥ prakāraḥ phalaṃ vighnayituṃ samarthaḥ/ ekavīcikasyeva dhātvanatikramāt/",
+  "line": 15,
+  "footnote": "3. Ms. °vīcikasyaiva; 4. Ms. dhātvatinati°",
+  "comment": "After samarthaḥ there is a light vertical stroke crossed by a horizontal pen stroke ('+'). Most likely a printed daṇḍa that the reader struck out; this cannot be fully certain from the scan. No comma after ekavīcikasyeva in print, only a pen tick. Proposal still changes Pradhan's punctuation."
+ },
+ {
+  "id": "p357-359-04",
+  "page": 357,
+  "verdict": "print_as_transcribed",
+  "print": "dve trīṇi vā kulāni saṃśritya parinirvāti",
+  "line": 17,
+  "footnote": "5. Y. saṃsṛtya",
+  "comment": "Proposal (=Y.) still changes Pradhan."
+ }
+]

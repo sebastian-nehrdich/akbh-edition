@@ -63,7 +63,8 @@ def _items():
             try: pg = int(str(it.get("pradhan_ref", "")).split(".")[0])
             except ValueError: pg = None
             yield {"tag": "ejima1989", "old": it["old"], "new": it["new"], "pradhan_page": pg, "stance": "emends", "quote": it.get("jp_quote", ""),
-                   "printed_page": it.get("jp_page", ""), "note": it.get("note", ""), "evidence": it.get("evidence", []), "kind": it.get("kind", "replace")}
+                   "printed_page": it.get("jp_page", ""), "note": it.get("note", ""), "evidence": it.get("evidence", []), "kind": it.get("kind", "replace"),
+                   "ctx": _ejima_ctx(it.get("jp_page"), it.get("note")) or _ejima_ctx_new(it.get("jp_page"), it["new"])}
     for f in sorted(glob.glob(f"{H}/data/akbh-pradhan-ocr/emend/ch9_lee/*.json")):
         try: x = json.load(open(f))
         except Exception: continue
@@ -73,8 +74,47 @@ def _items():
             if k in seen: continue
             seen.add(k)
             pg = (it.get("pages") or [None])[0]
-            yield {"tag": "lee2005", "old": it["old"], "new": it["new"], "pradhan_page": pg, "stance": "emends", "quote": it.get("jp_quote", ""),
-                   "printed_page": it.get("jp_page", ""), "note": it.get("note", ""), "evidence": it.get("evidence", []), "kind": it.get("kind", "replace")}
+            q = it.get("jp_quote", "")
+            yield {"tag": "lee2005", "old": it["old"], "new": it["new"], "pradhan_page": pg, "stance": "emends", "quote": q,
+                   "printed_page": it.get("jp_page", ""), "note": it.get("note", ""), "evidence": it.get("evidence", []), "kind": it.get("kind", "replace"),
+                   "ctx": q.split(":", 1)[1] if q.startswith("Lee's text") else ""}
+
+_SUP = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+def _ejima_ctx(jp_page, note):
+    """the words around Ejima's note marker in his own text (PDF page jp_page), to find the right place in Pradhan"""
+    try: t = open(f"{H}/data/akbh-pradhan-ocr/ejima/ocr/p{int(jp_page):03d}.txt").read()
+    except Exception: return ""
+    body = "\n".join(l for l in t.split("\n") if not re.match(r"\s*\(\d+\)", l))
+    m = f"⁽{str(note).strip().translate(_SUP)}⁾"
+    i = body.find(m)
+    if i < 0: return ""
+    j = body.find(m, i + 1); j = j if j > 0 else i
+    c = body[max(0, i - 70): j + 70]
+    return re.sub(r"⁽[⁰-⁹]+⁾|\(PR \d+\)|\([XZT] \w+\)|\s\d+\s", " ", c).replace("-\n", "").replace("\n", " ")
+
+def _ejima_ctx_new(jp_page, new):
+    """fallback: the words around Ejima's own reading on that page, if it occurs there once"""
+    lt = lambda x: re.sub(r"[^a-zāīūṛṝḷṃḥñṅṇṭḍśṣ]", "", x.lower())
+    try: t = open(f"{H}/data/akbh-pradhan-ocr/ejima/ocr/p{int(jp_page):03d}.txt").read()
+    except Exception: return ""
+    body = lt(re.sub(r"⁽[⁰-⁹]+⁾", "", "".join(l for l in t.split("\n") if not re.match(r"\s*\(\d+\)", l))))
+    n = lt(new)
+    if len(n) < 3 or body.count(n) != 1: return ""
+    i = body.find(n); return body[max(0, i - 60): i + len(n) + 60]
+
+_RES = f"{H}/data/akbh-emend/bench/placement/resolved.json"
+_RESOLVED = {(r["tag"], r["pradhan_page"], r["old"], r["new"]): r for r in (json.load(open(_RES)) if os.path.exists(_RES) else [])}
+
+def _pick(page_text, old, ctx):
+    """index of the occurrence of old in page_text whose surroundings best match ctx; None if not decidable"""
+    idx = [m.start() for m in re.finditer(re.escape(old), page_text)]
+    if len(idx) == 1: return idx[0]
+    if not ctx: return None
+    from rapidfuzz import fuzz
+    lt = lambda x: re.sub(r"[^a-zāīūṛṝḷṃḥñṅṇṭḍśṣ]", "", x.lower())
+    c = lt(ctx)
+    sc = sorted(((fuzz.partial_ratio(lt(page_text[max(0, i - 70): i + len(old) + 70]), c), i) for i in idx), reverse=True)
+    return sc[0][1] if sc[0][0] >= 70 and sc[0][0] - sc[1][0] >= 8 else None
 
 def ref_of(it):
     pp = str(it.get("printed_page") or "").strip()
@@ -93,11 +133,21 @@ def load(G, PAGE_OFF, P, LOG=print):
         old, new = it.get("old") or "", it.get("new") or ""
         try: pg = int(it.get("pradhan_page"))
         except Exception: bad["no page"] += 1; continue
+        if (it["tag"], pg, old, new) == ("ejima1989", 5, "ityete", "ete") and "vibhāṣikāḥ" in (it.get("quote") or ""):
+            old, new = "vaibhāṣikāḥ / ityete", "vaibhāṣikā iti // ete"   # checked on his printed page: he keeps iti and moves the daṇḍa
         if not old or old == new and not it.get("already"): bad["no change"] += 1; continue
         span = None
         for q in (pg, pg - 1, pg + 1, pg - 2, pg + 2):
             if q in P and P[q].count(old) >= 1:
-                i = P[q].find(old); span = (PAGE_OFF[q] + i, PAGE_OFF[q] + i + len(old)); pg = q; break
+                i = _pick(P[q], old, it.get("ctx", "")) if P[q].count(old) > 1 else P[q].find(old)
+                r = _RESOLVED.get((it["tag"], q, old, it["new"]))
+                if P[q].count(old) > 1 and r:   # decided on the scholar's printed page (bench/placement/resolved.json)
+                    if r.get("verdict") == "page": q = r["page"]
+                    occ = [m.start() for m in re.finditer(re.escape(old), P.get(q, ""))]
+                    i = occ[r["occurrence"] - 1] if r.get("verdict") in ("occurrence", "page") and len(occ) >= r["occurrence"] else None
+                if i is None: span = "ambiguous"; break
+                span = (PAGE_OFF[q] + i, PAGE_OFF[q] + i + len(old)); pg = q; break
+        if span == "ambiguous": bad["place not decidable"] += 1; LOG("  place not decidable:", it["tag"], pg, old, "->", new); continue
         if not span: bad["old not in text"] += 1; continue
         if it["tag"] != "nehrdich2026" and ortho(fold(old)) == ortho(fold(new)) and re.sub(r"\s", "", old) == re.sub(r"\s", "", new): bad["same letters"] += 1; continue
         cite, year, full = CITE.get(it["tag"], (it["tag"], 9999, it["tag"]))
@@ -129,6 +179,21 @@ def same(G, s1, n1, s2, n2):
 def top(g): return any(c.get("tag") == "nehrdich2026" and c["stance"] == "emends" for c in (g.get("credits") or g.get("prior") or []))
 def emends(g): return any(c["stance"] == "emends" for c in g["credits"])
 
+def _trim(G, p):
+    """the agents' proposal reduced to the words it actually changes (changes of spacing alone ignored): (start, end, new) in G, or None"""
+    import difflib
+    a, b = p["span"][0], p["span"][1]; old, new = G[a:b], p.get("proposed", "")
+    ops = [o for o in difflib.SequenceMatcher(None, old, new, autojunk=False).get_opcodes()
+           if o[0] != "equal" and (old[o[1]:o[2]] + new[o[3]:o[4]]).strip(" ")]
+    if not ops: return None
+    i, i2, j, j2 = ops[0][1], ops[-1][2], ops[0][3], ops[-1][4]
+    sp = lambda c: c in " /|"
+    while i > 0 and not sp(old[i-1]): i -= 1; j -= 1
+    while i2 < len(old) and not sp(old[i2]): i2 += 1; j2 += 1
+    if i == 0 and i2 == len(old): return None
+    if j < 0 or j2 > len(new) or old[:i].replace(" ", "") != new[:j].replace(" ", "") or old[i2:].replace(" ", "") != new[j2:].replace(" ", ""): return None   # spacing was changed inside the kept stretch: keep it whole
+    return (a + i, a + i2, new[j:j2])
+
 def attach(G, groups, apps, ch_of_page, LOG=print):
     """credits onto agreeing agent proposals. Returns (pseudo_apps for the text, apparatus-only notes, stats).
     Conflict at the same place: the agents' reading stays only if 'certain'; otherwise the earlier reading goes in."""
@@ -152,6 +217,12 @@ def attach(G, groups, apps, ch_of_page, LOG=print):
               "src": "prior", "prior": g["credits"], "span": (a, b, 100), "print": ""}
         if not emends(g):
             pa["confidence"] = "prior-note"; notes.append(pa); st["suggestion only (apparatus)"] += 1; continue
+        if over:   # an agents' entry over a wider stretch may change other words only: trim it to what it changes
+            for p in list(over):
+                t = _trim(G, p)
+                if t and not (t[0] < b and a < t[1]):
+                    p["span"] = (t[0], t[1]) + tuple(p["span"][2:]); p["proposed"] = t[2]; p["pradhan"] = G[t[0]:t[1]]
+                    over.remove(p); st["agents' entry trimmed, both readings in the text"] += 1
         if over:
             certain = [] if top(g) else [p for p in over if p.get("confidence") == "certain"]
             if certain:
@@ -166,9 +237,9 @@ def attach(G, groups, apps, ch_of_page, LOG=print):
     keep = []
     for p in pseudo:
         if keep and p["span"][0] < keep[-1]["span"][1] and top(p) and not top(keep[-1]):   # the editor's own reading wins
-            q = keep.pop(); p.setdefault("prior_alt_other", []).append({"reading": q["proposed"], "credits": q["prior"]}); keep.append(p); st["overlapping earlier readings merged"] += 1; continue
+            q = keep.pop(); p.setdefault("prior_alt_other", []).append({"reading": q["proposed"], "credits": q["prior"], "old": q["pradhan"]}); keep.append(p); st["overlapping earlier readings merged"] += 1; continue
         if keep and p["span"][0] < keep[-1]["span"][1]:
-            keep[-1].setdefault("prior_alt_other", []).append({"reading": p["proposed"], "credits": p["prior"]}); st["overlapping earlier readings merged"] += 1; continue
+            keep[-1].setdefault("prior_alt_other", []).append({"reading": p["proposed"], "credits": p["prior"], "old": p["pradhan"]}); st["overlapping earlier readings merged"] += 1; continue
         keep.append(p)
     LOG("earlier scholarship:", dict(st))
     return keep, notes, drop, st
