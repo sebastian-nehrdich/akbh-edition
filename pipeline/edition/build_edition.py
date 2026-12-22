@@ -481,11 +481,13 @@ for c in corrs:
     if h and all(q.get("src") == "prior" for q in h):
         # the fix was checked on the print: if the printed text over the entry is the scholar's own reading, the
         # "earlier emendation" only arose from our OCR (as above)
-        a0, b0 = c["span"]; same = True
-        for q in h:
-            x, y = q["span"][0], q["span"][1]; u0, u1 = min(a0, x), max(b0, y)
-            printed = G[u0:a0] + c["probably"] + G[b0:u1]; theirs = G[u0:x] + q.get("proposed", "") + G[y:u1]
-            if prior.ortho(prior.fold(printed)) != prior.ortho(prior.fold(theirs)): same = False
+        a0, b0 = c["span"]
+        u0, u1 = min([a0] + [q["span"][0] for q in h]), max([b0] + [q["span"][1] for q in h])
+        printed = G[u0:a0] + c["probably"] + G[b0:u1]; theirs = G[u0:u1]
+        for q in sorted(h, key=lambda q: -q["span"][0]):
+            if q in PNOTES: continue   # a note does not change the text
+            theirs = theirs[:q["span"][0] - u0] + q.get("proposed", "") + theirs[q["span"][1] - u0:]
+        same = prior.ortho(prior.fold(printed)) == prior.ortho(prior.fold(theirs)) and any(q in apps for q in h)
         if same:
             for q in h:
                 if q in apps: apps.remove(q)
