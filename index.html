@@ -140,13 +140,15 @@ aside.panel{background:#fff;border:1px solid var(--line);border-radius:6px;box-s
 .row{border-top:1px solid #f0f0f0}
 .crop .img{border-color:var(--line)}
 details.princ summary{color:var(--ink)}
+.unrev{font:13px/1.45 "Noto Sans",sans-serif;color:#7a4a00;border-left:2px solid #c98a2b;padding:4px 0 4px 10px;margin:6px 0 12px}
+.lede .rp{font-weight:600}
 </style>
 </head>
 <body>
 <div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"><span>MITRA Editions</span></div>
 <header class="top">
   <h1>Abhidharmakośabhāṣya: a working edition with apparatus</h1>
-  <p class="lede">The text is Pradhan's edition (1967), with every emendation that earlier scholars and our agents have proposed. Violet marks a reading first proposed by an earlier scholar (Ejima, Hirakawa, Sakurabe, Funahashi, Odani and others), green one first proposed by our agents. Every entry names everyone who proposed the reading, earliest first. Click a reading for its apparatus entry. Kārikās are set in bold. Switch on the Tibetan and Chinese columns to read the text synoptically. <a href="stats.html">What this edition contributes, in numbers</a>.</p>
+  <p class="lede"><span class="rp">Review pending.</span> This is a working draft. Every entry was prepared by AI agents, from the manuscript, the translations and the works of earlier scholars, and no editor has checked them yet. Please verify a reading against the sources before you rely on it. The text is Pradhan's edition (1967), with every emendation that earlier scholars and our agents have proposed. Violet marks a reading first proposed by an earlier scholar (Ejima, Hirakawa, Sakurabe, Funahashi, Odani and others), green one first proposed by our agents. Every entry names everyone who proposed the reading, earliest first. Click a reading for its apparatus entry. Kārikās are set in bold. Switch on the Tibetan and Chinese columns to read the text synoptically. <a href="stats.html">What this edition contributes, in numbers</a>.</p>
   <details class="princ"><summary>Editorial principles</summary><ol>
     <li>Base text. Pradhan's edition (1967), as transcribed. His page numbers are given throughout.</li>
     <li>Our proposals. They are marked in the text with their confidence (certain, probable, possible). The agents read the Sāṅkṛtyāyana manuscript photographs, the Tibetan translation (D4090), Xuanzang (T1558), Paramārtha (T1559), Saṅghabhadra (T1563) and Yaśomitra's Vyākhyā. No editor has reviewed them yet.</li>
@@ -241,7 +243,7 @@ function open(id){
   const a=APPS.get(id);if(!a)return;
   document.querySelectorAll('.e.on,.j.on').forEach(e=>e.classList.remove('on'));
   const el=document.querySelector(`.e[data-a="${CSS.escape(id)}"]`);el&&el.classList.add('on');
-  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${a.page}</h3>
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${a.page}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div>
   <div class="lemma">${esc(a.lem)}</div>${a.ej!==undefined?`<div class="prr"><del>${esc(a.ej)}</del> <span class="mute" style="font:13px 'Noto Sans'">Ejima</span></div>`:''}<div class="prr"><del>${esc(a.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
   <div class="tags"><span class="tag c-${esc(a.conf)}">${esc(a.src==='prior'?(a.conf==='prior-note'?'suggestion, not in the text':'earlier emendation'):a.conf)}</span>${a.src==='prior'?'':`<span class="tag">${esc(a.type)}</span>`}<span class="tag">${esc(a.id)}</span></div>
   ${a.print==='print-has-pradhan'?'<p class="nt mute" style="font-size:13px;margin:0">Checked against a second OCR of the 1967 print: Pradhan prints the rejected reading.</p>':a.print==='print-has-proposed'?'<p class="nt" style="font-size:13px;margin:0;color:var(--del)">Check the print: a second OCR of the 1967 print reads the proposed text here. This may be a slip in our transcription rather than in Pradhan, or the OCR may have read a pencil correction in the scanned copy.</p>':''}
@@ -260,7 +262,7 @@ function openJ(id){
   document.querySelectorAll('.e.on,.j.on').forEach(x=>x.classList.remove('on'));
   const el=document.querySelector(`.j[data-j="${CSS.escape(id)}"]`);el&&el.classList.add('on');
   const ag=e.agents.filter(a=>a.rel==='agree'),alt=e.agents.filter(a=>a.rel==='alt');
-  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${e.page}, ${e.conj?'agents (Ejima reads the same letters)':'Ejima'}</h3>
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${e.page}, ${e.conj?'agents (Ejima reads the same letters)':'Ejima'}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div>
   <div class="lemma" style="color:var(--sup)">${esc(e.lem)}</div><div class="prr"><del>${esc(e.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
   <div class="tags"><span class="tag">Ejima 1989</span>${ag.some(a=>a.src!=='prior')?'<span class="tag c-certain">agents found it independently</span>':''}${alt.length?'<span class="tag">agents propose otherwise</span>':''}</div>
   ${!e.agents.length?'<p class="why mute">Ejima\'s reading, established from the manuscript. Our agents made no proposal here.</p>':''}
@@ -271,8 +273,8 @@ function openJ(id){
 function openT(el){
   document.querySelectorAll('.e.on').forEach(e=>e.classList.remove('on'));
   const a=TAPPS.get(el.dataset.ta);
-  if(a){$('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix, Pradhan p. ${a.page}</h3><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">An agent proposed this as an emendation, but a second OCR of the 1967 print shows that Pradhan already prints it. So the error was in our transcription, not in Pradhan. The agent's evidence follows.</p>${a.crops.map(cropHtml).join('')}<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl><div class="why"><b>Argument.</b> ${esc(a.why)}</div>`;$('panel').classList.add('open');$('panel').scrollTop=0;return}
-  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix</h3><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">Our transcription of Pradhan's print misread this place. An agent flagged it, and two independent OCRs of the print confirm Pradhan's wording. This is not an emendation of Pradhan.</p>`;
+  if(a){$('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix, Pradhan p. ${a.page}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">An agent proposed this as an emendation, but a second OCR of the 1967 print shows that Pradhan already prints it. So the error was in our transcription, not in Pradhan. The agent's evidence follows.</p>${a.crops.map(cropHtml).join('')}<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl><div class="why"><b>Argument.</b> ${esc(a.why)}</div>`;$('panel').classList.add('open');$('panel').scrollTop=0;return}
+  $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">Our transcription of Pradhan's print misread this place. An agent flagged it, and two independent OCRs of the print confirm Pradhan's wording. This is not an emendation of Pradhan.</p>`;
   $('panel').classList.add('open');
 }
 async function load(ch,then){
