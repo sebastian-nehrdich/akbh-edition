@@ -38,6 +38,7 @@ h1{font:500 clamp(26px,3.4vw,36px)/1.2 "Noto Sans",system-ui,sans-serif;margin:0
 .tog input{width:18px;height:18px;accent-color:var(--acc)}
 .bar input[type=number]{width:6.5em;font:15px "Noto Sans";padding:7px 8px;min-height:40px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 .bar a.dl{margin-left:auto;font-size:14px;color:var(--acc);font-weight:600}
+.bar a.dl+a.dl{margin-left:14px}
 main{max-width:1500px;margin:0 auto;padding:0 max(4vw,16px) 80px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px}
 @media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.bar{position:static}.text{font-size:17px}.page{grid-template-columns:2.4em minmax(0,1fr);gap:0 8px}}
