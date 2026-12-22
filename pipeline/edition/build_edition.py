@@ -1,7 +1,7 @@
 """Build the AKBh edition: Pradhan 1967 base text + agent proposals as an apparatus.
 Outputs: edition/akbh_pradhan_apparatus.tei.xml, site/data/ch{1..9}.json, site/crops/*.jpg, edition/placement.tsv
 """
-import json, glob, os, re, unicodedata, html, datetime, collections
+import difflib, json, glob, os, re, unicodedata, html, datetime, collections
 from rapidfuzz import fuzz
 from PIL import Image
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -98,6 +98,8 @@ corrs = []
 TSV = {}
 for _f in glob.glob(f"{H}/data/akbh-emend/tscheck/results/c*.json"):
     for r in json.load(open(_f)): TSV[r["id"]] = r
+for _f in sorted(glob.glob(f"{H}/data/akbh-emend/tscheck/results/*_recheck.json")):   # rechecks win (p. 282-283 had the wrong image)
+    for r in json.load(open(_f)): TSV[r["id"]] = r
 TSE = {(e["page"], e["pradhan"]): e["id"] for e in (json.load(open(f"{H}/data/akbh-emend/tscheck/entries.json")) if os.path.exists(f"{H}/data/akbh-emend/tscheck/entries.json") else [])}
 TSST = collections.Counter()
 tsus = [dict(t) for t in tsus]
@@ -126,6 +128,49 @@ for t in tsus:
     if any(a < y and x < b for x, y in taken): TSST["applied: overlaps an entry"] += 1; continue
     TSST["applied: corrected"] += 1
     taken.append((a, b)); corrs.append({"span": (a, b), "base": G[a:b], "probably": prob, "page": pg, "chunk": t["chunk"]})
+# two OCRs of the printed pages (Argon and the MITRA OCR), voted word by word and checked on the print
+# (~/data/akbh-pradhan-ocr/heal/final.json, made by heal/finalize.py): silent transcription fixes, never over an entry
+HLST = collections.Counter(); HLMEET = []; HLSAME = []; HLEDGE = []
+def _clash(u0, u1): return any(u0 < x[1] and x[0] < u1 for x in taken) or any(u0 < c["span"][1] and c["span"][0] < u1 for c in corrs)
+def _add_edit(x0, x1, rep, pg):
+    """one edit as a fix of its own: the whole word, else the smallest span; never over an entry or another fix"""
+    w0, w1 = x0, x1
+    while w0 > 0 and not G[w0 - 1].isspace(): w0 -= 1
+    while w1 < len(G) and not G[w1].isspace(): w1 += 1
+    if _clash(w0, w1):
+        w0, w1 = x0, x1
+        if w0 == w1:
+            if not _clash(w0 - 1, w1): w0 -= 1
+            elif not _clash(w0, w1 + 1): w1 += 1
+        if w0 == w1 or _clash(w0, w1): return "left (no free span)"
+    corrs.append({"span": (w0, w1), "base": G[w0:w1], "probably": G[w0:x0] + rep + G[x1:w1], "page": pg, "chunk": "ocr-vote"})
+    return "applied"
+_hf = f"{H}/data/akbh-pradhan-ocr/heal/final.json"
+for t in (json.load(open(_hf)) if os.path.exists(_hf) else []):
+    pg, base, new = t["page"], unicodedata.normalize("NFC", t["base"]), unicodedata.normalize("NFC", t["new"])
+    if pg not in PAGES: HLST["no page"] += 1; continue
+    a = PAGE_OFF[pg] + t["start"]
+    if G[a:a + len(base)] != base:
+        a = PAGE_OFF[pg] + PAGES[pg].index(base) if PAGES[pg].count(base) == 1 else -1
+    if a < 0: HLST["place not found"] += 1; continue
+    b = a + len(base)
+    if any(a < y and x < b for x, y in [c["span"] for c in corrs]):
+        _c = [c for c in corrs if a < c["span"][1] and c["span"][0] < b][0]
+        HLST["same place as an earlier transcription fix" + (" (same reading)" if re.sub(r"\W", "", _c["probably"]) == re.sub(r"\W", "", new) else "")] += 1
+        HLSAME.append({"page": pg, "span": (a, b), "base": base, "new": new, "why": t["why"], "old_span": _c["span"], "old_base": _c["base"], "old_new": _c["probably"]})
+        # the earlier fix stays as it is; the new fix's other edits become small fixes of their own
+        def _ops(x0, x1, txt):
+            return [(x0 + i1, x0 + i2, txt[j1:j2]) for tg, i1, i2, j1, j2 in difflib.SequenceMatcher(None, G[x0:x1], txt, autojunk=False).get_opcodes() if tg != "equal"]
+        o0, o1 = _c["span"]; old_ops = _ops(o0, o1, _c["probably"])
+        for x0, x1, rep in _ops(a, b, new):
+            if any(x0 <= f[1] and f[0] <= x1 for f in old_ops) or (o0 <= x0 and x1 <= o1): continue
+            HLST["extra edit beside an earlier fix: " + _add_edit(x0, x1, rep, pg)] += 1
+        continue
+    if any(a < y and x < b for x, y in taken):
+        HLST["meets an entry"] += 1; HLMEET.append({"page": pg, "span": (a, b), "base": base, "new": new}); continue
+    taken.append((a, b)); corrs.append({"span": (a, b), "base": base, "probably": new, "page": pg, "chunk": "ocr-vote"})
+    HLST["applied (" + t["why"] + ")"] += 1
+print("two-OCR fixes:", dict(HLST)); json.dump(HLSAME, open(f"{H}/data/akbh-pradhan-ocr/heal/same_place.json", "w"), ensure_ascii=False, indent=1)
 for p in tfix: corrs.append({"span": p["span"][:2], "base": G[p["span"][0]:p["span"][1]], "probably": p.get("proposed", ""), "page": p["page"], "chunk": p["chunk"], "app": p})
 print("transcription suspects checked on the print:", dict(TSST))
 print(f"proposals {len(props)}: emendations {len(apps)}, print already has it {len(tfix)}, overlapping {len(clash)}, not found {len(unplaced)}; transcription corrections {len(corrs)}")
@@ -357,6 +402,43 @@ for p in list(apps):
         PCST[vd] += 1
         if vd == "print_as_transcribed": p["pc"] = 1
 print("print check:", dict(PCST))
+# two-OCR fixes inside agents' entries, edit by edit: inside an entry -> its Pradhan reading (the entry goes if the
+# print then has the agents' reading), outside every entry -> the text, across an entry edge -> left
+for m in HLMEET:
+    a, b = m["span"]
+    ops = [(a + i1, a + i2, m["new"][j1:j2]) for tg, i1, i2, j1, j2 in difflib.SequenceMatcher(None, G[a:b], m["new"], autojunk=False).get_opcodes() if tg != "equal"]
+    for x0, x1, rep in ops:
+        q = next((q for q in apps if q["span"][0] <= x0 and x1 <= q["span"][1]), None)
+        if q:
+            if q.get("print_fixed"): HLST["entry: already checked on the print, left"] += 1
+            else: q.setdefault("_heal", []).append((x0, x1, rep)); HLST["entry: edit inside an entry"] += 1
+            continue
+        if any(x0 < q["span"][1] and q["span"][0] < x1 + (x0 == x1) for q in apps): HLST["entry: edit across an entry edge, left"] += 1; continue
+        w0, w1 = x0, x1
+        while w0 > 0 and not G[w0 - 1].isspace(): w0 -= 1
+        while w1 < len(G) and not G[w1].isspace(): w1 += 1
+        _own = next((c for c in corrs if c.get("_ops") and c["span"][0] <= w0 and w1 <= c["span"][1]), None)
+        if _own:   # a second edit in a word already fixed here
+            _own["_ops"].append((x0, x1, rep)); u0, u1 = _own["span"]; txt = G[u0:u1]
+            for e0, e1, r in sorted(_own["_ops"], key=lambda e: -e[0]): txt = txt[:e0 - u0] + r + txt[e1 - u0:]
+            _own["probably"] = txt; HLST["entry: edit outside the entry, applied"] += 1; continue
+        _clash = lambda u0, u1: any(u0 < q["span"][1] and q["span"][0] < u1 for q in apps) or any(u0 < c["span"][1] and c["span"][0] < u1 for c in corrs)
+        if _clash(w0, w1):
+            w0, w1 = x0, x1   # smallest span; an insertion takes the letter before it, or after it
+            if w0 == w1:
+                if not _clash(w0 - 1, w1): w0 -= 1
+                elif not _clash(w0, w1 + 1): w1 += 1
+            if w0 == w1 or _clash(w0, w1): HLST["entry: edit next to an entry, left"] += 1; continue
+            HLST["entry: edit next to an entry, smallest span"] += 1
+        corrs.append({"span": (w0, w1), "base": G[w0:w1], "probably": G[w0:x0] + rep + G[x1:w1], "page": m["page"], "chunk": "ocr-vote", "_ops": [(x0, x1, rep)]}); HLST["entry: edit outside the entry, applied"] += 1
+for p in list(apps):
+    if p.get("_heal"):
+        x, y = p["span"][0], p["span"][1]; txt = G[x:y]
+        for x0, x1, rep in sorted(set(p.pop("_heal")), key=lambda e: -e[0]): txt = txt[:x0 - x] + rep + txt[x1 - x:]
+        if prior.ortho(prior.fold(txt)) == prior.ortho(prior.fold(p.get("proposed", ""))):
+            apps.remove(p); corrs.append({"span": (x, y), "base": G[x:y], "probably": p.get("proposed", ""), "page": p["page"], "chunk": "ocr-vote"}); HLST["entry: print already had the reading, entry removed"] += 1
+        else: p["pradhan"] = txt; p["print_fixed"] = True; p["pc"] = 1; HLST["entry: Pradhan's reading corrected, entry kept"] += 1
+print("two-OCR fixes in entries:", {k: v for k, v in HLST.items() if k.startswith("entry")}); json.dump(HLEDGE, open(f"{H}/data/akbh-pradhan-ocr/heal/edge_left.json", "w"), ensure_ascii=False, indent=1)
 print("transcription fixes from the Ejima check:", sum(1 for c in corrs if c.get("chunk") == "ejima-check"))
 DROPPED = [p for p in apps if p["id"] in DROP]
 apps = [p for p in apps if p["id"] not in DROP] + PSEUDO
@@ -380,12 +462,28 @@ _occ = sorted([(p["span"][0], p["span"][1], p) for p in apps] + [(n["span"][0], 
 CONFL = []
 def _hits(a, b): return [q for x, y, q in _occ if x < b and a < y or (x == y == a)]
 _keepc = []
+# recheck on the print (tscheck/recheck_result.json): where Pradhan's print already has the scholar's reading, the
+# "earlier emendation" only arose from our OCR: the entry goes, the transcription fix stays
+_RK = {}
+if os.path.exists(f"{H}/data/akbh-emend/tscheck/recheck_result.json"):
+    _rin = {x["id"]: x for x in json.load(open(f"{H}/data/akbh-emend/tscheck/recheck_scholars.json"))}
+    for r in json.load(open(f"{H}/data/akbh-emend/tscheck/recheck_result.json")):
+        x = _rin.get(r["id"])
+        if x: _RK[(x["page"], x["our_transcription"])] = r["verdict"]
+RKST = collections.Counter()
 for c in corrs:
     h = _hits(*c["span"])
+    if h and _RK.get((c["page"], c["base"])) == "print_has_scholar" and all(q.get("src") == "prior" for q in h):
+        for q in h:
+            if q in apps: apps.remove(q)
+            elif q in PNOTES: PNOTES.remove(q)
+        RKST["earlier entry was only our OCR: removed"] += 1; _keepc.append(c); continue
     if h:
         if any(q.get("src") == "prior" for q in h): CONFL.append({"page": c["page"], "our": c["base"], "print_check": c["probably"], "entry": [(q.get("pradhan"), q.get("proposed"), [x["cite"] for x in q.get("prior", [])]) for q in h]})
         continue
     _keepc.append(c)
+print("scholar conflicts rechecked on the print:", dict(RKST))
+_occ = sorted([(p["span"][0], p["span"][1], p) for p in apps] + [(n["span"][0], n["span"][1], n) for n in PNOTES])
 print(f"transcription fixes dropped where they meet an entry: {len(corrs) - len(_keepc)} (earlier scholars' entries: {len(CONFL)})")
 corrs = _keepc
 json.dump(CONFL, open(f"{H}/data/akbh-emend/tscheck/conflicts_with_scholars.json", "w"), ensure_ascii=False, indent=1)
