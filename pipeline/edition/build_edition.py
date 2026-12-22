@@ -503,6 +503,20 @@ _occ = sorted([(p["span"][0], p["span"][1], p) for p in apps] + [(n["span"][0], 
 print(f"transcription fixes dropped where they meet an entry: {len(corrs) - len(_keepc)} (earlier scholars' entries: {len(CONFL)})")
 corrs = _keepc
 json.dump(CONFL, open(f"{H}/data/akbh-emend/tscheck/conflicts_with_scholars.json", "w"), ensure_ascii=False, indent=1)
+# an earlier scholar's pure insertion right beside an entry that already makes the same insertion with the same credit
+_LL = lambda s: re.sub(r"[^a-zāīūṛṝḷḹṃḥñṅṇṭḍśṣ]", "", (s or "").lower())
+_dupins = []
+for p in apps:
+    if p.get("src") != "prior" or _LL(p.get("pradhan")) or not _LL(p.get("proposed")): continue
+    cites = {c.get("cite") for c in p.get("prior", [])}
+    for q in apps:
+        gap = G[q["span"][1]:p["span"][0]] if q["span"][1] <= p["span"][0] else G[p["span"][1]:q["span"][0]]
+        if q is p or len(gap) > 3 or _LL(gap): continue
+        added = _LL(q.get("proposed")).replace(_LL(q.get("pradhan")), "", 1)
+        if _LL(p["proposed"]) in added and cites & {c.get("cite") for c in q.get("prior", [])}:
+            _dupins.append(p["id"]); print("   dup", p["id"], p["span"], repr(p["proposed"]), "beside", q["id"], q["span"], repr(q.get("pradhan")), "->", repr(q.get("proposed"))); break
+apps = [p for p in apps if p["id"] not in _dupins]
+print("earlier scholars' insertions already made by the entry beside them:", _dupins)
 # ---------- assemble stream ----------
 _starts = collections.Counter()
 events = [(p["span"][0], p["span"][1], "app", p) for p in apps if p["span"][0] >= CH1_END] + [(n["span"][0], n["span"][1], "note", n) for n in PNOTES if n["span"][0] >= CH1_END] + [(c["span"][0], c["span"][1], "corr", c) for c in corrs if c["span"][0] >= CH1_END]
