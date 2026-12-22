@@ -470,7 +470,7 @@ if os.path.exists(f"{H}/data/akbh-emend/tscheck/recheck_result.json"):
     for r in json.load(open(f"{H}/data/akbh-emend/tscheck/recheck_result.json")):
         x = _rin.get(r["id"])
         if x: _RK[(x["page"], x["our_transcription"])] = r["verdict"]
-RKST = collections.Counter()
+RKST = collections.Counter(); RKLOG = []
 for c in corrs:
     h = _hits(*c["span"])
     if h and _RK.get((c["page"], c["base"])) == "print_has_scholar" and all(q.get("src") == "prior" for q in h):
@@ -478,11 +478,25 @@ for c in corrs:
             if q in apps: apps.remove(q)
             elif q in PNOTES: PNOTES.remove(q)
         RKST["earlier entry was only our OCR: removed"] += 1; _keepc.append(c); continue
+    if h and all(q.get("src") == "prior" for q in h):
+        # the fix was checked on the print: if the printed text over the entry is the scholar's own reading, the
+        # "earlier emendation" only arose from our OCR (as above)
+        a0, b0 = c["span"]; same = True
+        for q in h:
+            x, y = q["span"][0], q["span"][1]; u0, u1 = min(a0, x), max(b0, y)
+            printed = G[u0:a0] + c["probably"] + G[b0:u1]; theirs = G[u0:x] + q.get("proposed", "") + G[y:u1]
+            if prior.ortho(prior.fold(printed)) != prior.ortho(prior.fold(theirs)): same = False
+        if same:
+            for q in h:
+                if q in apps: apps.remove(q)
+                elif q in PNOTES: PNOTES.remove(q)
+            RKLOG.append({"page": c["page"], "our": c["base"], "print": c["probably"], "chunk": c.get("chunk"), "entries": [(q.get("pradhan"), q.get("proposed"), q.get("why", "")[:160]) for q in h]})
+            RKST["the print has the scholar's reading (checked fix): entry removed"] += 1; _keepc.append(c); continue
     if h:
         if any(q.get("src") == "prior" for q in h): CONFL.append({"page": c["page"], "our": c["base"], "print_check": c["probably"], "entry": [(q.get("pradhan"), q.get("proposed"), [x["cite"] for x in q.get("prior", [])]) for q in h]})
         continue
     _keepc.append(c)
-print("scholar conflicts rechecked on the print:", dict(RKST))
+print("scholar conflicts rechecked on the print:", dict(RKST)); json.dump(RKLOG, open(f"{H}/data/akbh-emend/tscheck/scholar_entries_removed_by_print.json", "w"), ensure_ascii=False, indent=1)
 _occ = sorted([(p["span"][0], p["span"][1], p) for p in apps] + [(n["span"][0], n["span"][1], n) for n in PNOTES])
 print(f"transcription fixes dropped where they meet an entry: {len(corrs) - len(_keepc)} (earlier scholars' entries: {len(CONFL)})")
 corrs = _keepc
