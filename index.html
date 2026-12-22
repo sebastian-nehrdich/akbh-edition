@@ -196,7 +196,7 @@ let META=null,CH=null,cur=0;const APPS=new Map(),TAPPS=new Map();
 const show=()=>new Set([...document.querySelectorAll('.tog input[data-c]')].filter(i=>i.checked).map(i=>i.dataset.c));
 function zh(s){return /[\u4e00-\u9fff]/.test(s)?`<span class="zh">${esc(s)}</span>`:esc(s)}
 const SHORT={MS:'MS',Tib:'Tib',T1558:'Xz',T1559:'Pm',T1563:'Sbh','Yaś':'Yś'};
-const DV_='202612230152';
+const DV_='202612230202';
 const DV={a:'अ',ā:'आ',i:'इ',ī:'ई',u:'उ',ū:'ऊ',ṛ:'ऋ',ṝ:'ॠ',ḷ:'ऌ',ḹ:'ॡ',e:'ए',ai:'ऐ',o:'ओ',au:'औ'},
 DM={a:'',ā:'ा',i:'ि',ī:'ी',u:'ु',ū:'ू',ṛ:'ृ',ṝ:'ॄ',ḷ:'ॢ',ḹ:'ॣ',e:'े',ai:'ै',o:'ो',au:'ौ'},
 DC={k:'क',kh:'ख',g:'ग',gh:'घ',ṅ:'ङ',c:'च',ch:'छ',j:'ज',jh:'झ',ñ:'ञ',ṭ:'ट',ṭh:'ठ',ḍ:'ड',ḍh:'ढ',ṇ:'ण',t:'त',th:'थ',d:'द',dh:'ध',n:'न',p:'प',ph:'फ',b:'ब',bh:'भ',m:'म',y:'य',r:'र',l:'ल',v:'व',ś:'श',ṣ:'ष',s:'स',h:'ह'};

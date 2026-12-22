@@ -55,7 +55,8 @@
   "page": 5,
   "verdict": "print_has_proposed",
   "print": "cakṣuḥśrotraghrāṇajihvākāyendriyāṇi",
-  "line": 21
+  "line": 21,
+  "comment": ""
  },
  {
   "id": "t005-0007",
@@ -152,7 +153,8 @@
   "page": 10,
   "verdict": "print_has_proposed",
   "print": "strīpuruṣamitrāmitrasukha",
-  "line": 16
+  "line": 16,
+  "comment": ""
  },
  {
   "id": "t011-0018",
@@ -167,7 +169,8 @@
   "page": 11,
   "verdict": "print_has_proposed",
   "print": "atastadāśrayaprasiddhyarthaṃ",
-  "line": 26
+  "line": 26,
+  "comment": ""
  },
  {
   "id": "t011-0020",
@@ -301,7 +304,8 @@
   "page": 14,
   "verdict": "print_has_proposed",
   "print": "paramāṇureko dhāturekamāyatanamekaḥ",
-  "line": 6
+  "line": 6,
+  "comment": ""
  },
  {
   "id": "t015-0036",
@@ -365,7 +369,8 @@
   "page": 18,
   "verdict": "print_has_proposed",
   "print": "kilākāśadhāturālokatamaḥsvabhāvo",
-  "line": 15
+  "line": 15,
+  "comment": ""
  },
  {
   "id": "t018-0045",
@@ -495,7 +500,8 @@
   "page": 25,
   "verdict": "print_has_proposed",
   "print": "nendriyāṇyacchatvānmaṇiprabhāvat",
-  "line": 2
+  "line": 2,
+  "comment": ""
  },
  {
   "id": "t026-0061",
@@ -527,7 +533,8 @@
   "page": 28,
   "verdict": "print_has_proposed",
   "print": "tatsabhāgaṃ cakṣuḥ",
-  "line": 4
+  "line": 4,
+  "comment": ""
  },
  {
   "id": "t028-0065",
@@ -601,7 +608,8 @@
   "page": 30,
   "verdict": "print_has_proposed",
   "print": "atītatvāt",
-  "line": 19
+  "line": 19,
+  "comment": ""
  },
  {
   "id": "t031-0077",
@@ -900,7 +908,8 @@
   "page": 42,
   "verdict": "print_has_proposed",
   "print": "duḥkhadaurmanasyendriye",
-  "line": 19
+  "line": 19,
+  "comment": ""
  },
  {
   "id": "t042-0110",
@@ -965,7 +974,8 @@
   "page": 45,
   "verdict": "print_has_proposed",
   "print": "daurmanasyena saṃprayuktaṃ",
-  "line": 6
+  "line": 6,
+  "comment": ""
  },
  {
   "id": "t045-0118",
@@ -1293,7 +1303,8 @@
   "verdict": "print_has_proposed",
   "print": "nirudhyante” iti /",
   "line": 13,
-  "footnote": "4. MS. ityaprajānan."
+  "footnote": "4. MS. ityaprajānan.",
+  "comment": ""
  },
  {
   "id": "t059-0158",
@@ -1436,7 +1447,8 @@
   "verdict": "print_has_proposed",
   "print": "kuśalaivāsaṃjñisamāpattiḥ",
   "line": 10,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t071-0174",
@@ -2010,7 +2022,8 @@
   "page": 95,
   "verdict": "print_has_proposed",
   "print": "mattahastī",
-  "line": 3
+  "line": 3,
+  "comment": ""
  },
  {
   "id": "t096-0240",
@@ -2034,7 +2047,8 @@
   "page": 97,
   "verdict": "print_has_proposed",
   "print": "vipākajāḥ sarvatragahetuṃ",
-  "line": 19
+  "line": 19,
+  "comment": ""
  },
  {
   "id": "t097-0245",
@@ -2140,14 +2154,16 @@
   "page": 101,
   "verdict": "print_has_proposed",
   "print": "caturbhiścittacaittā hi",
-  "line": 7
+  "line": 7,
+  "comment": ""
  },
  {
   "id": "t101-0257",
   "page": 101,
   "verdict": "print_has_proposed",
   "print": "pūrvotpannāḥ samānabhūmikāḥ",
-  "line": 13
+  "line": 13,
+  "comment": ""
  },
  {
   "id": "t102-0258",
@@ -2203,7 +2219,8 @@
   "page": 105,
   "verdict": "print_has_proposed",
   "print": "adharadhātukāni",
-  "line": 5
+  "line": 5,
+  "comment": ""
  },
  {
   "id": "t105-0266",
@@ -2243,7 +2260,8 @@
   "page": 106,
   "verdict": "print_has_proposed",
   "print": "kasya katamatsamanantaram",
-  "line": 16
+  "line": 16,
+  "comment": ""
  },
  {
   "id": "t106-0275",
@@ -2284,7 +2302,8 @@
   "page": 108,
   "verdict": "print_has_proposed",
   "print": "yadā cintayitumārabhante",
-  "line": 26
+  "line": 26,
+  "comment": ""
  },
  {
   "id": "t109-0276",
@@ -2415,7 +2434,8 @@
   "page": 113,
   "verdict": "print_has_proposed",
   "print": "dhyānārūpyeṣu",
-  "line": 18
+  "line": 18,
+  "comment": ""
  },
  {
   "id": "t113-0292",
@@ -2628,7 +2648,8 @@
   "page": 123,
   "verdict": "print_has_proposed",
   "print": "antarābhavānāmapyanyonyaṃ",
-  "line": 25
+  "line": 25,
+  "comment": ""
  },
  {
   "id": "t124-0321",
@@ -2651,7 +2672,8 @@
   "page": 125,
   "verdict": "print_has_proposed",
   "print": "maheśākhyaḥ",
-  "line": 20
+  "line": 20,
+  "comment": ""
  },
  {
   "id": "t126-0319",
@@ -2757,7 +2779,8 @@
   "page": 130,
   "verdict": "print_has_proposed",
   "print": "kalalaṃ prathamaṃ bhavati",
-  "line": 1
+  "line": 1,
+  "comment": ""
  },
  {
   "id": "t130-0334",
@@ -2788,14 +2811,16 @@
   "page": 130,
   "verdict": "print_has_proposed",
   "print": "sa taiḥ kāyasya",
-  "line": 19
+  "line": 19,
+  "comment": ""
  },
  {
   "id": "t130-0338",
   "page": 130,
   "verdict": "print_has_proposed",
   "print": "taddhetukāni punaḥ",
-  "line": 21
+  "line": 21,
+  "comment": ""
  },
  {
   "id": "t131-0339",
@@ -2842,7 +2867,8 @@
   "page": 136,
   "verdict": "print_has_proposed",
   "print": "hetuphalabhāvāt",
-  "line": 10
+  "line": 10,
+  "comment": ""
  },
  {
   "id": "t136-0345",
@@ -2874,7 +2900,8 @@
   "page": 139,
   "verdict": "print_has_proposed",
   "print": "asyotpādādidamutpadyata ityanenaivobhaya",
-  "line": 8
+  "line": 8,
+  "comment": ""
  },
  {
   "id": "t139-0353",
@@ -3003,7 +3030,8 @@
   "page": 146,
   "verdict": "print_has_proposed",
   "print": "punaraṣṭādaśa",
-  "line": 23
+  "line": 23,
+  "comment": ""
  },
  {
   "id": "t146-0365",
@@ -3069,7 +3097,8 @@
   "page": 151,
   "verdict": "print_has_proposed",
   "print": "antarābhavādayaḥ kuśalakliṣṭāvyākṛtāḥ",
-  "line": 24
+  "line": 24,
+  "comment": ""
  },
  {
   "id": "t152-0373",
@@ -3100,7 +3129,8 @@
   "page": 154,
   "verdict": "print_has_proposed",
   "print": "pūrvakau hi dvau dhātrīsthānīyau",
-  "line": 15
+  "line": 15,
+  "comment": ""
  },
  {
   "id": "t155-0377",
@@ -3222,7 +3252,8 @@
   "page": 163,
   "verdict": "print_has_proposed",
   "print": "avīcipārśveṣvityapare",
-  "line": 9
+  "line": 9,
+  "comment": ""
  },
  {
   "id": "t164-0392",
@@ -3758,14 +3789,16 @@
   "page": 192,
   "verdict": "print_has_proposed",
   "print": "svabhāvataścedvākkarmaikaṃ prāpnoti",
-  "line": 13
+  "line": 13,
+  "comment": ""
  },
  {
   "id": "t192-0457",
   "page": 192,
   "verdict": "print_has_proposed",
   "print": "samutthānataścenmanaskarmaikaṃ prāpnoti",
-  "line": 13
+  "line": 13,
+  "comment": ""
  },
  {
   "id": "t193-0458",
@@ -3781,7 +3814,8 @@
   "page": 193,
   "verdict": "print_has_proposed",
   "print": "na yuktaṃ tasyaivānyathātvam",
-  "line": 9
+  "line": 9,
+  "comment": ""
  },
  {
   "id": "t193-0460",
@@ -3830,7 +3864,8 @@
   "page": 196,
   "verdict": "print_has_proposed",
   "print": "tasya karmaṇo'kṛtatvāt",
-  "line": 17
+  "line": 17,
+  "comment": ""
  },
  {
   "id": "t196-0466",
@@ -4094,7 +4129,8 @@
   "page": 210,
   "verdict": "print_has_proposed",
   "print": "bhavatyanyeṣvatītayā'pi",
-  "line": 17
+  "line": 17,
+  "comment": ""
  },
  {
   "id": "t211-0498",
@@ -4174,7 +4210,8 @@
   "page": 214,
   "verdict": "print_has_proposed",
   "print": "nṛtyagītavāditraṃ",
-  "line": 14
+  "line": 14,
+  "comment": ""
  },
  {
   "id": "t214-0508",
@@ -4302,7 +4339,8 @@
   "page": 221,
   "verdict": "print_has_proposed",
   "print": "mṛdunaivāsaṃvareṇa",
-  "line": 10
+  "line": 10,
+  "comment": ""
  },
  {
   "id": "t221-0524",
@@ -4352,7 +4390,8 @@
   "page": 222,
   "verdict": "print_has_proposed",
   "print": "pratyākhyānādāśayataḥ",
-  "line": 20
+  "line": 20,
+  "comment": ""
  },
  {
   "id": "t222-0530",
@@ -4412,7 +4451,8 @@
   "verdict": "print_has_proposed",
   "print": "tenāsaṃvaraśchidyate",
   "line": 5,
-  "footnote": "3. D. tyājyate"
+  "footnote": "3. D. tyājyate",
+  "comment": ""
  },
  {
   "id": "t225-0537",
@@ -4452,7 +4492,8 @@
   "page": 227,
   "verdict": "print_has_proposed",
   "print": "kāmarūpadhātūpapannānāmapyasti",
-  "line": 2
+  "line": 2,
+  "comment": ""
  },
  {
   "id": "t227-0542",
@@ -4737,7 +4778,8 @@
   "page": 242,
   "verdict": "print_has_proposed",
   "print": "avijñaptiśca",
-  "line": 4
+  "line": 4,
+  "comment": ""
  },
  {
   "id": "t242-0577",
@@ -4835,7 +4877,8 @@
   "verdict": "print_has_proposed",
   "print": "nāṭye ca naṭāḥ",
   "line": 5,
-  "footnote": "4. MS. naṭaḥ"
+  "footnote": "4. MS. naṭaḥ",
+  "comment": ""
  },
  {
   "id": "t248-0589",
@@ -4900,7 +4943,8 @@
   "page": 250,
   "verdict": "print_has_proposed",
   "print": "astidṛṣṭirvā",
-  "line": 14
+  "line": 14,
+  "comment": ""
  },
  {
   "id": "t250-0597",
@@ -4924,7 +4968,8 @@
   "page": 251,
   "verdict": "print_has_proposed",
   "print": "karmapathairyāvat",
-  "line": 20
+  "line": 20,
+  "comment": ""
  },
  {
   "id": "t251-0600",
@@ -4932,7 +4977,8 @@
   "verdict": "print_has_proposed",
   "print": "ekenāṣṭābhiḥ pañcabhiśca",
   "line": 22,
-  "footnote": "14. MS ekā seems to be corrected into eke."
+  "footnote": "14. MS ekā seems to be corrected into eke.",
+  "comment": ""
  },
  {
   "id": "t252-0601",
@@ -4957,7 +5003,8 @@
   "page": 252,
   "verdict": "print_has_proposed",
   "print": "bhāvānnādattādāna",
-  "line": 15
+  "line": 15,
+  "comment": ""
  },
  {
   "id": "t252-0604",
@@ -5013,7 +5060,8 @@
   "page": 255,
   "verdict": "print_has_proposed",
   "print": "mithyāviṣayaparibhogāt",
-  "line": 14
+  "line": 14,
+  "comment": ""
  },
  {
   "id": "t256-0611",
@@ -5037,7 +5085,8 @@
   "verdict": "print_has_proposed",
   "print": "avyākṛtayordṛṣṭyorniḥṣyanda-",
   "line": 14,
-  "footnote": "4. Y. duḥkhādidarśanaheyāḥ (on preceding word)"
+  "footnote": "4. Y. duḥkhādidarśanaheyāḥ (on preceding word)",
+  "comment": ""
  },
  {
   "id": "t257-0614",
@@ -5134,7 +5183,8 @@
   "page": 260,
   "verdict": "print_has_proposed",
   "print": "asāmagrī nāma cittaviprayuktaḥ",
-  "line": 18
+  "line": 18,
+  "comment": ""
  },
  {
   "id": "t260-0626",
@@ -5325,7 +5375,8 @@
   "page": 271,
   "verdict": "print_has_proposed",
   "print": "kathaṃ saṃcetanataḥ",
-  "line": 20
+  "line": 20,
+  "comment": ""
  },
  {
   "id": "t271-0649",
@@ -5374,7 +5425,8 @@
   "page": 275,
   "verdict": "print_has_proposed",
   "print": "dharmāṇām",
-  "line": 7
+  "line": 7,
+  "comment": ""
  },
  {
   "id": "t278-0655",
@@ -5762,14 +5814,16 @@
   "page": 300,
   "verdict": "print_has_proposed",
   "print": "santamevāstīti",
-  "line": 13
+  "line": 13,
+  "comment": ""
  },
  {
   "id": "t300-0702",
   "page": 300,
   "verdict": "print_has_proposed",
   "print": "anuttaraṃ cānuttarata",
-  "line": 18
+  "line": 18,
+  "comment": ""
  },
  {
   "id": "t300-0703",
@@ -5777,7 +5831,8 @@
   "verdict": "print_has_proposed",
   "print": "phalotpattiṃ varṇayanti",
   "line": 20,
-  "footnote": "16. Ms. kālotpattiṃ"
+  "footnote": "16. Ms. kālotpattiṃ",
+  "comment": ""
  },
  {
   "id": "t301-0708",
@@ -6137,7 +6192,8 @@
   "verdict": "print_has_proposed",
   "print": "maulārūpyatrayasya ca",
   "line": 1,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t325-0748",
@@ -6181,7 +6237,8 @@
   "verdict": "print_has_proposed",
   "print": "dharmākhyam",
   "line": 9,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t392-0753",
@@ -6216,7 +6273,8 @@
   "verdict": "print_has_proposed",
   "print": "na dharmānvayadhīpakṣyamanyo'nyaṃ",
   "line": 12,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t393-0757",
@@ -6233,7 +6291,8 @@
   "verdict": "print_has_proposed",
   "print": "kathamanāsraveṇa",
   "line": 11,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t394-0759",
@@ -6241,7 +6300,8 @@
   "verdict": "print_has_proposed",
   "print": "samudayajñānaṃ",
   "line": 15,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t394-0760",
@@ -6276,7 +6336,8 @@
   "verdict": "print_has_proposed",
   "print": "saṃyogasarāgatayā sarāgam",
   "line": 13,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t396-0764",
@@ -6293,7 +6354,8 @@
   "verdict": "print_has_proposed",
   "print": "evamavyupaśāntaṃ",
   "line": 7,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t397-0766",
@@ -6391,7 +6453,8 @@
   "verdict": "print_has_proposed",
   "print": "pratisaraṇārthena",
   "line": 10,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t400-0777",
@@ -6399,7 +6462,8 @@
   "verdict": "print_has_proposed",
   "print": "vyākhyānamanekaparyāyaḥ",
   "line": 13,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t400-0778",
@@ -6452,7 +6516,8 @@
   "verdict": "print_has_proposed",
   "print": "kāmadhātau yāvadbhavāgre",
   "line": 10,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t403-0783",
@@ -6504,7 +6569,8 @@
   "page": 405,
   "verdict": "print_has_proposed",
   "print": "ekaikajñānavṛddhirasya",
-  "line": 14
+  "line": 14,
+  "comment": ""
  },
  {
   "id": "t405-0789",
@@ -6521,14 +6587,16 @@
   "verdict": "print_has_proposed",
   "print": "mārgasatyasya pūrvaṃ laukikena",
   "line": 9,
-  "footnote": "2. Y. mārgasya"
+  "footnote": "2. Y. mārgasya",
+  "comment": ""
  },
  {
   "id": "t407-0792",
   "page": 407,
   "verdict": "print_has_proposed",
   "print": "evaṃ tu necchanti vaibhāṣikāḥ",
-  "line": 1
+  "line": 1,
+  "comment": ""
  },
  {
   "id": "t407-0793",
@@ -6575,7 +6643,8 @@
   "page": 409,
   "verdict": "print_has_proposed",
   "print": "kiṃcidanāgataṃ",
-  "line": 20
+  "line": 20,
+  "comment": ""
  },
  {
   "id": "t410-0799",
@@ -6650,7 +6719,8 @@
   "page": 413,
   "verdict": "print_has_proposed",
   "print": "yaddaśānāṃ prākṛtahastināṃ",
-  "line": 12
+  "line": 12,
+  "comment": ""
  },
  {
   "id": "t413-0808",
@@ -6665,14 +6735,16 @@
   "page": 413,
   "verdict": "print_has_proposed",
   "print": "yathā tu bahutaraṃ tathā",
-  "line": 14
+  "line": 14,
+  "comment": ""
  },
  {
   "id": "t413-0810",
   "page": 413,
   "verdict": "print_has_proposed",
   "print": "nāgagranthiśaṅkalāśaṅkusaṃdhayaśca",
-  "line": 7
+  "line": 7,
+  "comment": ""
  },
  {
   "id": "t413-0811",
@@ -6722,7 +6794,8 @@
   "page": 415,
   "verdict": "print_has_proposed",
   "print": "sarvatrajñānaṃ sarvathājñānam",
-  "line": 22
+  "line": 22,
+  "comment": ""
  },
  {
   "id": "t415-0817",
@@ -6737,7 +6810,8 @@
   "page": 416,
   "verdict": "print_has_proposed",
   "print": "āyurutsargādhiṣṭhāna",
-  "line": 3
+  "line": 3,
+  "comment": ""
  },
  {
   "id": "t416-0820",
@@ -6753,7 +6827,8 @@
   "verdict": "print_has_proposed",
   "print": "kaścidevārhan",
   "line": 2,
-  "footnote": "1. Ms. looks like kaścidevāhaṃ na"
+  "footnote": "1. Ms. looks like kaścidevāhaṃ na",
+  "comment": ""
  },
  {
   "id": "t417-0821",
@@ -6769,7 +6844,8 @@
   "verdict": "print_has_proposed",
   "print": "sarvadharmāścedarthā",
   "line": 5,
-  "footnote": "2. Y. 'rtho"
+  "footnote": "2. Y. 'rtho",
+  "comment": ""
  },
  {
   "id": "t419-0823",
@@ -6800,7 +6876,8 @@
   "page": 420,
   "verdict": "print_has_proposed",
   "print": "vikalābhirna tallābhī",
-  "line": 3
+  "line": 3,
+  "comment": ""
  },
  {
   "id": "t420-0827",
@@ -6823,7 +6900,8 @@
   "page": 421,
   "verdict": "print_has_proposed",
   "print": "ṛddhiśrotramanaḥpūrvajanmacyutyudayakṣaye",
-  "line": 6
+  "line": 6,
+  "comment": ""
  },
  {
   "id": "t421-0830",
@@ -6864,7 +6942,8 @@
   "page": 422,
   "verdict": "print_has_proposed",
   "print": "laghutvaśabdālokamanasikaraṇaṃ",
-  "line": 11
+  "line": 11,
+  "comment": ""
  },
  {
   "id": "t422-0835",
@@ -6872,7 +6951,8 @@
   "verdict": "print_has_proposed",
   "print": "ṛddhyabhijñā",
   "line": 13,
-  "footnote": "8. Ms. yat bhūmikā (for preceding word)"
+  "footnote": "8. Ms. yat bhūmikā (for preceding word)",
+  "comment": ""
  },
  {
   "id": "t422-0836",
@@ -6922,14 +7002,16 @@
   "verdict": "print_has_proposed",
   "print": "tatsaṃtānasamudbhavāt",
   "line": 3,
-  "footnote": "2. Ms. samutbhavāt"
+  "footnote": "2. Ms. samutbhavāt",
+  "comment": ""
  },
  {
   "id": "t424-0842",
   "page": 424,
   "verdict": "print_has_proposed",
   "print": "naiva tu te śaikṣyau nāśaikṣyau",
-  "line": 4
+  "line": 4,
+  "comment": ""
  },
  {
   "id": "t424-0843",
@@ -6953,7 +7035,8 @@
   "page": 426,
   "verdict": "print_has_proposed",
   "print": "dvyāyatanaṃ nirmiṇotītyapare",
-  "line": 5
+  "line": 5,
+  "comment": ""
  },
  {
   "id": "t426-0845",
@@ -7035,7 +7118,8 @@
   "page": 433,
   "verdict": "print_has_proposed",
   "print": "yuganaddhavāhitvād",
-  "line": 10
+  "line": 10,
+  "comment": ""
  },
  {
   "id": "t433-0855",
@@ -7091,7 +7175,8 @@
   "page": 435,
   "verdict": "print_has_proposed",
   "print": "atikramya rūpāṇyārūpyāḥ",
-  "line": 8
+  "line": 8,
+  "comment": ""
  },
  {
   "id": "t435-0863",
@@ -7115,14 +7200,16 @@
   "page": 437,
   "verdict": "print_has_proposed",
   "print": "anāsravaṃ nāsti",
-  "line": 1
+  "line": 1,
+  "comment": ""
  },
  {
   "id": "t437-0866",
   "page": 437,
   "verdict": "print_has_proposed",
   "print": "lokottaramanāsravam",
-  "line": 12
+  "line": 12,
+  "comment": ""
  },
  {
   "id": "t437-0867",
@@ -7250,7 +7337,8 @@
   "page": 445,
   "verdict": "print_has_proposed",
   "print": "kathaṃ vyutkrāntakasamāpattirutpadyate",
-  "line": 16
+  "line": 16,
+  "comment": ""
  },
  {
   "id": "t446-0883",
@@ -7331,7 +7419,8 @@
   "page": 452,
   "verdict": "print_has_proposed",
   "print": "apramāṇasattvālambanatvāt",
-  "line": 5
+  "line": 5,
+  "comment": ""
  },
  {
   "id": "t452-0893",
@@ -7535,7 +7624,8 @@
   "verdict": "print_has_proposed",
   "print": "kiṃ tāvatskandhānupalabhya",
   "line": 3,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t463-0916",
@@ -7552,7 +7642,8 @@
   "verdict": "print_has_proposed",
   "print": "hetū rūpāṇi",
   "line": 11,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t464-0920",
@@ -7569,7 +7660,8 @@
   "verdict": "print_has_proposed",
   "print": "sukhaṃ",
   "line": 5,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t465-0922",
@@ -7586,7 +7678,8 @@
   "verdict": "print_has_proposed",
   "print": "paśyantaḥ paudgalikā",
   "line": 8,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t465-0924",
@@ -7594,7 +7687,8 @@
   "verdict": "print_has_proposed",
   "print": "āyuṣmānevaṃnāmā",
   "line": 14,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t465-0925",
@@ -7602,7 +7696,8 @@
   "verdict": "print_has_proposed",
   "print": "evaṃgotra",
   "line": 14,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t465-0926",
@@ -7610,7 +7705,8 @@
   "verdict": "print_has_proposed",
   "print": "dvādaśāyatanānī\"ti",
   "line": 18,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t465-0927",
@@ -7627,7 +7723,8 @@
   "verdict": "print_has_proposed",
   "print": "kṣudrake'pi",
   "line": 5,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t466-0929",
@@ -7671,7 +7768,8 @@
   "verdict": "print_has_proposed",
   "print": "dṛṣṭāntaṃ karoti",
   "line": 1,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t469-0934",
@@ -7679,7 +7777,8 @@
   "verdict": "print_has_proposed",
   "print": "kathamanyatvaṃ nocyate",
   "line": 6,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t469-0935",
@@ -7696,7 +7795,8 @@
   "verdict": "print_has_proposed",
   "print": "sa jīvastaccharīramanyo veti",
   "line": 9,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t469-0937",
@@ -7704,7 +7804,8 @@
   "verdict": "print_has_proposed",
   "print": "sa ca kasmiṃścinnāstīti",
   "line": 9,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t469-0938",
@@ -7730,7 +7831,8 @@
   "verdict": "print_has_proposed",
   "print": "kaścidāmravṛkṣo'stītyāha",
   "line": 19,
-  "footnote": ""
+  "footnote": "",
+  "comment": ""
  },
  {
   "id": "t469-0941",
@@ -7875,5 +7977,1926 @@
   "line": 7,
   "footnote": "",
   "comment": "Printed daṇḍa crossed by a reader's horizontal pen stroke, making it look like '+'."
+ },
+ {
+  "id": "t327-6000",
+  "page": 327,
+  "verdict": "print_has_proposed",
+  "print": "satyānyuktāni catvāri kvoktāni",
+  "line": 12,
+  "comment": "Print reads क्वोक्तानि (kvoktāni); 'kvotkāni' is an OCR slip. 'satyāny uktāni catvāri' is the kārikā line (l.11), 'kvoktāni' opens the commentary on l.12: no printed daṇḍa after catvāri, only a pencil comma by the reader; the proposal's '/' stands for the verse/prose break."
+ },
+ {
+  "id": "t327-6001",
+  "page": 327,
+  "verdict": "print_as_transcribed",
+  "print": "tathaivetipradarśanārthastathāśabdaḥ",
+  "line": 17,
+  "comment": "Spacing only: print runs the words together as transcribed; the proposal changes no letter."
+ },
+ {
+  "id": "t328-6002",
+  "page": 328,
+  "verdict": "print_other",
+  "print": "abhisaṃbodha iṇo bodhanārthatvāt",
+  "line": 11,
+  "comment": "Print has no visarga and no daṇḍa after abhisaṃbodha; the apostrophe in our transcription is a pencil stroke by the reader. The proposal (abhisaṃbodhaḥ / iṇo) still emends Pradhan (adds visarga + daṇḍa)."
+ },
+ {
+  "id": "t328-6003",
+  "page": 328,
+  "verdict": "print_has_proposed",
+  "print": "hetubhūtāḥ samudayasatyam",
+  "line": 13,
+  "comment": "Print clearly समुदयसत्यम्; samudāya- was an OCR slip, not a Pradhan misprint."
+ },
+ {
+  "id": "t328-6004",
+  "page": 328,
+  "verdict": "print_has_proposed",
+  "print": "kasmādanāsrava eva na sāsravaḥ",
+  "line": 11,
+  "comment": "The mark between eva and na is a pencil tick; pencil brackets around the sentence."
+ },
+ {
+  "id": "t329-6005",
+  "page": 329,
+  "verdict": "print_has_proposed",
+  "print": "evaṃ tarhi mārgasyāpi",
+  "line": 17,
+  "footnote": "5. Y. mārge'pi",
+  "comment": "The bracket is pencil (reader's)."
+ },
+ {
+  "id": "t330-6008",
+  "page": 330,
+  "verdict": "print_has_proposed",
+  "print": "saṃskāraduḥkhataikarasatvāt",
+  "line": 1,
+  "comment": "Printed as one word; spacing only."
+ },
+ {
+  "id": "t330-6009",
+  "page": 330,
+  "verdict": "print_other",
+  "print": "pratikūlatvāt duḥkham /",
+  "line": 9,
+  "footnote": "5. Y. adds yathā",
+  "comment": "The '\"' in our transcription is footnote marker 5 printed before pratikūlatvāt, not a quotation mark. Print has -t (pratikūlatvāt), so the proposal's -d is a sandhi change to Pradhan (minor)."
+ },
+ {
+  "id": "t331-6006",
+  "page": 331,
+  "verdict": "print_as_transcribed",
+  "print": "mayā saṃghāya bhāṣitaṃ",
+  "line": 11,
+  "comment": "At 400 dpi the akṣara has a continuous headline like घ, unlike the clearly broken-headline ध of saṃdhāya on ll.6, 7 and 12; Pradhan appears to have misprinted saṃghāya. Moderate confidence (small type). The proposal saṃdhāya corrects a Pradhan misprint."
+ },
+ {
+  "id": "t331-6007",
+  "page": 331,
+  "verdict": "print_other",
+  "print": "“sukhā vedanā duḥkheti draṣṭavye”ti",
+  "line": 13,
+  "comment": "Print reads दुःखेति (duḥkheti), not 'duḥkheta'. Reader wrote 'khato' in pencil above. The proposal duḥkhato still changes Pradhan's text."
+ },
+ {
+  "id": "t332-6010",
+  "page": 332,
+  "verdict": "print_has_proposed",
+  "print": "sa yāṃ kāmavasthāṃ",
+  "line": 14,
+  "footnote": "8. Ms. yāṃ kāvasthāṃ",
+  "comment": "Print कामवस्थां as one word; spacing only. Pencil 'yā' written above."
+ },
+ {
+  "id": "t332-6011",
+  "page": 332,
+  "verdict": "print_other",
+  "print": "vihitaḥ pratīkāraḥ /",
+  "line": 18,
+  "footnote": "9. Ms. pratīkāro yadā....",
+  "comment": "The '+' is a printed daṇḍa struck through with a pen stroke by the reader (same pattern throughout these pages). Proposal (no daṇḍa) only changes punctuation."
+ },
+ {
+  "id": "t332-6012",
+  "page": 332,
+  "verdict": "print_has_proposed",
+  "print": "mṛdvadhimātramadhyāsu",
+  "line": 4,
+  "comment": "Bracket is pencil."
+ },
+ {
+  "id": "t332-6013",
+  "page": 332,
+  "verdict": "print_has_proposed",
+  "print": "“ante kuto",
+  "line": 24,
+  "comment": "Verse line at foot of the page; the bracket is pencil."
+ },
+ {
+  "id": "t332-6014",
+  "page": 332,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭāni trīṇi",
+  "line": 3,
+  "comment": "Mark between the words is a pencil tick."
+ },
+ {
+  "id": "t332-6015",
+  "page": 332,
+  "verdict": "print_has_proposed",
+  "print": "vedayate tadā",
+  "line": 6,
+  "comment": "Pencil tick between the words (l.6, gandharasaspraṣṭavya...). Not the l.18 vedayate with fn 10."
+ },
+ {
+  "id": "t333-6016",
+  "page": 333,
+  "verdict": "print_has_proposed",
+  "print": "sarvaṃ sāsravaṃ duḥkhamiti",
+  "line": 2,
+  "comment": "Print सास्रवं; 'sāstravaṃ' was OCR."
+ },
+ {
+  "id": "t333-6017",
+  "page": 333,
+  "verdict": "print_as_transcribed",
+  "print": "pradhānyādasau sūtra uktā",
+  "line": 3,
+  "comment": "Print clearly प्रधान्याद् (short pra-), a Pradhan misprint; proposal prādhānyād corrects it."
+ },
+ {
+  "id": "t333-6018",
+  "page": 333,
+  "verdict": "print_has_proposed",
+  "print": "nirdeśo",
+  "line": 7,
+  "comment": "Print 'ni-[7a. 17A. V]rdeśo' across line end and folio marker; one word."
+ },
+ {
+  "id": "t333-6019",
+  "page": 333,
+  "verdict": "print_has_proposed",
+  "print": "kenacidāgṛhīto",
+  "line": 19,
+  "comment": "Print 'kena-[7b. 17B1. IV.]cidāgṛhīto' split by folio marker; one word."
+ },
+ {
+  "id": "t334-6020",
+  "page": 334,
+  "verdict": "print_as_transcribed",
+  "print": "satyāni ha draṣṭukāma",
+  "line": 15,
+  "comment": "Print clearly ह (ha), a Pradhan misprint; reader's pencil note above. Proposal hi corrects it."
+ },
+ {
+  "id": "t335-6021",
+  "page": 335,
+  "verdict": "print_other",
+  "print": "na siddhyatītyapare",
+  "line": 3,
+  "comment": "Print सिद्ध्यती (siddhyatī, ddh+y), not 'siddhayatī'. Proposal sidhyatīty still changes Pradhan (ddh -> dh, orthographic)."
+ },
+ {
+  "id": "t335-6022",
+  "page": 335,
+  "verdict": "print_as_transcribed",
+  "print": "āpta vacanaprāmāṇya",
+  "line": 5,
+  "footnote": "4. Ms. prāpta",
+  "comment": "Print has fn 4 after āpta then a space; spacing only, proposal changes no letter."
+ },
+ {
+  "id": "t335-6023",
+  "page": 335,
+  "verdict": "print_as_transcribed",
+  "print": "yāhi nāmālambanā",
+  "line": 3,
+  "comment": "Print याहि joined; spacing only, no letter change."
+ },
+ {
+  "id": "t335-6024",
+  "page": 335,
+  "verdict": "print_other",
+  "print": "ityāha /",
+  "line": 7,
+  "comment": "The '+' is a daṇḍa (or dash) struck through by a pen stroke; nothing like '+' is printed. Proposal (no punctuation) is only a punctuation change. Exact printed sign under the pen stroke slightly uncertain."
+ },
+ {
+  "id": "t335-6025",
+  "page": 335,
+  "verdict": "print_other",
+  "print": "nāsaṃtuṣṭamahecchayoḥ /",
+  "line": 11,
+  "comment": "Print has a single daṇḍa; the ';' is the reader's pencil. Proposal '//' changes Pradhan's punctuation (this is a mid-verse pāda; verse 6 ends at l.14)."
+ },
+ {
+  "id": "t336-6026",
+  "page": 336,
+  "verdict": "print_other",
+  "print": "tridhātukau cāpratisaṃyuktau ca",
+  "line": 2,
+  "comment": "Print त्रिधातुकौ (tridhātukau, dual), not 'tridhātuko'. Proposal traidhātukau still changes Pradhan (tri- -> trai-)."
+ },
+ {
+  "id": "t336-6027",
+  "page": 336,
+  "verdict": "print_has_proposed",
+  "print": "punaranayoralpecchatāsaṃtuṣṭyoḥ",
+  "line": 4,
+  "comment": "Print संतुष्ट्योः."
+ },
+ {
+  "id": "t336-6028",
+  "page": 336,
+  "verdict": "print_has_proposed",
+  "print": "piṇḍapātahetoḥ śayyāsanahetoriti",
+  "line": 20,
+  "comment": "Mark between the words is a pen tick; the daṇḍa after iti is struck by the reader."
+ },
+ {
+  "id": "t337-6029",
+  "page": 337,
+  "verdict": "print_has_proposed",
+  "print": "ma-[9b.17B1.VII]māhaṃkāravastvicchātatkālātyantaśāntaye //8//",
+  "line": 3,
+  "comment": "Print has माहंकार with anusvāra, folio marker splitting ma-/māhaṃ-; i.e. mamāhaṃkāravastvicchātatkālātyantaśāntaye //8//."
+ },
+ {
+  "id": "t337-6030",
+  "page": 337,
+  "verdict": "print_has_proposed",
+  "print": "tasyānāpānasmṛtyeti /",
+  "line": 12,
+  "comment": "Apostrophe is a pencil mark before the printed daṇḍa."
+ },
+ {
+  "id": "t337-6031",
+  "page": 337,
+  "verdict": "print_has_proposed",
+  "print": "abahirmukhatvādityapare",
+  "line": 13,
+  "comment": "Print अबहिर्मुखत्वा-(line break)दित्यपरे."
+ },
+ {
+  "id": "t337-6032",
+  "page": 337,
+  "verdict": "print_has_proposed",
+  "print": "dvitīya-[10a. 17A1. VIII]sya vikhāditakavikṣiptālambanāṃ",
+  "line": 16,
+  "comment": "Folio marker splits dvitīya-sya; vikṣiptālambanāṃ printed as one word."
+ },
+ {
+  "id": "t337-6033",
+  "page": 337,
+  "verdict": "print_other",
+  "print": "amedena tu śasyate",
+  "line": 17,
+  "comment": "The second akṣara has an unbroken headline like म (cf. broken-headline भ in śubhayā l.12): print appears to read अमेदेन (amedena), as the book citing Pradhan reports. Reader's pencil 'bhe' written above and pencil over the letter. Proposal abhedena corrects a Pradhan misprint. Moderate confidence (pencil over the letter)."
+ },
+ {
+  "id": "t337-6034",
+  "page": 337,
+  "verdict": "print_has_proposed",
+  "print": "śaṃkalā sarvarāgiṇām //9//",
+  "line": 19,
+  "footnote": "4. Ms. drops lā. The Ms. has both spellings śaṃkalā and saṃkalā",
+  "comment": "Numeral is ९ (9), cf. footnote '९.' vs '६.' on p.332; '6' was OCR."
+ },
+ {
+  "id": "t338-6035",
+  "page": 338,
+  "verdict": "print_has_proposed",
+  "print": "punardvitīyāmadhimucyate yāvad",
+  "line": 7,
+  "comment": "Mark is a pencil tick."
+ },
+ {
+  "id": "t338-6036",
+  "page": 338,
+  "verdict": "print_other",
+  "print": "ayamādikarmiko yogācāraḥ /",
+  "line": 10,
+  "comment": "Print has a single daṇḍa; the extra tick before it is the reader's pencil. Proposal '//' changes Pradhan's punctuation."
+ },
+ {
+  "id": "t338-6037",
+  "page": 338,
+  "verdict": "print_has_proposed",
+  "print": "pādāsthna ākapālārdhatyāgāt",
+  "line": 11,
+  "comment": "Print आकपालार्धत्यागात् with dha."
+ },
+ {
+  "id": "t338-6038",
+  "page": 338,
+  "verdict": "print_other",
+  "print": "catuṣkoṭikam /",
+  "line": 18,
+  "comment": "Printed daṇḍa struck through by a pen stroke and a pencil comma added. Proposal (no daṇḍa) is only a punctuation change."
+ },
+ {
+  "id": "t339-6039",
+  "page": 339,
+  "verdict": "print_as_transcribed",
+  "print": "pañcabhūrvāyurgīcarā",
+  "line": 5,
+  "comment": "Kārikā line. Print clearly has the ī-hook: र्गी (rgī), a misprint for rgo. A reader boxed the akṣara in pencil and wrote गो above. So the emendation vāyugocarā (with -r- dropped as in proposal; strictly vāyurgocarā) corrects a real misprint."
+ },
+ {
+  "id": "t339-6040",
+  "page": 339,
+  "verdict": "print_has_proposed",
+  "print": "pañcasu bhūmiṣu triṣu",
+  "line": 9,
+  "comment": "The '~' is a pencil 'षु' written above bhūmiṣu by the reader; print is clean."
+ },
+ {
+  "id": "t339-6041",
+  "page": 339,
+  "verdict": "print_as_transcribed",
+  "print": "samāpannasyopekṣām icchanti ' teṣām aṣṭabhūmikā",
+  "line": 12,
+  "comment": "The ' after icchanti is printed (same black ink, bold), apparently an opening quote mark that closes after idaṃdharmāṇām eva ।' on line 14. Pencil comma after bhūmikā."
+ },
+ {
+  "id": "t339-6042",
+  "page": 339,
+  "verdict": "print_has_proposed",
+  "print": "pareṇāśvāsapraśvāsānām abhūmitvāt",
+  "line": 12,
+  "comment": ""
+ },
+ {
+  "id": "t339-6043",
+  "page": 339,
+  "verdict": "print_as_transcribed",
+  "print": "idaṃdharmāṇām eva ।'",
+  "line": 14,
+  "comment": "Printed daṇḍa followed by a printed ' (closing the quote opened after icchanti, line 12). The daṇḍa is crossed by a pencil stroke."
+ },
+ {
+  "id": "t340-6044",
+  "page": 340,
+  "verdict": "print_has_proposed",
+  "print": "nāsikāgre yāvat",
+  "line": 5,
+  "comment": "'5' is the reader's red marginal line number; nāsikāgre ends line 5, yāvat begins line 6."
+ },
+ {
+  "id": "t340-6045",
+  "page": 340,
+  "verdict": "print_as_transcribed",
+  "print": "tadbhūmikāvetai",
+  "line": 16,
+  "footnote": "8. Ms. tat....",
+  "comment": "Print clearly reads तै (no ā-stroke), i.e. vetai; misprint for vetau. The emendation is real."
+ },
+ {
+  "id": "t340-6046",
+  "page": 340,
+  "verdict": "print_has_proposed",
+  "print": "āśvāsa-praśvāsā",
+  "line": 16,
+  "comment": "Line-break hyphen (āśvāsa- / praśvāsā, lines 16-17); '15' is the reader's red marginal number."
+ },
+ {
+  "id": "t341-6047",
+  "page": 341,
+  "verdict": "print_as_transcribed",
+  "print": "sāmāhi-tasya kila",
+  "line": 13,
+  "comment": "Print reads सामाहि- / तस्य (line-break hyphen). A pencil stroke runs through the ā of sā (reader's correction). The emendation to samāhitasya is real."
+ },
+ {
+  "id": "t341-6048",
+  "page": 341,
+  "verdict": "print_has_proposed",
+  "print": "naiḥṣyandikau ... anupacayāt chinnānāṃ",
+  "line": 2,
+  "footnote": "1. G. naiṣyandikau । 2. Y. apacayāt । 3. Y. ucchinnānām ।",
+  "comment": "1, 2, 3 are Pradhan's superscript footnote markers (naiḥṣyandikau¹ line 2; anupacayāt² chinnānāṃ³ line 3), not text."
+ },
+ {
+  "id": "t342-6049",
+  "page": 342,
+  "verdict": "print_as_transcribed",
+  "print": "“kāme kāyā-nupaśyanā smṛtyupasthāna”miti",
+  "line": 5,
+  "comment": "Print really has कामे (kāme), so kāye is a genuine emendation. Reader wrote 'ये' in pencil above. kāyā-/nupaśyanā is a line-break hyphen; the dash between anupaśyanā and smṛty is a thin pencil stroke, not printed."
+ },
+ {
+  "id": "t342-6050",
+  "page": 342,
+  "verdict": "print_has_proposed",
+  "print": "saṃsargālambanāḥ",
+  "line": 3,
+  "footnote": "1. Y. G. °lambanāt ।",
+  "comment": "Kārikā line; print has र्गा (ā-stroke with repha)."
+ },
+ {
+  "id": "t343-6051",
+  "page": 343,
+  "verdict": "print_has_proposed",
+  "print": "nādhikanyūnāni",
+  "line": 2,
+  "comment": ""
+ },
+ {
+  "id": "t343-6052",
+  "page": 343,
+  "verdict": "print_has_proposed",
+  "print": "anityaduḥkhataḥ",
+  "line": 7,
+  "comment": "Kārikā line."
+ },
+ {
+  "id": "t344-6053",
+  "page": 344,
+  "verdict": "print_as_transcribed",
+  "print": "prathamato vinyasanam",
+  "line": 5,
+  "comment": "Differs from the transcription only in spacing; no real emendation."
+ },
+ {
+  "id": "t344-6054",
+  "page": 344,
+  "verdict": "print_has_proposed",
+  "print": "triprakārā",
+  "line": 10,
+  "comment": ""
+ },
+ {
+  "id": "t344-6055",
+  "page": 344,
+  "verdict": "print_other",
+  "print": "kābāvacarameva duḥkhaṃ",
+  "line": 19,
+  "comment": "Print has dukḥaṃ correctly (duḥkhaṃ), but the second akṣara looks like a printed ब (kābā-), with a pencil 'म' written above and a pencil stroke through it. So kāmāvacara- still corrects a misprint (kābā- > kāmā-). The pencil makes the ba/ma reading slightly uncertain, but it is not a printed ma."
+ },
+ {
+  "id": "t344-6056",
+  "page": 344,
+  "verdict": "print_as_transcribed",
+  "print": "apahlāsena",
+  "line": 19,
+  "footnote": "6. Y. pratipakṣādīnām.... ।",
+  "comment": "Conjunct under ha is the ल-shaped ह्ल; print reads satyālambanāpahlāsena⁶. The emendation to apahrāsena is real."
+ },
+ {
+  "id": "t346-6057",
+  "page": 346,
+  "verdict": "print_has_proposed",
+  "print": "paripūrakāṇyeva nākṣepakāṇi",
+  "line": 12,
+  "footnote": "6. Y. paripūrikāṇyeva ।",
+  "comment": ""
+ },
+ {
+  "id": "t346-6058",
+  "page": 346,
+  "verdict": "print_as_transcribed",
+  "print": "kāmāvacare api taḥ",
+  "line": 14,
+  "comment": "kāmāvacare ends line 14, 'api taḥ ॥' is line 15. Print reads तः (taḥ); pencil marks over the ta and a pencil note 'staḥ? Tib. (yod do)' below. The emendation 'pi staḥ is real."
+ },
+ {
+  "id": "t346-6059",
+  "page": 346,
+  "verdict": "print_has_proposed",
+  "print": "agradharmān dvyāśrayān labhate'ṅganā",
+  "line": 20,
+  "footnote": "8. Ms. vyāśrayān । 9. Ms. drops ṅganā ।",
+  "comment": "Kārikā line."
+ },
+ {
+  "id": "t346-6063",
+  "page": 346,
+  "verdict": "print_as_transcribed",
+  "print": "tasyāvāhaka-[15b. 18B. V]tvena",
+  "line": 5,
+  "comment": "The hyphen is Pradhan's folio-break hyphen before the manuscript folio marker [15b. 18B. V], not a line break. The word is tasyāvāhakatvena; dropping the hyphen only removes the edition's folio convention."
+ },
+ {
+  "id": "t346-6065",
+  "page": 346,
+  "verdict": "print_other",
+  "print": "kāmāśrayāṇi",
+  "line": 17,
+  "comment": "Kārikā fragment. The ';' after it is a pencil addition; the print has no punctuation there. The proposed '/' adds a daṇḍa that Pradhan does not print."
+ },
+ {
+  "id": "t347-6060",
+  "page": 347,
+  "verdict": "print_other",
+  "print": "stryeva dvyāśrayāna labhate",
+  "line": 1,
+  "comment": "Print reads द्व्याश्रयान without visible virāma, i.e. dvyāśrayāna; 'labhate' faint and touched in pencil. The proposal (dvyāśrayān) still restores the virāma, which may be broken type."
+ },
+ {
+  "id": "t347-6061",
+  "page": 347,
+  "verdict": "print_has_proposed",
+  "print": "tāṃ bhūmiṃ tyajan",
+  "line": 4,
+  "comment": "Anusvāra on भूमिं is printed."
+ },
+ {
+  "id": "t347-6062",
+  "page": 347,
+  "verdict": "print_as_transcribed",
+  "print": "pratimokṣa-saṃvaravad",
+  "line": 15,
+  "comment": "Print reads प्रतिमोक्ष- (prati-, no ā) at line end; pencil dot and curve near it. The emendation prātimokṣa- is real."
+ },
+ {
+  "id": "t347-6064",
+  "page": 347,
+  "verdict": "print_as_transcribed",
+  "print": "tya-[16a. 17A. VI]jati",
+  "line": 4,
+  "comment": "Folio-break hyphen before [16a. 17A. VI] (lines 4-5), Pradhan's convention, not a line-break hyphen. Word is tyajati."
+ },
+ {
+  "id": "t348-6066",
+  "page": 348,
+  "verdict": "print_has_proposed",
+  "print": "punarbuddhaḥ",
+  "line": 12,
+  "comment": "Print has a wide gap 'punarbu ddhaḥ' but only one ddha."
+ },
+ {
+  "id": "t348-6067",
+  "page": 348,
+  "verdict": "print_as_transcribed",
+  "print": "mū-[16b. 18B. VI]rdhalābhī",
+  "line": 2,
+  "comment": "Folio-break hyphen before [16b. 18B. VI], Pradhan's convention. Word is mūrdhalābhī."
+ },
+ {
+  "id": "t348-6068",
+  "page": 348,
+  "verdict": "print_as_transcribed",
+  "print": "punarapāyānyāti '",
+  "line": 5,
+  "comment": "A small faint tick follows yāti in ink tone like the print (same kind of mark as elsewhere in Pradhan), so probably printed; it is not a daṇḍa. Pencil 'apāyān yāti' written above."
+ },
+ {
+  "id": "t348-6069",
+  "page": 348,
+  "verdict": "print_has_proposed",
+  "print": "paṭusamādhitvānnirvedhabhāgīyāny",
+  "line": 21,
+  "comment": "Print त्वान्नि."
+ },
+ {
+  "id": "t349-6070",
+  "page": 349,
+  "verdict": "print_has_proposed",
+  "print": "parigrahāttu kāyavākkarmāpi",
+  "line": 13,
+  "footnote": "4. Y. °parigrahaṇāt ।",
+  "comment": "The 4 is Pradhan's superscript footnote marker. After varṇayanti (line 9) there is only a printed daṇḍa crossed by a pencil stroke, no numeral."
+ },
+ {
+  "id": "t349-6071",
+  "page": 349,
+  "verdict": "print_as_transcribed",
+  "print": "dattvaika śikṣāmapi",
+  "line": 14,
+  "footnote": "5. Ms. dattveka ।",
+  "comment": "Footnote marker 5 sits between dattvaika and śikṣām; spacing only."
+ },
+ {
+  "id": "t349-6072",
+  "page": 349,
+  "verdict": "print_as_transcribed",
+  "print": "prajñānirvedayorabhāvād",
+  "line": 17,
+  "comment": "Print solid prajñānirvedayorabhāvād; difference is only spacing."
+ },
+ {
+  "id": "t350-6073",
+  "page": 350,
+  "verdict": "unclear",
+  "print": "dharmajñānakṣānteranantaramatrai[?]",
+  "line": 12,
+  "comment": "After मत्रै the next akṣara is faintly and badly printed (lighter ink); it looks more like त्र than व, likely a damaged va. Cannot read it with certainty. atraiva is the evident sense."
+ },
+ {
+  "id": "t350-6074",
+  "page": 350,
+  "verdict": "print_as_transcribed",
+  "print": "nānya-[18a. 18A. VIII]t",
+  "line": 8,
+  "comment": "Folio-break hyphen before [18a. 18A. VIII] (lines 8-9), Pradhan's convention. Word is nānyat."
+ },
+ {
+  "id": "t350-6075",
+  "page": 350,
+  "verdict": "print_as_transcribed",
+  "print": "prathamato dharmatattvajñānād",
+  "line": 19,
+  "comment": "Spacing only."
+ },
+ {
+  "id": "t350-6076",
+  "page": 350,
+  "verdict": "print_as_transcribed",
+  "print": "anāsrava dharmajñānakṣāntir",
+  "line": 2,
+  "footnote": "2. Ms. °mānāśrava ।",
+  "comment": "Print: laukikāgradharmānantaram anāsrava² dharmajñānakṣāntir, no final ā. The proposal (anāsravā or compound) changes Pradhan's text."
+ },
+ {
+  "id": "t351-6077",
+  "page": 351,
+  "verdict": "print_other",
+  "print": "yāvat mārgaṃ vā mārgato",
+  "line": 18,
+  "footnote": "10. Ms. yāvatmārga° ।",
+  "comment": "Print has yāvat¹⁰ (t with virāma) and mārgaṃ with anusvāra beside the repha. The proposal still changes Pradhan: yāvat > yāvan (sandhi only)."
+ },
+ {
+  "id": "t351-6078",
+  "page": 351,
+  "verdict": "print_as_transcribed",
+  "print": "kāmāvacaraduḥkhanirodhedharmajñānakṣāntirni-rodhe",
+  "line": 2,
+  "footnote": "2. Ms. °nirodhandharma°",
+  "comment": "Print: 'kāmāvacaraduḥkha-' (line-break hyphen) / 'nirodhe² dharmajñānakṣāntirni-[18b. 18B VIII]rodhe'; the hyphen is Pradhan's folio-marker hyphen. Proposal changes spacing/hyphen only, no textual change."
+ },
+ {
+  "id": "t351-6079",
+  "page": 351,
+  "verdict": "print_as_transcribed",
+  "print": "kurvato'nāsrave-ṇa",
+  "line": 19,
+  "footnote": "",
+  "comment": "Print: 'kurvato'nāsrave-[19a 18A1. I]ṇa'; hyphen is the folio-marker hyphen. Spacing/hyphen only, no textual change."
+ },
+ {
+  "id": "t352-6080",
+  "page": 352,
+  "verdict": "print_has_proposed",
+  "print": "\"yo duḥkhe",
+  "line": 6,
+  "footnote": "",
+  "comment": "The '[' before the quotation mark is the reader's pencil bracket, not printed."
+ },
+ {
+  "id": "t352-6081",
+  "page": 352,
+  "verdict": "print_has_proposed",
+  "print": "kṣāntibhiḥ",
+  "line": 17,
+  "footnote": "",
+  "comment": "'[' is a pencil bracket."
+ },
+ {
+  "id": "t352-6082",
+  "page": 352,
+  "verdict": "print_has_proposed",
+  "print": "kiṃ punaḥ sarvāṇi ṣoḍaśacittāni satyadarśanād darśanamārgaḥ | netyāha | kiṃ tarhi |",
+  "line": 19,
+  "footnote": "",
+  "comment": "All brackets around this sentence are pencil."
+ },
+ {
+  "id": "t353-6083",
+  "page": 353,
+  "verdict": "print_has_proposed",
+  "print": "kiṃ kāraṇam",
+  "line": 2,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "t353-6084",
+  "page": 353,
+  "verdict": "print_has_proposed",
+  "print": "satyaṃ prati cintā na kṣaṇam",
+  "line": 3,
+  "footnote": "",
+  "comment": "The tick after cintā is a faint pencil mark."
+ },
+ {
+  "id": "t353-6085",
+  "page": 353,
+  "verdict": "print_has_proposed",
+  "print": "aparihāṇistu darśanaheyakleśa-prahāṇasaṃdhāraṇāt",
+  "line": 6,
+  "footnote": "",
+  "comment": "No numeral 5 printed (only a pencil x before the word). Print has 'darśanaheyakleśa-[20a. 18A1. II]prahāṇa…' with folio-marker hyphen."
+ },
+ {
+  "id": "t353-6086",
+  "page": 353,
+  "verdict": "print_as_transcribed",
+  "print": "pañcādaśa kṣaṇā",
+  "line": 11,
+  "footnote": "",
+  "comment": "Line 11 (svabhāvāḥ⁵ pañcādaśa kṣaṇā uktā) really prints पञ्चादश, a Pradhan misprint; the proposal pañcadaśa is a genuine correction. (Line 1 prints pañcadaśa correctly.)"
+ },
+ {
+  "id": "t353-6087",
+  "page": 353,
+  "verdict": "print_has_proposed",
+  "print": "phalādyapratipannakau ||29||",
+  "line": 16,
+  "footnote": "",
+  "comment": "Numeral is clearly २९ (compared with २६ on p.351); header also reads vi.29,30."
+ },
+ {
+  "id": "t353-6088",
+  "page": 353,
+  "verdict": "print_has_proposed",
+  "print": "srotaāpattiphalaṃ / sakalabandhanau / vyavasthānaṃ",
+  "line": 17,
+  "footnote": "",
+  "comment": "The apostrophe-like ticks after phalaṃ, bandhanau (l.18) and vyavasthānaṃ (l.10) are pencil marks."
+ },
+ {
+  "id": "t353-6089",
+  "page": 353,
+  "verdict": "print_as_transcribed",
+  "print": "mārge'nvayajñāna kṣāntirete",
+  "line": 1,
+  "footnote": "",
+  "comment": "Print has a word gap between jñāna and kṣānti; difference is spacing only, no textual change."
+ },
+ {
+  "id": "t354-6090",
+  "page": 354,
+  "verdict": "print_has_proposed",
+  "print": "mṛdutīkṣṇendriyau",
+  "line": 13,
+  "footnote": "",
+  "comment": "Verse 31."
+ },
+ {
+  "id": "t354-6091",
+  "page": 354,
+  "verdict": "print_as_transcribed",
+  "print": "śraddhā-prajñādhikatvena",
+  "line": 15,
+  "footnote": "",
+  "comment": "Print: 'śraddhā-[21a. 18A1. III]prajñādhikatvena'; folio-marker hyphen. No textual change."
+ },
+ {
+  "id": "t355-6092",
+  "page": 355,
+  "verdict": "print_has_proposed",
+  "print": "ata idaṃ tāvadvyavasthāpyate",
+  "line": 3,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "t355-6093",
+  "page": 355,
+  "verdict": "print_as_transcribed",
+  "print": "mṛduma-dhyādhimātrā",
+  "line": 11,
+  "footnote": "",
+  "comment": "Print: 'mṛduma-[21b. 18B1. III]dhyādhimātrā'; folio-marker hyphen. No textual change."
+ },
+ {
+  "id": "t355-6094",
+  "page": 355,
+  "verdict": "print_has_proposed",
+  "print": "yathā ca doṣāḥ tathā guṇāḥ",
+  "line": 6,
+  "footnote": "1. Ms. doṣāstathā",
+  "comment": "'1' is the printed footnote reference; 'tathā guṇāḥ' is a separate verse line (l.7)."
+ },
+ {
+  "id": "t356-6095",
+  "page": 356,
+  "verdict": "print_has_proposed",
+  "print": "evaṃ deveṣvityaṣṭāviṃśatibhavān pratisaṃdadhāti",
+  "line": 8,
+  "footnote": "",
+  "comment": "aṣṭā-/viṃśatibhavān across line break."
+ },
+ {
+  "id": "t356-6096",
+  "page": 356,
+  "verdict": "print_has_proposed",
+  "print": "pratyekaṃ devamanuṣyeṣu saptakṛtvo na punar",
+  "line": 14,
+  "footnote": "",
+  "comment": "Tick after saptakṛtvo is pencil."
+ },
+ {
+  "id": "t356-6097",
+  "page": 356,
+  "verdict": "print_has_proposed",
+  "print": "saptapadāśīviṣadaṣṭavaccāturthakajvaravacca",
+  "line": 18,
+  "footnote": "6. Y. āśīrviṣa",
+  "comment": "Printed 'saptapadāśī-/viṣa⁶daṣṭavac…'; gap only from footnote numeral 6."
+ },
+ {
+  "id": "t356-6098",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "tāvat bhavavedanīyasya karmaṇo",
+  "line": 20,
+  "footnote": "",
+  "comment": "Print has तावत् with virāma, separate from bhava°. Proposal (compound tāvadbhava°) changes Pradhan."
+ },
+ {
+  "id": "t356-6099",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "upacitavipākadānavai-guṇyācca",
+  "line": 23,
+  "footnote": "",
+  "comment": "Print: 'vai-[23a. 18A1. V]guṇyācca'; folio-marker hyphen. No textual change."
+ },
+ {
+  "id": "t356-6100",
+  "page": 356,
+  "verdict": "print_as_transcribed",
+  "print": "buddhotpādagrahastha",
+  "line": 21,
+  "footnote": "",
+  "comment": "Print reads बुद्धोत्पादग्रहस्थ (no e-mātrā on da, ग्र not गृ). Reader corrected in pencil: e-stroke over da, ग्र overwritten and 'गृ' written above. So Pradhan does NOT print buddhotpāde gṛhastha; proposal 7 stands as a real emendation."
+ },
+ {
+  "id": "t357-6101",
+  "page": 357,
+  "verdict": "print_has_proposed",
+  "print": "anyo'pi ca syātsaptakṛtvaḥparamo na tu niyata",
+  "line": 7,
+  "footnote": "1. Y. vā",
+  "comment": "The ' after paramo is a handwritten tick (Pradhan uses ऽ for avagraha); 'saptakṛtvaḥ-/paramo' across line break."
+ },
+ {
+  "id": "t357-6102",
+  "page": 357,
+  "verdict": "print_has_proposed",
+  "print": "devakulaṃkulo yo deveṣu dve",
+  "line": 17,
+  "footnote": "",
+  "comment": "Tick before yo is a reader's mark; print reads deveṣu."
+ },
+ {
+  "id": "t357-6103",
+  "page": 357,
+  "verdict": "print_other",
+  "print": "kasmānna pañcaprakāraprahṛṇāt",
+  "line": 15,
+  "footnote": "2. Ms. prakārā but ākāra seems to be cancelled",
+  "comment": "Numeral 2 is the footnote reference (proposal right on that). But the print reads प्रहृणात् (prahṛṇāt), a Pradhan misprint; reader pencils '-hā-' above. Our transcription prahāṇāt silently corrects it; prahāṇāt should be recorded as an emendation of Pradhan."
+ },
+ {
+  "id": "t359-6104",
+  "page": 359,
+  "verdict": "print_has_proposed",
+  "print": "sa dhyāne vyavakīrṇo 'kaniṣṭhagaḥ",
+  "line": 10,
+  "footnote": "",
+  "comment": "The raised dot after sa is printed ink but is a broken-off piece of the damaged ध type (head of dha detached), not an apostrophe/avagraha."
+ },
+ {
+  "id": "t359-6105",
+  "page": 359,
+  "verdict": "print_as_transcribed",
+  "print": "ūrdhvasrotā dvivadho hetutaḥ",
+  "line": 11,
+  "footnote": "",
+  "comment": "Print really has द्विवधो (Pradhan misprint); the i-loop over va is pencil. Proposal dvividho is a genuine emendation."
+ },
+ {
+  "id": "t359-6106",
+  "page": 359,
+  "verdict": "print_has_proposed",
+  "print": "vyavakīrṇāvyavakīrṇadhyānatvāt",
+  "line": 11,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "t359-6107",
+  "page": 359,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭisthānatvādekanāyakatvācceti",
+  "line": 19,
+  "footnote": "8. Y. °māyaka°",
+  "comment": "Print clearly दृष्टिस्थानत्वा°; no misprint."
+ },
+ {
+  "id": "t359-6108",
+  "page": 359,
+  "verdict": "print_has_proposed",
+  "print": "upapadyaparinirvāyiṇastu",
+  "line": 7,
+  "footnote": "",
+  "comment": "Print उपपद्यपरिनिर्वायिणस्तु; no doubling, no misprint."
+ },
+ {
+  "id": "t359-6109",
+  "page": 359,
+  "verdict": "print_other",
+  "print": "sābhisaṃskāraṃ parinirvātyabhiyuktāvāhimārgatvāt",
+  "line": 3,
+  "footnote": "4. Ms. °bhiyuktavāhi°",
+  "comment": "Print: 'parinirvātya-/bhiyuktāvāhimārgatvāt⁴'. Pradhan prints abhiyuktāvāhi° with ā; our base dropped the ā and the fn 4 marker. Restoring abhiyuktavāhi° (= Ms.) is a real change to Pradhan's text."
+ },
+ {
+  "id": "t360-6110",
+  "page": 360,
+  "verdict": "print_has_proposed",
+  "print": "śamathacarito hyeṣaḥ",
+  "line": 3,
+  "footnote": "",
+  "comment": "Print: 'śamatha-/cari[25b. 18B1. VII]to hyeṣaḥ'; the gap is only the folio marker."
+ },
+ {
+  "id": "t360-6111",
+  "page": 360,
+  "verdict": "print_other",
+  "print": "vipaśyanācaritaḥ |",
+  "line": 4,
+  "footnote": "",
+  "comment": "Printed single daṇḍa; the short thin stroke before it is a reader's tick (same as after anāgāminaḥ l.6), not a numeral or second daṇḍa. Proposal '//' would change Pradhan's punctuation (minor). Moderate confidence."
+ },
+ {
+  "id": "t360-6112",
+  "page": 360,
+  "verdict": "print_as_transcribed",
+  "print": "saptakṛtvaḥparamatvaṃ",
+  "line": 5,
+  "footnote": "",
+  "comment": "'sapta-/kṛtvaḥparamatvaṃ' across line break, written together. Spacing only."
+ },
+ {
+  "id": "t360-6113",
+  "page": 360,
+  "verdict": "print_has_proposed",
+  "print": "pañca rūpopagā anāgāminaḥ",
+  "line": 6,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "t360-6114",
+  "page": 360,
+  "verdict": "print_has_proposed",
+  "print": "itaścyutvārūpyeṣūpapadyate",
+  "line": 8,
+  "footnote": "",
+  "comment": "Typeset as full श्च followed by यु (no half-form of श्च in this font), i.e. śc+yu = itaścyutvā; no second च printed. Graphically could be misread as itaścayutvā, but there is no 'ca' + 'cyu'."
+ },
+ {
+  "id": "t360-6115",
+  "page": 360,
+  "verdict": "print_has_proposed",
+  "print": "sa dṛṣṭadharmaparinirvāyī saptamaḥ",
+  "line": 11,
+  "footnote": "",
+  "comment": ""
+ },
+ {
+  "id": "t360-6116",
+  "page": 360,
+  "verdict": "print_as_transcribed",
+  "print": "āśvanāśu-ciraparinirvāṇāditi",
+  "line": 17,
+  "footnote": "",
+  "comment": "Print: 'āśvanāśu-[26a. 18A1. VIII]ciraparinirvāṇāditi'; folio-marker hyphen. No textual change."
+ },
+ {
+  "id": "t360-6117",
+  "page": 360,
+  "verdict": "print_has_proposed",
+  "print": "karmakleśendriyaviśeṣataḥ //39//",
+  "line": 19,
+  "comment": "Verse number printed ॥३९॥."
+ },
+ {
+  "id": "t361-6118",
+  "page": 361,
+  "verdict": "print_has_proposed",
+  "print": "satpuruṣagatayo nānyāḥ",
+  "line": 7,
+  "comment": "No printed avagraha; the mark before nānyāḥ is a thin pencil stroke (same at line 11 before nānyā)."
+ },
+ {
+  "id": "t361-6119",
+  "page": 361,
+  "verdict": "print_has_proposed",
+  "print": "anāgāmiphalaṃ prāpya",
+  "line": 17,
+  "comment": "Printed as one word; difference is spacing only. Pen mark after the preceding daṇḍa."
+ },
+ {
+  "id": "t361-6120",
+  "page": 361,
+  "verdict": "print_has_proposed",
+  "print": "abhidharmānabhijñatvāditi",
+  "line": 20,
+  "footnote": "7. Y. dharmalakṣaṇā",
+  "comment": "The gap is footnote numeral 7 printed after abhidharmā."
+ },
+ {
+  "id": "t362-6121",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "samādhiḥ sukhapratipadāmagryatvāt",
+  "line": 11,
+  "footnote": "5. Y. agratvāt",
+  "comment": "Print reads अग्र्यत्वात्; the tick before sukha is pencil."
+ },
+ {
+  "id": "t362-6122",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "vyavakīryate / arhannanāgāmī",
+  "line": 11,
+  "comment": "Printed daṇḍa at line end, with a handwritten horizontal stroke drawn through it (looks like '+')."
+ },
+ {
+  "id": "t362-6123",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "tasmādvyutthāya",
+  "line": 13,
+  "comment": ""
+ },
+ {
+  "id": "t362-6124",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "niṣpattiḥ kṣaṇamiśraṇāt",
+  "line": 15,
+  "footnote": "7. G. sidhyati",
+  "comment": "Visarga printed, footnote 7 follows it."
+ },
+ {
+  "id": "t362-6125",
+  "page": 362,
+  "verdict": "print_has_proposed",
+  "print": "tṛtī[27b. 19B. I]yo",
+  "line": 18,
+  "comment": "Hyphen-like mark belongs to the folio reference; text reads tṛtīyo."
+ },
+ {
+  "id": "t363-6126",
+  "page": 363,
+  "verdict": "print_has_proposed",
+  "print": "yadetadvyavakīrṇabhāvitaṃ",
+  "line": 6,
+  "comment": ""
+ },
+ {
+  "id": "t363-6127",
+  "page": 363,
+  "verdict": "print_has_proposed",
+  "print": "śraddhā-[28a. 19A. II]dīndriyādhikyāt",
+  "line": 12,
+  "comment": "Hyphen belongs to folio reference; no printed mark before śraddhā (pencil « there)."
+ },
+ {
+  "id": "t363-6128",
+  "page": 363,
+  "verdict": "print_has_proposed",
+  "print": "evaṃ tu bhavitavyam /",
+  "line": 15,
+  "comment": "Printed daṇḍa with a handwritten horizontal stroke through it ('+')."
+ },
+ {
+  "id": "t363-6129",
+  "page": 363,
+  "verdict": "print_has_proposed",
+  "print": "apratilabdhapūrvāṃ savijñānakāṃ kāyaśāntiṃ",
+  "line": 16,
+  "comment": "All three anusvāras appear printed; pencil parenthesis around kāṃ. Anusvāra on śāntiṃ is small but visible."
+ },
+ {
+  "id": "t364-6130",
+  "page": 364,
+  "verdict": "print_has_proposed",
+  "print": "rūpadhātau sakalabandhano",
+  "line": 1,
+  "comment": ""
+ },
+ {
+  "id": "t364-6131",
+  "page": 364,
+  "verdict": "print_has_proposed",
+  "print": "catuḥṣaṣṭānyaṣṭau śatāni",
+  "line": 5,
+  "comment": "No printed footnote 4 here; pencil '864' below, pencil comma and pen stroke on the following daṇḍa."
+ },
+ {
+  "id": "t364-6132",
+  "page": 364,
+  "verdict": "print_has_proposed",
+  "print": "ityabhisamasya sarve",
+  "line": 7,
+  "footnote": "5. Ms. °samayasya",
+  "comment": "Footnote numeral 5 printed after ityabhisamasya."
+ },
+ {
+  "id": "t364-6133",
+  "page": 364,
+  "verdict": "print_has_proposed",
+  "print": "sarvāṃstu bhettuṃ",
+  "line": 16,
+  "comment": "Anusvāra printed on सर्वांस्तु."
+ },
+ {
+  "id": "t364-6134",
+  "page": 364,
+  "verdict": "print_as_transcribed",
+  "print": "arhattvapratipannako bhavanti",
+  "line": 11,
+  "comment": "Print clearly reads भवन्ति; the proposal (bhavati) is a real emendation of Pradhan."
+ },
+ {
+  "id": "t365-6135",
+  "page": 365,
+  "verdict": "print_has_proposed",
+  "print": "caturthadhyāna saṃ-[29b. 19B. III]gṛhītāḥ",
+  "line": 6,
+  "comment": "Space before saṃ and hyphen of folio reference; letters = caturthadhyānasaṃgṛhītāḥ (line 6-7)."
+ },
+ {
+  "id": "t365-6136",
+  "page": 365,
+  "verdict": "print_has_proposed",
+  "print": "nāpaśikṣate sa śaikṣa",
+  "line": 20,
+  "comment": "Ticks after nāpaśikṣate are pencil; runs onto line 21."
+ },
+ {
+  "id": "t365-6137",
+  "page": 365,
+  "verdict": "print_has_proposed",
+  "print": "sthitādhvagavat prāptyanuṣaṅgataśca",
+  "line": 22,
+  "comment": "Tick after sthitādhvagavat is pencil; no printed punctuation."
+ },
+ {
+  "id": "t366-6138",
+  "page": 366,
+  "verdict": "print_has_proposed",
+  "print": "kenāyaṃ śaikṣaḥ kuto",
+  "line": 7,
+  "comment": ""
+ },
+ {
+  "id": "t366-6139",
+  "page": 366,
+  "verdict": "print_has_proposed",
+  "print": "na lau-[30b. 19B. IV]kikena",
+  "line": 10,
+  "comment": "Hyphen belongs to folio reference; reads laukikena."
+ },
+ {
+  "id": "t366-6140",
+  "page": 366,
+  "verdict": "print_has_proposed",
+  "print": "sarvato bhūmerlaukikenāpi",
+  "line": 15,
+  "comment": "Repha is printed over लौ, fused with the au-strokes (small hook to the right); fairly confident."
+ },
+ {
+  "id": "t367-6141",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "saṃcarati sa kṛtsna",
+  "line": 2,
+  "comment": "Tick is pencil."
+ },
+ {
+  "id": "t367-6142",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "bhavāgrārdhavimuktordhvajātavattvasamanvayaḥ",
+  "line": 5,
+  "footnote": "1. Ms. looks like °vattve",
+  "comment": "Print reads भवाग्रार्ध° and one word °vattvasamanvayaḥ (proposed differs only by spacing). Pencil 'vat tv a-' above."
+ },
+ {
+  "id": "t367-6143",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "visaṃyo-[31a. 19A. V]gaprāptau",
+  "line": 6,
+  "comment": "Hyphen belongs to folio reference."
+ },
+ {
+  "id": "t367-6144",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "bhavāgrādardhaprakāravimuktasya",
+  "line": 7,
+  "footnote": "3. Ms. bhāvādardha°. Y. bhavāgrārdha",
+  "comment": "Gap is footnote numeral 3."
+ },
+ {
+  "id": "t367-6145",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "prathamadhyānabhūmerūrdhvaṃ",
+  "line": 9,
+  "comment": ""
+ },
+ {
+  "id": "t367-6146",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "anāsraveṇa",
+  "line": 12,
+  "comment": ""
+ },
+ {
+  "id": "t367-6147",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "prāpnoti kimasyānantaryamārga-vatsarve",
+  "line": 13,
+  "comment": "Line break after मार्ग-; tick after prāpnoti is pencil. Runs to line 14."
+ },
+ {
+  "id": "t367-6148",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "nava hyupapattibhūmayaḥ",
+  "line": 16,
+  "comment": "A daṇḍa follows (pen-stroked); the \" is pencil."
+ },
+ {
+  "id": "t367-6149",
+  "page": 367,
+  "verdict": "print_has_proposed",
+  "print": "maulādeva na punaḥ",
+  "line": 19,
+  "comment": "Tick is pencil."
+ },
+ {
+  "id": "t368-6150",
+  "page": 368,
+  "verdict": "print_has_proposed",
+  "print": "anāsravairaṣṭābhirdhyānadhyānāntarārūpyaiḥ",
+  "line": 5,
+  "comment": "Printed as one word."
+ },
+ {
+  "id": "t368-6151",
+  "page": 368,
+  "verdict": "print_has_proposed",
+  "print": "uttarādharagocarāḥ //49//",
+  "line": 10,
+  "comment": ""
+ },
+ {
+  "id": "t368-6152",
+  "page": 368,
+  "verdict": "print_as_transcribed",
+  "print": "aśāntatvādaudarikato",
+  "line": 12,
+  "comment": "Print reads अशान्तत्वादौदरिकतो (no ā), against मौदारिकतो in the line before; the proposal is a real emendation of Pradhan's misprint."
+ },
+ {
+  "id": "t368-6153",
+  "page": 368,
+  "verdict": "print_has_proposed",
+  "print": "gata mānuṣaṅgikam",
+  "line": 15,
+  "footnote": "5. Ms. śata",
+  "comment": "Footnote numeral 5 printed after gata; letters = gatamānuṣaṅgikam."
+ },
+ {
+  "id": "t368-6154",
+  "page": 368,
+  "verdict": "print_has_proposed",
+  "print": "kṣayajñānāda-[32a. 19A. VI]nutpādamatiḥ",
+  "line": 17,
+  "comment": "द printed without virāma before the folio reference, so the text reads kṣayajñānādanutpādamatiḥ."
+ },
+ {
+  "id": "t370-6155",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "prahāṇamārgāvasthāyāṃ",
+  "line": 5,
+  "comment": ""
+ },
+ {
+  "id": "t370-6156",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "pūrvamārgatyāgo'pūrvamārgāptiḥ",
+  "line": 9,
+  "comment": ""
+ },
+ {
+  "id": "t370-6157",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "caturvidhānāṃ",
+  "line": 10,
+  "comment": ""
+ },
+ {
+  "id": "t370-6158",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "saṃdhāryate",
+  "line": 19,
+  "comment": "Anusvāra clearly printed. A pen stroke crosses the daṇḍa after it."
+ },
+ {
+  "id": "t370-6159",
+  "page": 370,
+  "verdict": "print_has_proposed",
+  "print": "laukika-[33a. 19A. VII]mārgaphalameva",
+  "line": 14,
+  "comment": "The hyphen is only Pradhan's join around the Ms. folio reference. Leaving out the folio reference, the print reads laukikamārgaphalameva."
+ },
+ {
+  "id": "t371-6160",
+  "page": 371,
+  "verdict": "print_as_transcribed",
+  "print": "idaṃ duḥkha-mārya satyam",
+  "line": 11,
+  "comment": "Line-break hyphen after duḥkha-. The print has a word space between mārya and satyam. A pen stroke runs through that space. The letters are the same in both readings, so the proposal changes spacing only."
+ },
+ {
+  "id": "t371-6161",
+  "page": 371,
+  "verdict": "print_has_proposed",
+  "print": "triparivartaṃ",
+  "line": 17,
+  "comment": "Print reads dharmacakraṃ triparivartaṃ dvādaśākāraṃ ca yujyate."
+ },
+ {
+  "id": "t371-6162",
+  "page": 371,
+  "verdict": "print_has_proposed",
+  "print": "darśanamārgo-[34a. 19A. VIII]tpādanād",
+  "line": 21,
+  "comment": "Printed tpā, not tyā. The hyphen belongs to the folio-reference join."
+ },
+ {
+  "id": "t372-6163",
+  "page": 372,
+  "verdict": "print_has_proposed",
+  "print": "vidhā hi mārgārambho nirvāṇopāyatvāt",
+  "line": 14,
+  "comment": "The tick after mārgārambho is a reader's pencil mark, not an avagraha. Line-break hyphen nirvāṇo-/pāyatvāt (lines 14-15)."
+ },
+ {
+  "id": "t372-6164",
+  "page": 372,
+  "verdict": "print_as_transcribed",
+  "print": "\"yadyakopyaḥ kṣayajñānādanutpādamati\" riti",
+  "line": 16,
+  "comment": "Print really reads °mati\" riti. A pencil note above reads -matir\" iti, and there is a pencil tick after akopyaḥ. The proposal changes Pradhan's text."
+ },
+ {
+  "id": "t372-6165",
+  "page": 372,
+  "verdict": "print_has_proposed",
+  "print": "anu-[34b. 19B VIII]rakṣaṇā-dharmā sthitākampyaḥ",
+  "line": 19,
+  "footnote": "1. Ms. °kampaḥ",
+  "comment": "Hyphens are the folio join and the line break (lines 19-20). Footnote mark 1 follows sthitākampyaḥ."
+ },
+ {
+  "id": "t373-6166",
+  "page": 373,
+  "verdict": "print_has_proposed",
+  "print": "upakaraṇārogyadeśaviśeṣā-pekṣatvāt",
+  "line": 5,
+  "comment": "The tick before upakaraṇā is a pen mark. Line-break hyphen viśeṣā-/pekṣatvāt (lines 5-6)."
+ },
+ {
+  "id": "t373-6167",
+  "page": 373,
+  "verdict": "print_has_proposed",
+  "print": "kiṃ punarete ṣaḍarhanta",
+  "line": 15,
+  "comment": "The square bracket before kiṃ is the reader's pen bracket. The reader brackets questions all over these pages."
+ },
+ {
+  "id": "t374-6168",
+  "page": 374,
+  "verdict": "print_has_proposed",
+  "print": "dhātutraye'piṣaḍarhanto",
+  "line": 6,
+  "comment": "The print has no mark on the a of ṣaḍ. A pencil curve under ṣaḍ probably produced the a̱ in the transcription. The print sets 'piṣaḍ with no space."
+ },
+ {
+  "id": "t374-6169",
+  "page": 374,
+  "verdict": "print_as_transcribed",
+  "print": "tayoḥparihāṇicetanendriya-saṃcārābhāvāt",
+  "line": 7,
+  "comment": "The print has no space after tayoḥ, as in our transcription. The difference is spacing only. Line-break hyphen (lines 7-8)."
+ },
+ {
+  "id": "t374-6170",
+  "page": 374,
+  "verdict": "print_has_proposed",
+  "print": "ce[35b. 19B1. I]tanādharmādīnāṃ",
+  "line": 11,
+  "comment": "The space in our transcription is where the folio reference stands inside the word."
+ },
+ {
+  "id": "t374-6171",
+  "page": 374,
+  "verdict": "print_has_proposed",
+  "print": "laukikalokottarābhyāṃ",
+  "line": 16,
+  "comment": "Printed lokottarā, with the o-sign on ka."
+ },
+ {
+  "id": "t374-6172",
+  "page": 374,
+  "verdict": "print_has_proposed",
+  "print": "tadgotra viśeṣa lābhād",
+  "line": 22,
+  "footnote": "5. Ms. tat gotra | Y. omits tat |",
+  "comment": "Footnote mark 5 after tadgotra. The print has a word space between viśeṣa and lābhād. The letters equal the proposal."
+ },
+ {
+  "id": "t375-6173",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "kathamidaṃ gamyate",
+  "line": 10,
+  "comment": "The square bracket before kathamidaṃ is a reader's pen bracket. Line break after kathamidaṃ (lines 10-11)."
+ },
+ {
+  "id": "t375-6174",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "prahīṇami\"tyuktam",
+  "line": 12,
+  "comment": "Printed prahīṇami”tyuktam."
+ },
+ {
+  "id": "t375-6175",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "dṛṣṭadharmasukhavihāramātrādeva",
+  "line": 14,
+  "comment": ""
+ },
+ {
+  "id": "t375-6176",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "sā tu vicāryā /",
+  "line": 16,
+  "comment": "Printed daṇḍa. A pen stroke crosses it, which makes it look like +."
+ },
+ {
+  "id": "t375-6177",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "kimarhattvamāhosviddhyānānīti",
+  "line": 17,
+  "comment": ""
+ },
+ {
+  "id": "t375-6178",
+  "page": 375,
+  "verdict": "print_other",
+  "print": "dṛṣṭadharma-sukhavihāretyastu",
+  "line": 21,
+  "comment": "Line break after dṛṣṭadharma- (lines 21-22). The print has dharma, not dhrma, and reads -vihāretyastu. bhya is written by hand above the ty. The proposal's -vihārebhyastu still changes Pradhan's printed text."
+ },
+ {
+  "id": "t375-6179",
+  "page": 375,
+  "verdict": "print_has_proposed",
+  "print": "arhattvādapi",
+  "line": 10,
+  "comment": "Printed rhattvā, with ttv."
+ },
+ {
+  "id": "t376-6180",
+  "page": 376,
+  "verdict": "print_has_proposed",
+  "print": "samādhisaṃmukhībhāvaḥ",
+  "line": 13,
+  "comment": "Printed saṃmukhī, with an anusvāra on sa. There is no sumukhī misprint."
+ },
+ {
+  "id": "t376-6181",
+  "page": 376,
+  "verdict": "print_has_proposed",
+  "print": "tribhiḥ sthānaiḥ",
+  "line": 14,
+  "comment": ""
+ },
+ {
+  "id": "t376-6182",
+  "page": 376,
+  "verdict": "print_has_proposed",
+  "print": "sākṣā-[37b. 19B1. III]tkartavyaṃ",
+  "line": 10,
+  "comment": "The hyphen belongs to the folio-reference join."
+ },
+ {
+  "id": "t376-6183",
+  "page": 376,
+  "verdict": "print_other",
+  "print": "...āpannāḥ, kathaṃ punaḥ parihīyate / atha notpannaḥ, kathaṃ kṣīṇāsravo bhavati / atyantamanayoddhatāyāṃ tadbījadharmatāyāmakṣīṇāsravo",
+  "line": 18,
+  "footnote": "8. Y. adopts the reading anapoddhṛtāyām and gives in note anayoddh° Mss",
+  "comment": "The word tadbījadharmatāyāmakṣīṇāsravo is printed as transcribed. The commas after āpannāḥ and notpannaḥ look PRINTED: they are solid black like the type. The thin daṇḍa-like strokes after them seem to be the reader's pen (compare 'ca,।' on p. 374). So Pradhan prints a comma at both places, and the proposal that the commas are stray does not hold for the print. Medium confidence."
+ },
+ {
+  "id": "t377-6184",
+  "page": 377,
+  "verdict": "print_has_proposed",
+  "print": "madhyā cānyasya tu tridhā //59//",
+  "line": 19,
+  "comment": "The printed numeral is ९: its shape matches the ९ in the running head 'vi. 58, 59' and differs from footnote ६. So the print reads ॥५९॥."
+ },
+ {
+  "id": "t377-6185",
+  "page": 377,
+  "verdict": "print_has_proposed",
+  "print": "vivekanimnaṃ cittaṃ bhavati yāvannirvāṇaprāgbhārami\"ti",
+  "line": 1,
+  "footnote": "1. Y. °nimna | 2. Y. ucyate |",
+  "comment": "One closing double quotation mark (”) is printed. The quotation opens on p. 376 (“dīrgharātra). Footnote marks 1 after vivekanimnaṃ and 2 after bhavati."
+ },
+ {
+  "id": "t378-6186",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "akopyadharmavyavasthānaṃ tu yathā tathoktam",
+  "line": 3,
+  "comment": "The tick after yathā is a pencil mark. Line break between yathā and tathoktam (lines 3-4)."
+ },
+ {
+  "id": "t378-6187",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "atha yo'rhatphalātparihīyate",
+  "line": 5,
+  "comment": "The square bracket is a reader's pen bracket. The print sets phalātparihīyate with no space."
+ },
+ {
+  "id": "t378-6188",
+  "page": 378,
+  "verdict": "print_as_transcribed",
+  "print": "\"dhandhā",
+  "line": 7,
+  "comment": "Pradhan really prints an opening quotation mark “ before dhandhā. No closing quotation mark follows before 'iti sūtre vacanāt' (line 8). The quotation is opened and never closed in the print."
+ },
+ {
+  "id": "t378-6189",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "saṃga-[39a. 19A1. V]cchatīti",
+  "line": 8,
+  "footnote": "1. Ms. papadi (on the preceding sapadi)",
+  "comment": "The hyphen belongs to the folio-reference join."
+ },
+ {
+  "id": "t378-6190",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "parihīyate tatphalasthena",
+  "line": 9,
+  "comment": "The tick before tatphala is a pencil mark."
+ },
+ {
+  "id": "t378-6191",
+  "page": 378,
+  "verdict": "print_has_proposed",
+  "print": "atisevanāt //60//",
+  "line": 16,
+  "footnote": "4. Here a piece of kārikā is dropped. According to La vallee Poussin, it is atisevanāt |",
+  "comment": "The angle brackets < > around atisevanāt ॥६०॥ are grey and thin. They match the reader's pencil insertion '<tenātyabhyastaṃ tad>' and '<tasya>' at the next line, not the black type. So the > is not printed. Medium confidence."
+ },
+ {
+  "id": "t378-6192",
+  "page": 378,
+  "verdict": "print_as_transcribed",
+  "print": "śaikṣāśaikṣa mārgābhyāṃ",
+  "line": 17,
+  "footnote": "5. Ms. śaikṣāśaikṣā |",
+  "comment": "Footnote mark 5 after śaikṣāśaikṣa, then a word space. The print spaces it the same way as our transcription. The difference is spacing only."
+ },
+ {
+  "id": "t379-6193",
+  "page": 379,
+  "verdict": "print_has_proposed",
+  "print": "katamāṃ bhūmiṃ niśritya",
+  "line": 7,
+  "comment": "Anusvāra on bhūmiṃ clearly printed."
+ },
+ {
+  "id": "t379-6194",
+  "page": 379,
+  "verdict": "print_has_proposed",
+  "print": "niśritya bhūmīḥ",
+  "line": 8,
+  "comment": "The \" after bhūmīḥ is a light pencil ditto-like mark. The same mark follows 'śaikṣastu ṣaṭ' (line 10). It is not printed."
+ },
+ {
+  "id": "t380-6195",
+  "page": 380,
+  "verdict": "print_as_transcribed",
+  "print": "ete punaḥ prayogākṣa",
+  "line": 5,
+  "comment": "Print: 'ete punaḥ' ends the prose line (l.5), then the kārikā 'prayogākṣasamāpatti...' begins on its own line (l.6). No daṇḍa after punaḥ; the arrow after punaḥ is handwritten. Letters match; only spacing / the kārikā break differ. The proposed '/' is not printed."
+ },
+ {
+  "id": "t380-6196",
+  "page": 380,
+  "verdict": "print_as_transcribed",
+  "print": "nirodhasamāpattisākṣātkaraṇā-t",
+  "line": 10,
+  "footnote": "2. Ms. satyāpatti",
+  "comment": "Print: 'nirodhasamāpatti² sākṣātkaraṇā-[40a. 19A1. VI]t'. The hyphen is Pradhan's mid-line hyphen before the folio marker, not a line break. Reading is sākṣātkaraṇāt; the proposal only removes a typographic mark."
+ },
+ {
+  "id": "t380-6197",
+  "page": 380,
+  "verdict": "print_as_transcribed",
+  "print": "aṣṭa kṣāntisaptajñānasthāḥ",
+  "line": 18,
+  "comment": "Printed with a space between aṣṭa and kṣānti (justified line). Spacing-only difference; the proposal changes no letter."
+ },
+ {
+  "id": "t381-6198",
+  "page": 381,
+  "verdict": "print_has_proposed",
+  "print": "śraddhādhimuktasyākāyasākṣiṇo",
+  "line": 8,
+  "footnote": "1. Ms. śraddha",
+  "comment": "Print: 'śraddhā¹dhi-' (l.8, line-break hyphen) / 'muktasyākāyasākṣiṇo' (l.9). The '^' is footnote 1."
+ },
+ {
+  "id": "t381-6199",
+  "page": 381,
+  "verdict": "print_as_transcribed",
+  "print": "pra-hāyeha",
+  "line": 5,
+  "comment": "Print: '\"kleśān pra-[40b. 19B1. VI]hāyeha'. Hyphen is mid-line before the folio marker, not a line-break hyphen. Reading is prahāyeha; the proposal only removes a typographic mark."
+ },
+ {
+  "id": "t382-6200",
+  "page": 382,
+  "verdict": "print_has_proposed",
+  "print": "etena tadgamanāt /",
+  "line": 3,
+  "footnote": "4. Y. tena; 5. Ms. °manānni",
+  "comment": "'5' is the footnote number after the daṇḍa."
+ },
+ {
+  "id": "t382-6201",
+  "page": 382,
+  "verdict": "print_has_proposed",
+  "print": "kathaṃ mārgatvam /",
+  "line": 4,
+  "footnote": "6. Ms °tvantajā",
+  "comment": "'6' is the footnote number after the daṇḍa. Pencil '?' at the daṇḍa is handwritten."
+ },
+ {
+  "id": "t382-6202",
+  "page": 382,
+  "verdict": "print_has_proposed",
+  "print": "tajjātīyādadhimātrataratvād",
+  "line": 4,
+  "footnote": "7. Y. tajjātīyādhimātra°",
+  "comment": "Print: 'tajjātīyādadhimātra-⁷' (end of l.4) / 'taratvād' (l.5). Footnote 7 and line-break hyphen, not text. Pencil 'om Yaś. T.' note under the word."
+ },
+ {
+  "id": "t382-6203",
+  "page": 382,
+  "verdict": "print_as_transcribed",
+  "print": "śamathavipaśyanā samatābhyāmayatnavāhitvāt",
+  "line": 9,
+  "footnote": "8. Y. °parigrahaṇa° (at pratipadaṅgaparigraha⁸, just before)",
+  "comment": "Printed with a gap between vipaśyanā and samatābhyām; a pencil tie line and 'dvandva' note are handwritten. Spacing-only difference."
+ },
+ {
+  "id": "t382-6204",
+  "page": 382,
+  "verdict": "print_as_transcribed",
+  "print": "kṣiprābhi-jñā",
+  "line": 15,
+  "comment": "Print: 'kṣiprābhi-[41b. 19B1. VII]jñā' (folio marker runs over into l.16). Hyphen is Pradhan's hyphen before the folio marker. Reading kṣiprābhijñā; proposal removes only a typographic mark."
+ },
+ {
+  "id": "t383-6205",
+  "page": 383,
+  "verdict": "print_as_transcribed",
+  "print": "vaibhāṣikāṇā mekādaśa",
+  "line": 20,
+  "footnote": "8. Ms. vaibhāṣikānā°",
+  "comment": "Printed 'vaibhāṣikāṇā mekādaśa⁸' with the space misplaced (vaibhāṣikāṇām ekādaśa). Spacing-only; no letter change."
+ },
+ {
+  "id": "t383-6206",
+  "page": 383,
+  "verdict": "print_as_transcribed",
+  "print": "samyak smṛtiśca",
+  "line": 18,
+  "comment": "Printed 'samyak' with virāma, then a space, then 'smṛtiśca'. Spacing-only difference."
+ },
+ {
+  "id": "t384-6207",
+  "page": 384,
+  "verdict": "print_as_transcribed",
+  "print": "pratya-nubhavati",
+  "line": 8,
+  "comment": "Print: 'pratya-[42b. 19B1. VIII]nubhavati' mid-line; hyphen before the folio marker, not a line break. Reading pratyanubhavati."
+ },
+ {
+  "id": "t384-6208",
+  "page": 384,
+  "verdict": "print_has_proposed",
+  "print": "kleśānavamardanīyatvādagradharmeṣu",
+  "line": 17,
+  "comment": "Print clearly 'tvādagradharmeṣu' (द + ग्र). Our 'tvādgra' was a transcription slip."
+ },
+ {
+  "id": "t385-6209",
+  "page": 385,
+  "verdict": "print_has_proposed",
+  "print": "darśanamārge bodhyaṅgāni",
+  "line": 5,
+  "comment": "No numeral printed after bodhyaṅgāni: there is a handwritten pen cross-stroke and pencil tick (no printed daṇḍa either). Footnote 3 on this page belongs to the kārikā '...mārgāṅgāni³' (l.12)."
+ },
+ {
+  "id": "t385-6210",
+  "page": 385,
+  "verdict": "print_other",
+  "print": "bhāvanāparipūriṃ gacchati",
+  "line": 6,
+  "comment": "The '4' is a handwritten pen cross-stroke, not printed. But the print has an anusvāra on रिं: 'paripūriṃ', so the print differs from both. The proposal (removing the 4) is right, but Pradhan prints paripūriṃ, not paripūri."
+ },
+ {
+  "id": "t385-6211",
+  "page": 385,
+  "verdict": "print_other",
+  "print": "samyagdṛṣṭyādayaḥ santi /",
+  "line": 13,
+  "footnote": "4. Ms. samyak (at samyag⁴)",
+  "comment": "Print has a daṇḍa after santi; the reader crossed it with a pen stroke and wrote ';' after it. The comma of the proposal is handwritten, not printed; '?' in our transcription is the crossed daṇḍa. Replacing the daṇḍa with a comma would change Pradhan's punctuation."
+ },
+ {
+  "id": "t385-6212",
+  "page": 385,
+  "verdict": "print_other",
+  "print": "kasmādanāgamye prītyabhāvaḥ /",
+  "line": 20,
+  "comment": "Print: 'prītyabhāvaḥ |' with a pencil '?' written before the daṇḍa. Our '1' is the printed daṇḍa; the '?' of the proposal is handwritten. Adding '?' changes Pradhan's punctuation (editorial)."
+ },
+ {
+  "id": "t385-6213",
+  "page": 385,
+  "verdict": "print_as_transcribed",
+  "print": "prativinodanāye\"ti sūtre vacanāt",
+  "line": 1,
+  "comment": "Print: '...prativinoda-' (l.1) / 'nāye\"ti sūtre vacanāt' (l.2). Only the closing quotation mark is printed; no opening quote on p.385 l.1 (before cetasa there is a handwritten pen mark) nor on p.384 l.22 (the mark before ādita is handwritten). Pencil note at top of 385 adds 'tasyaitāni catvāri smṛtyupasthānāni'. The proposed opening quote is an editorial addition."
+ },
+ {
+  "id": "t386-6214",
+  "page": 386,
+  "verdict": "print_has_proposed",
+  "print": "samyaksaṃkalpavarjyāḥ",
+  "line": 2,
+  "comment": "Printed 'samyak' with virāma directly before saṃkalpa; the zero-width joiner is a transcription artefact."
+ },
+ {
+  "id": "t386-6215",
+  "page": 386,
+  "verdict": "print_has_proposed",
+  "print": "triṣvarūpiṣu",
+  "line": 7,
+  "comment": "Kārikā 72: long ū clearly printed (रू)."
+ },
+ {
+  "id": "t386-6216",
+  "page": 386,
+  "verdict": "print_has_proposed",
+  "print": "lābho mārgābhisamaye",
+  "line": 14,
+  "comment": "The thin tick after lābho is a reader's mark, not a printed avagraha (Pradhan prints avagraha as the full ऽ glyph, e.g. 'saṃghe'vetya' l.16). Somewhat bold, so second look advisable, but shape is the reader's ' tick."
+ },
+ {
+  "id": "t387-6217",
+  "page": 387,
+  "verdict": "print_has_proposed",
+  "print": "dharmāvetyaprasādalābhaḥ",
+  "line": 3,
+  "footnote": "1. Y. dharme'vetya...",
+  "comment": "Checked at 600 dpi: ā-stroke with repha after म, then वे: 'dharmāvetya'."
+ },
+ {
+  "id": "t387-6218",
+  "page": 387,
+  "verdict": "print_has_proposed",
+  "print": "nirmalāḥ /",
+  "line": 8,
+  "comment": "Visarga clearly printed: 'nirmalāḥ |' (pencil stroke after daṇḍa)."
+ },
+ {
+  "id": "t387-6219",
+  "page": 387,
+  "verdict": "print_other",
+  "print": "ukta\"maṣṭābhiraṅgaiḥ samanvāgataḥ",
+  "line": 14,
+  "comment": "Print: 'sūtra ukta\"maṣṭābhiraṅgaiḥ samanvāgataḥ' with visarga on aṅgaiḥ (our transcription dropped it) and the opening quote placed inside uktam ('ukta\"m'). The proposal's letters are in the print; only the quote position (uktam \"aṣṭābhir) is an editorial change."
+ },
+ {
+  "id": "t387-6220",
+  "page": 387,
+  "verdict": "print_has_proposed",
+  "print": "deśikamārgasārthikayānavadvā",
+  "line": 13,
+  "footnote": "9. Y. daiśika; 10. Ms. °vādvā",
+  "comment": "Printed continuously; only footnote numeral 9 stands between deśika and mārga."
+ },
+ {
+  "id": "t387-6221",
+  "page": 387,
+  "verdict": "print_as_transcribed",
+  "print": "su-pratipanno'sya",
+  "line": 11,
+  "comment": "Print: 'su-[44b. 20B. II]pratipanno'sya' mid-line; hyphen before the folio marker. Reading supratipanno'sya; proposal removes only a typographic mark."
+ },
+ {
+  "id": "t388-6222",
+  "page": 388,
+  "verdict": "print_has_proposed",
+  "print": "kleśahānamadhimuktistu saṃskṛtā",
+  "line": 4,
+  "footnote": "1. Ms °hāṇa",
+  "comment": "Kārikā: 'kleśahāna¹madhimuktistu' with i-mātrā on क्ति clearly printed."
+ },
+ {
+  "id": "t388-6223",
+  "page": 388,
+  "verdict": "print_as_transcribed",
+  "print": "ceto vi-muktiḥ",
+  "line": 9,
+  "comment": "Print: 'ceto vi-[45a. 22A. III]muktiḥ' mid-line (the '22A' has a pen overwriting). Hyphen before folio marker; reading cetovimuktiḥ (spacing only otherwise)."
+ },
+ {
+  "id": "t388-6224",
+  "page": 388,
+  "verdict": "print_as_transcribed",
+  "print": "jāyamānasaśaikṣaṃ",
+  "line": 19,
+  "footnote": "5. Ms. °māvṛtteḥ (at āvṛteḥ⁵, same pāda)",
+  "comment": "Kārikā 75cd prints 'jāyamānasaśaikṣaṃ' (स). A handwritten 'm a°' above and a pencil hook under स correct it to jāyamānam aśaikṣaṃ. Proposal is a real emendation of Pradhan."
+ },
+ {
+  "id": "t389-6225",
+  "page": 389,
+  "verdict": "print_other",
+  "print": "laukikaṃ ku-to vimucyate /",
+  "line": 5,
+  "comment": "Print: 'laukikaṃ ku-[45b. 20B. III]to vimucyate |'. The square bracket before laukikaṃ and the '?' are pencil; the hyphen is Pradhan's mid-line hyphen before the folio marker. Print has a daṇḍa, not '?'; the proposal's '?' is editorial."
+ },
+ {
+  "id": "t389-6226",
+  "page": 389,
+  "verdict": "print_has_proposed",
+  "print": "nirvidyate",
+  "line": 20,
+  "comment": "The tick after nirvidyate is a light reader's mark, not printed."
+ },
+ {
+  "id": "t390-6229",
+  "page": 390,
+  "verdict": "print_as_transcribed",
+  "print": "nirvedavastvāla-mbanatvāt",
+  "line": 8,
+  "comment": "Print: 'nirvedavastvāla-[46b. 20B. IV]mbanatvāt' mid-line; hyphen before the folio marker (not a line break). Reading nirvedavastvālambanatvāt."
+ },
+ {
+  "id": "t391-6227",
+  "page": 391,
+  "verdict": "print_has_proposed",
+  "print": "yathā ca kṣāntayo dṛṣṭirna jñānam",
+  "line": 6,
+  "comment": "Repha on न clearly printed: 'dṛṣṭirna'."
+ },
+ {
+  "id": "t391-6228",
+  "page": 391,
+  "verdict": "print_as_transcribed",
+  "print": "nāmalā kṣāntayo jñānaṃ",
+  "line": 4,
+  "comment": "Kārikā 1a: after nāmalā there are two thin slanted strokes in pen (the reader's ';'), not the bold diamond visarga of the kārikā type (cf. 'dhīḥ' l.9). Pencil note 'Yaś.' below. So Pradhan prints nāmalā; the proposal nāmalāḥ is a real emendation. Second look advisable since the mark resembles a visarga."
  }
 ]

@@ -7654,5 +7654,1845 @@
   "proposed": "vijñātavyam /",
   "type": "transcription suspect",
   "conf": ""
+ },
+ {
+  "id": "t327-6000",
+  "page": 327,
+  "pradhan": "satyānyuktāni catvāri kvotkāni",
+  "proposed": "satyāny uktāni catvāri / kvoktāni",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t327-6001",
+  "page": 327,
+  "pradhan": "tathaivetipradarśanārthastathāśabdaḥ",
+  "proposed": "tathaiveti pradarśanārthas tathāśabdaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t328-6002",
+  "page": 328,
+  "pradhan": "abhisaṃbodha' iṇo bodhanārthatvāt",
+  "proposed": "abhisaṃbodhaḥ / iṇo bodhanārthatvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t328-6003",
+  "page": 328,
+  "pradhan": "hetubhūtāḥ samudāyasatyam",
+  "proposed": "hetubhūtāḥ samudayasatyam (see proposal on samudāyasatyaṃ, s11240; may be Pradhan's own misprint)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t328-6004",
+  "page": 328,
+  "pradhan": "kasmādanāsrava eva'na sāsravaḥ",
+  "proposed": "kasmād anāsrava eva na sāsravaḥ (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t329-6005",
+  "page": 329,
+  "pradhan": "[evaṃ tarhi mārgasyāpi",
+  "proposed": "evaṃ tarhi mārgasyāpi (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t330-6008",
+  "page": 330,
+  "pradhan": "saṃskāraduḥkhataika rasatvāt",
+  "proposed": "saṃskāraduḥkhataikarasatvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t330-6009",
+  "page": 330,
+  "pradhan": "\"pratikūlatvāt duḥkham /",
+  "proposed": "pratikūlatvād duḥkham (stray quotation mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t331-6006",
+  "page": 331,
+  "pradhan": "mayā saṃghāya bhāṣitaṃ",
+  "proposed": "mayā saṃdhāya bhāṣitaṃ (dh/gh OCR confusion; MS 6.5a l.2 'sandhāya')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t331-6007",
+  "page": 331,
+  "pradhan": "\"sukhā vedanā duḥkheta draṣṭavye\"ti",
+  "proposed": "duḥkhato (Tib sdug bsngal du; cf. p.330 'duḥkhato draṣṭavyeti')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6010",
+  "page": 332,
+  "pradhan": "sa yāṃ kā mavasthāṃ",
+  "proposed": "kāmavasthāṃ = kām avasthāṃ (spacing; see the proposal for the real emendation)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6011",
+  "page": 332,
+  "pradhan": "tatra vihitaḥ pratīkāraḥ+9",
+  "proposed": "pratīkāraḥ (stray '+'; fn 9 Ms. pratīkāro yadā)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6012",
+  "page": 332,
+  "pradhan": "[mṛdvadhimātramadhyāsu",
+  "proposed": "mṛdvadhimātramadhyāsu (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6013",
+  "page": 332,
+  "pradhan": "[“ante kuto",
+  "proposed": "“ante kuto (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6014",
+  "page": 332,
+  "pradhan": "dṛṣṭāni' trīṇi",
+  "proposed": "dṛṣṭāni trīṇi (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t332-6015",
+  "page": 332,
+  "pradhan": "vedayate' tadā",
+  "proposed": "vedayate tadā (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t333-6016",
+  "page": 333,
+  "pradhan": "sarvaṃ sāstravaṃ duḥkhamiti",
+  "proposed": "sarvaṃ sāsravaṃ duḥkham iti",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t333-6017",
+  "page": 333,
+  "pradhan": "pradhānyādasau sūtra uktā",
+  "proposed": "prādhānyād asau sūtra uktā (Y y27481 prādhānyād iti)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t333-6018",
+  "page": 333,
+  "pradhan": "ni-rdeśo",
+  "proposed": "nirdeśo",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t333-6019",
+  "page": 333,
+  "pradhan": "kena-cidāgṛhīto",
+  "proposed": "kenacid āgṛhīto",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t334-6020",
+  "page": 334,
+  "pradhan": "satyāni ha draṣṭukāma",
+  "proposed": "satyāni hi draṣṭukāma (MS 6.8a l.3 OCR 'hi'; image unclear)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t335-6021",
+  "page": 335,
+  "pradhan": "na siddhayatītyapare",
+  "proposed": "na sidhyatīty apare (Y y27651 na sidhyatīti)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t335-6022",
+  "page": 335,
+  "pradhan": "āpta vacanaprāmāṇya",
+  "proposed": "āptavacanaprāmāṇya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t335-6023",
+  "page": 335,
+  "pradhan": "yāhi nāmālambanā",
+  "proposed": "yā hi nāmālambanā",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t335-6024",
+  "page": 335,
+  "pradhan": "ityāha+",
+  "proposed": "ityāha",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t335-6025",
+  "page": 335,
+  "pradhan": "nāsaṃtuṣṭamahecchayoḥ ,/",
+  "proposed": "nāsaṃtuṣṭamahecchayoḥ //",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t336-6026",
+  "page": 336,
+  "pradhan": "tridhātuko cāpratisaṃyuktau ca",
+  "proposed": "traidhātukau cāpratisaṃyuktau ca (dual; Tib. khams gsum pa dag)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t336-6027",
+  "page": 336,
+  "pradhan": "punaranayoralpecchatāsaṃtuṣṭacyoḥ",
+  "proposed": "punaranayoralpecchatāsaṃtuṣṭyoḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t336-6028",
+  "page": 336,
+  "pradhan": "piṇḍapātahetoḥ'śayyāsanahetoriti",
+  "proposed": "piṇḍapātahetoḥ śayyāsanahetoriti (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6029",
+  "page": 337,
+  "pradhan": "ma- māha kāravastvicchā tatkālātyantaśāntaye //8//",
+  "proposed": "mamāhaṃkāravastvicchātatkālātyantaśāntaye //8//",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6030",
+  "page": 337,
+  "pradhan": "tasyānāpānasmṛtyeti' /",
+  "proposed": "tasyānāpānasmṛtyeti /",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6031",
+  "page": 337,
+  "pradhan": "avahimukhatvādityapare",
+  "proposed": "abahirmukhatvādityapare (Yaśomitra y27711 abahirmukhatvād; if Pradhan really printed avahimukha- it is a misprint to correct)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6032",
+  "page": 337,
+  "pradhan": "dvitīya-sya vikhāditakavikṣiptā lambanāṃ",
+  "proposed": "dvitīyasya vikhāditakavikṣiptālambanāṃ (MS 6.10a l.2 vikṣiptālambanāṃ, one word)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6033",
+  "page": 337,
+  "pradhan": "abhadena tu śasyate",
+  "proposed": "abhedena tu śasyate (MS abhedena; if printed, a misprint)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t337-6034",
+  "page": 337,
+  "pradhan": "śaṃkalā sarvarāgiṇām //6//",
+  "proposed": "śaṃkalā sarvarāgiṇām //9// (verse numbering 7, 8, [9], 10, 11)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t338-6035",
+  "page": 338,
+  "pradhan": "punardvitīyāmadhimucyate' yāvad",
+  "proposed": "punardvitīyāmadhimucyate yāvad",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t338-6036",
+  "page": 338,
+  "pradhan": "ayamādikarmiko yogācāraḥ'//",
+  "proposed": "ayamādikarmiko yogācāraḥ//",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t338-6037",
+  "page": 338,
+  "pradhan": "pādāsthna ākapālārthatyāgāt",
+  "proposed": "pādāsthna ākapālārdhatyāgāt (MS OCR -ārdha-; Tib thod phyed; Y. kapālārdhaṃ; if Pradhan printed -ārtha- it should be corrected)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t338-6038",
+  "page": 338,
+  "pradhan": "catuṣkoṭikam +,",
+  "proposed": "catuṣkoṭikam (stray marks)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t339-6039",
+  "page": 339,
+  "pradhan": "pañcabhūrvāyurgīcarā",
+  "proposed": "pañcabhūr vāyugocarā",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t339-6040",
+  "page": 339,
+  "pradhan": "pañcasu bhūmiṣu~ triṣu",
+  "proposed": "pañcasu bhūmiṣu triṣu (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t339-6041",
+  "page": 339,
+  "pradhan": "samāpannasyopekṣāmicchanti 'teṣāmaṣṭabhūmikā",
+  "proposed": "samāpannasyopekṣām icchanti teṣām aṣṭabhūmikā (stray pencil mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t339-6042",
+  "page": 339,
+  "pradhan": "pareṇāśvāsapraśvāsānamabhūmitvāt",
+  "proposed": "pareṇāśvāsapraśvāsānām abhūmitvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t339-6043",
+  "page": 339,
+  "pradhan": "idaṃdharmāṇāmeva /'",
+  "proposed": "idaṃdharmāṇām eva / (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t340-6044",
+  "page": 340,
+  "pradhan": "nāsikāgre 5 yāvat",
+  "proposed": "nāsikāgre yāvat (stray line number)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t340-6045",
+  "page": 340,
+  "pradhan": "tadbhūmikāvetai",
+  "proposed": "tadbhūmikāv etau",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t340-6046",
+  "page": 340,
+  "pradhan": "āśvāsa- 15 praśvāsā",
+  "proposed": "āśvāsapraśvāsā (line number in text)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t341-6047",
+  "page": 341,
+  "pradhan": "sāmāhitasya kila",
+  "proposed": "samāhitasya kila (MS samāhitasya)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t341-6048",
+  "page": 341,
+  "pradhan": "naiḥṣyandikau 1, ... anupacayāt 2 chinnānāṃ 3",
+  "proposed": "footnote numerals in the text",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t342-6049",
+  "page": 342,
+  "pradhan": "kāme kāyānupaśyanā-smṛtyupasthāna\"miti",
+  "proposed": "kāye kāyānupaśyanā smṛtyupasthānam iti (MS 6.13a l.1 kāye; Tib lus la; Xuanzang 於身). If Pradhan really printed kāme, this is a certain emendation.",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t342-6050",
+  "page": 342,
+  "pradhan": "saṃsargalambanāḥ",
+  "proposed": "saṃsargālambanāḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t343-6051",
+  "page": 343,
+  "pradhan": "nādhikanyūnèāni",
+  "proposed": "nādhikanyūnāni",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t343-6052",
+  "page": 343,
+  "pradhan": "ānatyaduḥkhataḥ",
+  "proposed": "anityaduḥkhataḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t344-6053",
+  "page": 344,
+  "pradhan": "prathamatovinyasanam",
+  "proposed": "prathamato vinyasanam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t344-6054",
+  "page": 344,
+  "pradhan": "tripakārā",
+  "proposed": "triprakārā",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t344-6055",
+  "page": 344,
+  "pradhan": "kāvāvacarameva dukhaṃ",
+  "proposed": "kāmāvacarameva duḥkhaṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t344-6056",
+  "page": 344,
+  "pradhan": "apahlāsena",
+  "proposed": "apahrāsena (included in the proposal above)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t346-6057",
+  "page": 346,
+  "pradhan": "pūripūrakāṇyevanākṣepakāṇi",
+  "proposed": "paripūrakāṇy eva nākṣepakāṇi (Pradhan fn 6 'Y. paripūrikāṇy eva' presupposes paripūrakāṇy; the MS OCR has paripūrakā...)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t346-6058",
+  "page": 346,
+  "pradhan": "kāmāvacare api taḥ",
+  "proposed": "kāmāvacare 'pi staḥ (MS OCR 'api staḥ'; Tib. 'dod pa'i khams na yang yod do). If Pradhan really printed 'taḥ', it is a misprint to correct.",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t346-6059",
+  "page": 346,
+  "pradhan": "agradharmān dvacyāśrayān labhate'ṅganā",
+  "proposed": "agradharmān dvyāśrayān labhate 'ṅganā",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t346-6063",
+  "page": 346,
+  "pradhan": "tasyāvāhaka-tvena",
+  "proposed": "tasyāvāhakatvena (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t346-6065",
+  "page": 346,
+  "pradhan": "kāmāśrayāṇi ;",
+  "proposed": "kāmāśrayāṇi / (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t347-6060",
+  "page": 347,
+  "pradhan": "stryeva dvacāśrayān labhate",
+  "proposed": "stry eva dvyāśrayān labhate",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t347-6061",
+  "page": 347,
+  "pradhan": "tāṃ bhūmi tyajan",
+  "proposed": "tāṃ bhūmiṃ tyajan",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t347-6062",
+  "page": 347,
+  "pradhan": "pratimokṣasaṃvaravad",
+  "proposed": "prātimokṣasaṃvaravad (MS prāti-, Y. prātimokṣasaṃvaravad)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t347-6064",
+  "page": 347,
+  "pradhan": "tya-jati",
+  "proposed": "tyajati (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t348-6066",
+  "page": 348,
+  "pradhan": "punarbudddhaḥ",
+  "proposed": "punarbuddhaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t348-6067",
+  "page": 348,
+  "pradhan": "mū-rdhalābhī",
+  "proposed": "mūrdhalābhī",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t348-6068",
+  "page": 348,
+  "pradhan": "punarapāyānyāti'",
+  "proposed": "punarapāyān yāti (stray pencil mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t348-6069",
+  "page": 348,
+  "pradhan": "paṭusamādhitvātnirvedhabhāgīyāny",
+  "proposed": "paṭusamādhitvān nirvedhabhāgīyāny",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t349-6070",
+  "page": 349,
+  "pradhan": "parigrahāttu 4 kāyavākkarmāpi",
+  "proposed": "footnote numeral 4 repeated (should be 4 for parigrahāt, the earlier '4' after varṇayanti is a misplaced marker or the numbering is off)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t349-6071",
+  "page": 349,
+  "pradhan": "dattvaika śikṣāmapi",
+  "proposed": "dattvaikaśikṣāmapi",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t349-6072",
+  "page": 349,
+  "pradhan": "prajñānirveda yorabhāvād",
+  "proposed": "prajñānirvedayor abhāvād",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t350-6073",
+  "page": 350,
+  "pradhan": "dharmajñānakṣānteranantaramatraia",
+  "proposed": "dharmajñānakṣānter anantaram atraiva",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t350-6074",
+  "page": 350,
+  "pradhan": "nānya-t",
+  "proposed": "nānyat",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t350-6075",
+  "page": 350,
+  "pradhan": "prathamatodharmatattvajñānād",
+  "proposed": "prathamato dharmatattvajñānād",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t350-6076",
+  "page": 350,
+  "pradhan": "anāsrava dharmajñānakṣāntir",
+  "proposed": "anāsravā dharmajñānakṣāntir (or anāsravadharmajñāna-; spacing slip)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t351-6077",
+  "page": 351,
+  "pradhan": "yāvat 10 mārga vā mārgato",
+  "proposed": "yāvan mārgaṃ vā mārgato (fn 10: Ms. yāvatmārgaṃ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t351-6078",
+  "page": 351,
+  "pradhan": "kāmāvacaraduḥkhanirodhedharmajñānakṣāntirni-rodhe",
+  "proposed": "kāmāvacaraduḥkhanirodhe dharmajñānakṣāntir nirodhe (spacing/hyphen from line break)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t351-6079",
+  "page": 351,
+  "pradhan": "kurvato'nāsrave-ṇa",
+  "proposed": "kurvato 'nāsraveṇa",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t352-6080",
+  "page": 352,
+  "pradhan": "[\"yo ⟦s11993⟧ duḥkhe",
+  "proposed": "\"yo duḥkhe (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t352-6081",
+  "page": 352,
+  "pradhan": "⟦s12009⟧ [kṣāntibhiḥ",
+  "proposed": "kṣāntibhiḥ (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t352-6082",
+  "page": 352,
+  "pradhan": "[kiṃ punaḥ sarvāṇi ... kiṃ tarhi /]",
+  "proposed": "no brackets",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6083",
+  "page": 353,
+  "pradhan": "ki kāraṇam",
+  "proposed": "kiṃ kāraṇam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6084",
+  "page": 353,
+  "pradhan": "satyaṃ prati cintā' na kṣaṇam",
+  "proposed": "satyaṃ prati cintā na kṣaṇam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6085",
+  "page": 353,
+  "pradhan": "5aparihāṇistu darśanaheyakleśa-prahāṇasaṃdhāraṇāt",
+  "proposed": "aparihāṇis tu darśanaheyakleśaprahāṇasaṃdhāraṇāt (footnote numeral 5 fused)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6086",
+  "page": 353,
+  "pradhan": "pañcādaśa kṣaṇā",
+  "proposed": "pañcadaśa kṣaṇā (MS 6.20a l.3 pañcadaśa)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6087",
+  "page": 353,
+  "pradhan": "phalādyapratipannakau, //26//",
+  "proposed": "//29// (२९ OCR'd as २६; verse numbering 27, 28 precedes)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6088",
+  "page": 353,
+  "pradhan": "srotaāpattiphalaṃ' / sakalabandhanau' / vyavasthānaṃ'",
+  "proposed": "stray pencil marks",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t353-6089",
+  "page": 353,
+  "pradhan": "mārge'nvayajñāna kṣāntirete",
+  "proposed": "mārge'nvayajñānakṣāntir ete",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t354-6090",
+  "page": 354,
+  "pradhan": "mṛdutokṣṇendriyau",
+  "proposed": "mṛdutīkṣṇendriyau",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t354-6091",
+  "page": 354,
+  "pradhan": "śraddhā-prajñādhikatvena",
+  "proposed": "śraddhāprajñādhikatvena (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t355-6092",
+  "page": 355,
+  "pradhan": "ata idaṃ tāvadvacyavasthāpyate",
+  "proposed": "ata idaṃ tāvadvyavasthāpyate",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t355-6093",
+  "page": 355,
+  "pradhan": "mṛduma-dhyādhimātrā",
+  "proposed": "mṛdumadhyādhimātrā (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t355-6094",
+  "page": 355,
+  "pradhan": "yathā ca doṣāḥ 1 tathā guṇāḥ",
+  "proposed": "yathā ca doṣāḥ tathā guṇāḥ (footnote numeral; the same applies to the numerals 2-6 on p.355 and 2-10 on p.356, and line numbers 5, 10, 15, 20)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6095",
+  "page": 356,
+  "pradhan": "evaṃ deveṣvityaṣṭāviṃśatiyavān pratisaṃdadhāti",
+  "proposed": "evaṃ deveṣvityaṣṭāviṃśatibhavān pratisaṃdadhāti",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6096",
+  "page": 356,
+  "pradhan": "pratyekaṃ devamanuṣyeṣu saptakṛtvo'na punar",
+  "proposed": "pratyekaṃ devamanuṣyeṣu saptakṛtvo na punar (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6097",
+  "page": 356,
+  "pradhan": "saptapadāśīviṣa daṣṭavaccāturthakajvaravacca",
+  "proposed": "saptapadāśīviṣadaṣṭavaccāturthakajvaravacca (one compound)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6098",
+  "page": 356,
+  "pradhan": "tāvat bhavavedanīyasya karmaṇo",
+  "proposed": "tāvadbhavavedanīyasya karmaṇo (one compound, 'karma to be experienced in that many existences'; MS writes it together)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6099",
+  "page": 356,
+  "pradhan": "upacitavipākadānavai-guṇyācca",
+  "proposed": "upacitavipākadānavaiguṇyācca (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t356-6100",
+  "page": 356,
+  "pradhan": "buddhotpādagrahastha",
+  "proposed": "possibly Pradhan prints buddhotpāde gṛhastha; if so, proposal 7 lapses",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t357-6101",
+  "page": 357,
+  "pradhan": "anyo'pi ca syātsaptakṛtvaḥparamo'na tu niyata",
+  "proposed": "anyo 'pi ca syāt saptakṛtvaḥparamo na tu niyata (stray ' before na)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t357-6102",
+  "page": 357,
+  "pradhan": "devakulaṃkulo 'yo deveṣa dve",
+  "proposed": "devakulaṃkulo yo deveṣu dve (deveṣu in MS 6.23b l.4)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t357-6103",
+  "page": 357,
+  "pradhan": "kasmānna pañcaprakāraprahāṇāt 2/",
+  "proposed": "footnote numeral 2 left in the text",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6104",
+  "page": 359,
+  "pradhan": "sa'dhyāne vyavakīrṇo 'kaniṣṭhagaḥ",
+  "proposed": "sa dhyāne vyavakīrṇo 'kaniṣṭhagaḥ (stray apostrophe)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6105",
+  "page": 359,
+  "pradhan": "ūrdhvasrotā dvivadho hetutaḥ",
+  "proposed": "ūrdhvasrotā dvividho hetutaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6106",
+  "page": 359,
+  "pradhan": "vyavakorṇāvyavakīrṇadhyānatvāt",
+  "proposed": "vyavakīrṇāvyavakīrṇadhyānatvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6107",
+  "page": 359,
+  "pradhan": "dṛṣṭisyānatvādekanāyakatvācceti",
+  "proposed": "dṛṣṭisthānatvād ekanāyakatvāc ceti (MS OCR, Yaś y29464 and Tib lta ba'i gnas all have sthāna. If Pradhan really printed syāna, it is a misprint to be corrected.)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6108",
+  "page": 359,
+  "pradhan": "upapadyaparinirvāyīyastu",
+  "proposed": "if not a Pradhan misprint, an OCR doubling; in any case read upapadyaparinirvāyiṇas tu (see proposal)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t359-6109",
+  "page": 359,
+  "pradhan": "sābhisaṃskāraṃ parinirvātyabhiyuktavāhimārgatvāt",
+  "proposed": "Pradhan's fn 4 (Ms. °bhiyuktavāhi) has no mark in the base. If it belongs here, Pradhan printed abhiyuktāvāhi° and our base dropped the ā.",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6110",
+  "page": 360,
+  "pradhan": "śamathacari to hyeṣaḥ",
+  "proposed": "śamathacarito hyeṣaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6111",
+  "page": 360,
+  "pradhan": "vipaśyanācaritaḥ 1//",
+  "proposed": "vipaśyanācaritaḥ //",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6112",
+  "page": 360,
+  "pradhan": "saptakṛtvaḥparamatvaṃ",
+  "proposed": "saptakṛtvaḥparamatvaṃ (spacing only: saptakṛtvaḥ paramatvaṃ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6113",
+  "page": 360,
+  "pradhan": "pañca rupopagā anāgāminaḥ",
+  "proposed": "pañca rūpopagā anāgāminaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6114",
+  "page": 360,
+  "pradhan": "itaścacyutvārūpyeṣūpapadyate",
+  "proposed": "itaścyutvārūpyeṣūpapadyate (MS 6.25b l.3, image checked: 'itaścyutvā', no ca; Tib. has no 'and')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6115",
+  "page": 360,
+  "pradhan": "sa dṛṣṭadharmaparinirvāyo saptamaḥ",
+  "proposed": "sa dṛṣṭadharmaparinirvāyī saptamaḥ (MS OCR 'nirvāyī'; यो/यी)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6116",
+  "page": 360,
+  "pradhan": "āśvanāśu-ciraparinirvāṇāditi",
+  "proposed": "āśvanāśuciraparinirvāṇāditi",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t360-6117",
+  "page": 360,
+  "pradhan": "karmakleśendriyaviśeṣataḥ //36//",
+  "proposed": "karmakleśendriyaviśeṣataḥ //39// (between //38// and //40//)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t361-6118",
+  "page": 361,
+  "pradhan": "satpuruṣagatayo 'nānyāḥ",
+  "proposed": "satpuruṣagatayo nānyāḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t361-6119",
+  "page": 361,
+  "pradhan": "anāgāmi phalaṃ prāpya",
+  "proposed": "anāgāmiphalaṃ prāpya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t361-6120",
+  "page": 361,
+  "pradhan": "abhidharmā nabhijñatvāditi",
+  "proposed": "abhidharmānabhijñatvāditi",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t362-6121",
+  "page": 362,
+  "pradhan": "samādhiḥ 'sukhapratipadāmagracyatvāt",
+  "proposed": "samādhiḥ sukhapratipadāmagryatvāt (Pradhan fn 5 'Y. agratvāt' implies Pradhan printed something other than agratvāt, most likely agryatvāt; MS 6.27a l.7 shows agr(y)atvāt)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t362-6122",
+  "page": 362,
+  "pradhan": "vyavakīryatearhannanāgāmī",
+  "proposed": "vyavakīryate / arhannanāgāmī (MS has a daṇḍa)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t362-6123",
+  "page": 362,
+  "pradhan": "tasmādvacyutthāya",
+  "proposed": "tasmādvyutthāya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t362-6124",
+  "page": 362,
+  "pradhan": "niṣpatti kṣaṇamiśraṇāt",
+  "proposed": "niṣpattiḥ kṣaṇamiśraṇāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t362-6125",
+  "page": 362,
+  "pradhan": "tṛtī-yo",
+  "proposed": "tṛtīyo",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t363-6126",
+  "page": 363,
+  "pradhan": "yadetadvacyavakīrṇabhāvitaṃ",
+  "proposed": "yadetadvyavakīrṇabhāvitaṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t363-6127",
+  "page": 363,
+  "pradhan": "'śraddhā-dīndriyādhikyāt",
+  "proposed": "śraddhādīndriyādhikyāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t363-6128",
+  "page": 363,
+  "pradhan": "evaṃ tu bhavitavyam +",
+  "proposed": "evaṃ tu bhavitavyam / (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t363-6129",
+  "page": 363,
+  "pradhan": "apratilabdhapūrvā savijñānakāṃ kāyaśānti",
+  "proposed": "apratilabdhapūrvāṃ savijñānakāṃ kāyaśāntiṃ (if Pradhan printed the anusvāras; also listed as a proposal)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t364-6130",
+  "page": 364,
+  "pradhan": "rūpadhātau sakalābandhano",
+  "proposed": "rūpadhātau sakalabandhano",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t364-6131",
+  "page": 364,
+  "pradhan": "catuḥṣaṣṭānyaṣṭau ⟦s12386⟧ śatāni,4",
+  "proposed": "catuḥṣaṣṭānyaṣṭau śatāni (footnote numeral 4 and comma)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t364-6132",
+  "page": 364,
+  "pradhan": "ityabhisamasya 5 sarve",
+  "proposed": "ityabhisamasya sarve (footnote numeral)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t364-6133",
+  "page": 364,
+  "pradhan": "sarvāstu bhettuṃ",
+  "proposed": "sarvāṃstu bhettuṃ (possibly a dropped anusvāra; also listed as a proposal)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t364-6134",
+  "page": 364,
+  "pradhan": "arhattvapratipannako bhavanti",
+  "proposed": "arhattvapratipannako bhavati (possibly a transcription slip; also listed as a proposal)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t365-6135",
+  "page": 365,
+  "pradhan": "caturthadhyāna saṃ- gṛhītāḥ",
+  "proposed": "caturthadhyānasaṃgṛhītāḥ (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t365-6136",
+  "page": 365,
+  "pradhan": "nāpaśikṣate' sa śaikṣa",
+  "proposed": "nāpaśikṣate sa śaikṣa",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t365-6137",
+  "page": 365,
+  "pradhan": "sthitādhvagavat'prāptyanuṣaṅgataśca",
+  "proposed": "sthitādhvagavat prāptyanuṣaṅgataśca (stray mark; see punctuation proposal)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t366-6138",
+  "page": 366,
+  "pradhan": "kenāyaṃ śaikṣaṃḥ kuto",
+  "proposed": "kenāyaṃ śaikṣaḥ kuto",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t366-6139",
+  "page": 366,
+  "pradhan": "na lau-kikena",
+  "proposed": "na laukikena",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t366-6140",
+  "page": 366,
+  "pradhan": "sarvato bhūmelaukikenāpi",
+  "proposed": "sarvato bhūmer laukikenāpi",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6141",
+  "page": 367,
+  "pradhan": "saṃcarati' sa kṛtsna",
+  "proposed": "saṃcarati sa kṛtsna",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6142",
+  "page": 367,
+  "pradhan": "bhavāgrādhavimuktordhvajātavattvasamanvayaḥ'",
+  "proposed": "bhavāgrārdhavimuktordhvajātavat tvasamanvayaḥ (MS 6.30b l.10 image: bhavāgrārdha°; Yaś y30195 bhavāgrārdhavimuktordhvajātavat tv asamanvaya)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6143",
+  "page": 367,
+  "pradhan": "visaṃyo- gaprāptau",
+  "proposed": "visaṃyogaprāptau",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6144",
+  "page": 367,
+  "pradhan": "bhavāgrādardha prakāravimuktasya",
+  "proposed": "bhavāgrādardhaprakāravimuktasya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6145",
+  "page": 367,
+  "pradhan": "prathamadhyānabhūmerurdhvaṃ",
+  "proposed": "prathamadhyānabhūmerūrdhvaṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6146",
+  "page": 367,
+  "pradhan": "Wanāsraveṇa",
+  "proposed": "anāsraveṇa",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6147",
+  "page": 367,
+  "pradhan": "prāpnoti' kimasyā nantaryamāgavatsarve",
+  "proposed": "prāpnoti kimasyānantaryamārgavatsarve",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6148",
+  "page": 367,
+  "pradhan": "nava hyupapattibhūmayaḥ \"",
+  "proposed": "nava hyupapattibhūmayaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t367-6149",
+  "page": 367,
+  "pradhan": "maulādeva' na punaḥ",
+  "proposed": "maulādeva na punaḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t368-6150",
+  "page": 368,
+  "pradhan": "anāsravairaṣṭābhirdhyānadhyānāntarā rūpyaiḥ",
+  "proposed": "anāsravairaṣṭābhirdhyānadhyānāntarārūpyaiḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t368-6151",
+  "page": 368,
+  "pradhan": "uttarādharagocarāḥ //46//",
+  "proposed": "uttarādharagocarāḥ //49// (verse numbering runs 45, 46, 47, 48 on these pages)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t368-6152",
+  "page": 368,
+  "pradhan": "aśāntatvādaudarikato",
+  "proposed": "aśāntatvādaudārikato",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t368-6153",
+  "page": 368,
+  "pradhan": "gata mānuṣaṅgikam",
+  "proposed": "gatamānuṣaṅgikam (gatam ānuṣaṅgikam)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t368-6154",
+  "page": 368,
+  "pradhan": "kṣayajñānādnutpādamatiḥ",
+  "proposed": "kṣayajñānādanutpādamatiḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t370-6155",
+  "page": 370,
+  "pradhan": "prahāṇamārgavasthāyāṃ",
+  "proposed": "prahāṇamārgāvasthāyāṃ (MS 6.32b l.5 clearly mārgāvasthāyāṃ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t370-6156",
+  "page": 370,
+  "pradhan": "pūrvamārga tyāgo'pūrvamārgāptiḥ",
+  "proposed": "pūrvamārgatyāgo'pūrvamārgāptiḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t370-6157",
+  "page": 370,
+  "pradhan": "caturvidhanāṃ",
+  "proposed": "caturvidhānāṃ (MS and Y. y30318)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t370-6158",
+  "page": 370,
+  "pradhan": "sadhāryate",
+  "proposed": "saṃdhāryate (Y. y30339)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t370-6159",
+  "page": 370,
+  "pradhan": "laukika-mārgaphalameva",
+  "proposed": "laukikamārgaphalameva",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t371-6160",
+  "page": 371,
+  "pradhan": "idaṃ duḥkhamārya satyam",
+  "proposed": "idaṃ duḥkhamāryasatyam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t371-6161",
+  "page": 371,
+  "pradhan": "triparirtaṃ",
+  "proposed": "triparivartaṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t371-6162",
+  "page": 371,
+  "pradhan": "darśanamārgotyādanād",
+  "proposed": "darśanamārgotpādanād",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t372-6163",
+  "page": 372,
+  "pradhan": "vidhā hi mārgārambho' nirvāṇopāyatvāt",
+  "proposed": "vidhā hi mārgārambho nirvāṇopāyatvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t372-6164",
+  "page": 372,
+  "pradhan": "\"yadyakopyaḥ kṣayajñānādanutpādamati\" riti",
+  "proposed": "\"yady akopyaḥ kṣayajñānād anutpādamatir\" iti",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t372-6165",
+  "page": 372,
+  "pradhan": "anu-rakṣaṇādharmā sthitākampyaḥ 1",
+  "proposed": "anurakṣaṇādharmā sthitākampyaḥ (1 = footnote mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t373-6166",
+  "page": 373,
+  "pradhan": "'upakaraṇā rogyadeśaviśeṣāpekṣatvāt",
+  "proposed": "upakaraṇārogyadeśaviśeṣāpekṣatvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t373-6167",
+  "page": 373,
+  "pradhan": "[kiṃ punarete ṣaḍarhanta",
+  "proposed": "kiṃ punar ete ṣaḍ arhanta",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t374-6168",
+  "page": 374,
+  "pradhan": "dhātutraye'piṣaḍa̱rhanto",
+  "proposed": "dhātutraye 'pi ṣaḍ arhanto",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t374-6169",
+  "page": 374,
+  "pradhan": "tayoḥparihāṇicetanendriyasaṃcārābhāvāt",
+  "proposed": "tayoḥ parihāṇicetanendriyasaṃcārābhāvāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t374-6170",
+  "page": 374,
+  "pradhan": "ce tanādharmādīnāṃ",
+  "proposed": "cetanādharmādīnāṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t374-6171",
+  "page": 374,
+  "pradhan": "laukikalokattarābhyāṃ",
+  "proposed": "laukikalokottarābhyāṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t374-6172",
+  "page": 374,
+  "pradhan": "tadgotra 5 viśeṣa lābhād",
+  "proposed": "tadgotraviśeṣalābhād (5 = footnote mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6173",
+  "page": 375,
+  "pradhan": "[kathamidaṃ gamyate",
+  "proposed": "kathamidaṃ gamyate (stray bracket)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6174",
+  "page": 375,
+  "pradhan": "prahīṇam\"tyuktam",
+  "proposed": "prahīṇami\"tyuktam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6175",
+  "page": 375,
+  "pradhan": "dṛṣṭadhamesukhavihāramātrādeva",
+  "proposed": "dṛṣṭadharmasukhavihāramātrādeva",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6176",
+  "page": 375,
+  "pradhan": "sā tu vicāryā+",
+  "proposed": "sā tu vicāryā /",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6177",
+  "page": 375,
+  "pradhan": "kimarhattvamāhosviddhacyānānīti",
+  "proposed": "kimarhattvamāhosviddhyānānīti",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6178",
+  "page": 375,
+  "pradhan": "dṛṣṭadhrmasukhavihāretyastu",
+  "proposed": "dṛṣṭadharmasukhavihārebhyastu (also listed as proposal, since the -tyastu might be Pradhan's)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t375-6179",
+  "page": 375,
+  "pradhan": "arhatvādapi",
+  "proposed": "arhattvādapi",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t376-6180",
+  "page": 376,
+  "pradhan": "samādhisumukhībhāvaḥ",
+  "proposed": "samādhisaṃmukhībhāvaḥ (Y y30998; MS OCR samukhī-; if Pradhan really printed sumukhī it is a misprint)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t376-6181",
+  "page": 376,
+  "pradhan": "tribhiḥ sthāneḥ",
+  "proposed": "tribhiḥ sthānaiḥ (MS OCR sthānaiḥ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t376-6182",
+  "page": 376,
+  "pradhan": "sākṣā-tkartavyaṃ",
+  "proposed": "sākṣātkartavyaṃ (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t376-6183",
+  "page": 376,
+  "pradhan": "tadbījadharmatāyāmakṣīṇāsravo",
+  "proposed": "with the commas ', /' after āpannāḥ and notpannaḥ being stray marks",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t377-6184",
+  "page": 377,
+  "pradhan": "madhyā cānyasya tu tridhā //56//",
+  "proposed": "//59// (kārikā follows //58//; Devanāgarī ९ read as ६, as in the p. 376 footnote '६. Ms. ॰स्येवं')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t377-6185",
+  "page": 377,
+  "pradhan": "vivekanimnaṃ cittaṃ bhavati yāvannirvāṇaprāgbhārami''ti",
+  "proposed": "doubled quote marks are transcription",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6186",
+  "page": 378,
+  "pradhan": "akopyadharmavyavasthānaṃ tu yathā' tathoktam",
+  "proposed": "akopyadharmavyavasthānaṃ tu yathā tathoktam",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6187",
+  "page": 378,
+  "pradhan": "[atha yo'rhatphalātparihīyate",
+  "proposed": "atha yo'rhatphalāt parihīyate",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6188",
+  "page": 378,
+  "pradhan": "\"dhandhā",
+  "proposed": "dhandhā (stray quote mark, or opening quotation without a close)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6189",
+  "page": 378,
+  "pradhan": "saṃga-cchatīti",
+  "proposed": "saṃgacchatīti (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6190",
+  "page": 378,
+  "pradhan": "parihīyate 'tatphalasthena",
+  "proposed": "parihīyate tatphalasthena",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6191",
+  "page": 378,
+  "pradhan": "atisevanāt //60//>",
+  "proposed": "atisevanāt //60//",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t378-6192",
+  "page": 378,
+  "pradhan": "śaikṣāśaikṣa mārgābhyāṃ",
+  "proposed": "śaikṣāśaikṣamārgābhyāṃ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t379-6193",
+  "page": 379,
+  "pradhan": "katamāṃ bhūmi niśritya",
+  "proposed": "katamāṃ bhūmiṃ niśritya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t379-6194",
+  "page": 379,
+  "pradhan": "niśritya bhūmīḥ \"",
+  "proposed": "niśritya bhūmīḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t380-6195",
+  "page": 380,
+  "pradhan": "ete ⟦s12854⟧ punaḥprayogākṣa",
+  "proposed": "ete punaḥ / prayogākṣa…",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t380-6196",
+  "page": 380,
+  "pradhan": "nirodhasamāpattisākṣātkaraṇā-t",
+  "proposed": "nirodhasamāpattisākṣātkaraṇāt",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t380-6197",
+  "page": 380,
+  "pradhan": "aṣṭa kṣāntisaptajñānasthāḥ",
+  "proposed": "aṣṭakṣāntisaptajñānasthāḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t381-6198",
+  "page": 381,
+  "pradhan": "śraddhā^dhimuktasyākāyasākṣiṇo",
+  "proposed": "śraddhādhimuktasyākāyasākṣiṇo (stray mark; fn 1 Ms. śraddha)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t381-6199",
+  "page": 381,
+  "pradhan": "pra-hāyeha",
+  "proposed": "prahāyeha (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t382-6200",
+  "page": 382,
+  "pradhan": "etena tadgamanāt /5",
+  "proposed": "etena tadgamanāt / (footnote number 5)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t382-6201",
+  "page": 382,
+  "pradhan": "kathaṃ mārgatvam / 6",
+  "proposed": "kathaṃ mārgatvam / (footnote number 6)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t382-6202",
+  "page": 382,
+  "pradhan": "tajjātīyādadhimātra-7 taratvād",
+  "proposed": "footnote number 7 and line-break hyphen inside the word",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t382-6203",
+  "page": 382,
+  "pradhan": "śamathavipaśyanā samatābhyāmayatnavāhitvāt",
+  "proposed": "śamathavipaśyanāsamatābhyāmayatnavāhitvāt (one compound, cf. Yaś y31443)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t382-6204",
+  "page": 382,
+  "pradhan": "kṣiprābhi-jñā",
+  "proposed": "kṣiprābhijñā",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t383-6205",
+  "page": 383,
+  "pradhan": "vaibhāṣikāṇā mekādaśa",
+  "proposed": "vaibhāṣikāṇām ekādaśa",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t383-6206",
+  "page": 383,
+  "pradhan": "samyak smṛtiśca",
+  "proposed": "samyaksmṛtiśca",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t384-6207",
+  "page": 384,
+  "pradhan": "pratya-nubhavati",
+  "proposed": "pratyanubhavati (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t384-6208",
+  "page": 384,
+  "pradhan": "kleśānavamardanīyatvādgradharmeṣu",
+  "proposed": "kleśānavamardanīyatvādagradharmeṣu (MS OCR and Yaś y31690 agradharma-)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t385-6209",
+  "page": 385,
+  "pradhan": "darśanamārge bodhyaṅgāni 3",
+  "proposed": "footnote numeral, not text",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t385-6210",
+  "page": 385,
+  "pradhan": "bhāvanāparipūri gacchati 4",
+  "proposed": "footnote numeral, not text (see proposal on paripūriṃ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t385-6211",
+  "page": 385,
+  "pradhan": "samyagdṛṣṭyādayaḥ santi ?,",
+  "proposed": "samyagdṛṣṭyādayaḥ santi, (stray mark)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t385-6212",
+  "page": 385,
+  "pradhan": "kasmādanāgamye prītyabhāvaḥ 1",
+  "proposed": "kasmādanāgamye prītyabhāvaḥ? (stray numeral or misread '?')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t385-6213",
+  "page": 385,
+  "pradhan": "prativinodanāye\"ti sūtre vacanāt",
+  "proposed": "the opening quotation mark is missing in the transcription. The quoted sūtra probably starts at 'cetasa upanibaddhāni' or at 'yāvadeva'.",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t386-6214",
+  "page": 386,
+  "pradhan": "samyak‌saṃkalpavarjyāḥ",
+  "proposed": "samyaksaṃkalpavarjyāḥ (zero-width joiner)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t386-6215",
+  "page": 386,
+  "pradhan": "triṣvarupiṣu",
+  "proposed": "triṣvarūpiṣu (MS OCR arūpiṣu)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t386-6216",
+  "page": 386,
+  "pradhan": "lābho'mārgābhisamaye",
+  "proposed": "lābho mārgābhisamaye. The avagraha would mean 'non-path'. Yaś y31827 and MS OCR have 'lābho mārgābhisamaye', so it is probably a stray pencil mark. If Pradhan printed the avagraha it needs removing.",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t387-6217",
+  "page": 387,
+  "pradhan": "dharmavetyaprasādalābhaḥ",
+  "proposed": "dharmāvetyaprasādalābhaḥ (MS dharmāvetya-; Pradhan fn 1 gives Y. dharme'vetya-, cf. y31819 'dharme 'vetyaprasādalābha')",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t387-6218",
+  "page": 387,
+  "pradhan": "nirmalā /",
+  "proposed": "nirmalāḥ / (MS nirmalāḥ with visarga clearly visible, 6.44a l.10; kārikā agrees with masc. pl. avetyaprasādāḥ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t387-6219",
+  "page": 387,
+  "pradhan": "ukta\"maṣṭābhiraṅgai samanvāgataḥ",
+  "proposed": "uktam \"aṣṭābhir aṅgaiḥ samanvāgataḥ (MS -aṅgaiḥ)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t387-6220",
+  "page": 387,
+  "pradhan": "deśika mārgasārthikayānavadvā",
+  "proposed": "deśikamārgasārthikayānavadvā (one compound; Pradhan fn 9 Y. daiśika-)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t387-6221",
+  "page": 387,
+  "pradhan": "su- pratipanno'sya",
+  "proposed": "supratipanno'sya",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t388-6222",
+  "page": 388,
+  "pradhan": "kleśahānamadhimuktastu saṃskṛtā",
+  "proposed": "kleśahānam adhimuktis tu saṃskṛtā (MS adhimuktistu, 6.44b l.9; Tib. mos pa; a dropped i-mātrā)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t388-6223",
+  "page": 388,
+  "pradhan": "ceto vi-muktiḥ",
+  "proposed": "cetovimuktiḥ",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t388-6224",
+  "page": 388,
+  "pradhan": "jāyamānasaśaikṣaṃ",
+  "proposed": "jāyamānam aśaikṣaṃ (MS jāyamānam aśaikṣaṃ, 6.45a l.9; Tib. mi slob sems ni skye 'gyur ba)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t389-6225",
+  "page": 389,
+  "pradhan": "[laukikaṃ ku-to vimucyate?/",
+  "proposed": "laukikaṃ kuto vimucyate? (stray bracket and hyphen; the other square brackets around s13119-s13122 and s13138-9 also look like pencil marks)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t389-6226",
+  "page": 389,
+  "pradhan": "nirvidyate'",
+  "proposed": "nirvidyate (stray apostrophe)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t390-6229",
+  "page": 390,
+  "pradhan": "nirvedavastvāla-mbanatvāt",
+  "proposed": "nirvedavastvālambanatvāt (line-break hyphen)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t391-6227",
+  "page": 391,
+  "pradhan": "yathā ca kṣāntayo dṛṣṭinaṃ jñānam",
+  "proposed": "yathā ca kṣāntayo dṛṣṭir na jñānam (repha on न misread as anusvāra)",
+  "type": "transcription suspect",
+  "conf": ""
+ },
+ {
+  "id": "t391-6228",
+  "page": 391,
+  "pradhan": "nāmalā kṣāntayo jñānaṃ",
+  "proposed": "nāmalāḥ kṣāntayo jñānaṃ (Yaś. y32033)",
+  "type": "transcription suspect",
+  "conf": ""
  }
 ]
