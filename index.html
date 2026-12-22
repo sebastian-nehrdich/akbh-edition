@@ -192,6 +192,7 @@ let META=null,CH=null,cur=0;const APPS=new Map(),TAPPS=new Map();
 const show=()=>new Set([...document.querySelectorAll('.tog input[data-c]')].filter(i=>i.checked).map(i=>i.dataset.c));
 function zh(s){return /[\u4e00-\u9fff]/.test(s)?`<span class="zh">${esc(s)}</span>`:esc(s)}
 const SHORT={MS:'MS',Tib:'Tib',T1558:'Xz',T1559:'Pm',T1563:'Sbh','Yaś':'Yś'};
+const early=a=>a.src==='prior'||(a.prior||[]).some(c=>c.stance==='emends');
 function sigla(a){return a.wit.filter(w=>SHORT[w.sig]).map(w=>SHORT[w.sig]).join(' ')}
 const cites=a=>(a.prior||[]).map(c=>c.cite).filter((c,i,x)=>x.indexOf(c)===i).join(', ');
 function credHtml(a){return (a.prior||[]).map(c=>`<div class="cred"><b>${esc(c.cite)}</b>, ${esc(c.ref)}${c.stance&&c.stance!=='emends'?` <span class="mute">(${esc(c.stance)})</span>`:''}${c.quote?`<span class="q">${zh(c.quote)}</span>`:''}</div>`).join('')}
@@ -217,7 +218,7 @@ function render(){
     if(it.note){const a=it.note;APPS.set(a.id,a);if(vis.has('prior')){pg.app.push(a);unit.html.push(`<span class="pn" tabindex="0" role="button" data-a="${esc(a.id)}" title="${esc(cites(a))}: ${esc(a.lem)}">${vtext(it.base,inV)}</span>`)}else unit.html.push(vtext(it.base,inV));continue}
     if(it.app&&it.corr===undefined){
       const a=it.app;APPS.set(a.id,a);
-      if(vis.has(a.src==='prior'?'prior':a.conf)){pg.app.push(a);unit.html.push(`<span class="e ${a.src==='prior'?'pr':'c'+(CR[a.conf]||1)}" tabindex="0" role="button" data-a="${esc(a.id)}" title="${a.ej!==undefined?'Ejima: '+esc(a.ej)+' Pradhan: '+esc(a.pr):'Pradhan: '+esc(it.base)}">${esc(a.lem)}</span>`)}
+      if(vis.has(early(a)?'prior':a.conf)){pg.app.push(a);unit.html.push(`<span class="e ${early(a)?'pr':'c'+(CR[a.conf]||1)}" tabindex="0" role="button" data-a="${esc(a.id)}" title="${a.ej!==undefined?'Ejima: '+esc(a.ej)+' Pradhan: '+esc(a.pr):'Pradhan: '+esc(it.base)}">${esc(a.lem)}</span>`)}
       else unit.html.push(vtext(it.base,inV));
     }else if(it.corr!==undefined){if(it.app)TAPPS.set(it.app.id,it.app);unit.html.push(`<span class="t" tabindex="0" role="button" data-t="${esc(it.base)}" data-c="${esc(it.corr)}"${it.why?` data-w="${esc(it.why)}"`:''}${it.app?` data-ta="${esc(it.app.id)}"`:''}>${esc(it.corr)}</span>`)}
   }
@@ -228,7 +229,7 @@ function render(){
     return `<div class="row${hasBo?'':' nb'}${hasZh?'':' nz'}"><div class="text">${sk}</div>${hasBo?`<div class="bo">${cell(u,'bo')}</div>`:''}${hasZh?`<div class="zc">${cell(u,'zc')}</div>`:''}</div>`};
   const appEnt=(a,i)=>a.ejE?`<span class="ent" data-j="${esc(a.ejE.id)}"><b class="n">${i+1}</b> <span class="lemj">${esc(a.ejE.lem)}</span> ] <span class="sig">Ej${a.ejE.agents.some(x=>x.rel==='agree')?', also agents':''}${a.ejE.agents.some(x=>x.rel==='alt')?', agents propose '+esc(a.ejE.agents.filter(x=>x.rel==='alt').map(x=>x.lem).join(' / ')):''}</span> ; <span class="rdg">${esc(a.ejE.pr)}</span> <span class="sig">Pr</span></span>`
     :a.conf==='prior-note'?`<span class="ent" data-a="${esc(a.id)}"><b class="n">${i+1}</b> <span class="lemp">${esc(a.lem)}</span> <span class="sig">suggested by ${esc(cites(a))}, not in the text</span></span>`
-    :`<span class="ent" data-a="${esc(a.id)}"><b class="n">${i+1}</b> <span class="${a.src==='prior'?'lemp':'lem'}">${esc(a.lem)}</span> ] <span class="sig">${a.src==='prior'?esc(cites(a)):(cites(a)?esc(cites(a))+'; agents ':'agents ')+esc(a.conf)+(sigla(a)?', cf. '+esc(sigla(a)):'')}</span> ;${(a.prior_alt||[]).map(x=>` <span class="rdg">${esc(x.reading)}</span> <span class="sig">${esc(x.credits.map(c=>c.cite).join(', '))}</span> ;`).join('')}${(a.agents_alt||[]).map(x=>` <span class="rdg">${esc(x.lem)}</span> <span class="sig">${cites(x)?esc(cites(x))+'; ':''}agents</span> ;`).join('')} ${a.ej!==undefined?`<span class="rdg">${esc(a.ej)}</span> <span class="sig">Ej</span> ; `:''}<span class="rdg">${esc(a.pr)}</span> <span class="sig">Pr</span></span>`;
+    :`<span class="ent" data-a="${esc(a.id)}"><b class="n">${i+1}</b> <span class="${early(a)?'lemp':'lem'}">${esc(a.lem)}</span> ] <span class="sig">${a.src==='prior'?esc(cites(a)):(cites(a)?esc(cites(a))+'; agents ':'agents ')+esc(a.conf)+(sigla(a)?', cf. '+esc(sigla(a)):'')}</span> ;${(a.prior_alt||[]).map(x=>` <span class="rdg">${esc(x.reading)}</span> <span class="sig">${esc(x.credits.map(c=>c.cite).join(', '))}</span> ;`).join('')}${(a.agents_alt||[]).map(x=>` <span class="rdg">${esc(x.lem)}</span> <span class="sig">${cites(x)?esc(cites(x))+'; ':''}agents</span> ;`).join('')} ${a.ej!==undefined?`<span class="rdg">${esc(a.ej)}</span> <span class="sig">Ej</span> ; `:''}<span class="rdg">${esc(a.pr)}</span> <span class="sig">Pr</span></span>`;
   const nE=CH.items.filter(x=>x&&x.ej&&!x.ej.conj).length;
   $('ed').className=syn?'syn':'';
   $('ed').innerHTML=`<div class="chead"><h2>Kośasthāna ${CH.ch}: ${esc(CH.name)}</h2><p>Pradhan pp. ${pages[0]?.n}–${pages.at(-1)?.n}. ${CH.ch===1&&nE?`Text of Ejima, ${nE} departures from Pradhan, `:''}${[...APPS.values()].filter(a=>a.src==='prior'&&a.conf!=='prior-note').length} emendations of earlier scholars and ${[...APPS.values()].filter(a=>a.src!=='prior').length} of the agents in the text, ${[...APPS.values()].filter(a=>(a.prior||[]).length&&a.src!=='prior').length} of the latter proposed before by someone else.</p></div>`+
@@ -244,10 +245,10 @@ function open(id){
   document.querySelectorAll('.e.on,.j.on').forEach(e=>e.classList.remove('on'));
   const el=document.querySelector(`.e[data-a="${CSS.escape(id)}"]`);el&&el.classList.add('on');
   $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Pradhan p. ${a.page}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div>
-  <div class="lemma">${esc(a.lem)}</div>${a.ej!==undefined?`<div class="prr"><del>${esc(a.ej)}</del> <span class="mute" style="font:13px 'Noto Sans'">Ejima</span></div>`:''}<div class="prr"><del>${esc(a.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
+  <div class="lemma"${early(a)?' style="color:var(--pri)"':''}>${esc(a.lem)}</div>${a.ej!==undefined?`<div class="prr"><del>${esc(a.ej)}</del> <span class="mute" style="font:13px 'Noto Sans'">Ejima</span></div>`:''}<div class="prr"><del>${esc(a.pr)}</del> <span class="mute" style="font:13px 'Noto Sans'">Pradhan</span></div>
   <div class="tags"><span class="tag c-${esc(a.conf)}">${esc(a.src==='prior'?(a.conf==='prior-note'?'suggestion, not in the text':'earlier emendation'):a.conf)}</span>${a.src==='prior'?'':`<span class="tag">${esc(a.type)}</span>`}<span class="tag">${esc(a.id)}</span></div>
   ${a.pc?'<p class="nt mute" style="font-size:13px;margin:0">Pradhan\'s reading was checked on the printed page of the 1967 edition.</p>':''}
-  ${(a.prior||[]).length?`<h3 style="margin-top:12px">${a.src==='prior'?'Proposed by':'Proposed before the agents by'}</h3>${credHtml(a)}`:''}
+  ${(a.prior||[]).length?`<h3 style="margin-top:12px">${a.src==='prior'?'Proposed by':'First proposed by (the agents adopted the same reading)'}</h3>${credHtml(a)}`:''}
   ${(a.prior_alt||[]).map(x=>`<div class="why"><b>Different reading proposed by ${esc(x.credits.map(c=>c.cite).join(', '))}:</b> <span class="skt">${esc(x.reading)}</span></div>${credHtml({prior:x.credits})}`).join('')}
   ${(a.agents_alt||[]).map(x=>`<div class="why"><b>The agents proposed instead:</b> <span class="skt">${esc(x.lem)}</span> <span class="tag c-${esc(x.conf)}">${esc(x.conf)}</span></div>${(x.prior||[]).length?`<div class="why"><b>Proposed before by:</b></div>${credHtml(x)}`:''}${x.crops.map(cropHtml).join('')}${wl(x)}<div class="why"><b>Argument.</b> ${esc(x.why)}</div>`).join('')}
   ${a.crops.map(cropHtml).join('')}
