@@ -375,7 +375,22 @@ lost = [p for p in apps if p["span"][1] <= CH1_END and p["id"] not in ch1_consum
 print(f"ch1: Ejima entries {sum(1 for e in EJ if not e.get('only_agents'))}, agents agree {sum(1 for v in EJREL.values() if v == 'ej-agree')}, alt {sum(1 for v in EJREL.values() if v == 'ej-alt')}, applied on Ej {len(EJ_APPLIED)}, not handled {len(lost)}")
 unplaced += lost
 
+# a transcription fix never overrides an entry: where they meet, the entry stays (its Pradhan reading is what the scholar reports)
+_occ = sorted([(p["span"][0], p["span"][1], p) for p in apps] + [(n["span"][0], n["span"][1], n) for n in PNOTES])
+CONFL = []
+def _hits(a, b): return [q for x, y, q in _occ if x < b and a < y or (x == y == a)]
+_keepc = []
+for c in corrs:
+    h = _hits(*c["span"])
+    if h:
+        if any(q.get("src") == "prior" for q in h): CONFL.append({"page": c["page"], "our": c["base"], "print_check": c["probably"], "entry": [(q.get("pradhan"), q.get("proposed"), [x["cite"] for x in q.get("prior", [])]) for q in h]})
+        continue
+    _keepc.append(c)
+print(f"transcription fixes dropped where they meet an entry: {len(corrs) - len(_keepc)} (earlier scholars' entries: {len(CONFL)})")
+corrs = _keepc
+json.dump(CONFL, open(f"{H}/data/akbh-emend/tscheck/conflicts_with_scholars.json", "w"), ensure_ascii=False, indent=1)
 # ---------- assemble stream ----------
+_starts = collections.Counter()
 events = [(p["span"][0], p["span"][1], "app", p) for p in apps if p["span"][0] >= CH1_END] + [(n["span"][0], n["span"][1], "note", n) for n in PNOTES if n["span"][0] >= CH1_END] + [(c["span"][0], c["span"][1], "corr", c) for c in corrs if c["span"][0] >= CH1_END]
 events.sort(key=lambda e: e[0])
 def chunks_of_text(a, b):
