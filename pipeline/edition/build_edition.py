@@ -94,18 +94,35 @@ for p in placed:
 tfix = []  # proposals are never silently reclassified: the scanned copy carries pencil corrections
 # transcription suspects
 corrs = []
+# every suspect was checked on Pradhan's printed page (tscheck/results); without that check nothing is applied
+TSV = {}
+for _f in glob.glob(f"{H}/data/akbh-emend/tscheck/results/c*.json"):
+    for r in json.load(open(_f)): TSV[r["id"]] = r
+TSE = {(e["page"], e["pradhan"]): e["id"] for e in (json.load(open(f"{H}/data/akbh-emend/tscheck/entries.json")) if os.path.exists(f"{H}/data/akbh-emend/tscheck/entries.json") else [])}
+TSST = collections.Counter()
+tsus = [dict(t) for t in tsus]
+for e in (json.load(open(f"{H}/data/akbh-emend/tscheck/entries.json")) if os.path.exists(f"{H}/data/akbh-emend/tscheck/entries.json") else []):
+    if e["id"].startswith("h2-"): tsus.append({"page": e["page"], "base": e["pradhan"], "probably": "", "chunk": "comparison", "_id": e["id"]})
+for t in tsus:
+    try: _pg = int(t.get("page"))
+    except Exception: continue
+    r = TSV.get(t.get("_id") or TSE.get((_pg, t.get("base", ""))))
+    if not r: TSST["not checked"] += 1; t["probably"] = ""; continue
+    TSST[r["verdict"]] += 1
+    t["probably"] = r.get("print", "") if r["verdict"] in ("print_has_proposed", "print_other") else ""
 for t in tsus:
     base, prob = t.get("base", ""), t.get("probably", "")
     if not base or not prob or letters(base) == letters(prob) and nmap(base)[0] == nmap(prob)[0]: continue
     try: pg = int(t.get("page"))
     except Exception: continue
-    if print_check(base, prob, pg) != "print-has-proposed" or jp_check(base, prob) != "proposed": continue
+    if re.sub(r"\s", "", base) == re.sub(r"\s", "", prob): continue
     loc = locate(base, pg)
     if not loc or loc[2] < 100: continue
     a, b, _ = loc
     if any(a < y and x < b for x, y in taken): continue
     taken.append((a, b)); corrs.append({"span": (a, b), "base": G[a:b], "probably": prob, "page": pg, "chunk": t["chunk"]})
 for p in tfix: corrs.append({"span": p["span"][:2], "base": G[p["span"][0]:p["span"][1]], "probably": p.get("proposed", ""), "page": p["page"], "chunk": p["chunk"], "app": p})
+print("transcription suspects checked on the print:", dict(TSST))
 print(f"proposals {len(props)}: emendations {len(apps)}, print already has it {len(tfix)}, overlapping {len(clash)}, not found {len(unplaced)}; transcription corrections {len(corrs)}")
 print(collections.Counter(p["print"] for p in apps))
 

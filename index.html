@@ -174,6 +174,10 @@ details.princ summary{color:var(--ink)}
     <label><input type="checkbox" id="pzh">Xuanzang</label>
     <label><input type="checkbox" id="ppm">Paramārtha</label>
   </div>
+  <div class="tog" role="group" aria-label="Scripts">
+    <label><input type="checkbox" id="sdeva">Sanskrit in Devanāgarī</label>
+    <label><input type="checkbox" id="bwy">Tibetan in Wylie</label>
+  </div>
   <label class="tog"><span class="mute">page</span><input type="number" id="go" min="1" max="479" placeholder="1–479" aria-label="Go to Pradhan page"></label>
   <a class="dl" id="teidl" href="tei/akbh-edition.tei.xml" target="_blank" rel="noopener">TEI file</a>
 </div></div>
@@ -192,6 +196,25 @@ let META=null,CH=null,cur=0;const APPS=new Map(),TAPPS=new Map();
 const show=()=>new Set([...document.querySelectorAll('.tog input[data-c]')].filter(i=>i.checked).map(i=>i.dataset.c));
 function zh(s){return /[\u4e00-\u9fff]/.test(s)?`<span class="zh">${esc(s)}</span>`:esc(s)}
 const SHORT={MS:'MS',Tib:'Tib',T1558:'Xz',T1559:'Pm',T1563:'Sbh','Yaś':'Yś'};
+const DV={a:'अ',ā:'आ',i:'इ',ī:'ई',u:'उ',ū:'ऊ',ṛ:'ऋ',ṝ:'ॠ',ḷ:'ऌ',ḹ:'ॡ',e:'ए',ai:'ऐ',o:'ओ',au:'औ'},
+DM={a:'',ā:'ा',i:'ि',ī:'ी',u:'ु',ū:'ू',ṛ:'ृ',ṝ:'ॄ',ḷ:'ॢ',ḹ:'ॣ',e:'े',ai:'ै',o:'ो',au:'ौ'},
+DC={k:'क',kh:'ख',g:'ग',gh:'घ',ṅ:'ङ',c:'च',ch:'छ',j:'ज',jh:'झ',ñ:'ञ',ṭ:'ट',ṭh:'ठ',ḍ:'ड',ḍh:'ढ',ṇ:'ण',t:'त',th:'थ',d:'द',dh:'ध',n:'न',p:'प',ph:'फ',b:'ब',bh:'भ',m:'म',y:'य',r:'र',l:'ल',v:'व',ś:'श',ṣ:'ष',s:'स',h:'ह'};
+function iast2deva(t){t=t.normalize('NFC');let o='',i=0;const L=t.toLowerCase();
+  const take=M=>{const two=L.substr(i,2);if(two.length===2&&M[two]!==undefined)return two;const one=L[i];return M[one]!==undefined?one:null};
+  while(i<L.length){const c=take(DC);
+    if(c){o+=DC[c];i+=c.length;const v=take(DM);if(v){o+=DM[v];i+=v.length}else o+='्';continue}
+    const v=take(DV);if(v){o+=DV[v];i+=v.length;continue}
+    const ch=L[i];
+    if(ch==='ṃ')o+='ं';else if(ch==='ḥ')o+='ः';else if(ch==="'"||ch==='’')o+='ऽ';
+    else if(ch==='/'||ch==='|'){if(L[i+1]===ch){o+='॥';i++}else o+='।'}
+    else o+=t[i];
+    i++}
+  return o}
+const DEVA=()=>$('sdeva').checked,BOU=()=>!$('bwy').checked;
+function devaWalk(root){if(!DEVA()||!root)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];let n;while(n=tw.nextNode())ns.push(n);
+  for(const x of ns){const pe=x.parentElement;if(!pe||pe.closest('.bo,.zc,.w,.pno,.chead,.sig,.n,.nt,.mute,.tags,h3,.why,dt,dd,.cred,.unrev,button,figure,.crop'))continue;
+    if(pe.closest('.app,#panel')&&!pe.closest('.lem,.lemp,.lemj,.lemma,.prr del'))continue;
+    x.nodeValue=iast2deva(x.nodeValue)}}
 const early=a=>a.src==='prior'||(a.prior||[]).some(c=>c.stance==='emends');
 function sigla(a){return a.wit.filter(w=>SHORT[w.sig]).map(w=>SHORT[w.sig]).join(' ')}
 const cites=a=>(a.prior||[]).map(c=>c.cite).filter((c,i,x)=>x.indexOf(c)===i).join(', ');
@@ -224,7 +247,7 @@ function render(){
   }
   const cols=[['pbo','D4090','bo','Tibetan'],['pzh','T1558','zc','Xuanzang'],['ppm','T1559','zc','Paramārtha']].filter(c=>$(c[0]).checked);
   const hasBo=cols.some(c=>c[2]==='bo'),hasZh=cols.some(c=>c[2]==='zc');
-  const cell=(u,kind)=>{if(u.seg==null)return '';const r=PAR[u.seg]||{};return cols.filter(c=>c[2]===kind).map(c=>(r[c[1]]||[]).length?`<span class="w">${c[3]}</span>${(r[c[1]]).map(esc).join(' ')}`:'').join('')};
+  const cell=(u,kind)=>{if(u.seg==null)return '';const r=PAR[u.seg]||{};return cols.filter(c=>c[2]===kind).map(c=>{const k=c[1]==='D4090'&&BOU()&&r.D4090u?'D4090u':c[1];return (r[k]||[]).length?`<span class="w">${c[3]}</span>${(r[k]).map(x=>esc(x.replace(/_/g,' '))).join(' ')}`:''}).join('')};
   const unitHtml=u=>{const sk=u.html.join('')+'</p>';if(!syn)return sk;
     return `<div class="row${hasBo?'':' nb'}${hasZh?'':' nz'}"><div class="text">${sk}</div>${hasBo?`<div class="bo">${cell(u,'bo')}</div>`:''}${hasZh?`<div class="zc">${cell(u,'zc')}</div>`:''}</div>`};
   const appEnt=(a,i)=>a.ejE?`<span class="ent" data-j="${esc(a.ejE.id)}"><b class="n">${i+1}</b> <span class="lemj">${esc(a.ejE.lem)}</span> ] <span class="sig">Ej${a.ejE.agents.some(x=>x.rel==='agree')?', also agents':''}${a.ejE.agents.some(x=>x.rel==='alt')?', agents propose '+esc(a.ejE.agents.filter(x=>x.rel==='alt').map(x=>x.lem).join(' / ')):''}</span> ; <span class="rdg">${esc(a.ejE.pr)}</span> <span class="sig">Pr</span></span>`
@@ -234,6 +257,7 @@ function render(){
   $('ed').className=syn?'syn':'';
   $('ed').innerHTML=`<div class="chead"><h2>Kośasthāna ${CH.ch}: ${esc(CH.name)}</h2><p>Pradhan pp. ${pages[0]?.n}–${pages.at(-1)?.n}. ${CH.ch===1&&nE?`Text of Ejima, ${nE} departures from Pradhan, `:''}${[...APPS.values()].filter(a=>a.src==='prior'&&a.conf!=='prior-note').length} emendations of earlier scholars and ${[...APPS.values()].filter(a=>a.src!=='prior').length} of the agents in the text, ${[...APPS.values()].filter(a=>(a.prior||[]).length&&a.src!=='prior').length} of the latter proposed before by someone else.</p></div>`+
     pages.map(p=>`<section class="page" id="p${p.n}"><div class="pno">${p.n}</div><div class="${syn?'':'text'}">${p.units.map(unitHtml).join('')}</div>${p.app.length?`<div class="app">${p.app.map(appEnt).join(' &nbsp;‖ ')}</div>`:''}</section>`).join('');
+  devaWalk($('ed'));
 }
 async function ensurePar(){if(!synOn()||PARCH===cur)return;PAR=await (await fetch(`data/par${cur}.json`)).json();PARCH=cur}
 function cropHtml(c){
@@ -252,12 +276,12 @@ function open(id){
   ${(a.prior_alt||[]).map(x=>`<div class="why"><b>Different reading proposed by ${esc(x.credits.map(c=>c.cite).join(', '))}:</b> <span class="skt">${esc(x.reading)}</span></div>${credHtml({prior:x.credits})}`).join('')}
   ${(a.agents_alt||[]).map(x=>`<div class="why"><b>The agents proposed instead:</b> <span class="skt">${esc(x.lem)}</span> <span class="tag c-${esc(x.conf)}">${esc(x.conf)}</span></div>${(x.prior||[]).length?`<div class="why"><b>Proposed before by:</b></div>${credHtml(x)}`:''}${x.crops.map(cropHtml).join('')}${wl(x)}<div class="why"><b>Argument.</b> ${esc(x.why)}</div>`).join('')}
   ${a.crops.map(cropHtml).join('')}
-  <dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>
+  <dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd"${w.sig==='Tib'&&w.ru&&BOU()?' style="font-family:\'Noto Serif Tibetan\',serif"':''}>${zh(w.sig==='Tib'&&w.ru&&BOU()?w.ru:w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>
   ${a.src==='prior'?'':`<div class="why"><b>Argument.</b> ${esc(a.why)}</div>`}`;
   $('panel').classList.add('open');$('panel').scrollTop=0;
   history.replaceState(null,'','#'+id);
 }
-function wl(a){return `<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>`}
+function wl(a){return `<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd"${w.sig==='Tib'&&w.ru&&BOU()?' style="font-family:\'Noto Serif Tibetan\',serif"':''}>${zh(w.sig==='Tib'&&w.ru&&BOU()?w.ru:w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl>`}
 function openJ(id){
   const e=EJ.get(id);if(!e)return;
   document.querySelectorAll('.e.on,.j.on').forEach(x=>x.classList.remove('on'));
@@ -274,7 +298,7 @@ function openJ(id){
 function openT(el){
   document.querySelectorAll('.e.on').forEach(e=>e.classList.remove('on'));
   const a=TAPPS.get(el.dataset.ta);
-  if(a){$('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix, Pradhan p. ${a.page}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">An agent proposed this as an emendation, but a second OCR of the 1967 print shows that Pradhan already prints it. So the error was in our transcription, not in Pradhan. The agent's evidence follows.</p>${a.crops.map(cropHtml).join('')}<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd">${zh(w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl><div class="why"><b>Argument.</b> ${esc(a.why)}</div>`;$('panel').classList.add('open');$('panel').scrollTop=0;return}
+  if(a){$('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix, Pradhan p. ${a.page}</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">An agent proposed this as an emendation, but a second OCR of the 1967 print shows that Pradhan already prints it. So the error was in our transcription, not in Pradhan. The agent's evidence follows.</p>${a.crops.map(cropHtml).join('')}<dl class="wit">${a.wit.map(w=>`<dt>${esc(SIGN[w.sig]||w.sig)}${w.sig==='Tib'?' <small>D4090</small>':''}</dt><dd>${w.reading?`<span class="rd"${w.sig==='Tib'&&w.ru&&BOU()?' style="font-family:\'Noto Serif Tibetan\',serif"':''}>${zh(w.sig==='Tib'&&w.ru&&BOU()?w.ru:w.reading)}</span>`:''}${w.note&&w.note!==w.reading?`<span class="nt">${zh(w.note)}</span>`:''}</dd>`).join('')}</dl><div class="why"><b>Argument.</b> ${esc(a.why)}</div>`;$('panel').classList.add('open');$('panel').scrollTop=0;return}
   $('panel').innerHTML=`<button class="close" type="button" aria-label="Close">×</button><h3>Transcription fix</h3><div class="unrev">Review pending. This entry was prepared by AI agents and has not yet been checked by an editor.</div><div class="lemma" style="color:var(--ink)">${esc(el.dataset.c)}</div><div class="prr"><del>${esc(el.dataset.t)}</del> <span class="mute" style="font:13px 'Noto Sans'">our transcription</span></div><p class="why">${el.dataset.w?`Our transcription of Pradhan's print misread this place. ${esc(el.dataset.w)}.`:`Our transcription of Pradhan's print misread this place. An agent flagged it, and two independent OCRs of the print confirm Pradhan's wording.`} This is not an emendation of Pradhan.</p>`;
   $('panel').classList.add('open');
 }
@@ -301,6 +325,8 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.e,.t,.j')){e.preventDefault();e.target.click()}if(e.key==='Escape')$('panel').classList.remove('open')});
 document.querySelectorAll('.tog input[data-c],#showej').forEach(i=>i.addEventListener('change',render));
 ['pbo','pzh','ppm'].forEach(k=>$(k).addEventListener('change',async()=>{await ensurePar();render()}));
+['sdeva','bwy'].forEach(k=>{try{$(k).checked=localStorage.getItem('akbh-'+k)==='1'}catch(e){}$(k).addEventListener('change',()=>{try{localStorage.setItem('akbh-'+k,$(k).checked?'1':'0')}catch(e){}render();const a=document.querySelector('.e.on');if(a&&a.dataset.a)open(a.dataset.a)})});
+new MutationObserver(()=>{if(DEVA()&&!$('panel').dataset.dv){$('panel').dataset.dv=1;devaWalk($('panel'));delete $('panel').dataset.dv}}).observe($('panel'),{childList:true});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^p\d{3}-\d{3}-\d+$/.test(h)||/^ej\d{3}-/.test(h))goApp(h);else if(/^p\d+$/.test(h))goPage(+h.slice(1))});
 $('go').addEventListener('change',e=>{const p=+e.target.value;if(p>=1&&p<=479)goPage(p)});
 addEventListener('claude:export',e=>{if(!CH)return;const rows=[];for(const it of CH.items)if(it&&it.app){const a=it.app;rows.push({Page:a.page,Proposed:a.lem,Pradhan:a.pr,Confidence:a.conf,Type:a.type,Witnesses:sigla(a),Argument:a.why,Id:a.id})}e.detail.setRows('#ed',rows)});
