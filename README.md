@@ -5,7 +5,7 @@ A reading edition of Vasubandhu's Abhidharmakośabhāṣya with a positive appar
 - **Read it:** `index.html` (served by GitHub Pages).
 - **TEI:** `tei/akbh-edition.tei.xml`, valid against `tei_all`. Manuscript crops referenced from the TEI are in `tei/crops/`.
 
-Work in progress. This edition is a pilot for a new kind of dynamic digital text that we will host on [dharmamitra.org](https://dharmamitra.org) in the future. Review pending: no editor has checked the entries yet.
+Work in progress. This edition is a pilot for a new kind of dynamic digital text that we will host on [dharmamitra.org](https://dharmamitra.org) in the future. It was made possible by the search and database system of dharmamitra.org, its multilingual parallel data and its primary-text search. Review pending: no editor has checked the entries yet.
 
 ## Base text
 
