@@ -196,6 +196,7 @@ let META=null,CH=null,cur=0;const APPS=new Map(),TAPPS=new Map();
 const show=()=>new Set([...document.querySelectorAll('.tog input[data-c]')].filter(i=>i.checked).map(i=>i.dataset.c));
 function zh(s){return /[\u4e00-\u9fff]/.test(s)?`<span class="zh">${esc(s)}</span>`:esc(s)}
 const SHORT={MS:'MS',Tib:'Tib',T1558:'Xz',T1559:'Pm',T1563:'Sbh','Yaś':'Yś'};
+const DV_='202612230138';
 const DV={a:'अ',ā:'आ',i:'इ',ī:'ई',u:'उ',ū:'ऊ',ṛ:'ऋ',ṝ:'ॠ',ḷ:'ऌ',ḹ:'ॡ',e:'ए',ai:'ऐ',o:'ओ',au:'औ'},
 DM={a:'',ā:'ा',i:'ि',ī:'ी',u:'ु',ū:'ू',ṛ:'ृ',ṝ:'ॄ',ḷ:'ॢ',ḹ:'ॣ',e:'े',ai:'ै',o:'ो',au:'ौ'},
 DC={k:'क',kh:'ख',g:'ग',gh:'घ',ṅ:'ङ',c:'च',ch:'छ',j:'ज',jh:'झ',ñ:'ञ',ṭ:'ट',ṭh:'ठ',ḍ:'ड',ḍh:'ढ',ṇ:'ण',t:'त',th:'थ',d:'द',dh:'ध',n:'न',p:'प',ph:'फ',b:'ब',bh:'भ',m:'म',y:'य',r:'र',l:'ल',v:'व',ś:'श',ṣ:'ष',s:'स',h:'ह'};
@@ -259,7 +260,7 @@ function render(){
     pages.map(p=>`<section class="page" id="p${p.n}"><div class="pno">${p.n}</div><div class="${syn?'':'text'}">${p.units.map(unitHtml).join('')}</div>${p.app.length?`<div class="app">${p.app.map(appEnt).join(' &nbsp;‖ ')}</div>`:''}</section>`).join('');
   devaWalk($('ed'));
 }
-async function ensurePar(){if(!synOn()||PARCH===cur)return;PAR=await (await fetch(`data/par${cur}.json`)).json();PARCH=cur}
+async function ensurePar(){if(!synOn()||PARCH===cur)return;PAR=await (await fetch(`data/par${cur}.json?v=${DV_}`)).json();PARCH=cur}
 function cropHtml(c){
   const pct=c.H>c.h?c.y/(c.H-c.h)*100:0;
   return `<figure class="crop" style="--nw:${c.w}px" title="Click to enlarge"><div class="img" role="img" aria-label="Manuscript ${esc(c.side)}, line ${c.line}" style="aspect-ratio:${c.w}/${c.h};background-image:url('${esc(c.sheet)}');background-size:${c.W/c.w*100}% auto;background-position:0 ${pct}%"></div><figcaption>MS ${esc(c.side)}, line ${c.line}${c.located?'':' (whole line; the place was not located automatically)'}</figcaption></figure>`;
@@ -305,7 +306,7 @@ function openT(el){
 async function load(ch,then){
   cur=ch;for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(+b.dataset.ch===ch));
   $('ed').innerHTML='<p class="empty">Loading…</p>';
-  CH=await (await fetch(`data/ch${ch}.json`)).json();await ensurePar();render();then&&then();
+  CH=await (await fetch(`data/ch${ch}.json?v=${DV_}`)).json();await ensurePar();render();then&&then();
 }
 function chOfPage(p){return (META.chapters.findLast(c=>c.pages.length&&p>=c.pages[0])||META.chapters[0]).ch}
 function goPage(p){const ch=chOfPage(p);const f=()=>{const el=$('p'+p);el&&el.scrollIntoView({block:'start'})};ch===cur?f():load(ch,f)}
