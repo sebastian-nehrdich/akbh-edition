@@ -440,6 +440,16 @@ for p in list(apps):
         else: p["pradhan"] = txt; p["print_fixed"] = True; p["pc"] = 1; HLST["entry: Pradhan's reading corrected, entry kept"] += 1
 print("two-OCR fixes in entries:", {k: v for k, v in HLST.items() if k.startswith("entry")}); json.dump(HLEDGE, open(f"{H}/data/akbh-pradhan-ocr/heal/edge_left.json", "w"), ensure_ascii=False, indent=1)
 print("transcription fixes from the Ejima check:", sum(1 for c in corrs if c.get("chunk") == "ejima-check"))
+# ---- where an earlier emendation is wrong and the agents' reading at the same place is right (checked 2026-12-23):
+# the agents' entry goes into the text, the earlier reading stays in its apparatus with its credit ----
+PREFER_AGENTS = {"h078-0258"}   # Hirakawa: sthātur read jātur (not a Sanskrit form); agents: jāter (Tib. skye bas, Chin. 生)
+for p in list(PSEUDO):
+    if p["id"] not in PREFER_AGENTS: continue
+    ids = {a["id"] for a in p.get("agents_alt", [])}
+    q = next((x for x in apps if x["id"] in ids), None)
+    if not q: print("PREFER_AGENTS: no agents' entry for", p["id"]); continue
+    q.setdefault("prior_alt", []).append({"reading": p.get("proposed", ""), "credits": p.get("prior", [])})
+    q.pop("agents_alt", None); DROP.discard(q["id"]); PSEUDO.remove(p)
 DROPPED = [p for p in apps if p["id"] in DROP]
 apps = [p for p in apps if p["id"] not in DROP] + PSEUDO
 _taken = sorted((p["span"][0], p["span"][1]) for p in apps)

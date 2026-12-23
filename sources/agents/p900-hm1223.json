@@ -1,0 +1,102 @@
+{
+ "chunk": "p900-hm1223",
+ "proposals": [
+  {
+   "page": 34,
+   "pradhan": "tasmātsādhīyastadadhīnatvāt",
+   "proposed": "tasmāt sādhīyas tadadhīnatvāt",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "",
+    "tib": "",
+    "xuanzang": "",
+    "paramartha": "",
+    "yasomitra": "",
+    "pradhan_fn": "",
+    "other": "Pradhan's print reads तस्मास्ताधीयस्तद- (checked on the scan, 2026-12-23). Ejima 1989 prints tasmāt sādhīyas."
+   },
+   "ms_ref": [],
+   "witnesses": {},
+   "rationale": "Misprint in Pradhan: tasmāstādhīyas for tasmāt sādhīyas ('therefore it is better'). Ejima 1989 prints tasmāt sādhīyas."
+  },
+  {
+   "page": 53,
+   "pradhan": "atibahvidamucyate",
+   "proposed": "atibahv idam ucyate",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "",
+    "tib": "",
+    "xuanzang": "",
+    "paramartha": "",
+    "yasomitra": "",
+    "pradhan_fn": "",
+    "other": "Pradhan's print reads अयिबह्विदमुच्यते (checked on the scan, 2026-12-23)."
+   },
+   "ms_ref": [],
+   "witnesses": {},
+   "rationale": "Misprint in Pradhan: ayibahv for atibahv, parallel to 'atyalpam idam ucyate' just before."
+  },
+  {
+   "page": 80,
+   "pradhan": "anityā bata",
+   "proposed": "anityā bata",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "",
+    "tib": "",
+    "xuanzang": "",
+    "paramartha": "",
+    "yasomitra": "",
+    "pradhan_fn": "",
+    "other": "Pradhan's print reads ब्रत (checked on the scan, 2026-12-23). The verse is the well-known anityā bata saṃskārāḥ."
+   },
+   "ms_ref": [],
+   "witnesses": {},
+   "rationale": "Misprint in Pradhan: vrata for bata in the verse anityā bata saṃskārāḥ."
+  },
+  {
+   "page": 86,
+   "pradhan": "idamapi",
+   "proposed": "idam api",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "",
+    "tib": "",
+    "xuanzang": "",
+    "paramartha": "",
+    "yasomitra": "",
+    "pradhan_fn": "",
+    "other": "Pradhan's print reads इदपि (checked on the scan, 2026-12-23)."
+   },
+   "ms_ref": [],
+   "witnesses": {},
+   "rationale": "Misprint in Pradhan: idapi for idam api."
+  },
+  {
+   "page": 88,
+   "pradhan": "catustrīdvekeṣāṃ",
+   "proposed": "catustridvyekeṣāṃ",
+   "type": "misprint",
+   "confidence": "certain",
+   "evidence": {
+    "ms": "",
+    "tib": "",
+    "xuanzang": "",
+    "paramartha": "",
+    "yasomitra": "",
+    "pradhan_fn": "",
+    "other": "Pradhan's print reads चतुस्त्रिद्वेयकेषां (checked on the scan). The sense requires catus-tri-dvy-eka ('four, three, two, one')."
+   },
+   "ms_ref": [],
+   "witnesses": {},
+   "rationale": "Misprint in Pradhan: dveyakeṣāṃ for dvyekeṣāṃ, the series four, three, two, one."
+  }
+ ],
+ "transcription_suspects": [],
+ "notes": "Pradhan misprints found 2026-12-23 in a comparison of ch. 1-2 with another e-text; each checked on the scan."
+}
