@@ -8,7 +8,7 @@ import json, os, re, unicodedata, edlib
 from rapidfuzz import fuzz
 
 H = os.path.expanduser("~")
-SEGDIR = f"{H}/data/dharmanexus-sanskrit-wt/akbh/segments"
+SEGDIR = f"{H}/data/akbh-emend/anchors"   # DharmaNexus segments as of 2026-12-22 (3e688853): the anchors are found in this text, not in the edition text DharmaNexus now carries
 LET = set("aāiīuūṛṝḷḹeokgcjṭḍtdpbyrlvśṣshṃṅñṇnmḥ")
 
 def norm_map(s):

@@ -517,6 +517,25 @@ for p in apps:
             _dupins.append(p["id"]); print("   dup", p["id"], p["span"], repr(p["proposed"]), "beside", q["id"], q["span"], repr(q.get("pradhan")), "->", repr(q.get("proposed"))); break
 apps = [p for p in apps if p["id"] not in _dupins]
 print("earlier scholars' insertions already made by the entry beside them:", _dupins)
+# ---------- notes and footnote numerals inside readings ----------
+# a proposal's reading may end in the proposer's note, e.g. "... (no daṇḍa after sarvatragāḥ; ...)", "(kārikā 53c begins
+# here: ...)", "(om. pṛthag)", or carry Pradhan's footnote numerals; the note goes to the rationale, the numerals are dropped
+_LEMNOTE = re.compile(r"\s*\((?!=)[^()]*\)\s*$")
+_LEMNUM = re.compile(r"(?<![/\d])(?<!/ )\b\d{1,2}\b(?! ?/)(?![\d.])")
+for p in apps + [q for x in apps for q in x.get("agents_alt", [])]:
+    lem = p.get("proposed") or ""
+    m = _LEMNOTE.search(lem)
+    if m:
+        note = m.group(0).strip()[1:-1].strip()
+        if re.search(r"\b(the|no|after|before|begins|here|run|continues)\b|\bom\.|kārikā", note):
+            p["proposed"] = lem[:m.start()].rstrip()
+            p["rationale"] = (f"Note with the reading: {note}. " + (p.get("rationale") or "")).strip()
+            print("   lem note moved", p.get("id"), "|", note[:60])
+    lem = p.get("proposed") or ""
+    new = re.sub(r"\s{2,}", " ", _LEMNUM.sub("", lem)).strip()
+    if new != lem.strip():
+        print("   lem numeral dropped", p.get("id"), "|", lem[:60]); p["proposed"] = new
+
 # ---------- assemble stream ----------
 _starts = collections.Counter()
 events = [(p["span"][0], p["span"][1], "app", p) for p in apps if p["span"][0] >= CH1_END] + [(n["span"][0], n["span"][1], "note", n) for n in PNOTES if n["span"][0] >= CH1_END] + [(c["span"][0], c["span"][1], "corr", c) for c in corrs if c["span"][0] >= CH1_END]
