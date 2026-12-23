@@ -536,6 +536,22 @@ for p in apps + [q for x in apps for q in x.get("agents_alt", [])]:
     if new != lem.strip():
         print("   lem numeral dropped", p.get("id"), "|", lem[:60]); p["proposed"] = new
 
+# ---------- readings that run on into the following text ----------
+# a proposal placed on a short span whose reading goes on past it (p. 286 "sabhāgadhātu-" -> the whole sentence
+# continued on p. 287) would print the following text twice: the reading is cut where it repeats what follows
+_RL = re.compile(r"[a-zāīūṛṝḷḹṃḥñṅṇṭḍśṣ]")
+for p in apps:
+    lem = p.get("proposed") or ""; pos = [m.start() for m in _RL.finditer(lem.lower())]; ll = "".join(lem.lower()[i] for i in pos)
+    fol = letters(G[p["span"][1]:p["span"][1] + 1500]); prl = letters(p.get("pradhan") or "")
+    # the tail of the reading that repeats the start of the following text (letters, small differences allowed)
+    best = max([n for n in range(20, len(ll) + 1) if ll[-n:][:15] == fol[:15] and ll[-n:] not in prl
+                and len(ll) - len(prl) >= 0.8 * n and difflib.SequenceMatcher(None, ll[-n:], fol[:n], autojunk=False).ratio() >= 0.9] or [0])
+    if best:
+        cut = pos[len(ll) - best]
+        p["proposed"] = lem[:cut].rstrip(' "“”')
+        p["rationale"] = (f"The proposal also covers the text that follows here ({lem[cut:cut + 60].strip()}...); only its first part is shown at this place. " + (p.get("rationale") or "")).strip()
+        print("   run-on reading cut", p["id"], best, "letters |", p["proposed"][-50:])
+
 # ---------- assemble stream ----------
 _starts = collections.Counter()
 events = [(p["span"][0], p["span"][1], "app", p) for p in apps if p["span"][0] >= CH1_END] + [(n["span"][0], n["span"][1], "note", n) for n in PNOTES if n["span"][0] >= CH1_END] + [(c["span"][0], c["span"][1], "corr", c) for c in corrs if c["span"][0] >= CH1_END]
